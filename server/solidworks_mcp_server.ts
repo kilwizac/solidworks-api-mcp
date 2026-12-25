@@ -13,14 +13,25 @@ import { asRecord, parse_limit, resolve_data_root } from "./util";
 export { _EXAMPLE_MEMBER_RE, DataStore, parse_limit, resolve_data_root, SolidWorksTools };
 export type { DataStoreLike };
 
-/** Newest first. The client's requested version is echoed back when we support it. */
-const SUPPORTED_PROTOCOL_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"] as const;
+/**
+ * Versions negotiated by the `initialize` handshake, newest first. The client's
+ * requested version is echoed back when we support it.
+ */
+const HANDSHAKE_PROTOCOL_VERSIONS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"] as const;
+/** Stateless versions, where every request names its version in `params._meta` instead. */
+const STATELESS_PROTOCOL_VERSIONS = ["2026-07-28"];
+const META_PROTOCOL_VERSION = "io.modelcontextprotocol/protocolVersion";
+const META_CLIENT_CAPABILITIES = "io.modelcontextprotocol/clientCapabilities";
+const META_SERVER_INFO = "io.modelcontextprotocol/serverInfo";
+/** The tool list only changes with a new release, so clients may keep it for an hour. */
+const CACHE_HINTS = { ttlMs: 3_600_000, cacheScope: "public" } as const;
 const SERVER_NAME = "solidworks-mcp";
 const SERVER_TITLE = "SolidWorks API Documentation";
 
 const INSTRUCTIONS =
   "Documentation server for the SolidWorks API. Typical flow: solidworks_search_api to find a member by " +
-  "keywords, a description or a (partial) API name; solidworks_lookup_method for its full page; " +
+  "keywords, a description or a (partial) API name; solidworks_get_page with a hit's id for its full page " +
+  "(or solidworks_lookup_method when you already know the interface and member); " +
   "solidworks_find_related and solidworks_get_examples for related members and example code. " +
   "Use solidworks_get_enum_values for sw*_e constants and solidworks_get_interface_members to see what an " +
   "interface offers. Names are case-insensitive; solidworks_list_docsets and solidworks_list_names show what " +
@@ -31,6 +42,18 @@ const JSON_RPC_METHOD_NOT_FOUND = -32601;
 const JSON_RPC_INVALID_PARAMS = -32602;
 const JSON_RPC_INTERNAL_ERROR = -32603;
 const JSON_RPC_PARSE_ERROR = -32700;
+const MCP_UNSUPPORTED_PROTOCOL_VERSION = -32022;
+
+/** A failure reported to the client as a JSON-RPC error. */
+class RpcError extends Error {
+  constructor(
+    readonly code: number,
+    message: string,
+    readonly data?: unknown,
+  ) {
+    super(message);
+  }
+}
 
 const TOOL_SCHEMAS = new Map(
   SolidWorksTools.definitions.map((tool) => [tool.name, tool.inputSchema] as const),
@@ -47,7 +70,7 @@ function readServerVersion(): string {
   }
 }
 
-const SERVER_VERSION = readServerVersion();
+const SERVER_INFO = { name: SERVER_NAME, title: SERVER_TITLE, version: readServerVersion() };
 
 function getErrorMessage(error: unknown): string {
   return error instanceof Error && error.message ? error.message : "Unexpected tool failure";
@@ -78,11 +101,12 @@ export class MCPServer {
     this.outbox.write(`${JSON.stringify(payload)}\n`);
   }
 
-  error(requestId: JsonRpcId | undefined, code: number, message: string): void {
+  error(requestId: JsonRpcId | undefined, code: number, message: string, data?: unknown): void {
     if (requestId === undefined) {
       return;
     }
-    this.send({ jsonrpc: "2.0", id: requestId, error: { code, message } });
+    const error = data === undefined ? { code, message } : { code, message, data };
+    this.send({ jsonrpc: "2.0", id: requestId, error });
   }
 
   result(requestId: JsonRpcId | undefined, result: unknown): void {
@@ -95,31 +119,26 @@ export class MCPServer {
   handle_initialize(requestId: JsonRpcId | undefined, params: Record<string, unknown>): void {
     const requested = params.protocolVersion;
     const protocolVersion =
-      SUPPORTED_PROTOCOL_VERSIONS.find((version) => version === requested) ??
-      SUPPORTED_PROTOCOL_VERSIONS[0];
+      HANDSHAKE_PROTOCOL_VERSIONS.find((version) => version === requested) ??
+      HANDSHAKE_PROTOCOL_VERSIONS[0];
     this.result(requestId, {
       protocolVersion,
       capabilities: { tools: { listChanged: false } },
-      serverInfo: { name: SERVER_NAME, title: SERVER_TITLE, version: SERVER_VERSION },
+      serverInfo: SERVER_INFO,
       instructions: INSTRUCTIONS,
     });
   }
 
-  handle_tools_list(requestId: JsonRpcId | undefined): void {
-    this.result(requestId, { tools: SolidWorksTools.definitions });
-  }
-
-  private tool_result(requestId: JsonRpcId | undefined, payload: unknown, isError: boolean): void {
+  private tool_result(payload: unknown, isError: boolean): Record<string, unknown> {
     const content = [{ type: "text", text: JSON.stringify(payload) }];
-    this.result(requestId, isError ? { content, isError: true } : { content });
+    return isError ? { content, isError: true } : { content };
   }
 
-  handle_tools_call(requestId: JsonRpcId | undefined, params: Record<string, unknown>): void {
+  private call_tool(params: Record<string, unknown>): Record<string, unknown> {
     const toolName = typeof params.name === "string" ? params.name : "";
     const schema = TOOL_SCHEMAS.get(toolName);
     if (!schema || !this.tools.has(toolName)) {
-      this.error(requestId, JSON_RPC_INVALID_PARAMS, `Unknown tool: ${toolName}`);
-      return;
+      throw new RpcError(JSON_RPC_INVALID_PARAMS, `Unknown tool: ${toolName}`);
     }
 
     const rawArgs = params.arguments;
@@ -128,23 +147,60 @@ export class MCPServer {
         ? ["arguments must be an object"]
         : validateArguments(schema, asRecord(rawArgs));
     if (problems.length > 0) {
-      this.tool_result(requestId, { error: "Invalid arguments", message: problems.join("; ") }, true);
-      return;
+      return this.tool_result({ error: "Invalid arguments", message: problems.join("; ") }, true);
     }
 
     let result: ToolResult;
     try {
       result = this.tools.call(toolName, asRecord(rawArgs));
     } catch (error) {
-      this.tool_result(
-        requestId,
-        { error: "Internal error", message: getErrorMessage(error) },
-        true,
-      );
-      return;
+      return this.tool_result({ error: "Internal error", message: getErrorMessage(error) }, true);
     }
     // Tools report expected failures (not found, unknown docset, ...) as `{ error }`.
-    this.tool_result(requestId, result, typeof result.error === "string");
+    return this.tool_result(result, typeof result.error === "string");
+  }
+
+  /** Serves one request of a stateless protocol version (2026-07-28 and later). */
+  private stateless_result(method: string, params: Record<string, unknown>): Record<string, unknown> {
+    const meta = asRecord(params._meta);
+    const requested = meta[META_PROTOCOL_VERSION];
+    const capabilities = meta[META_CLIENT_CAPABILITIES];
+    if (typeof requested !== "string") {
+      throw new RpcError(JSON_RPC_INVALID_PARAMS, `Missing _meta["${META_PROTOCOL_VERSION}"]`);
+    }
+    if (!STATELESS_PROTOCOL_VERSIONS.includes(requested)) {
+      throw new RpcError(MCP_UNSUPPORTED_PROTOCOL_VERSION, "Unsupported protocol version", {
+        supported: STATELESS_PROTOCOL_VERSIONS,
+        requested,
+      });
+    }
+    if (!capabilities || typeof capabilities !== "object" || Array.isArray(capabilities)) {
+      throw new RpcError(JSON_RPC_INVALID_PARAMS, `Missing _meta["${META_CLIENT_CAPABILITIES}"]`);
+    }
+
+    const complete = (result: Record<string, unknown>): Record<string, unknown> => ({
+      resultType: "complete",
+      ...result,
+      _meta: { [META_SERVER_INFO]: SERVER_INFO },
+    });
+    switch (method) {
+      case "server/discover":
+        // There is no `initialized` notification to wait for.
+        this.scheduleWarmup();
+        return complete({
+          supportedVersions: STATELESS_PROTOCOL_VERSIONS,
+          capabilities: { tools: {} },
+          instructions: INSTRUCTIONS,
+          ...CACHE_HINTS,
+        });
+      case "tools/list":
+        this.scheduleWarmup();
+        return complete({ tools: SolidWorksTools.definitions, ...CACHE_HINTS });
+      case "tools/call":
+        return complete(this.call_tool(params));
+      default:
+        throw new RpcError(JSON_RPC_METHOD_NOT_FOUND, "Method not found");
+    }
   }
 
   handle(message: JsonRpcRequest): void {
@@ -173,6 +229,26 @@ export class MCPServer {
       return;
     }
 
+    try {
+      this.respond(requestId, method, params);
+    } catch (error) {
+      if (!(error instanceof RpcError)) {
+        throw error;
+      }
+      this.error(requestId, error.code, error.message, error.data);
+    }
+  }
+
+  private respond(
+    requestId: JsonRpcId | undefined,
+    method: string,
+    params: Record<string, unknown>,
+  ): void {
+    const stateless = META_PROTOCOL_VERSION in asRecord(params._meta) || method === "server/discover";
+    if (stateless && method !== "initialize") {
+      this.result(requestId, this.stateless_result(method, params));
+      return;
+    }
     switch (method) {
       case "initialize":
         this.handle_initialize(requestId, params);
@@ -181,13 +257,13 @@ export class MCPServer {
         this.result(requestId, {});
         return;
       case "tools/list":
-        this.handle_tools_list(requestId);
+        this.result(requestId, { tools: SolidWorksTools.definitions });
         return;
       case "tools/call":
-        this.handle_tools_call(requestId, params);
+        this.result(requestId, this.call_tool(params));
         return;
       default:
-        this.error(requestId, JSON_RPC_METHOD_NOT_FOUND, "Method not found");
+        throw new RpcError(JSON_RPC_METHOD_NOT_FOUND, "Method not found");
     }
   }
 
@@ -260,10 +336,17 @@ export class MCPServer {
   }
 }
 
+const REQUIRED_DATA_FILES = ["_index.json", "_search_index.json"];
+
 export async function main(): Promise<void> {
   const root = resolve_data_root(process.env.SW_API_DATA_ROOT);
   if (!fs.existsSync(root) || !fs.statSync(root).isDirectory()) {
     process.stderr.write(`Data root not found: ${root}\n`);
+    process.exit(1);
+  }
+  const missing = REQUIRED_DATA_FILES.filter((name) => !fs.existsSync(path.join(root, name)));
+  if (missing.length > 0) {
+    process.stderr.write(`Data root ${root} is missing ${missing.join(" and ")}\n`);
     process.exit(1);
   }
 

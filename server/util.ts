@@ -95,6 +95,20 @@ export function read_text(filePath: string): string {
   return content;
 }
 
+/** Whether an example's link is a help page of its own, not a reference to another API topic. */
+export function isExamplePage(href: unknown): href is string {
+  return typeof href === "string" && /^[^/:#]+\.html?$/i.test(href);
+}
+
+/** Joins a signature the help pages split across many lines back into one. */
+export function tidySignature(signature: string): string {
+  return signature
+    .replace(/\s+/g, " ")
+    .replace(/\( /g, "(")
+    .replace(/ ([,)])/g, "$1")
+    .trim();
+}
+
 /** Parses a user-supplied limit: numbers and numeric strings are truncated, negatives clamp to 0. */
 export function parse_limit(value: unknown, defaultValue: number | null): number | null {
   if (value === null || value === undefined) {

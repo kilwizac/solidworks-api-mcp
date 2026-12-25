@@ -77,7 +77,7 @@ describe("initialize", () => {
     const { send } = harness();
     for (const params of [{ protocolVersion: "1999-01-01" }, {}, undefined]) {
       const [response] = send({ jsonrpc: "2.0", id: 1, method: "initialize", params });
-      expect((response?.result as Record<string, unknown>).protocolVersion).toBe("2025-06-18");
+      expect((response?.result as Record<string, unknown>).protocolVersion).toBe("2025-11-25");
     }
   });
 });

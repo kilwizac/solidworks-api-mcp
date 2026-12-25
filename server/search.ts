@@ -1,4 +1,4 @@
-import type { SearchDocument, SearchResult } from "./types";
+import type { EnumMemberIndex, ExampleEntry, SearchDocument, SearchResult } from "./types";
 import { LruCache, asStringList, cacheKey, getString } from "./util";
 
 /**
@@ -16,6 +16,10 @@ import { LruCache, asStringList, cacheKey, getString } from "./util";
  *   (`SaveAs` -> `SaveAs3`) at full weight.
  * - Members documented as obsolete rank below current ones.
  * - An exact match on a member's name or `Interface.Member` is always on top.
+ * - The titles of published examples ("Save File as PDF") are indexed on the
+ *   members they use, and members used by more examples rank slightly higher.
+ *   Both count for every numbered version of a member.
+ * - Naming an enum member (`swDocPART`) finds the enum that defines it.
  */
 
 const FIELD_WEIGHTS = {
@@ -26,7 +30,11 @@ const FIELD_WEIGHTS = {
   categories: 1,
   keywords: 0.8,
   type: 0.3,
+  examples: 2,
 } as const;
+
+/** How strongly usage in published examples lifts a member. */
+const USAGE_WEIGHT = 0.12;
 
 const BM25_K1 = 1.2;
 const BM25_B = 0.3;
@@ -39,6 +47,8 @@ const MAX_PREFIX_EXTRA_CHARS = 6;
 const EXACT_NAME_BONUS = 10;
 const CONCEPT_BONUS = 12;
 const MAX_EXACT_NAME_MATCHES = 8;
+/** Score multiplier for members whose name is the query's words joined up ("create mate"). */
+const SPELLED_NAME_FACTOR = 1.35;
 const EXACT_QUALIFIED_BONUS = 25;
 /** Score multiplier (and exact-match bonus multiplier) for obsolete members. */
 const OBSOLETE_FACTOR = 0.5;
@@ -66,6 +76,7 @@ const SYNONYM_GROUPS: string[][] = [
   ["mate", "constraint"],
   ["dimension", "measure"],
   ["hide", "suppress"],
+  ["suppress", "unsuppress"],
   ["document", "doc"],
   ["configuration", "config"],
 ];
@@ -75,7 +86,7 @@ const PART_RE = /[A-Z]+(?![a-z])|[A-Z]?[a-z]+|[0-9]+/g;
 /** The docs mark superseded members with a summary like "Obsolete. Superseded by ...". */
 const OBSOLETE_RE = /^\s*obsolete\b/i;
 
-/** Conservative suffix stripping: plurals, -ing, -ed and a trailing -e. */
+/** Conservative suffix stripping: plurals, -ing, -ed, a trailing -e and -ion after ct/ss. */
 export function stem(word: string): string {
   if (word.length <= 3 || /\d/.test(word)) {
     return word;
@@ -103,6 +114,10 @@ export function stem(word: string): string {
   }
   if (w.length > 4 && w.endsWith("e")) {
     w = w.slice(0, -1);
+  }
+  // selection -> select, suppression -> suppress
+  if (/[a-z]{2}(ct|ss)ion$/.test(w)) {
+    w = w.slice(0, -3);
   }
   return w;
 }
@@ -154,6 +169,11 @@ export interface SearchFilters {
   docType?: string | undefined;
   interfaceName?: string | undefined;
   categories?: Iterable<string> | undefined;
+}
+
+export interface SearchSignals {
+  enumMembers?: EnumMemberIndex | undefined;
+  examples?: readonly ExampleEntry[] | undefined;
 }
 
 interface Posting {
@@ -228,6 +248,32 @@ function pushIndexed<T>(map: Map<string, T[]>, key: string, value: T): void {
   }
 }
 
+/** `IModelDocExtension.SaveAs3` -> `imodeldocextension.saveas`: one key for all versions of a member. */
+function familyKey(qualifiedName: string): string {
+  return qualifiedName.toLowerCase().replace(/\d+$/, "");
+}
+
+/**
+ * Titles of the examples that use each member family (and each interface), one
+ * per topic rather than per language.
+ */
+function exampleTopics(examples: readonly ExampleEntry[]): Map<string, Set<string>> {
+  const topics = new Map<string, Set<string>>();
+  for (const { title, members } of examples) {
+    const topic = title.replace(/\s*\([^)]*\)\s*$/, "").toLowerCase();
+    const keys = members.flatMap((member) => [member, member.split(".")[0] ?? member]);
+    for (const key of new Set(keys.map(familyKey))) {
+      const existing = topics.get(key);
+      if (existing) {
+        existing.add(topic);
+      } else {
+        topics.set(key, new Set([topic]));
+      }
+    }
+  }
+  return topics;
+}
+
 export class SearchEngine {
   private readonly docs: readonly SearchDocument[];
   private readonly postings = new Map<string, Posting>();
@@ -242,10 +288,15 @@ export class SearchEngine {
   private readonly byName = new Map<string, number[]>();
   private readonly byQualifiedName = new Map<string, number[]>();
   private readonly byConcept = new Map<string, number[]>();
+  private readonly byUnversionedName = new Map<string, number[]>();
+  private readonly byEnumMember = new Map<string, { doc: number; member: string; value: string }>();
+  private readonly usage: Float64Array;
   private readonly cache = new LruCache<string, readonly SearchResult[]>(RESULT_CACHE_SIZE);
 
-  constructor(documents: readonly SearchDocument[]) {
+  constructor(documents: readonly SearchDocument[], signals: SearchSignals = {}) {
     this.docs = documents;
+    this.usage = new Float64Array(documents.length).fill(1);
+    const topics = exampleTopics(signals.examples ?? []);
     const count = documents.length;
     this.lengthNorm = new Float64Array(count);
     this.docsets = new Array<string>(count);
@@ -285,6 +336,19 @@ export class SearchEngine {
       add(analyze(asStringList(doc.keywords).join(" ")), FIELD_WEIGHTS.keywords);
       add(analyze(getString(doc.type)), FIELD_WEIGHTS.type);
 
+      const isInterface = this.types[index] === "interface";
+      const usedIn = topics.get(familyKey(isInterface ? title : `${interfaceName}.${title}`));
+      if (usedIn) {
+        this.usage[index] = 1 + USAGE_WEIGHT * Math.log1p(usedIn.size);
+      }
+      if (usedIn && !isInterface) {
+        // Spread over the member's topics, so ubiquitous members don't match everything strongly.
+        const weight = FIELD_WEIGHTS.examples / Math.sqrt(usedIn.size);
+        for (const topic of usedIn) {
+          add(analyze(topic), weight);
+        }
+      }
+
       for (const [term, weight] of weighted) {
         let posting = this.postings.get(term);
         if (!posting) {
@@ -302,12 +366,18 @@ export class SearchEngine {
       const nameKey = normalizeName(title);
       if (nameKey) {
         pushIndexed(this.byName, nameKey, index);
+        pushIndexed(this.byUnversionedName, nameKey.replace(/\d+$/, ""), index);
         if (interfaceName) {
           pushIndexed(this.byQualifiedName, normalizeName(interfaceName) + nameKey, index);
         }
         // `ISketchManager` / `IBody2` are the pages for the concepts "sketch manager" / "body".
         if (this.types[index] === "interface" && /^I[A-Z]/.test(title)) {
           pushIndexed(this.byConcept, nameKey.slice(1).replace(/\d+$/, ""), index);
+        }
+      }
+      if (this.types[index] === "enum") {
+        for (const [member, value] of Object.entries(signals.enumMembers?.[title] ?? {})) {
+          this.byEnumMember.set(member.toLowerCase(), { doc: index, member, value });
         }
       }
     });
@@ -414,17 +484,65 @@ export class SearchEngine {
     for (const doc of touched) {
       const coverage = (matched[doc] as number) / groupCount;
       const currency = this.obsolete[doc] === 1 ? OBSOLETE_FACTOR : 1;
-      finalScores.set(doc, (scores[doc] as number) * (0.5 + 0.5 * coverage) * currency);
+      const usage = this.usage[doc] as number;
+      finalScores.set(doc, (scores[doc] as number) * (0.5 + 0.5 * coverage) * currency * usage);
+    }
+
+    const words = query.match(WORD_RE) ?? [];
+    if (words.length > 1) {
+      for (const doc of this.byUnversionedName.get(words.join("").toLowerCase()) ?? []) {
+        const score = finalScores.get(doc);
+        if (score !== undefined) {
+          finalScores.set(doc, score * SPELLED_NAME_FACTOR);
+        }
+      }
     }
 
     this.applyExactMatches(query, finalScores, allowed);
+    const enumMatches = this.applyEnumMembers(query, finalScores, allowed);
 
     return Array.from(finalScores.entries())
       .sort((left, right) => right[1] - left[1] || left[0] - right[0])
-      .map(([doc, score]) => ({
-        score: Math.round(score * 100) / 100,
-        doc: this.docs[doc] as SearchDocument,
-      }));
+      .map(([doc, score]) => {
+        const matched = enumMatches.get(doc);
+        return {
+          score: Math.round(score * 100) / 100,
+          doc: this.docs[doc] as SearchDocument,
+          ...(matched ? { matched_members: matched } : {}),
+        };
+      });
+  }
+
+  /** Puts the enums that define members named in the query (`swDocPART`) on top. */
+  private applyEnumMembers(
+    query: string,
+    scores: Map<number, number>,
+    allowed: Uint8Array | null,
+  ): Map<number, NonNullable<SearchResult["matched_members"]>> {
+    const matches = new Map<number, NonNullable<SearchResult["matched_members"]>>();
+    for (const word of new Set(query.toLowerCase().match(/[a-z0-9_]+/g) ?? [])) {
+      const found = this.byEnumMember.get(word);
+      if (!found || (allowed && allowed[found.doc] === 0)) {
+        continue;
+      }
+      const entry = { member: found.member, value: found.value || null };
+      const existing = matches.get(found.doc);
+      if (existing) {
+        existing.push(entry);
+      } else {
+        matches.set(found.doc, [entry]);
+      }
+    }
+    if (matches.size > 0) {
+      let top = 0;
+      for (const score of scores.values()) {
+        top = Math.max(top, score);
+      }
+      for (const doc of matches.keys()) {
+        scores.set(doc, top + EXACT_QUALIFIED_BONUS);
+      }
+    }
+    return matches;
   }
 
   /** Lifts documents whose name (or `Interface.Member`) is exactly what was asked for. */

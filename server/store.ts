@@ -5,12 +5,21 @@ import { catalogFor } from "./catalog";
 import { SearchEngine } from "./search";
 import type {
   DocFormat,
+  EnumMemberIndex,
+  ExampleEntry,
   RootIndex,
   SearchDocument,
   SearchIndex,
   SearchResult,
 } from "./types";
 import { asRecord, asStringList, getString, load_json, parse_limit, resolve_within_root } from "./util";
+
+const EXAMPLE_PAGE_BASE = "https://help.solidworks.com/2025/english/api/sldworksapi/";
+
+/** Where an example's help page (`Save_File_Example_VB.htm`) is published. */
+export function exampleUrl(page: string): string {
+  return EXAMPLE_PAGE_BASE + encodeURI(page);
+}
 
 export const _EXAMPLE_MEMBER_RE = /^- `([^`]+)`/;
 
@@ -44,6 +53,14 @@ export interface DataStoreLike {
   ): string | null;
   resolve_enum_path(enumName: string | undefined, docset: string, format: DocFormat): string | null;
   search_api_scored(query: string, options?: SearchOptions): SearchResult[];
+  /** Optional: the document with this search-hit id (any capitalization) and its markdown file. */
+  resolve_page?(id: string): { doc: SearchDocument; path: string } | null;
+  /** Optional: ids to suggest from when `resolve_page` finds nothing. */
+  page_ids?(): string[];
+  /** Optional: every category documents are tagged with. */
+  categories?(): string[];
+  /** Optional: published examples whose title matches the query, best first. */
+  search_examples?(query: string, limit: number): ExampleEntry[];
   /** Optional: pre-build lazy structures so the first query is fast. */
   warmup?(): void;
 }
@@ -54,10 +71,13 @@ export class DataStore implements DataStoreLike {
   private _index: RootIndex | null = null;
   private _search: SearchIndex | null = null;
   private _json_index: RootIndex | null = null;
-  private _json_search: SearchIndex | null = null;
   private _examples_map: Record<string, string[]> | null = null;
   private _progguide_titles: Record<string, SearchDocument> | null = null;
-  private readonly _engines = new Map<DocFormat, SearchEngine>();
+  private _pages: Map<string, SearchDocument> | null = null;
+  private _categories: string[] | null = null;
+  private _examples: ExampleEntry[] | null = null;
+  private _engine: SearchEngine | null = null;
+  private _example_engine: SearchEngine | null = null;
 
   constructor(root: string) {
     this.root = root;
@@ -82,11 +102,54 @@ export class DataStore implements DataStoreLike {
     return this._json_index;
   }
 
-  json_search(): SearchIndex {
-    this._json_search ??= asRecord(
-      load_json(path.join(this.root, "json", "_search_index.json")),
-    ) as SearchIndex;
-    return this._json_search;
+  /** A derived index (see scripts/build_derived_indexes.ts); custom data roots may lack it. */
+  private _derived(name: string): unknown {
+    const file = path.join(this.root, name);
+    return fs.existsSync(file) ? load_json(file) : undefined;
+  }
+
+  examples(): ExampleEntry[] {
+    if (this._examples === null) {
+      const examples = this._derived("_examples.json");
+      this._examples = Array.isArray(examples) ? (examples as ExampleEntry[]) : [];
+    }
+    return this._examples;
+  }
+
+  private pages(): Map<string, SearchDocument> {
+    this._pages ??= new Map(
+      this._search_docs()
+        .filter((doc) => getString(doc.id) !== "")
+        .map((doc) => [getString(doc.id).toLowerCase(), doc] as const),
+    );
+    return this._pages;
+  }
+
+  resolve_page(id: string): { doc: SearchDocument; path: string } | null {
+    const doc = this.pages().get(id.trim().toLowerCase());
+    const file = this._full_doc_path(getString(doc?.path), getString(doc?.docset), "markdown");
+    return doc && file ? { doc, path: file } : null;
+  }
+
+  page_ids(): string[] {
+    return Array.from(this.pages().values(), (doc) => getString(doc.id));
+  }
+
+  categories(): string[] {
+    this._categories ??= [
+      ...new Set(this._search_docs().flatMap((doc) => asStringList(doc.categories))),
+    ].sort();
+    return this._categories;
+  }
+
+  search_examples(query: string, limit: number): ExampleEntry[] {
+    const examples = this.examples();
+    this._example_engine ??= new SearchEngine(
+      examples.map(({ title }, position) => ({ title, type: "example", position })),
+    );
+    return this._example_engine
+      .search(query, {}, limit)
+      .flatMap(({ doc }) => examples[Number(doc.position)] ?? []);
   }
 
   /** Maps `Interface.Member` to the titles of programming-guide examples that use it. */
@@ -134,7 +197,7 @@ export class DataStore implements DataStoreLike {
       return this._progguide_titles;
     }
     const titles = new Map<string, SearchDocument>();
-    for (const doc of this._search_docs("markdown")) {
+    for (const doc of this._search_docs()) {
       const title = getString(doc.title);
       if (doc.docset === "progguide" && title) {
         titles.set(title, doc);
@@ -186,8 +249,8 @@ export class DataStore implements DataStoreLike {
     return this._full_doc_path(found?.file, docset, format);
   }
 
-  private _search_docs(format: DocFormat): SearchDocument[] {
-    const documents = (format === "json" ? this.json_search() : this.search()).documents;
+  private _search_docs(): SearchDocument[] {
+    const { documents } = this.search();
     if (!Array.isArray(documents)) {
       return [];
     }
@@ -196,22 +259,21 @@ export class DataStore implements DataStoreLike {
     );
   }
 
-  private _engine(format: DocFormat): SearchEngine {
-    let engine = this._engines.get(format);
-    if (!engine) {
-      engine = new SearchEngine(this._search_docs(format));
-      this._engines.set(format, engine);
-    }
-    return engine;
+  private engine(): SearchEngine {
+    this._engine ??= new SearchEngine(this._search_docs(), {
+      enumMembers: asRecord(this._derived("_enum_members.json")) as EnumMemberIndex,
+      examples: this.examples(),
+    });
+    return this._engine;
   }
 
   warmup(): void {
     this.index();
-    this._engine("markdown");
+    this.engine();
   }
 
   search_api_scored(query: string, options: SearchOptions = {}): SearchResult[] {
-    return this._engine(options.fmt ?? "markdown").search(
+    const hits = this.engine().search(
       query,
       {
         docset: options.docset,
@@ -221,5 +283,13 @@ export class DataStore implements DataStoreLike {
       },
       parse_limit(options.limit, null),
     );
+    return options.fmt === "json"
+      ? hits.map((hit) => ({ ...hit, doc: { ...hit.doc, path: jsonPagePath(hit.doc) } }))
+      : hits;
   }
+}
+
+/** The JSON twin of a markdown page, relative to the data root. */
+function jsonPagePath(doc: SearchDocument): string {
+  return `json/${getString(doc.docset)}/${getString(doc.path).replace(/\.md$/, ".json")}`;
 }

@@ -1,3 +1,4 @@
+import { suggestNames } from "./suggest";
 import type { ToolInputSchema } from "./types";
 import { asRecord } from "./util";
 
@@ -59,6 +60,17 @@ export function validateArguments(
   args: Record<string, unknown>,
 ): string[] {
   const problems: string[] = [];
+  const known = Object.keys(schema.properties);
+  for (const name of Object.keys(args)) {
+    if (!known.includes(name)) {
+      const [closest] = suggestNames(name, known, 1);
+      const hint = closest ?? known.find((candidate) => name.toLowerCase().includes(candidate));
+      problems.push(
+        `unknown argument '${name}'` +
+          (hint ? ` (did you mean '${hint}'?)` : ` (accepted: ${known.join(", ") || "none"})`),
+      );
+    }
+  }
   for (const name of schema.required ?? []) {
     if (args[name] === undefined || args[name] === null) {
       problems.push(`${name} is required`);
