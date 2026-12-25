@@ -19,6 +19,8 @@ Gets whether the specified extension line is a centerline.
 System.Boolean GetExtensionLineAsCenterline(System.Int16 ExtIndex, ref System.Boolean Centerline)
 ```
 
+The help page gives `Centerline` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `ExtIndex` (System.Int16): Index of extension line

@@ -15,6 +15,7 @@
  "title": "ISketch.CheckFeatureUse",
  "description": "Checks to see if this sketch is valid for use in creating a specified feature.",
  "signature": "System.Int32 CheckFeatureUse(System.Int32 FeatureType, ref System.Int32 OpenCount, ref System.Int32 ClosedCount)",
+ "signature_note": "The help page gives `ClosedCount` and `OpenCount` as `out`; the SOLIDWORKS type library defines `ref`.",
  "parameters": [
   {
    "name": "FeatureType",

@@ -19,6 +19,8 @@ Creates a new CommandGroup in the CommandManager.
 CommandGroup CreateCommandGroup2(System.Int32 UserID, System.String Title, System.String ToolTip, System.String Hint, System.Int32 Position, System.Boolean IgnorePreviousVersion, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `UserID` (System.Int32): Unique user-defined ID for the new CommandGroup

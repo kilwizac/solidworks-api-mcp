@@ -19,6 +19,8 @@ Gets the next document in the documents enumeration.
 void Next(System.Int32 Celt, out ModelDoc2 Rgelt, ref System.Int32 PceltFetched)
 ```
 
+The help page gives `PceltFetched` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Celt` (System.Int32): Number of documents for the documents enumeration

@@ -19,6 +19,8 @@ Gets the next sketch hatch in the sketch hatch enumeration.
 void Next(System.Int32 Celt, out SketchHatch Rgelt, ref System.Int32 PceltFetched)
 ```
 
+The help page gives `PceltFetched` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Celt` (System.Int32): Number of sketch hatches for this sketch hatch enumeration

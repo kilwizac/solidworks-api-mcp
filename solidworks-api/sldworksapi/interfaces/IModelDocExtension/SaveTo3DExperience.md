@@ -19,6 +19,8 @@ Saves this document in SOLIDWORKS Design connected to the 3DEXPERIENCE platform 
 System.Boolean SaveTo3DExperience(System.Object Options, ref System.Int32 Errors, ref System.Int32 Warnings)
 ```
 
+The help page gives `Errors` and `Warnings` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Options` (System.Object): ISaveTo3DExperienceOptions (see Remarks)

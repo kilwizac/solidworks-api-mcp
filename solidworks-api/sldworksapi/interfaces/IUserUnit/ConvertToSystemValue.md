@@ -19,6 +19,8 @@ Converts a text string to a document unit value.
 System.Boolean ConvertToSystemValue(System.String UnitText, ref System.Double ComputedValue)
 ```
 
+The help page gives `ComputedValue` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `UnitText` (System.String): Value to convert

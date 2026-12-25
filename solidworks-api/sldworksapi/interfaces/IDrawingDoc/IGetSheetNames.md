@@ -19,6 +19,8 @@ Gets a list of the names of the drawing sheets in this drawing.
 System.String IGetSheetNames(ref System.Int32 Count)
 ```
 
+The help page gives `Count` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Count` (System.Int32): Number of drawing sheets in this drawing (see Remarks)

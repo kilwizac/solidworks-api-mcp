@@ -19,6 +19,8 @@ Obsolete. Superseded by IModelDocExtension::GetMassProperties2.
 System.Double IGetMassProperties(System.Int32 Accuracy, ref System.Int32 Status)
 ```
 
+The help page gives `Status` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Accuracy` (System.Int32):

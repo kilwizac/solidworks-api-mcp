@@ -17,6 +17,7 @@
  "title": "ISldWorks.OpenDoc6",
  "description": "Opens an existing document and returns a pointer to the document object.",
  "signature": "ModelDoc2 OpenDoc6(System.String FileName, System.Int32 Type, System.Int32 Options, System.String Configuration, ref System.Int32 Errors, ref System.Int32 Warnings)",
+ "signature_note": "The help page gives `Errors` and `Warnings` as `out`; the SOLIDWORKS type library defines `ref`.",
  "parameters": [
   {
    "name": "FileName",

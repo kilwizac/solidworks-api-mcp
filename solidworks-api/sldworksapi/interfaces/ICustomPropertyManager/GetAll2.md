@@ -19,6 +19,8 @@ Obsolete. Superseded by ICustomPropertyManager::GetAll3.
 System.Int32 GetAll2(ref System.Object PropNames, ref System.Object PropTypes, ref System.Object PropValues, ref System.Object Resolved)
 ```
 
+The help page gives `PropNames`, `PropTypes`, `PropValues` and `Resolved` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `PropNames` (System.Object): Array of the names of custom properties retrieved

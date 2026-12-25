@@ -19,6 +19,8 @@ Finds the minimum radius of curvature of the selected curve and its position and
 System.Boolean IFindMinimumRadius(ref System.Double Bound, ref System.Int32 NumOfRadius, ref System.Object Radius, ref System.Object Location, ref System.Object Parameter)
 ```
 
+The help page gives `Location`, `NumOfRadius`, `Parameter` and `Radius` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Bound` (System.Double): Array containing the start and end boundary parameters (see Remarks)

@@ -19,6 +19,8 @@ Gets whether the specified cell is merged with other cells.
 System.Boolean IsCellMerged(System.Int32 Row, System.Int32 Column, ref System.Int32 WithRow, ref System.Int32 WithColumn)
 ```
 
+The help page gives `WithColumn` and `WithRow` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Row` (System.Int32): Index of the row of the first cell to see if it's merged

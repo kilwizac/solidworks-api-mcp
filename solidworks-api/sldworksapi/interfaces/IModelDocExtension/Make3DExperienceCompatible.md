@@ -19,6 +19,8 @@ Makes the current model compatible with SOLIDWORKS Design connected to the 3DEXP
 void Make3DExperienceCompatible(System.Boolean IncludeComponents, ref System.Boolean Result)
 ```
 
+The help page gives `Result` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `IncludeComponents` (System.Boolean): True to make components compatible with 3DExperience, false to not

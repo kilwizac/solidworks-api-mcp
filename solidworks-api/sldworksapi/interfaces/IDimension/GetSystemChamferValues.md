@@ -19,6 +19,8 @@ Gets the chamfer dimension values in system units.
 System.Boolean GetSystemChamferValues(ref System.Double Length, ref System.Double Angle)
 ```
 
+The help page gives `Angle` and `Length` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Length` (System.Double): Length of chamfer

@@ -19,6 +19,8 @@ Gets the next face in the faces enumeration.
 void Next(System.Int32 Celt, out Face2 Rgelt, ref System.Int32 PceltFetched)
 ```
 
+The help page gives `PceltFetched` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Celt` (System.Int32): Number of faces for the faces enumeration

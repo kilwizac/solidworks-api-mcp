@@ -19,6 +19,8 @@ Gets the specified range of table cells for this selection.
 void GetCellRange(ref System.Int32 FirstRow, ref System.Int32 LastRow, ref System.Int32 FirstColumn, ref System.Int32 LastColumn)
 ```
 
+The help page gives `FirstColumn`, `FirstRow`, `LastColumn` and `LastRow` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `FirstRow` (System.Int32): 0-based row number at the beginning of the selection range

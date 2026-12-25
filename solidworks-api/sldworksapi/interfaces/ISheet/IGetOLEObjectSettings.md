@@ -19,6 +19,8 @@ Obsolete. Superseded by ISwOLEObjectAspect, ISwOLEObject::Boundaries, ISWOLEObje
 System.Boolean IGetOLEObjectSettings(System.Int32 Index, ref System.Int32 ByteCount, ref System.Int32 Aspect, ref System.Double Position)
 ```
 
+The help page gives `Aspect`, `ByteCount` and `Position` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Index` (System.Int32)

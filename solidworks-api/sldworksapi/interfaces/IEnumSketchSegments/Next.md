@@ -19,6 +19,8 @@ Gets the next sketch segment in the sketch segments enumeration.
 void Next(System.Int32 Celt, out SketchSegment Rgelt, ref System.Int32 PceltFetched)
 ```
 
+The help page gives `PceltFetched` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Celt` (System.Int32): Number of sketch segments for the sketch segments enumeration

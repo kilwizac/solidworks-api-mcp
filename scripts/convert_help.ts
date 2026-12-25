@@ -114,6 +114,19 @@ function settingNames(body: string): string {
   return cleanText([...new Set([...labels, ...members])].join(" "));
 }
 
+/** Passes parameters as the type library does, and tells the reader where that isn't what the help page says. */
+export function correctSignature(id: string, published: string): { signature: string; note: string } {
+  let signature = published;
+  const corrected = ((refParameters as Record<string, string[]>)[id] ?? []).filter((name) => {
+    const before = signature;
+    signature = signature.replace(new RegExp(`\\bout (?=\\S+ ${name}[,)])`), "ref ");
+    return signature !== before;
+  });
+  const names = corrected.map((name) => `\`${name}\``).join(", ").replace(/, (?=[^,]*$)/, " and ");
+  const note = names ? `The help page gives ${names} as \`out\`; the SOLIDWORKS type library defines \`ref\`.` : "";
+  return { signature, note };
+}
+
 function fence(code: string, language: string): string {
   return `\`\`\`${language}\n${code}\n\`\`\``;
 }
@@ -323,9 +336,6 @@ export class CorpusWriter {
       return; // Published twice, in other capitals: one name to COM, and one file on Windows.
     }
     const read = readReferenceTopic(topic);
-    for (const name of (refParameters as Record<string, string[]>)[id] ?? []) {
-      read.signature = read.signature.replace(new RegExp(`\\bout (?=\\S+ ${name}[,)])`), "ref ");
-    }
     if (!read.description && !id.includes(".") && this.known(`I${id}`)) {
       return; // The class behind an interface, with nothing to say.
     }
@@ -385,6 +395,7 @@ export class CorpusWriter {
     const related = this.related(read, id);
     const examples = this.examples(docset, id, read);
     const summary = cleanText(read.description);
+    const { signature, note } = correctSignature(id, read.signature);
     const frontmatter = {
       type,
       interface: owner,
@@ -398,7 +409,7 @@ export class CorpusWriter {
     };
     const body =
       `# ${id}\n\n${read.description}` +
-      section("Signature", read.signature ? fence(read.signature, "csharp") : "") +
+      section("Signature", signature ? [fence(signature, "csharp"), note].filter(Boolean).join("\n\n") : "") +
       section("Parameters", read.parameters.map(({ name: parameter, type: kind, description }) => bullet(`\`${parameter}\` (${kind})`, description)).join("\n")) +
       section("Return Value", read.returns) +
       section("Remarks", read.remarks) +
@@ -408,7 +419,8 @@ export class CorpusWriter {
     this.writePage(docset, `interfaces/${owner}/${name}`, frontmatter, body, {
       title: id,
       description: read.description,
-      signature: read.signature,
+      signature,
+      ...(note ? { signature_note: note } : {}),
       parameters: read.parameters,
       returns: read.returns,
       remarks: read.remarks,

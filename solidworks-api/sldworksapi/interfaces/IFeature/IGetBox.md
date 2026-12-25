@@ -19,6 +19,8 @@ Gets the bounding box for this feature.
 System.Boolean IGetBox(ref System.Double BBox)
 ```
 
+The help page gives `BBox` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `BBox` (System.Double): Array containing the two diagonal points

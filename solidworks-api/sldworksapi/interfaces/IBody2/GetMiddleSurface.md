@@ -19,6 +19,8 @@ Inserts a midsurface in a body.
 System.Int32 GetMiddleSurface(System.Double PlacementPercentage, ref System.Object Face1List, ref System.Object Face2List, ref System.Object Thickness, ref System.Object MiddleSurfaceBody)
 ```
 
+The help page gives `Face1List`, `Face2List`, `MiddleSurfaceBody` and `Thickness` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `PlacementPercentage` (System.Double): Position where to insert the midsurface in the body; value of 50 indicates to insert the surface in the middle

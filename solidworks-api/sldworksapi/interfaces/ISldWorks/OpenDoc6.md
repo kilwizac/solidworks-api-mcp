@@ -19,6 +19,8 @@ Opens an existing document and returns a pointer to the document object.
 ModelDoc2 OpenDoc6(System.String FileName, System.Int32 Type, System.Int32 Options, System.String Configuration, ref System.Int32 Errors, ref System.Int32 Warnings)
 ```
 
+The help page gives `Errors` and `Warnings` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `FileName` (System.String): Document name or full path if not in current directory, including extension

@@ -19,6 +19,8 @@ Gets the range of the slider.
 void GetRange(ref System.Int32 Min, ref System.Int32 Max)
 ```
 
+The help page gives `Max` and `Min` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Min` (System.Int32): Minimum range of slider

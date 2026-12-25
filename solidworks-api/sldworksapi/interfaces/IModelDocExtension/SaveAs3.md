@@ -19,6 +19,8 @@ Saves the active document to the specified name with advanced options.
 System.Boolean SaveAs3(System.String Name, System.Int32 Version, System.Int32 Options, System.Object ExportData, System.Object AdvancedSaveAsOptions, ref System.Int32 Errors, ref System.Int32 Warnings)
 ```
 
+The help page gives `Errors` and `Warnings` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Name` (System.String): Full pathname of the document to save; the file extension indicates any conversion that should be performed (for example, Part1.igs to save in IGES format) (see Remarks)

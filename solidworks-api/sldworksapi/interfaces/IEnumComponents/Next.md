@@ -19,6 +19,8 @@ Obsolete. Superseded by IEnumComponents2::Next.
 void Next(System.Int32 Celt, out Component Rgelt, ref System.Int32 PceltFetched)
 ```
 
+The help page gives `PceltFetched` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Celt` (System.Int32)

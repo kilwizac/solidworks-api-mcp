@@ -19,6 +19,8 @@ Gets zebra line data.
 void GetZebraStripeData(ref System.Double Size, ref System.Double Ratio, ref System.Int32 Color1, ref System.Int32 Color2)
 ```
 
+The help page gives `Color1`, `Color2`, `Ratio` and `Size` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Size` (System.Double): Number of stripes

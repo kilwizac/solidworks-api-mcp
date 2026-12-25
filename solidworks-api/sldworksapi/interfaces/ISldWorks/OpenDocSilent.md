@@ -19,6 +19,8 @@ Obsolete. Superseded by ISldWorks::OpenDoc6.
 System.Object OpenDocSilent(System.String FileName, System.Int32 Type, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `FileName` (System.String)

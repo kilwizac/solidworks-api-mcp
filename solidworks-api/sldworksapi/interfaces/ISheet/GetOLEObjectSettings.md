@@ -19,6 +19,8 @@ Obsolete. Superseded by ISwOLEObjectAspect, ISwOLEObject::Boundaries, ISWOLEObje
 System.Object GetOLEObjectSettings(System.Int32 Index, ref System.Int32 ByteCount, ref System.Int32 Aspect)
 ```
 
+The help page gives `Aspect` and `ByteCount` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Index` (System.Int32)

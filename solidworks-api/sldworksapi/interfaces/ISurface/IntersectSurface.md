@@ -19,6 +19,8 @@ Gets a surface-surface intersection.
 System.Boolean IntersectSurface(System.Object OtherSurf, ref System.Object CurveArray, ref System.Object BoundsArray)
 ```
 
+The help page gives `BoundsArray` and `CurveArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `OtherSurf` (System.Object): Intersecting surface

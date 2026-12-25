@@ -19,6 +19,8 @@ Gets the arrow head size of the specified leader on this annotation.
 System.Boolean GetArrowHeadSizeAtIndex(System.Int32 Index, ref System.Boolean UseDoc, ref System.Double Length, ref System.Double Width, ref System.Double Height)
 ```
 
+The help page gives `Height`, `Length`, `UseDoc` and `Width` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Index` (System.Int32): Index of leader on this annotation

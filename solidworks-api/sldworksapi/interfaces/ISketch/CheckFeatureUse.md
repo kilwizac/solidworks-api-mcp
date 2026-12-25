@@ -19,6 +19,8 @@ Checks to see if this sketch is valid for use in creating a specified feature.
 System.Int32 CheckFeatureUse(System.Int32 FeatureType, ref System.Int32 OpenCount, ref System.Int32 ClosedCount)
 ```
 
+The help page gives `ClosedCount` and `OpenCount` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `FeatureType` (System.Int32): Determine if this type of feature can be created as defined in swSketchCheckFeatureProfileUsage_e

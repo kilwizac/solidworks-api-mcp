@@ -19,6 +19,8 @@ Gets the configurations available to this BOM table or used in this BOM table.
 System.Object GetConfigurations(System.Boolean OnlyVisible, ref System.Object Visible)
 ```
 
+The help page gives `Visible` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `OnlyVisible` (System.Boolean): True to get the names of configurations currently displayed in this table, false to get the names of configurations available to this table

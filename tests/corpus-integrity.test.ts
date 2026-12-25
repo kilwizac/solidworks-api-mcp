@@ -29,12 +29,30 @@ describe.skipIf(!fs.existsSync(root))("the corpus", () => {
     expect(wrong).toEqual([]);
   });
 
-  it("passes by reference what the type library does", () => {
+  it("passes by reference what the type library does, and says where the help page doesn't", () => {
     const wrong = Object.entries(refParameters).flatMap(([id, names]) => {
       const content = String(tools.get_page({ id }).content);
-      return names.filter((name) => !new RegExp(`\\bref \\S+ ${name}[,)]`).test(content)).map((name) => `${id} ${name}`);
+      const note = /^The help page gives (.*) as `out`; the SOLIDWORKS type library defines `ref`\.$/m.exec(content)?.[1] ?? "";
+      return names
+        .filter((name) => !new RegExp(`\\bref \\S+ ${name}[,)]`).test(content) || !note.includes(`\`${name}\``))
+        .map((name) => `${id} ${name}`);
     });
     expect(wrong).toEqual([]);
+    const [interfaceName, member] = ["ISldWorks", "OpenDoc6"];
+    expect(tools.lookup_method({ interface: interfaceName, member, format: "json" }).data).toMatchObject({
+      signature_note: "The help page gives `Errors` and `Warnings` as `out`; the SOLIDWORKS type library defines `ref`.",
+    });
+  });
+
+  it("says so wherever it corrects a number", () => {
+    const described = new Map(enums.flatMap(({ name, values }) => values.map(({ member, description }) => [`${name}.${member}`, description])));
+    const silent = Object.entries(corrections as unknown as Record<string, Record<string, [string, string]>>).flatMap(
+      ([name, members]) =>
+        Object.entries(members)
+          .filter(([member, [published]]) => !described.get(`${name}.${member}`)?.includes(`The help page says ${published};`))
+          .map(([member]) => `${name}.${member}`),
+    );
+    expect(silent).toEqual([]);
   });
 
   it("gives enum values as whole numbers or not at all", () => {

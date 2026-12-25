@@ -14,6 +14,7 @@
  "title": "ISurface.IIntersectCurve",
  "description": "Obsolete. Superseded by ISurface::IIntersectCurve2.",
  "signature": "System.Boolean IIntersectCurve(Curve OtherCurve, ref System.Double CurveBound, System.Int32 PointCount, ref System.Double PointArray, ref System.Double TArray, ref System.Double UvArray)",
+ "signature_note": "The help page gives `PointArray`, `TArray` and `UvArray` as `out`; the SOLIDWORKS type library defines `ref`.",
  "parameters": [
   {
    "name": "OtherCurve",

@@ -19,6 +19,8 @@ Gets the size of the sheet and the corresponding standard sheet size.
 System.Int32 GetSize(ref System.Double Width, ref System.Double Height)
 ```
 
+The help page gives `Height` and `Width` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Width` (System.Double): Width of sheet

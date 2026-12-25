@@ -19,6 +19,8 @@ Obsolete. Superseded by IModelDoc2::IGetMassProperties2.
 System.Double IGetMassProperties2(ref System.Int32 Status)
 ```
 
+The help page gives `Status` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Status` (System.Int32)

@@ -19,6 +19,8 @@ Adds the specified byte value to a Variant SafeArray of byte values.
 void PutByte(ref System.Object VariantArray, System.Int32 Index, System.Byte Value)
 ```
 
+The help page gives `VariantArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `VariantArray` (System.Object): Variant SafeArray of byte values

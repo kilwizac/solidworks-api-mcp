@@ -19,6 +19,8 @@ Gets the arrowhead style used by this display dimension.
 System.Boolean GetArrowHeadStyle2(ref System.Int32 Style1, ref System.Int32 Style2)
 ```
 
+The help page gives `Style1` and `Style2` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Style1` (System.Int32): Arrowhead style of first arrowhead as defined in swArrowStyle_e

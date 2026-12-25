@@ -19,6 +19,8 @@ Gets the normal to the floor of this scene.
 void GetFloorNormal(ref MathPoint Point, ref MathVector Normal)
 ```
 
+The help page gives `Normal` and `Point` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Point` (MathPoint): IMathPoint

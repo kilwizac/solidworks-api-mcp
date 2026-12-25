@@ -14,6 +14,7 @@
  "title": "ISurface.IIntersectSurface",
  "description": "Gets a surface-surface intersection.",
  "signature": "System.Boolean IIntersectSurface(Surface OtherSurf, System.Int32 CurveCount, ref Curve CurveArray, ref System.Double BoundsArray)",
+ "signature_note": "The help page gives `BoundsArray` and `CurveArray` as `out`; the SOLIDWORKS type library defines `ref`.",
  "parameters": [
   {
    "name": "OtherSurf",

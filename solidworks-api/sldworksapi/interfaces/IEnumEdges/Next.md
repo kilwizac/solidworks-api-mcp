@@ -19,6 +19,8 @@ Gets the next edge in the edges enumeration.
 void Next(System.Int32 Celt, out Edge Rgelt, ref System.Int32 PceltFetched)
 ```
 
+The help page gives `PceltFetched` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Celt` (System.Int32): Number edges for the edges enumeration

@@ -19,6 +19,8 @@ Gets the vertices in this loop.
 void IGetVertices(System.Int32 NumVertices, ref Vertex Vertices)
 ```
 
+The help page gives `Vertices` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `NumVertices` (System.Int32): Number of vertices in this loop

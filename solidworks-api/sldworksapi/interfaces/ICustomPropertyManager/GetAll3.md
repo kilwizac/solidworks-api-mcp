@@ -19,6 +19,8 @@ Gets all of the custom properties for this configuration.
 System.Int32 GetAll3(ref System.Object PropNames, ref System.Object PropTypes, ref System.Object PropValues, ref System.Object Resolved, ref System.Object PropLink)
 ```
 
+The help page gives `PropLink`, `PropNames`, `PropTypes`, `PropValues` and `Resolved` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `PropNames` (System.Object): Array of the names of custom properties retrieved

@@ -19,6 +19,8 @@ Obsolete. Superseded by ISldWorks::OpenDoc6.
 System.Object OpenDoc4(System.String FileName, System.Int32 Type, System.Int32 Options, System.String Configuration, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `FileName` (System.String)

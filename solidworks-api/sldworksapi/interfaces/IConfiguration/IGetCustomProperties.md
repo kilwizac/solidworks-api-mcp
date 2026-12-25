@@ -19,6 +19,8 @@ Obsolete. Superseded by IConfiguration::CustomPropertyManager.
 void IGetCustomProperties(System.Int32 NumProps, ref System.String PropNames, ref System.String PropValues, ref System.Int32 PropTypes)
 ```
 
+The help page gives `PropNames`, `PropTypes` and `PropValues` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `NumProps` (System.Int32)

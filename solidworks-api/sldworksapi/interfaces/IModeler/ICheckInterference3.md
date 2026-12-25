@@ -19,6 +19,8 @@ Checks the interference among the specified bodies.
 System.Boolean ICheckInterference3(ref Face2 Body1InterferedFaceArray, ref Face2 Body2InterferedFaceArray, ref Body2 IntersectedBodyArray)
 ```
 
+The help page gives `Body1InterferedFaceArray`, `Body2InterferedFaceArray` and `IntersectedBodyArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Body1InterferedFaceArray` (Face2): Array of faces that have interfered from the first body with the second body

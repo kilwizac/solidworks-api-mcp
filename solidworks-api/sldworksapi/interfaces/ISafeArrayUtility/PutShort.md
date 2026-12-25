@@ -19,6 +19,8 @@ Adds the specified short value to a Variant SafeArray of short values.
 void PutShort(ref System.Object VariantArray, System.Int32 Index, System.Int16 Value)
 ```
 
+The help page gives `VariantArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `VariantArray` (System.Object): Variant SafeArray of short values

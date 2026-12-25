@@ -19,6 +19,8 @@ Obsolete. Superseded by ISldWorks::OpenDoc6.
 ModelDoc IOpenDoc2(System.String FileName, System.Int32 Type, System.Boolean ReadOnly, System.Boolean ViewOnly, System.Boolean Silent, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `FileName` (System.String)

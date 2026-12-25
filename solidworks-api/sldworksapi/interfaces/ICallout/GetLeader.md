@@ -19,6 +19,8 @@ Gets the leader properties of the callout.
 System.Boolean GetLeader(ref System.Boolean Visible, ref System.Boolean Multiple)
 ```
 
+The help page gives `Multiple` and `Visible` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Visible` (System.Boolean): True if leader is displayed, false if not (see Remarks)

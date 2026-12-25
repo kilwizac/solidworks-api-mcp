@@ -19,6 +19,8 @@ Gets the next coedge in the coedges enumeration.
 void Next(System.Int32 Celt, out CoEdge Rgelt, ref System.Int32 PceltFetched)
 ```
 
+The help page gives `PceltFetched` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Celt` (System.Int32): Number of coedges for the coedges enumeration

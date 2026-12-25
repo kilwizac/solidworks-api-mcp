@@ -19,6 +19,8 @@ Obsolete. Superseded by INote::GetBendLineValues2.
 System.Boolean GetBendLineValues(ref System.Boolean Up, ref System.Double Angle, ref System.Double Radius, ref MathPoint StartPt, ref MathPoint EndPt)
 ```
 
+The help page gives `Angle`, `EndPt`, `Radius`, `StartPt` and `Up` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Up` (System.Boolean): True if the bend is up, false if the bend is down

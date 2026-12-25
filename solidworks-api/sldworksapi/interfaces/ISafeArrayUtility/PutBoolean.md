@@ -19,6 +19,8 @@ Adds the specified Boolean value to a Variant SafeArray of Boolean values.
 void PutBoolean(ref System.Object VariantArray, System.Int32 Index, System.Boolean Value)
 ```
 
+The help page gives `VariantArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `VariantArray` (System.Object): Variant SafeArray of Boolean values

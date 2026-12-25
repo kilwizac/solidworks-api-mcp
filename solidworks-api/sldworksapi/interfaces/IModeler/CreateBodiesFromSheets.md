@@ -19,6 +19,8 @@ Obsolete. Superseded by IModeler::CreateBodiesFromSheets2.
 System.Object CreateBodiesFromSheets(System.Object Sheets, System.Int32 Options, ref System.Int32 Error)
 ```
 
+The help page gives `Error` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Sheets` (System.Object)

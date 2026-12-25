@@ -19,6 +19,8 @@ Obsolete. Superseded by ISurface::IIntersectCurve2.
 System.Boolean IIntersectCurve(Curve OtherCurve, ref System.Double CurveBound, System.Int32 PointCount, ref System.Double PointArray, ref System.Double TArray, ref System.Double UvArray)
 ```
 
+The help page gives `PointArray`, `TArray` and `UvArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `OtherCurve` (Curve)

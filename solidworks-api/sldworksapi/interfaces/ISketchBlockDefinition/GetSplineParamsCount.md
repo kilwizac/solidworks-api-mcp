@@ -19,6 +19,8 @@ Gets the number of splines in the sketch block definition and the size of array 
 System.Int32 GetSplineParamsCount(ref System.Int32 ArraySize)
 ```
 
+The help page gives `ArraySize` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `ArraySize` (System.Int32): Size of the array needed to hold the spline parameters data

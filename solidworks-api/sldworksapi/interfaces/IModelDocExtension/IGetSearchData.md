@@ -19,6 +19,8 @@ Gets the SOLIDWORKS Search, third-party, application keywords from the model doc
 void IGetSearchData(System.String AppName, System.Int32 Count, ref System.String AppNames, ref System.String NodeNames, ref System.String NodeValues)
 ```
 
+The help page gives `AppNames`, `NodeNames` and `NodeValues` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `AppName` (System.String): Third-party application name whose keywords to get

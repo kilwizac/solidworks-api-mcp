@@ -19,6 +19,8 @@ Inserts a Bill of Materials (BOM) table for this drawing view using Microsoft Ex
 System.Object InsertBomTable(System.String Template, System.Double Xloc, System.Double Yloc, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Template` (System.String): File name of the template to use to create this BOM

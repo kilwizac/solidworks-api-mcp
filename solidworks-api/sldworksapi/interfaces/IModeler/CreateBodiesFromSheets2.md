@@ -19,6 +19,8 @@ Sews sheets to make sheet (surface) or solid bodies.
 System.Object CreateBodiesFromSheets2(System.Object Sheets, System.Int32 Options, System.Double KnittingTolerance, ref System.Int32 Error)
 ```
 
+The help page gives `Error` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Sheets` (System.Object): Array containing the sheets

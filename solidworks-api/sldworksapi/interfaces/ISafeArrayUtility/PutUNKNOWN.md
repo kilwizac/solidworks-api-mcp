@@ -19,6 +19,8 @@ Adds the specified UNKNOWN object to a Variant SafeArray of UNKNOWN objects.
 void PutUNKNOWN(ref System.Object VariantArray, System.Int32 Index, System.Object Value)
 ```
 
+The help page gives `VariantArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `VariantArray` (System.Object): Variant SafeArray of UNKNOWN objects

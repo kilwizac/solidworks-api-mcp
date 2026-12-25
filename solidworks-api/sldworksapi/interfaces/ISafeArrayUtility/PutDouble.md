@@ -19,6 +19,8 @@ Adds the specified double value to a Variant SafeArray of double values.
 void PutDouble(ref System.Object VariantArray, System.Int32 Index, System.Double Value)
 ```
 
+The help page gives `VariantArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `VariantArray` (System.Object): Variant SafeArray of double values

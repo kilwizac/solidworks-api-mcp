@@ -19,6 +19,8 @@ Gets the gap of the specified dimension extension line.
 System.Boolean GetWitnessLineGap(System.Int16 WitnessIndex, ref System.Boolean UseDoc, ref System.Double Gap)
 ```
 
+The help page gives `Gap` and `UseDoc` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `WitnessIndex` (System.Int16): Index of the extension line whose gap to get

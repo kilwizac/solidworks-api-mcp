@@ -19,6 +19,8 @@ Gets the full path name of this gauge table.
 System.Boolean GetGaugeTablePath(ref System.String GaugeTablePath)
 ```
 
+The help page gives `GaugeTablePath` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `GaugeTablePath` (System.String): Full path name of the gauge table

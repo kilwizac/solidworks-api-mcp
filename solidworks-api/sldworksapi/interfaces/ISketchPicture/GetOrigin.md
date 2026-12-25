@@ -19,6 +19,8 @@ Gets the origin of the picture on the sketch.
 void GetOrigin(ref System.Double X, ref System.Double Y)
 ```
 
+The help page gives `X` and `Y` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `X` (System.Double): x coordinate

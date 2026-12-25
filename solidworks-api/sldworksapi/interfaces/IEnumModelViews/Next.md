@@ -19,6 +19,8 @@ Gets the next model view in the model views enumeration.
 void Next(System.Int32 Celt, out ModelView Rgelt, ref System.Int32 PceltFetched)
 ```
 
+The help page gives `PceltFetched` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Celt` (System.Int32): Number of model views for the model views enumeration

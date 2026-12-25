@@ -19,6 +19,8 @@ Gets the entity on which this sketch was created.
 System.Object GetReferenceEntity(ref System.Int32 LEntityType)
 ```
 
+The help page gives `LEntityType` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `LEntityType` (System.Int32): Entity type as defined in swSelectType_e (only swSelFACES and swSelDATUMPLANES are valid values for this method)

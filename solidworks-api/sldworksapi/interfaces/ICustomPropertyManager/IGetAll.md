@@ -19,6 +19,8 @@ Gets all of the custom properties for this configuration.
 void IGetAll(System.Int32 Count, ref System.String PropNames, ref System.Int32 PropTypes, ref System.String PropValues)
 ```
 
+The help page gives `PropNames`, `PropTypes` and `PropValues` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Count` (System.Int32): Number of custom properties

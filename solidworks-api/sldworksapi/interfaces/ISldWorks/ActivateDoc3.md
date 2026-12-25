@@ -19,6 +19,8 @@ Activates a loaded document and rebuilds it as specified.
 System.Object ActivateDoc3(System.String Name, System.Boolean UseUserPreferences, System.Int32 Option, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Name` (System.String): Name of the loaded document to activate (see Remarks)

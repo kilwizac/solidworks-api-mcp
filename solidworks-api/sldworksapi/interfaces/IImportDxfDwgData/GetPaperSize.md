@@ -19,6 +19,8 @@ Gets the size of the paper for the drawing.
 void GetPaperSize(System.String Sheet, ref System.Int32 Size, ref System.Double Height, ref System.Double Width)
 ```
 
+The help page gives `Height`, `Size` and `Width` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Sheet` (System.String): Sheet (layout) name of the input file or an empty string for all sheets

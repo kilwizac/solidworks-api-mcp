@@ -19,6 +19,8 @@ Checks for interferences among the specified bodies in a part.
 System.Boolean CheckInterference3(System.Object TargetBodies, System.Object ToolBodies, System.Int32 Options, ref System.Object Body1InterferedFaceArray, ref System.Object Body2InterferedFaceArray, ref System.Object IntersectedBodyArray)
 ```
 
+The help page gives `Body1InterferedFaceArray`, `Body2InterferedFaceArray` and `IntersectedBodyArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `TargetBodies` (System.Object): Target bodies

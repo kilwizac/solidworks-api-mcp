@@ -19,6 +19,8 @@ Creates a body by revolving a planar loop around an axis.
 Body2 IRevolvePlanarLoop(System.Double X, System.Double Y, System.Double Z, System.Double Axisx, System.Double Axisy, System.Double Axisz, System.Double RevAngle, ref Face2 StopFacesOut)
 ```
 
+The help page gives `StopFacesOut` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `X` (System.Double): x coordinate of the axis point

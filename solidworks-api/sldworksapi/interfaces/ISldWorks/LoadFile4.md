@@ -19,6 +19,8 @@ Loads a third-party native CAD file into a new SOLIDWORKS document using 3D Inte
 ModelDoc2 LoadFile4(System.String FileName, System.String ArgString, System.Object ImportData, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `FileName` (System.String): Full path and file name of the third-party native CAD part or assembly document to import (see Remarks)

@@ -19,6 +19,8 @@ Packs the specified native SOLIDWORKS Dispatch-based objects of the same data ty
 void PackVariant(ref System.Object VariantArray, System.Int32 Count, System.Int32 Type, ref System.Int32 Data)
 ```
 
+The help page gives `VariantArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `VariantArray` (System.Object): Packed Variant SafeArray

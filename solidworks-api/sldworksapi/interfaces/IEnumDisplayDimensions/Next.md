@@ -19,6 +19,8 @@ Gets the next display dimension in the display dimensions enumeration.
 void Next(System.Int32 Celt, out DisplayDimension Rgelt, ref System.Int32 PceltFetched)
 ```
 
+The help page gives `PceltFetched` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Celt` (System.Int32): Number of display dimensions for the display dimension enumeration

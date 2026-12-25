@@ -19,6 +19,8 @@ Obsolete. Superseded by IFeature::IGetFaces2.
 Face IGetFaces(ref System.Int32 FaceCount)
 ```
 
+The help page gives `FaceCount` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `FaceCount` (System.Int32)

@@ -19,6 +19,8 @@ Activates a document that has already been loaded. This file becomes the active 
 ModelDoc2 IActivateDoc3(System.String Name, System.Boolean Silent, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Name` (System.String): Name of document to activate

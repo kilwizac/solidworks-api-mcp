@@ -19,6 +19,8 @@ Creates the specified display dimension at the specified location for selected e
 System.Object AddSpecificDimension(System.Double X, System.Double Y, System.Double Z, System.Int32 DimensionType, ref System.Int32 Error)
 ```
 
+The help page gives `Error` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `X` (System.Double): X coordinate of display dimension text

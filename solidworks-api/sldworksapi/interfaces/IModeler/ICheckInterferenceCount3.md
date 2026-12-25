@@ -19,6 +19,8 @@ Checks interference among the specified bodies and returns the number of interfe
 System.Boolean ICheckInterferenceCount3(System.Int32 NumOfTargetBodies, ref Body2 TargetBodies, System.Int32 NumOfToolBodies, ref Body2 ToolBodies, System.Int32 Options, ref System.Int32 NumBody1InterferedFaceArray, ref System.Int32 NumBody2InterferedFaceArray, ref System.Int32 NumIntersectedBodyArray)
 ```
 
+The help page gives `NumBody1InterferedFaceArray`, `NumBody2InterferedFaceArray` and `NumIntersectedBodyArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `NumOfTargetBodies` (System.Int32): Number of target bodies

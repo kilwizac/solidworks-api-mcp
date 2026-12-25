@@ -19,6 +19,8 @@ Gets the math vectors and data that describe the transformation matrix.
 void IGetData2(ref MathVector XAxisObjOut, ref MathVector YAxisObjOut, ref MathVector ZAxisObjOut, ref MathVector TransformObjOut, ref System.Double ScaleOut)
 ```
 
+The help page gives `ScaleOut`, `TransformObjOut`, `XAxisObjOut`, `YAxisObjOut` and `ZAxisObjOut` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `XAxisObjOut` (MathVector): Rotation about the x axis

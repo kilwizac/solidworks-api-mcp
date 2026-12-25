@@ -19,6 +19,8 @@ Sews sheets to make a sheet (surface) or solid bodies.
 System.Int32 ICreateBodiesFromSheets2(System.Int32 NSheets, ref Body2 Sheets, System.Int32 Options, System.Double KnittingTolerance, ref System.Int32 NResults, ref Body2 Results)
 ```
 
+The help page gives `NResults` and `Results` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `NSheets` (System.Int32): Number of sheets

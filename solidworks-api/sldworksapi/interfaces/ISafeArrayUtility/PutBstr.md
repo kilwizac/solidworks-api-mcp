@@ -19,6 +19,8 @@ Adds the specified BSTR to a Variant SafeArray of BSTRs.
 void PutBstr(ref System.Object VariantArray, System.Int32 Index, System.String Value)
 ```
 
+The help page gives `VariantArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `VariantArray` (System.Object): Variant SafeArray of BSTRs

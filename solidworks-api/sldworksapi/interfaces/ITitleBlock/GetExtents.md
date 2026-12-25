@@ -19,6 +19,8 @@ Gets the coordinates on the drawing sheet format that define the extents of the 
 void GetExtents(ref System.Double XUpperLeft, ref System.Double YUpperLeft, ref System.Double XLowerRight, ref System.Double YLowerRight)
 ```
 
+The help page gives `XLowerRight`, `XUpperLeft`, `YLowerRight` and `YUpperLeft` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `XUpperLeft` (System.Double): X upper-left coordinate

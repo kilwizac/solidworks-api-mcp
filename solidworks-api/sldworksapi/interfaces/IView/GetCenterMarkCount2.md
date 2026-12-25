@@ -19,6 +19,8 @@ Gets the number of center marks that are features in the view.
 System.Int32 GetCenterMarkCount2(ref System.Int32 Size)
 ```
 
+The help page gives `Size` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Size` (System.Int32): Not used

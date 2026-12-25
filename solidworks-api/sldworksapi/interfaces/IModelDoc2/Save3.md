@@ -19,6 +19,8 @@ Saves the current document.
 System.Boolean Save3(System.Int32 Options, ref System.Int32 Errors, ref System.Int32 Warnings)
 ```
 
+The help page gives `Errors` and `Warnings` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Options` (System.Int32): Mode in which to save the document as defined in swSaveAsOptions_e

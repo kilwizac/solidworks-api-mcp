@@ -19,6 +19,8 @@ Sets the components or faces for which to check clearances.
 System.Boolean SetComponentsOrFacesToCheck(System.Object Components, System.Object Faces, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Components` (System.Object): Array of components

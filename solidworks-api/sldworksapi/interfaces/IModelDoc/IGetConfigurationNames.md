@@ -19,6 +19,8 @@ Obsolete. Superseded by IModelDoc2::IGetConfigurationNames.
 System.String IGetConfigurationNames(ref System.Int32 Count)
 ```
 
+The help page gives `Count` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Count` (System.Int32)

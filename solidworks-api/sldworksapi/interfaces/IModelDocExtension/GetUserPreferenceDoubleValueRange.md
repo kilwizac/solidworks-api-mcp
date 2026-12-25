@@ -19,6 +19,8 @@ Gets the current document default user preference value, and the minimum and max
 System.Int32 GetUserPreferenceDoubleValueRange(System.Int32 UserPref, ref System.Double Value, ref System.Double MinValue, ref System.Double MaxValue)
 ```
 
+The help page gives `MaxValue`, `MinValue` and `Value` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `UserPref` (System.Int32): User preference as defined in swUserPreferenceDoubleValue_e

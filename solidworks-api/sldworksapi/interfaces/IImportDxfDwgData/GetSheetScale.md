@@ -19,6 +19,8 @@ Gets the sheet scale for the drawing.
 void GetSheetScale(System.String Sheet, ref System.Double Numerator, ref System.Double Denominator)
 ```
 
+The help page gives `Denominator` and `Numerator` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Sheet` (System.String): Sheet (layout) name of the input file or an empty string for all sheets

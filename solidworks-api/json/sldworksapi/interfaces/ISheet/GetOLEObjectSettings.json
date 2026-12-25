@@ -14,6 +14,7 @@
  "title": "ISheet.GetOLEObjectSettings",
  "description": "Obsolete. Superseded by ISwOLEObjectAspect, ISwOLEObject::Boundaries, ISWOLEObject::IGetBoundaries, ISwOLEObject::ISetBoundaries, ISwOLEObject::IGetBuffer, and ISwOLEObject::Buffer.",
  "signature": "System.Object GetOLEObjectSettings(System.Int32 Index, ref System.Int32 ByteCount, ref System.Int32 Aspect)",
+ "signature_note": "The help page gives `Aspect` and `ByteCount` as `out`; the SOLIDWORKS type library defines `ref`.",
  "parameters": [
   {
    "name": "Index",

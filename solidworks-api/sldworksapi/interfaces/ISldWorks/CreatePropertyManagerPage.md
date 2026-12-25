@@ -19,6 +19,8 @@ Creates a PropertyManager page.
 System.Object CreatePropertyManagerPage(System.String Title, System.Int32 Options, System.Object Handler, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Title` (System.String): Title of the page

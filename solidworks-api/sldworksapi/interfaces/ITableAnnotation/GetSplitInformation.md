@@ -19,6 +19,8 @@ Gets information about any splits in this table.
 System.Int32 GetSplitInformation(ref System.Int32 Index, ref System.Int32 Count, ref System.Int32 RangeStart, ref System.Int32 RangeEnd)
 ```
 
+The help page gives `Count`, `Index`, `RangeEnd` and `RangeStart` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Index` (System.Int32): Piece of the table that this is

@@ -19,6 +19,8 @@ Obsolete. Superseded by IModeler::ICreateBodiesFromSheets2.
 System.Int32 ICreateBodiesFromSheets(System.Int32 NSheets, ref System.Object Sheets, System.Int32 Options, ref System.Int32 NResults, ref System.Object Results)
 ```
 
+The help page gives `NResults` and `Results` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `NSheets` (System.Int32)

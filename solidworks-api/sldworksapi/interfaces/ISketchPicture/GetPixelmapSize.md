@@ -19,6 +19,8 @@ Gets the size of the array for the picture pixels.
 System.Int32 GetPixelmapSize(ref System.Int32 Width, ref System.Int32 Height)
 ```
 
+The help page gives `Height` and `Width` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Width` (System.Int32): Number of columns in the pixel map

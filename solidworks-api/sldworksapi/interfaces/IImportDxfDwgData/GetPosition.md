@@ -19,6 +19,8 @@ Gets the position of the entities created in the drawing.
 void GetPosition(System.String Sheet, ref System.Int32 Positioning, ref System.Double X, ref System.Double Y)
 ```
 
+The help page gives `Positioning`, `X` and `Y` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Sheet` (System.String): Sheet (layout) name of the input file or an empty string for all sheets

@@ -19,6 +19,8 @@ Gets the scene file for this scene.
 void GetP2SFileName(ref System.String Val)
 ```
 
+The help page gives `Val` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Val` (System.String): Fully qualilfied path to a scene file (*.p2s)

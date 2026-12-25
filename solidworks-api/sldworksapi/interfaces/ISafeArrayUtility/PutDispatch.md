@@ -19,6 +19,8 @@ Adds the specified Dispatch object to a Variant SafeArray of Dispatch objects.
 void PutDispatch(ref System.Object VariantArray, System.Int32 Index, System.Object Value)
 ```
 
+The help page gives `VariantArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `VariantArray` (System.Object): Variant SafeArray of Dispatch objects

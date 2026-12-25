@@ -19,6 +19,8 @@ Creates an untrimmed curve on a surface using the specified u or v surface funct
 Curve MakeIsoCurve2(System.Boolean UorV, ref System.Double UvValue)
 ```
 
+The help page gives `UvValue` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `UorV` (System.Boolean): True to specify the surface function's v parameter in UvValue, false to specify its u parameter

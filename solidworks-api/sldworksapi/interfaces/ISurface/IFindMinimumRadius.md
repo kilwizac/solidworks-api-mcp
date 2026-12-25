@@ -19,6 +19,8 @@ Gets the minimum radius of curvature for the selected surface.
 System.Boolean IFindMinimumRadius(ref System.Double UBound, ref System.Double VBound, ref System.Int32 NumOfRadius, ref System.Object Radius, ref System.Object Location, ref System.Object UVParameter)
 ```
 
+The help page gives `Location`, `NumOfRadius`, `Radius` and `UVParameter` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `UBound` (System.Double): MinMax UParameter

@@ -15,6 +15,7 @@
  "title": "IModelDocExtension.IGetSearchData",
  "description": "Gets the SOLIDWORKS Search, third-party, application keywords from the model document.",
  "signature": "void IGetSearchData(System.String AppName, System.Int32 Count, ref System.String AppNames, ref System.String NodeNames, ref System.String NodeValues)",
+ "signature_note": "The help page gives `AppNames`, `NodeNames` and `NodeValues` as `out`; the SOLIDWORKS type library defines `ref`.",
  "parameters": [
   {
    "name": "AppName",

@@ -19,6 +19,8 @@ Gets information about the specified leader on this GTol.
 System.Double IGetLeaderAtIndex2(System.Int32 Index, ref System.Int32 PointCount)
 ```
 
+The help page gives `PointCount` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Index` (System.Int32): Index of the leader

@@ -19,6 +19,8 @@ Obsolete. Not superseded.
 System.Boolean GetGroupExpanded(System.Int32 GroupID, ref System.Int32 Status)
 ```
 
+The help page gives `Status` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `GroupID` (System.Int32)

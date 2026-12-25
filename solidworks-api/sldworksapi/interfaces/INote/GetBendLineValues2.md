@@ -19,6 +19,8 @@ Gets the values of a bend line note.
 System.Boolean GetBendLineValues2(ref System.Boolean Up, ref System.Double Angle, ref System.Double Radius, ref System.Object Points)
 ```
 
+The help page gives `Angle`, `Points`, `Radius` and `Up` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Up` (System.Boolean): True if the bend is up, false if the bend is down

@@ -19,6 +19,8 @@ Obsolete. Superseded by ISldWorks::ActivateDoc2 and ISldWorks::IActivateDoc3.
 ModelDoc IActivateDoc2(System.String Name, System.Boolean Silent, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Name` (System.String)

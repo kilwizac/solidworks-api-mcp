@@ -86,12 +86,19 @@ Tools that return lists report the `total` and, when there is more, a `next_offs
 
 Failed lookups return `{ "error": "Not found", "message": ..., "suggestions": [...] }`, plus `declared_on` when the member exists on other interfaces. Unknown docsets return `{ "error": "Unknown docset", "available": [...] }`; a search that comes back empty because of an unknown docset, interface or category carries a `note` saying so. Document paths in results are relative to the data root.
 
-Two gaps in the source documentation are reported rather than hidden:
+### Faithful to the official documentation
+
+The pages say what the public SOLIDWORKS API help says, and each one gives the `url` of its original. Nothing is filled in from other sources or by guessing, so gaps in the documentation are reported as gaps:
 
 - **Example code** is not in the corpus. Examples are listed with the `url` of their page on help.solidworks.com.
 - **About 2,100 enum values** (mainly the `swUserPreference*` enums) have no documented number. Their `value` is `null`, with a `note` to use the member by name.
 
-Two kinds of errors in the help pages are corrected from the SOLIDWORKS type library: 70 enum values, which say so in their description (`scripts/convert/enum_corrections.json`), and 281 parameters on 149 members that are published as `out` but have to be passed as `ref` (`scripts/convert/ref_parameters.json`).
+The only exceptions are errors that would break working code. They are corrected from the type library that comes with SOLIDWORKS, and the page says what the help page has instead:
+
+- **70 enum values** (`scripts/convert/enum_corrections.json`)
+- **281 parameters on 149 members** that are published as `out` but have to be passed as `ref`, such as the errors and warnings of `OpenDoc6` (`scripts/convert/ref_parameters.json`)
+
+Where the help only says "See System Options and Document Properties", the enum names the page it means.
 
 ## Resources
 

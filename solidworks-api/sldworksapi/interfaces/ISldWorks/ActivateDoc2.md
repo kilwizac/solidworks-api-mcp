@@ -19,6 +19,8 @@ Obsolete. Superseded by ISldWorks::ActivateDoc3.
 System.Object ActivateDoc2(System.String Name, System.Boolean Silent, ref System.Int32 Errors)
 ```
 
+The help page gives `Errors` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Name` (System.String): Name of document to activate

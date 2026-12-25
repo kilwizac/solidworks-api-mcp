@@ -19,6 +19,8 @@ Gets transparency parameters for this picture.
 void GetTransparency(ref System.Int32 Style, ref System.Double Transparency, ref System.Int32 MatchingColor, ref System.Double MatchingTolerance)
 ```
 
+The help page gives `MatchingColor`, `MatchingTolerance`, `Style` and `Transparency` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Style` (System.Int32): Style as defined by swSketchPictureTransparencyStyle_e

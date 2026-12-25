@@ -19,6 +19,8 @@ Adds the specified long long value to a Variant SafeArray of long long values.
 void PutLongLong(ref System.Object VariantArray, System.Int32 Index, System.Int64 Value)
 ```
 
+The help page gives `VariantArray` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `VariantArray` (System.Object): Variant SafeArray of long long values

@@ -19,6 +19,8 @@ Gets the jog in a linear dimension extension line.
 System.Boolean GetJogParameters(System.Int16 WitnessIndex, ref System.Boolean Jogged, ref System.Double Offset1, ref System.Double Offset2, ref System.Double Offset1to2)
 ```
 
+The help page gives `Jogged`, `Offset1`, `Offset1to2` and `Offset2` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `WitnessIndex` (System.Int16): Index of linear dimension extension line whose jog to get

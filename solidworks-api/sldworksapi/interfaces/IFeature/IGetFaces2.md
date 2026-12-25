@@ -19,6 +19,8 @@ Gets the faces in this feature.
 Face2 IGetFaces2(ref System.Int32 FaceCount)
 ```
 
+The help page gives `FaceCount` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `FaceCount` (System.Int32): Number of faces in this feature

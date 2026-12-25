@@ -19,6 +19,8 @@ Gets the names of the configurations in this document.
 System.String IGetConfigurationNames(ref System.Int32 Count)
 ```
 
+The help page gives `Count` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Count` (System.Int32): Number of configurations

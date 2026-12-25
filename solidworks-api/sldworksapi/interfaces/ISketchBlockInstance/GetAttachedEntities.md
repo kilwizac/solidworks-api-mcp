@@ -19,6 +19,8 @@ Gets the entities to which this block instance is attached.
 System.Boolean GetAttachedEntities(ref System.Object Entities, ref System.Object EntityTypes)
 ```
 
+The help page gives `Entities` and `EntityTypes` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Entities` (System.Object): Array of attached entities

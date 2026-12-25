@@ -19,6 +19,8 @@ Gets the number of splines in this block definition.
 System.Int32 GetSplineCount(ref System.Int32 PointCount)
 ```
 
+The help page gives `PointCount` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `PointCount` (System.Int32): Number of points (see Remarks)

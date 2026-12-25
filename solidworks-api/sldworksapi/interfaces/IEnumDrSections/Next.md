@@ -19,6 +19,8 @@ Gets the next section view in the section views enumeration.
 void Next(System.Int32 Celt, out DrSection Rgelt, ref System.Int32 PceltFetched)
 ```
 
+The help page gives `PceltFetched` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `Celt` (System.Int32): Number of section views for the section views enumeration

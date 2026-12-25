@@ -19,6 +19,8 @@ Gets the configurations available to this BOM table or used in this BOM table.
 System.String IGetConfigurations(System.Boolean OnlyVisible, System.Int32 Count, ref System.Boolean Visible)
 ```
 
+The help page gives `Visible` as `out`; the SOLIDWORKS type library defines `ref`.
+
 ## Parameters
 
 - `OnlyVisible` (System.Boolean):
