@@ -32,11 +32,11 @@ Comment IGetComments(System.Int32 Count)
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 
-Before calling this method, call before to determine the size of the array.
+Before calling this method, call ICommentFolder::GetCommentCount before to determine the size of the array.
 
 ## See Also
 

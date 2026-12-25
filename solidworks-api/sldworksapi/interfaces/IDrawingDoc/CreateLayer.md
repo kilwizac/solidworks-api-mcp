@@ -40,7 +40,7 @@ Do not use the backslash (/) or at sign (@) symbols in LayerName.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

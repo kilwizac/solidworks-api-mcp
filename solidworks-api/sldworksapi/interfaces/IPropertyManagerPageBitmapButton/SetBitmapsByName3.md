@@ -58,11 +58,11 @@ You must call this method after calling either of the following methods to creat
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2 examples.
 
 ## See Also
 

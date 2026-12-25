@@ -6,7 +6,9 @@ categories: [documents]
 
 # System Options > Drawings > Performance
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_Drawings-Performance.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Show contents while dragging drawing view | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDrawingViewShowContentsWhileDragging); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDrawingViewShowContentsWhileDragging, <OnFlag>) | Boolean value | Specifies whether model or view boundary is displayed when view is dragged |
 | Allow auto-update when opening drawings | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swAutomaticDrawingViewUpdateDefault; ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutomaticDrawingViewUpdateDefault, <OnFlag>) | Boolean value | Specifies whether drawing views are updated when a drawing is opened |

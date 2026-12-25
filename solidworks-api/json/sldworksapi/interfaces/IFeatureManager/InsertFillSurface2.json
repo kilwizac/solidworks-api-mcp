@@ -48,6 +48,7 @@
  ],
  "returns": "Pointer to the IFeature object",
  "remarks": "You must use IModelDocExtension::SelectByID2 and the following Mark values to select edges that bound the surface to be filled:\n- Boundary curves = 1\n- Boundary with contact curvature control = 257\n- Boundary with tangent curvature control = 513\n- Constraint curves or internal curves = 4\n\nThe resolution argument can be set to 1, 2, or 3. The higher the value, the better the resolution.\n\nUse the IBody2::Diagnose and the IDiagnoseResult APIs to get the gaps to fill.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [
   {
    "title": "Insert Fill-surface Feature (C#)",

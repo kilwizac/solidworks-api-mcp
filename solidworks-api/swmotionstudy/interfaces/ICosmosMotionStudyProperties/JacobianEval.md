@@ -30,4 +30,4 @@ At 100%, the Jacobian is updated at every integration time step. At 50% the Jaco
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

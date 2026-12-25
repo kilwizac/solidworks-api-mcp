@@ -33,4 +33,4 @@ Use this method to log into SOLIDWORKS add-ins using the current SOLIDWORKS cred
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0

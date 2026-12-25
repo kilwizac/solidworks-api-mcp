@@ -28,6 +28,7 @@
  ],
  "returns": "Return status:\n\n| 0 | Command was successful, leader style values were set |\n|---|---|\n| -1 | Command failed for an unknown reason, no leader style values were set |\n| -2 | Specified leader style value is not valid |",
  "remarks": "The leader style of an arc length dimension is specific to each display dimension. The leader style can be parallel (the leaders are parallel to each other) or radial (the leaders are perpendicular to the extension line and would extend through the center of the arc). The style can be selected automatically by SOLIDWORKS, or specified by the user.\n\nIf the autoLeader value is passed in as True to automatically select the leader style, then SOLIDWORKS ignores the leaderStyle value.\n\nThis method applies only to arc length dimensions. It does not affect any other types of dimensions.\n\nAfter using this method, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window to see your changes.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "IDisplayDimension.GetArcLengthLeader"

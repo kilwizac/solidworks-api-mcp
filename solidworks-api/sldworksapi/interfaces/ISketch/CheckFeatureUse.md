@@ -41,7 +41,7 @@ If the featureType value is not valid, this method returns swSketchCheckFeatureS
 
 ## Availability
 
-SOLIDWORKS 2000 SP3 and later
+SOLIDWORKS 2000 SP03, Revision Number 8.3
 
 ## Examples
 

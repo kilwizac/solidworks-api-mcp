@@ -13,7 +13,7 @@ Allows access to a document's printing specification.
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+Listed as new in SOLIDWORKS 2015 SP0 by the release notes.
 
 ## Examples
 

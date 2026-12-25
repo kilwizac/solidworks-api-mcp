@@ -26,4 +26,4 @@ True to Xor the hightlight state, false to not
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0

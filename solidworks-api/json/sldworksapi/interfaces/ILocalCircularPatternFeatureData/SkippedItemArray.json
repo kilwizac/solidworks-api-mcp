@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Array of integers representing the skipped components",
  "remarks": "This array is 0-based. If you skip the third and fifth components, then the array looks like ArrayOut[0]=3 and ArrayOut[1]=5.\n\nTo calculate the pattern instance numbers to skip:\n\nCalculate:\n\nFor a bi-directional pattern:\n\nI = n2 * (i - 1) + (j - 1)\n\nFor a uni-directional pattern:\n\nI = i - 1\n\nwhere:\n- I = pattern instance number\n- n2 = number of instances in Direction 2\n- i = index for Direction 1\n- j = index for Direction 2\n\nIn the pattern's PropertyManager, find n2 in the Direction 2 > Spacing and Instances > Number of instances field and find [i,j] in the Modified Instances section.\n\nSee Accessing Selections that Define Features for additional details on using this property.",
+ "availability": "SOLIDWORKS 2001 SP2, Revision Number 9.2",
  "examples": [],
  "related": [
   "ILocalCircularPatternFeatureData.GetSkippedItemCount",

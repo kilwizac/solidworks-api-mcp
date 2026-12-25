@@ -36,7 +36,7 @@ This method deletes the entire table if you try to delete the only column in the
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## See Also
 

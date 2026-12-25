@@ -38,4 +38,4 @@ To determine if the file is in view-only mode and whether it is shaded or not, s
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP2 and later
+SOLIDWORKS 2001Plus SP2, Revision Number 10.2

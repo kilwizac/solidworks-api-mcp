@@ -38,7 +38,7 @@ When creating a a spiral, you must specify the pitch and number of revolutions.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

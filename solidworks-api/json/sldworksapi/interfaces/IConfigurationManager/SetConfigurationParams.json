@@ -33,6 +33,7 @@
  ],
  "returns": "True if the names and values of parameters for the specified configuration are set, false if not",
  "remarks": "In ConfigName, if you specify the name of a configuration that:\n- does not exist, this method creates a new configuration with ParamNames and ParamValues.\n- exists, this method sets that configuration with ParamNames and ParamValues.\n\nYou can control these parameters in a part document:\n- Dimension values. Specify the dimension name in ParamNames for example, D1@Sketch1) and the value in ParamValues (for example, 60.0mm).\n- Suppression state of features. Specify the feature name in ParamNames (for example, $STATE@Extrude2) and the suppression state in ParamValues (S=Suppressed or R=Resolved).",
+ "availability": "SOLIDWORKS 2004 SP3, Revision Number 12.3",
  "examples": [],
  "related": [
   "IConfigurationManager.ISetConfigurationParams",

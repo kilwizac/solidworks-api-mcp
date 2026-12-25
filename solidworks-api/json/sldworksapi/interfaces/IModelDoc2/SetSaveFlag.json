@@ -20,6 +20,7 @@
  "parameters": [],
  "returns": "",
  "remarks": "If the user tries to close the part, the Do you wish to save changes? dialog is displayed.\n\nIf SOLIDWORKS data has changed, this method marks the SOLIDWORKS document as dirty so that the end-user is prompted when attempting to close the document. You might want to use this method with applications that use IModelDoc2::IGet3rdPartyStorage to save stream data in SOLIDWORKS files.\n\nIf you have programmatically changed the SOLIDWORKS model, using this method is not necessary because the SOLIDWORKS document is flagged as dirty automatically.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Remove Textures from Assembly Components (VBA)",

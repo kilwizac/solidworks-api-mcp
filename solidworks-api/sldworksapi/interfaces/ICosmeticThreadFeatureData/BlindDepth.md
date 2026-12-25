@@ -30,8 +30,8 @@ If ICosmeticThreadFeatureData::ApplyThread is swApplyCosmeticThread_Blind, then 
 
 ## Availability
 
-SOLIDWORKS 2003 SP1 and later
+SOLIDWORKS 2003 SP1, Revision Number 11.1
 
 ## Examples
 
-See the examples.
+See the ICosmeticThreadFeatureData examples.

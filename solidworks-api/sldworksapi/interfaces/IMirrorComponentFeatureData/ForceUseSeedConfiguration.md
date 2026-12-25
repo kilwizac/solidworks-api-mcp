@@ -30,4 +30,4 @@ If this property is set to true, the Referenced configuration section of the Com
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

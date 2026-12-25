@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Array of display state names",
  "remarks": "After calling this method:\n1. Call IDisplayStateSetting::Entities to specify the entities.\n2. Call IDisplayStateSetting::Option to specify the display state scope of the setting.\n3. Get or set one or more of the following properties for the specified display states, entities, and scope:\n   - IModelDocExtension::DisplayMode\n   - IModelDocExtension::Transparency\n   - IModelDocExtension::Visibility\n4. Call IModelDocExtension::GetAppearanceSetting to obtain an IAppearanceSetting object.\n5. Set the properties in the IAppearanceSetting object.\n6. Get or set the material properties for the specified display states, entities, and scope using IModelDocExtension::DisplayStateSpecMaterialPropertyValues.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [
   {
    "title": "Get Display State Settings (VBA)",

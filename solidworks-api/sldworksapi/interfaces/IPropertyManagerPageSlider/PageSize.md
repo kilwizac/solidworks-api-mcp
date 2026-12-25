@@ -30,7 +30,7 @@ If this property is not used to specified how the slider moves when the Page Up 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

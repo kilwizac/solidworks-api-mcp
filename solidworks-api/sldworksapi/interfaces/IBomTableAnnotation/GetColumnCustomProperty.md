@@ -35,7 +35,7 @@ To get the list of custom properties, use IBomTableAnnotation::GetAllCustomPrope
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision number 12
 
 ## Examples
 

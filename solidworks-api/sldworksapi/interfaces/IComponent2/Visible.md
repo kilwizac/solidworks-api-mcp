@@ -30,7 +30,7 @@ This functionality is also available using IModelDoc2::HideComponent2 and IModel
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

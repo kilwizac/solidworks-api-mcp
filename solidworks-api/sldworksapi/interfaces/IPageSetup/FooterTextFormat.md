@@ -28,11 +28,13 @@ Text format for footer
 
 The following line of code changes the font of the footer text to Arial:
 
+```
 PageSetup.FooterTextFormat.TypeFaceName = "Arial"
+```
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

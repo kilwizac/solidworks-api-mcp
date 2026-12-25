@@ -30,7 +30,7 @@ Returned array contains (control-point row count + V order) knot values. If the 
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

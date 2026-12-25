@@ -45,6 +45,7 @@
  ],
  "returns": "IComponent2",
  "remarks": "CompName does not have to be open before running this method. If it is not open, then this method opens it in a hidden state.\n\nIf ConfigName is empty or specifies a configuration that does not exist, then the current configuration is used.\n\nThe X, Y, Z parameters of this method are the center of the component bounding box. You must use IComponent2::Transform2 on the return interface pointer if you want to more precisely position the component.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14",
  "examples": [],
  "related": [
   "IComponent2.IsEnvelope",

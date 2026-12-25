@@ -10,17 +10,14 @@ categories: [documents]
 
 To create an instance of SOLIDWORKS, your project should contain lines of code similar to the following:
 
+```
 Sub Main
-
-Dim swApp As SldWorks.SldWorks
-
-swApp = New SldWorks.SldWorks()
-
-swApp.ExitApp
-
-swApp = Nothing
-
+    Dim swApp As SldWorks.SldWorks
+    swApp = New SldWorks.SldWorks()
+    swApp.ExitApp
+    swApp = Nothing
 End Sub
+```
 
 Additionally, you must have added references to the SOLIDWORKS type libraries.
 

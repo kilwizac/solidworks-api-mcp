@@ -35,7 +35,7 @@ This method only affects b-spline curves. For all other types of curves, this me
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

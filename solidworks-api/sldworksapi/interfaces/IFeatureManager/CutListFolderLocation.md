@@ -38,11 +38,11 @@ Use IFeatureManager::FeatureFolderLocation to locate other FeatureManager design
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+SOLIDWORKS 2025 SP02, Revision Number 33.2
 
 ## Examples
 
-See the examples.
+See the IModelDocExtension::ReorderFeature2 examples.
 
 ## See Also
 

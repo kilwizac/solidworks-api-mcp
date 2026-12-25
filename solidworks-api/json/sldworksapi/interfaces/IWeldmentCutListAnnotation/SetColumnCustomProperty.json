@@ -28,6 +28,7 @@
  ],
  "returns": "True if the custom property is set, false if not",
  "remarks": "Use this method to create a user-defined column where each row in the column is automatically filled in with the custom property value for that particular configuration. The default title for the column is the name of the custom property. If the specified custom property is not a valid custom property, then each row in the column remains empty.\n\nTo create a user-defined column that is not attached to a custom property; for example, you want to fill in each row of the column yourself, use this method with the CustomProp value specified as the title of the column.\n\nTo get the list of available custom properties, use IWeldmentCutListAnnotation::GetAllCustomProperties or IWeldmentCustListAnnotation::IGetAllCustomProperties. The list of available custom properties includes all of the items in the weldment cut-list table, which includes items from the file summary items and file custom properties that have been set.\n\nThis method returns false if the column is not a user-defined column, and no action is taken.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": [
   "IWeldmentCutListAnnotation.GetColumnCustomProperty"

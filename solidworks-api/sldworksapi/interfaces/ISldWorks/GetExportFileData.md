@@ -29,7 +29,7 @@ Data interface for the specified file type to which to export one or more drawin
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15.1
 
 ## Examples
 

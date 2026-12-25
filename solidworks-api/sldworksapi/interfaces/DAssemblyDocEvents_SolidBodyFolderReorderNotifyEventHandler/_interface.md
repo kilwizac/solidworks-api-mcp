@@ -36,4 +36,4 @@ If developing a C++ application, use swAssemblySolidBodyFolderReorderNotify to r
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

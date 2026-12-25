@@ -26,7 +26,7 @@ Block instance's visibility as defined by swAnnotationVisibilityState_e
 
 ## Availability
 
-SOLIDWORKS 2010 SP3 and later
+SOLIDWORKS 2010 SP3, Revision Number 18.3
 
 ## Examples
 

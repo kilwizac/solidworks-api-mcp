@@ -1,8 +1,7 @@
 import fs from "node:fs";
-import os from "node:os";
 import path from "node:path";
 
-import { afterAll, describe, expect, it } from "vitest";
+import { beforeAll, describe, expect, it } from "vitest";
 
 import { buildEnumMembers, buildExamples, buildGuides, buildUsages, interfacePages } from "../scripts/build_derived_indexes";
 import { describeFromTable, readEnumEntry } from "../scripts/convert/enums";
@@ -10,7 +9,9 @@ import { parse, toMarkdown } from "../scripts/convert/prose";
 import { idFromHref, parseAvailability, readReferenceTopic } from "../scripts/convert/topic";
 import { CorpusWriter } from "../scripts/convert_help";
 import { normalizeLink } from "../scripts/fetch_help";
-import { DataStore, SolidWorksTools } from "../server/solidworks_mcp_server";
+import { DataStore } from "../server/store";
+import { SolidWorksTools } from "../server/tools";
+import { temporaryRoot } from "./helpers";
 
 const markdown = (html: string): string => {
   const $ = parse(`<body>${html}</body>`);
@@ -47,16 +48,37 @@ describe("toMarkdown", () => {
   });
 
   it("converts tables, and unwraps the ones that are only layout", () => {
-    expect(markdown("<table><tr><th>If</th><th>Then</th></tr><tr><td>a|b</td><td>x<br>y</td></tr><tr><td colspan='2'>all</td></tr></table>")).toBe(
-      "| If | Then |\n|---|---|\n| a\\|b | x; y |\n| all |  |",
+    expect(markdown("<table><tr><th>If</th><th>Then</th></tr><tr><td>a|b</td><td>X<br>Y</td></tr><tr><td colspan='2'>all</td></tr></table>")).toBe(
+      "| If | Then |\n|---|---|\n| a\\|b | X; Y |\n| all |  |",
     );
     expect(markdown("<table><tr><td>Only text</td></tr></table>")).toBe("Only text");
+  });
+
+  it("joins a sentence that is broken in a cell", () => {
+    expect(markdown("<table><tr><th>If</th><th>Then</th></tr><tr><td>a</td><td>Opens the<br>document</td></tr></table>")).toContain(
+      "| a | Opens the document |",
+    );
   });
 
   it("keeps code as it is", () => {
     expect(markdown("<p>Like this:</p><pre>If a Then\n  b ( c )\nEnd If</pre>")).toBe(
       "Like this:\n\n```\nIf a Then\n  b ( c )\nEnd If\n```",
     );
+  });
+
+  it("puts paragraphs of code into one block, with their indentation", () => {
+    const code = '<p class="apicode">If a Then</p><p class="apicode">&nbsp;&nbsp;b (c)</p><p class="apicode">End If</p>';
+    expect(markdown(`<p>Like this:</p>${code}<p>Then stop.</p>`)).toBe(
+      "Like this:\n\n```\nIf a Then\n  b (c)\nEnd If\n```\n\nThen stop.",
+    );
+  });
+
+  it("says where the help shows a picture", () => {
+    expect(markdown('<p>See:</p><p><img src="../images/Hole.gif"></p>')).toContain("[Picture on the help page: Hole.gif]");
+  });
+
+  it("numbers lists with letters where the help does", () => {
+    expect(markdown("<ol type='a'><li>one</li><li>two</li></ol>")).toBe("a. one\nb. two");
   });
 
   it("keeps XML that is shown as text", () => {
@@ -99,10 +121,25 @@ describe("readReferenceTopic", () => {
   it("reads requirements and accessors that aren't links", () => {
     const topic = read(
       section("requirementsSection", "Requirements", "Needs a license.") +
-        section("accessorsSection", "Accessors", "IBar::GetFoo"),
+        section("accessorsSection", "Accessors", "<p>Bar::GetFoo</p>"),
     );
     expect(topic.remarks).toBe("Needs a license.");
-    expect(topic.accessors).toEqual([["IBar.GetFoo"]]);
+    expect(topic.accessors).toEqual([["Bar.GetFoo", "IBar.GetFoo"]]);
+    expect(topic.accessorNotes).toEqual([]);
+  });
+
+  it("keeps accessors that take more than a call as text", () => {
+    const steps = "IBar::GetFoos and then IFeature::GetSpecificFeature2 of each";
+    expect(read(section("accessorsSection", "Accessors", `<p>${steps}</p>`)).accessorNotes).toEqual([steps]);
+  });
+
+  it("reads See Also, whether links or only names", () => {
+    const body = `${link("sldworks", "IBar")}<br>IBaz::Qux Method`;
+    expect(read(section("seealsoSection", "See Also", body)).seeAlso).toEqual(["IBar", "IBaz.Qux"]);
+  });
+
+  it("writes types as .NET does", () => {
+    expect(read("").returnType).toBe("System.UInt32");
   });
 });
 
@@ -115,6 +152,7 @@ describe("parseAvailability", () => {
     ["SOLIDWORKS 99, datecode 1999207", "1999"],
     ["SOLIDWORKS 2105 FCS, Revision Number 23.0", "2015 SP0"],
     ["SOLIDWORKS SP3, Revision Number 16.3", "2008 SP3"],
+    ["Revision Number 8.0", "2000"],
     ["Not implemented", ""],
   ])("reads %s", (text, expected) => {
     expect(parseAvailability(text)).toBe(expected);
@@ -146,19 +184,25 @@ describe("readEnumEntry", () => {
     expect(read("0x1004 or 4100 = Bitmask")).toMatchObject({ value: "4100", description: "Bitmask" });
   });
 
-  it("trusts the hexadecimal number where the two disagree", () => {
-    expect(read("10 or 0x10")).toMatchObject({ value: "16", description: "" });
+  it("trusts the hexadecimal number where the two disagree, and says so", () => {
+    expect(read("10 or 0x10")).toMatchObject({
+      value: "16",
+      description: "The help page says 10 or 0x10; the SOLIDWORKS type library defines 16.",
+    });
+    expect(read("16 or 0x10")).toMatchObject({ value: "16", description: "" });
   });
 
   it("doesn't take text for a number", () => {
     expect(read("3D contact")).toMatchObject({ value: "", description: "3D contact" });
     expect(read("Not used.")).toMatchObject({ value: "", description: "Not used." });
+    expect(read("2.5 mm")).toMatchObject({ value: "", description: "2.5 mm" });
   });
 
   it("corrects published numbers that differ from the type library", () => {
     const fixed = read("1", "swHemPositionTypes_e", "swHemPositionTypeInside");
     expect(fixed.value).toBe("0");
     expect(fixed.description).toContain("The help page says 1");
+    expect(read("0", "swHemPositionTypes_e", "swHemPositionTypeInside")).toMatchObject({ value: "0", description: "" });
   });
 
   it("takes descriptions from the table in the remarks", () => {
@@ -167,6 +211,7 @@ describe("readEnumEntry", () => {
       { member: "swFace", value: "2", description: "See Remarks" },
       { member: "swEdge", value: "1", description: "An edge" },
     ];
+    expect(describeFromTable([{ member: "swFace", value: "2", description: "" }], remarks)[0]?.description).toContain('"FACE"');
     expect(describeFromTable(entries, remarks)).toEqual([
       { member: "swFace", value: "2", description: 'SelectByID2 string: "FACE"' },
       { member: "swEdge", value: "1", description: "An edge" },
@@ -230,6 +275,11 @@ const PAGES: Record<string, { title: string; html: string }> = {
     "<table><tr><th>Setting</th><th>Get/Set Methods</th></tr>" +
       "<tr><td>Show foos</td><td>IApp::GetToggle(swKind_e.swKindSet)</td></tr></table>",
   ),
+  [`swmotionstudyapi/${reference("swmotionstudy", "IMotion")}`]: page(
+    "IMotion Interface",
+    "Represents a motion.",
+    section("exampleSection", "Example", '<a href="Run_Motion_Example_VB.htm">Run Motion (VBA)</a>'),
+  ),
   "sldworksapi/ReleaseNotes-sldworksapi.html": page(
     "Release Notes",
     "",
@@ -239,33 +289,29 @@ const PAGES: Record<string, { title: string; html: string }> = {
 };
 
 describe("the converted corpus", () => {
-  const directory = fs.mkdtempSync(path.join(os.tmpdir(), "sw-convert-"));
-  const source = path.join(directory, "pages");
-  const root = path.join(directory, "corpus");
-  afterAll(() => fs.rmSync(directory, { recursive: true, force: true }));
+  let tools: SolidWorksTools;
 
-  for (const [name, topic] of Object.entries(PAGES)) {
-    const file = path.join(source, `${name}.json`);
-    fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, JSON.stringify(topic));
-  }
-  new CorpusWriter("2026", source, root).run();
-  const pages = interfacePages(root);
-  const examples = buildExamples(pages);
-  const enums = buildEnumMembers(root);
-  const derived = {
-    "_enum_members.json": enums,
-    "_examples.json": examples,
-    "_usages.json": buildUsages(pages, Object.keys(enums), examples),
-    "_guides.json": buildGuides(root),
-  };
-  for (const [name, data] of Object.entries(derived)) {
-    fs.writeFileSync(path.join(root, name), JSON.stringify(data));
-  }
-  const tools = new SolidWorksTools(new DataStore(root));
+  beforeAll(() => {
+    const source = temporaryRoot(Object.fromEntries(Object.entries(PAGES).map(([name, topic]) => [`${name}.json`, topic])));
+    const root = temporaryRoot();
+    new CorpusWriter("2026", source, root).run();
+    const pages = interfacePages(root);
+    const examples = buildExamples(pages);
+    const enums = buildEnumMembers(root);
+    const derived = {
+      "_enum_members.json": enums,
+      "_examples.json": examples,
+      "_usages.json": buildUsages(pages, Object.keys(enums), examples),
+      "_guides.json": buildGuides(root),
+    };
+    for (const [name, data] of Object.entries(derived)) {
+      fs.writeFileSync(path.join(root, name), JSON.stringify(data));
+    }
+    tools = new SolidWorksTools(new DataStore(root));
+  });
 
   it("documents members with signature, parameters, release and examples", () => {
-    const { content, url } = tools.get_page({ id: "IApp.GetFoo" });
+    const { content, url } = tools.getPage({ id: "IApp.GetFoo" });
     expect(url).toBe(`https://help.solidworks.com/2026/english/api/sldworksapi/${reference("sldworks", "IApp.GetFoo")}`);
     expect(content).toBe(
       [
@@ -273,15 +319,16 @@ describe("the converted corpus", () => {
         "## Signature", "", "```csharp", "System.Object GetFoo(System.String Name, System.Int32 Kind)", "```", "",
         "## Parameters", "", "- `Name` (System.String): Its name", "- `Kind` (System.Int32): As defined in swKind_e", "",
         "## Return Value", "", "Foo or Nothing", "",
-        "## Availability", "", "SOLIDWORKS 2024 SP1 and later", "",
+        "## Availability", "", "SOLIDWORKS 2024 SP1, Revision Number 32.1", "",
         "## Examples", "",
         "- [Get Foo (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Foo_Example_VB.htm)", "",
         "## Guides", "", "- Units", "",
       ].join("\n"),
     );
-    expect(tools.lookup_method({ interface: "App", member: "getfoo", format: "json" }).data).toMatchObject({
+    expect(tools.lookupMethod({ interface: "App", member: "getfoo", format: "json" }).data).toMatchObject({
       type: "method",
       since: "2024 SP1",
+      availability: "SOLIDWORKS 2024 SP1, Revision Number 32.1",
       return_type: "System.Object",
       parameters: [
         { name: "Name", type: "System.String", description: "Its name" },
@@ -291,20 +338,26 @@ describe("the converted corpus", () => {
   });
 
   it("tells how to get an object from its accessors, whatever their capitalization", () => {
-    expect(tools.find_usages({ name: "IFoo" }).returns).toMatchObject({ members: [{ id: "IApp.GetFoo" }] });
-    expect(tools.get_page({ id: "IFoo" }).content).toContain("## How to get this object\n\n- `IApp.GetFoo`: Gets an IFoo.");
+    expect(tools.findUsages({ name: "IFoo" }).returns).toMatchObject({ members: [{ id: "IApp.GetFoo" }] });
+    expect(tools.getPage({ id: "IFoo" }).content).toContain("## How to get this object\n\n- `IApp.GetFoo`: Gets an IFoo.");
   });
 
   it("documents events, dated by the release notes", () => {
-    const event = tools.get_page({ id: "DAppEvents_FooNotifyEventHandler" });
+    const event = tools.getPage({ id: "DAppEvents_FooNotifyEventHandler" });
     expect(event.type).toBe("event");
     expect(event.content).toContain("- `Kind` (System.Int32): As defined in swKind_e");
-    expect(event.content).toContain("SOLIDWORKS 2026 SP2 and later");
-    expect(tools.find_usages({ name: "swKind_e" }).accepts).toMatchObject({ total: 2 });
+    expect(event.content).toContain("Listed as new in SOLIDWORKS 2026 SP2 by the release notes.");
+    expect(tools.findUsages({ name: "swKind_e" }).accepts).toMatchObject({ total: 2 });
+  });
+
+  it("links examples to the folder of their part of the help", () => {
+    const url = "https://help.solidworks.com/2026/english/api/swmotionstudyapi/Run_Motion_Example_VB.htm";
+    expect(tools.getPage({ id: "IMotion" }).content).toContain(`- [Run Motion (VBA)](${url})`);
+    expect(tools.getExamples({ query: "run motion" }).examples).toMatchObject([{ title: "Run Motion (VBA)", url }]);
   });
 
   it("documents enums", () => {
-    expect(tools.get_enum_values({ enum: "swKind_e" }).values).toEqual([
+    expect(tools.getEnumValues({ enum: "swKind_e" }).values).toEqual([
       { member: "swKindBig", value: "16", description: "Big one" },
       { member: "swKindSmall", value: null, description: "Small one" },
       { member: "swKindSet", value: null, description: 'See "System Options > Foo".' },
@@ -312,26 +365,26 @@ describe("the converted corpus", () => {
   });
 
   it("has a guide for each page of settings", () => {
-    const setting = tools.get_page({ id: "System Options > Foo" });
+    const setting = tools.getPage({ id: "System Options > Foo" });
     expect(setting.url).toBe("https://help.solidworks.com/2026/english/api/swconst/SO_Foo.htm");
     expect(setting.content).toContain("| Show foos | IApp::GetToggle(swKind_e.swKindSet) |");
-    expect(tools.list_names({ docset: "swconst", kind: "guide" }).names).toEqual(["System Options > Foo"]);
-    expect(tools.search_api({ query: "show foos option", limit: 1 }).results).toMatchObject([{ doc: { id: "System Options > Foo" } }]);
+    expect(tools.listNames({ docset: "swconst", kind: "guide" }).names).toEqual(["System Options > Foo"]);
+    expect(tools.searchApi({ query: "show foos option", limit: 1 }).results).toMatchObject([{ doc: { id: "System Options > Foo" } }]);
   });
 
   it("knows its release", () => {
-    expect(tools.list_docsets({}).solidworks_version).toBe("2026");
-    expect(tools.get_page({ id: "Release Notes 2026" }).content).toContain("## Service Pack 2");
+    expect(tools.listDocsets().solidworks_version).toBe("2026");
+    expect(tools.getPage({ id: "Release Notes 2026" }).content).toContain("## Service Pack 2");
   });
 
   it("reports members newer than the release code must run on", () => {
     const code = "Dim app As SldWorks.App\nDim foo As Object\nSet foo = app.GetFoo(\"a\", 1)";
-    expect(tools.check_code({ code }).issues).toEqual([]);
-    expect(tools.check_code({ code, version: "2024 SP1" }).issues).toEqual([]);
-    expect(tools.check_code({ code, version: "2024" }).issues).toMatchObject([
+    expect(tools.checkCode({ code }).issues).toEqual([]);
+    expect(tools.checkCode({ code, version: "2024 SP1" }).issues).toEqual([]);
+    expect(tools.checkCode({ code, version: "2024" }).issues).toMatchObject([
       { kind: "not_available", symbol: "IApp.GetFoo", line: 3 },
     ]);
-    expect(tools.check_code({ code, version: "latest" }).error).toBe("Invalid arguments");
+    expect(tools.checkCode({ code, version: "latest" }).error).toBe("Invalid arguments");
   });
 });
 

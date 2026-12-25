@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Path and filename of the block definition file",
  "remarks": "The file can be either a native SOLIDWORKS block file (.sldblk) or a non-native SOLIDWORKS file (.dxf or .dwg).\n\nThis method gets the name of the file with which this block definition is associated, regardless of whether or not the link is enabled. SOLIDWORKS continues to store the name of the file if the link is disabled. Use ISketchBlockDefintion::LinkToFile to determine if the block definition is linked to a file.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": [
   "ISketchBlockDefinition.Save"

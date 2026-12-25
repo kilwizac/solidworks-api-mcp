@@ -30,7 +30,7 @@ void ViewZoomTo2(System.Double X1, System.Double Y1, System.Double Z1, System.Do
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

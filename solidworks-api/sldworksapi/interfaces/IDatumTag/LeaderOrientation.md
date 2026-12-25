@@ -30,4 +30,4 @@ Although you get or set this property at any time, this property only applies to
 
 ## Availability
 
-SOLIDWORKS 2006 SP4 and later
+SOLIDWORKS 2006 SP4, Revision Number 14.4

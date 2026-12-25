@@ -25,7 +25,7 @@ Array of the faces adjacent to this vertex
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12.2
 
 ## Examples
 

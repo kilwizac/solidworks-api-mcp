@@ -25,7 +25,7 @@ True if the datum target area is displayed, false if it is not
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## See Also
 

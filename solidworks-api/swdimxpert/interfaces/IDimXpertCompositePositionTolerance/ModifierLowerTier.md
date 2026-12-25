@@ -30,4 +30,4 @@ The second row of the Geometric Tolerance Properties dialog comes into play for 
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

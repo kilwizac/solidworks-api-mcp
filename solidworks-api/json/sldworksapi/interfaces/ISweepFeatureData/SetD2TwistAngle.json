@@ -23,6 +23,8 @@
  ],
  "returns": "",
  "remarks": "This property is valid only if:\n- ISweepFeatureData::TwistControlType is set to swTwistControlType_e.swTwistControlConstantTwistAlongPath.\n- ISweepFeatureData::Direction is set to swSweepDirection_e.swSweepBidirectional.\n\nIn the Sweep PropertyManager, you can specify revolutions, degrees, or radians. To specify Angle, you must convert revolutions and degrees to radians:\n\n1 revolution = 360 degrees = 2*pi = 6.28319 radians\n\nSee Accessing Selections that Define Features for additional details.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
+ "example_notes": "See the ISweepFeatureData examples.",
  "examples": [],
  "related": [
   "ISweepFeatureData.GetD2TwistAngle",

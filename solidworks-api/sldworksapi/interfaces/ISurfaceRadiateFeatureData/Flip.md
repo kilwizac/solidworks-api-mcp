@@ -30,11 +30,11 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP2 and later
+SOLIDWORKS 2001Plus SP2, Revision Number 10.2
 
 ## Examples
 
-See the examples.
+See the ISurfaceRadiateFeatureData examples.
 
 ## See Also
 

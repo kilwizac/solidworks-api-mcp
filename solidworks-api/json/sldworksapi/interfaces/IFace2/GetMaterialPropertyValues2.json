@@ -29,6 +29,7 @@
  ],
  "returns": "Array of material property values of the material for this face (see Remarks)",
  "remarks": "The material property values returned include the color (R,G,B values), reflectivity (ambient, diffuse, specular, shininess), transparency, and emission.\n\nIf you set Config_opt to swThisConfiguration or swAllConfiguration, then pass Nothing because Config_names is ignored.\n\nThe format of material_values is an array of doubles:\n\n[ R, G, B, Ambient, Diffuse, Specular, Shininess, Transparency, Emission ]",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "IFace2.IGetMaterialPropertyValues2",

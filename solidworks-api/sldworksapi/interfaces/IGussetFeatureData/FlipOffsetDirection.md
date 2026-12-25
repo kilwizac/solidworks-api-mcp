@@ -26,4 +26,4 @@ True to flip the offset direction, false to not
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

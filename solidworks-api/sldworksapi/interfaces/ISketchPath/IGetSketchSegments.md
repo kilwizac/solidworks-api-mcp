@@ -36,7 +36,7 @@ Before calling this method, call ISketchPath::GetSketchSegmentCount to get the v
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4
 
 ## See Also
 

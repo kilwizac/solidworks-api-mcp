@@ -32,8 +32,8 @@ Call IEndCapFeatureData::ChamferDistance to set the chamfer distance or fillet r
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 
-See the examples.
+See the IEndCapFeatureData examples.

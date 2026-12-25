@@ -6,6 +6,8 @@ categories: [documents]
 
 # System Options > Export
 
+[Picture on the help page: SO_Export.gif]
+
 File Format Setting
 
 IGES 5.3 (valid only for parts or assemblies)

@@ -29,7 +29,7 @@ True if the sheets are reordered per their position in NewSheetList, false if no
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

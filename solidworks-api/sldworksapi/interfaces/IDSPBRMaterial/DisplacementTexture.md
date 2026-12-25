@@ -30,4 +30,4 @@ For more information about this property, search for "displacement texture map" 
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

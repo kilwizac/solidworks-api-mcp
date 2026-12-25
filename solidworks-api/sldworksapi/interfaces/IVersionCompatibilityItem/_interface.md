@@ -13,4 +13,4 @@ Describes a reason a document cannot be saved to the file format of a previous v
 
 ## Availability
 
-SOLIDWORKS 2026 SP3 and later
+Listed as new in SOLIDWORKS 2026 SP3 by the release notes.

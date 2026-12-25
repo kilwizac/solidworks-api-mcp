@@ -40,7 +40,7 @@ This method returns false if the column is not a user-defined column, and no act
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision Number 12
 
 ## See Also
 

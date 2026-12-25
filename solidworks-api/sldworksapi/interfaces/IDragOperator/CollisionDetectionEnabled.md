@@ -26,7 +26,7 @@ True if collision detection is enabled, false if it is disabled
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

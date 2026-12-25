@@ -31,7 +31,9 @@ Array of doubles (see Remarks)
 
 The return value is the following array of doubles:
 
+```
 [ color, lineType, lineStyle, lineWeight, startPt[3], endPt[3] ]
+```
 
 where:
 
@@ -45,7 +47,7 @@ where:
 
 ## Availability
 
-SOLIDWORKS 2008 SP3 and later
+SOLIDWORKS SP3, Revision Number 16.3
 
 ## Examples
 

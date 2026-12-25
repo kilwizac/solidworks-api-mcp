@@ -40,7 +40,11 @@ You can call this method at any time to change the position of existing path poi
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
+
+## Examples
+
+See IRevisionCloud examples.
 
 ## See Also
 

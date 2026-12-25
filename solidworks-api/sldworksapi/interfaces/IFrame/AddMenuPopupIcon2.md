@@ -54,7 +54,7 @@ CustomNames is a semi-colon separated list of the names of the custom feature ty
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

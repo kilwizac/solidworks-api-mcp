@@ -26,7 +26,7 @@ Rotational angle in radians
 
 ## Availability
 
-SOLIDWORKS 2009 SP5 and later
+SOLIDWORKS 2009 SP5, Revision Number 17.5
 
 ## Examples
 

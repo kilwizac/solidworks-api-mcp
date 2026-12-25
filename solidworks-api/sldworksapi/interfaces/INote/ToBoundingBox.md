@@ -30,4 +30,4 @@ See the SOLIDWORKS Help for information about the To bounding box option.
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0

@@ -34,4 +34,4 @@ Use ISelectionMgr::CreateCallout2 to set the properties of the callout. Then use
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision number 14.0

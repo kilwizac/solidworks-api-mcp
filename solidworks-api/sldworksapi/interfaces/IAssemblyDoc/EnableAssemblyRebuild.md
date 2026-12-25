@@ -26,7 +26,7 @@ True to suspend rebuilding the assembly, false to rebuild the assembly (false is
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13
 
 ## Examples
 

@@ -23,6 +23,7 @@
  ],
  "returns": "True if the region is added to the end of the Region parameters table, false if not",
  "remarks": "The values in the array specified for HelixPointValue depends on the type of variable-pitch helix:\n\n| Helix type | Array of doubles in this order |\n|---|---|\n| Pitch and revolution | Pitch, number of revolutions, 0, diameter |\n| Height and revolution | Height, number of revolutions, 0, diameter |\n| Height and pitch | Height, pitch, 0, diameter |\n\nNOTE: You must specify 0 for any element that SOLIDWORKS calculates.\n\nTo insert a record at a specific index in the Region parameters table (i.e., between existing records) of this variable-pitch helix, use IHelixFeatureData::InsertRecord.",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Create and Modify Variable-pitch Helix (C#)",

@@ -33,7 +33,7 @@ To see this comment, use IFeatureManager::UpdateFeatureTree to rebuild the Featu
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

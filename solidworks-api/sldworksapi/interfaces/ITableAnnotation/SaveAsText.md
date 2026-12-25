@@ -43,7 +43,7 @@ NOTE: Although you can save a table as a text file for use with other applicatio
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

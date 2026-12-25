@@ -33,7 +33,7 @@ If this edge does not belong to the face that is passed as an argument, unpredic
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

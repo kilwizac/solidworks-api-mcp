@@ -28,6 +28,7 @@
  ],
  "returns": "True if the transform was set and solved, false if not",
  "remarks": "If making multiple calls to this method, consider using IDragOperator::Drag, which is more efficient because it reuses the solver. However, DragOperator::Drag does not support clash detection or dynamic clearance.\n\nThe transform specified must be in relation to the root component. See IConfiguration::GetRootComponent or IConfiguration::IGetRootComponent2.\n\nSOLIDWORKS moves the destination component, or any component above it in the assembly tree, so that the destination component's transform is set to the desired one. Transforming an object using this method can cause SOLIDWORKS to transform other mated or constrained objects.\n\nAfter you have changed a component's transform, you can call IAssemblyDoc::UpdateBox to avoid clipping in shaded display mode.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
  "examples": [],
  "related": [
   "IComponent2.GetTotalTransform",

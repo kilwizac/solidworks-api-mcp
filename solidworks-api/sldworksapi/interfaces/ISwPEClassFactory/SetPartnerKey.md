@@ -6,7 +6,7 @@ returns: System.Int32
 docset: sldworksapi
 deprecated: false
 since_version: 2021 SP0
-categories: [documents, parts]
+categories: [documents]
 ---
 
 # ISwPEClassFactory.SetPartnerKey
@@ -43,4 +43,4 @@ TokenObject is for future use only.
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

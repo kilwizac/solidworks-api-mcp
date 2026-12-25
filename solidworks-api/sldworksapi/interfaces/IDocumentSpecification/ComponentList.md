@@ -30,7 +30,7 @@ Use IDocumentSpecification::Selective to specify to load only selected component
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SolildWorks 2008 FCS, Revision Number 16.0
 
 ## Examples
 

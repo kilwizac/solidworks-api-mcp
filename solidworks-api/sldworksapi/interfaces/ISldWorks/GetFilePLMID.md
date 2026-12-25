@@ -33,4 +33,4 @@ This method is valid only for SOLIDWORKS Design connected to the 3DEXPERIENCE pl
 
 ## Availability
 
-SOLIDWORKS 2022 SP3 and later
+SOLIDWORKS 2022 SP03, Revision Number 30.3

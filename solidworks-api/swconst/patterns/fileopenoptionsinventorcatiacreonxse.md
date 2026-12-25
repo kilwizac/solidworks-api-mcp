@@ -16,7 +16,9 @@ Select Tools > Options > System Options > Import > File Format > Inventor/Catia 
 2. In Files of type, select Inventor (Part or Assembly), Catia V5, ProE/Creo (Part or Assembly), Unigraphics/NX, or Solid Edge (Part or Assembly).
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileOpenOptionsInventorCatiaCreoNXSE.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Entities to Read From 3rd Party CAD Files - Solid Body | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swImportSolidBody); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swImportSolidBody, <OnFlag>) | Boolean value |  |
 | Entities to Read From 3rd Party CAD Files - Surface Body | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swImportSurfaceBody); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swImportSurfaceBody, <OnFlag>) | Boolean value |  |

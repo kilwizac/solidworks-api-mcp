@@ -25,7 +25,7 @@ True to display only the bodies included in the SpeedPak configuration, false to
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## Examples
 

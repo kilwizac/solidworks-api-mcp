@@ -23,6 +23,7 @@
  ],
  "returns": "True if the center mark specified by Index is detached, false if not",
  "remarks": "This method is available to center marks in a center mark set and center marks in an array of center marks.\n\nUse:\n- ICenterMark::IsGrouped to determine if the center mark is in a center mark set (i.e., a linear or circular pattern).\n- ICenterMark::GroupCount to get a valid value for Index for a center mark in a center mark set.\n\nUse ICenterMark::ReattachToCenterMarkGroup to reattach a detached center mark in a center mark set. You cannot reattach a detached center mark that is not in a center mark set.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Get and Set Center Mark Set (C#)",

@@ -59,6 +59,7 @@
  ],
  "returns": "",
  "remarks": "The concept of match means that the caller tells the boolean operator beforehand which faces can be considered to coincide. Basically the caller performs part of the boolean operation.\n\nSometimes the application knows that two faces match because of the way the bodies are constructed; i.e., the application knows which faces are intended to match.\n\nHaving a list of matching face pairs may allow the matched boolean operator to resolve other geometric operations that otherwise it would not be able to work out. In general, providing matched faces speeds up the boolean operation and makes results more reliable.\n\nThe arguments FaceList1 and FaceList2 arguments can be empty lists. If matching face pairs are passed in, these faces must match such that:\n- the surface geometry is coinciding.\n- for each edge in a face, there is an edge in the other face that coincides.\n\nIf MatchingTolerance is less than 1.0e-8 or 0.0, then a default tolerance of 2.0e-6 is used. You decide the tolerance value based on the similarities and subtle differences between the two bodies.\n\nThis method supports multibody parts.",
+ "availability": "SOLIDWORKS 2008 SP1, Revision Number 16.1",
  "examples": [],
  "related": [
   "IBody2.MatchedBoolean4"

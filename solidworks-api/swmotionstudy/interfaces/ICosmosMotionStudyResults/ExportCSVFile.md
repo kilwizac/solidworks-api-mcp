@@ -30,4 +30,4 @@ True if the plot is exported to a .csv file, false if not
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

@@ -31,7 +31,7 @@ Array of 5 doubles containing the (x,y,z) coordinates and the (u,v) parameters o
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

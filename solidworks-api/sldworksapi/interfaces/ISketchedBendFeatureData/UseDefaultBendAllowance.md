@@ -26,9 +26,11 @@ True uses the default bend allowance, false does not
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
+
+See ISketchedBendFeatureData examples.
 
 - [Change Bend Radius of Sketched Bend (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm)
 - [Set Custom Bend Deduction (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Custom_Bend_Deduction_Example_VB.htm)

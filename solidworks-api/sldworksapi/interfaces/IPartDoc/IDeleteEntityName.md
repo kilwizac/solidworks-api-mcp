@@ -37,7 +37,7 @@ Entity names are kept with the part document, so this method resides on the IPar
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

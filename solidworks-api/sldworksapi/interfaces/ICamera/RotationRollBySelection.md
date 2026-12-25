@@ -26,7 +26,7 @@ True if you can select the camera's rotation roll, false if not
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15
 
 ## See Also
 

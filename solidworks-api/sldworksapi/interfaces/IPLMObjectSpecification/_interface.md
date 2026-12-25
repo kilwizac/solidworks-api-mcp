@@ -13,7 +13,7 @@ Allows access to a SOLIDWORKS Design connected to the 3DEXPERIENCE platform docu
 
 ## Availability
 
-SOLIDWORKS 2020 SP3.1 and later
+Listed as new in SOLIDWORKS 2020 SP3.1 by the release notes.
 
 ## Examples
 

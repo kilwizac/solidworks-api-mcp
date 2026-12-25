@@ -6,7 +6,7 @@ returns: System.Int32
 docset: sldworksapi
 deprecated: false
 since_version: 2005 SP0
-categories: [features, parts]
+categories: [features]
 ---
 
 # IPartingSurfaceFeatureData.GetPartingLinesCount
@@ -29,7 +29,7 @@ Call this method before calling IPartingSurfaceFeatureData::IGetPartingLines.
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

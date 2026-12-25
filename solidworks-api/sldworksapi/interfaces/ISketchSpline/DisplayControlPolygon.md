@@ -32,7 +32,7 @@ If the spline is not smooth after dragging a node of the control polygon, use IS
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

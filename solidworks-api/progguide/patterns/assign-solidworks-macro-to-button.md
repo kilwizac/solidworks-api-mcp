@@ -14,16 +14,16 @@ When you create a SOLIDWORKS macro, you can assign a bitmap to a macro button on
 ## To assign a macro to a button:
 1. With a document open, click Tools > Customize.
 2. In the dialog box, on the Commands tab:
-  1. Select Macro in Categories.
-  2. Under Buttons, drag the New Macro Button to any toolbar or the CommandManager in SOLIDWORKS.
+  a. Select Macro in Categories.
+  b. Under Buttons, drag the New Macro Button to any toolbar or the CommandManager in SOLIDWORKS.
 3. In the Customize Macro Button dialog box:
-  1. Under Appearance:
+  a. Under Appearance:
 1. Click Choose Image.
 2. In the Icon path dialog box, select a bitmap image (*.bmp), then click Open.
    NOTE: The SOLIDWORKS installation provides bitmap images to use as custom buttons. These are located in install_dir/data/user macro icons. Select Thumbnail to see the image in the Icon path dialog box.
 3. Type a Tooltip and Prompt message, which should provide a brief description of the function of the tool on the status bar. Both the ToolTip and message are displayed when the pointer is on the bitmap.
-  2. Under Action:
-    1. Click and navigate to the folder where the macro is stored.
+  b. Under Action:
+    1. Click [Picture on the help page: BROWSE.GIF] and navigate to the folder where the macro is stored.
     2. In the Macro Path dialog:
 1. Select SW VBA Macros (*.swp) if adding a VBA macro (selected by default).
    - or -
@@ -34,7 +34,7 @@ When you create a SOLIDWORKS macro, you can assign a bitmap to a macro button on
     3. Select the macro that you want to assign to the button.
     4. Click Open.
 
-  3. Click OK.
+  c. Click OK.
 
 4. Click OK to close the Customize dialog box.
 

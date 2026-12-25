@@ -30,13 +30,13 @@ Use this property to set the type of feature to dimension. For example, if you s
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 
-- [Get and Set Pattern Example (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Pattern_Example_CSharp.htm)
-- [Get and Set Pattern Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Pattern_Example_VBNET.htm)
-- [Get and Set Pattern Example (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Pattern_Example_VB.htm)
+- [Get and Set Pattern Example (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Pattern_Example_CSharp.htm)
+- [Get and Set Pattern Example (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Pattern_Example_VBNET.htm)
+- [Get and Set Pattern Example (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Pattern_Example_VB.htm)
 
 ## See Also
 

@@ -26,11 +26,11 @@ True to a centroid, false to use a reference point
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 
-See the examples.
+See the ISketchPatternFeatureData examples.
 
 ## See Also
 

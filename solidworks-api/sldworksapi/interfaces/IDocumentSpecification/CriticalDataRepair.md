@@ -49,4 +49,4 @@ For C++ only, VARIANT_TRUE (-1) automatically repairs the file, and VARIANT_FALS
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0

@@ -17,11 +17,11 @@ A PMI datum target consists of a target symbol and a target area.
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+Listed as new in SOLIDWORKS 2019 SP0 by the release notes.
 
 ## Examples
 
-See the example.
+See the IAnnotation::GetPMIData example.
 
 ## Accessors
 

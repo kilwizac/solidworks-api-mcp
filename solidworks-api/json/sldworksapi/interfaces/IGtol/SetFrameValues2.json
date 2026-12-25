@@ -48,6 +48,7 @@
  ],
  "returns": "True if frame values are set, false if not",
  "remarks": "This method is valid only if this Gtol was created in a version of SOLIDWORKS earlier than 2022.\n\nBefore calling this method, call:\n- IGtol::SetFrameSymbols2 to specify the GTol symbol for this frame.\n- IGtol::GetFrameCount to specify FrameNumber.\n\nGeometric tolerance and material condition symbols are defined in C:\\ProgramData\\SolidWorks\\SolidWorks 20nn\\lang\\english\\gtol.sym. Inspect this file as you specify Datum1, Datum2, and Datum3 in <LibraryName-SymbolName> format.\n\nFor example, for datum tags A, B, and C:\n\n```\n   bRet = aGTol.SetFrameValues2(1, \"0.2\", \"\", \"B-A-C<MOD-MMC>\", \"B<MOD-MMC>-C<MOD-LMC>\", \"C<MOD-MMC>-A\")\n```\n\nsets the first symbol frame of this GTol with:\n- Tolerance 1 = 0.2\n- Primary datum = B-A-C<MOD-MMC>\n- Secondary datum = B<MOD-MMC>-C<MOD-LMC>\n- Teritiary datum = C<MOD-MMC>-A",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Insert GTol (VBA)",

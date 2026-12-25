@@ -32,4 +32,4 @@ Scale if more pronounced for low amplitude values. Radius also affects the patte
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

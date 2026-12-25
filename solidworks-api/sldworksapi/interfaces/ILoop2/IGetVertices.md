@@ -33,7 +33,7 @@ The help page gives `Vertices` as `out`; the SOLIDWORKS type library defines `re
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number
 
 ## See Also
 

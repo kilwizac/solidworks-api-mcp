@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Array of 6 doubles representing the extents of the bounding box (see Remarks)",
  "remarks": "The X,Y,Z points returned by SOLIDWORKS are the lower and upper diagonal corners which bound the body with the box sides parallel to the X, Y and Z axes. The box dimensions returned by SOLIDWORKS enclose the body and are typically close to the minimum possible size (this is typical, but not always true).\n\nThe return value is an array of doubles as follows:\n\n[ XCorner1, YCorner1, ZCorner1, XCorner2, YCorner2, ZCorner2 ]\n\nIMPORTANT: The values returned are approximate and should not be used for comparison or calculation purposes. Furthermore, the bounding box may vary after rebuilding the model.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Cut Body in Half Using Macro Feature (VBA)",

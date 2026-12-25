@@ -32,4 +32,8 @@ To see the effects of changing the tolerance type, use IModelDoc2::GraphicsRedra
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
+
+## Examples
+
+See IDimensionTolerance examples.

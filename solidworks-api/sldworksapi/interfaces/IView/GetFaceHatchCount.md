@@ -31,7 +31,7 @@ To get the number of solid hatches in a detail, broken, or crop view, use IView:
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

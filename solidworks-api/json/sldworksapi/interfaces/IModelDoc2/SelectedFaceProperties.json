@@ -67,6 +67,7 @@
  ],
  "returns": "True if face properties successfully changed, false if not",
  "remarks": "To see a color change, you must:\n1. Specify the reflectivity properties (Diffuse, Specular, Shininess (1.0 - Specular spread/Blurriness)), each with a value greater than 0.0 and less than or equal to 1.0.\n2. Specify Ambient, Transparency and Emission, each with a value between 0.0 and 1.0, inclusive.\n3. Refresh the graphics area after calling this method.\n\nYou can use the FaceName argument to set the name for this face.\n\nIf the face has a name, then this method does not change the name and returns false. This behavior is intended to prevent a program from renaming a face that is referenced in some other location.\n\nFor example, if an assembly contains a mate to a face on a part, then a name is automatically assigned to that face. If you change that name, then there is no guarantee that the mate will still be valid. Therefore, when using entity names, you should first check to see if the entity is already named, and, if so, use the existing name. If no name exists for the face, then you can assign the face a name.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Change Color of Face (VBA)",

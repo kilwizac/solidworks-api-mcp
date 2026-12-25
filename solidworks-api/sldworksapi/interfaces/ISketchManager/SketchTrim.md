@@ -52,7 +52,7 @@ See the Trim Entities topic in the SOLIDWORKS help for more information about tr
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

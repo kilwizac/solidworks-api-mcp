@@ -39,7 +39,7 @@ This method gets the name of the material database and an entry in the material 
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Pointer to DIBSECTION for image",
  "remarks": "The image type and resolution can be controlled interactively under TIFF export options.\n\nIf TIFF export is set to screen, then the output from this method is based on the current screen resolution. If it's set to print, then the output is based on the DPI specified in the TIFF options dialog.\n\nThe memory for the image bits (DIBSECTION.dsBm.bmBits) and this structure are allocated by the SOLIDWORKS Design application and must be deleted by the caller. For more information, see the description of Bitmap structures and DIBSECTION in Microsoft Help.\n\nNOTE: This method is only available through early binding and with 64-bit versions of the SOLIDWORKS Design software.",
+ "availability": "SOLIDWORKS 2006 SP2, Revision Number 14.2",
  "examples": [
   {
    "title": "Get Names of Components, Window Handles, and DIBSECTIONs (C#)",

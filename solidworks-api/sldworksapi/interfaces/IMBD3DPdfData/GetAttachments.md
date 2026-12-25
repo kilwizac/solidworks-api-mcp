@@ -25,7 +25,7 @@ Array of strings of the fully qualified paths of the files to include as attachm
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## See Also
 

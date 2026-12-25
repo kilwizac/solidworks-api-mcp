@@ -34,4 +34,4 @@ If the user has edited the text in the text box and then clicks the arrow to sho
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

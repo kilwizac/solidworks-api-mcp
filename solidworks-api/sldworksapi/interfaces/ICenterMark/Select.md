@@ -30,4 +30,4 @@ True if the center mark is selected, false if not
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0

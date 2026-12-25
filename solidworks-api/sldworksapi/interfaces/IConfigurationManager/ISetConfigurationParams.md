@@ -43,7 +43,7 @@ if unsuccessful
 
 ## Availability
 
-SOLIDWORKS 2004 SP3 and later
+SOLIDWORKS 2004 SP3, Revision Number 12.3
 
 ## See Also
 

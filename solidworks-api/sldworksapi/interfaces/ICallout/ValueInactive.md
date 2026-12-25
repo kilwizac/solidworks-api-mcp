@@ -30,7 +30,7 @@ True if the value in this row cannot be modified, false if it can
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15
 
 ## Examples
 

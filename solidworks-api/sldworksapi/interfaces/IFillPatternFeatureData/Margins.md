@@ -26,11 +26,11 @@ Distance between the fill boundary and the outermost pattern instance in the lay
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 
-See the example.
+See the IFillPatternFeatureData example.
 
 ## See Also
 

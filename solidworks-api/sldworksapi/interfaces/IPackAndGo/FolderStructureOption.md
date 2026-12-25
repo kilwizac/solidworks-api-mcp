@@ -26,7 +26,7 @@ Folder structure as defined by swPackAndGoFolderOptions_e
 
 ## Availability
 
-SOLIDWORKS 2025 SP1 and later
+SOLIDWORKS 2025 SP01, Revision Number 33.1
 
 ## See Also
 

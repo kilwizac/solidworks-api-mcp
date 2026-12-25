@@ -35,7 +35,7 @@ To insert a Task Pane view window, use this method to create your Task Pane view
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

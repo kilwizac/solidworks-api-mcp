@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Name of this component",
  "remarks": "This property returns a name that includes an instance number. For example:\n\nPart1-1\n\nindicates that this is the first instance of the Part1 Component2. If you are examining a component that is within a subassembly, then this property returns a name that includes the full hierarchical path of component names. For example:\n\nsubAssem1-2/Part1-1\n\nindicates that this component (Part1) is the first instance within the subAssem1 Component2. It also shows that the second instance of subAssem1 is referenced.\n\nIf you are setting the name of a component:\n- Before executing a name change, this property checks the swExtRefUpdateCompNames setting. If swExtRefUpdateCompNames is true, then the name change fails; if swExtRefUpdateCompNames is false, then the name change succeeds. Use ISldWorks::GetUserPreferenceToggle to change the swExtRefUpdateCompNames setting. Also, remember that some special characters are reserved by SOLIDWORKS, so be sure to use valid characters in the new name.\n- The component must be selected.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Add Component and Mate (C++)",

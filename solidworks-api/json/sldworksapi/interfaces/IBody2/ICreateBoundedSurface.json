@@ -34,6 +34,7 @@
  ],
  "returns": "",
  "remarks": "Before you use this method, you must call one of the base surface creation methods, such as IBody2::ICreateBsplineSurface.\n\nThe UOpt and VOpt arguments allow the application to supply parameter range information so that a bounded surface can be made up from part of the base surface. If UOpt and VOpt are both set to false, then SOLIDWORKS uses the entire parameter ranges. This method fails for surfaces with infinite parameter ranges.\n\nUvParams contains 4 doubles describing the UV parameter ranges.\n\n| U parameter range | uvData[0] and uvData[1]; UvData[0] must be less than uvData[1] |\n|---|---|\n| V parameter range | uvData[2] and uvData[3]; UvData[2] must be less than uvData[3] |\n\nTo construct a solid body from bounded surfaces, call IPartDoc::ICreateNewBody2 first, which arranges for a placeholder for this bounded surface.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IBody2.CreateBoundedSurface"

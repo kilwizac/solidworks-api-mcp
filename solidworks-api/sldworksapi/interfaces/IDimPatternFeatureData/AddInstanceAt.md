@@ -36,7 +36,7 @@ By default, this pattern instance inherits the default values of the parent sket
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

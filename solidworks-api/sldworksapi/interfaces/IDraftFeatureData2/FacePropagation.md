@@ -26,4 +26,4 @@ Face propagation type as defined in swDraftFacePropagationType
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

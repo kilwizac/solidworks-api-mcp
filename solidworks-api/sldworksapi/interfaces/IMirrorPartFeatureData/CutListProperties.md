@@ -26,7 +26,7 @@ True to import cut-list properties, false to not
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 

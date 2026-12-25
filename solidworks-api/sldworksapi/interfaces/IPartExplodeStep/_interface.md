@@ -49,7 +49,7 @@ To access explode steps of explode views of assemblies, see IExplodeStep.
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+Listed as new in SOLIDWORKS 2020 SP0 by the release notes.
 
 ## Examples
 

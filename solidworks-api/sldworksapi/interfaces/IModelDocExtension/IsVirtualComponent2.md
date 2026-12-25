@@ -25,7 +25,7 @@ Fully qualified paths to parent assembly components, up to and including the fir
 
 ## Availability
 
-SOLIDWORKS 2008 SP3 and later
+SOLIDWORKS 2008 SP3, Revision Number 16.3
 
 ## See Also
 

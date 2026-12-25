@@ -28,6 +28,7 @@
  ],
  "returns": "",
  "remarks": "If the user can edit the text in the text box, then use this method with IPropertyManagerPage2Handler7::OnComboxEditChanged to find out what is in the text box of the combo box.\n\nWhen this method is called, the control may not yet be updated with the current selection, so the IPropertyManagerPageCombobox::CurrentSelection property is not reliable. To get the current text, use the value of Item that is passed into the method as the argument to IPropertyManagerPageCombobox::ItemText.\n\nIf the user has edited the text in the text box and then clicks the arrow to show or hide the list box of the combo box, and the text in the text box matches the first character in any of the items in the list, then that item is automatically selected in the list and this method is called, indicating that the selected item has changed.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [],
  "related": []
 }

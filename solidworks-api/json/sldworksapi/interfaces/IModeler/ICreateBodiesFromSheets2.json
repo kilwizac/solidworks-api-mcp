@@ -48,7 +48,8 @@
   }
  ],
  "returns": "Error as defined by swSheetSewingError_e",
- "remarks": "It is safest to assume that the maximum number of bodies that can be returned by this method is the number of sheet input bodies. Your code should look like this:\n\naBodies = new IBody2*[lNumSheetBodies];\n\nhres = swModeler->ICreateBodiesFromSheets2(lNumSheetBodies, aSheetBodies, swSewToSheets, 1e-6, &lNumBodies, aBodies, &lErrors);",
+ "remarks": "It is safest to assume that the maximum number of bodies that can be returned by this method is the number of sheet input bodies. Your code should look like this:\n\n```\naBodies = new IBody2*[lNumSheetBodies];\nhres = swModeler->ICreateBodiesFromSheets2(lNumSheetBodies, aSheetBodies, swSewToSheets, 1e-6, &lNumBodies, aBodies, &lErrors);\n```",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": [
   "IModeler.CreateBodiesFromSheets2",

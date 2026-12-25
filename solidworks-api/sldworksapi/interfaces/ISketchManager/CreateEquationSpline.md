@@ -41,11 +41,15 @@ YExpression:
 
 Any function that you can define as a 2D function in the following form:
 
-y-in-the-sketch = f(x-in-the-sketch)
+```
+     y-in-the-sketch = f(x-in-the-sketch)
+```
 
 will appear as a curve in the sketch. For example:
 
-y = sin(x)
+```
+     y = sin(x)
+```
 
 RangeStart and RangeEnd
 
@@ -55,7 +59,9 @@ XOffset:
 
 In the equation:
 
-y = sin(x) [x=0 to 2Pi]
+```
+    y = sin(x) [x=0 to 2Pi]
+```
 
 the start point (0,0) is moved by XOffset in the x direction.
 
@@ -63,13 +69,15 @@ YOffset:
 
 In the equation:
 
-y = sin(x) [x=0 to 2Pi]
+```
+    y = sin(x) [x=0 to 2Pi]
+```
 
 the start point (0,0) is moved by YOffset in the y direction.
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

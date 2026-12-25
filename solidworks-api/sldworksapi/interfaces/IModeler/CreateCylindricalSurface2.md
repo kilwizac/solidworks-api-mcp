@@ -36,7 +36,7 @@ You can trim the resulting surface to generate a sheet body, for example, using 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

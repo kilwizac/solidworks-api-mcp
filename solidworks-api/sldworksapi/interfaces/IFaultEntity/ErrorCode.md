@@ -34,7 +34,7 @@ To determine the value for index, call IFaultEntity::Count before calling this p
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## Examples
 

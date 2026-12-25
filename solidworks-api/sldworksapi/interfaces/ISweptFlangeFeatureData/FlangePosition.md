@@ -26,8 +26,8 @@ Flange position as defined by swSweptFlangePostionTypes_e
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 
-See the examples.
+See the ISweptFlangeFeatureData examples.

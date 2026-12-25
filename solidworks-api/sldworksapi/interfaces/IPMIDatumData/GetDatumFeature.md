@@ -29,8 +29,8 @@ This method is valid only if IPMIDatumData::GetDatumType returns swPMIDatumType_
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## Examples
 
-See the example.
+See the IAnnotation::GetPMIData example.

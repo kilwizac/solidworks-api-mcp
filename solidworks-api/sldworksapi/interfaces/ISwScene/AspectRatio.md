@@ -32,4 +32,4 @@ To change the aspect ratio, set ISwScene::FixedAspectRatio to false and specify:
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0

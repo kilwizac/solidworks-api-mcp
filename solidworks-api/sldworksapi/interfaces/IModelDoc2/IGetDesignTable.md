@@ -31,7 +31,7 @@ To access design tables from a drawing document you must get the IModelDoc2 obje
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

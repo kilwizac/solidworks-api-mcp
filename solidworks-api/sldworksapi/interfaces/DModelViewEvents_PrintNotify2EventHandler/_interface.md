@@ -32,4 +32,4 @@ pDC is the address of an MFC CDC instance, and it can be cast to a CDC*. C++ app
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0

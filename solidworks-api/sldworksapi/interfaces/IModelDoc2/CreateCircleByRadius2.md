@@ -47,7 +47,7 @@ To create a circle using a center point and a point on the circle, see IModelDoc
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -40,23 +40,23 @@ The import to sheet or sheet format Boolean is the same for all sheets that are 
 
 To import all layers on all sheets to drawings sheets in SOLIDWORKS (this is the default behavior):
 
+```
 boolstatus = ImportDxfDwgData.SetImportLayerToSheetFormat (emptyVariant, false)
+```
 
 To import layers "A" and "B" to the drawing sheet and the remaining layers to the sheet format:
 
+```
 boolstatus = ImportDxfDwgData.SetImportLayerToSheetFormat (emptyVariant, True)
-
 layerName(0) = "A"
-
 layerName(1) = "B"
-
 layerVariant = layerName
-
 boolstatus = ImportDxfDwgData.SetImportLayerToSheetFormat ((layerVariant), false)
+```
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

@@ -34,8 +34,8 @@ If the user has edited the text in the text box and then clicks the arrow to sho
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2Handler9 examples.

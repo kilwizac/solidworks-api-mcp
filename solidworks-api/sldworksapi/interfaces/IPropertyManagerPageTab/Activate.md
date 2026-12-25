@@ -29,7 +29,7 @@ You can only use this method to set properties on the PropertyManager page befor
 
 ## Availability
 
-SOLIDWORKS 2009 SP1 and later
+SOLIDWORKS 2009 SP1, Revision Number 17.1
 
 ## Examples
 

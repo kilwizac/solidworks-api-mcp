@@ -29,7 +29,7 @@ Before you can use this method, you must select and activate a sketch. You can u
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

@@ -33,11 +33,11 @@ The model state includes the model's:
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 
-See the examples.
+See the IView3D examples.
 
 ## See Also
 

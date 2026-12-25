@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "0 if the suspended list is empty, 1 if not",
  "remarks": "To add objects to a selection list without preselecting the objects in the user interface:\n1. Call ISelectionMgr::SuspendSelectionList to suspend the current selection list, preserving its contents and starting a new selection list.\n2. To populate a new selection list, call ISelectionMgr::AddSelectionListObject or ISelectionMgr::AddSelectionListObjects.\n   NOTE: To add objects in a selection set to a new selection list, call ISelectionSet::Select.\n3. Call ISelectionMgr::ResumeSelectionList to reinstate the suspended selection list.\n\nTo programmatically preselect objects in the user interface and add them to a selection list, use IModelDocExtension::SelectByID2.\n\nIModelDoc2::ClearSelection2 works like ISelectionMgr::SuspendSelectionList to clear the selection list. Unlike IModelDoc2::ClearSelection2, this method preserves the list for future reinstatement.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [
   {
    "title": "Add Objects to Selection List (C#)",

@@ -25,7 +25,7 @@ True if currently adding items directly to the database, false otherwise
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

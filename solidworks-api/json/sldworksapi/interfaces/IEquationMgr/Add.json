@@ -28,6 +28,7 @@
  ],
  "returns": "Index of the equation; -1 if there was an error",
  "remarks": "The string specified for the equation argument must be formatted as if entered in the SOLIDWORKS Design user interface (that is, you must embed the names of the dimensions in double quotes). For example:\n\n\"N_SPOKES@CirPattern1\" = \"BARLENGTH@Sketch2\" /10\n\nYou can also use the Visual Basic IIf function when specifying a model dimension in the equation argument. For example:\n\n\"D1@Extrude2\" = (IIf(\"D1@Extrude3\">20, 15, 6))+5",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IEquationMgr.Delete",

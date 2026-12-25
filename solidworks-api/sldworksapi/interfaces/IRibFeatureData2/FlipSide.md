@@ -30,8 +30,8 @@ Changing the value of this property does not affect geometry until IFeature::Mod
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 
-See the examples.
+See the IRibFeatureData2 examples.

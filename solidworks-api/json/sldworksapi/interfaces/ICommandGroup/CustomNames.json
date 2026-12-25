@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "String containing the custom names in the CommandGroup (see Remarks)",
  "remarks": "Format CustomNames as a semicolon-separated list of the names of the custom feature types.\n\nThis method is applicable only ifICommandGruop::SelectType is a custom feature type, like swSelATTRIBUTES. For example, if you want a context-sensitive, pop-up menu to appear for an attribute when the user right-clicks the attribute in the FeatureManager design tree, then:\n1. Create the attribute (see IAttributeDef::CreateInstance5)\n2. Set the name of the attribute in ICommandGroup::SelectType.\n3. Set the name of the attribute definition in ICommandGroup::CustomNames.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14",
  "examples": [],
  "related": [
   "ICommandManager.AddContextMenu"

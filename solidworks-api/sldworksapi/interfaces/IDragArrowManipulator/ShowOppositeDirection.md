@@ -26,7 +26,11 @@ True to display the bidirectional handle, false to display the unidirectional ha
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
+
+## Examples
+
+See IDragArrowManipulator examples.
 
 ## See Also
 

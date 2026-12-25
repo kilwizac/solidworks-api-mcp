@@ -26,8 +26,8 @@ Axis as defined in swSimulationGravityAxisName_e
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 
-See the examples.
+See the ISimulationGravityFeatureData examples.

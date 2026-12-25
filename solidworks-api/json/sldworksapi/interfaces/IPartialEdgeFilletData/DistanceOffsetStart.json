@@ -9,8 +9,7 @@
   "since_version": "2020 SP0",
   "categories": [
    "features",
-   "geometry",
-   "parts"
+   "geometry"
   ],
   "readonly": true
  },
@@ -20,6 +19,7 @@
  "parameters": [],
  "returns": "Distance offset from the start point",
  "remarks": "This property is valid only if IPartialEdgeFilletData::StartCondition is set to swSimpleFilletPartialEdgeCondition_e.PartialEdgeDistanceOffset.\n\nTo modify the start distance offset of the fillet after creation, you must call IPartialEdgeFilletData::SetPartialFilletParameters.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
  "examples": [],
  "related": [
   "IPartialEdgeFilletData.DistanceOffsetEnd"

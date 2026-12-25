@@ -53,7 +53,7 @@ IMPORTANT: X, Y, and Z are relative to the bounding box of the component. Use th
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

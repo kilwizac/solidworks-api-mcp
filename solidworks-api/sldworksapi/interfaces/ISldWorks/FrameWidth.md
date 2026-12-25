@@ -30,7 +30,7 @@ This property is valid only if ISldWorks::FrameState is swWindowState_e.swWindow
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

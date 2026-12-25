@@ -25,4 +25,4 @@ True if component name is overridden, false if not
 
 ## Availability
 
-SOLIDWORKS 2022 SP2 and later
+SOLIDWORKS 2022 SP02, Revision Number 30.2

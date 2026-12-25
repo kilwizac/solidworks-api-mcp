@@ -34,7 +34,9 @@ System.Double IGetLineAtIndex3(System.Int32 Index)
 
 The return value is the following array of doubles:
 
+```
 [ color, lineType, lineStyle, lineWeight, startPt[3], endPt[3] ]
+```
 
 where:
 
@@ -48,7 +50,7 @@ where:
 
 ## Availability
 
-SOLIDWORKS 2008 SP3 and later
+SOLIDWORKS 2008 SP3, Revision Number 16.3
 
 ## See Also
 

@@ -42,7 +42,7 @@ See the Fill Pattern PropertyManager topic in the SOLIDWORKS Help for more infor
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+Listed as new in SOLIDWORKS 2014 SP0 by the release notes.
 
 ## Examples
 

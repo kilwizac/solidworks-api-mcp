@@ -25,4 +25,4 @@ True if the body was deselected, false if it was not
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Numbe 10

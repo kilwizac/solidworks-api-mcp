@@ -37,7 +37,7 @@ For example, you can have a cylindrical surface that extends from 0 to 2pi in th
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

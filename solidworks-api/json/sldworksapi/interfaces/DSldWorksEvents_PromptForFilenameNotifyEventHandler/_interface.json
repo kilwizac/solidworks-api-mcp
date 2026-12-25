@@ -36,6 +36,7 @@
  ],
  "returns": "",
  "remarks": "Use this event with the ISldWorks::SetPromptFilename2 method, not with the ISldWorks::SetMissingReferencePathName method.\n\nAn example of a good use for this event is when you are mirroring an assembly. If you want to create new files for the mirrored components, use this notification to specify the new filename. This is useful when you want to choose filenames for the newly created components during the mirroring process.\n\nIf developing a C++ application, use swAppPromptForFileNameNotify to register for this notification.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": []
 }

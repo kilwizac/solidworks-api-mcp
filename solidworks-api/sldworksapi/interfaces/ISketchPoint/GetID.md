@@ -37,7 +37,7 @@ Each point within a specific sketch has a unique ID. However, a point and other 
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

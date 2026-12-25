@@ -29,7 +29,7 @@ Values for Id can range from 0 to n, where n = (the total number of light source
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

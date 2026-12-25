@@ -39,11 +39,11 @@ If the PropertyManager page is locked, then stacking PropertyManager pages is no
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2 examples.
 
 ## See Also
 

@@ -6,7 +6,7 @@ returns: System.Object
 docset: sldworksapi
 deprecated: false
 since_version: 2005 SP0
-categories: [features, parts]
+categories: [features]
 readonly: false
 ---
 
@@ -30,11 +30,11 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 
-See the examples.
+See the IToolingSplitFeatureData examples.
 
 ## See Also
 

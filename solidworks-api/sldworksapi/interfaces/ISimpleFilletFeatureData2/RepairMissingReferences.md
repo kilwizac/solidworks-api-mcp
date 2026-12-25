@@ -25,4 +25,4 @@ If you delete a feature that this fillet or chamfer is referencing and then crea
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0

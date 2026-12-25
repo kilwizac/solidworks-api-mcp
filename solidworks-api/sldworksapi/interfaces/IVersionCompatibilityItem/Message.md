@@ -22,4 +22,4 @@ System.String Message {get;}
 
 ## Availability
 
-SOLIDWORKS 2026 SP3 and later
+SOLIDWORKS 2026 SP03, Revision Number 34.3

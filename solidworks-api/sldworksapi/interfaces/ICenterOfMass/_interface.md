@@ -13,7 +13,7 @@ Allows access to the centers of mass in a drawing view.
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+Listed as new in SOLIDWORKS 2013 SP0 by the release notes.
 
 ## Examples
 

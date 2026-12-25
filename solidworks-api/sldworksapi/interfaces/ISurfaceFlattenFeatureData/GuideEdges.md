@@ -26,4 +26,4 @@ Array of the edges to control the shape and length of the flattened surface
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0

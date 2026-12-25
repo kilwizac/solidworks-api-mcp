@@ -33,4 +33,4 @@ This property only supports getting the depth of a blind hole. To get the depth 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

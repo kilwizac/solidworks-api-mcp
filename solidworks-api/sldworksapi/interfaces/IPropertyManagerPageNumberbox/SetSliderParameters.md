@@ -32,7 +32,7 @@ When a user drags the slider, the user-interface tends to snap to the nearest ti
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

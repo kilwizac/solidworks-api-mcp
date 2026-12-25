@@ -34,7 +34,7 @@ You must use a system color; you cannot use any other RGB values. To see system 
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15
 
 ## Examples
 

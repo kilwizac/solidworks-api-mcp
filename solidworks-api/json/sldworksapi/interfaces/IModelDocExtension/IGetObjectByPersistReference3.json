@@ -34,6 +34,7 @@
  ],
  "returns": "Object (see Remarks)",
  "remarks": "A persistent reference ID is related to a model. It is portable and can be saved within the model or in other places. Some persistent reference IDs are general to all models and can be instantiated from all models. Your application must handle persistent reference IDs and their relationships among models.\n\nBefore calling this method:\n1. Call IModelDocExtension::GetPersistentReferenceCount3 to determine the size of the persistent reference ID.\n2. Call IModelDocExtension::IGetPersistReference3 to get the object's persistent reference ID.\n\nThe swPersistReferencedObject_Suppressed and swPersistReferencedObject_Deleted enumerators only apply to references of topological entities.\n\nIModelDocExtension::GetObjectByPersistReference3 was designed to return the base class of a feature to take advantage of the base feature class functionality. Objects returned by IModelDocExtension::GetObjectByPersistReference3 are often features, including IConfiguration, IRefPlane, and IRefAxis objects. You must first obtain a reference to a feature, and then use IFeature::GetSpecificFeature2 to get the original object.\n\nSee Persistent Reference IDs for more information.",
+ "availability": "SOLIDWORKS 2007 SP3, Revision Number 15.3",
  "examples": [],
  "related": [
   "IModelDocExtension.GetObjectByPersistReference3",

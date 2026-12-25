@@ -6,7 +6,9 @@ categories: [documents]
 
 # Document Properties > Dimensions
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comments |
+[Picture on the help page: DP_Dimensions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comments |
 |---|---|---|---|
 | Text - Font... | IModelDocExtension::GetUserPreferenceTextFormat(swUserPreferenceTextFormat_e.swDetailingDimensionTextFormat, swUserPreferenceOption_e.swDetailingDimension); IModelDocExtension::SetUserPreferenceTextFormat(swUserPreferenceTextFormat_e.swDetailingDimensionTextFormat, swUserPreferenceOption_e.swDetailingDimension, <Value>) | See ITextFormat for font options | To set font property values, implement ITextFormat, set the appropriate ITextFormat member values, and pass the ITextFormat object in the API set method |
 | Dual dimensions - Dual dimensions display | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDetailingDualDimensions, swUserPreferenceOption_e.swDetailingDimension); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDetailingDualDimensions, swUserPreferenceOption_e.swDetailingDimension, <OnFlag>) | Boolean value | Specifies whether to display dimensions in two kinds of units |

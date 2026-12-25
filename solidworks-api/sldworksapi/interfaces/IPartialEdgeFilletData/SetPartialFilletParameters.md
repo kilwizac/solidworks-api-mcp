@@ -6,7 +6,7 @@ returns: System.Int32
 docset: sldworksapi
 deprecated: false
 since_version: 2020 SP0
-categories: [features, geometry, parts]
+categories: [features, geometry]
 ---
 
 # IPartialEdgeFilletData.SetPartialFilletParameters
@@ -41,11 +41,11 @@ StartValue (or EndValue) is a:
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0
 
 ## Examples
 
-See the examples.
+See the IPartialEdgeFilletData examples.
 
 ## See Also
 

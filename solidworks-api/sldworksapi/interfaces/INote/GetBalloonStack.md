@@ -29,7 +29,7 @@ If this note is not part of a balloon stack, then this method returns null or no
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

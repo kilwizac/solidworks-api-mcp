@@ -32,4 +32,4 @@ The set value of this property cannot exceed 6.
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

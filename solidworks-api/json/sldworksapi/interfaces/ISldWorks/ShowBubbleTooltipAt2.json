@@ -80,6 +80,7 @@
  ],
  "returns": "",
  "remarks": "If PointX and PointY are both set to 0 and TitleBitmapID is swBitMapTreeError and a PropertyManager page is displayed, then the bubble ToolTip will appear in the same location as the SOLIDWORKS Design user-interface Rebuild Errors bubble ToolTip. You must specify both TitleBitmapID and TitleBitmap values.\n\n| If you specified a... | Then the bubble ToolTip... |\n|---|---|\n| gif, .jpg, or .jpeg image for UrlLoc | is automatically expanded to accommodate the image. |\n| URL for UrlLoc | cannot be resized; if the URL: is an HTML file, then the contents of the HTML file are displayed in the bubble ToolTip. links to a website, then the default or specified web page at that website is displayed in the bubble ToolTip. |\n\nThe Cookie, LinkStringID, LinkString, and Callback parameters are intended for use by add-in applications to display a hyperlink in the bubble ToolTip that, when clicked, calls a function to do something outside of the application; for example, open the add-in application's Help system.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [
   {
    "title": "Example on the help page of ISldWorks.ShowBubbleTooltipAt2",

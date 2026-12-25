@@ -69,6 +69,7 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "Call this method on each active view in which you want to insert center marks.\n\nBefore calling this method:\n1. Call IDrawingDoc::ActivateView with the name of the view to activate.\n2. Call IDrawingDoc::ActiveDrawingView to get a handle on the activated view.\n\nCall IDrawingDoc::InsertCenterMark3 if you want to insert one center mark in one view.\n\n| To... | Call... |\n|---|---|\n| Get the Tools > Options > Document Properties > Centerlines/Center Marks > Scale by view scale setting | IModelDocExtension::GetUserPreferenceToggle swUserPreferenceToggle_e.swDetailingCenterMarkScaleByViewScale, swUserPreferenceOption_e.swDetailingNoOptionSpecified |\n| Set the Tools > Options > Document Properties > Centerlines/Center Marks > Scale by view scale setting | IModelDocExtension::SetUserPreferenceToggle swUserPreferenceToggle_e.swDetailingCenterMarkScaleByViewScale, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <value> |",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Automatically Insert Center Marks (C#)",

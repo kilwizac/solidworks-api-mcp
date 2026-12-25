@@ -30,7 +30,7 @@ This method only supports feature dimensions. Additionally, it returns non-0 vec
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

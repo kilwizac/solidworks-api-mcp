@@ -42,7 +42,7 @@ If your application calls ISurface::CreateTrimmedSheet4 or ISurface::ICreateTrim
 
 ## Availability
 
-SOLIDWORKS 2003 SP5 and later
+SOLIDWORKS 2003 SP5, Revision Number 11.5
 
 ## Examples
 

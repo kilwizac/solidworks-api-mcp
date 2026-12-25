@@ -28,7 +28,7 @@ System.Double IGetInsertionPoint()
 
 ## Examples
 
-You might want to use to handle multiple selections.
+You might want to use ISelectionMgr::IGetSelectionPointInSketchSpace2 to handle multiple selections.
 
 ## See Also
 

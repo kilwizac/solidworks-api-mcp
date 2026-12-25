@@ -34,7 +34,7 @@ IDesignTable::UpdateModel is a simplified version of this method.
 
 ## Availability
 
-SOLIDWORKS 2004 SP3 and later
+SOLIDWORKS 2004 SP3, Revision Number 12.3
 
 ## Examples
 

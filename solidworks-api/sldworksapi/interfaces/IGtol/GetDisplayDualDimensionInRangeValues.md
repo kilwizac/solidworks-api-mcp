@@ -25,7 +25,7 @@ True to display dual units in dimension range values, false to not
 
 ## Availability
 
-SOLIDWORKS 2024 SP0 and later
+SOLIDWORKS 2024 FCS, Revision Number 32
 
 ## See Also
 

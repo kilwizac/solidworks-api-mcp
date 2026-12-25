@@ -46,7 +46,7 @@ If you use this method on any other types of annotations, SOLIDWORKS takes no ac
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0.
 
 ## Examples
 

@@ -30,4 +30,4 @@ There is no user-interface equivalent for this property as it is typically only 
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

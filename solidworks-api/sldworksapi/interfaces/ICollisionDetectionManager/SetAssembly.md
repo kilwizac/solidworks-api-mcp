@@ -29,11 +29,11 @@ Error code as defined in swCollisionManagerSetAssemblyErrors_e
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS Revision Number 27.0
 
 ## Examples
 
-See the examples.
+See the ICollisionDetectionManager examples.
 
 ## See Also
 

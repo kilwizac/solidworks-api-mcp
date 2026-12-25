@@ -6,6 +6,8 @@ categories: [documents]
 
 # System Options > Import
 
+[Picture on the help page: SO_Import.gif]
+
 File Format Setting
 
 General

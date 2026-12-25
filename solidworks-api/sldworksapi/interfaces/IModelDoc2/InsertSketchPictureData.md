@@ -41,7 +41,7 @@ A copy of the specified bitmap data is created. The SOLIDWORKS Design software d
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

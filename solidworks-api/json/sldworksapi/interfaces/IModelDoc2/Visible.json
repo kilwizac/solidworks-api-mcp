@@ -20,6 +20,7 @@
  "parameters": [],
  "returns": "True if the document is visible, false if not",
  "remarks": "User-interface resources are not released by setting this property to false. Opening large numbers of models and then hiding them using this property will eventually cause critical resource shortages and instability.\n\nInstead of setting this property to false to hide a document, consider calling ISldWorks::CloseDoc to release its user-interface resources. Or open the document invisibly using ISldWorks::DocumentVisible.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Get Names of Open Documents (VBA)",

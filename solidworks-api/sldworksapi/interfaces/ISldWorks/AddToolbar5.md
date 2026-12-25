@@ -51,6 +51,8 @@ ImageList icons can be:
 
 Each image file (.bmp or .png) should contain all of the same-size icons for the toolbar buttons and separators. For example:
 
+[Picture on the help page: ToolbarLarge.bmp]
+
 Each icon strip should use a 256-color palette.
 
 NOTES:
@@ -59,7 +61,7 @@ NOTES:
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

@@ -45,7 +45,7 @@ To create your own forming tool, call IFeatureManager::CreateFormTool.
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## See Also
 

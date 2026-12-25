@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True if trimmed surface creation is successful, false if not",
  "remarks": "Before you call this method, you must call one of the base-surface creation methods (such as IBody2::CreatePlanarSurface or IBody2::ICreatePlanarSurface) and the trimming-curve creation method ISurface::AddTrimmingLoop2 or ISurface::IAddTrimmingLoops.\n\nThis method serves as the final call in a set of related functions that are designed to construct a trimmed surface from a base surface (possibly infinite) and a set of trimming curves.\n\nIf you want to construct a solid body from trimmed surfaces, call IPartDoc::CreateNewBody or IPartDoc::ICreateNewBody2 first, which arranges for a place-holder for this trimmed surface.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Create Body Using Trimmed Surfaces (VBA)",

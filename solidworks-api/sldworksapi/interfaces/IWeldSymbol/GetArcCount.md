@@ -25,7 +25,7 @@ Number of arcs
 
 ## Examples
 
-See the examples.
+See the IWeldSymbol examples.
 
 ## See Also
 

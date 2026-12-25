@@ -34,4 +34,4 @@ When this method is called, the control may not yet be updated with the current 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

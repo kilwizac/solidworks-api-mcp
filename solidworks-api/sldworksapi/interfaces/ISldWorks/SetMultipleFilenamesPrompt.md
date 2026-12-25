@@ -38,7 +38,7 @@ Guidelines for using this method when the cause argument of the SOLIDWORKS Promp
 
 ## Availability
 
-SOLIDWORKS 2008 SP1 and later
+SOLIDWORKS 2008 SP1, Revision Number 16.0
 
 ## See Also
 

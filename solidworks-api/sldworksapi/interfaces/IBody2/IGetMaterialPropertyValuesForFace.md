@@ -29,7 +29,7 @@ Color of the face
 
 ## Availability
 
-SOLIDWORKS 2003 SP1 and later
+SOLIDWORKS 2003 SP1, Revision Number 11.1
 
 ## See Also
 

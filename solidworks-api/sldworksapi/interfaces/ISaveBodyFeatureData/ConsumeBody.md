@@ -36,4 +36,4 @@ VARIANT_TRUE (-1) to consume all bodies in the original part, VARIANT_FALSE (0) 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

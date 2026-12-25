@@ -29,8 +29,8 @@ Number of coedges at that gap
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## Examples
 
-Call this method before calling.
+Call this method before calling IDiagnoseResult::IGetCoEdgesAtGap.

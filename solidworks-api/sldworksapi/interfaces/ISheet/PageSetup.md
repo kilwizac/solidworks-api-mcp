@@ -30,7 +30,7 @@ Page setup values are overridden on a sheet by sheet basis.
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

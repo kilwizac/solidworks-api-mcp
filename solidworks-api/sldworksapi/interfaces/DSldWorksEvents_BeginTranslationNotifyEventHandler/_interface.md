@@ -28,4 +28,4 @@ If developing a C++ application, use swAppBeginTranslationNotify to register for
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP3 and later
+SOLIDWORKS 2001Plus SP3, Revision Number 10.3

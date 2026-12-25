@@ -29,8 +29,8 @@ Before calling this method, you need to use IMBD3DPdfData::ThemeName to set the 
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the example.
+See the IMBD3DPdfData::SetImportedNote example.

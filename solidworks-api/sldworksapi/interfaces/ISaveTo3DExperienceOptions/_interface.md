@@ -13,11 +13,11 @@ Allows access to options for saving a document in SOLIDWORKS Design connected to
 
 ## Availability
 
-SOLIDWORKS 2020 SP3.1 and later
+Listed as new in SOLIDWORKS 2020 SP3.1 by the release notes.
 
 ## Examples
 
-See the examples.
+See the IPLMObjectSpecification examples.
 
 ## Accessors
 

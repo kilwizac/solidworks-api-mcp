@@ -39,7 +39,7 @@ To attach an annotation to a drawing sheet:
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 

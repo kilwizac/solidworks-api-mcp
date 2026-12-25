@@ -37,4 +37,4 @@ The flat pattern of the model may fail for either setting of this property, depe
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

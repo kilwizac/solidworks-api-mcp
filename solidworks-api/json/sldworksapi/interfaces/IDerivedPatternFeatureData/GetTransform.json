@@ -23,6 +23,7 @@
  ],
  "returns": "Transform",
  "remarks": "To get the number of instances in this pattern, get the number of subfeatures of the pattern by traversing the FeatureManager design tree, getting the derived-pattern feature, getting the derived-pattern feature's subfeatures, and keeping count of the number of subfeatures. You can use IModelDoc2::FirstFeature, IFeature::GetFirstSubFeature, and IFeature::GetNextSubFeature to traverse the FeatureManager design tree and get the derived-pattern feature's subfeatures.\n\nTransform each instance by calling this method, setting its parameter Instance as follows:\n\n1 <= Instance <= total number of instances in this pattern",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [],
  "related": [
   "ICurveDrivenPatternFeatureData.SkippedItemArray"

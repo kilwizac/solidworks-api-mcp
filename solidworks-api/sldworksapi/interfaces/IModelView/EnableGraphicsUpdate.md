@@ -30,4 +30,4 @@ This property affects whether to refresh the model view during a selection, such
 
 ## Availability
 
-SOLIDWORKS 2004 SP3 and later
+SOLIDWORKS 2004 SP3, Revision Number 12.3

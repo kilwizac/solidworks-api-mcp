@@ -29,4 +29,4 @@ A PropertyManager page often has more than one selection list. The focus is alwa
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

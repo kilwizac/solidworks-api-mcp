@@ -29,7 +29,7 @@ Call this method before calling IView::IGetNotes to determine the size of the ar
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

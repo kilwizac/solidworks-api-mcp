@@ -24,11 +24,11 @@ then no classfication, hole fit, or shaft fit data is available through this API
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+Listed as new in SOLIDWORKS 2019 SP0 by the release notes.
 
 ## Examples
 
-See the example.
+See the IAnnotation::GetPMIData example.
 
 ## Accessors
 

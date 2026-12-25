@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Pattern instance to use as the seed feature (see Remarks)",
  "remarks": "The seed position is the index of a pattern instance, feature, or component that is part of an existing pattern and is used to drive the derived pattern feature.\n\nThe total number of seed positions = total number of pattern instances in the pattern used to create the derived pattern feature.\n\nIf the pattern used to create the derived pattern has pattern instances in Direction 1 and Direction 2, then the total number of seed positions = ((Number pattern instances in Direction 1) * (Number pattern instances in Direction 2) - 1).\n\nSetting the seed position outside of the range of pattern instances is silently rejected, and the seed position remains unchanged.\n\nSee Accessing Selections that Define Features for additional details on using this property.",
+ "availability": "SOLIDWORKS 2017 FCS, Revision Number 25.0",
  "examples": [
   {
    "title": "Create Derived Pattern Feature (C#)",

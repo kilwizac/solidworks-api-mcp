@@ -35,6 +35,7 @@
  ],
  "returns": "Total number of successful resets",
  "remarks": "Use this method to reset untitled document indexes so that playbacks of the macro recorder increment untitled documents in a reproducible fashion.\n\nFor example, if the first playback of a macro creates Part1 and Part2, then the second playback may fail because it creates Part3 and Part4 instead of Part1 and Part2.\n\nTo ensure reproducible results, call ISldWorks::ResetUntitledCount at the beginning or end of a macro program.",
+ "availability": "SOLIDWORKS 2009 SP1, Revision Number 17.1",
  "examples": [
   {
    "title": "Reset Untitled Document Count (VBA)",

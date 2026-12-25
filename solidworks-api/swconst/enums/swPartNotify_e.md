@@ -106,12 +106,11 @@ To receive notifications, a DLL application must register for the notifications 
 
 For example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports part events (e.g., PartDoc.h), include:
 
+```
 BEGIN_SINK_MAP(CSwPart)
-
 SINK_ENTRY_EX(ID_PARTDOC_EVENTS, DIID_DPartDocEvents, swPartDestroyNotify, DestroyNotify)
-
 SINK_ENTRY_EX(ID_PARTDOC_EVENTS, DIID_DPartDocEvents, swPartNewSelectionNotify, NewSelectionNotify)
-
 END_SINK_MAP()
+```
 
 If developing a C++ application, use these enumerators to register for notifications for IPartDoc events.

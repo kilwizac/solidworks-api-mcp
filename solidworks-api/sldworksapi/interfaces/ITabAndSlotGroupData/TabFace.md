@@ -30,4 +30,4 @@ The value of this property is a planar face that is shared with ITabAndSlotGroup
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

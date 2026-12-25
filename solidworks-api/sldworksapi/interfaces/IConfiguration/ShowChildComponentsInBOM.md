@@ -32,7 +32,7 @@ How the components appear in the report is mainly controlled by the display form
 
 ## Availability
 
-SOLIDWORKS 2000 SP1 and later
+SOLIDWORKS 2000 SP01, Revision Number 8.1
 
 ## Examples
 

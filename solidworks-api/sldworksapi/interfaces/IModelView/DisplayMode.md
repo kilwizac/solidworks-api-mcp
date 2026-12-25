@@ -26,7 +26,7 @@ Display mode as defined by swViewDisplayMode_e
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision Number 12.1
 
 ## Examples
 

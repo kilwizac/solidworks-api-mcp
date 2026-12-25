@@ -30,4 +30,4 @@ By specifying a start time and end time, you can save a portion of the animation
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

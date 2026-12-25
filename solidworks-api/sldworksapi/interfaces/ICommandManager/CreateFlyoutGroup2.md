@@ -32,7 +32,7 @@ FlyoutGroup CreateFlyoutGroup2(System.Int32 UserID, System.String Title, System.
 
   Optional update function that controls the state of the item; if specified, then SOLIDWORKS calls this function before displaying the item (see Remarks)
 
-  | If the update; function returns... | Then SOLIDWORKS... |
+  | If the update function returns... | Then SOLIDWORKS... |
   |---|---|
   | 0 | Disables the item |
   | 1 | Enables the item; this is the default state if no update function is specified |
@@ -63,7 +63,7 @@ The order in which you specify the image files must be the same for MainIconList
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

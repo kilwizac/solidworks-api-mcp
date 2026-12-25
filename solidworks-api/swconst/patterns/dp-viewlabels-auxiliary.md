@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Views > Auxiliary
 
+[Picture on the help page: DP_ViewLabels-Auxiliary.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base auxiliary view standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingAuxiliaryView); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingAuxiliaryView, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base auxiliary view standard to use |

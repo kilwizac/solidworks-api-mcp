@@ -6,7 +6,7 @@ returns: void
 docset: sldworksapi
 deprecated: false
 since_version: 2000 SP0
-categories: [drawings, parts]
+categories: [drawings]
 ---
 
 # IDrSection.SetPartialSection
@@ -25,7 +25,7 @@ void SetPartialSection(System.Boolean Partial)
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

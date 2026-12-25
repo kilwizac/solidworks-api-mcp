@@ -26,4 +26,4 @@ Number of items in the attached drop-down list for this list box
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

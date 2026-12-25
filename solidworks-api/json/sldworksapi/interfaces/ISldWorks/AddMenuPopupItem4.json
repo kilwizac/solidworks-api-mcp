@@ -60,6 +60,7 @@
  ],
  "returns": "SOLIDWORKS runtime command ID or -1 if the method fails",
  "remarks": "Call this method for every unique set of DocumentType and SelectType in whose menus you want this menu item to display.\n\nFor SelectTypes that are macro features, components, faces, edges or other non-feature entities, use ISldWorks::AddMenuPopupItem3 instead of this method.\n\nIn PopupItemName use the at-sign (@) to create submenus. To add a separator bar after a menu item, append an at-sign to PopupItemName and enclose PopupItemName in double quotes (\"\").\n\nFor example, specifying:\n- Feature adds menu item Feature to the shortcut menu.\n- Feature@Color adds menu item Feature to the shortcut menu and submenu Color to Feature.\n- Feature@Appearance@Color adds menu item Feature to the shortcut menu, submenu Appearance to Feature, and submenu Color to Appearance.\n- \"Feature@\" adds menu item Feature to the shortcut menu and a separator bar after Feature.\n- \"Feature@Appearance@\" adds menu item Feature to the shortcut menu, submenu Appearance to Feature, and a separator bar after Appearance.\n\nSee Add-in Callback and Enable Methods to learn how to specify MenuCallback and MenuEnableMethod.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [],
  "related": [
   "ISldWorks.AddMenu",

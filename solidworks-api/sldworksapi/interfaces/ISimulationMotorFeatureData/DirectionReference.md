@@ -26,7 +26,7 @@ Circular edge; a planar, cylindrical, or conical face; an axis; or a plane indic
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

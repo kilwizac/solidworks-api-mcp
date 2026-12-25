@@ -28,6 +28,7 @@
  ],
  "returns": "Point to INote object",
  "remarks": "The note is for display purposes only and cannot be modified by the end user. For example, you could display the note to inform an end user that editing or deleting the macro feature is prohibited.\n\nYou associate the note with the specified macro feature in:\n- VB by using this method in the code that generates the macro feature and by setting swMacroFeatureSecurityEnableNote in the macro feature's security function. You should also include the conditions under which to display the note.\n- C++ by using this method in the code that generates the macro feature and by setting swMacroFeatureSecurityEnableNote for the Options argument of ISwComFeature::Security in the macro feature's security function. You should also include the conditions under which to display the note.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": []
 }

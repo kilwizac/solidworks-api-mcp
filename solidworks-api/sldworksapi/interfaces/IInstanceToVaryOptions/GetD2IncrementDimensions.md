@@ -26,4 +26,4 @@ void GetD2IncrementDimensions(out System.Object IncrementDimensions, out System.
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

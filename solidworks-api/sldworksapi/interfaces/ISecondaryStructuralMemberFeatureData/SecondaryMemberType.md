@@ -26,8 +26,8 @@ Secondary structure system member type as defined by swStructureSystemMemberCrea
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30
 
 ## Examples
 
-See the examples.
+See the ISecondaryMemberBetweenPointsFeatureData examples.

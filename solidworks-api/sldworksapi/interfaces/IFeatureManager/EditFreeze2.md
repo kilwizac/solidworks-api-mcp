@@ -32,7 +32,7 @@ System.Int32 EditFreeze2(System.Int32 Location, System.String FeatureName, Syste
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

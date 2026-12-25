@@ -25,13 +25,13 @@ void GetVDirection(out System.Double VDir)
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 
-The (surface, projection, automatic, etc.) indirectly determines the V direction. This vector is perpendicular to the U direction.
+The mapping type (surface, projection, automatic, etc.) indirectly determines the V direction. This vector is perpendicular to the U direction.
 
-Call to get the U direction of the appearance.
+Call IRenderMaterial::GetUDirection to get the U direction of the appearance.
 
 ## See Also
 

@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "True if the thread has multiple starts, false if not (default)",
  "remarks": "If this property is set to true, use IThreadFeatureData::NumberOfStarts to set the number of times the thread is created in an evenly-spaced circular pattern around the hole or shaft.\n\nIThreadFeatureData::Pitch must permit multiple starts without causing crossing or self-intersecting threads. For example, the pitch of one thread must be wide enough to allow the nesting of other threads of different pitch.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
+ "example_notes": "See the IThreadFeatureData examples.",
  "examples": [],
  "related": [
   "IThreadFeatureData.TrimEndFace",

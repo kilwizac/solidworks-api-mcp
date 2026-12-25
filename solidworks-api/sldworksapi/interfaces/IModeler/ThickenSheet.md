@@ -35,7 +35,7 @@ If you set Direction to swThickenDirection_Both, then the value set for Thicknes
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

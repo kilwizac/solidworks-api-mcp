@@ -30,7 +30,7 @@ Status of exporting the pattern table to a Microsoft Excel file as defined in sw
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

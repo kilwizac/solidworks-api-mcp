@@ -37,13 +37,13 @@ Before calling this method:
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 
-- [Get and Set Size Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Size_Dimension_Example_CSharp.htm)
-- [Get and Set Size Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Size_Dimension_Example_VBNET.htm)
-- [Get and Set Size Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Size_Dimension_Example_VB.htm)
+- [Get and Set Size Dimension (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Size_Dimension_Example_CSharp.htm)
+- [Get and Set Size Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Size_Dimension_Example_VBNET.htm)
+- [Get and Set Size Dimension (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Size_Dimension_Example_VB.htm)
 
 ## See Also
 

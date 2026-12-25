@@ -30,11 +30,11 @@ This property is valid only if ISwScene::BackgroundType is swSceneBackgroundType
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 
-See the examples.
+See the ISwScene examples.
 
 ## See Also
 

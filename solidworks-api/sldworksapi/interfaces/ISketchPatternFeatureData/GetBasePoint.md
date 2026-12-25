@@ -25,11 +25,11 @@ Array of doubles describing the x, y, and z values of the base point
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 
-See the examples.
+See the ISketchPatternFeatureData examples.
 
 ## See Also
 

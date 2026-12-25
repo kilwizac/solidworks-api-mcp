@@ -42,7 +42,7 @@ See also Keystrokes and Accelerator Keys in ActiveX Modeless Dialogs and Propert
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## Examples
 

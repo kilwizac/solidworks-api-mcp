@@ -31,7 +31,7 @@ Call this method before calling IFace2::IImprintCurve to get the size of the edg
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12.2
 
 ## See Also
 

@@ -36,7 +36,7 @@ If you plan on changing many hole tags, then consider setting IHoleTable::Enable
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

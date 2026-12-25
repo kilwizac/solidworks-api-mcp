@@ -29,7 +29,7 @@ True if the translate surface setting is enabled, false if it is disabled
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

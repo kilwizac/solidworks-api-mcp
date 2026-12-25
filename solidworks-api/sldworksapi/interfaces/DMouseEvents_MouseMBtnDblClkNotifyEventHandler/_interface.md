@@ -29,4 +29,4 @@ If developing a C++ application, use swMouseMBtnDblClkNotify to register for thi
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

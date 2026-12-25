@@ -29,4 +29,4 @@ Before calling this method, call IModelDocExtension::SelectByID2 to select the h
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

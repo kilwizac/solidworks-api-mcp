@@ -43,6 +43,7 @@
  ],
  "returns": "Feature",
  "remarks": "Make selections using IModelDocExtension::SelectByID2 with a mark number of 1. See the SOLIDWORKS Help for information about what entities are valid for selection.\n\nA knit tolerance's:\n- lower limit is 0.0001 mm\n- upper limit is 0.1 mm\n\nThe knit tolerance value should be in a gap range such that:\n\n(Minimum gap) <= (Knit tolerance) <= MIN(0.1 mm, Maximum gap)",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [
   {
    "title": "Create Surface Knit Feature (VB.NET)",

@@ -44,7 +44,7 @@ IModelDocExtension::AddComment rebuilds the FeatureManager design tree automatic
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

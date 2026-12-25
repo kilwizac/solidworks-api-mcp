@@ -44,4 +44,4 @@ When you specify swAddControlOptions_e.swControlOptions_SmallGapAbove for the Op
 
 ## Availability
 
-SOLIDWORKS 2014 SP1 and later
+SOLIDWORKS 2014 SP1, Revision Number 22.1

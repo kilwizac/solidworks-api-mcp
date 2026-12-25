@@ -26,8 +26,8 @@ Thickness direction as defined by swEndCapThicknessDirection_e
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 
-See the examples.
+See the IEndCapFeatureData examples.

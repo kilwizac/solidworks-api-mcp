@@ -67,7 +67,7 @@ See Add-in Callback and Enable Methods to learn how to specify MenuCallback and 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

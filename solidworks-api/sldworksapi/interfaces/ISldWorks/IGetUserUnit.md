@@ -35,7 +35,7 @@ Call IModelDoc2::IGetUserUnit to get the user units of a document.
 
 ## Availability
 
-SOLIDWORKS 2001 SP1 and later
+SOLIDWORKS 2001 SP1, Revision Number 9.1
 
 ## See Also
 

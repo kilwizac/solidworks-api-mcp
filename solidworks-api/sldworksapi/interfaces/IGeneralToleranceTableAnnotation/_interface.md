@@ -13,7 +13,7 @@ Allows access to the general tolerance table annotation.
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+Listed as new in SOLIDWORKS 2018 SP0 by the release notes.
 
 ## Examples
 

@@ -34,4 +34,4 @@ To find out if the bodies in a split-body feature were consumed, use ISplitBodyF
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

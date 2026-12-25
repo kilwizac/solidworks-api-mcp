@@ -40,7 +40,7 @@ Use IModelDoc2::EditOrdinate to add ordinate dimensions to an existing group of 
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

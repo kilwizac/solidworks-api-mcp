@@ -29,4 +29,4 @@ void InitializeHole(System.Int32 GenericHoleType, System.Int32 StdIndex, System.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

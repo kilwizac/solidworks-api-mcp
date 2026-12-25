@@ -26,4 +26,4 @@ True to remove extra material in neighboring bends, false to not remove material
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2001 SP2, Revision Number 9.2

@@ -47,4 +47,4 @@ For more information about family tables, see the SOLIDWORKS Design user-interfa
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

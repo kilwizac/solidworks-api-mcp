@@ -43,7 +43,7 @@ This method puts the model into a rollback state to allow access to the selectio
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS Revision Number 9.0
 
 ## See Also
 

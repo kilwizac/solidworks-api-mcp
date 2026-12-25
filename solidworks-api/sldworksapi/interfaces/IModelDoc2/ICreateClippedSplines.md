@@ -48,7 +48,7 @@ If Dimension = 4, then CntrlPntCoordArray is an array of 4 doubles (x, y, z, w) 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -43,13 +43,13 @@ Before calling this method:
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 
-- [Insert Basic Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Basic_Dimension_Example_VB.htm)
-- [Insert Basic Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Basic_Dimension_Example_VBNET.htm)
-- [Insert Basic Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Basic_Dimension_Example_CSharp.htm)
+- [Insert Basic Dimension (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Basic_Dimension_Example_VB.htm)
+- [Insert Basic Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Basic_Dimension_Example_VBNET.htm)
+- [Insert Basic Dimension (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Basic_Dimension_Example_CSharp.htm)
 
 ## See Also
 

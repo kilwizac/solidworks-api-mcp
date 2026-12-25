@@ -41,7 +41,7 @@ Because the return value is passed into this method, it should be dimensioned to
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12.2
 
 ## See Also
 

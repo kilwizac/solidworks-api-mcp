@@ -29,7 +29,7 @@ True if the specified exploded view is currently shown in the model, false if th
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

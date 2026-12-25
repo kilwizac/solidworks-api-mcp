@@ -28,6 +28,7 @@
  ],
  "returns": "Status as defined by swSetComponentsAndTransformsStatus_e",
  "remarks": "You must pass in absolute transforms to this method.\n\nIf you want to transform a component incrementally before interference detection, then you must multiply that incremental transform by the component's existing transform before passing in the resultant transform.\n\nTo produce the effect of identity transforms on components (i.e., the components do not move while participating in interference detection), the transforms for those components passed in can be null or Nothing. However, passing in null or Nothing for all of the transforms is interpreted as invalid input.\n\nNOTE: A null or Nothing is interpreted as the component’s existing transform (i.e., an identity incremental transform).",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Set Components and Transforms for Interference Detection (C#)",

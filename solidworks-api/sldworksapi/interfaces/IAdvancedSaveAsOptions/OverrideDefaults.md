@@ -26,4 +26,4 @@ True to override defaults, false to not
 
 ## Availability
 
-SOLIDWORKS 2020 SP2 and later
+SOLIDWORKS 2020 SP02, Revision Number 28.2

@@ -28,6 +28,7 @@
  ],
  "returns": "",
  "remarks": "Dual dimensions can use either the same top, bottom, right, or left setting as the document or an opposite top, bottom, right, or left setting. This method allows you to set a dual dimension to use the current document setting or the opposite setting.\n\n| If InwardRounding is false and an override unit is... | Then... |\n|---|---|\n| Not specified | Current document rounding prevails |\n| Specified | Rounding setting under Override Units in the Dimensions PropertyManager page prevails |\n\nUse IDisplayDimension::GetUseDocDual to get the current value of this setting.\n\nAfter using this method, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window to see your changes.",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Set Rounding of Decimal Units in Display Dimensions (VBA)",

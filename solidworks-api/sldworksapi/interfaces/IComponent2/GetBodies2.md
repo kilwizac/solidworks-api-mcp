@@ -35,4 +35,4 @@ The difference between this method and the now obsolete IComponent2::GetBodies i
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SOLIDWORKS 2006 SP2, Revision Number 14.2

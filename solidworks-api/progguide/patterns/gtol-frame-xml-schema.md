@@ -181,6 +181,8 @@ The Gtol frame symbol XML file has the following node structure. The top level n
 
 ## Tolerance dialog
 
+[Picture on the help page: image002.jpg]
+
 The Tolerance dialog above appears when a Gtol symbol is placed in the graphics area. The symbols inside the yellow oval each map to Gtol XML <ToleranceSymbol>. In SOLIDWORKS, each of these tolerance symbols is defined in C:\ProgramData\SolidWorks\SolidWorks 20nn\lang\english\gtol.sym. Using the Gtol API, you can specify 42 different tolerance symbols (14 tolerance symbols (ANGULAR, CIRC, CONC, CYL, FLAT, LPROF, PARA, PERP, POSI, SPROF, SRUN, STRAIGHT, SYMMETRY, TRUN) in each of three libraries: GTOL, IGTOL, and GGTOL). You can specify two additional tolerance symbols using the GGTOL library: LONG, AXIS. Inspect the GTOL, IGTOL, and GGTOL libraries in gtol.sym and specify the XML geometric tolerance symbol name in LibraryName-SymbolName format.
 
 Internally, SOLIDWORKS formats the tolerance symbol with angle brackets: <LibraryName-SymbolName>. <IGTOL-FLAT> (Flatness tolerance symbol (*FLAT) in the ISO Geometric Tolerancing library (IGTOL) of gtol.sym)
@@ -193,9 +195,13 @@ If a frame is a composite with the frame above it, <ToleranceSymbol> for the sec
 
 <ToleranceSymbol></ToleranceSymbol> for frame 2 means that frame 1 and 2 are composites.
 
-In Gtol the first frame has XML string <ToleranceSymbol>IGTOL-FLAT</ToleranceSymbol> and second frame has XML string <ToleranceSymbol></ToleranceSymbol>.
+In Gtol [Picture on the help page: image004.jpg] the first frame has XML string <ToleranceSymbol>IGTOL-FLAT</ToleranceSymbol> and second frame has XML string <ToleranceSymbol></ToleranceSymbol>.
 
 ## Range
+
+[Picture on the help page: image006.jpg]
+
+[Picture on the help page: image142424.jpg]
 
 A Tolerance options dialog above appears when a tolerance symbol is selected in the Tolerance dialog and the Gtol is placed in the graphics area. The Range information in the picture above maps to XML node <ToleranceRangeInfo> and its sub-nodes.
 
@@ -222,6 +228,8 @@ Apply Max Tolerance control maps to XML node <ApplyMAXTolerance> with possible v
 Max tolerance symbol control maps to XML node <MaxToleranceSymbol> with possible value of phi (diameter).
 
 Max tolerance value control maps to XML node <MaxToleranceValue> with possible numerical values.
+
+[Picture on the help page: image008.jpg]
 
 The first frame in the above Gtol has Range XML string:
 
@@ -257,6 +265,8 @@ The second frame has Range XML string:
 
 ## Offset Zone
 
+[Picture on the help page: image142746.jpg]
+
 A Tolerance options dialog above appears when a tolerance symbol is selected in the Tolerance dialog and the Gtol is placed in the graphics area. The Offset Zone information in the picture above maps to XML node <OffsetZoneInfo> and its sub-nodes.
 
 In the first row, the circle-U control maps to Gtol XML node <UnequallyDisposedProfile >. Setting its value to true is analogous to clicking that control. The edit field control next to circle-U maps to Gtol XML node <OutsideDeposition> which takes a numerical value.
@@ -275,7 +285,7 @@ The Combination controls map to Gtol XML node <Combination> with possible values
 
 The Constraint controls (OZ (Offset Tolerance Zone), VA (Unspecified Angular Tolerance Zone Offset Specification Element), >< (Orientation-only Specification Element)) map to Gtol XML node <Constraint> with possible values OffsetToleranceZone / UnspecifiedAngularToleranceZoneOffset / OrientationOnly. Specify one, two, or all three.
 
-Gtol has the following Offset Zone XML string:
+Gtol [Picture on the help page: image012.jpg] has the following Offset Zone XML string:
 
 <OffsetZoneInfo>
 
@@ -287,6 +297,8 @@ Gtol has the following Offset Zone XML string:
 
 ## Feature
 
+[Picture on the help page: image014.jpg]
+
 A Tolerance options dialog above appears when a tolerance symbol is selected in the Tolerance dialog and the Gtol is placed in the graphics area. The Feature information in the picture above maps to XML node <FeatureInfo> and its sub-nodes.
 
 The top four rows define multiple filters. The filter types are listed in the second and third rows. Each filter type has associated information in the fourth row.
@@ -297,7 +309,7 @@ The 17 controls in the second and third rows of the dialog map to Gtol XML node 
 
 There are seven controls in the fourth row of the dialog. The first three controls correspond to the first cutoff value, with possible short/long wave dashes around it. The middle control is a separator value that can be a space or an X. The last three controls correspond to the second cutoff value, with possible short/long wave dashes around it.
 
-The fourth row of controls in the Gtol, map (from left to right) to the following Gtol XML nodes:
+The fourth row of controls in the Gtol, [Picture on the help page: image018.jpg] map (from left to right) to the following Gtol XML nodes:
 
 <ShortWavePassFilter> true/false, analogous to setting/unsetting the first dash
 
@@ -313,7 +325,7 @@ The fourth row of controls in the Gtol, map (from left to right) to the followin
 
 <LongWavePassFilter2> true/false, analogous to setting/unsetting the second dash
 
-Gtol has two filters of type AB and CD. “AB-2” is filter 1 and “CD-3x-4” is filter 2. The filter portion of its XML string:
+Gtol [Picture on the help page: image016.jpg] has two filters of type AB and CD. “AB-2” is filter 1 and “CD-3x-4” is filter 2. The filter portion of its XML string:
 
 <Filters>
 
@@ -351,21 +363,23 @@ Gtol has two filters of type AB and CD. “AB-2” is filter 1 and “CD-3x-4”
 
 </Filters>
 
-The row of Associated Feature controls map to Gtol XML node <AssociatedFeatureInfo>. This node has five possible mutually exclusive string values (corresponding to the five controls from left to right) “Minimax / LeastSquares / MinimumCircumscribed / Tangent / MaximumInscribed”.
+The row of Associated Feature controls [Picture on the help page: image020.jpg] map to Gtol XML node <AssociatedFeatureInfo>. This node has five possible mutually exclusive string values (corresponding to the five controls from left to right) “Minimax / LeastSquares / MinimumCircumscribed / Tangent / MaximumInscribed”.
 
 <AssociatedFeatureInfo></AssociatedFeatureInfo> is analogous to de-selecting all five controls.
 
-The 4 controls in the last row, map to the following Gtol XML nodes:
+The 4 controls in the last row, [Picture on the help page: image022.jpg] map to the following Gtol XML nodes:
 
-<ProjectedToleranceZone> true/false, analogous to clicking/unclicking the control
+<ProjectedToleranceZone> true/false, analogous to clicking/unclicking the [Picture on the help page: image023.gif] control
 
 <Projection> numerical value
 
 <ProjectionRange> numerical value
 
-<DerivedFeatureForFeatureOfSize> true/false, analogous to clicking/unclicking the control
+<DerivedFeatureForFeatureOfSize> true/false, analogous to clicking/unclicking the [Picture on the help page: image024.gif] control
 
 ## Characteristic
+
+[Picture on the help page: image026.jpg]
 
 A Tolerance options dialog above appears when a tolerance symbol is selected in the Tolerance dialog and the Gtol is placed in the graphics area. The Characteristic information in the picture above maps to Gtol XML nodes:
 
@@ -375,17 +389,19 @@ A Tolerance options dialog above appears when a tolerance symbol is selected in 
 
 ## Material Condition
 
+[Picture on the help page: image028.jpg]
+
 A Tolerance options dialog above appears when a tolerance symbol is selected in the Tolerance dialog and the Gtol is placed in the graphics area. The Material Condition information in the picture above maps to XML node <MaterialCondition> and its four sub-nodes. All of these nodes have true/false values. Setting a node to true is analogous to clicking the control in the user interface.
 
-<MaximumMaterialCondition>
+<MaximumMaterialCondition> [Picture on the help page: image029.gif]
 
-<LeastMaterialCondition>
+<LeastMaterialCondition> [Picture on the help page: image030.gif]
 
-<ReciprocityRequirement>
+<ReciprocityRequirement> [Picture on the help page: image031.gif]
 
-<RegardlessToFeatureSize>
+<RegardlessToFeatureSize> [Picture on the help page: image032.gif]
 
-Gtol has the following Material Condition XML string:
+Gtol [Picture on the help page: image034.jpg] has the following Material Condition XML string:
 
 <MaterialCondition>
 
@@ -399,15 +415,21 @@ Only M, L, S, MR, and LR are allowed. No other combinations are permitted.
 
 ## Symbol
 
+[Picture on the help page: image036.jpg]
+
 A Tolerance options dialog above appears when a tolerance symbol is selected in the Tolerance dialog and the Gtol is placed in the graphics area.The Symbol information in the picture above maps to XML nodes <StateSymbol> and <StatisticalSymbol>. Both have true/false values. Set each to true to click the corresponding control.
 
 ## Datum dialog
 
+[Picture on the help page: image142119.jpg]
+
 The Datum dialog above appears when you click Add Datum in the Tolerance Options dialog box.
+
+[Picture on the help page: image040.jpg]
 
 Each of the 3 datums (A-B, C, D) maps to Gtol XML node <DatumCompartment> and sub-nodes <DatumDetail> and <DatumLetter>. Each datum compartment can have a single datum letter, like C or D, or it can have a datum group (A-B) as in the Gtol above. A datum compartment can also have a sub-datum group (C-D) which maps to Gtol XML node <SubDatums> and its sub-nodes.
 
-Gtol has the following Gtol XML string:
+Gtol [Picture on the help page: image042.jpg] has the following Gtol XML string:
 
 <DatumCompartment>
 
@@ -493,7 +515,7 @@ The datum letters are listed in the top row of the Datum dialog. The next five r
 
 <VariableLinearDistanceWithinACollectionOfFeatures> - [DV]
 
-<Translation> - triangle symbol
+<Translation> - triangle symbol [Picture on the help page: image043.gif]
 
 <TranslationValueI> - i
 
@@ -515,15 +537,15 @@ The other ten controls pertain to a datum letter and are listed under the node <
 
 <AnyLongitudinalSection> - [ALS]
 
-<FeatureProjection> -
+<FeatureProjection> - [Picture on the help page: image023.gif]
 
 <Projection> - the edit box next to feature projection in the Datum dialog
 
 <DatumMaterialCondition> - 3 possible values MaximumMaterialCondition / LeastMaterialCondition / RegardlessToFeatureSize
 
-<FreeState> -
+<FreeState> - [Picture on the help page: image046.gif]
 
-The second datum compartment of this Gtol has the following Gtol XML string:
+The second datum compartment of this Gtol [Picture on the help page: image045.jpg] has the following Gtol XML string:
 
 <DatumCompartment>
 
@@ -543,7 +565,7 @@ The second datum compartment of this Gtol has the following Gtol XML string:
 
 </DatumCompartment>
 
-The last datum compartment of this Gtol has the following Gtol XML string:
+The last datum compartment of this Gtol [Picture on the help page: image048.jpg] has the following Gtol XML string:
 
 <DatumCompartment>
 
@@ -571,7 +593,7 @@ The last datum compartment of this Gtol has the following Gtol XML string:
 
 When the datum compartment has more than one datum letter, the node <Datums> contains a number of sub-nodes of type <DatumDetail>, <SubDatums>, and <DatumLetter>.
 
-For this Gtol:
+For this Gtol [Picture on the help page: image050.jpg]:
 
 The first datum compartment has the following Gtol XML string:
 

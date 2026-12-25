@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Type of corner as defined in swSolidworksWeldmentEndCondOptions_e (see Remarks)",
  "remarks": "You must set the bodies to trim and the trimming boundary when changing the corner type.\n\nValid values for type are:\n- swEndConditionButt1\n- swEndConditionButt2\n- swEndConditionMiter\n- swEndConditionTrim\n\nThese values are not valid for type:\n- swEndConditionNone\n- swEndConditionUseDefault\n\nSee Accessing Selections that Define Features for additional details.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
+ "example_notes": "See the IWeldmentTrimExtendFeatureData examples.",
  "examples": [],
  "related": [
   "IWeldmentTrimExtendFeatureData.BodiesToBeTrimmed",

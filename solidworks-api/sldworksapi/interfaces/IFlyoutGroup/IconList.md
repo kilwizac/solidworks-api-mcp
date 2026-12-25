@@ -38,13 +38,15 @@ The array of strings for the paths to the image files can contain icons of the f
 
 Each image file (.bmp or .png) should contain all of the same-size icons for all of the buttons. For example:
 
+[Picture on the help page: ToolbarLarge.bmp]
+
 Each icon strip should use a 256-color palette.
 
 The order in which you specify the icons must be the same for this property and IFlyoutGroup::MainIconList. For example, if you specify an array of paths to 20 x 20 pixels, 32 x 32 pixels, and 40 x 40 pixels icons for this property, then you must specify an array of paths to 20 x 20 pixels, 32 x 32 pixels, and 40 x 40 pixels icons for IFlyoutGroup::MainIconList.
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

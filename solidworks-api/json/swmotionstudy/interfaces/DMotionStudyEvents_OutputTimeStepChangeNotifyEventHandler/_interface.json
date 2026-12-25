@@ -21,6 +21,7 @@
  ],
  "returns": "",
  "remarks": "When the motion simulation is occurring, the solver takes two types of time steps:\n- integrator\n- output\n\nIntegrator time steps are taken during the solve; thus, it is not guaranteed that the solver will actually converge at that step. Output time steps are taken after the solver has converged. By default, the OutputTimeStepChangeNotify event is fired at integrator time steps. If you want to fire this event at output time steps, then set IMotionStudy::SetFireOutputTimeStepEvents to true.\n\nIf developing a C++ application, then use swMotionStudyOutputTimeStepChangeNotify to register for this notification.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Fire Events for External Output Time Step Changes (C#)",

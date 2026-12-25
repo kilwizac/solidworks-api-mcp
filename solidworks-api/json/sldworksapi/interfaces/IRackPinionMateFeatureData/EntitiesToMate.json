@@ -25,6 +25,7 @@
  ],
  "returns": "Array of entities to mate (see Remarks)",
  "remarks": "If EntityType is set to swRackPinionMateEntityType_e.:\n- swRackPinionMateEntityType_Pinion, then set the array with a a cylindrical face, circular edge or arc, sketch circle, axis, or revolved surface.\n- swRackPinionMateEntityType_Rack, then set the array with a linear edge, sketch line, centerline, axis, or cylindrical face.\n\nInstead of specifying this property, you can use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 64 for the rack and Mark = 128 for the pinion. You can pre-select mate entities during mate creation, but not during mate editing.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
  "examples": [],
  "related": []
 }

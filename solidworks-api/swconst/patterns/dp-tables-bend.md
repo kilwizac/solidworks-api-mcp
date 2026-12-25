@@ -8,6 +8,8 @@ categories: [documents]
 
 Valid for drawings only:
 
+[Picture on the help page: DP_Tables-Bend.gif]
+
 NOTE: Setting any of the following bend table values means that new bend tables added to the drawing use these default values. However, a bend table that uses a template table for insertion might not use these default values because the template table contains certain properties that take precedence over these default values.
 
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |

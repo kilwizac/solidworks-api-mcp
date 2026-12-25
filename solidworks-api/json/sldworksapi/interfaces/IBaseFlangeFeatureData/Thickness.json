@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Value for thickness",
  "remarks": "This property is valid only when not creating the base flange on an existing sheet metal feature.\n\nThe setter of this property is valid only if IBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters is true and IBaseFlangeFeatureData::UseMaterialSheetMetalParameters is false.\n\nThis property gets:\n- Default thickness if IBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters is false.\n\n- Custom thickness if IBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters is true.",
+ "availability": "SOLIDWORKS 2001 SP2, Revision Number 9.2",
+ "example_notes": "See the IBaseFlangeFeatureData examples.",
  "examples": [],
  "related": [
   "IBaseFlangeFeatureData.ReverseThickness"

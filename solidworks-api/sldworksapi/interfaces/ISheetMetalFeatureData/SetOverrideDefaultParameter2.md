@@ -34,11 +34,11 @@ This property is only valid for multibody sheet metal parts created in SOLIDWORK
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+Listed as new in SOLIDWORKS 2017 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the IBaseFlangeFeatureData examples.
 
 - [Set Override Option for Auto Relief Default Parameters (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Override_Option_for_Auto_Relief_Default_Parameters_Example_CSharp.htm)
 - [Set Override Option for Auto Relief Default Parameters (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Override_Option_for_Auto_Relief_Default_Parameters_Example_VBNET.htm)

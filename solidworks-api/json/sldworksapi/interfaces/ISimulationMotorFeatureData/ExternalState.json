@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "True to listen to IMotionStudy MotorTimeStepChangeNotify and MotorOutputTimeStepChangeNotify, false to not",
  "remarks": "When a motor's state is set to external, IMotionStudy MotorTimeStepChangeNotify and MotorOutputTimeStepChangeNotify events are called with the motor name, time, and a pointer for the return value. These events are called at every major step from ADAMS. You can implement any motion law after catching these events. The return value for each event is a double that specifies the new motor speed.",
+ "availability": "SOLIDWORKS 2008 SP1, Revision Number 16.1",
  "examples": [
   {
    "title": "Fire Events for External Output Time Step Changes (C#)",

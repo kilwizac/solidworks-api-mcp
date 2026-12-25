@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Drawing Sheets
 
+[Picture on the help page: DP_DrawingSheets.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Sheet format for new sheets - Use different sheet format | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDrawingSheetsUseDifferentSheetFormat, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDrawingSheetsUseDifferentSheetFormat, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Boolean value | Specifies whether to use a different sheet format |

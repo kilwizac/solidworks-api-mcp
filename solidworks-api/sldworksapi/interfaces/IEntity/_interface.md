@@ -23,7 +23,9 @@ Possible errors are:
 To avoid errors, you can:
 - Include the namespace when declaring an IEntity variable:
 
-SldWorks::IEntity ent
+```
+             SldWorks::IEntity ent
+```
 
 - Rename IEntity by adding the rename function to the import of sldworks.tlb:
   #import "sldworks.tlb" rename("IEntity", "SWEntity")
@@ -32,11 +34,15 @@ and do any of the following:
 - use SWEntity instead of IEntity in your code
 - do a QueryInterface using the GUID constant of the renamed interface:
 
-pFace->QueryInterface(IID_SWEntity, (LPVOID*)&entity);
+```
+                      pFace->QueryInterface(IID_SWEntity, (LPVOID*)&entity);
+```
 
 - do a QueryInterface using a GUID lookup of the renamed interface:
 
-pFace->QueryInterface(__uuidof(SWEntity), (LPVOID*)&entity);
+```
+                      pFace->QueryInterface(__uuidof(SWEntity), (LPVOID*)&entity);
+```
 
 ## Examples
 

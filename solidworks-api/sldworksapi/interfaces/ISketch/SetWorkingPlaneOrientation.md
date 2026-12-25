@@ -44,7 +44,7 @@ This method sets the planar location for new 2D and 3D geometry in a 3D sketch.
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

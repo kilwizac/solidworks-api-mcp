@@ -29,4 +29,4 @@ Only blind slots have bottom features. The bottom feature of a blind slot is a D
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

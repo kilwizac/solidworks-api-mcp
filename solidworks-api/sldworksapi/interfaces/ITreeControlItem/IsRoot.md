@@ -30,4 +30,4 @@ Use ITreeControlItem::GetRoot to get the root item of the FeatureManager design 
 
 ## Availability
 
-SOLIDWORKS 2008 SP2 and later
+SOLIDWORKS 2008 SP2, Revision Number 16.2

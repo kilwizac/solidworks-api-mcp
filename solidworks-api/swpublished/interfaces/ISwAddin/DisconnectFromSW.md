@@ -31,4 +31,4 @@ When this method is called, remove and release all user-interface items related 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

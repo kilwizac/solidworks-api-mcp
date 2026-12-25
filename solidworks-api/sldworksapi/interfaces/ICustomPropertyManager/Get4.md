@@ -49,7 +49,7 @@ This method does not preface the resolved evaluated values of external reference
 
 ## Availability
 
-SOLIDWORKS 2011 SP4 and later
+SOLIDWORKS 2011 SP4, Revision Number 19.4
 
 ## Examples
 

@@ -27,7 +27,7 @@ void GetPositionCartesian(out System.Double X, out System.Double Y, out System.D
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15
 
 ## See Also
 

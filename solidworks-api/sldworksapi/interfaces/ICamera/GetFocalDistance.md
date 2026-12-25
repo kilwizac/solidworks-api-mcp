@@ -29,7 +29,7 @@ If the camera is locked to a reference, then the return value might be different
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

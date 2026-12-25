@@ -26,8 +26,8 @@ True to not check clearances between components within subassemblies, false to c
 
 ## Availability
 
-SOLIDWORKS 2024 SP1 and later
+SOLIDWORKS 2024 SP01, Revision Number 32.1
 
 ## Examples
 
-See the examples.
+See the IClearanceVerificationMgr examples.

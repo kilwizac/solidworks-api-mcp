@@ -59,7 +59,7 @@ See the SOLIDWORKS Help for details about connection points and routing.
 
 ## Availability
 
-SOLIDWORKS 2009 SP3 and later
+SOLIDWORKS 2009 SP03, Revision Number 17.03
 
 ## Examples
 

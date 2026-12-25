@@ -36,6 +36,7 @@
  ],
  "returns": "Newly created dimension",
  "remarks": "You should only use this method on the visible document. Before using this method, you can check to see if the document is visible by using ISldWorks::Visible.\n\nDimensions are created based on selection location. For example, creating an angular dimension between two lines gets different results based on which line endpoints are selected. Therefore, if you are using IModelDocExtension::SelectByID2 to select the entities for dimensioning, then you should specify the XYZ selection coordinates. You must also leave the object name argument empty, because if you pass the object name to IModelDocExtension::SelectByID2, then the selection routines tries to locate that item without using the coordinates.\n\nBecause coordinates are ignored when the object name is passed, the dimensioning routines are not able to use a specific selection location for the dimension. This causes unpredictable results in your dimension creation because you cannot be sure which line endpoint is selected by IModelDocExtension::SelectByID2.\n\nWhen you use this method, you might also want to use ISldWorks::SetUserPreferenceToggle swInputDimValOnCreate to suppress the dialog box that lets the user enter the dimension value.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.AddDiameterDimension2",

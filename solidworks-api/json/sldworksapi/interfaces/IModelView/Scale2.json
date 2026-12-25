@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Scale factor",
  "remarks": "If you want to zoom in by a factor of 2, then you should get the current scale using this method, multiply the return value by 2, and then pass that value back into this method, which will increase the model view scale.\n\nUsing data returned from this property along with information from IModelView::Orientation3 and IModelView::Translation3 should be multiplied in this order: orientation > scale > transform.\n\nTo map your coordinates from 3D space to the screen, use IModelView::Transform.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [
   {
    "title": "Get Scale Factor of Each Model View (C++)",

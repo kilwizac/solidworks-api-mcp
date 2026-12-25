@@ -32,7 +32,7 @@ Texture GetTexture(System.String Config_name)
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13
 
 ## See Also
 

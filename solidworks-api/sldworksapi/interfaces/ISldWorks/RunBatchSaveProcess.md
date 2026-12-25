@@ -33,4 +33,4 @@ Call this method:
 
 ## Availability
 
-SOLIDWORKS 2022 SP3 and later
+SOLIDWORKS 2022 SP03, Revision Number 30.3

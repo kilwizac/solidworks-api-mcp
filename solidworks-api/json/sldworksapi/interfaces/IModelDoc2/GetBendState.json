@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Current state of sheet metal bends as defined in swSMBendState_e",
  "remarks": "| If... | Then... |\n|---|---|\n| A part with bend information is being edited in context of the assembly (see IAssemblyDoc::EditPart2) | The bend state for that part is returned. |\n| This method is run on a part without bend information or directly on an assembly | swSMBendStateNone is returned, and the return status is S_false (COM only). |",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Flatten Sheet Metal Part (VBA)",

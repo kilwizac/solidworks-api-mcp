@@ -25,6 +25,7 @@
  ],
  "returns": "One-dimensional array of visibility states as defined in swVisibilityState_e (see Remarks)",
  "remarks": "Before calling this method:\n1. Call IModelDocExtension::GetDisplayStateSetting to obtain an IDisplayStateSetting.\n2. Call IDisplayStateSetting::Names or IDisplayStateSetting::ISetNames to specify the display states.\n3. Call IDisplayStateSetting::Entities or IDisplayStateSetting::ISetEntities to specify the components.\n4. Call IDisplayStateSetting::Option to specify the display state scope of the setting.\n5. Specify the Setting parameter using the IDisplayStateSetting object.\n\nEach visibility state in the array returned by this method maps to a component in a display state. The size of the returned array is (IDisplayStateSetting::GetEntityCount X IDisplayStateSetting::GetNameCount).\n\nThe returned array stores visibility states (VS) for N components in M display states as follows:\n\nComponent1 DisplayState1 VS, Component1 DisplayState2 VS,..., Component1 DisplayStateM VS,\n\nComponent2 DisplayState1 VS, Component2 DisplayState2 VS,..., Component2 DisplayStateM VS,\n\n...,\n\nComponentN DisplayState1 VS, ComponentN DisplayState2 VS,..., ComponentN DisplayStateM VS",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [
   {
    "title": "Get Display State Settings (VBA)",

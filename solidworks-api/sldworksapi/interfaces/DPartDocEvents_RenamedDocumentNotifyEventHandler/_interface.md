@@ -27,4 +27,4 @@ If developing a C++ application, use swPartRenamedDocumentNotify to register for
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0

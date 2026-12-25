@@ -32,7 +32,7 @@ If an interactive user attempts to interact with the FeatureManager design tree 
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

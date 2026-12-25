@@ -34,7 +34,7 @@ Call this property during FeatureManager tree traversal to locate the position o
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

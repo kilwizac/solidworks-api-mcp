@@ -42,4 +42,4 @@ After using this method, use IModelDoc2::GraphicsRedraw2 to redraw the graphics 
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207

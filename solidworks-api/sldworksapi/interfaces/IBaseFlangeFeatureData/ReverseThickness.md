@@ -30,7 +30,7 @@ The setter of this property is valid only if IBaseFlangeFeatureData::OverrideDef
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2001 SP2, Revision 9.2
 
 ## See Also
 

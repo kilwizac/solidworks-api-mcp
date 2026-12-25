@@ -39,7 +39,7 @@ If the return value of this method is assigned to a variable, then it must be re
 
 ## Availability
 
-SOLIDWORKS 2006 SP4 and later
+SOLIDWORKS 2006 SP4, Revision Number 14.4
 
 ## Examples
 

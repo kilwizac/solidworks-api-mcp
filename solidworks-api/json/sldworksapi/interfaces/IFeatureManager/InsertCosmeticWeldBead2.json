@@ -38,6 +38,7 @@
  ],
  "returns": "Array of weld bead features",
  "remarks": "| WeldMode | Selected entities | Selection marks |\n|---|---|---|\n| swCosmeticWeldBeadMode_e.swCosmeticWeldBeadMode_WeldGeometry | Either faces or edges as weld-from and weld-to entities; NOTE: Both weld-to and weld-from entities must all be the same type of entities; e.g., all faces or all edges. | 4 for each weld-from entity in WeldFromFaceOrEdgeSet; 8 for each weld-to entity in WeldToFaceOrEdgeSet |\n| swCosmeticWeldBeadMode_e.swCosmeticWeldBeadMode_WeldPath | Edges, sketches, or a combination of edges and sketches are selected as weld-from entities | 0 for each weld-from entity in WeldFromFaceOrEdgeSet; Nothing or null for WeldToFaceOrEdgeSet |",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Insert Cosmetic Weld Bead Using Geometric Entities (C#)",

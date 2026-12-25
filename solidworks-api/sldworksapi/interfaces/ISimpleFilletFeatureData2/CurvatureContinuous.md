@@ -30,7 +30,11 @@ This property overrides any ISimpleFilletFeatureData2::ConicTypeForCrossSectionP
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
+
+## Examples
+
+See ISimpleFilletFeatureData2 examples.
 
 ## See Also
 

@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Annotations > Weld Symbols
 
+[Picture on the help page: DP_Annotations-WeldSymbols.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base weld symbol standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingWeldSymbol); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingWeldSymbol, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base weld symbol standard to use |

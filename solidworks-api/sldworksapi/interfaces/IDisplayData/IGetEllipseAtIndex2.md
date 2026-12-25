@@ -34,7 +34,9 @@ System.Double IGetEllipseAtIndex2(System.Int32 Index)
 
 The return value is the following array of doubles:
 
+```
 [ color, lineType, Unused, Unused, StartPt[3], EndPt[3], CenterPt[3], MajorPt[3], MinorPt[3], ]
+```
 
 where:
 

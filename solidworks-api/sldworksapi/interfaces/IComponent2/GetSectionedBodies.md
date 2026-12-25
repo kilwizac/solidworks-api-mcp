@@ -39,7 +39,7 @@ If a component is suppressed or lightweight, this method returns NULL because th
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

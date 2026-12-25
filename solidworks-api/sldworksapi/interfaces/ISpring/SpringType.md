@@ -26,7 +26,7 @@ Type of parameters that define the spring as defined in swSpringType_e
 
 ## Availability
 
-SOLIDWORKS 2005 SP1 and later
+SOLIDWORKS 2005 SP1, Revision Number 13.1
 
 ## See Also
 

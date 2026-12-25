@@ -26,8 +26,8 @@ Thickness of this lofted bends feature
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 
-See examples for.
+See examples for ILoftedBendsFeatureData.

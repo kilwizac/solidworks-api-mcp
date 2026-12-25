@@ -33,7 +33,7 @@ Duplicate files are not allowed. You can add any type of non-SOLIDWORKS file.
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

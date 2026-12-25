@@ -43,7 +43,7 @@ If your application is expecting the returned edges to be in the context of the 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

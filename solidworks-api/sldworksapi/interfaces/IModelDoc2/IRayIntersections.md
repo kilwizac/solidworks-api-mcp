@@ -46,7 +46,7 @@ For each ray that hits an edge or a vertex, the offset distance is added in both
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

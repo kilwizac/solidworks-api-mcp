@@ -29,9 +29,9 @@ Applied features of a DimXpertFeature are its many parents in the feature tree o
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 
-- [Get DimXpert Feature Example (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Feature_Example_VB.htm)
-- [Get DimXpert Feature Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Feature_Example_VBNET.htm)
+- [Get DimXpert Feature Example (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Feature_Example_VB.htm)
+- [Get DimXpert Feature Example (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Feature_Example_VBNET.htm)

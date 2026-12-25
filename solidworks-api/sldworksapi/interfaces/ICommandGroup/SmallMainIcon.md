@@ -30,7 +30,7 @@ The small bitmap must be 16x16 and use a 256-color palette.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

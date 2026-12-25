@@ -33,4 +33,4 @@ Use with SldWorks FileNewPreNotifyEventHandler.
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

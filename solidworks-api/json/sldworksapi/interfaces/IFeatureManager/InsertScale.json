@@ -43,6 +43,7 @@
  ],
  "returns": "IFeature if scaling the current model; Null or Nothing if scaling a selected graphic body",
  "remarks": "To scale a graphic body:\n1. Select the graphic body in the Graphic Bodies folder of the FeatureManager design tree.\n2. Call this method.\n\nThis method scales the selected graphic body up in the graphics view, but no scale feature is created.\n\n| If Uniform is... | Then the scaling factor is... |\n|---|---|\n| True | Xscale, applied in three directions. |\n| False | All three scaling factors (Xscale, YScale, and ZScale). |\n\nUse IFeature::GetDefinition and IFeature::IGetDefinition and IFeature::ModifyDefinition and IFeature::IModifyDefinition2 to gain access to the IScaleFeatureData object.",
+ "availability": "SOLIDWORKS 2003 SP2, Revision Number 11.2",
  "examples": [
   {
    "title": "Insert Scale Feature (VBA)",

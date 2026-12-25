@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "True if the layer is printable, false if the layer is not visible (see Remarks)",
  "remarks": "Always call this property after setting ILayer::Visible to the opposite state, because setting ILayer::Visible might change the state of ILayer::Printable. It is not possible to make a layer printable if it is not visible.\n\nTo ensure that ILayer::Visible and ILayer::Printable are set to the desired states, perform the following steps in this order:\n1. Set ILayer::Visible.\n2. Get the state of ILayer::Printable.\n3. Set ILayer::Printable if necessary.",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
+ "example_notes": "See the ILayer examples.",
  "examples": [],
  "related": []
 }

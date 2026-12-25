@@ -33,7 +33,7 @@ If the specified string refers to a non-existent section view or a view that is 
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

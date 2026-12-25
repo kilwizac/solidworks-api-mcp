@@ -26,7 +26,7 @@ True to not show an outline in the detail view, false to show an outline in the 
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

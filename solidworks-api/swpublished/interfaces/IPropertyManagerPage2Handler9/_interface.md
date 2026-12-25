@@ -25,4 +25,4 @@ To create a SOLIDWORKS .NET add-in that implements this interface, open in Visua
 - Visual Basic - SwVBAddin
 - Visual C# - SwCSharpAddin
 
-- [Create PropertyManager Page (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_PropertyManager_Page_Example_VB.htm)
+- [Create PropertyManager Page (VBA)](https://help.solidworks.com/2026/english/api/swpublishedapi/Create_PropertyManager_Page_Example_VB.htm)

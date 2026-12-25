@@ -32,4 +32,4 @@ This method is valid only if IStructureSystemSplitMember::MemberType is set to s
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30

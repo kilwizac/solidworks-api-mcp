@@ -26,7 +26,7 @@ Electrical route sub-type as defined in swElectricalSubType_e
 
 ## Availability
 
-SOLIDWORKS 2010 SP1 and later
+SOLIDWORKS 2010 SP01, Revision Number 18.1
 
 ## Examples
 

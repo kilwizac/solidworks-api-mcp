@@ -38,7 +38,7 @@ Call IFrame::GetSubMenuCount before calling this method to get the size of the a
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SoldiWorks 2003 FCS, Revision Number 11.0
 
 ## See Also
 

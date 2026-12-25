@@ -30,7 +30,7 @@ Use this method to specify the surface offset distance when end condition is swE
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

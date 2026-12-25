@@ -27,10 +27,10 @@ If developing a C++ application, then use swMotionStudyStartCalculateNotify to r
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 
-- [Fire Events for External Output Time Step Changes (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_CSharp.htm)
-- [Fire Events for External Output Time Step Changes (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_VBNET.htm)
-- [Fire Events for External Output Time Step Changes (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_VB.htm)
+- [Fire Events for External Output Time Step Changes (C#)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_CSharp.htm)
+- [Fire Events for External Output Time Step Changes (VB.NET)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_VBNET.htm)
+- [Fire Events for External Output Time Step Changes (VBA)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_VB.htm)

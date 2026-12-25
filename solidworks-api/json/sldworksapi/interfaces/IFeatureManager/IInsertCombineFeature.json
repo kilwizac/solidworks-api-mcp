@@ -38,6 +38,7 @@
  ],
  "returns": "IFeature",
  "remarks": "You can either call this method, directly passing in the bodies with MainBody and ToolVar, or you can:\n1. Select the bodies using IModelDocExtension::SelectByID2 as follows:\n   | To select... | Use Mark... |\n   |---|---|\n   | MainBody | 1 |\n   | ToolVar bodies | 2 |\n2. Call this method, setting MainBody to Nothing or null and ToolVar to an empty array.\n\nSee the SOLIDWORKS Help for more information about the combined feature.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [],
  "related": [
   "IFeatureManager.InsertCombineFeature",

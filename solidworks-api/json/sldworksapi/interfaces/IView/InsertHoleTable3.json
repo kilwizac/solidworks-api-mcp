@@ -64,6 +64,7 @@
  ],
  "returns": "Hole table annotation",
  "remarks": "This method inserts a hole table with the following information for selected holes:\n- Datum tag\n- X-location of hole center\n- Y-location of hole center\n- Size of the hole\n\nThis method displays datum tags next to holes that have been pre-selected in the view. The location of the datum tags is relative to a datum origin that is also pre-selected in the view.\n\nBefore calling this method, call IModelDocExtension::SelectByID2 to select the datum origin, hole edges, and faces (for multiple holes) as follows:\n\n| Selection | Mark |\n|---|---|\n| Datum origin vertex | 1 |\n| Hole edges and faces | 2 |\n| Datum origin x axis direction reference | 4 |\n| Datum origin y axis direction reference | 8 |\n\nSpecify Template using a hole table template (*.sldholtbt):\n- in install_dir\\lang\\language.\n- that matches the table you want to create. For example, to insert a hole table with letter tags, specify Template using install_dir\\lang\\English\\standard hole table--letters.sldholtbt.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
  "examples": [
   {
    "title": "Insert Hole Table (VBA)",

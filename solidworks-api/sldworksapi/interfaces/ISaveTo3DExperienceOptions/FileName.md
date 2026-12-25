@@ -26,8 +26,8 @@ File name
 
 ## Availability
 
-SOLIDWORKS 2020 SP3.1 and later
+SOLIDWORKS 2020 SP3.1, Revision Number 28.3.1
 
 ## Examples
 
-See the examples.
+See the IPLMObjectSpecification examples.

@@ -33,7 +33,7 @@ To get the drawing documents of the model, set IPackAndGo::IncludeDrawings to tr
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

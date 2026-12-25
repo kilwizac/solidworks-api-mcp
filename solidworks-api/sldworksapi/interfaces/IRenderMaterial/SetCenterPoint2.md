@@ -31,7 +31,7 @@ This method is required to properly position a texture-based appearance (e.g., i
 
 ## Availability
 
-SOLIDWORKS 2013 SP5 and later
+SOLIDWORKS 2013 SP05, Revision 21.5
 
 ## See Also
 

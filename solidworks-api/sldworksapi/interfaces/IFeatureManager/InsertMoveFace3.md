@@ -68,7 +68,7 @@ If you specify a value for TranslationParms or RotationParams, then do not speci
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

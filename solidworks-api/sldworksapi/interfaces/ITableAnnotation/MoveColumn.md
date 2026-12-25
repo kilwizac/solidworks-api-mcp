@@ -35,7 +35,7 @@ The index for both rows and columns is 0-based.
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

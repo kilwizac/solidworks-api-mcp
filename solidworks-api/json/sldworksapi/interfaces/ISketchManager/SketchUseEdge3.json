@@ -29,6 +29,7 @@
  ],
  "returns": "True if the sketch entities are created, false if not",
  "remarks": "Specifying true for the Chain argument creates the selected sketch entity and any other sketch entities that belong to the same sketch contour or chain (contiguous geometric entities like sketch edges) on the sketch plane.\n\nTo display all sketch relations symbols, set IModelDocExtension::SetUserPreferenceToggle swViewSketchRelations to true, which can adversely affect performance. To hide all sketch relation symbols, set IModelDocExtension::SetUserPreferenceToggle swViewSketchRelations to false, which can improve performance and was the default setting prior to SOLIDWORKS 2005.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Convert Edges and Inner Loops of Face to Sketch Entities (C#)",

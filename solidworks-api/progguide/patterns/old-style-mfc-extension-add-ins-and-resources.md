@@ -10,72 +10,44 @@ Old style MFC extension DLLs register resources in the SOLIDWORKS resource table
 
 ## SwitchToAddinResource.h
 
+```
 class CSwitchToAddinResource
-
 {
-
 public:
-
 CSwitchToAddinResource ()
-
 {
-
 if (NULL != mAddinResourceHandle)
-
 {
-
 iOldOne = AfxGetResourceHandle();
-
 AfxSetResourceHandle(mAddinResourceHandle);
-
 }
-
 }
-
 ~CSwitchToAddinResource ()
-
 {
-
 if (NULL != mAddinResourceHandle)
-
 {
-
 AfxSetResourceHandle(iOldOne);
-
 }
-
 }
-
 private:
-
 HINSTANCE iOldOne;
-
 static HINSTANCE mAddinResourceHandle;
-
 };
+```
 
 ## Addin.cpp
 
+```
 HINSTANCE CSwitchToAddinResource::mAddinResourceHandle = NULL;
-
 DllMain()
-
 {
-
 CSwitchToAddinResource::mAddinResourceHandle = hInstance; // or
-
 LoadLibrary(“AddinRes.dll”);
-
 }
-
 SomeResourceLoadingFunction()
-
 {
-
 CSwitchToAddinResource tmpAddinResources;
-
 CString s;
-
 s.LoadString(IDS_ADDIN_STRING);
-
 }
+```

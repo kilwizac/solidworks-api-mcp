@@ -43,6 +43,7 @@
  ],
  "returns": "Pointer to ICommandGroup object",
  "remarks": "You can also use ICommandGroup::MenuPosition to control the position of the CommandGroup in specific document templates.\n\nIf you change the definition of an existing CommandGroup (i.e., add or remove toolbar buttons), you must assign a new unique user-defined UserID to that CommandGroup. You must perform this action to avoid conflicts with any previously existing CommandGroupa and to allow for backward and forward compatibility of the CommandGroups in your application.\n\nTo add a CommandGroup to an existing SOLIDWORKS menu, specify the name of a parent menu in Title. For example, to add a CommandGroup to the Help menu, specify:\n\nVisual Basic: \"&Help/MyApp Help\"\nVisual C++ or C#: \"&Help\\\\MyApp Help\"\n\nNOTE: If you do not specify the name of a parent menu in Title, then the menu item appears on the Tools menu below the Xpress Products menu item.\n\nYou can turn off all menus or all toolbars for a CommandGroup. See ICommandGroup::HasMenu and ICommandGroup::HasToolbar for details.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14",
  "examples": [],
  "related": [
   "ICommandManager.RemoveCommandGroup",

@@ -31,7 +31,7 @@ The memory for the image bits (DIBSECTION.dsBm.bmBits) and this structure are al
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SOLIDWORKS 2006 SP2, Revision Number 14.2
 
 ## See Also
 

@@ -31,11 +31,11 @@ True if the mass property override options are set successfully, false if not
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0
 
 ## Examples
 
-See the examples.
+See the IMassProperty2 examples.
 
 ## See Also
 

@@ -26,11 +26,11 @@ True uses the default sheet metal bend radius of the edge flange (default), fals
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2001 SP2, Revision Number 9.2
 
 ## Examples
 
-See the examples.
+See the IEdgeFlangeFeatureData examples.
 
 - [Get All Sheet Metal Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VB.htm)
 - [Get All Sheet Metal Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm)

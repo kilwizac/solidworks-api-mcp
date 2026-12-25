@@ -26,6 +26,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of the names of the configurations\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "Use IModelDoc2::GetConfigurationCount to get the number of configurations in this part. Use the return value for Count to dimension the ConfigList array.\n\nThis method compares the number of configurations in the actual part with the number passed in. If the actual number of configurations is larger than the number passed in, no configurations are returned, and status returns S_ERROR. If the actual number of configurations is smaller than the number passed in, all of the configurations are returned in the configList, and configCount is changed to reflect the actual number of configurations.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.AddConfiguration3",

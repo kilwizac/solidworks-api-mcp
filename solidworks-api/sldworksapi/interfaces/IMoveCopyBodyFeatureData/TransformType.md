@@ -33,7 +33,7 @@ Use this property to get or set the transform type before setting any of these p
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

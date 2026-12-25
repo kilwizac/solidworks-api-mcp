@@ -21,22 +21,20 @@ For more information about structure system members, see the SOLIDWORKS Design u
 
 ## Examples
 
-See the examples.
+See the IPrimaryMemberFacePlaneIntersectionFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberPointLengthFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberPathSegmentFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberRefPlaneFeatureData examples.
 
-See the examples.
+See the ISecondaryMemberBetweenPointsFeatureData examples.
 
 ## Accessors
 
 - `IComplexCornerTreatmentFeatureData.GetBodyTrimMembers`
 - `IComplexCornerTreatmentFeatureData.GetPlanarTrimMembers`
-- `ICornerMember.GetUnderlyingMemberFeature`
-- `IFeature.GetSpecificFeature2`
 - `IModelDocExtension.CreateStructureSystemMemberData`
 - `IProfileGroupFolder.GetStructureSystemMembers`
 - `ISecondaryMemberBetweenPointsFeatureData.GetMemberPairs`
@@ -44,3 +42,4 @@ See the examples.
 - `ISecondaryMemberUpToMembersFeatureData.GetFromPointMembers`
 - `ISecondaryMemberUpToMembersFeatureData.GetPointMemberPairs`
 - `ITwoMemberCornerTreatmentFeatureData.GetCornerGroupMembers`
+- ICornerMember::GetUnderlyingMemberFeature and then IFeature::GetSpecificFeature2

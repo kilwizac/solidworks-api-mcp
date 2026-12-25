@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Array of contours (see Remarks)",
  "remarks": "The array passed to or returned by this property can contain both ISketchContour and ISketchRegion objects. This method returns an emtpy array if sketch contours or sketch regions do not exist.\n\nNOTE: An extrude feature has one, and only one, sketch. If the sketch does not contain sketch contours or sketch regions, then an empty array is returned. To get the sketch of an extrude feature that does not contain sketch contours or sketch regions, you can traverse the FeatureManager design tree to get the parent sketch of the extrude feature.\n\nSee Accessing Selections that Define Features for additional details on using this property.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [
   {
    "title": "Determine If Sketch Contour or Sketch Region (VBA)",

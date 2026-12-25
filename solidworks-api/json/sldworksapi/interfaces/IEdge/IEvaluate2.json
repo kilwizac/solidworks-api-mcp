@@ -29,6 +29,7 @@
  ],
  "returns": "Array of doubles (see Remarks)",
  "remarks": "Use IEdge::IGetCurveParams2 to determine the valid range of U parameter values for Parameter.\n\nThe returned array contains ((NumberOfDerivatives + 1) * 3) + 1 doubles:\n\n[evaluated_point], [evaluated_derivative_1],...[evaluated_derivative_NumberOfDerivatives, [status_code]\n\nwhere status_code is a packed double. After unpacking status_code into two longs, the lower long value is 1 for success or 0 for error. See the Example in IEdge::Evaluate2.\n\n| If curve type ICurve::Identity is... | Then the maximum number of derivatives is... |\n|---|---|\n| Line/circle/ellipse | 2 |\n| Intersection curve | 2 |\n| Constant parameter line | Determined by underlying surface |\n| SP-curve | 2 |\n| B-curve | Any number |\n\nFor a curve of type swCurveTypes_e::TRIMMED_TYPE, the number of derivatives is determined by the base curve as obtained from ICurve::GetBaseCurve.",
+ "availability": "SOLIDWORKS 2007 SP5, Revision Number 15.5",
  "examples": [],
  "related": [
   "IEdge.GetCurveParams2"

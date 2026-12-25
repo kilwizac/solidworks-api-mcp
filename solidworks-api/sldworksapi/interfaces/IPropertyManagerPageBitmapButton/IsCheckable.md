@@ -34,7 +34,7 @@ You can create a bitmap button control using either of these methods:
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

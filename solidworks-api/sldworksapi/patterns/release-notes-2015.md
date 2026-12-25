@@ -103,7 +103,7 @@ This topic provides you with quick access to the enhancements in SOLIDWORKS API 
 
 Major enhancements are:
 - Support for:
-- - getting an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type and returning a packed Variant SafeArray to use in methods that require passing a packed Variant SafeArray.
+  - getting an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type and returning a packed Variant SafeArray to use in methods that require passing a packed Variant SafeArray.
   - getting a packed Variant SafeArray and returning an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type.
   - getting a Variant SafeArray and returning the number of SafeArray objects in the Variant SafeArray and their data type.
   - getting and putting a value in a Variant SafeArray of the same data type.
@@ -118,7 +118,7 @@ Major enhancements are:
 - Specify display dimension text direction when creating display dimensions. See IModelDocExtension::AddDimension.
 - Specify more options when inserting a gusset feature using pre-selected entities of a sheet metal part. See IFeatureManager::InsertSheetMetalGussetFeature3, ISMGussetFeatureData::OverrideDocSettings, ISMGussetFeatureData::ShowCenter, and ISMGussetFeatureData::ShowProfile.
 - Get or set whether to:
-- - save all files to the root directory of the Pack and Go destination folder. See IPackAndGo::FlattenToSingleFolder.
+  - save all files to the root directory of the Pack and Go destination folder. See IPackAndGo::FlattenToSingleFolder.
   - include SOLIDWORKS Toolbox components in Pack and Go. See IPackAndGo::IncludeToolboxComponents.
 - Insert a variable pattern feature and allow access to its feature data. See IFeatureManager::FeatureAdvancedTableDrivenPattern and IDimPatternFeatureData.
 - Get or set pattern elements. See ICircularPatternFeatureData::PatternElement, ILinearPatternFeatureData::PatternElement, ISketchPatternFeatureData::PatternElement, ICurveDrivenPatternFeatureData::PatternElement, and IFillPatternFeatureData::PatternElement.
@@ -149,14 +149,14 @@ Major enhancements are:
 - Support for 3D Views in parts and assemblies. See IView3D, IModelDocExtension::Capture3DView, IModelDocExtension::Get3DView, IModelDocExtension::Get3DViewCount, IModelDocExtension::Get3DViewNames, IModelDocExtension::Get3DViews, and IModelDocExtension::Refresh3DViews.
 - Divide a sketch segment into equally spaced sketch segments or points. See ISketchSegment::EqualSegment.
 - Get the display dimension object for a:
-- - specified pattern property. See IFeature::GetDisplayDimension.
+  - specified pattern property. See IFeature::GetDisplayDimension.
   - sketch relation. See ISketchRelation::GetDisplayDimension.
 - Get the sketch segments that define the path of a structural member body. See IStructuralMemberFeatureData::GetSketchSegments.
 - Specify more properties when creating a weldment gusset. See IFeatureManager::InsertGussetFeature3.
 - Get or set whether to use the aspect ratio of the SOLIDWORKS view for PhotoView preview and final renders. See IRayTraceRendererOptions::UseSolidWorksViewAspectRatio.
 - Support for 64-bit add-in callbacks. See ISldWorks::SetAddinCallbackInfo2.
 - Get whether:
-- - to display annotations in 2D. See IAnnotationView::Always2D.
+  - to display annotations in 2D. See IAnnotationView::Always2D.
   - an annotation view is assigned to a 3D View. See IAnnotationView::UnassignedView.
   - annotations are shown in an annotation view. See IAnnotationView::IsShown.
 - Specify zones when creating or modifying drawing sheets. See IDrawingDoc::NewSheet4 and IDrawingDoc::SetupSheet6.
@@ -167,7 +167,7 @@ Major enhancements are:
 - Insert a cosmetic weld bead using either weld geometry or a weld path. See IFeatureManager::InsertCosmeticWeldBead2, ICosmeticWeldBeadFeatureData::GetEntitiesWeldFrom, ICosmeticWeldBeadFeatureData::GetEntitiesWeldPath, ICosmeticWeldBeadFeatureData::GetEntitiesWeldTo, ICosmeticWeldBeadFeatureData::SetEntitiesWeldFrom, ICosmeticWeldBeadFeatureData::SetEntitiesWeldPath, and ICosmeticWeldBeadFeatureData::SetEntitiesWeldTo.
 - Transfer sheet-metal and flat-pattern information from the original sheet-metal part to the mirrored part and enable editing of the sheet-metal definition in the mirrored part. See IMirrorPartFeatureData::SheetMetalInformation and IMirrorPartFeatureData::UnlockedProperties.
 - Get or set in section views whether to:
-- - exclude slice section bodies. See IDrSection::ExcludeSliceSectionBodies.
+  - exclude slice section bodies. See IDrSection::ExcludeSliceSectionBodies.
   - display surface bodies. See IDrSection::DisplaySurfaceBodies.
 - Get whether the SOLIDWORKS startup process, including loading all startup add-ins, has completed. See ISldWorks::StartupProcessCompleted.
 - Get the normal to the plane of a display data arrow head. See IDisplayData::GetArrowHeadAtIndex2.
@@ -175,7 +175,7 @@ Major enhancements are:
 - Create full symmetrical angular dimensions. See IModelDocExtension::AddSymmetricDimension.
 - Get conical surface reference direction parameters. See ISurface::ConeParams2.
 - Get or set the display states in which a specified appearance is applied, get the appearances applied in specified display states, and get whether a model, component, face, body, or feature has an appearance. See:
-- - IRenderMaterial::GetLinkedDisplayStates
+  - IRenderMaterial::GetLinkedDisplayStates
   - IRenderMaterial::SetLinkedDisplayStates
   - IModelDocExtension::GetRenderMaterialsCount2
   - IModelDocExtension::GetRenderMaterials2
@@ -214,7 +214,7 @@ Major enhancements are:
   - ICosmeticThreadFeatureData::StandardType
   - ICosmeticThreadFeatureData::StartFromFacePlane.
 - Modify variable-pitch helix features. See:
-- - IHelixFeatureData::AddLastRecord
+  - IHelixFeatureData::AddLastRecord
   - IHelixFeatureData::DeleteRecord
   - IHelixFeatureData::GetRegionParameterAtIndex
   - IHelixFeatureData::InsertRecord

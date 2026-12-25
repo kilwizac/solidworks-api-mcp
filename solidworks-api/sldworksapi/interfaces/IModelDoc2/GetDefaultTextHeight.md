@@ -25,4 +25,4 @@ Default height (in meters) for text for this document
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

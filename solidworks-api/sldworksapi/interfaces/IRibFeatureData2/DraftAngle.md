@@ -32,11 +32,11 @@ This property is valid only when IRibFeatureData2::EnableDraft is set to true.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 
-See the examples.
+See the IRibFeatureData2 examples.
 
 ## See Also
 

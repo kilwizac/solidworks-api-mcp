@@ -30,4 +30,4 @@ If BumpUseMappingScale is set to FALSE, then specify the scale and mapping for t
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

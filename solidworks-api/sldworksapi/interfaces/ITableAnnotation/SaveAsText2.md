@@ -44,7 +44,7 @@ NOTE: Although you can save a table as a text file for use with other applicatio
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## See Also
 

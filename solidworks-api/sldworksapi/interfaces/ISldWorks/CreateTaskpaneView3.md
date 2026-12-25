@@ -61,7 +61,7 @@ The images should use a 256-color palette and gray (192, 192, 192) for transpare
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

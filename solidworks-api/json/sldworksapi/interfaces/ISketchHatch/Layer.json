@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Name of the layer for this sketch hatch",
  "remarks": "In drawing documents, sketch hatches can be created on a specific layer. Only drawing documents support layers.\n\nThe return value can be an empty string because an old document may not contain layers. This can also occur if sketch hatches have been generated in a new document in which layers have not been defined.",
+ "availability": "SOLIDWORKS 2000 FCS, Revision Number 8.0",
+ "example_notes": "See the ISketchHatch examples.",
  "examples": [
   {
    "title": "Override Layer Color for Area Hatch (VBA)",

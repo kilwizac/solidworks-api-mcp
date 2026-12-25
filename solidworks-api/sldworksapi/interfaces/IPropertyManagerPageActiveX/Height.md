@@ -32,4 +32,4 @@ The height is in dialog-box units. You can convert these values to screen units 
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

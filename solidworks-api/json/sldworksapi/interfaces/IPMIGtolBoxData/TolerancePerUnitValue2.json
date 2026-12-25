@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Tolerance 2 per unit area",
  "remarks": "This property is valid only if:\n- IPMIFrameData::GeometricCharacteristic returns swGeometricCharacteristic_e\n  - swGeometricCharacteristic_Flatness\n  - swGeometricCharacteristic_Straightness\n- IPMIGtolBoxData::TolerancePerUnitType returns swPMITolPerUnitAreaType_e.swPMITolPerUnitType_Rectangular.\n\nIf IPMIGtolBoxData::TolerancePerUnitType returns swPMITolPerUnitAreaType_e.swPMITolPerUnitType_Rectangular, use this property and IPMIGtolBoxData::TolerancePerUnitValue1 to calculate the unit area value. Then divide IPMIGtolBoxData::TolValue by the unit area value to get the tolerance per unit area value.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
+ "example_notes": "See the IAnnotation::GetPMIData example.",
  "examples": [],
  "related": [
   "IPMIGtolBoxData.Unit"

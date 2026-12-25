@@ -6,7 +6,7 @@ returns: System.Boolean
 docset: sldworksapi
 deprecated: false
 since_version: 2020 SP0
-categories: [features, geometry, parts]
+categories: [features, geometry]
 ---
 
 # ISimpleFilletFeatureData2.SetPartialEdgeFilletData
@@ -34,7 +34,7 @@ This method is valid only if ISimpleFilletFeatureData2::EnablePartialEdgeParamet
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0
 
 ## See Also
 

@@ -30,7 +30,7 @@ IImportIgesData::IncludeAllLevels must be false to use this property.
 
 ## Availability
 
-SOLIDWORKS 2005 SP3 and later
+SOLIDWORKS 2005 SP3, Revision Number 13.3
 
 ## See Also
 

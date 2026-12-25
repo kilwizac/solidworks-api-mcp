@@ -30,7 +30,7 @@ To optimize the geometry of the normal cut in the sheet metal part, set IExtrude
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision 25.0
 
 ## Examples
 

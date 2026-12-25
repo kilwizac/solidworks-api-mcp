@@ -36,7 +36,7 @@ The indexes for the rows and columns always correspond to the rows and columns o
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

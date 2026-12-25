@@ -30,7 +30,7 @@ The property value is one of a set of standard constants defined by the operatin
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP3 and later
+SoldiWorks 2001Plus SP3, Revision Number 10.3
 
 ## See Also
 

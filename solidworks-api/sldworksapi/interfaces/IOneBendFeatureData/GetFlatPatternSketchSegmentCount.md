@@ -29,7 +29,7 @@ Call this method to populate SegmentsCount in IOneBendFeatureData::IFlatPatternS
 
 ## Availability
 
-SOLIDWORKS 2011 SP2 and later
+SOLIDWORKS 2011 SP02, Revision Number 19.2
 
 ## See Also
 

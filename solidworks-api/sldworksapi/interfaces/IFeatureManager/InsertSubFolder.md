@@ -29,4 +29,4 @@ This method requires that the features (solid bodies or subfolders or both) be s
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

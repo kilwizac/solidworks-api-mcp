@@ -32,4 +32,4 @@ If this property is set to true, you can set:
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+SOLIDWORKS 2025 SP02, Revision Number 33.2

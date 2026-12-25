@@ -33,7 +33,7 @@ NOTE: This method does not retrieve a complete component object. For example, th
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

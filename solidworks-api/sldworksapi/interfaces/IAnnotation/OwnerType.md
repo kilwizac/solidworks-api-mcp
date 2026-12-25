@@ -32,4 +32,4 @@ Use this property to determine if an annotation is located on drawing view, draw
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13

@@ -28,6 +28,7 @@
  ],
  "returns": "Return status:\n\n| -1 | Command failed, no broken leader values were set |\n|---|---|\n| 0 | Command was successful, all precision values were set |\n| 1 | Specified broken value is invalid, the display dimension was set to use the document default |",
  "remarks": "Dimension text can be displayed above a solid, unbroken leader line, or broken with the text displayed horizontally or aligned with the leader line. This method allows you to determine if this IDisplayDimension uses the default document setting for this value or if the user has applied a specific setting.\n\nIf UseDoc is True, then SOLIDWORKS ignores the broken value.\n\nThe return value indicates the success or failure of this method. In general, a value less than 0 indicates that the command failed, and no broken leader values were set. A value of 0 indicates success.\n\nUse IDisplayDimension::GetUseDocBrokenLeader and IDisplayDimension::GetBrokenLeader2 to get these values.\n\nAfter using this method, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window to see your changes.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "IDisplayDimension.GetUseDocBrokenLeader",

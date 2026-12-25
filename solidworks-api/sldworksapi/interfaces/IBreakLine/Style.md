@@ -32,7 +32,7 @@ To get or set the shape intensity of a jagged cut break line, call IBreakLine::S
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

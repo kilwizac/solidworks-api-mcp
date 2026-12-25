@@ -33,6 +33,7 @@
  ],
  "returns": "",
  "remarks": "This method is only available when a minimum of three curves in the specified direction exist.\n\nCall IBoundaryBossFeatureData::GetCurvesCount to get a valid range of values for GuideIndex.\n\n| If specified curve is... | Then the valid types of tangency as defined in swBoundaryBossTangencyType_e are... |\n|---|---|\n| Sketch curve | swBoundaryBossTangency_None; swBoundaryBossTangency_DirectionVector; swBoundaryBossTangency_NormalToProfile |\n| Face | swBoundaryBossTangency_None; swBoundaryBossTangency_DirectionVector; swBoundaryBossTangency_NormalToProfile; swBoundaryBossTangency_TangencyToFace; swBoundaryBossTangency_CurvatureToFace |\n| Edge | swBoundaryBossTangency_Default; swBoundaryBossTangency_None; swBoundaryBossTangency_DirectionVector; swBoundaryBossTangency_TangencyToFace; swBoundaryBossTangency_CurvatureToFace |",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [],
  "related": [
   "IBoundaryBossFeatureData.GetGuideTangencyType",

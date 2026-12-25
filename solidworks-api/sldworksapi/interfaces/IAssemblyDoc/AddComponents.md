@@ -38,7 +38,7 @@ TIP: See ISldWorks::OpenDoc6 for tips on how to avoid using large amounts of mem
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

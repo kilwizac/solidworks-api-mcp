@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Annotations > Surface Finishes
 
+[Picture on the help page: DP_Annotations-SurfaceFinishes.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base surface finish standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingSurfaceFinishSymbol); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingSurfaceFinishSymbol, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base surface finish standard to use |

@@ -26,7 +26,7 @@ Type of SOLIDWORKS Toolbox part type as defined in swToolBoxPartType_e
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 

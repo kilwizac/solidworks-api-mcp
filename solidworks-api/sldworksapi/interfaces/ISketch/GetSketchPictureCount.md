@@ -29,7 +29,7 @@ Call this method before calling ISketch::IGetSketchPcitures to get the size of t
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

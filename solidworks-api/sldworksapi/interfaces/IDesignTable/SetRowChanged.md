@@ -29,7 +29,7 @@ Setting the number of the row that changed provides significant performance gain
 
 ## Availability
 
-SOLIDWORKS 2003 SP4 and later
+SOLIDWORKS 2003 SP4, Revision Number 11.4
 
 ## See Also
 

@@ -25,7 +25,7 @@ Number of leaders on the symbol
 
 ## Examples
 
-See the examples.
+See the IWeldSymbol examples.
 
 ## See Also
 

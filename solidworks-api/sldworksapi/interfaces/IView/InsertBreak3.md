@@ -43,7 +43,7 @@ A break in a drawing view consists of a pair of break lines. This method inserts
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 

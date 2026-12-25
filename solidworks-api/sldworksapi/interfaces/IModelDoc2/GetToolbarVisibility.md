@@ -29,7 +29,7 @@ True if the toolbar is visible, false if it is hidden
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

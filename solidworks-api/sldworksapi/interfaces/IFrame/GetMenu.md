@@ -37,7 +37,7 @@ See Eliminating 32-bit only API use for more information.
 
 ## Availability
 
-SOLIDWORKS 2008 SP2 and later
+SOLIDWORKS 2008 SP2, Revision Number 16.2
 
 ## See Also
 

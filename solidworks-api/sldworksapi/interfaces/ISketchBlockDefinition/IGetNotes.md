@@ -36,7 +36,7 @@ Call ISketchBlockDefinition::GetNoteCount before calling this method to get the 
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

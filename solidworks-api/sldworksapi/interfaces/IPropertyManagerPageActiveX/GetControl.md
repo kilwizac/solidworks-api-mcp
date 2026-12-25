@@ -33,4 +33,4 @@ When the page is displayed, your program can now initialize the control properti
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

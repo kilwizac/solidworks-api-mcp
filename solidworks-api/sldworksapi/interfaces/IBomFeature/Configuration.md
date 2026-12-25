@@ -32,9 +32,11 @@ You cannot use this property for top-level only BOM tables because information o
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12
 
 ## Examples
+
+See IBomFeature examples.
 
 - [Insert BOM Table and BOM Balloon (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_BOM_Table_and_BOM_Balloon_Example_VBNET.htm)
 - [Insert BOM Table and BOM Balloon (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_BOM_Table_and_BOM_Balloon_Example_VB.htm)

@@ -50,6 +50,7 @@
  ],
  "returns": "Newly inserted object",
  "remarks": "Currently, only the drawing documents use the x,y,z coordinate position. Part and assembly documents place the inserted object at the upper-right corner of the model view.\n\nThe aspect argument uses the DVASPECT enumeration, which has the following values:\n- DVASPECT_CONTENT = 1\n- DVASPECT_THUMBNAIL = 2\n- DVASPECT_ICON = 4\n- DVASPECT_DOCPRINT = 8\n\nSee the MSDN documentation for additional details about the DVASPECT enumeration.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "IModelDocExtension.CreateOLEObject",

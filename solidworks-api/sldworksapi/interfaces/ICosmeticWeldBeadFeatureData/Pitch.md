@@ -32,4 +32,8 @@ Pitch is the length from the center of one weld bead to the center of the next w
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
+
+## Examples
+
+See ICosmeticWeldBeadFeatureData examples.

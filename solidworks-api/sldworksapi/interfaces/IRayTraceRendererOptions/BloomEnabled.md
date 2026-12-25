@@ -30,7 +30,7 @@ Bloom effect is visible in the final rendering only, not in the preview. See the
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

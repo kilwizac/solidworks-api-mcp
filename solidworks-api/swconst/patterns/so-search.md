@@ -12,7 +12,9 @@ This topic contains two tables. The information in the table:
 
 The Search dialog is not available in SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_Search.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Show SOLIDWORKS search box | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swSearchShowSOLIDWORKSSearchBox); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swSearchShowSOLIDWORKSSearchBox, <OnFlag>) | Boolean value | Specifies whether to show the SOLIDWORKS search box |
 | File and Model Search - Search while typing (incremental search) | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swSearchWhileTyping); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swSearchWhileTyping, <OnFlag>) | Boolean value | Specifies whether to start the search while typing the search string |

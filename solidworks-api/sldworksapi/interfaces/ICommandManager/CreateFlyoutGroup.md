@@ -51,7 +51,7 @@ If any flyout menu items are enabled, then the flyout button cannot be disabled 
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

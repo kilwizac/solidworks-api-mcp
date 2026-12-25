@@ -21,7 +21,7 @@ void FeatEditDef()
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001PLus FCS, Revision Number 10.0
 
 ## See Also
 

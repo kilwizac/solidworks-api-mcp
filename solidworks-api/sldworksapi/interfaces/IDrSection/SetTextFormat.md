@@ -34,7 +34,7 @@ If UseDoc is True, then use the appropriate document default setting. SOLIDWORKS
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## See Also
 

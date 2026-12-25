@@ -66,7 +66,7 @@ To get the SOLIDWORKS version number in which the feature was last modified, use
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision number 14.0
 
 ## Examples
 

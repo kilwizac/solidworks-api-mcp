@@ -38,7 +38,7 @@ This method does not split at a seam unless the face is closed in that parameter
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

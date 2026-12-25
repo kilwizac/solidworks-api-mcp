@@ -30,7 +30,7 @@ You can scale draft edges in a printed drawing when this property is set to true
 
 ## Availability
 
-SOLIDWORKS 2007 SP3 and later
+SOLIDWORKS 2007 SP3, Revision Number 15.3
 
 ## Examples
 

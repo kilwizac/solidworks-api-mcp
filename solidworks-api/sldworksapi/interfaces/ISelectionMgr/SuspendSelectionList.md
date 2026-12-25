@@ -37,7 +37,7 @@ IModelDoc2::ClearSelection2 works like ISelectionMgr::SuspendSelectionList to cl
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

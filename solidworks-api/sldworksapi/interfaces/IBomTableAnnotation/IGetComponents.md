@@ -37,7 +37,7 @@ Before calling this method, call IBomTableAnnotation::GetComponentsCount to get 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

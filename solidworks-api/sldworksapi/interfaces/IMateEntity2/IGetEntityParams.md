@@ -63,7 +63,7 @@ To get the IMateEntity2 interface, use IMate2::MateEntity.
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number
 
 ## See Also
 

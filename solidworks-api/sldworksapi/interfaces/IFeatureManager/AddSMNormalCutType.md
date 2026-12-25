@@ -39,7 +39,7 @@ To create a Normal Cut feature in a sheet metal part, call:
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 

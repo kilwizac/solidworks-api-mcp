@@ -31,7 +31,7 @@ Call IRenderMaterial::SetVDirection to set the V direction of the appearance.
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

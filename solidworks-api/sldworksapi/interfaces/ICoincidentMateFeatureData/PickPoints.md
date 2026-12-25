@@ -34,4 +34,4 @@ If you pre-select the mate entities by coordinates (e.g., IModelDocExtension::Se
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

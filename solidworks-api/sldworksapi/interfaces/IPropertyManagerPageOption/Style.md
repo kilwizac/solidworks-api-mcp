@@ -30,4 +30,4 @@ You can only use this method to set properties on the PropertyManager page befor
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP4 and later
+SOLIDWORKS 2001Plus SP4, Revision Number 10.4

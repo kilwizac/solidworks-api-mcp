@@ -30,4 +30,4 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

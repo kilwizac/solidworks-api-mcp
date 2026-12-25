@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Object of type SafeArray of floats (see Remarks)",
  "remarks": "Tessellation information is available only when the component is loaded as lightweight.\n\nThe format of retval is:\n- float x, y, z - first point's unit normal\n- float x, y, z - second point's unit normal\n- float x, y, z - third point's unit normal\n\nfor the set of triangles for the component.\n\nThe total size of the data is [ 9 x sizeof(float) x (number of triangles) ].",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IComponent2.IGetTessNorms"

@@ -26,9 +26,9 @@ See Manipulators for details.
 
 ## Examples
 
-- [Insert and Use Plane with Manipulator (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Use_Plane_with_Manipulator_Example_VB.htm)
-- [Insert and Use Plane with Manipulator (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Use_Plane_with_Manipulator_Example_VBNET.htm)
-- [Insert and Use Plane with Manipulator (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Use_Plane_with_Manipulator_Example_CSharp.htm)
-- [Create Triad Manipulator (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Triad_Manipulator_Example_VB.htm)
-- [Create Triad Manipulator (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Triad_Manipulator_Example_VBNET.htm)
-- [Create Triad Manipulator (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Triad_Manipulator_Example_CSharp.htm)
+- [Insert and Use Plane with Manipulator (VBA)](https://help.solidworks.com/2026/english/api/swpublishedapi/Insert_and_Use_Plane_with_Manipulator_Example_VB.htm)
+- [Insert and Use Plane with Manipulator (VB.NET)](https://help.solidworks.com/2026/english/api/swpublishedapi/Insert_and_Use_Plane_with_Manipulator_Example_VBNET.htm)
+- [Insert and Use Plane with Manipulator (C#)](https://help.solidworks.com/2026/english/api/swpublishedapi/Insert_and_Use_Plane_with_Manipulator_Example_CSharp.htm)
+- [Create Triad Manipulator (VBA)](https://help.solidworks.com/2026/english/api/swpublishedapi/Create_Triad_Manipulator_Example_VB.htm)
+- [Create Triad Manipulator (VB.NET)](https://help.solidworks.com/2026/english/api/swpublishedapi/Create_Triad_Manipulator_Example_VBNET.htm)
+- [Create Triad Manipulator (C#)](https://help.solidworks.com/2026/english/api/swpublishedapi/Create_Triad_Manipulator_Example_CSharp.htm)

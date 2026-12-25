@@ -33,7 +33,7 @@ Use this method before using IAssemblyDoc::IGetComponents to determine the size 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## See Also
 

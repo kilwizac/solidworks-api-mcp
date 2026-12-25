@@ -25,7 +25,7 @@ Structural-member group
 
 ## Availability
 
-SOLIDWORKS 2009 SP5 and later
+SOLIDWORKS 2009 SP5, Revision 17.5
 
 ## Examples
 

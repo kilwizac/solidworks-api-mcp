@@ -45,4 +45,4 @@ To see the model or drawing changes, use IModelDoc2::GraphicsRedraw2 to redraw y
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0

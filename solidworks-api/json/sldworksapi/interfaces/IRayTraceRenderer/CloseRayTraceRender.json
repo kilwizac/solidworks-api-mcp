@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "True if both the preview and final render windows are closed, false if not",
  "remarks": "When this method is called after calling IRayTraceRenderer::Invoke FinalRender or IRayTraceRenderer::RenderToFile, then both the preview and final render windows are closed.\n\nTo leave the preview render window open, call IRayTraceRenderer::CloseFinalRenderWindow instead of calling IRayTraceRender::CloseRayTraceRender.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Render Model (C#)",

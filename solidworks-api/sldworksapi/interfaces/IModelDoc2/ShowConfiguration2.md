@@ -35,7 +35,7 @@ If you made changes to the model and the configuration to which you are switchin
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

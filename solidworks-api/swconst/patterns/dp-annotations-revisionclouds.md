@@ -12,6 +12,8 @@ SOLIDWORKS API Help
 
 Document Properties > Annotations > Revision Clouds
 
+[Picture on the help page: DP_Annotations-RevisionClouds.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Overall drafting standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingRevisionCloud); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingRevisionCloud, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the overall drafting standard |

@@ -36,4 +36,4 @@ This property does not control whether or not there is a check box on your group
 
 ## Availability
 
-SOLIDWORKS 2003 SP1 and later
+SOLIDWORKS 2003 SP1, Revision Number 11.1

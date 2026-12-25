@@ -48,7 +48,7 @@ The size of the ControlPoints array is based on the curve dimension:
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

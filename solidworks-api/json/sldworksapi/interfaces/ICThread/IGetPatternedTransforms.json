@@ -23,6 +23,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of interface pointers to the IMathTransform objects of the instances of this cosmetic thread\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Call ICThreadFeatureData::GetPatternedTransformsCount before calling this method to determine the size of the output array.\n\nThe value returned by this method does not include this cosmetic thread, which is the seed feature and not an pattern instance. Therefore, if this cosmetic thread is not used in a pattern feature, then ICThreadFeatureData::GetPatternedTransformsCount returns 0 and this method returns an empty array.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "ICThread.PatternedTransforms"

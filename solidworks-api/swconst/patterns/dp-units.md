@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Units
 
+[Picture on the help page: DP_Units.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Unit system | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swUnitSystem, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swUnitSystem, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swUnitSystem_e.<Value>) | See swUnitSystem_e for valid options | Specifies type of system unit |

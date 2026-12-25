@@ -28,6 +28,7 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "The new graphics displayed by this method are temporary. When the user changes the dimension, this display dimension reverts back to the SOLIDWORKS standard.\n\nThe type controls which geometry is added and what information is placed in the data array. All colors and line styles are taken from DisplayDimension.\n\n| type | Description | data |\n|---|---|---|\n| 1 | Line | 6 doubles; (x, y, z) start point and (x, y, z) end point |\n| 2 | Filled triangle | 9 doubles; 3 (x, y, z) points of the triangle to fill |\n| 3 | Filled 4 sided polygon | 12 doubles; 4 (x, y, z) points of the polygon to fill |\n| 4 | Arc | 12 doubles; (x, y, z) center point, (x, y, z) normal vector, (x, y, z) start point and (x, y, z) end point |\n| 5 | Circle | 7 doubles; (x, y, z) center point, (x, y, z) normal vector and radius |\n| 6 | Filled dot | 4 doubles; (x, y, z) center point and radius |",
+ "availability": "SOLIDWORKS 2001 FCS, Revision Number 9.0",
  "examples": [
   {
    "title": "Replace Dimension with Text (VBA)",

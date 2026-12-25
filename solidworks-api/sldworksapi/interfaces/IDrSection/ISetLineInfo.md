@@ -47,7 +47,7 @@ To update the section view, call IModelDoc2::EditRebuild3 after calling this met
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

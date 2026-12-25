@@ -29,4 +29,4 @@ True if planar trim members successfully set, false if not
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31

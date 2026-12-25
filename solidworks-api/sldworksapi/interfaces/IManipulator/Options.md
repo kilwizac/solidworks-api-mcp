@@ -30,4 +30,4 @@ SOLIDWORKS recommends setting this property to swManipulatorOpts_KeepAfterCompon
 
 ## Availability
 
-SOLIDWORKS 2009 SP2 and later
+SOLIDWORKS 2009 SP2, Revision Number 17.2

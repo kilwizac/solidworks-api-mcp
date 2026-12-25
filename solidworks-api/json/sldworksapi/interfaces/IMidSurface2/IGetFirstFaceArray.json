@@ -43,6 +43,7 @@
  ],
  "returns": "First face",
  "remarks": "A separator is needed between the front faces and back faces. Thus, a NULL always exists between the front faces and the back faces.\n\nFor example, if there are five faces in the model, then the mid-surface has five faces. To get the five faces:\n- Call IMidSurface2::IGetGetFirstFaceArray once.\n- Call IMidSurface2::IGetNextFaceArray four times.\n\nAt each call, the data is arranged as follows if there is one front face in the array:\n\n[Neutral face], [front face], NULL, [back face]\n\nIf there are more than one front face in the array, then the data is arranged as follows:\n\n[Neutral face], [front face1, front face2], NULL, [back face1, back face2]\n\nTo get the next face from the original paired faces, call IMidSurface2::IGetNextFaceArray.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IMidSurface2.GetFaceCount",

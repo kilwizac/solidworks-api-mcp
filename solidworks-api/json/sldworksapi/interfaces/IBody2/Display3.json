@@ -34,6 +34,7 @@
  ],
  "returns": "- 0 = Success\n- 1 = Failed because this body is not a temporary body\n- 2 = Invalid component\n- 3 = Not a part instance",
  "remarks": "This method:\n- Is valid only for temporary bodies. To determine whether a body is temporary, use IBody2::IsTemporaryBody.\n- Applies Color to this temporary body in the graphics area, effectively selecting it.\n\nYou can also use IBody2::MaterialPropertyValues2 to change the appearance of this temporary body.\n\nComponent cannot be in a subassembly.\n\nSpecifying Option with swTempBodySelectable sets the blocking state to swBlockingStates_e.swModifyBlock. Unset the blocking state by calling IBody2::Hide.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15",
  "examples": [
   {
    "title": "Create Loft Body (VB.NET)",

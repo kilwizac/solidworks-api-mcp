@@ -25,7 +25,7 @@ Number of x, y, and z locations of the repeating elements in this table-driven p
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

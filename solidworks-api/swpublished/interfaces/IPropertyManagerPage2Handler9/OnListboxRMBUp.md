@@ -27,8 +27,8 @@ void OnListboxRMBUp(System.Int32 Id, System.Int32 PosX, System.Int32 PosY)
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2Handler9 examples.

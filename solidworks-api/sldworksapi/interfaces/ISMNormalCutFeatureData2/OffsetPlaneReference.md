@@ -30,4 +30,4 @@ This property is valid only if ISMNormalCutFeatureData2::NormalCutParameters is 
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

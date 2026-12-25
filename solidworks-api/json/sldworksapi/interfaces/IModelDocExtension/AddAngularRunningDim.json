@@ -54,6 +54,7 @@
  ],
  "returns": "Array of IDisplayDimensions",
  "remarks": "Before calling this method, call IModelDocExtension::SelectByID2 with Append set to true to select the baseline entity and all entities whose angles from the baseline entity you want to measure and display.\n\nA vertical line is constructed between [LocX, LocY, LocZ] and the baseline entity. The baseline dimension (0⁰) is displayed at [LocX, LocY, LocZ].\n\n| If RunBidirectionally is... | Then... |\n|---|---|\n| True | No angle dimension in the angular running dimension is greater than 180⁰ from the baseline, and each angle is measured from a direction that is closest to the baseline. |\n| False | The running direction of all angle dimensions is determined by the first angle dimension added. For example, if the user places the baseline dimension at the top of the part, clicking on a feature to the right of the baseline dimension forces all subsequent angular dimensions to be measured clockwise from the baseline. |\n\nSelections made after this method is called add angular dimensions to the set. When you have finished adding angular dimensions to the set, call IModelDoc2::SetPickMode.",
+ "availability": "SOLIDWORKS 2014 FCS, Revision Number 22.0",
  "examples": [
   {
    "title": "Insert Angular Running Dimension (VBA)",

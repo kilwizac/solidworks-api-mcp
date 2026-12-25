@@ -31,7 +31,7 @@ void ISetFaces(System.Int32 Count, ref Face2 EntIn)
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

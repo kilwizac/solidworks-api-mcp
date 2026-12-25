@@ -26,7 +26,7 @@ IMathPoint
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+SOLIDWORKS 2025 SP02, Revision Number 33.2
 
 ## See Also
 

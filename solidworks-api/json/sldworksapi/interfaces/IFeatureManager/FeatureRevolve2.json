@@ -118,6 +118,7 @@
  ],
  "returns": "Feature",
  "remarks": "Before calling this method, call IModelDocExtension::SelectByID2 to select:\n- the sketch to revolve, using Mark = 0.\n- the axis of revolution, using Mark = 4 or 16.\n- the up-to surface, up-to vertex, or offset-from surface, using Mark = 32.\n- one or more affected bodies or components (only if UseFeatScope is set to true and UseAutoSel is set to false), using Mark = 1 for each.\n\nIf SingleDir is false and the revolve is up to or offset from the same entity in both directions, select the entity once and set BothDirectionUpToSameEntity to true. If you select the same entity for each direction, the second selection negates the first, and the revolve feature is not created.\n\nNOTE: This method provides more functionality, i.e., additional end conditions, than the now obsolete IFeatureManager::FeatureRevolveCut2, IFeatureManager::FeatureRevolveThin, and IFeatureManager::FeatureRevolveThinCut.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Create Revolve Features (VBA)",

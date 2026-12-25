@@ -41,4 +41,4 @@ This method requires that you implement these IPropertyManagerPage2Handler5 meth
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

@@ -29,7 +29,7 @@ True if document title is being used for the specified part-number column, false
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12
 
 ## See Also
 

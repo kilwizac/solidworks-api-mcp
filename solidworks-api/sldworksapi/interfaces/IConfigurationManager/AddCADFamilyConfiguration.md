@@ -35,7 +35,7 @@ IConfiguration
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30
 
 ## See Also
 

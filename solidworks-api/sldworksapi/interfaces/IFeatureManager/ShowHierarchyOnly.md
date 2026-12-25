@@ -30,7 +30,7 @@ Setting IFeatureManager::ShowHierarchyOnly to true sets IFeatureManager::ShowFea
 
 ## Availability
 
-SOLIDWORKS 2010 SP5 and later
+SOLIDWORKS 2010 SP5, Revision Number 18.5
 
 ## Examples
 

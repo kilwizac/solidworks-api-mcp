@@ -24,6 +24,7 @@
  ],
  "returns": "Number of breaks",
  "remarks": "This method indicates the number of break lines in the view; it does not indicate if the view is broken.\n\nA drawing view can have break lines without the break being applied. To determine whether a view is broken, use IView::IsBroken.\n\nA break in a drawing view consists of a pair of lines. This method returns the number of breaks in the view, not the number of break lines. For example, this method returns 3 for a view that has three breaks in it, even though there are three pairs (or six lines) on the display.\n\nCall this method before calling IView::IGetBreakLines to determine the size of the array for that method.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [],
  "related": [
   "IView.GetBreakLines",

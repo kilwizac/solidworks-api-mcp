@@ -32,4 +32,4 @@ Use IPropertyManagerPage2::AddTab to add any number of tabs to your PropertyMana
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

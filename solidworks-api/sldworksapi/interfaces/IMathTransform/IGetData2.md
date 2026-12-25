@@ -35,7 +35,7 @@ The previous version of this method, IMathTransform::IGetData, returned inversed
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision 13.2
 
 ## See Also
 

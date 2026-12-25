@@ -29,4 +29,4 @@ If developing a C++ application, use swViewPrintNotify to register for this noti
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2

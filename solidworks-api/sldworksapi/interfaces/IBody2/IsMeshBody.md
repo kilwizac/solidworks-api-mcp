@@ -25,11 +25,11 @@ True if a mesh body, false if not
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the examples.
+See the IFacet examples.
 
 ## See Also
 

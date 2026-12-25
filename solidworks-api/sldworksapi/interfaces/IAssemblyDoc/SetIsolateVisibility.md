@@ -29,7 +29,7 @@ Before you exit isolate, you can save the display characteristics to a new displ
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

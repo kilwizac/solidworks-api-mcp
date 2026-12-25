@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Precision setting as defined in swDimensionPrecisionSettings_e",
  "remarks": "If the return value equals swPrecisionFollowsDocumentSetting, then the precision being used is the document default for dual dimension values. You can retrieve the value using IModelDocExtension::GetUserPreferenceInteger with swDetailingAltLinearTolPrecision.\n\nIf the return value equals swTolerancePrecisionFollowsNominal, then the precision being used is the same as the precision being used for the dual dimension value. You can retrieve the value using IDisplayDimension::GetAlternatePrecision2.\n\nOtherwise, the return value is the precision in the dimensions dual units.\n\nUse IDisplayDimension::SetPrecision2 to set precision values on this display dimension.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [
   {
    "title": "Get Precisions for a Dimension (VBA)",

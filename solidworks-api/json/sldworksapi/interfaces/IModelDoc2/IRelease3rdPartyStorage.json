@@ -10,7 +10,6 @@
   "categories": [
    "core",
    "documents",
-   "parts",
    "ui"
   ]
  },
@@ -25,7 +24,8 @@
   }
  ],
  "returns": "",
- "remarks": "You can use this method with IModelDoc2::IGet3rdPartyStorage. You must use it if you are not using the LoadFromStorageNotify event. You must call this method when the call to IModelDoc2::IGet3rdPartyStorage returns a NULL stream.\n\nNOTE: If you are using serialization, then be careful with the standard MFC macros; otherwise, you can get messages like Unexpected File Format after your application is unloaded. One way of using IMPLEMENT_SERIAL is:\n\nIMPLEMENT_SERIAL(CCustomAttr, CObject, VERSIONABLE_SCHEMA|0)",
+ "remarks": "You can use this method with IModelDoc2::IGet3rdPartyStorage. You must use it if you are not using the LoadFromStorageNotify event. You must call this method when the call to IModelDoc2::IGet3rdPartyStorage returns a NULL stream.\n\nNOTE: If you are using serialization, then be careful with the standard MFC macros; otherwise, you can get messages like Unexpected File Format after your application is unloaded. One way of using IMPLEMENT_SERIAL is:\n\n```\nIMPLEMENT_SERIAL( CCustomAttr, CObject, VERSIONABLE_SCHEMA|0 )\n```",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "DAssemblyDocEvents_LoadFromStorageNotifyEventHandler",

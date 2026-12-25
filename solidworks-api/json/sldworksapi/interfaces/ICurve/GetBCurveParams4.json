@@ -38,6 +38,7 @@
  ],
  "returns": "Array describing the parameters of the curve",
  "remarks": "To control the accuracy of the curve data, see IModeler::SetToleranceValue.\n\nThe return value is an array of doubles. The array size is (2 + numKnots + numControlPointDoubles) where numKnots is (numControlPoints + order). The array is as follows:\n\n[ packedDouble1, packedDouble2, knot1, knot2,..., ControlPoint1[Dimension], ControlPoint2[Dimension],... ]\n\nwhere:\n- packedDouble1 is an integer pair containing the Dimension and Order\n- packedDouble2 is an integer pair containing the NumControlPoints and Periodicity\n- knot1\n- knot2\n\n...\n\n- ControlPoint1[dimension]\n- ControlPoint2[dimension]\n\n...\n\nThe size of the control point array is based on the curve dimension returned in packedDouble1:\n- If Dimension = 3, then ControlPoint is an array of 3 doubles (x, y, z)\n- If Dimension = 4, then ControlPoint is an array of 4 doubles (x, y, z, w) where w = weight\n\nThe size of the knot array (NumKnots) is based on the Order returned in packedDouble1, and NumControlPoints and Periodicity returned in packedDouble2 as follows:\n- if Periodicity = 1, NumKnots = NumControlPoints + 1\n- if Periodicity != 1, NumKnots = NumControlPoints + Order",
+ "availability": "SOLIDWORKS 2009 SP2, Revision Number 17.2",
  "examples": [
   {
    "title": "Get BCurve Spline Points (VBA)",

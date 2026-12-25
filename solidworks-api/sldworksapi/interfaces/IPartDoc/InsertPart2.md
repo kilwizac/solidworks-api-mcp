@@ -34,7 +34,7 @@ This method inserts the specified part at the origin of this part. To position t
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

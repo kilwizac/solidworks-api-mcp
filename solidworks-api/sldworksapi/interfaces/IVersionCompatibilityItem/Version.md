@@ -26,4 +26,4 @@ The string returned is the year element of the SOLIDWORKS version name. I.e. "20
 
 ## Availability
 
-SOLIDWORKS 2026 SP3 and later
+SOLIDWORKS 2026 SP03, Revision Number 34.3

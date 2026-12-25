@@ -30,4 +30,4 @@ Use this property to set up the motion of the second mated component with respec
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0

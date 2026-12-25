@@ -27,8 +27,8 @@ Use this method to restore the rollback state if you did not modify the feature 
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 
-See the examples.
+See the ICornerManagementFolder examples.

@@ -25,8 +25,8 @@ Coordinate system element type as defined by swCoordSysElementType_e
 
 ## Availability
 
-SOLIDWORKS 2025 SP1 and later
+SOLIDWORKS 2025 SP01, Revision Number 33.1
 
 ## Examples
 
-See the examples.
+See the ICoordinateSystemElement examples.

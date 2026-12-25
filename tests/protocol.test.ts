@@ -1,53 +1,17 @@
-import { spawn, spawnSync } from "node:child_process";
 import fs from "node:fs";
-import os from "node:os";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
 
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import { Outbox, type WritableLike } from "../server/outbox";
-import { MCPServer, SolidWorksTools, type DataStoreLike } from "../server/solidworks_mcp_server";
+import { TOOL_DEFINITIONS } from "../server/definitions";
+import { makeStore, Session } from "./helpers";
 
-const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const serverEntry = path.join(repoRoot, "server", "solidworks_mcp_server.ts");
-const manifest = JSON.parse(fs.readFileSync(path.join(repoRoot, "package.json"), "utf8")) as {
-  version: string;
-};
+const manifest = JSON.parse(fs.readFileSync(new URL("../package.json", import.meta.url), "utf8")) as { version: string };
 
-function emptyStore(overrides: Partial<DataStoreLike> = {}): DataStoreLike {
-  return {
-    root: "",
-    index: () => ({ docsets: { sldworksapi: { interfaces: {}, enums: {} } } }),
-    json_index: () => ({ docsets: { sldworksapi: { interfaces: {}, enums: {} } } }),
-    resolve_member_path: () => null,
-    resolve_interface_path: () => null,
-    resolve_enum_path: () => null,
-    search_api_scored: () => [],
-    ...overrides,
-  };
-}
-
-type Message = Record<string, unknown>;
-
-function harness(store: DataStoreLike = emptyStore()) {
-  const chunks: string[] = [];
-  const stream: WritableLike = {
-    write: (chunk) => {
-      chunks.push(chunk);
-      return true;
-    },
-    once: () => undefined,
-  };
-  const server = new MCPServer(store, new Outbox(() => stream));
-  const sendRaw = (line: string): unknown[] => {
-    chunks.length = 0;
-    server.handle_raw_line(line);
-    return chunks.join("").split("\n").filter(Boolean).map((output) => JSON.parse(output) as unknown);
-  };
-  const send = (message: Message): Message[] => sendRaw(JSON.stringify(message)) as Message[];
-  return { server, send, sendRaw };
-}
+const store = makeStore([
+  { id: "IFoo", summary: "Represents a foo." },
+  { id: "IFoo.Bar", summary: "Does the bar thing.", categories: ["core"] },
+]);
+const session = new Session(store);
 
 afterEach(() => {
   vi.restoreAllMocks();
@@ -55,348 +19,258 @@ afterEach(() => {
 
 describe("initialize", () => {
   it("echoes a supported protocol version and describes the server", () => {
-    const { send } = harness();
-    for (const version of ["2024-11-05", "2025-03-26", "2025-06-18"]) {
-      const [response] = send({
-        jsonrpc: "2.0",
-        id: 1,
-        method: "initialize",
-        params: { protocolVersion: version },
-      });
-      const result = response?.result as Record<string, unknown>;
-      expect(result.protocolVersion).toBe(version);
-      expect(result.capabilities).toEqual({ tools: { listChanged: false } });
+    for (const protocolVersion of ["2024-11-05", "2025-03-26", "2025-06-18", "2025-11-25"]) {
+      const { result } = session.request("initialize", { protocolVersion });
+      expect(result.protocolVersion).toBe(protocolVersion);
+      expect(result.capabilities).toEqual({ tools: {}, resources: {}, completions: {} });
       expect(result.serverInfo).toMatchObject({ name: "solidworks-mcp", version: manifest.version });
-      expect(String(result.instructions)).toContain("solidworks_search_api");
+      expect(result.instructions).toContain("solidworks_search_api");
+      expect(result.instructions).toMatch(/SOLIDWORKS 2025\.$/);
     }
   });
 
   it("answers with its newest version when the client's is unknown or missing", () => {
-    const { send } = harness();
-    for (const params of [{ protocolVersion: "1999-01-01" }, {}, undefined]) {
-      const [response] = send({ jsonrpc: "2.0", id: 1, method: "initialize", params });
-      expect((response?.result as Record<string, unknown>).protocolVersion).toBe("2025-11-25");
+    // 2026-07-28 has no handshake, so it can't be the outcome of one.
+    for (const params of [{ protocolVersion: "1999-01-01" }, { protocolVersion: "2026-07-28" }, {}, undefined]) {
+      expect(session.request("initialize", params).result.protocolVersion).toBe("2025-11-25");
     }
   });
 });
 
 describe("tools/list", () => {
-  const { send } = harness();
-  const [response] = send({ jsonrpc: "2.0", id: 1, method: "tools/list" });
-  const tools = (response?.result as { tools: Array<Record<string, unknown>> }).tools;
-
   it("describes every tool completely", () => {
-    expect(tools.length).toBeGreaterThanOrEqual(8);
-    expect(new Set(tools.map((tool) => tool.name)).size).toBe(tools.length);
-    for (const tool of tools) {
-      expect(String(tool.name)).toMatch(/^solidworks_[a-z_]+$/);
-      expect(String(tool.title).length).toBeGreaterThan(0);
-      expect(String(tool.description).length).toBeGreaterThan(20);
-      expect(tool.annotations).toMatchObject({ readOnlyHint: true, destructiveHint: false });
-
-      const schema = tool.inputSchema as {
-        type: string;
-        properties: Record<string, { type?: string; description?: string }>;
-        required?: string[];
-      };
-      expect(schema.type).toBe("object");
+    const { tools } = session.request("tools/list").result as { tools: Array<Record<string, any>> };
+    expect(tools).toHaveLength(11);
+    expect(new Set(tools.map(({ name }) => name)).size).toBe(tools.length);
+    for (const { name, title, description, annotations, inputSchema: schema } of tools) {
+      expect(name).toMatch(/^solidworks_[a-z_]+$/);
+      expect(title).toBeTruthy();
+      expect(description.length).toBeGreaterThan(20);
+      expect(annotations).toMatchObject({ readOnlyHint: true, openWorldHint: false });
+      expect(schema).toMatchObject({ type: "object", additionalProperties: false });
       for (const required of schema.required ?? []) {
         expect(schema.properties).toHaveProperty(required);
       }
-      for (const [name, property] of Object.entries(schema.properties)) {
-        expect(property.description, `${tool.name}.${name}`).toBeTruthy();
+      for (const [property, { description: explained }] of Object.entries<Record<string, unknown>>(schema.properties)) {
+        expect(explained, `${name}.${property}`).toBeTruthy();
       }
-    }
-  });
-
-  it("matches the handler registry", () => {
-    expect(new Set(tools.map((tool) => tool.name))).toEqual(
-      new Set(Object.keys(SolidWorksTools.methods)),
-    );
-    for (const method of Object.values(SolidWorksTools.methods)) {
-      expect(typeof SolidWorksTools.prototype[method]).toBe("function");
     }
   });
 });
 
 describe("JSON-RPC handling", () => {
   it("answers ping and unknown methods", () => {
-    const { send } = harness();
-    expect(send({ jsonrpc: "2.0", id: 1, method: "ping" })).toEqual([
-      { jsonrpc: "2.0", id: 1, result: {} },
-    ]);
-    expect(send({ jsonrpc: "2.0", id: 2, method: "resources/list" })).toEqual([
-      { jsonrpc: "2.0", id: 2, error: { code: -32601, message: "Method not found" } },
-    ]);
-    expect(send({ jsonrpc: "2.0", method: "resources/list" })).toEqual([]);
+    expect(session.request("ping")).toEqual({ jsonrpc: "2.0", id: 1, result: {} });
+    expect(session.request("nope").error).toEqual({ code: -32601, message: "Method not found" });
   });
 
   it("never replies to notifications, even with an id", () => {
-    const { send } = harness();
-    for (const method of ["notifications/initialized", "notifications/cancelled", "initialized"]) {
-      expect(send({ jsonrpc: "2.0", id: 5, method })).toEqual([]);
-      expect(send({ jsonrpc: "2.0", method })).toEqual([]);
+    for (const method of ["notifications/initialized", "notifications/cancelled"]) {
+      expect(session.send({ id: 5, method })).toEqual([]);
+      expect(session.send({ method })).toEqual([]);
     }
+    expect(session.send({ method: "tools/list" })).toEqual([]);
   });
 
   it("rejects malformed requests", () => {
-    const { send } = harness();
-    expect(send({ jsonrpc: "2.0", id: 1 })).toEqual([
-      { jsonrpc: "2.0", id: 1, error: { code: -32600, message: "Invalid Request" } },
-    ]);
-    expect(send({ jsonrpc: "2.0", id: 1, method: 7 })).toEqual([
-      { jsonrpc: "2.0", id: 1, error: { code: -32600, message: "Invalid Request" } },
-    ]);
-    expect(send({ jsonrpc: "2.0", id: { nested: true }, method: "ping" })).toEqual([
-      { jsonrpc: "2.0", id: null, error: { code: -32600, message: "Invalid Request" } },
-    ]);
+    const invalid = (id: unknown) => [{ jsonrpc: "2.0", id, error: { code: -32600, message: "Invalid Request" } }];
+    expect(session.send({ id: 1 })).toEqual(invalid(1));
+    expect(session.send({ id: 1, method: 7 })).toEqual(invalid(1));
+    expect(session.send({ id: { nested: true }, method: "ping" })).toEqual(invalid(null));
+    for (const line of ["42", '"text"', "[]", "null"]) {
+      expect(session.sendLine(line)).toEqual(invalid(null));
+    }
+    expect(session.sendLine("{")).toEqual([{ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }]);
+    expect(session.sendLine("  ")).toEqual([]);
   });
 
   it("reports unexpected failures as internal errors, not parse errors", () => {
-    const { server, send } = harness();
     const stderr = vi.spyOn(process.stderr, "write").mockImplementation(() => true);
-    vi.spyOn(server, "handle_initialize").mockImplementation(() => {
+    vi.spyOn(store, "index").mockImplementation(() => {
       throw new Error("kaput");
     });
-
-    expect(send({ jsonrpc: "2.0", id: 9, method: "initialize" })).toEqual([
-      { jsonrpc: "2.0", id: 9, error: { code: -32603, message: "Internal error" } },
-    ]);
+    expect(session.request("initialize").error).toEqual({ code: -32603, message: "Internal error" });
     expect(stderr).toHaveBeenCalledWith(expect.stringContaining("kaput"));
-
     // Even a failing notification gets no reply.
-    expect(send({ jsonrpc: "2.0", method: "initialize" })).toEqual([]);
+    expect(session.send({ method: "initialize" })).toEqual([]);
   });
 
   it("ignores responses sent by the client", () => {
-    const { send } = harness();
-    expect(send({ jsonrpc: "2.0", id: 4, result: {} })).toEqual([]);
-    expect(send({ jsonrpc: "2.0", id: 4, error: { code: -1, message: "no" } })).toEqual([]);
+    expect(session.send({ id: 4, result: {} })).toEqual([]);
+    expect(session.send({ id: 4, error: { code: -1, message: "no" } })).toEqual([]);
   });
 
   it("answers a batch with one array, skipping notifications", () => {
-    const { sendRaw } = harness();
-    const replies = sendRaw(
-      JSON.stringify([
-        { jsonrpc: "2.0", id: 1, method: "ping" },
-        { jsonrpc: "2.0", method: "notifications/initialized" },
-        7,
-        { jsonrpc: "2.0", id: 2, method: "nope" },
-      ]),
-    );
-    expect(replies).toEqual([
+    const initialized = { jsonrpc: "2.0", method: "notifications/initialized" };
+    const batch = [{ jsonrpc: "2.0", id: 1, method: "ping" }, initialized, 7, { jsonrpc: "2.0", id: 2, method: "nope" }];
+    expect(session.sendLine(JSON.stringify(batch))).toEqual([
       [
         { jsonrpc: "2.0", id: 1, result: {} },
         { jsonrpc: "2.0", id: null, error: { code: -32600, message: "Invalid Request" } },
         { jsonrpc: "2.0", id: 2, error: { code: -32601, message: "Method not found" } },
       ],
     ]);
+    expect(session.sendLine(JSON.stringify([initialized]))).toEqual([]);
+  });
 
-    // A batch of notifications gets no reply at all; an empty batch is invalid.
-    expect(sendRaw(JSON.stringify([{ jsonrpc: "2.0", method: "notifications/initialized" }]))).toEqual(
-      [],
-    );
-    expect(sendRaw("[]")).toEqual([
-      { jsonrpc: "2.0", id: null, error: { code: -32600, message: "Invalid Request" } },
-    ]);
+  it("rejects cursors, since every list fits on one page", () => {
+    for (const method of ["tools/list", "resources/list", "resources/templates/list"]) {
+      expect(session.request(method, { cursor: "abc" }).error).toEqual({ code: -32602, message: "Invalid cursor" });
+      expect(session.request(method, {}).error).toBeUndefined();
+    }
   });
 });
 
 describe("tools/call", () => {
-  const call = (send: ReturnType<typeof harness>["send"], name: string, args?: unknown) => {
-    const [response] = send({
-      jsonrpc: "2.0",
-      id: 1,
-      method: "tools/call",
-      params: { name, arguments: args },
-    });
-    return response as Message;
-  };
-
   it("runs tools that take no arguments", () => {
-    const { send } = harness();
     for (const args of [undefined, null, {}]) {
-      const result = call(send, "solidworks_list_docsets", args).result as {
-        content: Array<{ type: string; text: string }>;
-        isError?: boolean;
-      };
-      expect(result.isError).toBeUndefined();
-      expect(JSON.parse(result.content[0]?.text ?? "{}")).toHaveProperty("docsets");
+      const { isError, payload } = session.call("solidworks_list_docsets", args);
+      expect(isError).toBe(false);
+      expect(payload.docsets).toHaveLength(1);
     }
   });
 
   it("reports bad arguments as tool errors the model can act on", () => {
-    const { send } = harness();
-    const result = call(send, "solidworks_get_enum_values", {}).result as {
-      content: Array<{ text: string }>;
-      isError: boolean;
-    };
-    expect(result.isError).toBe(true);
-    expect(JSON.parse(result.content[0]?.text ?? "{}")).toEqual({
-      error: "Invalid arguments",
-      message: "enum is required",
+    const invalid: Array<[Record<string, unknown>, string]> = [
+      [{}, "query is required"],
+      [{ query: 3 }, "query must be a string"],
+      [{ query: " " }, "query must not be blank"],
+      [{ query: "bar", categories: "api" }, "categories must be an array"],
+      [{ query: "bar", categories: ["api", 1] }, "categories must be an array of strings"],
+      [{ query: "bar", limit: "many" }, "limit must be an integer"],
+      [{ query: "bar", limit: 0 }, "limit must be between 1 and 50"],
+      [{ query: "bar", limit: "100000" }, "limit must be between 1 and 50"],
+      [{ query: "bar", type: "methods" }, "type must be one of: method, property"],
+      [{ query: "bar", format: "xml" }, "format must be one of: markdown, json"],
+      [{ query: "bar", interface_name: "IFoo" }, "unknown argument 'interface_name' (did you mean 'interface'?)"],
+      [{ query: "bar", page: 2 }, "accepted: query"],
+    ];
+    for (const [args, message] of invalid) {
+      const { isError, payload } = session.call("solidworks_search_api", args);
+      expect(isError, JSON.stringify(args)).toBe(true);
+      expect(payload.error).toBe("Invalid arguments");
+      expect(payload.message).toContain(message);
+    }
+    expect(session.call("solidworks_check_code", { code: "x".repeat(200_001) }).payload.message).toContain("200000");
+    expect(session.call("solidworks_search_api", { query: "bar", categories: ["core"], limit: "5" })).toMatchObject({
+      isError: false,
+      payload: { total: 1 },
     });
   });
 
-  it("rejects unknown tools as invalid params", () => {
-    const { send } = harness();
-    expect(call(send, "solidworks_nope").error).toEqual({
-      code: -32602,
-      message: "Unknown tool: solidworks_nope",
+  it("flags lookups that find nothing", () => {
+    expect(session.call("solidworks_lookup_method", { interface: "IFoo", member: "Nope" })).toMatchObject({
+      isError: true,
+      payload: { error: "Not found" },
     });
-    expect(call(send, "").error).toMatchObject({ code: -32602 });
+  });
+
+  it("rejects what isn't a call: other tools, arguments that aren't an object", () => {
+    for (const name of ["solidworks_nope", "", "constructor", "toString", "__proto__"]) {
+      expect(session.request("tools/call", { name, arguments: {} }).error).toEqual({
+        code: -32602,
+        message: `Unknown tool: ${name}`,
+      });
+    }
+    for (const args of ["nope", 7, ["query"]]) {
+      expect(session.request("tools/call", { name: "solidworks_search_api", arguments: args }).error).toEqual({
+        code: -32602,
+        message: "arguments must be an object",
+      });
+    }
+  });
+
+  it("turns exceptions into tool errors that don't tell where the data is", () => {
+    const file = `${store.root}/json/sldworksapi/interfaces/IFoo/Bar.json`;
+    vi.spyOn(store, "search").mockImplementation(() => {
+      throw new Error(`cannot open ${file}`);
+    });
+    const { isError, payload } = session.call("solidworks_search_api", { query: "bar" });
+    expect(isError).toBe(true);
+    expect(payload).toEqual({ error: "Internal error", message: "cannot open json/sldworksapi/interfaces/IFoo/Bar.json" });
+  });
+});
+
+describe("the stateless protocol (2026-07-28)", () => {
+  const VERSION = "io.modelcontextprotocol/protocolVersion";
+  const CAPABILITIES = "io.modelcontextprotocol/clientCapabilities";
+  const META = { [VERSION]: "2026-07-28", [CAPABILITIES]: {} };
+
+  it("describes itself through server/discover", () => {
+    const { result } = session.request("server/discover", { _meta: META });
+    expect(result).toMatchObject({
+      resultType: "complete",
+      supportedVersions: ["2026-07-28"],
+      capabilities: { tools: {}, resources: {}, completions: {} },
+      cacheScope: "public",
+    });
+    expect(result.ttlMs).toBeGreaterThan(0);
+    expect(result.instructions).toContain("solidworks_search_api");
+    expect(result._meta["io.modelcontextprotocol/serverInfo"].name).toBe("solidworks-mcp");
+  });
+
+  it("lists and calls tools without a handshake", () => {
+    const list = session.request("tools/list", { _meta: META }).result;
+    expect(list).toMatchObject({ resultType: "complete", cacheScope: "public" });
+    expect(list.tools).toHaveLength(TOOL_DEFINITIONS.length);
+
+    const call = session.request("tools/call", { _meta: META, name: "solidworks_list_docsets" }).result;
+    expect(call.resultType).toBe("complete");
+    expect(JSON.parse(call.content[0].text)).toHaveProperty("docsets");
+  });
+
+  it("names the versions it supports when asked for another", () => {
+    const { error } = session.request("tools/list", { _meta: { ...META, [VERSION]: "2099-01-01" } });
+    expect(error).toEqual({
+      code: -32022,
+      message: "Unsupported protocol version",
+      data: { supported: ["2026-07-28"], requested: "2099-01-01" },
+    });
+  });
+
+  it("rejects requests without the required metadata", () => {
+    expect(session.request("server/discover").error.code).toBe(-32602);
+    expect(session.request("tools/list", { _meta: { [VERSION]: "2026-07-28" } }).error.code).toBe(-32602);
+    expect(session.request("tools/list", { _meta: { [CAPABILITIES]: {} } }).error.code).toBe(-32602);
+    expect(session.request("tools/list", { _meta: { ...META, [CAPABILITIES]: "none" } }).error.code).toBe(-32602);
+  });
+
+  it("drops methods the revision removed, while handshake clients keep them", () => {
+    expect(session.request("ping", { _meta: META }).error.code).toBe(-32601);
+    expect(session.request("ping").result).toEqual({});
+    expect(session.request("tools/list", { _meta: { progressToken: 1 } }).result).not.toHaveProperty("resultType");
   });
 });
 
 describe("warmup", () => {
+  const nextTurn = () => new Promise((resolve) => setImmediate(resolve));
+
   it("builds lazy structures after the handshake, not before", async () => {
-    const warmup = vi.fn();
-    const { send } = harness(emptyStore({ warmup }));
-    send({ jsonrpc: "2.0", method: "initialize", id: 1 });
+    await nextTurn(); // What earlier tests have started.
+    const warmup = vi.spyOn(store, "warmup");
+    session.request("initialize");
+    await nextTurn();
     expect(warmup).not.toHaveBeenCalled();
 
-    send({ jsonrpc: "2.0", method: "notifications/initialized" });
+    session.send({ method: "notifications/initialized" });
     expect(warmup).not.toHaveBeenCalled();
-    await new Promise((resolve) => setImmediate(resolve));
+    await nextTurn();
     expect(warmup).toHaveBeenCalledTimes(1);
+
+    // Clients without a handshake begin with this.
+    const _meta = { "io.modelcontextprotocol/protocolVersion": "2026-07-28", "io.modelcontextprotocol/clientCapabilities": {} };
+    session.request("server/discover", { _meta });
+    await nextTurn();
+    expect(warmup).toHaveBeenCalledTimes(2);
   });
 
   it("survives a failing warmup", async () => {
     const stderr = vi.spyOn(process.stderr, "write").mockImplementation(() => true);
-    const { send } = harness(
-      emptyStore({
-        warmup: () => {
-          throw new Error("disk on fire");
-        },
-      }),
-    );
-    send({ jsonrpc: "2.0", method: "notifications/initialized" });
-    await new Promise((resolve) => setImmediate(resolve));
+    vi.spyOn(store, "warmup").mockImplementation(() => {
+      throw new Error("disk on fire");
+    });
+    session.send({ method: "notifications/initialized" });
+    await nextTurn();
     expect(stderr).toHaveBeenCalledWith(expect.stringContaining("disk on fire"));
   });
-});
-
-describe("Outbox", () => {
-  function fakeStream(rejections: number[]) {
-    const written: string[] = [];
-    const listeners: Array<() => void> = [];
-    let call = 0;
-    const stream: WritableLike = {
-      write: (chunk) => {
-        written.push(chunk);
-        return !rejections.includes(call++);
-      },
-      once: (_event, listener) => {
-        listeners.push(listener);
-      },
-    };
-    return { stream, written, listeners };
-  }
-
-  it("keeps order across repeated backpressure", () => {
-    // The 1st, 2nd and 4th writes each report a full buffer.
-    const { stream, written, listeners } = fakeStream([0, 1, 3]);
-    const outbox = new Outbox(() => stream);
-    for (const text of ["a", "b", "c", "d", "e", "f"]) {
-      outbox.write(text);
-    }
-    expect(written).toEqual(["a"]);
-
-    let guard = 0;
-    while (listeners.length > 0 && guard++ < 20) {
-      listeners.shift()?.();
-    }
-    expect(written).toEqual(["a", "b", "c", "d", "e", "f"]);
-  });
-
-  it("registers a single drain listener per stall", () => {
-    const { stream, listeners } = fakeStream([0]);
-    const outbox = new Outbox(() => stream);
-    outbox.write("a");
-    outbox.write("b");
-    outbox.write("c");
-    expect(listeners).toHaveLength(1);
-  });
-});
-
-const bunAvailable = spawnSync("bun", ["--version"], { encoding: "utf8" }).status === 0;
-
-describe.skipIf(!bunAvailable)("stdio transport", () => {
-  function makeDataRoot(): string {
-    const root = fs.mkdtempSync(path.join(os.tmpdir(), "sw-mcp-e2e-"));
-    const doc = {
-      id: "IFoo.Bar",
-      path: "interfaces/IFoo/Bar.md",
-      type: "method",
-      interface: "IFoo",
-      title: "Bar",
-      summary: "Does the bar thing.",
-      docset: "sldworksapi",
-      keywords: ["bar"],
-      categories: [],
-      parameters: [],
-    };
-    const index = {
-      docsets: { sldworksapi: { interfaces: { IFoo: { members: { Bar: doc.path } } }, enums: {} } },
-    };
-    fs.writeFileSync(path.join(root, "_index.json"), JSON.stringify(index));
-    fs.writeFileSync(path.join(root, "_search_index.json"), JSON.stringify({ documents: [doc] }));
-    return root;
-  }
-
-  it("serves a full session and exits cleanly when stdin closes", async () => {
-    const root = makeDataRoot();
-    try {
-      const child = spawn("bun", [serverEntry], {
-        env: { ...process.env, SW_API_DATA_ROOT: root },
-        stdio: ["pipe", "pipe", "pipe"],
-      });
-      let stdout = "";
-      let stderr = "";
-      child.stdout.on("data", (data) => (stdout += String(data)));
-      child.stderr.on("data", (data) => (stderr += String(data)));
-      const exited = new Promise<number | null>((resolve) => child.on("close", resolve));
-
-      const requests = [
-        { jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18" } },
-        { jsonrpc: "2.0", method: "notifications/initialized" },
-        { jsonrpc: "2.0", id: 2, method: "ping" },
-        { jsonrpc: "2.0", id: 3, method: "tools/list" },
-        {
-          jsonrpc: "2.0",
-          id: 4,
-          method: "tools/call",
-          params: { name: "solidworks_search_api", arguments: { query: "bar" } },
-        },
-      ];
-      child.stdin.end(`${requests.map((request) => JSON.stringify(request)).join("\n")}\n`);
-
-      expect(await exited).toBe(0);
-      expect(stderr).toBe("");
-      const responses = stdout
-        .split("\n")
-        .filter(Boolean)
-        .map((line) => JSON.parse(line) as { id: number; result: Record<string, unknown> });
-      expect(responses.map((response) => response.id)).toEqual([1, 2, 3, 4]);
-      expect(responses[0]?.result.protocolVersion).toBe("2025-06-18");
-      expect(responses[1]?.result).toEqual({});
-
-      const content = responses[3]?.result.content as Array<{ text: string }>;
-      const hits = (JSON.parse(content[0]?.text ?? "{}") as { results: Array<{ doc: { id: string } }> })
-        .results;
-      expect(hits.map((hit) => hit.doc.id)).toEqual(["IFoo.Bar"]);
-    } finally {
-      fs.rmSync(root, { recursive: true, force: true });
-    }
-  }, 30_000);
-
-  it("exits with an error when the data root is missing", () => {
-    const result = spawnSync("bun", [serverEntry], {
-      env: { ...process.env, SW_API_DATA_ROOT: path.join(os.tmpdir(), "sw-mcp-does-not-exist") },
-      encoding: "utf8",
-      input: "",
-    });
-    expect(result.status).toBe(1);
-    expect(result.stderr).toContain("Data root not found");
-  }, 30_000);
 });

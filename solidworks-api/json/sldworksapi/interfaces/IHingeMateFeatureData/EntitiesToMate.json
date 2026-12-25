@@ -25,6 +25,8 @@
  ],
  "returns": "Array of mate entities (see Remarks)",
  "remarks": "If EntityType is set to swHingeMateEntityType_e.:\n- swHingeMateEntityType_Concentric, then select two mate entities as specified in the Remarks of IConcentricMateFeatureData::EntitiesToMate.\n- swHingeMateEntityType_Coincident, then select two mate entities:\n  1. plane or planar face\n  2. another plane or planar face, edge, sketch point, reference point, or vertex\n- swHingeMateEntityType_Angle, then select two faces. This type is valid only if IHingeMateFeatureData::AngleSelection is set to true.\n\nInstead of specifying this property, you can use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 1 for concentric entities, Mark = 32768 for coincident entities, and Mark = 65536 for angle faces. You can pre-select mate entities during mate creation, but not during mate editing.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
+ "example_notes": "See the IHingeMateFeatureData example.",
  "examples": [],
  "related": []
 }

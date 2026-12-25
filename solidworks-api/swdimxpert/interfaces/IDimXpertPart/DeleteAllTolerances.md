@@ -25,10 +25,10 @@ True if all tolerances were removed; false if not
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 
-- [Auto Dimension Scheme (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Auto_Dimension_Scheme_Example_CSharp.htm)
-- [Auto Dimension Scheme (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Auto_Dimension_Scheme_Example_VBNET.htm)
-- [Auto Dimension Scheme (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Auto_Dimension_Scheme_Example_VB.htm)
+- [Auto Dimension Scheme (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Auto_Dimension_Scheme_Example_CSharp.htm)
+- [Auto Dimension Scheme (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Auto_Dimension_Scheme_Example_VBNET.htm)
+- [Auto Dimension Scheme (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Auto_Dimension_Scheme_Example_VB.htm)

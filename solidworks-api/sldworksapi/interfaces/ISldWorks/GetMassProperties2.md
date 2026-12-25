@@ -37,7 +37,9 @@ Array of doubles of size 13; last element is the accuracy at which mass properti
 
 You can get the density of the current SOLIDWORKS part using ISldWorks::GetUserPreferenceDoubleValue and swMaterialPropertyDensity. If the density has not been explicitly set by the user, then SOLIDWORKS uses 1.0. You can also derive the density of the body from the following calculation:
 
-Density = (Mass / Volume)
+```
+Density = ( Mass / Volume )
+```
 
 Consistent with all other functions, this method returns metric units unless otherwise specified.
 
@@ -49,7 +51,7 @@ NOTE: The calculated origin for the return values is based on the default coordi
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

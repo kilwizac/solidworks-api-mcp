@@ -29,7 +29,7 @@ The order of the array of the types of entities returned by this method matches 
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

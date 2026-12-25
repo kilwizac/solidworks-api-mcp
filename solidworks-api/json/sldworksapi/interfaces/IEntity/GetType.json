@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Type of entity as defined in swSelectType_e",
  "remarks": "You can use this method to determine the entity type and the appropriate function calls allowed for the specific type. For example, if this entity is a face, you can call IFace2::GetArea. However, you cannot call IEdge::GetCurve or IEdge::IGetCurve because it is on IEdge object. COM implementations can also use QueryInterface to determine the underlying interface supported by this IEntity object.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [
   {
    "title": "Get Knit Surface Data (VBA)",

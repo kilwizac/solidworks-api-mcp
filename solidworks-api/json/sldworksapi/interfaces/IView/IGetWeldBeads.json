@@ -24,6 +24,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of weld beads\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "Use this method to obtain the array of weld beads all at once instead of calling IView::GetFirstWeldBead and then repeatedly calling IWeldBead::GetNext to obtain the weld beads in the drawing view.\n\nBefore calling this method, call IView::GetWeldBeadCount to get the value for numWeldBead.",
+ "availability": "SOLIDWORKS 2009 SP1, Revision Number 17.1",
  "examples": [],
  "related": [
   "IView.GetWeldBeads"

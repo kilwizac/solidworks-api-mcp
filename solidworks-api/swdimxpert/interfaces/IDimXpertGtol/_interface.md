@@ -19,7 +19,7 @@ IDimXpertAnnotation is the parent class of IDimXpertGtol. To access an existing 
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+Listed as new in SOLIDWORKS 2018 SP0 by the release notes.
 
 ## Accessors
 

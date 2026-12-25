@@ -85,6 +85,7 @@
  ],
  "returns": "IMate2",
  "remarks": "To specify a distance mate without limits, set the DistanceAbsUpperLimit and DistanceAbsLowerLimit arguments equal to the distance argument's value.\n\nIf MateTypeFromEnum is swMateDISTANCE or swMateANGLE when the mate is applied to the closest position that meets the mate condition specified by distance or angle, then setting Flip to true moves the assembly to the other possible mate position.\n\nTo add a mate:\n1. Call IModelDoc2::ClearSelection2 before selecting entities to mate.\n2. Call IModelDocExtension::SelectByID2 to select entities to mate.\n   If MateTypeFromEnum is swMateCAMFOLLOWER, then use a selection mark of 8 for the cam-follower face.\n   If MateTypeFromEnum is swMateWIDTH and uses tab selections, then use a selection mark of 16. If MateTypeFromEnum is anything else, then use a selection mark of 1.\n3. Call this method.\n4. Call IModelDoc2::ClearSelection2 after the mate is created.\n\nIf nothing is preselected, then ErrorStatus is swAddMateError_IncorrectSelections, and nothing is returned.",
+ "availability": "SOLIDWORKS 2005 SP2, Revision Number 13",
  "examples": [],
  "related": [
   "IAssemblyDoc.EditMate2",

@@ -43,7 +43,7 @@ This method automatically sets up to receive FeatMgrView ActivateNotify and Deac
 
 ## Availability
 
-SOLIDWORKS 2003 SP1 and later
+SOLIDWORKS 2003 SP1, Revision Number 11.1
 
 ## See Also
 

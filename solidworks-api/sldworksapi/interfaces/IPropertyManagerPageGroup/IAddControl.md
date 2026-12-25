@@ -40,7 +40,7 @@ When you specify swControlOptions_SmallGapAbove for the Options parameter, gap i
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

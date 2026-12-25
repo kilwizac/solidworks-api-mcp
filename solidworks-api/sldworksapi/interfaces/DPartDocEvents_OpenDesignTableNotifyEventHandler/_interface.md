@@ -29,4 +29,4 @@ If developing a C++ application, use swPartOpenDesignTableNotify to register for
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4

@@ -8,6 +8,8 @@ categories: [documents]
 
 Document Properties >Weldments
 
+[Picture on the help page: DP_Weldments.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comments |
 |---|---|---|---|
 | Cut list options - Automatically create cut lists | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swWeldmentEnableAutomaticCutList); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swWeldmentEnableAutomaticCutList, <OnFlag>) | Boolean value | Specifies whether to automatically create cut lists |

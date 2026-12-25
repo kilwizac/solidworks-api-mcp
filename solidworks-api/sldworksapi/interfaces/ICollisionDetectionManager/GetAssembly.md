@@ -25,7 +25,7 @@ IAssemblyDoc
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS Revision Number 27.0
 
 ## See Also
 

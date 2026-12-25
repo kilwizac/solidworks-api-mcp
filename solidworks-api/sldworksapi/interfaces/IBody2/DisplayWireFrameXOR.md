@@ -26,7 +26,7 @@ void DisplayWireFrameXOR(System.Object Part, System.Int32 Color)
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

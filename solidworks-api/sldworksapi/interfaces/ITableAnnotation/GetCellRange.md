@@ -49,7 +49,7 @@ Run any of the examples in the Example section to better understand the values r
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

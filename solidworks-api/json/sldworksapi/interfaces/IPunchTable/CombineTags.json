@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "True to combine tags, false to not (see Remarks)",
  "remarks": "",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
+ "example_notes": "If this property is set to false, the punch table looks like this:\n\n| TAG | PUNCH ID | X LOCATION | Y LOCATION | ANGLE | QUANTITY |\n|---|---|---|---|---|---|\n| A1 | 135 | 107 | 300 | 90 | 1 |\n| A2 | 135 | 200 | 150 | 90 | 1 |\n| A3 | 135 | 300 | 200 | 90 | 1 |\n\nIf this property is set to true, the punch table looks like this:\n\n| TAG | PUNCH ID | QUANTITY |\n|---|---|---|\n| A | 135 | 3 |",
  "examples": [
   {
    "title": "Insert Punch Table (VBA)",

@@ -38,4 +38,4 @@ For example, if you change the thickness of the grid line, then changing it on o
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0

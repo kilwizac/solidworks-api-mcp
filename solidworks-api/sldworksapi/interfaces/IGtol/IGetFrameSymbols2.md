@@ -52,7 +52,7 @@ Use this method with IGtol::IGetFrameDiameterSymbols, which determines whether d
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

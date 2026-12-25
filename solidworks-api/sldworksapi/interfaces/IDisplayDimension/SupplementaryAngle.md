@@ -32,7 +32,7 @@ True if the angle in the selected angular dimension changes to its supplementary
 
 ## Availability
 
-SOLIDWORKS 2016 SP3 and later
+SOLIDWORKS 2016 SP3, Revision Number 24.3
 
 ## Examples
 

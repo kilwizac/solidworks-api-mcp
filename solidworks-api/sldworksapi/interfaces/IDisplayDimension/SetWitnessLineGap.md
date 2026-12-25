@@ -37,7 +37,7 @@ Call IModelView::GraphicsRedraw after calling this method to redraw the graphics
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

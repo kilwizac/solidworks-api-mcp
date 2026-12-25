@@ -51,7 +51,7 @@ ComponentN DisplayState1 VS, ComponentN DisplayState2 VS,..., ComponentN Display
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

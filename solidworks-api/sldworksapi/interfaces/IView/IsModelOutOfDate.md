@@ -31,7 +31,7 @@ If you are using ISldWorks::OpenDoc6 with the silent option enabled, this warnin
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1
 
 ## See Also
 

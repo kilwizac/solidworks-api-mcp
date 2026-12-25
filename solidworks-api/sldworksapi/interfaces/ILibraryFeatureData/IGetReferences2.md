@@ -45,7 +45,7 @@ See Accessing Selections that Define Features for additional details on using th
 
 ## Availability
 
-SOLIDWORKS 2010 SP1 and later
+SOLIDWORKS 2010 SP1, Revision Number 18.1
 
 ## See Also
 

@@ -30,7 +30,7 @@ When you apply a material to a part, use RealView Graphics to display the model 
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

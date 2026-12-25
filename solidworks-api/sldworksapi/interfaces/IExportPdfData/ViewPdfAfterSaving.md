@@ -26,4 +26,8 @@ True to view the PDF file, false to not
 
 ## Availability
 
-SOLIDWORKS 2013 SP3 and later
+SOLIDWORKS 2013 SP03, Revision Number 21.3
+
+## Examples
+
+See IExportPdfData examples.

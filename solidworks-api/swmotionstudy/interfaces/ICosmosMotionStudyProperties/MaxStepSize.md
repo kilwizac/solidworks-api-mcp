@@ -30,7 +30,7 @@ This property is only important if the solver is missing short-lived events, suc
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

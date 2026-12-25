@@ -32,4 +32,4 @@ You must specify a value greater than the previous region's revolution value and
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Numbe 11.0

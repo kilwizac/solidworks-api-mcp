@@ -25,7 +25,7 @@ Pointer to the first feature in this component
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP5 and later
+SOLIDWORKS 2001Plus SP5, Revision Number 10.5
 
 ## Examples
 

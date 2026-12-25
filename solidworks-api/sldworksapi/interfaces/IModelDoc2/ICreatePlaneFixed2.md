@@ -49,7 +49,7 @@ This method creates the plane in the model that is currently being edited. This 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1
 
 ## See Also
 

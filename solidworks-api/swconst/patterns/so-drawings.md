@@ -8,11 +8,11 @@ categories: [documents]
 
 This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the dialog corresponds to the settings on that dialog.
-  titled
-  Obsolete Enumerators
-  contains enumerators that previously appeared on the dialog but are now obsolete.
+  titled Obsolete Enumerators contains enumerators that previously appeared on the dialog but are now obsolete.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_Drawings.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Zoom level to open drawings | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swZoomLevelOnOpen); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swZoomLevelOnOpen, swZoomLevelOnOpenType_e.<Value>) | See swZoomLevelOnOpenType_e for valid options |  |
 | Eliminate duplicate model dimensions on insert | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDrawingEliminateDuplicateDimsOnInsert); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDrawingEliminateDuplicateDimsOnInsert, <OnFlag>) | Boolean value | Specifies whether duplicate dimensions are eliminated when model dimensions inserted |

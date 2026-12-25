@@ -24,6 +24,7 @@
  ],
  "returns": "True if the basic dimension is created, false if not",
  "remarks": "A DimXpert basic dimension is the distance or angle between selected reference features.\n\nBefore calling this method:\n1. Call IDimXpertPart::GetDimOption to get an instance of IDimXpertDimensionOption.\n2. Set:\n   - IDimXpertDimensionOption::TextPosition or IDimXpertDimensionOption::DimensionPositionOption (if both are set, only DimensionPositionOption is in force) for distance-between dimensions.\n   - IDimXpertDimensionOption::TextPosition for angle-between dimensions.\n3. Populate Option with the instance of IDimXpertDimensionOption.\n4. Multi-select reference features using IModelDocExtension::SelectByID2:\n   1. Origin feature (Append = false)\n   2. Tolerance feature (Append = true)",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Insert Basic Dimension (VBA)",

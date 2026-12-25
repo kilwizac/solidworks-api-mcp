@@ -25,7 +25,7 @@ See IModelDoc2::ViewZoomTo2, which allows you to zoom to an X,Y,Z boxed location
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

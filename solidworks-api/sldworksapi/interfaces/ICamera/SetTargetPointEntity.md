@@ -27,7 +27,7 @@ void SetTargetPointEntity(MathPoint Point, System.Double PercentTarget, System.O
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15
 
 ## See Also
 

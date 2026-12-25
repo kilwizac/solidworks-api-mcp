@@ -25,4 +25,4 @@ SOLIDWORKS passes the file name of the dropped part into the event handler. The 
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

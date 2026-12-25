@@ -33,7 +33,7 @@ When you delete an equation, you are removing it from the list of relations. Thu
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

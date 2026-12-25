@@ -30,4 +30,4 @@ This property is valid only if ISecondaryMemberUpToMembersFeatureData::Secondary
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31

@@ -25,7 +25,7 @@ Name of the Display State linked to the BOM
 
 ## Availability
 
-SOLIDWORKS 2025 SP1 and later
+SOLIDWORKS 2025 SP01, Revision Number 33.1
 
 ## See Also
 

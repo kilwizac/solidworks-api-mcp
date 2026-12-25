@@ -24,6 +24,7 @@
  ],
  "returns": "Array (see Remarks)",
  "remarks": "These triangles are intended for graphics display purposes and do not represent a tessellation that can be used, for example, by a machining application. If you need the kind of accuracy associated with a machining product, traverse the body faces and extract the topology and geometry data to create your own faceting.\n\nThe format of the returned data is:\n\nfloat x, y, z - First point in meters\n\nfloat x, y, z - Second point in meters\n\nfloat x, y, z - Third point in meters\n\nwhere this data repeats itself for each of the triangles on this face.\n\nThe total size of the data is [ 9 x sizeof(float) x (number of triangles) ].",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Get Part Bounding Box (VBA)",

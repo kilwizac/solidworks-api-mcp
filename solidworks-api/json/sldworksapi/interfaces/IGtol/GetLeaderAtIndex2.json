@@ -23,6 +23,7 @@
  ],
  "returns": "Array (see Remarks)",
  "remarks": "A GTol can have a straight leader (1 segment) or a bent leader (2 segments), or it might have a perpendicular leader, which can have either 2 or 3 segments, depending on the situation. The returned array contains the point information to define the leader. It contains the x,y,z coordinates for each vertex in the leader. It can contain up to 12 doubles (4 sets of x,y,z values).\n\nExamine the return value to determine the number of items in the leader coordinate information. The size of the array is either 6 (1 segments), 9 (2 segments), or 12 (3 segments).",
+ "availability": "SOLIDWORKS 2004 SP2, Revision Number 12.2",
  "examples": [],
  "related": [
   "IGtol.GetLeaderCount",

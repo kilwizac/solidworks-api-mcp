@@ -66,4 +66,4 @@ To vary the spacings or dimensions of pattern instances:
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0

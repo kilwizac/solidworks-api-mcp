@@ -33,11 +33,11 @@ This method is valid only if ILinearPatternFeatureData::InstancesToVary is true.
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 
-See the examples.
+See the IInstanceToVaryOptions examples.
 
 ## See Also
 

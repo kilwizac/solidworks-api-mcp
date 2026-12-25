@@ -38,7 +38,7 @@ Use this method with IModelViewManager::CreateFeatureMgrView2 or IModelDoc2::Add
 
 ## Availability
 
-SOLIDWORKS 2007 SP3 and later
+SOLIDWORKS 2007 SP3, Revision Number 15.3
 
 ## See Also
 

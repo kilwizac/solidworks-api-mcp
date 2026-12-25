@@ -24,6 +24,7 @@
  ],
  "returns": "- In-process, unmanaged C++: Pointer to an array of ISketchSegments\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "To get the sketch segments that form the border of this broken-out section feature:\n1. Set the property IBrokenOutSectionFeatureData::EditSketch to true.\n2. Call IBrokenOutSectionFeatureData::GetSketchSegmentCount to set the value of this method's Count parameter.\n3. Call this method.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [],
  "related": [
   "IBrokenOutSectionFeatureData.SketchSegment"

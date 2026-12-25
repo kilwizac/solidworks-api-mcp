@@ -28,7 +28,7 @@ void SetTargetPoint(System.Int32 RowID, System.Double XPos, System.Double YPos, 
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15
 
 ## Examples
 

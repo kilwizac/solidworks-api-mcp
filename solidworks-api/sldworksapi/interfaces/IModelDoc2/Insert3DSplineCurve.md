@@ -31,7 +31,7 @@ To create 2D splines on a sketch, use IModelDoc2::SketchSpline or IModelDoc2::Cr
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

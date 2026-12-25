@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "An array of arrays (see Remarks)",
  "remarks": "The return value is an array of arrays with a length equal to the number of sheets in the drawing document. Each of those arrays is a list of views with the first view in the list being the sheet itself.\n\nIf there are multiple sheets in the drawing document, then the order in which the sheets are returned is undetermined. So, the active sheet and its views might not be returned in the first array.\n\nFor example, when there are three sheets in the drawing document:\n\n| One sheet contains 6 views, so first array has this number of elements | = 7 (sheet + 6 views) |\n|---|---|\n| Another sheet contains 2 views, so second array has this number of elements | = 3 (sheet + 2 views) |\n| Another sheet contains no views, so third array has this number of elements | = 1 (sheet + 0 views) |",
+ "availability": "SOLIDWORKS 2009 FCS, Revision Number 17.0",
  "examples": [
   {
    "title": "Get Views and Notes (VBA)",

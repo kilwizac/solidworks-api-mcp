@@ -31,4 +31,4 @@ The order of the points follows the same convention as all SOLIDWORKS bounding b
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

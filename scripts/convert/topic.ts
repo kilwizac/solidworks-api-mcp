@@ -18,7 +18,6 @@ export interface ReferenceTopic {
   description: string;
   signature: string;
   isReadOnly: boolean;
-  isWriteOnly: boolean;
   parameters: Parameter[];
   returnType: string;
   returns: string;
@@ -30,25 +29,26 @@ export interface ReferenceTopic {
   hasInlineExample: boolean;
   /** What returns the object, each as the names it may go by, the likeliest first. */
   accessors: string[][];
+  /** Accessors that take more than a call: "IFoo::Bar and then IFeature::GetSpecificFeature2". */
+  accessorNotes: string[];
   seeAlso: string[];
-  since: string;
+  /** The release that introduced it, in the words of the help. */
+  availability: string;
   /** Enum members with their description, which begins with the number where the help states it. */
   values: Array<{ member: string; description: string }>;
 }
 
 const SYSTEM_TYPES: Record<string, string> = {
   bool: "Boolean", byte: "Byte", char: "Char", decimal: "Decimal", double: "Double", float: "Single", int: "Int32", int16: "Int16", int64: "Int64",
-  long: "Int64", object: "Object", short: "Int16", single: "Single", string: "String", uint: "UInt32", ulong: "UInt64", ushort: "UInt16", void: "Void",
+  long: "Int64", object: "Object", short: "Int16", single: "Single", string: "String", uint: "UInt32", ulong: "UInt64", ushort: "UInt16",
 };
 
 /** C# keywords as the help spells them (`System.bool`) -> the .NET type names. */
 function normalizeTypes(signature: string): string {
-  return signature
-    .replace(/\bSystem\.(\w+)\b/g, (type, name: string) => {
-      const mapped = SYSTEM_TYPES[name.toLowerCase()];
-      return mapped ? `System.${mapped}` : type;
-    })
-    .replace(/\bSystem\.Void\b/g, "void");
+  return signature.replace(/\bSystem\.(\w+)\b/g, (type, name: string) => {
+    const mapped = SYSTEM_TYPES[name.toLowerCase()];
+    return mapped ? `System.${mapped}` : type;
+  });
 }
 
 /** A link to a reference page -> `IModelDoc2`, `IModelDoc2.GetTitle` or `swDocumentTypes_e`. */
@@ -61,10 +61,14 @@ export function idFromHref(href: string): string | undefined {
   return member ? `${type}.${member}` : type;
 }
 
-function linkedIds($: CheerioAPI, section: Element | undefined): string[] {
-  const ids = (section ? $(section).find("a[href]").toArray() : [])
-    .flatMap((link) => idFromHref($(link).attr("href") ?? "") ?? []);
-  return [...new Set(ids)];
+/** What "See Also" names, by link or only by name. */
+function seeAlsoIn($: CheerioAPI): string[] {
+  const element = $("#seealsoSection");
+  const linked = element.find("a[href]").toArray().flatMap((link) => idFromHref($(link).attr("href") ?? "") ?? []);
+  const rest = element.clone();
+  rest.find("a").remove();
+  const named = Array.from(rest.text().matchAll(/\b([ID][A-Z]\w+)\s*::\s*(\w+)/g), ([, owner, member]) => `${owner}.${member}`);
+  return [...new Set([...linked, ...named])];
 }
 
 function section($: CheerioAPI, id: string): Element | undefined {
@@ -139,8 +143,9 @@ export function parseAvailability(text: string): string {
 /** Some accessors aren't links, and some links lead to another member than the one they name. */
 function accessorsIn($: CheerioAPI): string[][] {
   const element = $("#accessorsSection").first();
-  const named = Array.from(cleanText(element.text()).matchAll(/\b([ID][A-Z]\w+)\s*::\s*(\w+)/g), ([, owner, member]) => [
+  const named = Array.from(cleanText(element.text()).matchAll(/\b([A-Z]\w+)\s*::\s*(\w+)/g), ([, owner, member]) => [
     `${owner}.${member}`,
+    `I${owner}.${member}`,
   ]);
   const linked = element
     .find("a[href]")
@@ -154,6 +159,15 @@ function accessorsIn($: CheerioAPI): string[][] {
   return [...linked, ...named];
 }
 
+/** The paragraphs of the accessors section that say more than names. */
+function accessorNotesIn($: CheerioAPI): string[] {
+  return $("#accessorsSection")
+    .find("p, li")
+    .toArray()
+    .map((element) => cleanText($(element).text()))
+    .filter((text) => /[a-z]{3}/.test(text.replace(/\w+\s*::\s*\w+|\b[ID][A-Z]\w+|\b(?:and|property|methods?)\b/gi, "")));
+}
+
 const CODE = /^\s*(?:Dim|Sub|Public|Private|Set|Option Explicit|using|#include|CComPtr|HRESULT)\b|;\s*$|\bEnd Sub\b/m;
 
 /** The example section holds links, but on some pages also code or rules for using the member. */
@@ -163,7 +177,16 @@ function readExampleSection($: CheerioAPI): { exampleNotes: string; hasInlineExa
     return { exampleNotes: "", hasInlineExample: false };
   }
   const rest = $(element).clone();
-  rest.find("a[href]").remove();
+  for (const link of rest.find("a[href]").toArray()) {
+    // The examples are listed on their own; a link in a sentence is part of it.
+    const sentence = $(link).closest("p, li, td, div").clone();
+    sentence.find("a").remove();
+    if (idFromHref($(link).attr("href") ?? "") !== undefined || /[a-z]{2} [a-z]/i.test(cleanText(sentence.text()))) {
+      $(link).replaceWith($(link).text());
+    } else {
+      $(link).remove();
+    }
+  }
   const code = rest.find("pre");
   const hasPre = cleanText(code.text()) !== "";
   code.remove();
@@ -187,7 +210,7 @@ function readValues($: CheerioAPI): ReferenceTopic["values"] {
 
 export function readReferenceTopic(topic: Topic): ReferenceTopic {
   const $ = parse(topic.html);
-  const kind = /\b(Method|Property|Interface|Enumeration|Delegate|Event)\b(?=[^A-Za-z]*(?:\(|$))/.exec(topic.title)?.[1] ?? "";
+  const kind = /\b(Method|Property|Interface|Enumeration|Delegate)\b(?=[^A-Za-z]*(?:\(|$))/.exec(topic.title)?.[1] ?? "";
   const body = $("#mainbody").last().get(0) as Element | undefined;
   const intro: AnyNode[] = [];
   for (const node of body?.children ?? []) {
@@ -206,9 +229,8 @@ export function readReferenceTopic(topic: Topic): ReferenceTopic {
   return {
     kind,
     description: toMarkdown($, intro),
-    signature: kind === "Method" || kind === "Property" || kind === "Delegate" || kind === "Event" ? signature : "",
+    signature: kind === "Method" || kind === "Property" || kind === "Delegate" ? signature : "",
     isReadOnly: /\bReadOnly Property\b/i.test(vb),
-    isWriteOnly: /\bWriteOnly Property\b/i.test(vb),
     parameters: kind === "Method" || kind === "Property" || kind === "Delegate" ? readParameters($, signature) : [],
     returnType:
       /^(?:public delegate )?(.+?) \w+\s*[({]/.exec(signature)?.[1] ?? "",
@@ -221,8 +243,9 @@ export function readReferenceTopic(topic: Topic): ReferenceTopic {
     exampleNotes,
     hasInlineExample,
     accessors: accessorsIn($),
-    seeAlso: linkedIds($, section($, "seealsoSection")),
-    since: parseAvailability(cleanText(text("availabilitySection"))),
+    accessorNotes: accessorNotesIn($),
+    seeAlso: seeAlsoIn($),
+    availability: cleanText(text("availabilitySection")),
     values: kind === "Enumeration" ? readValues($) : [],
   };
 }

@@ -35,7 +35,7 @@ Before calling this method, use IDrawingDoc::ActivateSheet to make the sheet act
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

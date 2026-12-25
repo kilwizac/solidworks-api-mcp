@@ -31,7 +31,7 @@ Index of the equation; -1 if error of if the equation is created in SOLIDWORKS 2
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

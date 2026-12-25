@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Model Display
 
+[Picture on the help page: DP_Colors.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Model/Feature colors - Wireframe/HLR | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDocumentColorWireFrame, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDocumentColorWireFrame, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | See IColorTable for valid options |  |

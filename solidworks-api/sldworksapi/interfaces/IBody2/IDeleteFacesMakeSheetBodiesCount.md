@@ -39,4 +39,4 @@ To create sheet bodies from deleted faces, call IBody2::IDeleteFacesMakeSheetBod
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12

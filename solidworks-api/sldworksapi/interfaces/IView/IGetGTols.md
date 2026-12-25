@@ -38,7 +38,7 @@ Before calling this method, call IView::GetGTolCount to get the value for numGTo
 
 ## Availability
 
-SOLIDWORKS 2009 SP1 and later
+SOLIDWORKS 2009 SP1, Revision Number 17.1
 
 ## See Also
 

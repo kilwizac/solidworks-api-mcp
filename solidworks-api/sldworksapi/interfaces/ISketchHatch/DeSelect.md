@@ -37,7 +37,7 @@ If the owning sketch of a sketch hatch is active (inactive) when the sketch hatc
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## See Also
 

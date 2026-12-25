@@ -80,7 +80,7 @@ To get the version in which a model document was last saved, use ISldWorks::Vers
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -31,7 +31,7 @@ Suppressed components are ignored.
 
 ## Availability
 
-SOLIDWORKS 2006 SP1 and later
+SOLIDWORKS SP1, Revision Number 14
 
 ## See Also
 

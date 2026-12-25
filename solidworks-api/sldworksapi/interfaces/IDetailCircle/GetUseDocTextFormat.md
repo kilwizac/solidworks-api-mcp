@@ -25,7 +25,7 @@ True if SOLIDWORKS is using the default settings for the text format, false if n
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

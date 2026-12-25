@@ -29,7 +29,7 @@ The part must contain a weldment folder (Solid Bodies or Cut List) to create a s
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

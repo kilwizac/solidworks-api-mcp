@@ -36,7 +36,7 @@ To get the range of values for Index, call IRevisionCloud::GetPathPointCount to 
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## See Also
 

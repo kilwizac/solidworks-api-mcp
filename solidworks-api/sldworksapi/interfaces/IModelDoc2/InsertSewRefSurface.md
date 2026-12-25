@@ -25,7 +25,7 @@ Make selections using IModelDocExtension::SelectByID2 with a mark number of 1. S
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

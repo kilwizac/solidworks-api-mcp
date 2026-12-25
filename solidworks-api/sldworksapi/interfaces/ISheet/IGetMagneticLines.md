@@ -32,11 +32,11 @@ MagneticLine IGetMagneticLines(System.Int32 Count)
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 
-Before calling this method, call to get the value for Count.
+Before calling this method, call ISheet::GetMagneticLinesCount to get the value for Count.
 
 ## See Also
 

@@ -36,7 +36,7 @@ You can set tracking IDs on bodies, faces, edges, loops, and vertices in parts a
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

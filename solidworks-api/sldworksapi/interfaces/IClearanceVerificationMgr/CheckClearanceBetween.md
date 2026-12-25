@@ -26,8 +26,8 @@ Type of clearance check as defined by swCheckClearanceBetween_e
 
 ## Availability
 
-SOLIDWORKS 2024 SP1 and later
+SOLIDWORKS 2024 SP01, Revision Number 32.1
 
 ## Examples
 
-See the examples.
+See the IClearanceVerificationMgr examples.

@@ -46,7 +46,7 @@ To see the effects of changing the arc endpoint conditions, use IModelDoc2::Grap
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

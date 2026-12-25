@@ -25,7 +25,7 @@ IFeature; Null, if the freeze bar is at the top of the FeatureManager design tre
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

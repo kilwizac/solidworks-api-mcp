@@ -26,8 +26,8 @@ True if an asymmetric fillet/chamfer, false if a symmetric fillet/chamfer
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 
-See the introductory example.
+See the ISimpleFilletFeatureData2 introductory example.

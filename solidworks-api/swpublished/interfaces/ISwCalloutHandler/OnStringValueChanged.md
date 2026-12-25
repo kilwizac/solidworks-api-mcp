@@ -31,8 +31,8 @@ True to use updated text in RowID, false to use original text in RowID
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 
-- [Create Multi-row Callouts (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Multi-row_Callouts_Example_VB.htm)
+- [Create Multi-row Callouts (VBA)](https://help.solidworks.com/2026/english/api/swpublishedapi/Create_Multi-row_Callouts_Example_VB.htm)

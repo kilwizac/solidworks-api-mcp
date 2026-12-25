@@ -29,7 +29,7 @@ This is a 0-based array (first element is at position 0).
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

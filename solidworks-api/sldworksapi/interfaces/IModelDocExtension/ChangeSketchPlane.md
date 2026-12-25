@@ -34,7 +34,7 @@ Every sketch is associated with a plane (for example, a reference plane or a pla
 
 ## Availability
 
-SOLIDWORKS 2008 SP4 and later
+SOLIDWORKS 2008 SP04, Revision Number 16.4
 
 ## Examples
 

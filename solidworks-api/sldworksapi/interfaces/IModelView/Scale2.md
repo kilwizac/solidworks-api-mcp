@@ -34,7 +34,7 @@ To map your coordinates from 3D space to the screen, use IModelView::Transform.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

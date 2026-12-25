@@ -30,7 +30,7 @@ The help page gives `VariantArray` as `out`; the SOLIDWORKS type library defines
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

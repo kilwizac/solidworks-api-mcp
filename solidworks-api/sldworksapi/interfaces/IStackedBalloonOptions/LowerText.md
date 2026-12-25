@@ -30,4 +30,8 @@ This property is valid only when IStackedBalloonOptions::Style is set to swBallo
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
+
+## Examples
+
+See IStackedBalloonOptions examples.

@@ -35,7 +35,7 @@ You can set this property only if this hole element's corresponding property is 
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## See Also
 

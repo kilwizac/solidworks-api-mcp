@@ -29,4 +29,4 @@ Calling this method invalidates previous calls to ISwScene::FloorOffset and ISwS
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0

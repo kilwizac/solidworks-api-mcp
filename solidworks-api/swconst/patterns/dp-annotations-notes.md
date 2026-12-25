@@ -10,6 +10,8 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the Document Properties - Notes dialog corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the Document Properties - Notes dialog, but are now obsolete and no longer appear on that dialog.
 
+[Picture on the help page: DP_Annotations-Notes.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base notes standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingNote); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingNote, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base notes standard to use |

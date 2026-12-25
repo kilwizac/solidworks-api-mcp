@@ -30,4 +30,4 @@ Search for "Albedo texture" in the web to obtain more information about this pro
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

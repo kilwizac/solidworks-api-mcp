@@ -36,7 +36,7 @@ To see the change in a drawing, call IModelDoc2::GraphicsRedraw2.
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

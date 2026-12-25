@@ -35,4 +35,4 @@ These methods support multi-selection:
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPageListbox examples.

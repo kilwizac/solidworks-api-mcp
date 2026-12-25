@@ -27,7 +27,7 @@ If the active sketch is a 2D sketch and the intersection curves are not in that 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True if all of the objects in this selection set are selected, false if not (see Remarks)",
  "remarks": "To use this method:\n1. Call ISelectionMgr::SuspendSelectionList to suspend the current selection list, preserving its contents and starting a new selection list.\n2. Call ISelectionSet::Select to add the objects in the selection set to the new selection list.\n3. Process the objects in the new selection list.\n4. Call ISelectionMgr::ResumeSelectionList to reinstate the suspended selection list.",
+ "availability": "SOLIDWORKS 2017 FCS, Revision Number 25.0",
  "examples": [
   {
    "title": "Get Objects in Selection Set (C#)",

@@ -26,7 +26,7 @@ True to use the document default settings for the component's line fonts, false 
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

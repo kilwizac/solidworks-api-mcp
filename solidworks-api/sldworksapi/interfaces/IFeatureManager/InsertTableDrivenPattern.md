@@ -50,7 +50,7 @@ See the SOLIDWORKS Help for more information about table-driven patterns.
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

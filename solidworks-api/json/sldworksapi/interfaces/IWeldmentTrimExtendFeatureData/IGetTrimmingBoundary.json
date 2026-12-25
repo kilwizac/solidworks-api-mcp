@@ -28,6 +28,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of entities that define the trimming boundaries\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n- See In-process Methods for details about this type of method.",
  "remarks": "Only end-trim corner types (swEndConditionTrim) can have multiple boundaries. Use IWeldmentTrimExtendFeatureData::CornerType to determine the type of corner.\n\nBefore calling this method, call IWeldmentTrimExtendFeatureData::GetTrimmingBoundaryCount to get Count.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "IWeldmentTrimExtendFeatureData.GetTrimmingBoundary",

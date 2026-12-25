@@ -30,7 +30,7 @@ If setting this property to True, then use IModelDoc2::WindowRedraw after to see
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

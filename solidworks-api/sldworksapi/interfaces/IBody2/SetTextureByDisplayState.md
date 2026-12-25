@@ -30,7 +30,7 @@ True if texture applied to body, false if not
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

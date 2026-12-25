@@ -30,7 +30,7 @@ ICustomPropertyManager
 
 ## Availability
 
-SOLIDWORKS 2024 SP0 and later
+SOLIDWORKS 2024 FCS, Revision Number 32
 
 ## Examples
 

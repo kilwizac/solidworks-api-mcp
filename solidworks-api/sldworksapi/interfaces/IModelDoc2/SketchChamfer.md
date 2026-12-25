@@ -31,4 +31,4 @@ void SketchChamfer(System.Double AngleORdist, System.Double Dist1, System.Int32 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

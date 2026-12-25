@@ -26,7 +26,7 @@ Number of digits displayed after the decimal point of the angle value
 
 ## Availability
 
-SOLIDWORKS 2025 SP0 and later
+SOLIDWORKS 2025 FCS, Revision Number 33
 
 ## See Also
 

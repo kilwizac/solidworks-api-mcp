@@ -33,6 +33,7 @@
  ],
  "returns": "True if prefix successfully assigned, false if not",
  "remarks": "This method:\n- is valid only if IHoleTable::TagStyle is set to swHoleTableTagStyle_e.swHoleTable_ManualTags.\n- corresponds to the functionality of the Assign Tag Prefix dialog that pops up when you right-click on a hole table row of a manual tag.\n\nIf ApplyTo is specified with swHoleTableTagPrefixApply_e:\n- swHoleTableTagPrefixApply_OnlySpecifiedHole, then only the hole as specified by Index is assigned TagPrefix.\n- swHoleTableTagPrefixApply_AllHolesOfSameSize, then all holes that are the same size as the hole specified by Index are assigned TagPrefix.\n\nWhen TagPrefix is assigned to only the hole as specified by Index, the numbering of all holes of the same size changes.\n\nFor example, if:\n- A model view has six holes of two different sizes, and the hole table manual tags are initially labeled:\n\nAA1, AA2, AA3, AA4, BB1, BB2\n\n- Specify Index with the row index of AA1.\n- Specify TagPrefix with \"AB\".\n- Specify ApplyTo with swHoleTableTagPrefixApply_e.swHoleTableTagPrefixApply_OnlySpecifiedHole.\n\nAfter calling this method:\n- The hole table manual tags are re-labeled:\n\nAB1, AA1, AA2, AA3, BB1, BB2\n\nNotice that AA1 is re-labeled to AB1, and AA2 - AA4 are re-numbered to AA1 - AA3. BB1 and BB2 are unchanged.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
  "examples": [],
  "related": []
 }

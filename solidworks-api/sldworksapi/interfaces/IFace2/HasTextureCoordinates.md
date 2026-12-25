@@ -31,7 +31,7 @@ Texture coordinates are generated only when mapping type is set to surface.
 
 ## Availability
 
-SOLIDWORKS 2025 SP1 and later
+SOLIDWORKS 2025 SP01, Revision Number 23.0
 
 ## See Also
 

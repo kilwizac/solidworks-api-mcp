@@ -33,7 +33,7 @@ Fractional units are only valid if UType is set to swINCHES or swFEETINCHES.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

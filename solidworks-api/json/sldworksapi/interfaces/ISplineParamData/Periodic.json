@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "0 if an open spline, 1 if a closed spline",
  "remarks": "The number of knots in the spline depends on the periodicity of the spline:\n\n| If this method returns... | Then the number of knots is... |\n|---|---|\n| 1 | ControlPointsCount + 1 |\n| 0 | ControlPointsCount + Order |",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Get BCurve Spline Points (C#)",

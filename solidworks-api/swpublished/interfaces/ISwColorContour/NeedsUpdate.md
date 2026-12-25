@@ -25,4 +25,4 @@ True if the colors defined by the add-in are not up-to-date, false if they are
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0

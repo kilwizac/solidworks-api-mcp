@@ -33,7 +33,7 @@ This method verifies that the name is unique before attempting to set the name.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

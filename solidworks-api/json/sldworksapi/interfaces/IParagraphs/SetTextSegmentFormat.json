@@ -28,6 +28,8 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "Paragraphs contain one or more text segments. Each text segment has a different format.\n\nBefore calling this method:\n- set the current paragraph using IParagraphs::CurrentParagraph.\n- call IParagraphs::GetTextSegmentCount to get the total number of text segments and a valid value for Segment.\n\nAfter calling this method, call IParagraphs::UpdateParagraph to update the model.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
+ "example_notes": "See the IParagraphs examples.",
  "examples": [],
  "related": [
   "IParagraphs.GetTextSegmentFormat"

@@ -26,7 +26,7 @@ True to use SpeedPak, false to not
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision 19.0
 
 ## See Also
 

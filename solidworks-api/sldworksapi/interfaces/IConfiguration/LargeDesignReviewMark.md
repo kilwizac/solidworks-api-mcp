@@ -37,7 +37,7 @@ Before SOLIDWORKS 2019, this property specified whether to generate a display li
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

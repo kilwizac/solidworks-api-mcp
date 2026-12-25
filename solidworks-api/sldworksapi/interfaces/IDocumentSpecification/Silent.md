@@ -30,7 +30,7 @@ The software uses the last-displayed configuration if it discovers missing confi
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

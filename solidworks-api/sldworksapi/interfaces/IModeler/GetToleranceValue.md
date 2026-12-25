@@ -29,7 +29,7 @@ Tolerance value for the specified ToleranceID
 
 ## Availability
 
-SOLIDWORKS 2000 SP3 and later
+SOLIDWORKS 2000 SP03, Revision Number 8.3
 
 ## Examples
 

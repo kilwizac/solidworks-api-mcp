@@ -25,6 +25,8 @@
  ],
  "returns": "IFeature",
  "remarks": "IMateFeatureData is the base interface for the following mate-specific interfaces (an asterisk indicates that pre-selection of mate entities during mate creation is supported):\n- IAngleMateFeatureData\n- ICamFollowerMateFeatureData *\n- ICoincidentMateFeatureData *\n- IConcentricMateFeatureData *\n- IDistanceMateFeatureData\n- IGearMateFeatureData *\n- IHingeMateFeatureData *\n- ILinearCouplerMateFeatureData\n- ILockMateFeatureData *\n- IParallelMateFeatureData *\n- IPerpendicularMateFeatureData *\n- IProfileCenterMateFeatureData\n- IRackPinionMateFeatureData *\n- IScrewMateFeatureData *\n- ISlotMateFeatureData *\n- ISymmetricMateFeatureData\n- ITangentMateFeatureData *\n- IUniversalJointMateFeatureData *\n- IWidthMateFeatureData\n\nTo create a standard, advanced, or mechanical mate:\n1. Use IAssemblyDoc::CreateMateData to access a MateFeatureData object.\n2. Set the general properties of the MateFeatureData object.\n3. Cast the MateFeatureData object to one of the mate-specific objects.\n4. Follow specific instructions in the Remarks of the mate-specific interface, set specific properties of the mate-specific object, and/or pre-select entities to mate for asterisked interfaces above.\n5. Call this method, passing in the mate-specific object.\n\nTo create:\n- Misaligned concentric mates, use IAssemblyDoc::AddConcentricMateWithTolerance.\n- Cylindrical distance mates, use IAssemblyDoc::AddDistanceMate.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
+ "example_notes": "See the Example sections of the interfaces listed in Remarks.",
  "examples": [],
  "related": [
   "IAssemblyDoc.AutoMateRepair"

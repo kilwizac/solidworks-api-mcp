@@ -35,7 +35,7 @@ To remove a file from Pack and Go, specify an empty string for that file's eleme
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

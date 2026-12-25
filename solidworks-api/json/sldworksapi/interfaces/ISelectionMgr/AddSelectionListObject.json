@@ -29,6 +29,7 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "Call ISelectionMgr::CreateSelectData to specify SelectData.\n\nTo add objects to a selection list without pre-selecting the objects in the user interface:\n1. Call ISelectionMgr::SuspendSelectionList to suspend the current selection list, preserving its contents and starting a new selection list.\n2. Call ISelectionMgr::AddSelectionListObject or ISelectionMgr::AddSelectionListObjects to populate the new selection list.\n3. Process the objects in the new selection list.\n4. Call ISelectionMgr::ResumeSelectionList to reinstate the suspended selection list.\n\nTo programmatically pre-select objects in the user interface and add them to a selection list, use IModelDocExtension::SelectByID2.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [
   {
    "title": "Insert Indent Feature (C#)",

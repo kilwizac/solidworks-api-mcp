@@ -29,6 +29,7 @@
  ],
  "returns": "Array of material values for this component (see Remarks)",
  "remarks": "The material values returned include the face color (R,G,B values), reflectivity (ambient, diffuse, specular, shininess), transparency, and emission.\n\nThe format of material_values is an array of doubles:\n\n[ R, G, B, Ambient, Diffuse, Specular, Shininess, Transparency, Emission ]\n\nValid values are from 0 to 1 for all variables. If material_values is all -1 values, then material property values were not assigned to the feature. Therefore, the feature will have the default properties in the user interface.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "IModelDocExtension.IGetMaterialPropertyValues",

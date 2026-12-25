@@ -26,8 +26,8 @@ One-based index of this corner
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30
 
 ## Examples
 
-See the examples.
+See the ICornerReliefFeatureData examples.

@@ -31,7 +31,7 @@ Additionally, when the cursor is over the model, the SOLIDWORKS Design software 
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

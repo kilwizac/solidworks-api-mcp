@@ -25,7 +25,7 @@ Selects the objects for the fold feature before calling this method.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -53,7 +53,7 @@ ProgId
 
 | If creating a macro feature using... | Then ProgId is... |
 |---|---|
-| COM callback methods | The name of the component that implements the COM callback methods. The object that is represented by ProgID must support the ISwComFeature interface. InsertMacroFeature3 ("Sample", "Sample.MyFeature", _; Nothing, paramNames, paramTypes, _; paramValues, dimTypes, dimValues, _; editBodies, iconFiles, _; swMacroFeatureByDefault); In the COM server, the Sample.Feature class is derived or supports the ISwComFeature interface. These methods support the macro feature's rebuild, edit, and security functions. |
+| COM callback methods | The name of the component that implements the COM callback methods. The object that is represented by ProgID must support the ISwComFeature interface. InsertMacroFeature3 ("Sample", "Sample.MyFeature", _            Nothing, paramNames, paramTypes, _                 paramValues, dimTypes, dimValues, _                     editBodies, iconFiles, _                     swMacroFeatureByDefault); In the COM server, the Sample.Feature class is derived or supports the ISwComFeature interface. These methods support the macro feature's rebuild, edit, and security functions. |
 
 DimTypes
 
@@ -81,7 +81,7 @@ See Overview of Macro Features for more information.
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

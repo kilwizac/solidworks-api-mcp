@@ -1,8 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 
-import { catalogFor } from "./catalog";
-import { SearchEngine } from "./search";
+import { Catalog } from "./catalog";
+import { SearchEngine, type SearchFilters } from "./search";
 import type {
   DocFormat,
   EnumMemberIndex,
@@ -10,259 +10,134 @@ import type {
   GuideIndex,
   RootIndex,
   SearchDocument,
-  SearchIndex,
   SearchResult,
   UsageIndex,
 } from "./types";
-import {
-  asRecord,
-  asStringList,
-  getString,
-  load_json,
-  parse_limit,
-  resolve_within_root,
-  stripNamespace,
-} from "./util";
+import { asRecord, asStringList, getString, loadJson, resolveWithinRoot, stripNamespace } from "./util";
 
-export interface SearchOptions {
-  docset?: string | undefined;
-  fmt?: DocFormat | undefined;
-  doc_type?: string | undefined;
-  interface?: string | undefined;
-  categories?: Iterable<string> | undefined;
-  limit?: unknown;
-}
+/** The documentation on disk: its indexes, each read once when first needed, and where its pages are. */
+export class DataStore {
+  private rootIndex: RootIndex | null = null;
+  private names: Catalog | null = null;
+  private documentList: SearchDocument[] | null = null;
+  private pages: Map<string, SearchDocument> | null = null;
+  private categoryNames: string[] | null = null;
+  private readonly derivedIndexes = new Map<string, unknown>();
+  private engine: SearchEngine | null = null;
+  private exampleEngine: SearchEngine | null = null;
 
-/** What the tool layer needs from a docs store (implemented by DataStore and by test fakes). */
-export interface DataStoreLike {
-  /** Data root; resolved doc paths are reported relative to it. */
-  readonly root: string;
-  index(): RootIndex;
-  json_index(): RootIndex;
-  resolve_member_path(
-    interfaceName: string | undefined,
-    memberName: string | undefined,
-    docset: string,
-    format: DocFormat,
-  ): string | null;
-  resolve_interface_path(
-    interfaceName: string | undefined,
-    docset: string,
-    format: DocFormat,
-  ): string | null;
-  resolve_enum_path(enumName: string | undefined, docset: string, format: DocFormat): string | null;
-  search_api_scored(query: string, options?: SearchOptions): SearchResult[];
-  /** Optional: the document with this search-hit id (or a variant spelling of it) and its markdown file. */
-  resolve_page?(id: string): { doc: SearchDocument; path: string } | null;
-  /** Optional: ids to suggest from when `resolve_page` finds nothing. */
-  page_ids?(): string[];
-  /** Optional: every category documents are tagged with. */
-  categories?(): string[];
-  /** Optional: published examples whose title matches the query, best first. */
-  search_examples?(query: string): ExampleEntry[];
-  /** Optional: which members return, take or refer to each interface and enum. */
-  usages?(): UsageIndex;
-  /** Optional: which guides refer to each member, interface and enum. */
-  guides?(): GuideIndex;
-  /** Optional: every enum's members with their numeric values. */
-  enum_members?(): EnumMemberIndex;
-  /** Optional: pre-build lazy structures so the first query is fast. */
-  warmup?(): void;
-}
-
-export class DataStore implements DataStoreLike {
-  readonly root: string;
-
-  private _index: RootIndex | null = null;
-  private _search: SearchIndex | null = null;
-  private _json_index: RootIndex | null = null;
-  private _guides: GuideIndex | null = null;
-  private _pages: Map<string, SearchDocument> | null = null;
-  private _categories: string[] | null = null;
-  private _examples: ExampleEntry[] | null = null;
-  private _enum_members: EnumMemberIndex | null = null;
-  private _usages: UsageIndex | null = null;
-  private _engine: SearchEngine | null = null;
-  private _example_engine: SearchEngine | null = null;
-
-  constructor(root: string) {
-    this.root = root;
-  }
+  constructor(readonly root: string) {}
 
   index(): RootIndex {
-    this._index ??= asRecord(load_json(path.join(this.root, "_index.json"))) as RootIndex;
-    return this._index;
+    this.rootIndex ??= asRecord(loadJson(path.join(this.root, "_index.json"))) as RootIndex;
+    return this.rootIndex;
   }
 
-  search(): SearchIndex {
-    this._search ??= asRecord(
-      load_json(path.join(this.root, "_search_index.json")),
-    ) as SearchIndex;
-    return this._search;
+  catalog(): Catalog {
+    this.names ??= new Catalog(this.index());
+    return this.names;
   }
 
-  json_index(): RootIndex {
-    this._json_index ??= asRecord(
-      load_json(path.join(this.root, "json", "_index.json")),
-    ) as RootIndex;
-    return this._json_index;
-  }
-
-  /** A derived index (see scripts/build_derived_indexes.ts); custom data roots may lack it. */
-  private _derived(name: string): unknown {
-    const file = path.join(this.root, name);
-    return fs.existsSync(file) ? load_json(file) : undefined;
-  }
-
-  examples(): ExampleEntry[] {
-    if (this._examples === null) {
-      const examples = this._derived("_examples.json");
-      this._examples = Array.isArray(examples) ? (examples as ExampleEntry[]) : [];
+  private documents(): SearchDocument[] {
+    if (!this.documentList) {
+      const { documents } = asRecord(loadJson(path.join(this.root, "_search_index.json")));
+      this.documentList = (Array.isArray(documents) ? documents : []).filter(
+        (entry): entry is SearchDocument => Boolean(entry) && typeof entry === "object",
+      );
     }
-    return this._examples;
+    return this.documentList;
   }
 
+  /** An index made by scripts/build_derived_indexes.ts; another data root may lack it. */
+  private derived(name: string): unknown {
+    if (!this.derivedIndexes.has(name)) {
+      const file = path.join(this.root, name);
+      this.derivedIndexes.set(name, fs.existsSync(file) ? loadJson(file) : undefined);
+    }
+    return this.derivedIndexes.get(name);
+  }
+
+  /** Published examples and the members they use. */
+  private examples(): ExampleEntry[] {
+    const examples = this.derived("_examples.json");
+    return Array.isArray(examples) ? (examples as ExampleEntry[]) : [];
+  }
+
+  /** Which members return, take or refer to each interface and enum. */
   usages(): UsageIndex {
-    this._usages ??= asRecord(this._derived("_usages.json")) as UsageIndex;
-    return this._usages;
+    return asRecord(this.derived("_usages.json")) as UsageIndex;
   }
 
+  /** Which guides refer to each member, interface and enum. */
   guides(): GuideIndex {
-    this._guides ??= asRecord(this._derived("_guides.json")) as GuideIndex;
-    return this._guides;
+    return asRecord(this.derived("_guides.json")) as GuideIndex;
   }
 
-  enum_members(): EnumMemberIndex {
-    this._enum_members ??= asRecord(this._derived("_enum_members.json")) as EnumMemberIndex;
-    return this._enum_members;
+  /** Every enum's members with their numeric values. */
+  enumMembers(): EnumMemberIndex {
+    return asRecord(this.derived("_enum_members.json")) as EnumMemberIndex;
   }
 
-  private pages(): Map<string, SearchDocument> {
-    this._pages ??= new Map(
-      this._search_docs()
+  /** Every category documents are tagged with. */
+  categories(): string[] {
+    this.categoryNames ??= [...new Set(this.documents().flatMap((doc) => asStringList(doc.categories)))].sort();
+    return this.categoryNames;
+  }
+
+  private pagesById(): Map<string, SearchDocument> {
+    this.pages ??= new Map(
+      this.documents()
         .filter((doc) => getString(doc.id) !== "")
         .map((doc) => [getString(doc.id).toLowerCase(), doc] as const),
     );
-    return this._pages;
+    return this.pages;
   }
 
-  /** Also accepts `IFoo::Bar`, a namespace in front, and names without their `I`, as in VBA. */
-  private find_page(id: string): SearchDocument | undefined {
-    const pages = this.pages();
+  /**
+   * The document with this id, and its markdown file. Also accepts `IFoo::Bar`, a
+   * namespace in front, and names without their `I`, as in VBA.
+   */
+  page(id: string): { doc: SearchDocument; path: string } | null {
+    const pages = this.pagesById();
     const bare = stripNamespace(id).replace("::", ".").toLowerCase();
-    return pages.get(id.trim().toLowerCase()) ?? pages.get(bare) ?? pages.get(`i${bare}`) ?? pages.get(`${bare}_e`);
-  }
-
-  resolve_page(id: string): { doc: SearchDocument; path: string } | null {
-    const doc = this.find_page(id);
-    const file = this._full_doc_path(getString(doc?.path), getString(doc?.docset), "markdown");
+    const doc = pages.get(id.trim().toLowerCase()) ?? pages.get(bare) ?? pages.get(`i${bare}`) ?? pages.get(`${bare}_e`);
+    const file = doc && this.pagePath(getString(doc.docset), getString(doc.path));
     return doc && file ? { doc, path: file } : null;
   }
 
-  page_ids(): string[] {
-    return Array.from(this.pages().values(), (doc) => getString(doc.id));
+  pageIds(): string[] {
+    return Array.from(this.pagesById().values(), (doc) => getString(doc.id));
   }
 
-  categories(): string[] {
-    this._categories ??= [
-      ...new Set(this._search_docs().flatMap((doc) => asStringList(doc.categories))),
-    ].sort();
-    return this._categories;
+  /** Where a page is on disk, or null if there is no name or it would lead out of the data root. */
+  pagePath(docset: string, file: string, format: DocFormat = "markdown"): string | null {
+    return file ? resolveWithinRoot(this.root, relativePagePath(docset, file, format)) : null;
   }
 
-  search_examples(query: string): ExampleEntry[] {
+  private searchEngine(): SearchEngine {
+    this.engine ??= new SearchEngine(this.documents(), { enumMembers: this.enumMembers(), examples: this.examples() });
+    return this.engine;
+  }
+
+  search(query: string, filters: SearchFilters = {}): SearchResult[] {
+    return this.searchEngine().search(query, filters);
+  }
+
+  /** Published examples whose title matches the query, best first. */
+  searchExamples(query: string): ExampleEntry[] {
     const examples = this.examples();
-    this._example_engine ??= new SearchEngine(
-      examples.map(({ title }, position) => ({ title, type: "example", position })),
-    );
-    return this._example_engine
-      .search(query)
-      .flatMap(({ doc }) => examples[Number(doc.position)] ?? []);
+    this.exampleEngine ??= new SearchEngine(examples.map(({ title }, position) => ({ title, type: "example", position })));
+    return this.exampleEngine.search(query).flatMap(({ doc }) => examples[Number(doc.position)] ?? []);
   }
 
-  private _full_doc_path(
-    relativePath: string | undefined,
-    docset: string,
-    format: DocFormat,
-  ): string | null {
-    if (!relativePath) {
-      return null;
-    }
-    if (format === "json") {
-      return resolve_within_root(this.root, relativePath);
-    }
-    return resolve_within_root(this.root, docset, relativePath);
-  }
-
-  private _catalog(format: DocFormat) {
-    return catalogFor(format === "json" ? this.json_index() : this.index());
-  }
-
-  resolve_member_path(
-    interfaceName: string | undefined,
-    memberName: string | undefined,
-    docset: string,
-    format: DocFormat,
-  ): string | null {
-    const member = this._catalog(format).findMember(docset, interfaceName, memberName);
-    return this._full_doc_path(member?.file, docset, format);
-  }
-
-  resolve_interface_path(
-    interfaceName: string | undefined,
-    docset: string,
-    format: DocFormat,
-  ): string | null {
-    const found = this._catalog(format).findInterface(docset, interfaceName);
-    return this._full_doc_path(getString(found?.entry.file) || undefined, docset, format);
-  }
-
-  resolve_enum_path(enumName: string | undefined, docset: string, format: DocFormat): string | null {
-    const found = this._catalog(format).findEnum(docset, enumName);
-    return this._full_doc_path(found?.file, docset, format);
-  }
-
-  private _search_docs(): SearchDocument[] {
-    const { documents } = this.search();
-    if (!Array.isArray(documents)) {
-      return [];
-    }
-    return documents.filter(
-      (entry): entry is SearchDocument => Boolean(entry) && typeof entry === "object",
-    );
-  }
-
-  private engine(): SearchEngine {
-    this._engine ??= new SearchEngine(this._search_docs(), {
-      enumMembers: this.enum_members(),
-      examples: this.examples(),
-    });
-    return this._engine;
-  }
-
+  /** Builds what the first query would otherwise wait for. */
   warmup(): void {
-    this.index();
-    this.engine();
-  }
-
-  search_api_scored(query: string, options: SearchOptions = {}): SearchResult[] {
-    const hits = this.engine().search(
-      query,
-      {
-        docset: options.docset,
-        docType: options.doc_type,
-        interfaceName: options.interface,
-        categories: options.categories,
-      },
-      parse_limit(options.limit, null),
-    );
-    return options.fmt === "json"
-      ? hits.map((hit) => ({ ...hit, doc: { ...hit.doc, path: jsonPagePath(hit.doc) } }))
-      : hits;
+    this.catalog();
+    this.searchEngine();
   }
 }
 
-/** The JSON twin of a markdown page, relative to the data root. */
-function jsonPagePath(doc: SearchDocument): string {
-  return `json/${getString(doc.docset)}/${getString(doc.path).replace(/\.md$/, ".json")}`;
+/** A page's file relative to the data root. Each markdown page has a JSON twin under `json/`. */
+export function relativePagePath(docset: string, file: string, format: DocFormat): string {
+  return format === "json" ? `json/${docset}/${file.replace(/\.md$/, ".json")}` : `${docset}/${file}`;
 }

@@ -34,7 +34,7 @@ If the face is not a planar face, then this property returns 0,0,0.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

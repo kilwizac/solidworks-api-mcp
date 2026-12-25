@@ -41,8 +41,8 @@ This method puts the model into a rollback state to allow access to the selectio
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 
-See the examples.
+See the IWeldmentBeadFeatureData examples.

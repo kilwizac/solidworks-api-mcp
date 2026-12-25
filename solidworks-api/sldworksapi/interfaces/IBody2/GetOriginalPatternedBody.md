@@ -29,7 +29,7 @@ IBody2
 
 ## Availability
 
-SOLIDWORKS 2011 SP1 and later
+SOLIDWORKS 2011 SP01, Revision Number 19.1
 
 ## Examples
 

@@ -32,4 +32,4 @@ If ISMNormalCutFeatureData2::LinkToKFactor is set to true, this property is auto
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

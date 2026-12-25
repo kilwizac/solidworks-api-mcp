@@ -30,7 +30,7 @@ True if hidden, false if visible
 
 ## Availability
 
-SOLIDWORKS 2003 SP4 and later
+SOLIDWORKS 2003 SP4, Revision Number 11.4
 
 ## See Also
 

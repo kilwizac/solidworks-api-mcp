@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "IFace2",
  "remarks": "If you pre-select a 3D curve for Direction 1, then before creating the feature definition, you must also pre-select the face normal entity using selection Mark = 64.\n\nUse this property only when editing the pattern feature.\n\nThis property is valid only when specifying ILocalCurvePatternFeatureData::D1Direction using a 3D curve.\n\nIf you try to change this property to null or Nothing, IFeature::ModifyDefinition returns true but the property does not change.\n\nFor more information, see the Curve Driven Component Pattern topic in the SOLIDWORKS Design user-interface help.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
  "examples": [],
  "related": []
 }

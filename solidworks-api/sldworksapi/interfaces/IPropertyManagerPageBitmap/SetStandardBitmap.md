@@ -33,8 +33,8 @@ You can use this method before, during, or after the PropertyManager page is dis
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPageBitmap examples.

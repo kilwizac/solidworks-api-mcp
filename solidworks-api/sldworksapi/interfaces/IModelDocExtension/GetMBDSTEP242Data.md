@@ -33,7 +33,7 @@ See the SOLIDWORKS Help for details about MBD.
 
 ## Availability
 
-SOLIDWORKS 2025 SP3 and later
+SOLIDWORKS 2025 SP03, Revision Number 33.3
 
 ## Examples
 

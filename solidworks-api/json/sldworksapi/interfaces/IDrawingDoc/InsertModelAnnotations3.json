@@ -51,6 +51,7 @@
  ],
  "returns": "Array of inserted IAnnotation objects",
  "remarks": "The Option argument was incorrectly documented in versions of the SOLIDWORKS API Help published before SOLIDWORKS 2008 SP3.\n\n| Incorrect | Correct |\n|---|---|\n| 0 - All dimensions in the view | swImportModelItemsFromEntireModel = 0 |\n| 1 - All dimensions of the currently selected component (for assembly drawings) | swImportModelItemsFromSelectedFeature = 1 |\n| 2 - All dimensions of the currently selected feature | swImportModelItemsFromSelectedComponent = 2 |\n| All dimensions of the assembly | swImportModelItemsFromAssemblyOnly = 3 |",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [],
  "related": [
   "IDrawingDoc.AddCenterMark",

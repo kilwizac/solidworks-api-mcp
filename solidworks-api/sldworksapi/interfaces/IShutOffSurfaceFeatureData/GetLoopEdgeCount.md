@@ -33,7 +33,11 @@ Call this method before calling IShutOffSurfaceFeatureData::IGetLoopsEdges to ge
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
+
+## Examples
+
+See IShutOffSurfaceFeatureData examples.
 
 ## See Also
 

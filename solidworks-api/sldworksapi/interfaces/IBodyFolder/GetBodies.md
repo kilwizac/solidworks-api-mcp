@@ -29,7 +29,7 @@ This method gets the bodies in the folder in the order in which they appear in t
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13
 
 ## Examples
 

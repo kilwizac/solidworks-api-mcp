@@ -22,7 +22,7 @@ To create a simple fillet feature:
    | Face fillet; Face-face chamfer | swFaceFillet |
    | Full round fillet | swFullRoundFillet |
 3. Complete the fillet/chamfer type specification by specifying a feature fillet profile type:
-   | For... | Set ISimpleFilletFeatureData2::ConicTypeForCrossSectionProfile; to swFeatureFilletProfileType_e.... |
+   | For... | Set ISimpleFilletFeatureData2::ConicTypeForCrossSectionProfile to swFeatureFilletProfileType_e.... |
    |---|---|
    | Constant radius fillet | swFeatureFilletCircular (symmetric or asymmetric); swFeatureFilletConicRho (symmetric or asymmetric); swFeatureFilletConicRadius (symmetric) |
    | Offset face chamfer | swFeatureFilletConicRhoZeroChamfer |

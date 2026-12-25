@@ -25,7 +25,7 @@ The current window includes the FeatureManager design tree view and the graphics
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -29,7 +29,7 @@ True if the subassembly or weldment is restored, false if not
 
 ## Availability
 
-SOLIDWORKS 2012 SP5 and later
+SOLIDWORKS 2012 SP5, Revision Number 20.5
 
 ## Examples
 

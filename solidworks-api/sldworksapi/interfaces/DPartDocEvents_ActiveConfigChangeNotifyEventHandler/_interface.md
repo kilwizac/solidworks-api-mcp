@@ -23,4 +23,4 @@ If developing a C++ application, use swPartActiveConfigChangeNotify to register 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1

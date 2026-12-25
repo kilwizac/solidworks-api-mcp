@@ -48,6 +48,7 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "Before calling this method, transform Body1 and Body2 to their proper positions in the coordinate space of the top-level assembly:\n1. Select the assembly components.\n2. Use IComponent2::Transform2 to get the transform of each component.\n3. Call IComponent2::GetBodies2 for each component.\n4. Use IBody2::ApplyTransform on each body using the transforms in step 2.\n5. Specify Body1 and Body1 with the bodies that have been transformed to their correct positions in the assembly.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Check for Interference Between Two Bodies (VBA)",

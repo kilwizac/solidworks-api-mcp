@@ -31,7 +31,7 @@ void InsertSheetMetalJog(System.Double Angle, System.Double Radius, System.Doubl
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

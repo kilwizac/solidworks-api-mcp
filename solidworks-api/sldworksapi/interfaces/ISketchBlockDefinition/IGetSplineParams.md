@@ -88,7 +88,7 @@ For information about unpacking double arrays into integer pairs, see:
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2
 
 ## See Also
 

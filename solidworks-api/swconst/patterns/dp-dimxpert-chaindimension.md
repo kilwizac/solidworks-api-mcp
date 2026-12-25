@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > DimXpert > Chain Dimension
 
+[Picture on the help page: DP_DimXpert-ChainDimension.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Dimension method - Hole dimension - Chain or Baseline | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swPartDimXpertChainHoleDimensionChain, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swPartDimXpertChainHoleDimensionChain, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Boolean value | Specifies whether to use a chain or baseline type of dimension for holes |

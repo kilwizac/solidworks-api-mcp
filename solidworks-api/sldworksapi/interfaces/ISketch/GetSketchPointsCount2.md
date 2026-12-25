@@ -29,7 +29,7 @@ Call this method before calling ISketch::IGetSketchPoints2 to get the size of th
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SOLIDWORKS 2006 SP2, Revision Number 14.2
 
 ## Examples
 

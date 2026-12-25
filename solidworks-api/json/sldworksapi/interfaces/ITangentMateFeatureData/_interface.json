@@ -13,6 +13,7 @@
  "title": "ITangentMateFeatureData",
  "description": "Allows access to a tangent mate feature.",
  "remarks": "A tangent mate:\n- Places selected items tangent to one another.\n- Must have at least one cylindrical, conical, or spherical item.\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create a tangent mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify ITangentMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 1.\n3. Specify other properties of the TangentMateFeatureData object.\n\nTo edit a tangent mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a TangentMateFeatureData object.\n3. Modify the TangentMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete this tangent mate, use IModelDocExtension::DeleteSelection2.",
+ "availability": "Listed as new in SOLIDWORKS 2019 SP0 by the release notes.",
  "examples": [
   {
    "title": "Create Standard Mates (VBA)",

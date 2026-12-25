@@ -31,7 +31,7 @@ When the auto hatching setting is changed, regenerate the section view to see th
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

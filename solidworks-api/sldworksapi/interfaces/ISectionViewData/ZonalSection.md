@@ -34,7 +34,7 @@ NOTE: Zonal sectioning is only supported on graphics cards that support OpenGL 4
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

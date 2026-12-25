@@ -30,7 +30,7 @@ Just as with the IFeatureManager::EnableFeatureTree property, this property is m
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13.2
 
 ## See Also
 

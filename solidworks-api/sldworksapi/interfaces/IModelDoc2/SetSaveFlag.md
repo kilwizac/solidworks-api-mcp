@@ -29,7 +29,7 @@ If you have programmatically changed the SOLIDWORKS model, using this method is 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

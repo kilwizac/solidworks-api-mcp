@@ -33,7 +33,7 @@ Before calling this method, call IExplodeStep::GetNumOfComponents to get a valid
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

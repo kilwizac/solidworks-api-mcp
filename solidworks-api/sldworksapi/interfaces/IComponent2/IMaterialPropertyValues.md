@@ -46,7 +46,7 @@ You might also want to check for specific face colors using IFace2::IMaterialPro
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

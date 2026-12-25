@@ -33,7 +33,7 @@ The end-user may have redefined the Front view to be something other than the X-
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

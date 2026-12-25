@@ -29,7 +29,7 @@ This method requires that you preselect a face.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS Revision Number 10.0
 
 ## See Also
 

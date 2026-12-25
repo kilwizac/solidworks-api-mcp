@@ -42,7 +42,7 @@ retval[3] = arrowhead style as defined in swArrowStyle_e
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1998319
 
 ## See Also
 

@@ -38,6 +38,7 @@
  ],
  "returns": "True if up-to-date data is returned, false if not (see Remarks)",
  "remarks": "This method can get the cached custom property, even if the configuration is not currently active, without having to change configurations.\n\n| If UseCached is set to... | And the configuration has already been activated... | Then... |\n|---|---|---|\n| True | Yes | Up-to-date data is returned and return value = true |\n| True | No | Cached data is returned and return value = false |\n| False | Yes | Up-to-date data is returned and return value = true |\n| False | No | Up-to-date data is returned and return value = true |\n\nThis method returns configuration-specific, linked, custom-property, evaluated data more quickly than the now obsolete ICustomPropertyManager::Get2, if the configuration was previously activated.\n\nIf you always want up-to-date data, then you should set UseCached to false. This might result in a more time-consuming call if the configuration was not previously activated.\n\nThis method does not preface the resolved evaluated values of external referenced documents with fromparent+, unlike the now obsolete ICustomPropertyManager::Get3.",
+ "availability": "SOLIDWORKS 2011 SP4, Revision Number 19.4",
  "examples": [
   {
    "title": "Get Custom Properties of Referenced Part (C#)",

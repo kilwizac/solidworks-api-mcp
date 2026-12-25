@@ -43,7 +43,7 @@ might have a BoundingValues array of [9,11,12,14,19,21], which specifies a +1 to
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15
 
 ## Examples
 

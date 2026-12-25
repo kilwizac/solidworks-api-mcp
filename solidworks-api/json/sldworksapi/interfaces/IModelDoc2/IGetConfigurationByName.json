@@ -25,6 +25,7 @@
  ],
  "returns": "Configuration or NULL if the operation fails",
  "remarks": "If the specified configuration has not been activated, then some data may be unavailable. For example, attempting to traverse assembly components for a configuration that has not been activated results in a NULL root component being returned from IConfiguration::IGetRootComponent2. However, the IConfiguration object returned is useful for obtaining data that is stored with the IConfiguration object, such as the IConfiguration::AlternateName value. The specified configuration does not have to be activated to obtain this type of stored information.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.AddConfiguration3",

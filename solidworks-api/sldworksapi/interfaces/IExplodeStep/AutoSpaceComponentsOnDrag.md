@@ -32,4 +32,4 @@ If you set this property to false during editing of this step, then you must re-
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0

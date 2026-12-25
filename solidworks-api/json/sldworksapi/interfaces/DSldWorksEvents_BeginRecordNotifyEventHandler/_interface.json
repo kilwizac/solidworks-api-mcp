@@ -15,6 +15,7 @@
  "parameters": [],
  "returns": "",
  "remarks": "This event informs the user program when a macro recording has started so that the add-in can add its own initialization code to a macro using ISldWorks::RecordLine, ISldWorks::RecordLineCSharp, or ISldWorks::RecordLineVBnet. This is useful if the add-in is recording its own lines of code to the macro and needs to declare and initialize variables.\n\nThe SOLIDWORKS event EndRecordNotify is sent when the macro recording is stopping.\n\nThese events are not sent when the macro is paused and restarted. ISldWorks::RecordLine, ISldWorks::RecordLineCSharp, or ISldWorks::RecordLineVBnet can be used at any time, regardless of whether a macro is currently recording or not. Even if no macro is running, writing to the SOLIDWORKS journal file occurs.\n\nIf developing a C++ application, use swAppBeginRecordNotify to register for this notification.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [
   {
    "title": "Record Macros (C#)",

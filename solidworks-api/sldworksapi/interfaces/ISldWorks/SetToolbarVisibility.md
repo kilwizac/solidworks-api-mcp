@@ -26,7 +26,7 @@ void SetToolbarVisibility(System.Int32 Toolbar, System.Boolean Visibility)
 
 ## Availability
 
-SOLIDWORKS 2009 SP3 and later
+SOLIDWORKS 2009 SP03, Revision Number 17.3
 
 ## See Also
 

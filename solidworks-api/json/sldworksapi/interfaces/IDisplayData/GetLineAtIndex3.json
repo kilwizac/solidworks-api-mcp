@@ -22,7 +22,8 @@
   }
  ],
  "returns": "Array of doubles (see Remarks)",
- "remarks": "The return value is the following array of doubles:\n\n[ color, lineType, lineStyle, lineWeight, startPt[3], endPt[3] ]\n\nwhere:\n\n| color | COLORREF returned as an integer; return value can be 0 or -1 for default color |\n|---|---|\n| lineType | Line type as defined in swLineTypes_e |\n| lineStyle | Line style as defined in swLineStyles_e |\n| lineWeight | Line thickness as defined in swLineWeights_e |\n| startPt[3] | x, y, z line start point |\n| endPt[3] | x, y, z line end point |",
+ "remarks": "The return value is the following array of doubles:\n\n```\n[ color, lineType, lineStyle, lineWeight, startPt[3], endPt[3] ]\n```\n\nwhere:\n\n| color | COLORREF returned as an integer; return value can be 0 or -1 for default color |\n|---|---|\n| lineType | Line type as defined in swLineTypes_e |\n| lineStyle | Line style as defined in swLineStyles_e |\n| lineWeight | Line thickness as defined in swLineWeights_e |\n| startPt[3] | x, y, z line start point |\n| endPt[3] | x, y, z line end point |",
+ "availability": "SOLIDWORKS SP3, Revision Number 16.3",
  "examples": [
   {
    "title": "Get Centerline Annotation Information (VBA)",

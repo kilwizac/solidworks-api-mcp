@@ -29,4 +29,4 @@ void Stretch(System.Boolean KeepRelations, System.Double BaseX, System.Double Ba
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

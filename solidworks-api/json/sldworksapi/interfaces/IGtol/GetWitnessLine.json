@@ -16,7 +16,8 @@
  "signature": "System.Object GetWitnessLine()",
  "parameters": [],
  "returns": "An array of six doubles (see Remarks)",
- "remarks": "As you drag a geometric tolerance leader off an entity, SOLIDWORKS dynamically builds a witness or extension line that connects the leader to the entity.\n\nThe return value is the following array of six doubles:\n\n[ startPt[3], endPt[3] ]\n\nwhere:\n- startPt[3] = x,y,z start point coordinates of the witness line\n- endPt[3] = x,y,z end point coordinates of the witness line",
+ "remarks": "As you drag a geometric tolerance leader off an entity, SOLIDWORKS dynamically builds a witness or extension line that connects the leader to the entity.\n\nThe return value is the following array of six doubles:\n\n```\n[ startPt[3], endPt[3] ]\n```\n\nwhere:\n- startPt[3] = x,y,z start point coordinates of the witness line\n- endPt[3] = x,y,z end point coordinates of the witness line",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Get GTol Witness Line (VBA)",

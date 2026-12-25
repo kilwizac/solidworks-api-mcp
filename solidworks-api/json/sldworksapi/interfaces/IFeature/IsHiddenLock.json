@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "True if the freeze bar, false if not",
  "remarks": "Call this property during FeatureManager tree traversal to locate the position of the freeze bar. During a traversal, the freeze bar has been located if:\n- IFeature::Name returns \"Freeze***\"\n\n-and-\n\n- IFeature::IsHiddenLock returns true",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [
   {
    "title": "Move Freeze Bar (VBA)",

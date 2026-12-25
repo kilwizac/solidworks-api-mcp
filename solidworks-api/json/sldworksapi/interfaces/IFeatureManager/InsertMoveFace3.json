@@ -59,6 +59,7 @@
  ],
  "returns": "IFeature",
  "remarks": "Before calling this method, you need to select specific entities.\n\n| If MoveFaceType is swMoveFaceType_e... | And EndConditionType is swEndConditions_e... | Call IModelDocExtension::SelectByID2 to select... | With mark... |\n|---|---|---|---|\n| Any option | Any option | Face to move | 1 |\n| swMoveFaceTypeTranslate | Any option | Direction reference (plane, planar face, linear edge, or reference axis) | 2 |\n| swMoveFaceTypeTranslate | swEndCondUpToVertex; swEndCondUpToSurface; swEndCondOffsetFromSurface; swEndCondUpToBody | Up-to vertex; Up-to surface; Offset-from surface; Up-to body | 8 |\n| swMoveFaceTypeRotate | N/A | Axis reference (linear edge or reference axis) | 4 |\n\nIf you specify a value for TranslationParms or RotationParams, then do not specify a value for Distance or Angle, respectively. The translation or rotation parameters are calculated internally when Distance or Angle is specified.",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Create and Modify Move Face Feature (VBA)",

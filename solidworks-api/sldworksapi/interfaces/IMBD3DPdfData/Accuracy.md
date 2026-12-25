@@ -26,7 +26,7 @@ Level of accuracy for lossy compression as defined in sw3DPDFAccuracy_e
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

@@ -24,6 +24,7 @@
  ],
  "returns": "Body",
  "remarks": "The input parameter is the following array of doubles:\n\n[ boxFaceCenter[3], boxAxis[3], boxWidth, boxLength, boxHeight ]\n\nwhere:\n\n| boxFaceCenter[3] | XYZ location that represents the center of one of the box faces. |\n|---|---|\n| boxAxis[3] | XYZ direction. The box will be extruded along this vector from the boxFaceCenter location, a distance of boxHeight. |\n| boxWidth | Box width. If boxAxis is parallel to the Z axis (0,0,1), then this value represents the dimension that is parallel to the X-axis; the new body is rotated to the input boxAxis direction and translates it to the boxFaceCenter. |\n| boxLength | Box length. If boxAxis is parallel to the Z axis (0,0,1), then this value represents the dimension that is parallel to the Y axis; the new body is rotated to the input boxAxis direction and translates it to the boxFaceCenter. |\n| boxHeight | Height to extrude along the boxAxis direction. If boxHeight is 0, a sheet body and whose normal is defined by boxAxis. |",
+ "availability": "SOLIDWORKS 2008 FCS, Revision Number 16.0",
  "examples": [
   {
    "title": "Create Multibody Macro Feature (VBA)",

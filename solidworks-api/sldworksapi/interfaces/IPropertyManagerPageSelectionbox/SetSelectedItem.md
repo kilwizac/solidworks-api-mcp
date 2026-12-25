@@ -36,7 +36,7 @@ If you use this method to set a selected item in a single-selection style list b
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

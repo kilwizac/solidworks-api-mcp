@@ -29,7 +29,7 @@ If this method returns true, you can call IModelDocExtension::UpgradeLegacyCThre
 
 ## Availability
 
-SOLIDWORKS 2022 SP2 and later
+SOLIDWORKS 2022 SP02, Revision Number 30.2
 
 ## See Also
 

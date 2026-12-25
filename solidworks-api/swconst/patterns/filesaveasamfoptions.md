@@ -20,7 +20,9 @@ Click Tools > Options > System Options > Export > AMF in File Format.
 2. In Save as type, select Additive Manufacturing File.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAsAMFOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Output as - Compress file | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e, swAMFCompression); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e, swAMFCompression, <OnFlag>) | Boolean value | Specifies whether to compress the output file |
 | Output as - Unit | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swExportStlUnits); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swExportStlUnits, swLengthUnit_e.<Value>) | Valid options as defined in swLengthUnit_e: 0 = swMM (millimeters); 1 = swCM (centimeters); 2 = swMETER; 3 = swINCHES; 4 = swFEET |  |

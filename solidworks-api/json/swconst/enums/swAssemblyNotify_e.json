@@ -532,6 +532,6 @@
    "description": "ViewNewNotify2"
   }
  ],
- "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports assembly events (e.g., Assembly.h), include:\n\nBEGIN_SINK_MAP(CSwAssembly)\n\nSINK_ENTRY_EX(ID_ASSEMBLYDOC_EVENTS, DIID_DAssemblyDocEvents, swAssemblyDestroyNotify, DestroyNotify)\n\nSINK_ENTRY_EX(ID_ASSEMBLYDOC_EVENTS, DIID_DAssemblyDocEvents, swAssemblyNewSelectionNotify, NewSelectionNotify)\n\nEND_SINK_MAP()\n\nIf developing a C++ application, use the enumerators to register for notifications for the IAssemblyDoc events (see the Members list in this topic).",
+ "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports assembly events (e.g., Assembly.h), include:\n\n```\nBEGIN_SINK_MAP(CSwAssembly)\nSINK_ENTRY_EX(ID_ASSEMBLYDOC_EVENTS, DIID_DAssemblyDocEvents, swAssemblyDestroyNotify, DestroyNotify)\nSINK_ENTRY_EX(ID_ASSEMBLYDOC_EVENTS, DIID_DAssemblyDocEvents, swAssemblyNewSelectionNotify, NewSelectionNotify)\nEND_SINK_MAP()\n```\n\nIf developing a C++ application, use the enumerators to register for notifications for the IAssemblyDoc events (see the Members list in this topic).",
  "related": []
 }

@@ -31,6 +31,8 @@
  ],
  "returns": "",
  "remarks": "FileName is used only:\n\n| When the handler of this event... | Returns... |\n|---|---|\n| FileCloseNotify | non-0 value |\n| PromptForFileNameNotify | non-0 value |\n| ReferencedFilePreNotify | non-0 value |\n\nBecause the filename specified is used only when PromptForFileNameNotify and ReferencedFilePreNotify return S_FALSE, you cannot specify an initial filename for SOLIDWORKS to use in the standard dialog. Instead, you must provide your own file dialog and return the filename after the user selects it.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
+ "example_notes": "Contact SOLIDWORKS API Support to obtain Close and Reopen a Drawing Document (VBA, VB.NET, C#).",
  "examples": [],
  "related": [
   "ISldWorks.LoadFile4",

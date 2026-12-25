@@ -13,6 +13,7 @@
  "title": "ILinearCouplerMateFeatureData",
  "description": "Allows access to linear/linear coupler mate feature data.",
  "remarks": "A linear/linear coupler mate establishes a relationship between the translation of one component and the translation of another component.\n\nIMateFeatureData is the parent of this advanced mate interface.\n\nTo create a linear/linear coupler mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify ILinearCouplerMateFeatureData::MateEntity1 and ILinearCouplerMateFeatureData::MateEntity2.\n3. Specify other properties of the LinearCouplerMateFeatureData object as required.\n\nTo edit a linear/linear coupler mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a LinearCouplerMateFeatureData object.\n3. Modify the LinearCouplerMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete a linear/linear coupler mate, use IModelDocExtension::DeleteSelection2.",
+ "availability": "Listed as new in SOLIDWORKS 2018 SP0 by the release notes.",
  "examples": [
   {
    "title": "Create and Edit Linear-Linear Coupler Mate (VBA)",

@@ -32,4 +32,4 @@ If the sketch is open, then the first edge in the array returned by ISketch::Get
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

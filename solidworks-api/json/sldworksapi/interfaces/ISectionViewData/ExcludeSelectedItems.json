@@ -20,6 +20,7 @@
  "parameters": [],
  "returns": "True to exclude specific bodies in the multibody part or specific components in the assembly in selective sectioning, false to include only the specific bodies in the part or the specific components in the assembly in selective sectioning (see Remarks)",
  "remarks": "Before calling this property, call ISectionViewData::SelectiveSectioningList to specify the bodies in the multibody part or the components in the assembly to exclude or include in selective sectioning.\n\nISectionViewData::ExcludeSelectedItems is only available if ISectionViewData::SelectiveSection is true.",
+ "availability": "SOLIDWORKS 2017 FCS, Revision Number 25.0",
  "examples": [
   {
    "title": "Selectively and Transparently Section a Section View (C#)",

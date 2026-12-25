@@ -29,4 +29,4 @@ Number of items remaining in the list or -1 if the item is not deleted
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

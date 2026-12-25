@@ -27,7 +27,7 @@ void GetScale(out System.Double Xscale, out System.Double YScale, out System.Dou
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13
 
 ## Examples
 

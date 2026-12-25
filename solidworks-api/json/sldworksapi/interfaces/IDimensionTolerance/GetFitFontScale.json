@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Ratio of the height of the fit tolerance font to the height of the dimension font",
  "remarks": "If IDimensionTolerance::GetFitFontUseDimension is true, then the value returned by the IDimensionTolerance::GetFitFontUseScale is true and the value returned by IDimensionTolerance::GetFitFontScale method is 1.0.\n\nTo get other fit tolerance font information, use IDimensionTolerance::GetFitFontHeight.\n\nTo set the fit tolerance font information, use IDimensionTolerance::SetFitFont.\n\nThis method deals with the fit tolerance font information, not the tolerance font information. To get or set tolerance information, use IDimensionTolerance::GetFontUseDimension, IDimensionTolerance::GetFontUseScale, IDimensionTolerance::GetFontScale, IDimensionTolerance::GetFontHeight, and IDimensionTolerance::SetFont.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [
   {
    "title": "Get Dimension Tolerance (C#)",

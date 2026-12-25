@@ -42,7 +42,7 @@ You must select the features or components before selecting the axis.
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

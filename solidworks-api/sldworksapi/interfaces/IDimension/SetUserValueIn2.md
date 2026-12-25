@@ -37,7 +37,7 @@ This method allows you to change the value of a read-only dimension. You can use
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1999005
 
 ## See Also
 

@@ -30,7 +30,7 @@ Call IBreakLine::Style to determine if this break line is a jagged cut break lin
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

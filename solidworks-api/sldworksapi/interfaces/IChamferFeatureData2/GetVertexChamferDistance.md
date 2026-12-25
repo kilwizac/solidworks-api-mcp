@@ -33,7 +33,7 @@ There are three edges of a vertex. Set the Side parameter to 0, 1, or 2. The Sid
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -63,25 +63,20 @@ Use ExportData to specify which drawings sheets to save to PDF. If ExportData is
 
 Use Options to specify save options. You can specify additional options using ISldWorks::SetUserPreferenceIntegerValue. For example:
 
+```
 ' Save assembly as multibody part and save exterior faces as surface bodies
-
 swApp.SetUserPreferenceIntegerValue swSaveAssemblyAsPartOptions, _
-
 swSaveAsmAsPart_ExteriorFaces
-
 swModelDocExt.SaveAs "H:\Assem1.SLDPRT", swSaveAsCurrentVersion, _
-
 swSaveAsOptions_Silent, Nothing, nErrors, nWarnings
 
 - or -
 
 ' Save all drawing sheets in active drawing document as an eDrawings file
-
 swApp.SetUserPreferenceIntegerValue swEdrawingsSaveAsSelectionOption, swEdrawingSaveAll
-
 swModelDocExt.SaveAs "H:\Grid.edrw", swSaveAsCurrentVersion, _
-
 swSaveAsOptions_Silent, Nothing, nErrors, nWarnings
+```
 
 If the file is saved successfully, then the returned value is true and Errors is 0. If the save is not successful, then the returned value is false and Errors contains a bitwise OR of the error codes that were generated in saving the document. Check the masks against the Errors enumeration. If you do not want SOLIDWORKS to return error information, set Errors to Nothing or null.
 
@@ -91,11 +86,11 @@ Use IModelDoc2::Save3 to save a file using its current name.
 
 ## Availability
 
-SOLIDWORKS 2020 SP2 and later
+SOLIDWORKS 2020 SP02, Revision Number 28.2
 
 ## Examples
 
-See the example.
+See the IAdvancedSaveAsOptions example.
 
 ## See Also
 

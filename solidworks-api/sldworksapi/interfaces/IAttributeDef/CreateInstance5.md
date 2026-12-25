@@ -62,7 +62,7 @@ NOTE: An attribute is a feature; thus, this method respects the IConfiguration::
 
 ## Availability
 
-SOLIDWORKS 2003 SP1 and later
+SOLIDWORKS 2003 SP1, Revision Number 11.1
 
 ## Examples
 

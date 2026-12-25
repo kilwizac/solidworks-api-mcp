@@ -36,4 +36,4 @@ Using this method, you can simulate the same shortcut menu behavior as in the SO
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

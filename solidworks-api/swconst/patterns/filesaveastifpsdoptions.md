@@ -16,7 +16,9 @@ Click Tools > Options > System Options > Export > TIF/PSD/JPG/PNG in File Format
 2. In Save as type, select Tif, Adobe PhotoShop Files, JPEG, or Portable Network Graphics.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAsTIFPSDOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Output as - Image type | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swTiffImageType); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swTiffImageType, swTiffImageType_e.<Value>) | See swTiffImageType_e for valid options |  |
 | Output as - Tiff Compression scheme | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swTiffCompressionScheme); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swTiffCompressionScheme, swTiffCompressionScheme_e.<Value>) | See swTiffCompressionScheme_e for valid options |  |

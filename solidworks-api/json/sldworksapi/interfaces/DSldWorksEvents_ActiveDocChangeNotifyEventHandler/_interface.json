@@ -15,6 +15,7 @@
  "parameters": [],
  "returns": "",
  "remarks": "For example, if you open two documents and then select Window, New Window for one of the documents, you will have three windows visible in your SOLIDWORKS session. This event is sent when you switch between any combination of those windows.\n\nThis event is only sent when the active window in the SOLIDWORKS session actually changes to a new active window. Window activations are not guaranteed during, for example, the shutdown of the SOLIDWORKS application. For example, if the SOLIDWORKS application closes a non-active document, then there re is no need to activate a new window.\n\nIf developing a C++ application, use swAppDocChangeNotify to register for this notification.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": []
 }

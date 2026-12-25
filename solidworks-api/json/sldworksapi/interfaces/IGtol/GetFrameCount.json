@@ -17,6 +17,8 @@
  "parameters": [],
  "returns": "Number of frames in this GTol symbol",
  "remarks": "This method returns the number of frames that this symbol has stored, which may be different than the number of frames that actually appear when this frame is displayed. This is because symbols can be created, either through the user interface or the API, with empty frames or rows, which do not appear when the frame is displayed.\n\nFor example, the symbol can be displayed with three 3 frames, but upon examination, it could be that those are frames 1, 2, and 5. Frames 3 and 4 are empty. Every symbol must have at least 2 frames.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
+ "example_notes": "See the IGtolFrame examples.",
  "examples": [
   {
    "title": "Get Text Items in GTol Frame (VBA)",

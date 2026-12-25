@@ -30,6 +30,7 @@
  ],
  "returns": "Task Pane view",
  "remarks": "This method supports high resolution screens with high resolution operating system scaling options.\n\nImageList contains paths to PNG or BMP images in six pixel sizes:\n- 20 X 20\n- 32 X 32\n- 40 X 40\n- 64 X 64\n- 96 X 96\n- 128 X 128\n\nThe SOLIDWORKS Design user interface displays icons in three sizes: small, medium and large. After using this method to specify an image in six sizes, SOLIDWORKS selects the appropriate images to display as required by the current screen resolution or operating system scale.\n\n| If OS scale is... | Then SOLIDWORKS icon... | Uses image pixel size... |\n|---|---|---|\n| 100% | Small | 20X20 |\n|  | Medium | 32X32 |\n|  | Large | 40X40 |\n| 150% | Small | 32X32 |\n|  | Medium | 40X40 |\n|  | Large | 64X64 |\n| 200% | Small | 40X40 |\n|  | Medium | 64X64 |\n|  | Large | 96X96 |\n| 250% | Small | 64X64 |\n|  | Medium | 96X96 |\n|  | Large | 128X128 |\n\nThe images should use a 256-color palette and gray (192, 192, 192) for transparent areas.",
+ "availability": "SOLIDWORKS 2017 FCS, Revision Number 25.0",
  "examples": [
   {
    "title": "Add Task Pane View (VBA)",

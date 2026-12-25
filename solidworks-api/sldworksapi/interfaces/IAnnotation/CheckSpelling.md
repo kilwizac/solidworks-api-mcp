@@ -36,4 +36,4 @@ You can also specify additional custom dictionaries by adding them in the approp
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15

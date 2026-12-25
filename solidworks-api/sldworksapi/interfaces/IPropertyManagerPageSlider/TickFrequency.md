@@ -32,4 +32,4 @@ IPropertyManagerPageSlider::Style must be set to swPropMgrPageSliderStyle_AutoTi
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

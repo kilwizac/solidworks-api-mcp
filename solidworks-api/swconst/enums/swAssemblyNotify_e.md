@@ -125,12 +125,11 @@ To receive notifications, a DLL application must register for the notifications 
 
 For example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports assembly events (e.g., Assembly.h), include:
 
+```
 BEGIN_SINK_MAP(CSwAssembly)
-
 SINK_ENTRY_EX(ID_ASSEMBLYDOC_EVENTS, DIID_DAssemblyDocEvents, swAssemblyDestroyNotify, DestroyNotify)
-
 SINK_ENTRY_EX(ID_ASSEMBLYDOC_EVENTS, DIID_DAssemblyDocEvents, swAssemblyNewSelectionNotify, NewSelectionNotify)
-
 END_SINK_MAP()
+```
 
 If developing a C++ application, use the enumerators to register for notifications for the IAssemblyDoc events (see the Members list in this topic).

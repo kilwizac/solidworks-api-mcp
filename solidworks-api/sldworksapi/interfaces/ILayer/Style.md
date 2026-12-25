@@ -26,7 +26,7 @@ Line style as defined in swLineStyles_e
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

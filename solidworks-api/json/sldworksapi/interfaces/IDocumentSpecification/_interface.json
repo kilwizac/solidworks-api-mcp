@@ -12,6 +12,7 @@
  "title": "IDocumentSpecification",
  "description": "Allows you to specify how to open a model document. Use this interface's properties before calling ISldWorks::OpenDoc7 to specify how you want to open a model document.",
  "remarks": "The following properties are not valid when opening a 3DEXPERIENCE file using SOLIDWORKS Design connected to the 3DEXPERIENCE platform:\n- IDocumentSpecification::FileName\n- IDocumentSpecification::ConfigurationName\n- IDocumentSpecification::DocumentType\n- IDocumentSpecification::DisplayState\n- IDocumentSpecification::InteractiveAdvancedOpen\n- IDocumentSpecification::InteractiveComponentSelection\n- IDocumentSpecification::LoadExternalReferencesInMemory",
+ "example_notes": "See the IPLMObjectSpecification examples.",
  "examples": [
   {
    "title": "Hide All Edges in Drawing View (VBA)",

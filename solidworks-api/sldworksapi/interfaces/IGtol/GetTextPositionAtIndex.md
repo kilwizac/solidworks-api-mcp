@@ -31,7 +31,9 @@ Array of doubles (see Remarks)
 
 The return value is the following array of doubles:
 
+```
 [ textPtX, textPtY, textPtZ ]
+```
 
 where the text position values are offset values from the origin of this IGTol object.
 

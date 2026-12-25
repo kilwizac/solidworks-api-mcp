@@ -36,11 +36,11 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP3 and later
+SOLIDWORKS 2001Plus SP3, Revision Number 10.3
 
 ## Examples
 
-See the examples.
+See the ISweepFeatureData examples.
 
 ## See Also
 

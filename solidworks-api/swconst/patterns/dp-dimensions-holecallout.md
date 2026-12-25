@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Dimensions > Hole Callout
 
+[Picture on the help page: DP_Dimensions-HoleCallout.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base callout standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingHoleDimension); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingHoleDimension, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base callout dimensioning standard to use |

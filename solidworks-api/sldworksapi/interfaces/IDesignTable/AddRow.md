@@ -33,7 +33,7 @@ Do not use IDesignTable::Attach or IDesignTable::Detach with this method. Instea
 
 ## Availability
 
-SOLIDWORKS 2001 SP1 and later
+SOLIDWORKS 2001 SP01, Revision Number 8.1
 
 ## Examples
 

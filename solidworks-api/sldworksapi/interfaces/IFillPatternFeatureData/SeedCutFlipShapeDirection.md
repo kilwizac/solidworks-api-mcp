@@ -30,11 +30,11 @@ This property is valid only if IFillPatternFeatureData::FeaturesToPatternType = 
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 
-See the example.
+See the IFillPatternFeatureData example.
 
 ## See Also
 

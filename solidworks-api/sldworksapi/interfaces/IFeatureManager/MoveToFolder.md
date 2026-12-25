@@ -35,4 +35,4 @@ This method is specific to the Solid Bodies folder only; it does not work for co
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

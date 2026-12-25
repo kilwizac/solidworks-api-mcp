@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Array of entities to mate (see Remarks)",
  "remarks": "You can create distance mates with the following mate entity combinations:\n\n| Mate entity/Mate entity | IRefAxis, IFace2; (cone) | ICurve; (arc, spline, helix) | IRefAxis, IFace2; (cylinder) | IEdge, IRefAxis, ICenterLine, ISketchLine; (line) | IRefPlane, IFace2 | IRefPoint, IVertex, ISketchPoint | ISurface, IFace2; (sphere) |\n|---|---|---|---|---|---|---|---|\n| IRefAxis, IFace2 (cone) | ● Both cones must be of the same half angle |  |  |  |  |  |  |\n| ICurve (arc, spline, helix) |  |  |  |  |  | ● |  |\n| IRefAxis, IFace2 (cylinder) |  |  | ● | ● | ● | ● |  |\n| IEdge, IRefAxis, ICenterLine, ISketchLine (line) |  |  | ● | ● | ● | ● | ● |\n| IRefPlane, IFace2 |  |  | ● | ● | ● | ● | ● |\n| IRefPoint, IVertex, ISketchPoint |  | ● | ● | ● | ● | ● | ● |\n| ISurface, IFace2 (sphere) |  |  |  | ● | ● | ● | ● |",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
+ "example_notes": "See the IDistanceMateFeatureData examples.",
  "examples": [],
  "related": []
 }

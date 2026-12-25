@@ -13,15 +13,15 @@ Allows access to a corner member of a complex or two member structure system cor
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+Listed as new in SOLIDWORKS 2023 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the ICornerManagementFolder examples.
 
 ## Accessors
 
-- `IComplexCornerTreatmentFeatureData.GetBodyTrimMembers`
-- `IComplexCornerTreatmentFeatureData.GetPlanarTrimMembers`
-- `IComplexCornerTreatmentFeatureData.GetTrimToolMember`
-- `ITwoMemberCornerTreatmentFeatureData.GetCornerGroupMembers`
+- IComplexCornerTreatmentFeatureData::GetBodyTrimMembers and then cast to ICornerMember
+- IComplexCornerTreatmentFeatureData::GetPlanarTrimMembers and then cast to ICornerMember
+- IComplexCornerTreatmentFeatureData::GetTrimToolMember and then cast to ICornerMember
+- ITwoMemberCornerTreatmentFeatureData::GetCornerGroupMembers and then cast to ICornerMember

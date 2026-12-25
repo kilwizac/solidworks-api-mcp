@@ -24,6 +24,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to the IHoleTableAnnotation objects for this hole table feature\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Because many of the ITableAnnotation APIs apply to all parts of a table annotation that has been split, you might not want all of the table annotations when just one table annotation would be sufficient.\n\nFor example, if you change the thickness of the grid line, then changing it on one table annotation affects all splits of that table annotation. Thus, for this method, you might want to specify 1 for Count so that a single value is returned. Or, you can call IHoleTable::GetTableAnnotationCount if you want the total number of table annotations, including any splits, for this hole table feature.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": []
 }

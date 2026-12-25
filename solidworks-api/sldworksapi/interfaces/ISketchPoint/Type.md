@@ -30,7 +30,7 @@ Sketch slot information is independent of the sketch point type.
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

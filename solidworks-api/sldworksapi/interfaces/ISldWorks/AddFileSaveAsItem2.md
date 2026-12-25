@@ -41,7 +41,7 @@ If your application is unloaded using the Add-In Manager, then you must remove a
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

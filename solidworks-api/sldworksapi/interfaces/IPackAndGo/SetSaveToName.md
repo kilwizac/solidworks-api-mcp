@@ -30,7 +30,7 @@ True if the paths and filenames of the documents set by IPackAndGo::SetDocumentS
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

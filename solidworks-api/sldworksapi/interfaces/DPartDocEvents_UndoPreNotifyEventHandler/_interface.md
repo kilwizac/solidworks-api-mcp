@@ -23,7 +23,7 @@ If developing a C++ application, use swPartUndoPreNotify to register for this no
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

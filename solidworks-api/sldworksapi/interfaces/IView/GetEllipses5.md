@@ -67,7 +67,7 @@ The sheet must be visible. See ISheet::SheetFormatVisible.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

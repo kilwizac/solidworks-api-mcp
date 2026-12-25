@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Array of doubles (see Remarks)",
  "remarks": "The return value is the following array of seven doubles:\n\n[ paperSize, templateIn, scale1, scale2, firstAngle, width, height, sameCustomPrp ]\n\nwhere:\n\npaperSize = Paper size; this value is a long or integer packed into a double and is represented by the swDwgPaperSizes_e enumeration\n\ntemplateIn = Template index; this value is a long or integer packed into a double and is represented by the swDwgTemplates_e enumeration\n\nscale1 = Scale numerator\n\nscale2 = Scale denominator\n\nfirstAngle = Value is a boolean packed into a double and returns true if the sheet is using first angle projection and false if not\n\nwidth = Paper width\n\nheight = Paper height\n\nNOTE: To ensure a correct return value, open the document as read-write or read-only. Insufficient information is available if you open the document as view-only.\n\nYou can also use ISheet::GetSize to get the size of the sheet and the standard sheet size.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [
   {
    "title": "Get the Number of Lines in Flat-pattern Drawing View's Boundary-box Sketch (C#)",

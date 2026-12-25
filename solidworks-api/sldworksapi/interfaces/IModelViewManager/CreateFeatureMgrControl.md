@@ -43,20 +43,17 @@ This method sets the class ID and license key information for the ActiveX contro
 
 For example:
 
+```
 ' ProgID
-
 bRet = m_pActiveXControl.SetClass("MSCAL.Calendar", "")
-
 bRet = m_pActiveXControl2.SetClass("MSComctlLib.ListViewCtrl", "")
-
 ' CLSID
-
 bRet = m_pActiveXControl.SetClass("{8E27C92B-1264-101C-8A2F-040224009C02}", "")
-
 bRet = m_pActiveXControl2.SetClass("{BDD1F04B-858B-11D1-B16A-00C0F0283628}", "")
+```
 
 See also Keystrokes and Accelerator Keys in ActiveX Modeless Dialogs and PropertyManager Pages.
 
 ## Availability
 
-SOLIDWORKS 2003 SP1 and later
+SOLIDWORKS 2003 SP1, Revision Number 11.1

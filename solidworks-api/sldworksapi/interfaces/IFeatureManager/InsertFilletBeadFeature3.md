@@ -75,7 +75,7 @@ This interface specifies two face arrays, one for each side of a part feature. T
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

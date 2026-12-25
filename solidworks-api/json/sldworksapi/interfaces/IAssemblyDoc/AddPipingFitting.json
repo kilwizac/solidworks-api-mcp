@@ -35,6 +35,7 @@
  ],
  "returns": "True if successful, false otherwise",
  "remarks": "This method adds a piping fitting to the selected sketch point. The sketch must be the active sketch of the piping assembly.\n\nThe alignmentIndex argument controls the alignment of the fitting. For example, you can align a t-piece in two ways: passing 0 aligns the t-piece one way, and passing 1 aligns it the other way.\n\nIf the routing DLL is not available, then COM returns ITF_E_ROUTINGNOTLOADED.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "IAssemblyDoc.AddPipePenetration"

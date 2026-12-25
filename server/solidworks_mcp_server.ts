@@ -1,18 +1,13 @@
 import fs from "node:fs";
 import path from "node:path";
-import readline from "node:readline";
 import { fileURLToPath } from "node:url";
 
-import { Outbox } from "./outbox";
 import { DocResources } from "./resources";
 import { validateArguments } from "./schema";
-import { DataStore, type DataStoreLike } from "./store";
+import { DataStore } from "./store";
 import { SolidWorksTools, type ToolResult } from "./tools";
 import type { JsonRpcId, JsonRpcRequest } from "./types";
-import { asRecord, parse_limit, resolve_data_root } from "./util";
-
-export { DataStore, parse_limit, resolve_data_root, SolidWorksTools };
-export type { DataStoreLike };
+import { asRecord, resolveDataRoot } from "./util";
 
 /**
  * Versions negotiated by the `initialize` handshake, newest first. The client's
@@ -26,11 +21,13 @@ const META_CLIENT_CAPABILITIES = "io.modelcontextprotocol/clientCapabilities";
 const META_SERVER_INFO = "io.modelcontextprotocol/serverInfo";
 /** The tools and documentation only change with a new release, so clients may keep them for an hour. */
 const CACHE_HINTS = { ttlMs: 3_600_000, cacheScope: "public" } as const;
+/** No `listChanged` anywhere: nothing changes while the server runs. */
+const CAPABILITIES = { tools: {}, resources: {}, completions: {} };
 const SERVER_NAME = "solidworks-mcp";
-const SERVER_TITLE = "SolidWorks API Documentation";
+const SERVER_TITLE = "SOLIDWORKS API Documentation";
 
 const INSTRUCTIONS =
-  "Documentation server for the SolidWorks API. Typical flow: solidworks_search_api to find a member by " +
+  "Documentation server for the SOLIDWORKS API. Typical flow: solidworks_search_api to find a member by " +
   "keywords, a description or a (partial) API name; solidworks_get_page with a hit's id for its full page " +
   "(or solidworks_lookup_method when you already know the interface and member); " +
   "solidworks_find_related and solidworks_get_examples for related members and example code. " +
@@ -87,11 +84,8 @@ function isRequestId(value: unknown): value is JsonRpcId {
 }
 
 export class MCPServer {
-  readonly tools: SolidWorksTools;
-  private readonly store: DataStoreLike;
-  /** Null when the store can't open pages by id. */
-  private readonly resources: DocResources | null;
-  private readonly outbox: Outbox;
+  private readonly tools: SolidWorksTools;
+  private readonly resources: DocResources;
   /** Collects responses while a JSON-RPC batch is being handled. */
   private batchResponses: unknown[] | null = null;
 
@@ -100,11 +94,13 @@ export class MCPServer {
     return release ? `${INSTRUCTIONS} The pages document SOLIDWORKS ${release}.` : INSTRUCTIONS;
   }
 
-  constructor(store: DataStoreLike, outbox: Outbox = new Outbox()) {
-    this.store = store;
+  constructor(
+    private readonly store: DataStore,
+    /** Takes one line. A stream keeps what the client hasn't read yet, in order, so there is no need to wait for it. */
+    private readonly write: (line: string) => void = (line) => void process.stdout.write(line),
+  ) {
     this.tools = new SolidWorksTools(store);
-    this.resources = store.resolve_page ? new DocResources(store, this.tools) : null;
-    this.outbox = outbox;
+    this.resources = new DocResources(store, this.tools.pages);
   }
 
   send(payload: unknown): void {
@@ -112,7 +108,7 @@ export class MCPServer {
       this.batchResponses.push(payload);
       return;
     }
-    this.outbox.write(`${JSON.stringify(payload)}\n`);
+    this.write(`${JSON.stringify(payload)}\n`);
   }
 
   error(requestId: JsonRpcId | undefined, code: number, message: string, data?: unknown): void {
@@ -130,79 +126,76 @@ export class MCPServer {
     this.send({ jsonrpc: "2.0", id: requestId, result });
   }
 
-  handle_initialize(requestId: JsonRpcId | undefined, params: Record<string, unknown>): void {
+  initialize(requestId: JsonRpcId | undefined, params: Record<string, unknown>): void {
     const requested = params.protocolVersion;
     const protocolVersion =
       HANDSHAKE_PROTOCOL_VERSIONS.find((version) => version === requested) ??
       HANDSHAKE_PROTOCOL_VERSIONS[0];
     this.result(requestId, {
       protocolVersion,
-      capabilities: { tools: { listChanged: false }, ...this.resource_capabilities() },
+      capabilities: CAPABILITIES,
       serverInfo: SERVER_INFO,
       instructions: this.instructions(),
     });
   }
 
-  private tool_result(payload: unknown, isError: boolean): Record<string, unknown> {
+  private toolResult(payload: unknown, isError: boolean): Record<string, unknown> {
     const content = [{ type: "text", text: JSON.stringify(payload) }];
     return isError ? { content, isError: true } : { content };
   }
 
-  private call_tool(params: Record<string, unknown>): Record<string, unknown> {
+  private callTool(params: Record<string, unknown>): Record<string, unknown> {
     const toolName = typeof params.name === "string" ? params.name : "";
     const schema = TOOL_SCHEMAS.get(toolName);
-    if (!schema || !this.tools.has(toolName)) {
+    if (!schema) {
       throw new RpcError(JSON_RPC_INVALID_PARAMS, `Unknown tool: ${toolName}`);
     }
 
-    const rawArgs = params.arguments;
-    const problems =
-      rawArgs !== undefined && rawArgs !== null && (typeof rawArgs !== "object" || Array.isArray(rawArgs))
-        ? ["arguments must be an object"]
-        : validateArguments(schema, asRecord(rawArgs));
+    const rawArgs = params.arguments ?? {};
+    if (typeof rawArgs !== "object" || Array.isArray(rawArgs)) {
+      throw new RpcError(JSON_RPC_INVALID_PARAMS, "arguments must be an object");
+    }
+    const problems = validateArguments(schema, asRecord(rawArgs));
     if (problems.length > 0) {
-      return this.tool_result({ error: "Invalid arguments", message: problems.join("; ") }, true);
+      return this.toolResult({ error: "Invalid arguments", message: problems.join("; ") }, true);
     }
 
     let result: ToolResult;
     try {
       result = this.tools.call(toolName, asRecord(rawArgs));
     } catch (error) {
-      return this.tool_result({ error: "Internal error", message: getErrorMessage(error) }, true);
+      // Where the data is on this machine is nobody else's business.
+      const message = getErrorMessage(error).replaceAll(`${this.store.root}${path.sep}`, "");
+      return this.toolResult({ error: "Internal error", message }, true);
     }
     // Tools report expected failures (not found, unknown docset, ...) as `{ error }`.
-    return this.tool_result(result, typeof result.error === "string");
-  }
-
-  private resource_capabilities(): Record<string, unknown> {
-    return this.resources ? { resources: {}, completions: {} } : {};
+    return this.toolResult(result, typeof result.error === "string");
   }
 
   /** Answers a resource or completion request, or returns null for any other method. */
-  private resource_result(
+  private resourceResult(
     method: string,
     params: Record<string, unknown>,
     notFoundCode: number,
   ): Record<string, unknown> | null {
-    const { resources } = this;
-    if (!resources) {
-      return null;
-    }
     switch (method) {
       case "resources/list":
-        return resources.list();
+        return this.resources.list();
       case "resources/templates/list":
-        return resources.templates();
+        return this.resources.templates();
       case "resources/read": {
-        const uri = typeof params.uri === "string" ? params.uri : "";
-        const result = resources.read(uri);
+        const { uri } = params;
+        if (typeof uri !== "string") {
+          throw new RpcError(JSON_RPC_INVALID_PARAMS, "uri must be a string");
+        }
+        const result = this.resources.read(uri);
         if (!result) {
           throw new RpcError(notFoundCode, "Resource not found", { uri });
         }
         return result;
       }
       case "completion/complete": {
-        const result = resources.complete(params);
+        const result = this.resources.complete(params);
         if (!result) {
           throw new RpcError(JSON_RPC_INVALID_PARAMS, "Nothing to complete for this reference and argument");
         }
@@ -214,7 +207,7 @@ export class MCPServer {
   }
 
   /** Serves one request of a stateless protocol version (2026-07-28 and later). */
-  private stateless_result(method: string, params: Record<string, unknown>): Record<string, unknown> {
+  private statelessResult(method: string, params: Record<string, unknown>): Record<string, unknown> {
     const meta = asRecord(params._meta);
     const requested = meta[META_PROTOCOL_VERSION];
     const capabilities = meta[META_CLIENT_CAPABILITIES];
@@ -242,7 +235,7 @@ export class MCPServer {
         this.scheduleWarmup();
         return complete({
           supportedVersions: STATELESS_PROTOCOL_VERSIONS,
-          capabilities: { tools: {}, ...this.resource_capabilities() },
+          capabilities: CAPABILITIES,
           instructions: this.instructions(),
           ...CACHE_HINTS,
         });
@@ -250,9 +243,9 @@ export class MCPServer {
         this.scheduleWarmup();
         return complete({ tools: SolidWorksTools.definitions, ...CACHE_HINTS });
       case "tools/call":
-        return complete(this.call_tool(params));
+        return complete(this.callTool(params));
       default: {
-        const result = this.resource_result(method, params, JSON_RPC_INVALID_PARAMS);
+        const result = this.resourceResult(method, params, JSON_RPC_INVALID_PARAMS);
         if (!result) {
           throw new RpcError(JSON_RPC_METHOD_NOT_FOUND, "Method not found");
         }
@@ -279,7 +272,7 @@ export class MCPServer {
     const params = asRecord(message.params);
 
     // Notifications never get a reply, even if a non-compliant client attaches an id.
-    if (method === "initialized" || method === "notifications/initialized") {
+    if (method === "notifications/initialized") {
       this.scheduleWarmup();
       return;
     }
@@ -302,14 +295,20 @@ export class MCPServer {
     method: string,
     params: Record<string, unknown>,
   ): void {
-    const stateless = META_PROTOCOL_VERSION in asRecord(params._meta) || method === "server/discover";
+    if (params.cursor && method.endsWith("/list")) {
+      // Every list fits on one page, so no cursor was ever handed out.
+      throw new RpcError(JSON_RPC_INVALID_PARAMS, "Invalid cursor");
+    }
+    const meta = asRecord(params._meta);
+    const stateless =
+      META_PROTOCOL_VERSION in meta || META_CLIENT_CAPABILITIES in meta || method === "server/discover";
     if (stateless && method !== "initialize") {
-      this.result(requestId, this.stateless_result(method, params));
+      this.result(requestId, this.statelessResult(method, params));
       return;
     }
     switch (method) {
       case "initialize":
-        this.handle_initialize(requestId, params);
+        this.initialize(requestId, params);
         return;
       case "ping":
         this.result(requestId, {});
@@ -318,10 +317,10 @@ export class MCPServer {
         this.result(requestId, { tools: SolidWorksTools.definitions });
         return;
       case "tools/call":
-        this.result(requestId, this.call_tool(params));
+        this.result(requestId, this.callTool(params));
         return;
       default: {
-        const result = this.resource_result(method, params, MCP_RESOURCE_NOT_FOUND);
+        const result = this.resourceResult(method, params, MCP_RESOURCE_NOT_FOUND);
         if (!result) {
           throw new RpcError(JSON_RPC_METHOD_NOT_FOUND, "Method not found");
         }
@@ -330,7 +329,7 @@ export class MCPServer {
     }
   }
 
-  handle_raw_line(rawLine: string): void {
+  handleLine(rawLine: string): void {
     const line = rawLine.trim();
     if (!line) {
       return;
@@ -344,14 +343,14 @@ export class MCPServer {
       return;
     }
     if (Array.isArray(parsed) && parsed.length > 0) {
-      this.handle_batch(parsed);
+      this.handleBatch(parsed);
       return;
     }
     this.dispatch(parsed);
   }
 
   /** JSON-RPC batch (allowed up to protocol 2025-03-26): one array holding every reply. */
-  private handle_batch(entries: unknown[]): void {
+  private handleBatch(entries: unknown[]): void {
     const responses: unknown[] = [];
     this.batchResponses = responses;
     try {
@@ -385,13 +384,9 @@ export class MCPServer {
 
   /** Builds the search index right after the handshake so the first query isn't slow. */
   private scheduleWarmup(): void {
-    const warmup = this.store.warmup;
-    if (typeof warmup !== "function") {
-      return;
-    }
     setImmediate(() => {
       try {
-        warmup.call(this.store);
+        this.store.warmup();
       } catch (error) {
         process.stderr.write(`Warmup failed: ${getErrorMessage(error)}\n`);
       }
@@ -402,7 +397,7 @@ export class MCPServer {
 const REQUIRED_DATA_FILES = ["_index.json", "_search_index.json"];
 
 export async function main(): Promise<void> {
-  const root = resolve_data_root(process.env.SW_API_DATA_ROOT);
+  const root = resolveDataRoot(process.env.SW_API_DATA_ROOT);
   if (!fs.existsSync(root) || !fs.statSync(root).isDirectory()) {
     process.stderr.write(`Data root not found: ${root}\n`);
     process.exit(1);
@@ -422,14 +417,15 @@ export async function main(): Promise<void> {
   });
 
   const server = new MCPServer(new DataStore(root));
-  const input = readline.createInterface({
-    input: process.stdin,
-    crlfDelay: Infinity,
-  });
-
-  for await (const rawLine of input) {
-    server.handle_raw_line(rawLine);
+  // Only "\n" ends a message. readline also splits at U+2028 and U+2029, which JSON allows inside strings.
+  process.stdin.setEncoding("utf8");
+  let rest = "";
+  for await (const chunk of process.stdin) {
+    const lines = `${rest}${chunk}`.split("\n");
+    rest = lines.pop() ?? "";
+    lines.forEach((line) => server.handleLine(line));
   }
+  server.handleLine(rest);
 }
 
 const isMainModule = process.argv[1]

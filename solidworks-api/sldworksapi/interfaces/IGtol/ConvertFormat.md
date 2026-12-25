@@ -31,8 +31,8 @@ If unsupported data are in this older Gtol, then this method will fail.
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 
-See the examples.
+See the IGtolFrame examples.

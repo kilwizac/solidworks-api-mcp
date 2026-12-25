@@ -29,7 +29,7 @@ Wall thickness
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SolidWorkls 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -6,7 +6,7 @@ returns: System.Boolean
 docset: sldworksapi
 deprecated: false
 since_version: 2010 SP0
-categories: [core, documents, parts, ui]
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.AddItemToThirdPartyPopupMenu
@@ -42,7 +42,9 @@ Read about Add-in Shortcut Menus.
 
 The CallbackFcnAndModule argument specifies which function to call when this shortcut menu item is selected by the user. The syntax is as follows:
 
+```
 "dllname@function@updatefunction"
+```
 
 where:
 
@@ -53,7 +55,7 @@ where:
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

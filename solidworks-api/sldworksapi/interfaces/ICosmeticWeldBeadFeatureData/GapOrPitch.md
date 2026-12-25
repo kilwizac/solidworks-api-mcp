@@ -35,7 +35,11 @@ This property is valid only if ICosmeticWeldBeadFeatureData::IntermittentWeld is
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
+
+## Examples
+
+See ICosmeticWeldBeadFeatureData examples.
 
 ## See Also
 

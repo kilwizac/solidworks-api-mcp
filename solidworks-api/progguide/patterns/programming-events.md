@@ -32,15 +32,13 @@ Typical steps for creating a C++ COM object that supports events for a new SOLID
 
 4. Add a sink event map and a sink entry for each event you want to support. For example:
 
+```
 BEGIN_SINK_MAP(CSwMouse)
-
 SINK_ENTRY_EX(ID_MOUSE_EVENTS, DIID_DMouseEvents, swMouseMoveNotify, MouseMoveNotify)
-
 SINK_ENTRY_EX(ID_MOUSE_EVENTS, DIID_DMouseEvents, swMouseSelectNotify, MouseSelectNotify)
-
 SINK_ENTRY_EX(ID_MOUSE_EVENTS, DIID_DMouseEvents, swMouseLBtnDownNotify, MouseLBtnDownNotify)
-
 END_SINK_MAP())
+```
 
 ## VB.NET
 

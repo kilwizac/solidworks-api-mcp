@@ -12,6 +12,7 @@
  "title": "ICalloutStringVariable",
  "description": "Allows access to a string variable in a hole callout.",
  "remarks": "To access a CalloutStringVariable object:\n1. Call IDisplayDimension::GetHoleCalloutVariables.\n2. Iterate through the CalloutVariable objects returned by IDisplayDimension::GetHoleCalloutVariables and call ICalloutVariable::Type.\n\nIf the type of hole callout equals swCalloutVariableType_e.swCalloutVariable_String, then that object is a CalloutStringVariable object.",
+ "availability": "Listed as new in SOLIDWORKS 2016 SP0 by the release notes.",
  "examples": [
   {
    "title": "Get and Set Hole Callout Variables (C#)",

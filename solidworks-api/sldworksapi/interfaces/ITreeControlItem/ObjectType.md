@@ -32,7 +32,7 @@ Use ITreeControlItem::Object to get the SOLIDWORKS object associated with this i
 
 ## Availability
 
-SOLIDWORKS 2008 SP2 and later
+SOLIDWORKS 2008 SP2, Revision Number 16.2
 
 ## Examples
 

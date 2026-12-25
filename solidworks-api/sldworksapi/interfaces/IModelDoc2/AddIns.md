@@ -25,4 +25,4 @@ See ISldWorks::LoadAddIn for details on how to programmatically load an add-in.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

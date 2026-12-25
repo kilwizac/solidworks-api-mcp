@@ -26,7 +26,7 @@ Direction 1 entity: linear edge, line, axis, dimension, planar face, planar surf
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

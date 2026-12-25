@@ -29,7 +29,7 @@ This method gets the direct children of this feature. It does not get children o
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

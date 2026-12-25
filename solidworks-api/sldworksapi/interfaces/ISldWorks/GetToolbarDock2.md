@@ -34,7 +34,7 @@ For information about using this method with the ISwAddin object, see Using ISwA
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

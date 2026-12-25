@@ -12,7 +12,9 @@ This topic contains two tables. The information in the table:
 
 THe Collaboration settings are not supported in SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_Collaboration.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Enable multi-user environment | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swCollabEnableMultiuser) ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swCollabEnableMultiuser, <OnFlag>) | Boolean value | Specifies whether to enable multi-user environment |
 | Add shortcut menu items for multi-user environment | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swCollabAddShortcutMenuItems) ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swCollabAddShortcutMenuItems, <OnFlag>) | Boolean value | Specifies whether to add shortcut menu items for multi-user environment |

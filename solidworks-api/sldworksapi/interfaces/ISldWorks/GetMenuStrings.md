@@ -35,4 +35,4 @@ Use this method with methods that require you to supply the name of the menu, su
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2

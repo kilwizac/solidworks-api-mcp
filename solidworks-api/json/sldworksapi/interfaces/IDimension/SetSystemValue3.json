@@ -34,6 +34,7 @@
  ],
  "returns": "Success indicator value as defined in swSetValueReturnStatus_e",
  "remarks": "The WhichConfigurations argument is equivalent to the Change Parameter dialog in the SOLIDWORKS Design user interface, which gives the user the option of having the value set in all configurations or the current configuration. If there is one configuration in the part, SOLIDWORKS ignores this argument.\n\nConfig_names argument is only used if WhichConfigurations is set to swSetValue_InSpecificConfigurations and can contain either a BSTR array or a single BSTR.\n\nThis method allows you to change the value of a read-only dimension. You can use IDimension::ReadOnly to determine if a dimension is read-only.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [
   {
    "title": "Change Dimensions of Gear Mate (VBA)",

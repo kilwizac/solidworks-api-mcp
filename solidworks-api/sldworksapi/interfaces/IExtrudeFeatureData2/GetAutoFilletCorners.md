@@ -31,7 +31,7 @@ To get the fillet radius, use IExtrudeFeatureData2::GetAutoFilletRadius. To set 
 
 ## Availability
 
-SOLIDWORKS 2004 SP5 and later
+SOLIDWORKS 2004 SP5, Revision Number 12.5
 
 ## See Also
 

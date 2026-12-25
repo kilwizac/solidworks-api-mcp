@@ -27,8 +27,8 @@ To create a thread feature, see Thread features and ThreadFeatureData Objects.
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the examples.
+See the IThreadFeatureData examples.

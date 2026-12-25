@@ -26,7 +26,7 @@ Type of configuration as defined in swConfigurationType_e
 
 ## Availability
 
-SOLIDWORKS 2010 SP4 and later
+SOLIDWORKS 2010 SP4, Revision Number 18.4
 
 ## Examples
 

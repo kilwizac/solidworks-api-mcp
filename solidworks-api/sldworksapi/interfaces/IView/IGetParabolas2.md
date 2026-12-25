@@ -58,7 +58,7 @@ This set of data repeats for each parabola in the view. The size of the array is
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

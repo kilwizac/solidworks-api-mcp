@@ -30,7 +30,7 @@ This property is valid only when the assembly is opened in Large Design Review m
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## Examples
 

@@ -45,7 +45,7 @@ The knit tolerance value should be in a gap range such that:
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

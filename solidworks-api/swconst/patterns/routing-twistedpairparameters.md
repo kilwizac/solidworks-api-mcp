@@ -6,6 +6,8 @@ categories: [documents]
 
 # Twisted Pair Parameters
 
+[Picture on the help page: Routing-TwistedPairParameters.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Twists per unit length - spin box | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swTwistCountValue, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swTwistCountValue, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Integer value | Specifies the number of twists per unit length that the wires require in an electrical route; see SOLIDWORKS Routing Help for details about twisted pairs |

@@ -31,7 +31,7 @@ Use this method to determine if the component is suppressed, lightweight, or ful
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## Examples
 

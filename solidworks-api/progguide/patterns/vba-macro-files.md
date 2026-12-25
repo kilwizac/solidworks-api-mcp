@@ -18,7 +18,9 @@ Each function:
 
 For example:
 
+```
 Function swmRegen(app As Variant, part As Variant, feature As Variant) As Variant
+```
 
 - Can exist in the same or different file or module.
 

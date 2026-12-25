@@ -6,7 +6,7 @@ returns: System.Object
 docset: sldworksapi
 deprecated: false
 since_version: 2020 SP0
-categories: [features, geometry, parts]
+categories: [features, geometry]
 readonly: true
 ---
 
@@ -34,4 +34,4 @@ To modify the reference offset for the end condition of the fillet after creatio
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0

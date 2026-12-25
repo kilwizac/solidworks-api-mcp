@@ -60,7 +60,7 @@ Because radial and diametric dimensions are already attached to the end of a lea
 
 ## Availability
 
-SOLIDWORKS 2014 SP3 and later
+SOLIDWORKS 2014 SP3, Revision Number 22.3
 
 ## Examples
 

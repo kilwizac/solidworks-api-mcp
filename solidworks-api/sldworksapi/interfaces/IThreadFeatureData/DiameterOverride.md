@@ -30,8 +30,8 @@ If this property is set to true, use IThreadFeatureData::Diameter to specify the
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the examples.
+See the IThreadFeatureData examples.

@@ -29,7 +29,7 @@ True if the toolbar is visible, false if it is hidden
 
 ## Availability
 
-SOLIDWORKS 2009 SP3 and later
+SOLIDWORKS 2009 SP03, Revision Number 17.3
 
 ## See Also
 

@@ -53,7 +53,7 @@ The [x,y,z] points for each spline are not the same as the points used to genera
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2
 
 ## See Also
 

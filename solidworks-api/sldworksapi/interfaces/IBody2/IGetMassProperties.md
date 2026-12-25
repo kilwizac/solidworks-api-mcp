@@ -42,7 +42,9 @@ Solid body
 
 Sheet body
 
+```
 [ CenterOfMassX, CenterOfMassY, CenterOfMassZ, Area, Circumference, Mass(Area*density), MomXX, MomYY, MomZZ, MomXY, MomZX, MomYZ ]
+```
 
 Wire body
 

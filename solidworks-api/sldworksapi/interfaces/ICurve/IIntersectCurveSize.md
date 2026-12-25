@@ -37,7 +37,7 @@ To get the actual intersection points, call ICurve::IIntersectCurve.
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1998319
 
 ## See Also
 

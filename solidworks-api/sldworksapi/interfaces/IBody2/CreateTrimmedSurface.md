@@ -33,7 +33,7 @@ If you want to construct a solid body from trimmed surfaces, call IPartDoc::Crea
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

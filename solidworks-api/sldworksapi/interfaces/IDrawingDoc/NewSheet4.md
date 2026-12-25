@@ -50,7 +50,7 @@ The drawing sheet can be created with zones that annotations in other views can 
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

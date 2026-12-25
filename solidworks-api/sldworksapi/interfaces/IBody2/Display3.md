@@ -46,7 +46,7 @@ Specifying Option with swTempBodySelectable sets the blocking state to swBlockin
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15
 
 ## Examples
 

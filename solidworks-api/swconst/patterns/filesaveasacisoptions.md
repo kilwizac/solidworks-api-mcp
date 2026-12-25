@@ -16,7 +16,9 @@ Click Tools > Options > System Options > Export > ACIS in File Format.
 2. In Save as type, select ACIS.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAsACISOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Output as - Solid/Surface geometry | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swAcisOutputGeometryPreference); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swAcisOutputGeometryPreference, swAcisOutputGeometryPreference_e.swAcisOutputAsSolidAndSurface) | swAcisOutputGeometryPreference_e.swAcisOutputAsSolidAndSurface |  |
 | Output as - 3D curves | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swAcisOutputGeometryPreference); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swAcisOutputGeometryPreference, swAcisOutputGeometryPreference_e.swAcisOutputAs3DCurves) | swAcisOutputGeometryPreference_e.swAcisOutputAs3DCurves |  |

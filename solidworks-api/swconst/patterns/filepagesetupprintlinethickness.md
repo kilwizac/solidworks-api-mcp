@@ -10,7 +10,7 @@ Getting and setting system-level line thicknesses for a printer using the follow
 
 IMPORTANT: In SOLIDWORKS 2009 and later, SOLIDWORKS recommends that you set document-level line weights instead of system-level line weights. However, if you must set system-level line weights on a document created in SOLIDWORKS 2008 or earlier, then you must set the system-level line weights before opening the document.
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | swPageSetupPrinterThinLineWeight | ISldWorks::GetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swPageSetupPrinterThinLineWeight); ISldWorks::SetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swPageSetupPrinterThinLineWeight, <Value>) | Double value in meters | Obsolete; specified weight of thin line setting |
 | swPageSetupPrinterNormalLineWeight | ISldWorks::GetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swPageSetupPrinterNormalLineWeight); ISldWorks::SetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swPageSetupPrinterNormalLineWeight, <Value>) | Double value in meters | Obsolete; specified weight of normal line setting |

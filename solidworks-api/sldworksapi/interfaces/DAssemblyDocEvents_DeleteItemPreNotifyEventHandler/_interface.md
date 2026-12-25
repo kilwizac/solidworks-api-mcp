@@ -30,4 +30,4 @@ Use IAssemblyDoc::FeatureByName or IAssemblyDoc::IFeatureByName or IModelDoc2::G
 
 ## Availability
 
-SOLIDWORKS 2005 SP1 and later
+SOLIDWORKS 2005 SP1, Revision 13.1

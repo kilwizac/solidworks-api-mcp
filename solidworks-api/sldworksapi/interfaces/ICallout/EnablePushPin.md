@@ -26,7 +26,7 @@ True to enable the callout pushpin, false to disable it
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## Examples
 

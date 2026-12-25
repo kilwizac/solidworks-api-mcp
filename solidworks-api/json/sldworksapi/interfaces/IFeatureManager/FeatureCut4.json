@@ -153,6 +153,7 @@
  ],
  "returns": "Cut extrude feature",
  "remarks": "The default direction for:\n- cut operations is opposite the sketch normal.\n- boss operations is along the sketch normal.\n\nSetting the direction parameters to true reverses the default direction. For double-ended extrusions, Direction 2 is always opposite to Direction 1.\n\nThe default sketch normal is the face or plane that is perpendicular to the sketch plane. To determine the sketch normal, see IFace2::Normal and IRefPlane::Transform.\n\nWhen UseAutoSelect is false, the user must select the bodies that the feature will affect.\n\nWhen using cut or cavity features that result in multiple bodies, you cannot select to keep all of the resulting bodies or one or more selected bodies.",
+ "availability": "SOLIDWORKS 2017 FCS, Revision Number 25.0",
  "examples": [
   {
    "title": "Create Cut Extrude in Sheet Metal Part (C#)",

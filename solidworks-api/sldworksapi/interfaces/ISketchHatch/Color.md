@@ -26,10 +26,10 @@ COLORREF value
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 
-See the examples.
+See the ISketchHatch examples.
 
 - [Override Layer Color for Area Hatch (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Override_Layer_Color_for_Area_Hatch_Example_VB.htm)

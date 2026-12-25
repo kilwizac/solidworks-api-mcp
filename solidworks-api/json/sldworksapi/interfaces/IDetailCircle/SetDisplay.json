@@ -22,7 +22,8 @@
   }
  ],
  "returns": "True if setting the detail circle display is successful, false if not",
- "remarks": "Use this method to display the detail circle or detail profile as a circle or as a profile.\n\n| If... | Then... |\n|---|---|\n| Detail circle was originally set up as a circle | there is no profile. using this method to set display to swDetCirclePROFILE has no effect. this method returns false. |\n| Style of the detail circle (see IDetailCircle::GetStyle) is swDetViewBROKEN or swDetViewSTANDARD; and the current detailing standard is ANSI | this method cannot set the display to swDetCirclePROFILE because the display must; be a circle. |",
+ "remarks": "Use this method to display the detail circle or detail profile as a circle or as a profile.\n\n| If... | Then... |\n|---|---|\n| Detail circle was originally set up as a circle | there is no profile. using this method to set display to swDetCirclePROFILE has no effect. this method returns false. |\n| Style of the detail circle (see IDetailCircle::GetStyle) is swDetViewBROKEN or swDetViewSTANDARD and the current detailing standard is ANSI | this method cannot set the display to swDetCirclePROFILE because the display must be a circle. |",
+ "availability": "SOLIDWORKS 2004 SP1, Revision Number 12.1",
  "examples": [],
  "related": [
   "IDetailCircle.GetStyle"

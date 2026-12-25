@@ -33,7 +33,7 @@ The current styleis set to <NONE>. Dimensions and annotations retain the propert
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

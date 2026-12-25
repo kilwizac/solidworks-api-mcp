@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True to vary the spacing of pattern instances, false to not",
  "remarks": "This property is valid only when editing the circular pattern feature. You cannot set this property during creation of the feature.\n\nTo vary instances in a circular pattern feature:\n1. Call IFeature::GetDefinition.\n2. Call ICircularPatternFeatureData::AccessSelections.\n3. Set this property to true.\n4. Call IFeature::ModifyDefinition.\n5. Call ICircularPatternFeatureData::AccessSelections.\n6. Call ICircularPatternFeatureData::GetInstanceToVaryOptions.\n7. Modify IInstanceToVaryOptions properties.\n8. Call ICircularPatternFeatureData::SetInstanceToVaryOptions.\n9. Call IFeature::ModifyDefinition.",
+ "availability": "SOLIDWORKS 2021 FCS, Revision Number 29",
  "examples": [],
  "related": []
 }

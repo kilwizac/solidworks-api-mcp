@@ -32,4 +32,4 @@ Use IAnnotation::OwnerType to determine if the annotation is located on a drawin
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13

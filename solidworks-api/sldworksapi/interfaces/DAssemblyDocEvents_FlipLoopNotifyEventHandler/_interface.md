@@ -28,4 +28,4 @@ If developing a C++ application, use swAssemblyFlipLoopNotify to register for th
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

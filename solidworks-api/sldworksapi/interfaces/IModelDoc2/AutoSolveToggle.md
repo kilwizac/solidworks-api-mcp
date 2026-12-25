@@ -25,4 +25,4 @@ If this method is set on, then computations are solved automatically. When you a
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

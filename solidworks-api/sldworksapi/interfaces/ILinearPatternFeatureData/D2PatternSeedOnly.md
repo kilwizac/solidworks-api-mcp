@@ -26,11 +26,11 @@ True to create a pattern in Direction 2 using the seed feature only, false to cr
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP2 and later
+SOLIDWORKS 2001Plus SP2, Revision Number 10.2
 
 ## Examples
 
-See the example.
+See the ILinearPatternFeatureData example.
 
 ## See Also
 

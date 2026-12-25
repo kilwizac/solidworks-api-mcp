@@ -26,7 +26,7 @@ Angle in radians of the magnetic line with respect to the horizontal axis
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

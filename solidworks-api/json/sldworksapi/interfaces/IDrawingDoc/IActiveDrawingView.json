@@ -20,6 +20,7 @@
  "parameters": [],
  "returns": "Pointer to interface object of the currently active drawing view",
  "remarks": "This property returns the active drawing view, if one is active. If the drawing sheet is active, the property returns NULL and you can use IDrawingDoc::IGetCurrentSheet to get the current sheet for this drawing.\n\nThis is a read-only property. Use IDrawingDoc::ActivateView to set the active drawing view.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IDrawingDoc.ActiveDrawingView",

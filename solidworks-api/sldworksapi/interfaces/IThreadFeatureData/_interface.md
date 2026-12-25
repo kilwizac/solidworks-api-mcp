@@ -23,7 +23,7 @@ For more information, see the Thread PropertyManager topic in the SOLIDWORKS Des
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+Listed as new in SOLIDWORKS 2018 SP0 by the release notes.
 
 ## Examples
 

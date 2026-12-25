@@ -33,6 +33,7 @@
  ],
  "returns": "Status of setting region parameters as defined in swSetHelixRegionParameterStatus_e",
  "remarks": "| If the helix is defined as... | Then you cannot change... |\n|---|---|\n| swHelixDefinedBy_e.swHelixDefinedByHeightAndPitch | Revolution value |\n| swHelixDefinedBy_e.swHelixDefinedByHeightAndRevolution | Pitch value |\n| swHelixDefinedBy_e.swHelixDefinedByPitchAndRevolution | Height value |\n\n| If setting a value for... | Then you... |\n|---|---|\n| Revolution | Must specify a value greater than the previous region's revolution value and less than the next region's revolution value |\n| Pitch for the first region only | Cannot change diameter, height, or revolution |",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Create and Modify Variable-pitch Helix (C#)",

@@ -26,6 +26,7 @@
  ],
  "returns": "",
  "remarks": "This method works with IModelDoc2::InsertFeatureShell to create a multi-thickness shell as follows:\n1. Select the faces to remove to create the shell feature by calling IModelDocExtension::SelectByID2 with Marks of 1.\n2. Select faces with alternate thicknesses using Marks of 2.\n3. Call this method once for each of the faces selected in step 2.\n4. Call IModelDoc2::InsertFeatureShell.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": []
 }

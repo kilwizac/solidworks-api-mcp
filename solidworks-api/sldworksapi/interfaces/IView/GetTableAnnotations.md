@@ -29,7 +29,7 @@ This method can be used to obtain the array of table annotations all at once ins
 
 ## Availability
 
-SOLIDWORKS 2009 SP1 and later
+SOLIDWORKS 2009 SP1, Revision Number 17.1
 
 ## Examples
 

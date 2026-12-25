@@ -38,4 +38,4 @@ For more information, see the Curve Driven Component Pattern topic in the SOLIDW
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0

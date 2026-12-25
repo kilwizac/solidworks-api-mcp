@@ -30,7 +30,7 @@ See IView::InsertHoleTable2 for more information about hole table templates.
 
 ## Availability
 
-SOLIDWORKS 2011 SP2 and later
+SOLIDWORKS 2011 SP02, Revision Number 19.2
 
 ## See Also
 

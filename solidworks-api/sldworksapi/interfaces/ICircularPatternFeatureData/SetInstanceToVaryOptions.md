@@ -33,7 +33,7 @@ This method is valid only if ICircularPatternFeatureData::InstancesToVary is tru
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## See Also
 

@@ -35,4 +35,4 @@ Call IView::AutoInsertCenterMarks to automatically insert center marks in multip
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

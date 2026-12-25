@@ -30,4 +30,4 @@ void SplitEntity(System.Double X, System.Double Y, System.Double Z, System.Doubl
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 17.0

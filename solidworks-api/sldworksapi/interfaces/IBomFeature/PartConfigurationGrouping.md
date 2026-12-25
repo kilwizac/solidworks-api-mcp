@@ -30,7 +30,7 @@ This property corresponds to the Part Configuration Grouping section in the Bill
 
 ## Availability
 
-SOLIDWORKS 2011 SP3 and later
+SOLIDWORKS 2011 SP03, Revision Number 19.3
 
 ## See Also
 

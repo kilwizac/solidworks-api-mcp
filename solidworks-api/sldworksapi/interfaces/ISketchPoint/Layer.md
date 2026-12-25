@@ -34,7 +34,7 @@ The return value may be an empty string because an older document may not contai
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

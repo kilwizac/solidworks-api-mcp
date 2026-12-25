@@ -35,4 +35,4 @@ Note: The System Options > External References > Load documents in memory only u
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

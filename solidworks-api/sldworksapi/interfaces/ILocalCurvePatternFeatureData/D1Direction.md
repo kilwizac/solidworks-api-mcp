@@ -36,7 +36,7 @@ See Accessing Selections that Define Features for additional details on using th
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## See Also
 

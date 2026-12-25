@@ -26,4 +26,4 @@ True to display annotations in 2D, false to display them in 3D
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0

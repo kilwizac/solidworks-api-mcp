@@ -41,4 +41,4 @@ To vary instances in a circular pattern feature:
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

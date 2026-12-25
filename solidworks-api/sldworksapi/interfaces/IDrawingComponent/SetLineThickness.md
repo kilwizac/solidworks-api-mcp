@@ -27,7 +27,7 @@ void SetLineThickness(System.Int32 LineFontOption, System.Int32 LineWeights, Sys
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

@@ -26,7 +26,7 @@ Scale for this face hatch
 
 ## Availability
 
-SOLIDWORKS 2003 SP2 and later
+SOLIDWORKS 2003 SP2, Revision Number 11.2
 
 ## Examples
 

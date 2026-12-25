@@ -41,11 +41,11 @@ This method puts the model into a rollback state to allow access to the selectio
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 
-See the examples in.
+See the examples in IHoleSeriesFeatureData2.
 
 ## See Also
 

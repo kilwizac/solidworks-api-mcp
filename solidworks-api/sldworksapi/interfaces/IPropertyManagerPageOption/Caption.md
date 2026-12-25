@@ -22,4 +22,4 @@ System.String Caption {get; set;}
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP2 and later
+SOLIDWORKS 2001Plus SP2, Revision Number 10.2

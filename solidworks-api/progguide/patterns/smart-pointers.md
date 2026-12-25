@@ -12,11 +12,11 @@ The ATL CComPtr helper class provides a smart pointer wrapper around COM interfa
 
 To instantiate the interface types that you will be accessing, you use CComPtr with the interface type. For example:
 
+```
 CComPtr<ISldWorks> swApp
-
 CComPtr<IModelDoc2> swModel
-
 CComPtr<ISelectionMgr> swSelMgr
+```
 
 You can assign an interface pointer to your smart pointer in any of the following ways:
 - Call the smart pointer's CoCreateInstance member function.
@@ -26,7 +26,9 @@ You can assign an interface pointer to your smart pointer in any of the followin
 
 Calling the smart pointer's CoCreateInstance member function is the simplest way to create a new interface pointer. For example, to attach to the currently running instance of the sldworks.exe COM server on your local computer, use:
 
+```
 hres = swApp.CoCreateInstance(__uuidof(SldWorks), NULL, CLSCTX_LOCAL_SERVER);
+```
 
 Like most other smart pointers, CComPtr overrides C++ operators to make the smart pointers act like normal C++ pointers.
 

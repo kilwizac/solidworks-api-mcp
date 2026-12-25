@@ -38,7 +38,7 @@ The weldment cut-list table template installed with SOLIDWORKS is <SOLIDWORKS_in
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

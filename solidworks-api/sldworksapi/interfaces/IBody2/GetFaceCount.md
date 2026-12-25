@@ -29,7 +29,7 @@ Call this method before calling IBody2::IGetFaces to determine the size of the a
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

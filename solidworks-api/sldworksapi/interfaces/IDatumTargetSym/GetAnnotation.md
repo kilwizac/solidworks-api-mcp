@@ -29,7 +29,7 @@ The IAnnotation object is a higher-level object that contains methods general to
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datacode 1999207
 
 ## Examples
 

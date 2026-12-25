@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Component transform",
  "remarks": "This property affects the graphical display; it does not affect the underlying model geometry.\n\nThis property:\n- gets or sets the component transform for graphical display.\n- ignores all mate and in-context relationships. Only the display of the component on the screen is affected.\n- does not apply the transform to component geometry.\n- does not display any changes. To display changes, call IModelDoc2::GraphicsRedraw2.\n\nThis property's functionality is for graphical purposes only and does not affect solid models. For example, if you want to animate the explode steps for an assembly, then maintaining assembly mate and in-context relationships is not needed or desirable.\n\nYou must first enable a presentation transform by setting IAssemblyDoc::EnablePresentation to true. IComponent2::RemovePresentationTransform removes any transform applied by IComponent2::PresentationTransform. Set IAssemblyDoc::EnablePresentation to false after calling IComponent2::RemovePresentationTransform. After calling this method, the component is next drawn in a position consistent with its underlying geometry (IComponent2::Transform2).",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [
   {
    "title": "Use Presentation Transforms to Move Component (VBA)",

@@ -26,7 +26,7 @@ Type of entities to base this curve-driven pattern feature as defined in swPatte
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## See Also
 

@@ -42,7 +42,7 @@ You must call this method after calling either of the following methods to creat
 
 ## Availability
 
-SOLIDWORKS 2010 SP4 and later
+SOLIDWORKS 2010 SP4, Revision Number 18.4
 
 ## See Also
 

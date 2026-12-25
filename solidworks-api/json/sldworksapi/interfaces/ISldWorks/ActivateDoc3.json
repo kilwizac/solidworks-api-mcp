@@ -41,6 +41,7 @@
  ],
  "returns": "Model document",
  "remarks": "This method brings the document specified in Name to the foreground of SOLIDWORKS and returns a pointer to the document.\n\nIf you do not specify a file extension in Name, the document activated is based on its filename without the file extension. This can cause problems if you have loaded two different document types with the same name (e.g., 12345.sldprt and 12345.sldasm). To avoid this problem, specify the file extension in Name or check the document type after it is activated using IModelDoc2::GetType.\n\nIf the document needs a rebuild upon activation, and you have specified Option with swRebuildOnActivation_e.swDontRebuildActiveDoc, then the activated document is not rebuilt, and Errors contains swActivateDocError_e.swDocNeedsRebuildWarning. You can then rebuild the document using IModelDoc2::EditRebuild3.\n\nIf the document needs a rebuild upon activation, and you have specified Option with swRebuildOnActivation_e.swUserDecision, then a dialog displays asking whether to rebuild the document.\n\n| If the user answers... | Then the activated document is... |\n|---|---|\n| No | Not rebuilt, and Errors contains swActivateDocError_e.swDocNeedsRebuildWarning |\n| Yes | Rebuilt immediately |",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [
   {
    "title": "Rebuild Document on Activation (VBA)",

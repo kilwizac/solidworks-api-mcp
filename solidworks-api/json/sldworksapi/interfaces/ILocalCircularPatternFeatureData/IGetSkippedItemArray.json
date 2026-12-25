@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "- in-process, unmanaged C++: Pointer to an array of long values that represent the skipped items in the pattern\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "This is a 0-based array, so if you skipped the third feature and the fifth feature in the pattern, then:\n- Array[0] = 3\n- Array[1] = 5\n\nSee Accessing Selections that Define Features for additional details on using this method.",
+ "availability": "SOLIDWORKS 2001 SP2, Revision Number 9.2",
  "examples": [],
  "related": [
   "ILocalCircularPatternFeatureData.GetSkippedItemCount",

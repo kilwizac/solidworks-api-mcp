@@ -12,6 +12,7 @@
  "title": "ILocalCurvePatternFeatureData",
  "description": "Allows access to a curve-driven component pattern feature in an assembly.",
  "remarks": "Read Pattern Features and their Feature Data Objects.\n\nBefore calling IFeatureManager::CreateDefinition, you must pre-select the entities needed to create the curve-driven component pattern feature.\n\n| To select... | Use Mark=... |\n|---|---|\n| Components to pattern | 1 |\n| Curve, edge, sketch, or sketch entity for Direction 1 | 2 |\n| Curve, edge, sketch, or sketch entity for Direction 2 | 4 |\n| Reference point (only needed if ILocalCurvePatternFeatureData::D1ReferencePoint is set to swLocalCurvePatternReferencePoint_e.swLocalCurvePatternSelectedPoint) | 32 |\n| Face normal (face on which a 3D curve lies) | 64 |\n\nAfter calling IFeatureManager::CreateDefinition, you can explicitly set other properties on the feature data object.\n\nYou must call IFeatureManager::CreateFeature after initializing this feature data object in order to successfully create the curve-driven component pattern feature.\n\nFor more information, see the Assemblies > Basic Component Operations > Component Patterns > Curve Driven Component Pattern topic in the SOLIDWORKS Design user-interface help.",
+ "availability": "Listed as new in SOLIDWORKS 2015 SP0 by the release notes.",
  "examples": [
   {
    "title": "Create Local Curve-driven Pattern (C#)",

@@ -34,7 +34,7 @@ IMPORTANT: Reference planes created in SOLIDWORKS 2010 or later are constraint b
 
 ## Availability
 
-SOLIDWORKS 2018 SP4 and later
+SOLIDWORKS 2018 SP04, Revision Number 26.4
 
 ## See Also
 

@@ -25,7 +25,7 @@ Number of seed component features on which the pattern is based
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2001 SP2, Revision 9.2
 
 ## See Also
 

@@ -31,7 +31,7 @@ If you activate the configuration named DC2, then this method will return true f
 
 ## Availability
 
-SOLIDWORKS 2009 SP3 and later
+SOLIDWORKS 2009 SP03, Revision Number 17.3
 
 ## Examples
 

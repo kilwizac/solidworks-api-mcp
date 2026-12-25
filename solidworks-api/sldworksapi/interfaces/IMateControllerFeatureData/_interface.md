@@ -35,7 +35,7 @@ For more information about the Mate Controller feature, see the SOLIDWORKS Desig
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+Listed as new in SOLIDWORKS 2023 SP0 by the release notes.
 
 ## Examples
 

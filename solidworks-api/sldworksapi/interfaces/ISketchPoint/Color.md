@@ -34,7 +34,7 @@ Use the ISketchPoint::LayerOverride to determine if this sketch point is current
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

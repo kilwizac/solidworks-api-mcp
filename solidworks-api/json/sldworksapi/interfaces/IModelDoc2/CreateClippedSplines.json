@@ -45,6 +45,7 @@
  ],
  "returns": "Array of newly created sketch segments",
  "remarks": "The rectangle lies in the space of the active 2D sketch. The results are undefined for calls made in an active 3D sketch.\n\nThe ParamsIn argument in Visual Basic for Applications (VBA) is a SafeArray of size (4 + numKnots + numControlPointDoubles) as follows:\n\n[ Dimension, Order, NumControlPoints, Periodicity, knot1, knot2,..., ControlPoint1[Dimension], ControlPoint2[Dimension],... ]\n\nwhere:\n\nDimension, Order, NumControlPoints, and Periodicity are integer values.\n\nThe size of the knot array is determined by (NumControlPoints + Order).\n\nThe size of the control point array is based upon the curve dimension:\n- If Dimension = 3, then ControlPoint is an array of 3 doubles (x, y, z).\n- If Dimension = 4, then ControlPoint is an array of 4 doubles (x, y, z, w) where w = weight.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.ICreateClippedSplines"

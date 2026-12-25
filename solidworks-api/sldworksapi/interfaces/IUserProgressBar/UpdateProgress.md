@@ -29,8 +29,8 @@ Status of progress indicator update as defined in swUpdateProgressError_e
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 
-See the examples.
+See the IUserProgressBar examples.

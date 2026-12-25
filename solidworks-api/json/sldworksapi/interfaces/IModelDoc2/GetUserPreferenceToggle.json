@@ -24,7 +24,8 @@
   }
  ],
  "returns": "True if the item specified by UserPreferenceToggle is currently toggled on, false if the item is currently toggled off",
- "remarks": "This method is equivalent to interactively getting document properties in the SOLIDWORKS Design software.\n\nThe value returned is true if the item is currently turned on, and false if the item is currently turned off. For example:\n\nboolean curState = m_ModelDoc2.GetUserPreferenceToggle(swIgnoreFeatureColors)\n\nSee System Options and Document Properties for details.",
+ "remarks": "This method is equivalent to interactively getting document properties in the SOLIDWORKS Design software.\n\nThe value returned is true if the item is currently turned on, and false if the item is currently turned off. For example:\n\n```\nboolean curState = m_ModelDoc2.GetUserPreferenceToggle( swIgnoreFeatureColors )\n```\n\nSee System Options and Document Properties for details.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Get Material Properties (VBA)",

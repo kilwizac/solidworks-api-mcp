@@ -30,4 +30,4 @@ Position in the 0-based list where the item is added or -1 if the item is not ad
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

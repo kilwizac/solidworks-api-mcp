@@ -32,7 +32,7 @@ You must rebuild the FeatureManager design tree after setting the name of a comm
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

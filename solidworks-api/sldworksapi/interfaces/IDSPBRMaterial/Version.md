@@ -30,4 +30,4 @@ For more information about versions of the DSPBR Shading Model, open https://das
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

@@ -45,6 +45,8 @@
  ],
  "returns": "",
  "remarks": "Select these entities before calling this method:\n- Two entities that define the misaligned concentric mate\n- Misaligned concentric mate\n\nA parent non-misaligned (i.e., standard) concentric mate must already exist for the selected misaligned concentric mate. If a suitable parent concentric mate does not exist, then the selected misaligned concentric mate changes to a standard concentric mate. You can also change a misaligned concentric mate to a standard concentric mate using IAssemblyDoc::EditMate4.\n\nAfter calling IAssemblyDoc::EditConcentricMate, call IModelDoc2::EditRebuild3.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
+ "example_notes": "See the IAssemblyDoc::AddConcentricMateWithTolerance examples.",
  "examples": [],
  "related": [
   "IAssemblyDoc.AddConcentricMateWithTolerance",

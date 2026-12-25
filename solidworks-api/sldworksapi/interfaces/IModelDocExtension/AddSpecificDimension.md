@@ -59,7 +59,7 @@ For example, to create an angular dimension between two intersecting lines in a 
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 

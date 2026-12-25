@@ -29,7 +29,7 @@ True if texture is removed, false if not
 
 ## Availability
 
-SOLIDWORKS 2013 SP2 and later
+SOLIDWORKS 2013 SP02, Revision Number 21.2
 
 ## Examples
 

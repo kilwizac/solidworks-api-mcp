@@ -25,7 +25,7 @@ Display data of boundary-box sketch of a flat-pattern drawing view
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision 19.0
 
 ## See Also
 

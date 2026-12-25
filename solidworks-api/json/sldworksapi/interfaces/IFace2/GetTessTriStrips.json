@@ -24,6 +24,7 @@
  ],
  "returns": "Array (see Remarks)",
  "remarks": "These triangles are intended for graphics display purposes and do not represent a tessellation that can be used, for example, by a machining application. If you need the level of accuracy associated with a machining product, traverse the body faces and extract the topology and geometry data to create your own faceting.\n\nThis method returns an array of float values in the form of:\n\n[NumStrips,\n\nVertexPerStrip1, VertexPerStrip2,..., VertexPerStripN,\n\nVertexPoints1[VertexPerStrip1 elements]*3,\n\nVertexPoints2[VertexPerStrip2 elements]*3,...,\n\nVertexPointsN[VertexPerStripN elements]*3]\n\nwhere:\n\nNumStrips = number of triangle strips on a particular face.\n\nVertexPerStripN = number of vertex points for the Nth triangle strip.\n\nVertexPointsN = a sub-array of vertices consisting of three float values representing the x,y,z coordinate of the vertex; the sub-array's length is defined by the VertexPerStripN element in the array.\n\nBecause the values NumStrips and the elements of VertexPerStrip are long values packed into single values, you must unpack them before using them.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IFace2.IGetTessTriStrips",

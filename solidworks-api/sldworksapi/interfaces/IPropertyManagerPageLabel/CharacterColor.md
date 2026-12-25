@@ -31,4 +31,4 @@ RGB value for the text color for the specified characters; if not specified, the
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

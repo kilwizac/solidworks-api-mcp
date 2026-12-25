@@ -26,7 +26,7 @@ Total area of the two selected entities or -1 if this property is invalid for th
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

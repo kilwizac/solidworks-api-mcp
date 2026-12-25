@@ -34,11 +34,11 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 
-See the examples.
+See the IWeldmentBeadFeatureData examples.
 
 ## See Also
 

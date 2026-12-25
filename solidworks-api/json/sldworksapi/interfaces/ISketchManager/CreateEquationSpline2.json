@@ -73,6 +73,7 @@
  ],
  "returns": "Equation-driven curve",
  "remarks": "XExpression\n\nIf you want:\n- an explicit curve (only in 2D) of the form y=f(x), then this input should be \"\".\n- a parametric curve given in terms of the parameter t, then this input is the value of x given in terms of the parameter. For example:\n  x=sin(t)\n\nYExpression\n\nIf you want:\n- an explicit curve (only in 2D) of the form y=f(x), then this input should be a function in terms of x to use to compute the value of y. For example:\n  y=exp(x)\n- a parametric curve given in terms of the parameter t, then this input is the value of y given in terms of the parameter. For example:\n  y=cos(t)\n\nZExpression\n\nFor 3D parametric curves, this input is the value of z given in terms of parameter t. For example:\n\nz = t\n\nRangeStart and RangeEnd\n\nStrings so that you can input dimension names or pi; for example, \"10* width_dimension1\" or \"-pi/2\".\n\nXOffset, YOffset, IsAngleRange, and RotationAngle\n\nIn general, these parameters are not needed. They are for legacy support only. There are no equivalent 3D variables for positioning in 3D.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [
   {
    "title": "Create Equation-driven Curve (C#)",

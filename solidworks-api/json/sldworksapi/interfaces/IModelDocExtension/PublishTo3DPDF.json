@@ -24,6 +24,7 @@
  ],
  "returns": "Status as defined in swPublishTo3DPDFError_e",
  "remarks": "SOLIDWORKS Model Based Definition (MBD) is an integrated drawingless manufacturing solution for SOLIDWORKS.\n\nThis method:\n- requires the that the SOLDWORKS MBD add-in be loaded. (ISldWorks::LoadAddIn)\n\n- corresponds to the Publish to 3D PDF button on the SOLIDWORKS MBD toolbar.\n\nTypical steps for generating a SOLIDWORKS MBD 3D PDF using the SOLIDWORKS API are:\n1. Get the MBD3DPdfData object using IModelDocExtension::GetMBD3DPdfData.\n2. Set the path and file name of the SOLIDWORKS MBD 3D PDF theme using IMBD3DPdfData::ThemeName.\n3. Get standard and custom views using IMBD3DPdfData::GetStandardViews and IMBD3DPdfData::GetMoreViews.\n4. Set standard and custom views using IMBD3DPdfData::SetStandardViews and IMBD3DPdfData::SetMoreViews.\n5. Get and set text and custom properties in the theme using IMBD3DPdfData::GetTextAndCustomProperties and ITextAndCustomProperty.\n6. Set the path for the SOLIDWORKS MBD 3D PDF using IMBD3DPdfData::FilePath.\n7. Generate the SOLIDWORKS MBD 3D PDF using this method.\n\nSee the SOLIDWORKS Help for details about MBD.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Publish Text and Custom Properties from Theme to MBD 3D PDF (C#)",

@@ -37,7 +37,7 @@ To change the title of an existing group box, use IPropertyManagerPageTab::Capti
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

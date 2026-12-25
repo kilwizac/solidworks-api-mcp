@@ -23,3 +23,7 @@ System.Int32 Type {get;}
 ## Return Value
 
 Spring type as defined by swSpringType_e
+
+## Examples
+
+See ISimulationSpringFeatureData examples.

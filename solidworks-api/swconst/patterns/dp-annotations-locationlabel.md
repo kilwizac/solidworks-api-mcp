@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Annotations > Location Label
 
+[Picture on the help page: DP_Annotations-LocationLabel.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base location label standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingLocationLabel); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingLocationLabel, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the standard to use for a location label |

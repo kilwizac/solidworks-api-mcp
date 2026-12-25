@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Array containing leader point information (see Remarks)",
  "remarks": "For the COM interface, you must specify an array size of 9. Depending on the number of points in the leader, this array might only be partially filled upon return from the API. For the OLE Automation interface, the returned SafeArray is sized appropriately for the number of points returned.\n\nYou must determine the number of points in the leader to use the data returned by this method. The number of points is a function of the number of segments in the leader. The leader line can have one or two segments depending on whether it is straight or bent. Use ISketchBlockInstnace::GetLeaderStyle to determine the number of points in the leader.\n\n| If SketchBlockInstance::GetLeaderStyle returns... | Then the number of points equals... |\n|---|---|\n| swNO_LEADER | 0 |\n| swSTRAIGHT | 2 |\n| swBENT | 3 |\n\nThe format of the return array is:\n- retval[0] = X-coordinate of first leader point\n- retval[1] = Y-coordinate of first leader point\n- retval[2] = Z-coordinate of first leader point\n- retval[3] = X-coordinate of second leader point\n- retval[4] = Y-coordinate of second leader point\n- retval[5] = Z-coordinate of second leader point\n- retval[6] = X-coordinate of third leader point\n- retval[7] = Y-coordinate of third leader point\n- retval[8] = Z-coordinate of third leader point",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": [
   "ISketchBlockInstance.IGetLeaderPoints",

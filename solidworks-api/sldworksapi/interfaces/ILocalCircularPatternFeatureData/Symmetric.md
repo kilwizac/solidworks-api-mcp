@@ -36,4 +36,4 @@ See Accessing Selections that Define Features for additional details on using th
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0

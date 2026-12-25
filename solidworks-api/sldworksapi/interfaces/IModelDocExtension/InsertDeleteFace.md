@@ -33,7 +33,7 @@ This is a part-level operation and only works when the model is a part document.
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

@@ -26,7 +26,7 @@ True to use the default bend allowance, false to not
 
 ## Availability
 
-SOLIDWORKS 2001 SP1 and later
+SOLIDWORKS 2001 SP1, Revision Number 9.1
 
 ## Examples
 

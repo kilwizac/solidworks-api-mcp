@@ -33,7 +33,7 @@ If nothing is pre-selected, this method inserts the virtual assembly into the ma
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

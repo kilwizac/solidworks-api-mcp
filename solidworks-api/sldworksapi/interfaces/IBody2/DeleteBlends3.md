@@ -35,7 +35,7 @@ Typically when deleting blends, an entire chain of blends is deleted. However, i
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

@@ -26,4 +26,4 @@ void OnNumberboxChanged(System.Int32 Id, System.Double Value)
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

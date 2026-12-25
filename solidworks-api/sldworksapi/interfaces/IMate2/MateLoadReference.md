@@ -26,4 +26,4 @@ Mate load reference for this mate, or Nothing or null if none exists
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

@@ -30,7 +30,7 @@ This property corresponds to the Extension line extends from center of set check
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 

@@ -56,7 +56,7 @@ The size of the control point array is based on the curve dimension:
 
 ## Availability
 
-SOLIDWORKS 2007 SP5 and later
+SOLIDWORKS 2007 SP5, Revision Number 15.5
 
 ## See Also
 

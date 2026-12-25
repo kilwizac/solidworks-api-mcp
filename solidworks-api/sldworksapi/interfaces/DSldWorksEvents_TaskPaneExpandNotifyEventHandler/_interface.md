@@ -23,7 +23,7 @@ If developing a C++ application, use swAppTaskPaneExpandNotify to register for t
 
 ## Availability
 
-SOLIDWORKS 2024 SP2 and later
+SOLIDWORKS 2024 SP02, Revision Number 32.2
 
 ## Examples
 

@@ -55,7 +55,7 @@ This set of data repeats for each arc in the sketch. The size of the array is (N
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

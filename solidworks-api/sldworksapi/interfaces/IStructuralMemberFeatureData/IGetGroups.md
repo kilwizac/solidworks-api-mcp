@@ -40,7 +40,7 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2009 SP5 and later
+SOLIDWORKS 2009 SP5, Revision Number 17.5
 
 ## See Also
 

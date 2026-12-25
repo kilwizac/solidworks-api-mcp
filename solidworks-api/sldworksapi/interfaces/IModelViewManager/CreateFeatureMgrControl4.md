@@ -46,7 +46,7 @@ See also Keystrokes and Accelerator Keys in ActiveX Modeless Dialogs and Propert
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0
 
 ## Examples
 

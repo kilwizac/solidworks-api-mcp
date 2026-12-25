@@ -21,6 +21,7 @@
  ],
  "returns": "",
  "remarks": "Use this event with ISldWorks::SetMissingReferencePathName. Returning S_false from your event handler successfully replaces the specified fileName with the filename specified in the call to ISldWorks::SetMissingReferencePathName.\n\nThis event is generated when a document is opened and one of its dependencies is not found.\n\nIf developing a C++ application, use swAppReferenceNotFoundNotify to register for this notification.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Example on the help page of DSldWorksEvents_ReferenceNotFoundNotifyEventHandler",

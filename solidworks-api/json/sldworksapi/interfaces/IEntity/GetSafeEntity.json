@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Pointer to the IEntity object",
  "remarks": "A safe entity is an entity that continues to be valid after rebuilds until the pointer becomes invalid if the entity object to which it points is deleted.\n\nTo determine if an entity is safe, use the IEntity::IsSafe property. This property is read-only and does not persist from session to session.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [
   {
    "title": "Get Faces Affected By Scale Feature (VBA)",

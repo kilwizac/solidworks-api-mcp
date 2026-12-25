@@ -42,7 +42,7 @@ Use this method in combination with IGtol::GetFrameSymbols2 that is used to retr
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

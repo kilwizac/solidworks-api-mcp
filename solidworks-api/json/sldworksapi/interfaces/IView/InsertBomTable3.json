@@ -59,6 +59,7 @@
  ],
  "returns": "BOM table annotation",
  "remarks": "If BomType is swBomType_TopLevelOnly, then do not specify Configuration. Instead, use IBomFeature::GetConfigurations or IBomFeature::IGetConfigurations and IBomFeature::SetConfigurations or IBomFeature::ISetConfigurations to work with configurations in BOM tables.\n\nIf the drawing was created using a configuration other than the Default configuration, then the configuration active at the time the drawing was created is the configuration used in the BOM table when an empty string is specified for the Configuration parameter.\n\nBOM table templates are in the install_dir\\lang\\<language> folder and have a filename extension of .sldbomtbt. The template and table must be of the same type. For example, you could specify C:\\Program Files\\SOLIDWORKS\\lang\\English\\bom-standard.sldbomtbt for TableTemplate if you wanted to insert an English-version of the standard BOM table template.\n\nIf the BOM table is a parts-only or indented-style BOM and the Configuration specified is invalid, then the BOM is not created.\n\nNOTE: Use IView::InsertBomTable or IView::IInsertBomTable to insert a BOM using Microsoft Excel.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision 18.0",
  "examples": [],
  "related": [
   "IView.GetKeepLinkedToBOM",

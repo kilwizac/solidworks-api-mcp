@@ -32,11 +32,11 @@ This property is valid only if IPMIDatumTarget::AreaStyle is set to swPMIDatumTa
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## Examples
 
-See the example.
+See the IAnnotation::GetPMIData example.
 
 ## See Also
 

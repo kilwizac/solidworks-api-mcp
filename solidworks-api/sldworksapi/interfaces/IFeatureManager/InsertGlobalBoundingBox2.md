@@ -41,7 +41,7 @@ After calling this method, use IModelDoc2::ClearSelection2 to clear the selectio
 
 ## Availability
 
-SOLIDWORKS 2026 SP1 and later
+SOLIDWORKS 2026 SP01, Revision Number 34.1
 
 ## See Also
 

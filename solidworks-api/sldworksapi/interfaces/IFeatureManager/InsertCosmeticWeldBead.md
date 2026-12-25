@@ -33,7 +33,7 @@ Before calling this method, select the contact faces for the weld bead.
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## Examples
 

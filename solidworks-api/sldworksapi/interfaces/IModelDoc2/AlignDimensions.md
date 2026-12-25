@@ -25,7 +25,7 @@ This method attempts to sort the selected dimensions into three groups: linear, 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -41,11 +41,11 @@ If you use this method to change the name or path of the top-level document, the
 
 ## Availability
 
-SOLIDWORKS 2020 SP2 and later
+SOLIDWORKS 2020 SP02, Revision Number 28.2
 
 ## Examples
 
-See the example.
+See the IAdvancedSaveAsOptions example.
 
 ## See Also
 

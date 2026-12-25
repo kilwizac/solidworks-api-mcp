@@ -27,7 +27,7 @@ void GetParameters(out System.Object ParamNames, out System.Object ParamTypes, o
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

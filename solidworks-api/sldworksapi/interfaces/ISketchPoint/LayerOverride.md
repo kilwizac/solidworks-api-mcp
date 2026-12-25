@@ -38,4 +38,4 @@ Only set this property to reset specific visual properties back to the default v
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207

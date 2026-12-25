@@ -90,6 +90,7 @@
  ],
  "returns": "",
  "remarks": "The difference between this method and the now obsolete IAssemblyDoc::AddMate3 is that this method's LockRotation parameter provides the option to lock the rotation of components in the mate.\n\nTo specify a distance mate without limits, set the DistanceAbsUpperLimit and DistanceAbsLowerLimit parameters equal to the Distance parameter.\n\nIf MateTypeFromEnum is swMateType_e.swMateDISTANCE or swMateType_e.swMateANGLE, and the mate is applied to the closest position that meets the mate condition specified by Distance or Angle, then setting Flip to true moves the assembly to the other possible mate position.\n\nTo add a mate:\n1. Call IModelDoc2::ClearSelection2 before selecting entities to mate.\n2. Call IModelDocExtension::SelectByID2 to select each entity to mate.\n   | If MateTypeFromEnum is... | Use selection mark... |\n   |---|---|\n   | swMateType_e.swMateCAMFOLLOWER | 8 |\n   | swMateType_e.swMateWIDTH | 16 |\n   | Other swMateType_e option | 1 |\n3. Call this method.\n4. Call IModelDoc2::ClearSelection2 after the mate is created.\n\nIf nothing is preselected, then ErrorStatus is swAddMateError_IncorrectSelections, and nothing is returned.",
+ "availability": "SOLIDWORKS 2014 FCS, Revision Number 22.0",
  "examples": [],
  "related": []
 }

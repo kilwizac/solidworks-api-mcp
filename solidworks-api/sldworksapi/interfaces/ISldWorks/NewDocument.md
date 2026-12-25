@@ -36,7 +36,7 @@ To get the default template filename, use ISldWorks::GetUserPreferenceStringValu
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

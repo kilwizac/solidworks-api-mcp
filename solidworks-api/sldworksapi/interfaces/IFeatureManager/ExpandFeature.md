@@ -31,7 +31,7 @@ True if the specified component is expanded in the specified FeatureManager desi
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

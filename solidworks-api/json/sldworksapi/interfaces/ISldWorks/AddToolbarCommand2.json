@@ -55,6 +55,7 @@
  ],
  "returns": "True if successful, false if unsuccessful",
  "remarks": "See Add-in Callback and Enable Methods to learn how to specify ButtonCallback and ButtonEnableMethod.\n\nCall this method to specify the functions that get called by the SOLIDWORKS Design software when the button is pressed and to check if the button is enabled. Until this method is called, the SOLIDWORKS Design software does not display the button.\n\n| If ButtonEnableMethod returns... | Then SOLIDWORKS Design... |\n|---|---|\n| 0 | Deselects and disables the menu item |\n| 1 | Deselects and enables the menu item; this is the default menu state if no update function is specified |\n| 2 | Selects and disables the menu item |\n| 3 | Selects and enables the menu item |\n\nTo create a separator, all of the method's string parameters (ButtonCallback, ButtonEnableMethod, ToolTip, and HintString) must be blank strings. A bitmap button must still be defined in the add-in's resources, but it is not used.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Create Toolbars (C++)",

@@ -32,4 +32,4 @@ Use IPropertyManagerPageSlider::SetRange to set the range of the slider.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Line width used for this sketch segment as defined in swLineWeights_e",
  "remarks": "This property is only supported in drawing documents.\n\nSketch segments can be created on a layer that has specific visual properties. By default, the sketch segment takes on the visual properties defined by the layer. The line width value specified with this property overrides the default layer width.\n\nUse the ISketchSegment::LayerOverride to determine if this sketch segment is currently using its default layer line width.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [
   {
    "title": "Get Sketch Entities with Visual Properties (VBA)",

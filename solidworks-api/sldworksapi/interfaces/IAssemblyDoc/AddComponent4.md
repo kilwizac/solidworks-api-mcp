@@ -43,7 +43,7 @@ IMPORTANT: The x, y, and z parameters of this method are relative to the boundin
 
 ## Availability
 
-SOLIDWORKS 2003 SP5 and later
+SOLIDWORKS 2003 SP5, Revision Number 11.5
 
 ## Examples
 

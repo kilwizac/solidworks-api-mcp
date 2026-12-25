@@ -22,6 +22,7 @@
  ],
  "returns": "",
  "remarks": "If developing a C++ application, use swAssemblyFileSaveAsNotify2 to register for this notification.\n\nIn the FileSaveAsNotify2 event handler, the user can specify the filename that the file should be saved as using IModelDoc2::SetSaveAsFileName. The user should also return S_false from the event handler to indicate the notification is handled. After an appropriate filename is provided and S_false is returned from the event handler, SOLIDWORKS Design does not display the File Save dialog, but uses the filename that was provided with IModelDoc2::SetSaveAsFileName.\n\nIf you do not set an alternative filename using IModelDoc2::SetSaveAsFileName and S_false is returned, then the document is not saved. You can omit using ModelDoc2::SetSaveAsFileName to not set an alternative filename.\n\nNOTE: Because this event is very similar to the now obsolete IAssemblyDoc event FileSaveAsNotify, do not listen for both notifications at the same time.",
+ "availability": "SOLIDWORKS 2001Plus SP1, Revision Number 10.1",
  "examples": [],
  "related": []
 }

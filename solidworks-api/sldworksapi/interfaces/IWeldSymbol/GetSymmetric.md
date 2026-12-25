@@ -29,8 +29,8 @@ To set a weld symbol to a symmetric weld, use IWeldSymbol::SetSymmetric.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 
-See the examples.
+See the IWeldSymbol examples.

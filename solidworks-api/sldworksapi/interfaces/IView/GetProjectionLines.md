@@ -31,7 +31,7 @@ Multiple projection lines can exist in a view. This method returns the interface
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2
 
 ## See Also
 

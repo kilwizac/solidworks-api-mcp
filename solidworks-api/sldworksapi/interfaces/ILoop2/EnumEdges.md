@@ -33,7 +33,7 @@ Because an edge is shared by multiple loops, the edge direction may be opposite 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

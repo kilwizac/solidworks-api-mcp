@@ -8,7 +8,9 @@ categories: [documents]
 
 This dialog is only available in SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
 
-| Setting | Get/Set Methods | Return value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_SynchronizeSettings.gif]
+
+| Setting | Get/Set Methods | Return value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Last Synchronization | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swLastSynchronizationTimeStamp) | String value |  |
 | Automatic Synchronization - Automatically synchronize settings | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swAutomaticSyncSettings) ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutomaticSyncSettings, <OnFlag>) | Boolean value | When set to true, specified settings to include are automatically synchronized when logging in and out of SOLIDWORKS Design connected to the 3DEXPERIENCE platform |

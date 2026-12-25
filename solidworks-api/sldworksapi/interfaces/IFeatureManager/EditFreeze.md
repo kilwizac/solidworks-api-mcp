@@ -31,7 +31,7 @@ System.Int32 EditFreeze(System.Int32 Location, System.String FeatureName, System
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## See Also
 

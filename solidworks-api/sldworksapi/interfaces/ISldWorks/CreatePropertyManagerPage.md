@@ -38,11 +38,11 @@ Specify swPropertyManagerPageOptions_e.swPropertyManagerOptions_LockedPage in th
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2 examples.
 
 - [Cut Body In Half Using Macro Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
 - [Create PropertyManager Page (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_PropertyManager_Page_Example_VB.htm)

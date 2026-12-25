@@ -32,7 +32,7 @@ Use IImportIgesData::IncludeSurfaces to indicate whether or not to import surfac
 
 ## Availability
 
-SOLIDWORKS 2005 SP3 and later
+SOLIDWORKS 2005 SP3, Revision Number 13.3
 
 ## Examples
 

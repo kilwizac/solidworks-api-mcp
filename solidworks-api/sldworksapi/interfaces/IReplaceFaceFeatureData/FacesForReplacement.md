@@ -30,11 +30,11 @@ See Accessing Selections that Define Features for additional details on using th
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 
-See the examples.
+See the IReplaceFaceFeatureData examples.
 
 ## See Also
 

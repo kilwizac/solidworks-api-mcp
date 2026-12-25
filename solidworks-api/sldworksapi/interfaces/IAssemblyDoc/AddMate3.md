@@ -57,7 +57,7 @@ If nothing is preselected, then ErrorStatus is swAddMateError_IncorrectSelection
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13
 
 ## See Also
 

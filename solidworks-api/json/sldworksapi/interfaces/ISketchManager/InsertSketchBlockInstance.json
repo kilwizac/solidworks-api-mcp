@@ -38,6 +38,7 @@
  ],
  "returns": "Block instance",
  "remarks": "This method creates a block definition if the block definition does not exist.\n\n- or -\n\nIf the definition exists, then this method uses that block definition to create the block instance. The name of the block instance is the same as the filename of the block file, without the filename extension.\n\nIf the entities of a block are associated with one or more layers and those layers do not already exist in the drawing, then the layers are inserted in the drawing and the associations between the entities of the block and the layers are maintained.\n\nThe block instance is inserted on the current drawing layer.\n\nTIP: If inserting the same sketch block multiple times, do not create the block definition more than once. Instead, use the same block definition for each call to SketchManager::InsertSketchBlockInstance.\n\nTo save a block instance and its definition into a block file (.sldblk), use ISketchBlockDefinition::Save.\n\nThis method does not work for drawings opened in view-only mode.\n\nSee Block Definitions and Block Instances for details.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [
   {
    "title": "Create Block Definition and Insert Block Instance (VBA)",

@@ -54,7 +54,7 @@ Therefore, a face that straddles the boundary of a periodic parameter has an upp
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

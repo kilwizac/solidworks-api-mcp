@@ -12,6 +12,7 @@
  "title": "ICornerManagementFolder",
  "description": "Allows access to a corner management folder in a structure system.",
  "remarks": "A Corner Management folder is automatically created in the FeatureManager design tree when a structure system is created.\n\nFor more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Corner Management topic.",
+ "availability": "Listed as new in SOLIDWORKS 2023 SP0 by the release notes.",
  "examples": [
   {
    "title": "Access Structure System Corner Treatments (VBA)",
@@ -30,5 +31,8 @@
  "accessors": [
   "IFeatureManager.GetCornerManagementFolders",
   "IFeature.GetSpecificFeature2"
+ ],
+ "accessor_notes": [
+  "IFeatureManager::GetCornerManagementFolders and then IFeature::GetSpecificFeature2"
  ]
 }

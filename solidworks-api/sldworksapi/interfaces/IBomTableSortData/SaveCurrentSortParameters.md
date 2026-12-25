@@ -30,8 +30,8 @@ After setting this property to true, you must call IBomTableAnnotation::Sort to 
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 
-See the examples.
+See the IBomTableSortData examples.

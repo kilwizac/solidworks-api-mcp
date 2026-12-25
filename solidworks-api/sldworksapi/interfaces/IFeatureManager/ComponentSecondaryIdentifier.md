@@ -30,7 +30,7 @@ This property works in both SOLIDWORKS Design and SOLIDWORKS Design connected to
 
 ## Availability
 
-SOLIDWORKS 2022 SP1 and later
+SOLIDWORKS 2022 SP01, Revision Number 30.1
 
 ## See Also
 

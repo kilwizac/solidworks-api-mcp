@@ -33,7 +33,7 @@ Use IModelDocExtension::GetCorrespondingEntity2 to get the part entity that corr
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 

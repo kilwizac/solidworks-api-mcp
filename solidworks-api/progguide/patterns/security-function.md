@@ -18,38 +18,29 @@ NOTE: If you call IFeature::GetDefinition from this security function, you may c
 
 This following example illustrates a VBA-based security function that hardcodes the return value (step 4 above):
 
+```
 Public Function swmSecurity(app As Variant, part As Variant, feature As Variant) As Variant
-
 ' If the file security.txt exists, then enable displaying a note
-
 ' for the macro feature
-
 ' See IFeatureManager::InsertSecurityNote for more information about
-
 ' notes and macro features
 
-Dim nSecurityOptions As swMacroFeatureSecurityOptions_e
+    Dim nSecurityOptions As swMacroFeatureSecurityOptions_e
 
-nSecurityOptions = swMacroFeatureSecurityByDefault
+    nSecurityOptions = swMacroFeatureSecurityByDefault
+    Dim fso As FileSystemObject
 
-Dim fso As FileSystemObject
+    If (fso Is Nothing) Then
+        Set fso = New Scripting.FileSystemObject
+    End If
 
-If (fso Is Nothing) Then
+    If (Not (fso Is Nothing)) Then
+        If (fso.FileExists("C:\Test\MacroFeatureSamples\security.txt")) Then
+            nSecurityOptions = nSecurityOptions Or swMacroFeatureSecurityEnableNote
+        End If
+    End If
 
-Set fso = New Scripting.FileSystemObject
-
-End If
-
-If (Not (fso Is Nothing)) Then
-
-If (fso.FileExists("C:\Test\MacroFeatureSamples\security.txt")) Then
-
-nSecurityOptions = nSecurityOptions Or swMacroFeatureSecurityEnableNote
-
-End If
-
-End If
-
-swmSecurity = nSecurityOptions
+    swmSecurity = nSecurityOptions
 
 End Function
+```

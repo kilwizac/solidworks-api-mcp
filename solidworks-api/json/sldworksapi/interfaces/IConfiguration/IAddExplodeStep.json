@@ -37,7 +37,8 @@
   }
  ],
  "returns": "Pointer to a newly created explode step",
- "remarks": "Before calling this method, you must select by mark both an edge direction to explode along and a component to move. For example:\n\nboolstatus = Model.Extension.SelectByID2('', 'EDGE', -0.011, 0.06, 0.084, True, 1, Nothing)\n\nboolstatus = Model.Extension.SelectByID2('squarebolt1-1@Assem1', 'COMPONENT', 0, 0, 0, True, 2, Nothing, swSelectOptionDefault)",
+ "remarks": "Before calling this method, you must select by mark both an edge direction to explode along and a component to move. For example:\n\n```\nboolstatus = Model.Extension.SelectByID2('', 'EDGE', -0.011, 0.06, 0.084, True, 1, Nothing)\nboolstatus = Model.Extension.SelectByID2('squarebolt1-1@Assem1', 'COMPONENT', 0, 0, 0, True, 2, Nothing, swSelectOptionDefault)\n```",
+ "availability": "SOLIDWORKS 2001 FCS, Revision Number 9.0",
  "examples": [],
  "related": [
   "IConfiguration.AddExplodeStep",

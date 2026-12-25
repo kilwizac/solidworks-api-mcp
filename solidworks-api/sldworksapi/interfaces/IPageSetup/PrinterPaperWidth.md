@@ -34,7 +34,7 @@ To get or set the printer paper length, use IPageSetup:;PrinterPaperLength.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP3 and later
+SOLIDWORKS 2001Plus SP3, Revision Number 10.3
 
 ## See Also
 

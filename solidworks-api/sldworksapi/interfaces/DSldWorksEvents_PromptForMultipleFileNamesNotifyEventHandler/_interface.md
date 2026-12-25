@@ -35,4 +35,4 @@ If developing a C++ application, use swAppPromptForMultipleFileNameNotify to reg
 
 ## Availability
 
-SOLIDWORKS 2008 SP1 and later
+SOLIDWORKS 2008 SP1, Revision Number 16.1

@@ -27,7 +27,7 @@ void GetPositionSpherical(out System.Double L, out System.Double A1, out System.
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15
 
 ## See Also
 

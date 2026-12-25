@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "First reference surface sheet body in this midsurface feature",
  "remarks": "Each reference surface in the midsurface feature is considered to be a sheet body. If the reference surfaces are sewn together during the creation of the midsurface feature (IModelDoc2::InsertMidSurfaceExt), then the midsurface feature contains only one reference surface sheet body.\n\nThe sheet body returned from this method has the normal topology that you would expect to find on a body (for example, faces, edges, and so on). See the IBody2 object for methods that provide access to this topology.\n\nCall IMidSurface3::GetNextNeutralSheet to get the next reference surface in this midsurface feature.",
+ "availability": "SOLIDWORKS 2009 FCS, Revision Number 17.0",
  "examples": [],
  "related": [
   "IMidSurface2.IGetNextNeutralSheet",

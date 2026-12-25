@@ -26,7 +26,7 @@ True if this datum tag has a filled triangle, false if an empty triangle
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## See Also
 

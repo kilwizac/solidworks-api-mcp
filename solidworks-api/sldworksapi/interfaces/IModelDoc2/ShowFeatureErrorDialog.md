@@ -30,17 +30,16 @@ This property controls the display of error dialogs generated when an error occu
 
 You can wrap the rebuild API call with the following code to suppress rebuild warning dialogs:
 
+```
 bValue = swApp.GetUserPreferenceToggle(swShowErrorsEveryRebuild)
-
 swApp.SetUserPreferenceToggle swShowErrorsEveryRebuild, false
-
 swModel.ForceRebuild3
-
 swApp.SetUserPreferenceToggle swShowErrorsEveryRebuild, bValue
+```
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

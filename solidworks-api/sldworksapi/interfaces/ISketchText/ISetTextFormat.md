@@ -38,7 +38,7 @@ To determine if this sketch text is using the default model text format or not, 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

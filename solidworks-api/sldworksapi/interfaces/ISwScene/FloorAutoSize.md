@@ -26,8 +26,8 @@ True to resize the scene floor based on the model bounding box, false to manuall
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 
-See the examples.
+See the ISwScene examples.

@@ -29,7 +29,7 @@ You can select an entity from a temporary body. You can also assign colors to fa
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12
 
 ## Examples
 

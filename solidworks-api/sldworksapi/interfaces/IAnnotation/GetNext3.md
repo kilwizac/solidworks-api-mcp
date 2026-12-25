@@ -41,7 +41,7 @@ To get the first annotation on the sheet, call IView::GetFirstAnnotation3 before
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.
 
 ## Examples
 

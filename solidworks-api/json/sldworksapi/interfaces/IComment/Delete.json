@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "True if the comment is deleted, false if not",
  "remarks": "The comment to delete must not be selected in the FeatureManager design tree. Use IModelDoc2::ClearSelection2 to ensure that the comment is not currently selected.\n\nYou must rebuild the FeatureManager design tree after deleting the comment. Use IFeatureManager::UpdateFeatureTree to perform this action.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14",
  "examples": [],
  "related": [
   "ICommentFolder.AddComment",

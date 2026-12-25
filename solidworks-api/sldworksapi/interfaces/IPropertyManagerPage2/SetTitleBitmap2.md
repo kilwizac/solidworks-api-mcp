@@ -48,7 +48,7 @@ The bitmap appears transparent by mapping any white (RGB(255,255,255)) cells to 
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13.2
 
 ## See Also
 

@@ -26,8 +26,8 @@ True to publish all custom properties, false to not
 
 ## Availability
 
-SOLIDWORKS 2025 SP3 and later
+SOLIDWORKS 2025 SP03, Revision Number 33.3
 
 ## Examples
 
-See the examples.
+See the IMBDSTEP242Data examples.

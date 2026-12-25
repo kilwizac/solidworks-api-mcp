@@ -33,4 +33,4 @@ Currently only one sub-dialog can be added to each dialog.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207

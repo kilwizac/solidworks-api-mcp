@@ -29,4 +29,4 @@ This method breaks the link to the external component file. Existing references 
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0

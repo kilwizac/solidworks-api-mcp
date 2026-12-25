@@ -19,7 +19,7 @@ For more information about family tables, see the SOLIDWORKS Design user-interfa
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+Listed as new in SOLIDWORKS 2026 SP0 by the release notes.
 
 ## Accessors
 

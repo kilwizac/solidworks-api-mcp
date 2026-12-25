@@ -29,7 +29,7 @@ Radial and diametric dimensions both return swRadialDimension. To determine how 
 
 ## Availability
 
-SOLIDWORKS 1999 SP6 and later
+SOLIDWORKS 99 SP06, datecode 1999355
 
 ## See Also
 

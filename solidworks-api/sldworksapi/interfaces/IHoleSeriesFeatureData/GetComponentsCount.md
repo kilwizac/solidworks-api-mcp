@@ -29,7 +29,7 @@ Call this method before calling IHoleSeriesFeatureData::IGetComponents to get th
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

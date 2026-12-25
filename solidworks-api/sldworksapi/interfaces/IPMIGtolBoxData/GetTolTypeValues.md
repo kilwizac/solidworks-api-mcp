@@ -29,7 +29,7 @@ The array returned by this method maps one-to-one and onto with the array return
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## See Also
 

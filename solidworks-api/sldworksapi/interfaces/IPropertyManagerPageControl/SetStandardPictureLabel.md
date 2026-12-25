@@ -33,7 +33,7 @@ You can only use this method on a PropertyManager page before the page is displa
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

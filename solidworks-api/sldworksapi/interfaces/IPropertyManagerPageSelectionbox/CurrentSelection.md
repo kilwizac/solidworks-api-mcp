@@ -30,4 +30,4 @@ The return value Item is the item in the selection box that is selected. Only th
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4

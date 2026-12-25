@@ -26,11 +26,11 @@ True to override the document flat pattern settings, false to not
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 
-See the examples.
+See the ISMGussetFeatureData examples.
 
 ## See Also
 

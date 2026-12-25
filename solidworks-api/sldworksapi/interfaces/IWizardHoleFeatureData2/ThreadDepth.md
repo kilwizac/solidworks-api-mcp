@@ -30,11 +30,11 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 
-See Create Holes Using Hole Wizard and Sketch Points examples in.
+See Create Holes Using Hole Wizard and Sketch Points examples in IWizardHoleFeatureData2.
 
 ## See Also
 

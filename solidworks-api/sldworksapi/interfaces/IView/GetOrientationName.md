@@ -29,4 +29,4 @@ This method returns the orientation (predefined) name of the view; e.g., *Front,
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

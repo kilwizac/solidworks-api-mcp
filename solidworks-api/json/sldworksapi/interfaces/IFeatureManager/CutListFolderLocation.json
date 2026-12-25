@@ -23,6 +23,8 @@
  ],
  "returns": "Parent folder feature of QueryObj; null if QueryObj is not a Solid Body / cut list / body folder / sub-weldment folder",
  "remarks": "This method only works for:\n- Solid Bodies / cut list items\n- Feature / body folders\n- Sub-weldment folders\n\nUse IFeatureManager::FeatureFolderLocation to locate other FeatureManager design tree objects.",
+ "availability": "SOLIDWORKS 2025 SP02, Revision Number 33.2",
+ "example_notes": "See the IModelDocExtension::ReorderFeature2 examples.",
  "examples": [],
  "related": [
   "IModelDocExtension.ReorderFeature2"

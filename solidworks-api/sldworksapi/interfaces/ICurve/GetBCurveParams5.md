@@ -44,7 +44,7 @@ This method returns the parameterization data of the Bézier curve in an ISpline
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

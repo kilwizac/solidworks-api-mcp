@@ -32,7 +32,7 @@ System.Int32 Set(System.String FieldName, System.String FieldValue)
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

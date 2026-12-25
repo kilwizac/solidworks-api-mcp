@@ -33,7 +33,7 @@ Text-in-box refers to a fixed-size area slightly smaller than the table cell.
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Numb4er 12.0
 
 ## See Also
 

@@ -30,8 +30,8 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 
-See the examples.
+See the IVariableFilletFeatureData2 examples.

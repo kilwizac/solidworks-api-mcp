@@ -12,6 +12,7 @@
  "title": "ISafeArrayUtility",
  "description": "Access the ISafeArrayUtility interface, which can:\n- get an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type and return a packed Variant SafeArray to use in methods that requires passing a packed Variant SafeArray.\n- get a packed Variant SafeArray and return an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type.\n- get a Variant SafeArray and return the number of SafeArray objects in the Variant SafeArray and their data type.\n- get and put a value in a Variant SafeArray of the same data type.",
  "remarks": "The ISafeArrayUtility interface replaces the SOLIDWORKS SafeArray template class, which you might have used in earlier versions of SOLIDWORKS to instantiate SafeArrays for methods requiring Variant arrays in your C++ projects.\n\nThis ISafeArrayUtility interface's methods are only compatible with raw pointers and BSTRs; this interface's methods are not compatible with smart pointers (i.e., reference counted) or the Active Template Library (ATL) class CComBSTR. For example:\n\nIDispatch* pDisp1; //This works\n\nIDispatchPtr pDisp2 //This does not work\n\nCComPtr<IDispatch> pDisp3 //This does not work\n\nBSTR fileName1 //This works\n\nCComBSTR fileName2 //This does not work",
+ "availability": "Listed as new in SOLIDWORKS 2015 SP0 by the release notes.",
  "examples": [
   {
    "title": "Get Names of Configurations Using Variant (C++)",

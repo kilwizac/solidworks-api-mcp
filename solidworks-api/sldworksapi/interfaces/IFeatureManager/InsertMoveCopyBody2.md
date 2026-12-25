@@ -57,7 +57,7 @@ See IModelDocExtension::SelectByID2 for details on selecting and marking bodies,
 
 ## Availability
 
-SOLIDWORKS 2003 SP3 and later
+SOLIDWORKS 2003 SP3, Revision Number 11.3
 
 ## Examples
 

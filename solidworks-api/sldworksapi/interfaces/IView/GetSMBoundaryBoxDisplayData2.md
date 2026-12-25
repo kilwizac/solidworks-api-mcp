@@ -25,7 +25,7 @@ Display data of boundary-box sketch of a flat-pattern drawing view
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 

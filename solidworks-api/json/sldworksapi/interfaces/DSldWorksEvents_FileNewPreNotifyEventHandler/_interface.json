@@ -26,6 +26,7 @@
  ],
  "returns": "",
  "remarks": "Creating a new document using SOLIDWORKS includes:\n- Clicking a document-type button on the New SOLIDWORKS Document dialog.\n- Inserting a new component (part or assembly).\n\nNOTE: This event is not raised when creating split parts.\n\nYou can cancel the creation of a new document by returning S_FALSE(1) from the event handler.\n\nIf developing a C++ application, use swAppFileNewPreNotify to register for this notification.",
+ "availability": "SOLIDWORKS 2007 SP4, Revision Number 15.4",
  "examples": [],
  "related": []
 }

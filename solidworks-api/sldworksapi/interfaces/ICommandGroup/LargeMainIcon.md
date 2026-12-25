@@ -30,7 +30,7 @@ The large bitmap or PNG must be 24x24 and use a 256-color palette.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

@@ -43,7 +43,7 @@ Before calling this method, call IConfiguration::GetDisplayStatesCount to get Di
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

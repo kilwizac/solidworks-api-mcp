@@ -68,6 +68,7 @@
  ],
  "returns": "Always True",
  "remarks": "To clear the previous references, you can pass Nothing or null for the primary, secondary, or tertiary reference entities.\n\nThis method applies the parameters to the actual features. After calling this method, call IModelDoc2::EditRebuild to rebuild the model, and then call IModelDocExtension::NeedsRebuild to determine if the rebuild was successful.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [
   {
    "title": "Edit Mate Reference (C#)",

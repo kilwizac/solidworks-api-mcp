@@ -36,7 +36,7 @@ Dimension text must be positioned somewhere between the two dimensioned points i
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

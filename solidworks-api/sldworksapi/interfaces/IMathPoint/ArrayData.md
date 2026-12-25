@@ -26,7 +26,7 @@ Array of 3 doubles representing the x,y,z coordinates of the math point
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

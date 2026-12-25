@@ -30,7 +30,7 @@ This property is valid only if ISectionViewData::ShowSectionCap is true and ISec
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

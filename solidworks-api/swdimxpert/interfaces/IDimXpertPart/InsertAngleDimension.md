@@ -29,7 +29,7 @@ True if the angle dimension is created, false if not
 
 ## Availability
 
-SOLIDWORKS 2026 SP2 and later
+SOLIDWORKS 2026 SP02, Revision Number 34.2
 
 ## See Also
 

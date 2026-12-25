@@ -24,7 +24,7 @@ The following properties are not valid when opening a 3DEXPERIENCE file using SO
 
 ## Examples
 
-See the examples.
+See the IPLMObjectSpecification examples.
 
 - [Hide All Edges in Drawing View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Hide_All_Edges_in_Drawing_View_Example_VB.htm)
 - [Open Drawing Document Read-only (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Open_Drawing_Document_Read-only_Example_VB.htm)

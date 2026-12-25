@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "0 < Shaded-display image quality number < 106 (see Remarks)",
  "remarks": "This method returns a number (QualityNum) that corresponds to the degree of tessellation of curved surfaces for shaded rendering output. Tools > Options > Document Properties > Image Quality includes a field that sets the maximum chordal deviation. QualityNum and the maximum chordal deviation (in meters) are coupled and inversely proportional as follows:\n\nvar = TessMin + QualityNum*((TessMax-TessMin)/100)\n\nDeviation = 0.025 * (BodyDiameter * 2) / var;\n\nwhere:\n- TessMin = 6\n- TessMax = 166\n- 0 < QualityNum (returned by this method) < 106\n- BodyDiameter is the diagonal distance across the bounds of the part box. See IPartDoc::GetPartBox or IPartDoc::IGetPartBox for more information.\n\nYou can also get the maximum chordal deviation using swUserPreferencesDouble_e.swImageQualityShadedDeviation.\n\nTo get the image quality number, use swUserPreferenceInteger_e.swImageQualityShaded.\n\nNOTE: Setting the degree of tessellation to a higher value results in:\n- finer tessellation,\n- increased file size,\n- slower graphics performance, and\n- increased memory usage.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": []
 }

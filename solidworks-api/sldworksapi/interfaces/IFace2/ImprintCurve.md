@@ -33,7 +33,7 @@ To imprint a curve on a new face of a temporary body, create a copy of the origi
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12.2
 
 ## See Also
 

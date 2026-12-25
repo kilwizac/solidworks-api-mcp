@@ -25,4 +25,4 @@ ID of the light currently being modified by the dialog; -1 if the light cannot b
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, Revision Number 1999207

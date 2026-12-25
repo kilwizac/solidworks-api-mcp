@@ -52,4 +52,4 @@ To enable this functionality for this PropertyManager page, set the Options argu
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

@@ -34,7 +34,7 @@ void InsertRib(System.Boolean Is2Sided, System.Boolean ReverseThicknessDir, Syst
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

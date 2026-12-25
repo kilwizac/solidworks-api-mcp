@@ -34,4 +34,4 @@ This method returns the length of the holding (e.g., trimmed) curve and not the 
 
 ## Availability
 
-SOLIDWORKS 2008 SP1 and later
+SOLIDWORKS 2008 SP1, Revision Number 16.1

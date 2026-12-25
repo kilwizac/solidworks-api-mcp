@@ -47,7 +47,7 @@ The actual ray profile is polygonal, approximating an ideal circular ray profile
 
 ## Availability
 
-SOLIDWORKS 2018 SP2 and later
+SOLIDWORKS 2018 SP02, Revision Number 26.2
 
 ## See Also
 

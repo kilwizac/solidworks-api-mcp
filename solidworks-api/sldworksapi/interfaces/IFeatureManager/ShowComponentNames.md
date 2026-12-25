@@ -26,7 +26,7 @@ True shows the component configuration names, false does not
 
 ## Availability
 
-SOLIDWORKS 2007 SP3 and later
+SOLIDWORKS 2007 SP3, Revision Number 15.3
 
 ## See Also
 

@@ -25,4 +25,4 @@ If developing a C++ application, use swAssemblyEquationEditorPretNotify to regis
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4

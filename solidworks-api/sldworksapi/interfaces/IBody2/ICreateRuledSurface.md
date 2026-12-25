@@ -35,4 +35,4 @@ Any existing object created by this method is destroyed if you call this method 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "- in-process, unmanaged C++: Pointer to an array (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "There can be 0, 1 or 2 lines in the leader line. If the GTol is not attached, there are 0 lines. Otherwise, leaders can use a straight leaderline (1 line) or a bent leaderline (2 lines). Your applications must infer the number of leader lines based on IGtol::IsAttached and IGtol::HasExtraLeader.\n\n- IsAttached() == false implies no leaderline; therefore, no leaderline points (PointCount=0).\n- HasExtraLeader() == false means that this is a straight leaderline; therefore, 1 line (PointCount=2)\n- HasExtraLeader() == True means that this is a bent leaderline; therefore, 2 lines (PointCount=3)\n\nFormat of return information is the following array of doubles:\n- retval[0] = X-coordinate of first leader point\n- retval[1] = Y-coordinate of first leader point\n- retval[2] = Z-coordinate of first leader point\n- retval[3] = X-coordinate of second leader point\n- retval[4] = Y-coordinate of second leader point\n- retval[5] = Z-coordinate of second leader point\n- retval[6] = X-coordinate of third leader point\n- retval[7] = Y-coordinate of third leader point\n- retval[8] = Z-coordinate of third leader point",
+ "availability": "SOLIDWORKS 2001 FCS, Revision Number 9.0",
  "examples": [],
  "related": [
   "IDetailCircle.GetLeaderInfo"

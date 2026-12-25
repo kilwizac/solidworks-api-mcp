@@ -25,7 +25,7 @@ True if the sketch is a boundary box, false if not
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

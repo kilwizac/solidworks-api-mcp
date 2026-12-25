@@ -23,6 +23,7 @@
  ],
  "returns": "Array of trimming boundaries:\n- Solid bodies created by weldment members\n  - or -\n- Planar faces on non-weldment members, or planar faces on weldment members, or both\n\nSee Remarks.",
  "remarks": "Faces are valid for end-trim corner types only. You can only specify multiple trimming boundaries for end-trim corner types. Use IWeldmentTrimExtendFeatureData::CornerType to determine the type of corner.\n\nYou must set the bodies to trim and set the trimming boundary if changing a corner type.\n\nSee Accessing Selections that Define Features for additional details.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "IWeldmentTrimExtendFeatureData.GetTrimmingBoundary",

@@ -10,7 +10,9 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the dialog corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the dialog but are now obsolete.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_Drawings-DisplayStyle.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Display style - Wireframe | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swHiddenEdgeDisplayDefault); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swHiddenEdgeDisplayDefault, <swDisplayMode_e.swWIREFRAME) | See swDisplayMode_e for valid options |  |
 | Display style - Hidden lines visible | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swHiddenEdgeDisplayDefault); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swHiddenEdgeDisplayDefault, <swDisplayMode_e.swHIDDEN_GREYED) | See swDisplayMode_e for valid options |  |

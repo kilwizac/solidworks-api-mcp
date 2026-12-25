@@ -29,7 +29,7 @@ Dispatch pointer to the corresponding entity in the context of the component
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15.1
 
 ## Examples
 

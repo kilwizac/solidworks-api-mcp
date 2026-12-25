@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Type of sketch segment as defined in swSketchSegments_e",
  "remarks": "You can use this method to determine the segment type and the appropriate function calls allowed for the specific type. For example, if you determine that this sketch segment is a spline, then it is appropriate to call ISketchSpline::GetPoints2. VC++ COM implementations can also use QueryInterface to determine the underlying interface supported by this ISketchSegment object.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [
   {
    "title": "Find Total Length of Sketch Segments in Sketch (VBA)",

@@ -29,7 +29,7 @@ This method calculates and returns an approximate value. If your application req
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

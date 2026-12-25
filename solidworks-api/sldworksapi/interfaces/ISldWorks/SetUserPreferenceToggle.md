@@ -34,7 +34,9 @@ To use this method, choose one of the available items from the swUserPreferenceT
 
 For example, the following command forces the SOLIDWORKS Design application to use the Search Folders when loading files:
 
+```
 swapp.SetUserPreferenceToggle swUseFolderSearchRules, True
+```
 
 See System Options and Document Properties for details.
 

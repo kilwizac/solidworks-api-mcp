@@ -26,7 +26,7 @@ True to update the references to the new file name, false to continue to referen
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

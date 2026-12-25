@@ -30,8 +30,8 @@ If this property is true, use IClearanceVerificationMgr::SetMinimumAcceptableCle
 
 ## Availability
 
-SOLIDWORKS 2024 SP1 and later
+SOLIDWORKS 2024 SP01, Revision Number 32.1
 
 ## Examples
 
-See the examples.
+See the IClearanceVerificationMgr examples.

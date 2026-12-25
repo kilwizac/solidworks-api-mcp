@@ -30,11 +30,11 @@ If creating a projection split line, then ISplitLineFeatureData::SingleDirection
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 
-See the examples.
+See the ISplitLineFeatureData examples.
 
 ## See Also
 

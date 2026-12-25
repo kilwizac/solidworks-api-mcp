@@ -25,8 +25,8 @@ Authoring application name
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0
 
 ## Examples
 
-See the examples.
+See the IImport3DInterconnectData examples.

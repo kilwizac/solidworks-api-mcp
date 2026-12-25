@@ -29,6 +29,7 @@
  ],
  "returns": "True if the entities are retrieved, false if not",
  "remarks": "The arrays returned by this method can contain one or more different object and type.\n\n| Possible returned Entities | Possible returned EntityTypes |\n|---|---|\n| IFace2 | swSelFACES |\n| IEdge | swSelEDGES |\n| IVertex | swSelVERTICES |\n| ISketchSegment | swSelSKETCHSEGS |\n| ISketchPoint | swSelSKETCHPOINTS |\n\nA block instance that was inserted with a leader attached to an entity remains attached to that entity even if the leader is hidden. If the leader is shown again later on, the leader still points to the entity and the block instance is still properly associated with the entity.",
+ "availability": "SOLIDWORKS 2007 SP2, Revision Number 15.2",
  "examples": [],
  "related": []
 }

@@ -29,7 +29,7 @@ void ShowBubbleTooltip(System.Int32 PointAt, System.String FlashButtonIDs, Syste
 
 ## Availability
 
-SOLIDWORKS 2006 SP3 and later
+SOLIDWORKS 2006 SP3, Revision Number 14.3
 
 ## Examples
 

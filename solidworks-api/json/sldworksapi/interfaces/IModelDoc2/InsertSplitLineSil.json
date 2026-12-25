@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "",
  "remarks": "The silhouette curves differ based on your orientation. Therefore, this method requires a selection to specify the desired direction.\n\nValid items to select to specify the direction are:\n- reference plane\n- planar face\n- edge\n- axis\n- two points\n\nThe item selected for direction must be selected using IModelDocExtension::SelectByID2 with a mark value of 2. The faces to split must be selected using IModelDocExtension::SelectByID2 with mark values of 1.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.InsertSplitLineProject",

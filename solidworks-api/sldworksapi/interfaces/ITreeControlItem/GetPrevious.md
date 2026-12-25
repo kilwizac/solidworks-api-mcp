@@ -29,4 +29,4 @@ Use ITreeControlItem::GetNext to get the next sibling of this item in the Featur
 
 ## Availability
 
-SOLIDWORKS 2008 SP2 and later
+SOLIDWORKS 2008 SP2, Revision Number 16.2

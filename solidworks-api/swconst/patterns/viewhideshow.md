@@ -6,6 +6,8 @@ categories: [documents]
 
 # View > Hide / Show
 
+[Picture on the help page: ViewHideShow.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | All Annotations | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDisplayAllAnnotations, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDisplayAllAnnotations, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Boolean value | Specifies whether to display all annotations; for assemblies only |

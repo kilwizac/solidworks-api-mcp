@@ -26,4 +26,4 @@ Degree to which a material allows light to pass through
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

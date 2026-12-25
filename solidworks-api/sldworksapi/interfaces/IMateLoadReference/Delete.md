@@ -29,4 +29,4 @@ This method rebuilds the FeatureManager design tree, which can be a time-consumi
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

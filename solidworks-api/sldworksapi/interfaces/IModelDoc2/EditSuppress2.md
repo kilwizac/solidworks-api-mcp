@@ -33,7 +33,7 @@ SOLIDWORKS does not allow suppressing features or components while a PropertyMan
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

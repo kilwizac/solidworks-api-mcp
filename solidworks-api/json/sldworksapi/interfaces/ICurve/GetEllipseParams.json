@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Object (see Remarks)",
  "remarks": "Use ICurve::IsEllipse to determine if a curve is an ellipse.\n\nThe return value is an array of doubles with the following format:\n\n[ centerptX, centerptY, centerptZ, majorRad, majorAxisX, majorAxisY, majorAxisZ,\nminorRad, minorAxisX, minorAxisY, minorAxisZ ]\n\nwhere:\n- centerptX, centerptY, centerptZ = location of ellipse center\n- majorRad = major radius\n- majorAxisX, majorAxisY, majorAxisZ = major axis values\n- minorRad = minor radius\n- minorAxisX, minorAxisY, minorAxisZ = minor axis values\n\nFor Dispatch users, if this curve is not an ellipse, then SOLIDWORKS returns an empty\nVARIANT. Otherwise, SOLIDWORKS returns a SafeArray in Visual Basic for Applications (VBA).",
+ "availability": "SOLIDWORKS 98Plus, datecode 1999042",
  "examples": [],
  "related": [
   "ICurve.Identity",

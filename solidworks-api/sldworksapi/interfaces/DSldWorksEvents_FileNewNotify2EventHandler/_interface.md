@@ -31,7 +31,7 @@ If developing a C++ application, use swAppFileNewNotify2 to register for this no
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SoildWorks 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

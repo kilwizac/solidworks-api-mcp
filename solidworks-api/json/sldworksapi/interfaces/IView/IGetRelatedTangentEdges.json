@@ -30,6 +30,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of visible tangent edges for the specified bendline\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "Before calling this method, call IView::GetRelatedTangentEdgeCount to get NumOfTangentEdges.\n\nHidden tangent edges are not returned by this method. Call IDrawingDoc::ViewTangentEdges to change the visibility of tangent edges in a drawing.\n\nCall IView::GetBendLineCount to get the number of bendlines in a flat-pattern drawing view. Call IView::GetBendLines or IView::IGetBendLines to get an array of bendlines for a flat-pattern drawing view. Use the value returned by IView::GetBendLineCount to determine the index of the bendline in the array of bendlines you want.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [],
  "related": [
   "IView.GetRelatedTangentEdges"

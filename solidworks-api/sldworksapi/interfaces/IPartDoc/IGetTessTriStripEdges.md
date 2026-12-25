@@ -60,7 +60,7 @@ The i-th element of the tags array (starting at i = 1) will be the tag of the ed
 
 ## Availability
 
-SOLIDWORKS 1999 SP2 and later
+SOLIDWORKS 99 SP2, datecode 1999250
 
 ## See Also
 

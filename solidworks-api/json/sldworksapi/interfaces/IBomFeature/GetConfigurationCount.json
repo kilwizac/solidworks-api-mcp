@@ -24,6 +24,7 @@
  ],
  "returns": "Number of configurations in this BOM table or available to this BOM table",
  "remarks": "The view associated with this BOM can contain a model with multiple configurations.\n\nFor a top-level only style BOM table, there can be several Quantity columns, each showing the results for a different configuration. For the other styles of BOM tables, only a particular configuration can be shown in the table, and that configuration can be changed. To determine the style of the BOM table, use IBomFeature::TableType.\n\n| If OnlyVisible is... | Then the value returned is... |\n|---|---|\n| True | Number of configurations currently shown in the BOM table. For a top-level only style BOM table, this could be any number from 0 to the total number of configurations available. For the other styles of BOM tables, this value is always 1. |\n| false | Total number of configurations available. |\n\nTo get the configuration names, call IBomFeature::GetConfigurations or IBomFeature::IGetConfigurations.\n\nCall this method before calling IBomFeature::IGetConfigurations to get the number of configurations.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12",
  "examples": [],
  "related": []
 }

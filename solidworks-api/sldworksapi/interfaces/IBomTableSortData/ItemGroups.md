@@ -43,8 +43,8 @@ For example, when you set this property to the following array, no assemblies ar
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 
-See the examples.
+See the IBomTableSortData examples.

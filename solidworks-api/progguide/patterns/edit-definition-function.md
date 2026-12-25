@@ -24,13 +24,13 @@ The data should be stored using the macro feature’s IMacroFeatureData interfac
 
 The following example illustrates an VBA-based edit definition function.
 
+```
 Function swmEdit(app As Variant, part As Variant, feature As Variant) As Variant
-
 msgbox "Edit definition function called."
 
 swmEdit= True
-
 End Function
+```
 
 ## See Also
 

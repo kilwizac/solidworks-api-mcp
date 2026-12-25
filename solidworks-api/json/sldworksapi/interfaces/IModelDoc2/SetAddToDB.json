@@ -25,6 +25,7 @@
  ],
  "returns": "",
  "remarks": "One of the benefits of adding sketch entities directly to the database is that you can avoid grid and entity snapping. For example, if you create a sketch line whose endpoint is near another entity or near a grid point, the new line endpoint snaps to the other item or grid point. Setting ModelDoc2::SetAddToDB to True avoids this behavior during sketch entity creation.\n\nIModelDoc2::SetAddToDb and IModelDoc2::SetDisplayWhenAdded also increase performance during sketch entity creation. IModelDoc2::SetDisplayWhenAdded requires that IModelDoc2::SetAddToDB is True.\n\nIf you want to constrain all the sketch entities after creation, use ISketch::ConstrainAll.\n\nAfter setting IModelDoc2::SetAddToDB to True, you must set it back to false to restore SOLIDWORKS to its normal operating mode.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Tessellate a Body (C#)",

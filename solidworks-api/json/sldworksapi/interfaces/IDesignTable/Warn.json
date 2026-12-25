@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True to display a warning when invalid information is encountered in the design table when updating the design table, false to not",
  "remarks": "If information is entered to the left of the parameters row or below the configuration name column, then the SOLIDWORKS Design software warns of an invalid value and stops processing the design table without completing the remaining rows and columns. If this happens, some configurations do not update properly.\n\nYou must call:\n- IDesignTable::EditFeature before setting this property.\n- IDesignTable::UpdateFeature after setting this property.",
+ "availability": "SOLIDWORKS 2004 SP3, Revision Number 12.3",
  "examples": [],
  "related": [
   "IDesignTable.UpdateTable"

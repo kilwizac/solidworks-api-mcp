@@ -109,7 +109,7 @@ This method also lets you include or exclude crosshatch lines. This method does 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

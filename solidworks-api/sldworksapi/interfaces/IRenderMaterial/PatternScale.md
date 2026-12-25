@@ -30,4 +30,4 @@ A procedural texture is one where you only have control over the colors in the m
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

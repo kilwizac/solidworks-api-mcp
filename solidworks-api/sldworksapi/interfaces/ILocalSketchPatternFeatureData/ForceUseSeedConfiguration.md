@@ -26,4 +26,4 @@ True to use the seed component configuration for all pattern components, false t
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

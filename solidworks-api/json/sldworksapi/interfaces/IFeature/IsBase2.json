@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "True if this is a base feature, false if not",
  "remarks": "Any feature that creates a solid body is a base feature. For example:\n- An extrude operation creates a solid body; therefore, that feature is a base feature.\n- A body imported via an IGES file is a base feature.\n\nHowever, a fillet operation does not create a solid body; therefore, that feature is not a base feature.\n\nIn a multibody environment, more than one feature can return true. Thus, a lot of features can be base features in a multibody environment.",
+ "availability": "SOLIDWORKS 2003 SP3, Revision Number 11.3",
  "examples": [],
  "related": [
   "IFeature.ISetBody3",

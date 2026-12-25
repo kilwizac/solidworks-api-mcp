@@ -30,7 +30,7 @@ See Accessing Selections that Define Features for additional details on using th
 
 ## Availability
 
-SOLIDWORKS 2003 SP5 and later
+SOLIDWORKS 2003 SP5, Revision Number 11.5
 
 ## Examples
 

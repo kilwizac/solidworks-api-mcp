@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "First display dimension",
  "remarks": "A SOLIDWORKS dimension can be displayed more than once. For example, the base-extrude dimension could be brought into three different views on a drawing. These three dimensions are referred to as display dimensions and are represented by the IDisplayDimension object in the SOLIDWORKS API. The original base-extrude dimension is represented by the IDimension object in the SOLIDWORKS API.\n\nThis method displays:\n- dimensions on both the sheet and sheet format.\n- suppressed dimensions.\n\nCall IDisplayDimension::GetNext5 to get the next display dimension on this drawing sheet.\n\nDo not use IAnnotation::Visible property to modify this method's return value.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [],
  "related": [
   "IView.GetDimensionCount4",

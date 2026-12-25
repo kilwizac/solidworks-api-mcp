@@ -118,6 +118,7 @@
  ],
  "returns": "IFeature",
  "remarks": "See the SOLIDWORKS Help for more information about profile and chamfer distances and angles in weldment gussets.\n\nBefore calling this method, you must call IModelDocExtension::SelectByID2 to select two faces that are the supporting legs of this gusset with a Mark of 1.\n\nInstead of using this method, you can pass an array of faces to IFeatureManager::InsertGussetFeature2.",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Insert Gusset Feature (VBA)",

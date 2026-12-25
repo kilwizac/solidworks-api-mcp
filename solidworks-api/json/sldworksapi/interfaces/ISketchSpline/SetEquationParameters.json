@@ -62,7 +62,8 @@
   }
  ],
  "returns": "True if the equation-driven curve's parameters are set, false if not",
- "remarks": "YExpression:\n\nAny function that you can define as a 2D function in the following form:\n\ny-in-the-sketch = f(x-in-the-sketch)\n\nwill appear as a curve in the sketch. For example:\n\ny = sin(x)\n\nRangeStart and RangeEnd\n\nYou cannot specify string values for RangeStart and RangeEnd; you must specify double values.\n\nXOffset:\n\nIn the equation:\n\ny = sin(x) [x=0 to 2Pi]\n\nthe start point (0,0) is moved by XOffset in the x direction.\n\nYOffset:\n\nIn the equation:\n\ny = sin(x) [x=0 to 2Pi]\n\nthe start point (0,0) is moved by YOffset in the y direction.",
+ "remarks": "YExpression:\n\nAny function that you can define as a 2D function in the following form:\n\n```\n     y-in-the-sketch = f(x-in-the-sketch)\n```\n\nwill appear as a curve in the sketch. For example:\n\n```\n     y = sin(x)\n```\n\nRangeStart and RangeEnd\n\nYou cannot specify string values for RangeStart and RangeEnd; you must specify double values.\n\nXOffset:\n\nIn the equation:\n\n```\n    y = sin(x) [x=0 to 2Pi]\n```\n\nthe start point (0,0) is moved by XOffset in the x direction.\n\nYOffset:\n\nIn the equation:\n\n```\n    y = sin(x) [x=0 to 2Pi]\n```\n\nthe start point (0,0) is moved by YOffset in the y direction.",
+ "availability": "SOLIDWORKS 2009 FCS, Revision Number 17.0",
  "examples": [
   {
    "title": "Create Equation-driven Curve (C#)",

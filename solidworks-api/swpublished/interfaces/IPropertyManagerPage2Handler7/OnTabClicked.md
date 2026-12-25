@@ -37,4 +37,4 @@ Your add-in is responsible for showing and hiding the controls on a tab to simul
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

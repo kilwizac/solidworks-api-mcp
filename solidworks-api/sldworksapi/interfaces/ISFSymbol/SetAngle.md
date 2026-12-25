@@ -35,4 +35,4 @@ Use ISFSymbol::GetAngle to get the angle of the symbol.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

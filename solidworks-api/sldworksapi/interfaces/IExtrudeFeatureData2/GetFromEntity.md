@@ -33,7 +33,7 @@ void GetFromEntity(out System.Object FromEntity, out System.Int32 Type)
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

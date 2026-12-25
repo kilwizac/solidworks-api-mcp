@@ -34,7 +34,7 @@ The item selected for direction must be selected using IModelDocExtension::Selec
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

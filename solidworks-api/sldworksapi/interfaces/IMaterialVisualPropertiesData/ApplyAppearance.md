@@ -33,4 +33,8 @@ True to apply the appearance of material, false to not (see Remarks)
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
+
+## Examples
+
+See IMaterialVisualPropertiesData examples.

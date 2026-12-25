@@ -25,4 +25,4 @@ IIndentFeatureData::AccessSelections puts the model into a rollback state to all
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0

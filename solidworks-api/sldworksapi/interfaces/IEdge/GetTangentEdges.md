@@ -25,7 +25,7 @@ Array of tangent edges
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Pus SP1, Revision Number 10.1
 
 ## Examples
 

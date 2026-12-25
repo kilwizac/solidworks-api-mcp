@@ -25,7 +25,7 @@ True if the model document is the active edit target, false if the model documen
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

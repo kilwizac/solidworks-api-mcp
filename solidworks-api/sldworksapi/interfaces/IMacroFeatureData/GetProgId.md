@@ -25,7 +25,7 @@ Name of the program ID for the component that implements the COM feature handler
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

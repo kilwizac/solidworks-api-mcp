@@ -26,13 +26,13 @@ Reference axis as defined in swDimXpertDimensionPositionOption_e
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## Examples
 
-- [Get and Set Location Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Location_Dimension_Example_VB.htm)
-- [Get and Set Location Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Location_Dimension_Example_VBNET.htm)
-- [Get and Set Location Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Location_Dimension_Example_CSharp.htm)
+- [Get and Set Location Dimension (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Location_Dimension_Example_VB.htm)
+- [Get and Set Location Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Location_Dimension_Example_VBNET.htm)
+- [Get and Set Location Dimension (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Location_Dimension_Example_CSharp.htm)
 
 ## See Also
 

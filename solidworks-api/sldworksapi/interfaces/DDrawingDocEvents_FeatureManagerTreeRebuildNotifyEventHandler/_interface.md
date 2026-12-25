@@ -25,4 +25,4 @@ If developing a C++ application, use swDrawingFeatureManagerTreeRebuildNotify to
 
 ## Availability
 
-SOLIDWORKS 2003 SP3 and later
+SOLIDWORKS 2003 SP3, Revision Number 11.3

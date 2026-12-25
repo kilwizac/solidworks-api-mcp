@@ -29,7 +29,7 @@ This method does not return swDatumDisplayType_Default if the datum tag is set t
 
 ## Availability
 
-SOLIDWORKS 2006 SP4 and later
+SOLIDWORKS 2006 SP4, Revision Number 14.4
 
 ## See Also
 

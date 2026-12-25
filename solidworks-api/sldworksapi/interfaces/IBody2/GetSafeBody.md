@@ -31,4 +31,4 @@ To determine if a body is safe, use the IBody2::IsSafe property. This property i
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

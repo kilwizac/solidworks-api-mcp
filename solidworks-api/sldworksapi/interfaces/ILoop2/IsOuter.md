@@ -29,7 +29,7 @@ Some situations exist where no clear outer loop is defined. For example, the cyl
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

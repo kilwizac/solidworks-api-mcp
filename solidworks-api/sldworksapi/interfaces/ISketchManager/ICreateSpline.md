@@ -40,7 +40,7 @@ In 2D sketches, SOLIDWORKS ignores the Z value in PointData.
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

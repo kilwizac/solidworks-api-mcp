@@ -38,7 +38,7 @@ This method:
 
 When importing DXF/DWG data, you can:
 - Let SOLIDWORKS determine the default values:
-- - Paper size and sheet scale are computed to fit the input data.
+  - Paper size and sheet scale are computed to fit the input data.
   - Length unit is determined from the header of the input DXF/DWG file.
   - Sheet name is the same as the layout name in the input DXF/DWG file.
 
@@ -63,7 +63,7 @@ NOTES:
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

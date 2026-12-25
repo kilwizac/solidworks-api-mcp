@@ -34,7 +34,7 @@ UserCmdId is the same user-defined command ID specified when you created the add
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SOLIDWORKS 2006 SP2, Revision Number 14.2
 
 ## See Also
 

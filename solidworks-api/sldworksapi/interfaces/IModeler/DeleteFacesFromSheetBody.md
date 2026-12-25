@@ -29,7 +29,7 @@ Use this method to remove the unused faces from the sheet body created by IModel
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

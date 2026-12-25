@@ -23,6 +23,8 @@
  ],
  "returns": "Spacing value in Direction 1",
  "remarks": "To specify Instance, you can use IInstanceToVaryOptions::GetModifiedInstances to learn which pattern instances are modified.\n\nTo calculate Instance:\n1. Ensure that the D2PatternSeedOnly property in the pattern feature data object is set to false.\n2. Calculate:\n\nFor a bi-directional pattern:\n\nI = n2 * (i - 1) + (j - 1)\n\nFor a uni-directional pattern:\n\nI = i - 1\n\nwhere:\n- I = pattern instance number\n- n2 = number of instances in Direction 2\n- i = index for Direction 1\n- j = index for Direction 2\n\nIn the pattern's PropertyManager, find n2 in the Direction 2 > Spacing and Instances > Number of instances field and find [i,j] in the Modified Instances section.",
+ "availability": "SOLIDWORKS 2021 FCS, Revision Number 29",
+ "example_notes": "See the IInstanceToVaryOptions examples.",
  "examples": [],
  "related": []
 }

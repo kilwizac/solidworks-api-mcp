@@ -41,7 +41,7 @@ Before calling this method, call IModelDocExtension::SelectByID2 to select the c
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

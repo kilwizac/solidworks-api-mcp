@@ -30,7 +30,11 @@ Set this property to true before calling IDragArrowManipulator::Origin to change
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
+
+## Examples
+
+See IDragArrowManipulator examples.
 
 ## See Also
 

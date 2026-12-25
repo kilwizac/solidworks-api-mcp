@@ -25,6 +25,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of face hatches\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "Call IView::GetFaceHatchCount before calling this method to get the value for NumFacesHatches.\n\nTo get the number of solid-fill hatches in a detail, broken, or crop view, use IView::GetSolidHatchCount. To get solid hatches in detail, broken, or crop views, use IView::GetSolidHatchInfo or IView::IGetSolidHatchInfo.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [],
  "related": [
   "IView.GetFaceHatches",

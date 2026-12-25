@@ -38,7 +38,7 @@ A midsurface feature contains one or more reference surfaces. If sewn successful
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

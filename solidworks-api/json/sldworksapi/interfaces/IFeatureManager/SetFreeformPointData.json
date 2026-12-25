@@ -48,6 +48,7 @@
  ],
  "returns": "",
  "remarks": "The SOLIDWORKS API Freeform-related methods are intended to journal the actions performed by an interactive user while creating the feature. Because user interaction is required to create a Freeform feature, fully automating the creation of it is not possible using the SOLIDWORKS API.\n\nThe typical steps performed by an interactive user to create a Freeform feature are:\n1. Select the face to form.\n2. Add curves on the selected face. Corresponds to IFeatureManager::SetFreeformCurveData.\n3. Add points on the curves. Corresponds to IFeatureManager::SetFreeformPointData.\n4. Specify boundary continuity. Corresponds to IFeatureManager::SetFreeformBoundaryContinuity.\n   Interactively pull or push the points to change the shape of the selected face.\n5. Insert the Freeform feature. Corresponds to this method, IFeatureManager::InsertFreeform2.\n\nRecord a macro while interactively creating a Freeform feature, then examine the macro to see the order in which the Freeform-related methods are recorded.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": []
 }

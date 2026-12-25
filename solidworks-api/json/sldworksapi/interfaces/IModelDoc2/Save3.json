@@ -37,6 +37,7 @@
  ],
  "returns": "True if the save was successful, false if not",
  "remarks": "| If saving the file... | Then... |\n|---|---|\n| Succeeds | Return value is true; Errors argument is 0 |\n| Fails | Return value is false; Errors argument contains a bitwise OR of the error codes that were generated when saving the document |\n\nYou can find the masks to check against in the swFileSaveError_e enumeration.\n\nEven if the file is saved successfully, there might be warnings or information that occur during the save that might interest you. The Warnings argument contains a bitwise OR of the warning codes that were generated when saving the document. You can find the masks to check against in the swFileSaveWarning_e enumeration.\n\n| If you do not want SOLIDWORKS to return... | Then pass in null or Nothing for... |\n|---|---|\n| Error information | Errors argument |\n| Warning information | Warnings argument |\n\nThis method results in FileSaveNotify being sent to any application listening.\n\nSee IModelDocExtension::SaveAs if this is new document, this document is to be saved to a file with a new name, or this document is to be saved to a version of a particular format.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Save File (VBA)",

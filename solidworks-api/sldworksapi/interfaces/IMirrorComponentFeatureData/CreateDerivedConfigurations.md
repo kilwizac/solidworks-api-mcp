@@ -44,8 +44,8 @@ If you set this property to false, you can also specify the following import fea
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0
 
 ## Examples
 
-See the example.
+See the IMirrorComponentFeatureData example.

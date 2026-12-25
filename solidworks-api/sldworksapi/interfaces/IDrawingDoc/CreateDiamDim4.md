@@ -39,7 +39,7 @@ SOLIDWORKS creates this type of dimension between the two points you specify. It
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

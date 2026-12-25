@@ -28,6 +28,7 @@
  ],
  "returns": "True if the bitmap is set for this control, false if not",
  "remarks": "If you are creating a PropertyManager page add-in and ColorBitmap is either invalid or has the wrong path, this method displays an alternative image and returns false.\n\nThe typical image format for the two SOLIDWORKS bitmaps is 18 x 18 pixels x 256 colors. Using this method, you can specify a bigger bitmap, e.g., 24 x 24 pixels, to get extra detail. The pixels in MaskBitmap specify transparency through shades of grey with boundaries of black pixels = 100% opaque and white pixels = 100% transparent.\n\nUse IPropertyManagerPageControl::Top to set the top of the control and use IPropertyManagerPageControl::Tip to set the ToolTip.\n\nYou can use this method before, during, or after the PropertyManager page is displayed or closed. If you use this method when the PropertyManager page is displayed, use bitmaps that are the same size.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": []
 }

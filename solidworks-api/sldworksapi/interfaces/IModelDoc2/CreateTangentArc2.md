@@ -39,7 +39,7 @@ This method can only create 2D tangent arcs. Use ISketchManager::CreateTangentAr
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

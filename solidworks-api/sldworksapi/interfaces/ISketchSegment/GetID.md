@@ -39,7 +39,7 @@ You can determine the sketch element type by using ISketchSegment::GetType.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

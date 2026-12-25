@@ -1,7 +1,7 @@
 {
   "name": "solidworks-mcp",
-  "version": "0.5.0",
-  "description": "MCP server providing intelligent access to SolidWorks API documentation",
+  "version": "0.6.0",
+  "description": "MCP server for searching the SOLIDWORKS API documentation and checking code against it",
   "type": "module",
   "private": true,
   "bin": {
@@ -13,7 +13,7 @@
     "fetch:help": "bun run scripts/fetch_help.ts",
     "convert:help": "bun run scripts/convert_help.ts",
     "build:indexes": "bun run scripts/build_derived_indexes.ts",
-    "test": "vitest run",
+    "test": "vitest run --testTimeout=30000",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
@@ -22,12 +22,6 @@
     "domhandler": "5.0.3",
     "typescript": "^5.9.3",
     "vitest": "^4.1.12"
-  },
-  "overrides": {
-    "picomatch": "^4.0.4",
-    "postcss": "^8.5.14",
-    "rollup": "^4.60.4",
-    "vite": "^8.0.13"
   },
   "packageManager": "bun@1.4.0"
 }

@@ -26,7 +26,7 @@ True to specify a single value for distance or vertex, false to not
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

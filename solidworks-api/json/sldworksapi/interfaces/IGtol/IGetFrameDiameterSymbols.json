@@ -23,6 +23,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of Booleans (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The return value should be an array of two Booleans, with the following format:\n\nretval[0] = True if the first tolerance value has a diameter symbol, false if it does not\n\nretval[1] = True if the second tolerance value has a diameter symbol, false if it does not\n\nUse this method in combination with IGtol::GetFrameSymbols2 that is used to retrieve the frame symbols.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "IGtol.GetFrameSymbols2",

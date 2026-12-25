@@ -40,7 +40,7 @@ Name of the selected document template
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP4 and later
+SOLIDWORKS 2001Plus SP4, Revision Number 10.4
 
 ## Examples
 

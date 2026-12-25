@@ -33,6 +33,7 @@
  ],
  "returns": "True if the tolerance font is set, false if not",
  "remarks": "| If UseDimension is... | Then... |\n|---|---|\n| True | The other arguments are ignored. UseScale is True. Value is 1.0. |\n| false | UseScale determines how Value is interpreted. If UseScale is..., Then Value is assumed to be the... True, scale value to use, and the height value is not changed. false, height value to use, and the scale value is not changed. |\n\nTo get the tolerance font information, use IDimensionTolerance::GetFontUseDimension, IDimensionTolerance::GetFontUseScale, IDimensionTolerance::GetFontScale, and IDimensionTolerance::GetFontHeight.\n\nThis method deals with the tolerance font information, not the fit tolerance font information. To get or set fit tolerance information, use IDimensionTolerance::GetFitFontUseDimension, IDimensionTolerance::GetFitFontUseScale, IDimensionTolerance::GetFitFontScale, IDimensionTolerance::GetFitFontHeight, and IDimensionTolerance::SetFitFont.\n\nTo see the effects of changing the tolerance font information, use IModelDoc2::GraphicsRedraw2.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": []
 }

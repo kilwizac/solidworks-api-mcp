@@ -31,7 +31,7 @@ This method corresponds to the Hold lines selection box available when creating 
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

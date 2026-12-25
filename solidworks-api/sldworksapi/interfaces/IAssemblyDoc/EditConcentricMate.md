@@ -39,11 +39,11 @@ After calling IAssemblyDoc::EditConcentricMate, call IModelDoc2::EditRebuild3.
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the examples.
+See the IAssemblyDoc::AddConcentricMateWithTolerance examples.
 
 ## See Also
 

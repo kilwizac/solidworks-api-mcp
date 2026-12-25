@@ -60,6 +60,7 @@
  ],
  "returns": "Runtime command ID if successful, -1 if unsuccessful",
  "remarks": "See Add-in Callback and Enable Methods to learn how to specify MenuCallback and MenuEnableMethod.\n\nFor information about using this method with the ISwAddin object, see Using ISwAddin to Create a SOLIDWORKS Add-in.\n\nThe bitmap must be 16w x 16h x 256 colors.\n\nYou can add a new menu item to any one of the four frames (main, part, assembly, or drawing). To do this, call this method with the appropriate argument in the DocumentType parameter. For example, if you want your menu item to be available when a part document is active, then call this method and pass swDocPART as the first argument. After you have added your menu item to the part frame, you do not need to do it again during the current SOLIDWORKS Design session. Once a part document is activated by the user, SOLIDWORKS Design automatically displays your menu item.\n\nTo add a menu separator:\n- leave the text for the menu item blank, so that the menu string for the MenuItem argument starts with the at-sign symbol (@):\n  \"@subMenuString@menuString\"\n- specify an existing method for the MenuCallback argument. This method is never called, so its implementation can be empty.\n- specify empty strings for the MenuEnableMethod, HintString, and bitmapFilePath arguments.\n\nRead about Add-in Shortcut Menus.",
+ "availability": "SOLIDWORKS 2009 FCS, Revision Number 17.0",
  "examples": [],
  "related": [
   "ISldWorks.AddMenu",

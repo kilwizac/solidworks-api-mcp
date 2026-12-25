@@ -28,6 +28,7 @@
  ],
  "returns": "True if the minimum and maximum tolerance values are set, false if not",
  "remarks": "You cannot set the dimension tolerance values if the tolerance type is swTolType_e.swTolNONE. Depending on the tolerance type, the dimension tolerance minimum and maximum values might not be visible.\n\n| To get tolerance... | Use... |\n|---|---|\n| Minimum value | IDimensionTolerance::GetMinValue |\n| Maximum value | IDimensionTolerance::GetMaxValue |\n\nTo see the effects of changing the tolerance values, call IModelDoc2::GraphicsRedraw2.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": []
 }

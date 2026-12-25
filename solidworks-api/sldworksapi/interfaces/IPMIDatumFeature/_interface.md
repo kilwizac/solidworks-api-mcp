@@ -17,7 +17,7 @@ A PMI datum consists of a label in a square or round symbol. Leader and text are
 
 ## Examples
 
-See the example.
+See the IAnnotation::GetPMIData example.
 
 ## Accessors
 

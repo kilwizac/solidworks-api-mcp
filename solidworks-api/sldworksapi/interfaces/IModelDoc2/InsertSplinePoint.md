@@ -27,7 +27,7 @@ void InsertSplinePoint(System.Double X, System.Double Y, System.Double Z)
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

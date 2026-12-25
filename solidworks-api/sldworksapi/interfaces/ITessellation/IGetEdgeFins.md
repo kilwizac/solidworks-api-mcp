@@ -33,7 +33,7 @@ See In-process Methods for details about this type of method.
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

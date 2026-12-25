@@ -27,7 +27,7 @@ void SetEntryText(System.Int32 Row, System.Int32 Col, System.String TextIn)
 
 ## Availability
 
-SOLIDWORKS 2000 SP1 and later
+SOLIDWORKS 2000 SP01, Revision Number 8.1
 
 ## See Also
 

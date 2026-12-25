@@ -29,4 +29,4 @@ A drawing view can have several breaks. To get all of the breaks in a drawing vi
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

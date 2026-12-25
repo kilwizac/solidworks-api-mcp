@@ -30,4 +30,4 @@ void GetInferencePoints(System.Object pDoc, System.Int32 SelPosX, System.Int32 S
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

@@ -39,4 +39,4 @@ This method was designed to be used with the ISldWorks event DocumentConversionN
 
 ## Availability
 
-SOLIDWORKS 1999 SP1 and later
+SOLIDWORKS 99 SP1, datecode 1999229

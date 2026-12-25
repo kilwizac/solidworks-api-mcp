@@ -32,7 +32,7 @@ The sketch is translated from the XY start point position to the XY end point po
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

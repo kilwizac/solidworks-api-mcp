@@ -32,7 +32,7 @@ To get the display title of lightweight assembly components, use IComponent2::Di
 
 ## Availability
 
-SOLIDWORKS 2020 SP4 and later
+SOLIDWORKS 2020 SP4, Revision Number 28.4
 
 ## See Also
 

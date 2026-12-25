@@ -27,7 +27,7 @@ void SetColorRefAtIndex(System.Int32 Index, System.Int32 ColorRef, System.Int32 
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

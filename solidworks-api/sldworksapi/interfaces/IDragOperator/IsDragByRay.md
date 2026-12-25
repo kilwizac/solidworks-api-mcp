@@ -33,4 +33,4 @@ NOTE: IDragOperator does not define the drag ray; it only performs drag-by-trans
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

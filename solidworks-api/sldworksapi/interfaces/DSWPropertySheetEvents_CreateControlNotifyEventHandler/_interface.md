@@ -34,4 +34,4 @@ If developing a C++ application, use swPropertySheetCreateControlNotify to regis
 
 ## Availability
 
-SOLIDWORKS 2004 SP5 and later
+SOLIDWORKS 2004 SP5, Revision Number 12.5

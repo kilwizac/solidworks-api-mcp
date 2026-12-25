@@ -62,112 +62,108 @@ The following code snippets demonstrate, in four languages, how to calculate the
 
 ## VBA
 
+```
 Option Explicit
-
 Sub main()
-
-Dim SwApp As SldWorks.SldWorks
-Dim COSMOSWORKS As Object
-Dim COSMOSObject As Object
-Dim swVersion As Long
-Dim cwVersion As Long
-Dim cwProgID As String
-
-...
-
-'Connect to SOLIDWORKS
-
-If SwApp Is Nothing Then Set SwApp = Application.SldWorks
-
-'Determine host SOLIDWORKS major version
-swVersion = Left(SwApp.RevisionNumber, 2)
-
-'Calculate the version-specific ProgID of the Simulation add-in that is compatible with this version of SOLIDWORKS
-cwVersion = swVersion - 15
-cwProgID = "SldWorks.Simulation." & cwVersion
-Debug.Print (cwProgID)
-
-'Get the SOLIDWORKS Simulation object
-
-Set COSMOSObject = SwApp.GetAddInObject(cwProgID)
-If COSMOSObject Is Nothing Then ErrorMsg SwApp, "COSMOSObject object not found", True
-
-Set COSMOSWORKS = COSMOSObject.COSMOSWORKS
-If COSMOSWORKS Is Nothing Then ErrorMsg SwApp, "COSMOSWORKS object not found", True
-
-'Open the active document and use the COSMOSWORKS API
+   Dim SwApp As SldWorks.SldWorks
+   Dim COSMOSWORKS As Object
+   Dim COSMOSObject As Object
+   Dim swVersion As Long
+   Dim cwVersion As Long
+   Dim cwProgID As String
+```
 
 ...
 
+```
+   'Connect to SOLIDWORKS
+    If SwApp Is Nothing Then Set SwApp = Application.SldWorks
+   'Determine host SOLIDWORKS major version
+    swVersion  = Left(SwApp.RevisionNumber, 2)
+
+   'Calculate the version-specific ProgID of the Simulation add-in that is compatible with this version of SOLIDWORKS
+    cwVersion  =  swVersion  -  15
+    cwProgID  =  "SldWorks.Simulation." & cwVersion
+    Debug.Print (cwProgID)
+
+   'Get the SOLIDWORKS Simulation object
+    Set COSMOSObject = SwApp.GetAddInObject(cwProgID)
+    If COSMOSObject Is Nothing Then ErrorMsg SwApp, "COSMOSObject object not found", True
+    Set COSMOSWORKS = COSMOSObject.COSMOSWORKS
+    If COSMOSWORKS Is Nothing Then ErrorMsg SwApp, "COSMOSWORKS object not found", True
+   'Open the active document and use the COSMOSWORKS API
+```
+
+...
+
+```
 End Sub
+```
 
 ## VB.NET
 
+```
 Partial Class SolidWorksMacro
-Public Sub main()
+    Public Sub main()
 
-Dim COSMOSWORKS As Object
-Dim COSMOSObject As Object
-Dim swVersion As Integer
-Dim cwVersion As Integer
-Dim cwProgID As String
-
+        Dim COSMOSWORKS As Object
+        Dim COSMOSObject As Object
+        Dim swVersion As Integer
+        Dim cwVersion As Integer
+        Dim cwProgID As String
 ...
+        'Determine host SOLIDWORKS major version
+        swVersion = Convert.ToInt32(swApp.RevisionNumber().Substring(0, 2))
 
-'Determine host SOLIDWORKS major version
-swVersion = Convert.ToInt32(swApp.RevisionNumber().Substring(0, 2))
+        'Calculate the version-specific ProgID of the Simulation add-in that is compatible with this version of SOLIDWORKS
+        cwVersion = swVersion - 15
+        cwProgID = String.Format("SldWorks.Simulation.{0}", cwVersion)
+        Debug.Print(cwProgID)
 
-'Calculate the version-specific ProgID of the Simulation add-in that is compatible with this version of SOLIDWORKS
-cwVersion = swVersion - 15
-cwProgID = String.Format("SldWorks.Simulation.{0}", cwVersion)
-Debug.Print(cwProgID)
+        'Get the SOLIDWORKS Simulation object
+        COSMOSObject = swApp.GetAddInObject(cwProgID)
+        If COSMOSObject Is Nothing Then ErrorMsg(swApp, "COSMOSObject object not found", True)
+        COSMOSWORKS = COSMOSObject.CosmosWorks
+        If COSMOSWORKS Is Nothing Then ErrorMsg(swApp, "COSMOSWORKS object not found", True)
 
-'Get the SOLIDWORKS Simulation object
-COSMOSObject = swApp.GetAddInObject(cwProgID)
-If COSMOSObject Is Nothing Then ErrorMsg(swApp, "COSMOSObject object not found", True)
-COSMOSWORKS = COSMOSObject.CosmosWorks
-If COSMOSWORKS Is Nothing Then ErrorMsg(swApp, "COSMOSWORKS object not found", True)
-
-'Open the active document and use the COSMOSWORKS API
-
+        'Open the active document and use the COSMOSWORKS API
 ...
+    End Sub
 
-End Sub
-
-''' <summary>
-''' The SldWorks swApp variable is pre-assigned for you.
-''' </summary>
-Public swApp As SldWorks
+    ''' <summary>
+    ''' The SldWorks swApp variable is pre-assigned for you.
+    ''' </summary>
+    Public swApp As SldWorks
 End Class
+```
 
 ## C#
 
+```
 partial class SolidWorksMacro
 {
-public void Main()
-{
-dynamic COSMOSWORKS = default(dynamic);
-dynamic COSMOSObject = default(dynamic);
-
+        public void Main()
+        {
+            dynamic COSMOSWORKS = default(dynamic);
+            dynamic COSMOSObject = default(dynamic);
 ...
+            // Determine host SOLIDWORKS major version
+            int swVersion = Convert.ToInt32(swApp.RevisionNumber().Substring(0, 2));
 
-// Determine host SOLIDWORKS major version
-int swVersion = Convert.ToInt32(swApp.RevisionNumber().Substring(0, 2));
+            // Calculate the version-specific ProgID of the Simulation add-in that is compatible with this version of SOLIDWORKS
+            int cwVersion = swVersion - 15;
+            String cwProgID = String.Format("SldWorks.Simulation.{0}", cwVersion);
+            Debug.Print(cwProgID);
 
-// Calculate the version-specific ProgID of the Simulation add-in that is compatible with this version of SOLIDWORKS
-int cwVersion = swVersion - 15;
-String cwProgID = String.Format("SldWorks.Simulation.{0}", cwVersion);
-Debug.Print(cwProgID);
+            // Get the SOLIDWORKS Simulation object
+            COSMOSObject = swApp.GetAddInObject(cwProgID);
+            if (COSMOSObject == null) ErrorMsg(swApp, "COSMOSObject object not found", true);
+            COSMOSWORKS = COSMOSObject.CosmosWorks;
+            if (COSMOSWORKS == null) ErrorMsg(swApp, "COSMOSWORKS object not found", true);
 
-// Get the SOLIDWORKS Simulation object
-COSMOSObject = swApp.GetAddInObject(cwProgID);
-if (COSMOSObject == null) ErrorMsg(swApp, "COSMOSObject object not found", true);
-COSMOSWORKS = COSMOSObject.CosmosWorks;
-if (COSMOSWORKS == null) ErrorMsg(swApp, "COSMOSWORKS object not found", true);
-
-// Open the active document and use the COSMOSWORKS API
-
+            // Open the active document and use the COSMOSWORKS API
 ...
+```
 
 }
 
@@ -179,107 +175,106 @@ public SldWorks swApp;
 
 ## Unmanaged C++ COM
 
+```
 #include "stdafx.h"
 #include <string>
-#import "sldworks.tlb" raw_interfaces_only, raw_native_types, no_namespace, named_guids // SOLIDWORKS type library
-#import "swconst.tlb" raw_interfaces_only, raw_native_types, no_namespace, named_guids // SOLIDWORKS constants type library
-#import "cosworks.tlb" raw_interfaces_only, raw_native_types, no_namespace, named_guids // SOLIDWORKS Simulation type library
+#import "sldworks.tlb" raw_interfaces_only, raw_native_types, no_namespace, named_guids  // SOLIDWORKS type library
+#import "swconst.tlb" raw_interfaces_only, raw_native_types, no_namespace, named_guids   // SOLIDWORKS constants type library
+#import "cosworks.tlb" raw_interfaces_only, raw_native_types, no_namespace, named_guids   // SOLIDWORKS Simulation type library
 
 using namespace std;
 
 int _tmain(int argc, _TCHAR* argv[])
 {
 
-// Initialize COM
-// Do this before using ATL smart pointers so that
-// COM is available
-CoInitialize(NULL);
+    // Initialize COM
+    // Do this before using ATL smart pointers so that
+    // COM is available
+    CoInitialize(NULL);
 
-// Use a block so that the smart pointers are destructed when
-// the scope of this block is exited
-{
-// Use ATL smart pointers
-CComPtr<ISldWorks> pSwApp;
-CComPtr<ICosmosWorks> pCOSMOSWORKS;
-CComPtr<IDispatch> pCOSMOSDispatch;
-CComPtr<ICwAddincallback> pCOSMOSObject;
-CComPtr<IDispatch> pDispatchSafeArray = NULL;
-CComPtr<ISafeArrayUtility> pSwSafeArray = NULL;
-HRESULT hres;
+    // Use a block so that the smart pointers are destructed when
+    // the scope of this block is exited
+    {
+        // Use ATL smart pointers
+        CComPtr<ISldWorks>  pSwApp;
+        CComPtr<ICosmosWorks> pCOSMOSWORKS;
+        CComPtr<IDispatch> pCOSMOSDispatch;
+        CComPtr<ICwAddincallback> pCOSMOSObject;
+        CComPtr<IDispatch> pDispatchSafeArray = NULL;
+        CComPtr<ISafeArrayUtility> pSwSafeArray = NULL;
+        HRESULT hres;
 
-if (pSwApp.CoCreateInstance(__uuidof(SldWorks), NULL, CLSCTX_LOCAL_SERVER) != S_OK) {
-return(0);
+        if (pSwApp.CoCreateInstance(__uuidof(SldWorks), NULL, CLSCTX_LOCAL_SERVER) != S_OK) {
+            return(0);
+        }
+        if (pSwApp.CoCreateInstance(__uuidof(ICosmosWorks), NULL, CLSCTX_LOCAL_SERVER) != S_OK) {
+            return(0);
+        }
+        if (pSwApp.CoCreateInstance(__uuidof(IDispatch), NULL, CLSCTX_LOCAL_SERVER) != S_OK) {
+            return(0);
+        }
+        if (pSwApp.CoCreateInstance(__uuidof(ICwAddincallback), NULL, CLSCTX_LOCAL_SERVER) != S_OK) {
+            return(0);
+        }
+
+        hres = pSwApp->GetSafeArrayUtility(&pDispatchSafeArray);
+        hres = pDispatchSafeArray.QueryInterface<ISafeArrayUtility>(&pSwSafeArray);
+
+        // Determine host SOLIDWORKS major version
+        USES_CONVERSION;
+        CComBSTR bstrNum;
+        std::string strNum;
+        char *buffer;
+
+        pSwApp->RevisionNumber(&bstrNum);
+        strNum = W2A(bstrNum);
+        long m_swMajNum = strtol(strNum.c_str(), &buffer, 10);
+
+        // Calculate the version-specific ProgID of the Simulation add-in that is compatible with this version of SOLIDWORKS
+        long cwVersion;
+        cwVersion = m_swMajNum - 15;
+        CComBSTR cwProgID;
+        CComBSTR strVersion;
+        wchar_t temp_str[11];
+        _itow_s(cwVersion, temp_str, 10);
+        strVersion = SysAllocString(temp_str);
+        cwProgID = OLESTR("SldWorks.Simulation.");
+        strVersion = cwProgID.Append(strVersion);
+
+        // Get the SOLIDWORKS Simulation object
+        pSwApp->GetAddInObject(strVersion, &pCOSMOSDispatch);
+
+        if (pCOSMOSDispatch == NULL) {
+            CComBSTR msg;
+            msg = (OLESTR("COSMOSObject object not found: "));
+            long res;
+            pSwApp->SendMsgToUser2(msg, 0, 0, &res);
+        }
+
+        hres = pCOSMOSDispatch->QueryInterface(__uuidof(CwAddincallback),(void**)&pCOSMOSObject);
+        pCOSMOSObject->get_CosmosWorks(&pCOSMOSWORKS);
+
+        if (pCOSMOSWORKS == NULL) {
+            CComBSTR msg;
+            msg = (OLESTR("COSMOSWORKS object not found: "));
+            long res;
+            pSwApp->SendMsgToUser2(msg, 0, 0, &res);
+        }
+
+        // Open the active document and use the COSMOSWORKS API
+        . . .
+
+    }
+    // ATL smart pointers are destructed so that all COM objects
+    // held on to are released
+    // Shut down COM because you no longer need it
+
+    // Stop COM
+    CoUninitialize();
+
+    return(0);
 }
-if (pSwApp.CoCreateInstance(__uuidof(ICosmosWorks), NULL, CLSCTX_LOCAL_SERVER) != S_OK) {
-return(0);
-}
-if (pSwApp.CoCreateInstance(__uuidof(IDispatch), NULL, CLSCTX_LOCAL_SERVER) != S_OK) {
-return(0);
-}
-if (pSwApp.CoCreateInstance(__uuidof(ICwAddincallback), NULL, CLSCTX_LOCAL_SERVER) != S_OK) {
-return(0);
-}
-
-hres = pSwApp->GetSafeArrayUtility(&pDispatchSafeArray);
-hres = pDispatchSafeArray.QueryInterface<ISafeArrayUtility>(&pSwSafeArray);
-
-// Determine host SOLIDWORKS major version
-USES_CONVERSION;
-CComBSTR bstrNum;
-std::string strNum;
-char *buffer;
-
-pSwApp->RevisionNumber(&bstrNum);
-strNum = W2A(bstrNum);
-long m_swMajNum = strtol(strNum.c_str(), &buffer, 10);
-
-// Calculate the version-specific ProgID of the Simulation add-in that is compatible with this version of SOLIDWORKS
-long cwVersion;
-cwVersion = m_swMajNum - 15;
-CComBSTR cwProgID;
-CComBSTR strVersion;
-wchar_t temp_str[11];
-_itow_s(cwVersion, temp_str, 10);
-strVersion = SysAllocString(temp_str);
-cwProgID = OLESTR("SldWorks.Simulation.");
-strVersion = cwProgID.Append(strVersion);
-
-// Get the SOLIDWORKS Simulation object
-pSwApp->GetAddInObject(strVersion, &pCOSMOSDispatch);
-
-if (pCOSMOSDispatch == NULL) {
-CComBSTR msg;
-msg = (OLESTR("COSMOSObject object not found: "));
-long res;
-pSwApp->SendMsgToUser2(msg, 0, 0, &res);
-}
-
-hres = pCOSMOSDispatch->QueryInterface(__uuidof(CwAddincallback),(void**)&pCOSMOSObject);
-pCOSMOSObject->get_CosmosWorks(&pCOSMOSWORKS);
-
-if (pCOSMOSWORKS == NULL) {
-CComBSTR msg;
-msg = (OLESTR("COSMOSWORKS object not found: "));
-long res;
-pSwApp->SendMsgToUser2(msg, 0, 0, &res);
-}
-
-// Open the active document and use the COSMOSWORKS API
-
-...
-
-}
-
-// ATL smart pointers are destructed so that all COM objects
-// held on to are released
-// Shut down COM because you no longer need it
-
-// Stop COM
-CoUninitialize();
-
-return(0);
-
-}
+```
 
 See Accessing SOLIDWORKS Objects.
 

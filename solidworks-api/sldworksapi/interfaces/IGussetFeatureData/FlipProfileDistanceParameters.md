@@ -26,4 +26,4 @@ True to flip Profile Distance 1 and Profile Distance 2 parameters, false to not
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

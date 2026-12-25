@@ -41,7 +41,7 @@ Visual Basic and C++ Dispatch applications should use this method instead of usi
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

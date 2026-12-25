@@ -31,7 +31,7 @@ void SketchRectangle(System.Double Val1, System.Double Val2, System.Double Z1, S
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

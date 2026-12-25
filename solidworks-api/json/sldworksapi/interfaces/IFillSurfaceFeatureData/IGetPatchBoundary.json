@@ -28,6 +28,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of entities used to define the patch boundary of size Count\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported",
  "remarks": "Call IFillSurfaceFeatureData::GetPatchBoundaryCount before calling this method.\n\nIFillSurfaceFeatureData::GetCurvatureControl uses the return value as input, so call IFillSurfaceFeatureData::IGetPatchBoundary before calling IFillSurfaceFeatureData::GetCurvatureControl.\n\nSee Accessing Selections that Define Features for additional details on using this method.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [],
  "related": [
   "IFillSurfaceFeatureData.GetAlternateFace",

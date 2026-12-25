@@ -27,7 +27,7 @@ void GetInfo(System.Object VariantArray, out System.Int32 Count, out System.Int3
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## See Also
 

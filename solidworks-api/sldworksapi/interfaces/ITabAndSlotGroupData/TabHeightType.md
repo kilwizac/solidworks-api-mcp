@@ -33,4 +33,4 @@ If you set this property to swTabSlotFeatureHeightType_e:
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

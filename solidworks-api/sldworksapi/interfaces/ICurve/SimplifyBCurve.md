@@ -29,7 +29,7 @@ Pointer to simplified b-curve
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, revision Number 14.0
 
 ## See Also
 

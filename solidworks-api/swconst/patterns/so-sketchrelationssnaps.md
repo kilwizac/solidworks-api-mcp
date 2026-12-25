@@ -10,7 +10,9 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the dialog corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the dialog, but are now obsolete and replaced by the specified system-level snap-related enumerator.
 
-| Setting | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+[Picture on the help page: SO_Sketch-RelationsSnaps.gif]
+
+| Setting | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | Enable snapping | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swSketchInference); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swSketchInference, <OnFlag>) | Boolean value | Specifies whether to enable snapping |
 | Snap to model geometry | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swSketchInferFromModel); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swSketchInferFromModel, <OnFlag>) | Boolean value | Specifies whether to display inferencing lines that relate to lines and vertices of underlying model when sketching on face of extruded part |

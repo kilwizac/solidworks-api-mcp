@@ -17,4 +17,4 @@ This interface and ISwAddin are implemented in add-ins of SOLIDWORKS Partners wh
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+Listed as new in SOLIDWORKS 2021 SP0 by the release notes.

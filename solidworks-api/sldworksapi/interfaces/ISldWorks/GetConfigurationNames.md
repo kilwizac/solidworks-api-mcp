@@ -29,7 +29,7 @@ Array of strings containing the names of the configurations in this SOLIDWORKS D
 
 ## Availability
 
-SOLIDWORKS 2003 SP1 and later
+SOLIDWORKS 2003 SP1, Revision Number 11.1
 
 ## Examples
 

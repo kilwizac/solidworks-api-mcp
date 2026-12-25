@@ -23,7 +23,7 @@
   }
  ],
  "returns": "Array values containing the x,y,z value and derivative of the edge (see Remarks)",
- "remarks": "Use IEdge::GetCurveParams2 or IEdge::IGetCurveParams2 to determine the valid parameter range for this method.\n\nThis OLE implementation of this method returns an array of doubles as follows:\n\n[ PointX, PointY, PointZ, TangentX, TangentY, TangentZ, Success ]\n\nwhere the point values are in meters and Success is True if successful and false if not.\n\nThe return value for the COM implementation is different. To determine success, check the HRESULT return value. The array is as follows:\n\n[ PointX, PointY, PointZ, TangentX, TangentY, TangentZ ]\n\nwhere the point values are specified in meters.",
+ "remarks": "Use IEdge::GetCurveParams2 or IEdge::IGetCurveParams2 to determine the valid parameter range for this method.\n\nThis OLE implementation of this method returns an array of doubles as follows:\n\n```\n[ PointX, PointY, PointZ, TangentX, TangentY, TangentZ, Success ]\n```\n\nwhere the point values are in meters and Success is True if successful and false if not.\n\nThe return value for the COM implementation is different. To determine success, check the HRESULT return value. The array is as follows:\n\n```\n[ PointX, PointY, PointZ, TangentX, TangentY, TangentZ ]\n```\n\nwhere the point values are specified in meters.",
  "examples": [
   {
    "title": "Select Tangent Edges Via Iteration (VBA)",

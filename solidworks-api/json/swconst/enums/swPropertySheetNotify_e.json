@@ -37,6 +37,6 @@
    "description": "OnOKNotify"
   }
  ],
- "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports property sheet events (e.g., SwPropertySheet.h), include:\n\nBEGIN_SINK_MAP(CSwPropertySheet)\n\nSINK_ENTRY_EX(ID_SWPROPERTYSHEET_EVENTS, DIID_DSwPropertySheetEvents, swPropertySheetCreateControlNotify, CreateControlNotify)\n\nSINK_ENTRY_EX(ID_SWPROPERTYSHEET_EVENTS, DIID_DSwPropertySheetEvents, swPropertySheetDestroyNotify, DestroyNotify)\n\nEND_SINK_MAP()\n\nIf developing a C++ application, use these enumerators to register for notifications for ISWPropertySheet events.",
+ "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports property sheet events (e.g., SwPropertySheet.h), include:\n\n```\nBEGIN_SINK_MAP(CSwPropertySheet)\nSINK_ENTRY_EX(ID_SWPROPERTYSHEET_EVENTS, DIID_DSwPropertySheetEvents, swPropertySheetCreateControlNotify, CreateControlNotify)\nSINK_ENTRY_EX(ID_SWPROPERTYSHEET_EVENTS, DIID_DSwPropertySheetEvents, swPropertySheetDestroyNotify, DestroyNotify)\nEND_SINK_MAP()\n```\n\nIf developing a C++ application, use these enumerators to register for notifications for ISWPropertySheet events.",
  "related": []
 }

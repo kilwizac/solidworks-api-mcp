@@ -34,4 +34,4 @@ This method does not work for sheet bodies.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14

@@ -26,8 +26,8 @@ Display mode as defined in swDisplayMode_e
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 
-See the examples.
+See the IView3D examples.

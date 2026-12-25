@@ -27,4 +27,4 @@ If developing a C++ application, use swPartAutoSaveNotify to register for this n
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

@@ -8,9 +8,15 @@ categories: [documents]
 
 For drawings:
 
+[Picture on the help page: DP_SheetMetal.gif]
+
 For assemblies:
 
+[Picture on the help page: DP_SheetMetal_Asm.gif]
+
 For parts:
+
+[Picture on the help page: DP_SheetMetal_Parts.gif]
 
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|

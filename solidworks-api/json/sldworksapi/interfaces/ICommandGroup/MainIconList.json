@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Array of strings of the paths for the icons for the buttons for this CommandGroup (see Remarks)",
  "remarks": "This property supports scaling for high resolution screens with high resolution operating system scaling options.\n\nThe array of strings for the paths to the image files can contain icons of the following sizes:\n- 20 x 20 pixels\n- 32 x 32 pixels\n- 40 x 40 pixels\n- 64 x 64 pixels\n- 96 x 96 pixels\n- 128 x128 pixels\n\nEach image file (.bmp or .png) contains a single icon. Each icon should use a 256-color palette.\n\nThe order in which you specify the icons must be the same for this property and ICommandGroup::IconList. For example, if you specify an array of paths to 20 x 20 pixels, 32 x 32 pixels, and 40 x 40 pixels icons for this property, then you must specify an array of paths to 20 x 20 pixels, 32 x 32 pixels, and 40 x 40 pixels icons for ICommandGroup::IconList.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Create Flyouts in the CommandManager (C#)",

@@ -35,6 +35,7 @@
  ],
  "returns": "Number of objects selected in the model",
  "remarks": "If this now obsolete method is used to populate a selection box in a PropertyManager page, then IPropertyManagerPage2Handler9::OnSubmitSelection only fires when set to true and ISelectData::Mark is set to 0.\n\nUse IModelDocExtension::MultiSelect2 if you need IPropertyManagerPage2Handler9::OnSubmitSelection to fire when set to true and ISelectData::Mark is set to either a 0 or non-0 value.\n\nThe Callout property of the ISelectData object is not used by this method.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "IModelDocExtension.IMultiSelect",

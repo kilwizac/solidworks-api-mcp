@@ -62,7 +62,7 @@ Instead of using this method, you can pass an array of faces to IFeatureManager:
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

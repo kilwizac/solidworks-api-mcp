@@ -29,7 +29,7 @@ The doubles at indexes 0, 1, and 2 are the starting point of the projection arro
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

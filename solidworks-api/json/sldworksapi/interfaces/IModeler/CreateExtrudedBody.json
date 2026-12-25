@@ -34,6 +34,7 @@
  ],
  "returns": "Temporary extruded body",
  "remarks": "Before calling this method:\n1. Call IModeler::CreateArc, IModeler::ICreateArc, IModeler::CreateEllipse, IModeler::ICreateEllipse, IModeler::CreateLine, or IModeler::ICreateLine to create curves that define the profile of the body that you want to extrude.\n2. Call ICurve::CreateTrimmedCurve2 to trim the curves of arcs and lines only.\n3. Call ISurface::CreateTrimmedSheet4 or ISurface::ICreateTrimmedSheet4 to create the profile body, passing in either trimmed arcs and lines or untrimmed elliptical curves.\n4. Set SheetBody to the profile body.\n\nAfter calling this method, call IBody2::Display3 to display the extrusion.",
+ "availability": "SOLIDWORKS 2006 SP2, Revision Number 14.2",
  "examples": [
   {
    "title": "Create Temporary Elliptical Extrusion (C#)",

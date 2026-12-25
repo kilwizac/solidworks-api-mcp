@@ -437,6 +437,6 @@
    "description": "WeldmentCutListUpdatePostNotify"
   }
  ],
- "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object. For example:\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports part events (e.g., PartDoc.h), include:\n\nBEGIN_SINK_MAP(CSwPart)\n\nSINK_ENTRY_EX(ID_PARTDOC_EVENTS, DIID_DPartDocEvents, swPartDestroyNotify, DestroyNotify)\n\nSINK_ENTRY_EX(ID_PARTDOC_EVENTS, DIID_DPartDocEvents, swPartNewSelectionNotify, NewSelectionNotify)\n\nEND_SINK_MAP()\n\nIf developing a C++ application, use these enumerators to register for notifications for IPartDoc events.",
+ "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object. For example:\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports part events (e.g., PartDoc.h), include:\n\n```\nBEGIN_SINK_MAP(CSwPart)\nSINK_ENTRY_EX(ID_PARTDOC_EVENTS, DIID_DPartDocEvents, swPartDestroyNotify, DestroyNotify)\nSINK_ENTRY_EX(ID_PARTDOC_EVENTS, DIID_DPartDocEvents, swPartNewSelectionNotify, NewSelectionNotify)\nEND_SINK_MAP()\n```\n\nIf developing a C++ application, use these enumerators to register for notifications for IPartDoc events.",
  "related": []
 }

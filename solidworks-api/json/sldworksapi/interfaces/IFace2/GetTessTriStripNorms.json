@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Array that contains the tristrip normals (see Remarks)",
  "remarks": "The format of the returned data is:\n\nDWORD NumStrips\n\nDWORD [VertexPerStrip]\n\nFloat [Normals]\n\nwhere:\n- NumStrips = Number of strips on a particular face\n- VertexPerStrip = Array containing the number of vertex points on each face strip\n- Normals = Array of X,Y,Z normal components for each vertex on each face strip",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IFace2.IGetTessTriStripNorms",

@@ -3,15 +3,24 @@ import type { AnyNode, Element } from "domhandler";
 
 /** Turns the HTML of the help pages into the markdown the corpus holds. */
 
-const SKIPPED = new Set(["script", "style", "form", "xml", "img", "input", "colgroup", "col"]);
+const SKIPPED = new Set(["script", "style", "form", "xml", "input", "colgroup", "col"]);
 const BLOCKS = new Set([
   "address", "blockquote", "center", "dd", "div", "dl", "dt", "fieldset", "h1", "h2", "h3", "h4", "h5", "h6", "hr",
-  "p", "section", "article", "main",
+  "p", "pre", "section", "article", "main",
 ]);
 
 function isElement(node: AnyNode): node is Element {
   return node.type === "tag";
 }
+
+/** Classes of paragraphs that each hold a line of code, unless a font or a whole sentence tells otherwise. */
+const CODE_CLASS = /\b(?:apicode|codeplain)\b/i;
+const TEXT_FONT = /verdana|sans-serif/i;
+const SENTENCE = /^(?:[A-Za-z][^\s;=]* ){4}[^;={}]*[.:]$/;
+/** The buttons and arrows around a page, as opposed to the pictures in it. */
+const PAGE_CONTROLS = /(?:^|\/)dotnetimages\/|\b(?:collapse|expand|copycode\w*|drpdown\w*)\.gif$/i;
+/** Letters that the Symbol font shows as something else. */
+const SYMBOL_FONT: Record<string, string> = { p: "π" };
 
 /** Collapses whitespace. A no-break space is just a space here: the pages are full of stray ones. */
 export function cleanText(text: string): string {
@@ -21,9 +30,20 @@ export function cleanText(text: string): string {
 /** Text of one table cell on one line; a table inside it becomes a listing. */
 function escapeCell(text: string): string {
   return text
+    .replace(/^```\n?/gm, "")
+    .trim()
     .replace(/^\|(?:---\|)+\n?/gm, "")
     .replace(/^\| (.*) \|$/gm, (_row, cells: string) => cells.split(" | ").filter((cell) => cell.trim()).join(", "))
-    .replace(/^(?:- |\d+\. )/, "").replace(/\n+(?:- |\d+\. )?/g, "; ").replace(/([:;,.]) *; /g, "$1 ").replaceAll("|", "\\|").trim();
+    .replace(/^(?:- |(?:\d+|[a-z])\. )/, "")
+    .replace(/\n+(or|and)\n+/g, " $1 ")
+    // A line that goes on in lowercase, or after VB's " _", was only broken to fit.
+    .replace(/(?<=\w)\n(?=[a-z(])/g, " ")
+    .replace(/(?<=\b(?:an?|and|by|for|in|is|of|or|the|to|with))\n(?=\w)/g, " ")
+    .replace(/ _\n/g, " _ ")
+    .replace(/\n+(?:- |(?:\d+|[a-z])\. )?/g, "; ")
+    .replace(/([:;,.]) *; /g, "$1 ")
+    .replaceAll("|", "\\|")
+    .trim();
 }
 
 interface Cell {
@@ -31,6 +51,17 @@ interface Cell {
   isHeading: boolean;
   span: number;
   rows: number;
+}
+
+/** The lists in an element that holds nothing else: a list itself, or an item that only sets them in. */
+function sublistsOf(element: Element): Element[] {
+  const isList = ({ name }: Element): boolean => name === "ul" || name === "ol";
+  if (isList(element)) {
+    return [element];
+  }
+  const content = element.children.filter(isElement);
+  const hasText = element.children.some((node) => node.type === "text" && cleanText(node.data) !== "");
+  return element.name === "li" && !hasText && content.every(isList) ? content : [];
 }
 
 /** A longer cell isn't repeated in the rows it spans. */
@@ -41,6 +72,8 @@ class Converter {
   private inline = "";
   /** Whether the last block is made of list items without a list. */
   private isOpenList = false;
+  /** Empty lines since the last line of code, for when more code follows. */
+  private codeGap = 0;
 
   constructor(private readonly $: CheerioAPI) {}
 
@@ -68,37 +101,81 @@ class Converter {
 
   private list(element: Element): string {
     let position = Number(element.attribs.start ?? 1);
+    const isLettered = element.attribs.type === "a" || /lower-alpha/i.test(element.attribs.style ?? "");
     const lines: string[] = [];
     const indent = (text: string, width: number): string => text.replace(/\n{2,}/g, "\n").replace(/\n/g, `\n${" ".repeat(width)}`);
-    for (const child of element.children) {
-      if (!isElement(child)) {
-        // Text between items belongs to the item before.
-        const text = child.type === "text" ? cleanText(child.data) : "";
-        if (text) {
-          lines.push(lines.length > 0 ? `  ${text}` : text);
-        }
-        continue;
-      }
-      const isNestedList = child.name === "ul" || child.name === "ol";
-      const text = isNestedList ? this.list(child) : this.nested(child.name === "li" ? child.children : [child]);
-      if (!text) {
-        continue;
-      }
-      if (isNestedList) {
-        lines.push(text.replace(/^/gm, "  "));
-        continue;
-      }
-      if (child.name !== "li") {
-        // A note between two steps isn't a step.
+    let between: AnyNode[] = [];
+    // A note between two steps isn't a step: it belongs to the one before.
+    const flushBetween = (): void => {
+      const text = this.nested(between);
+      between = [];
+      if (text) {
         lines.push(lines.length > 0 ? `  ${indent(text, 2)}` : text);
+      }
+    };
+    for (const child of element.children) {
+      const sublists = isElement(child) ? sublistsOf(child) : [];
+      if (!isElement(child) || (child.name !== "li" && sublists.length === 0)) {
+        between.push(child);
         continue;
       }
-      position = Number(child.attribs.value) || position;
-      const marker = element.name === "ol" ? `${position}. ` : "- ";
-      position += 1;
-      lines.push(marker + indent(text, marker.length));
+      flushBetween();
+      if (sublists.length > 0) {
+        lines.push(...sublists.map((list) => this.list(list).replace(/^/gm, "  ")).filter((text) => text.trim()));
+        continue;
+      }
+      const text = this.nested(child.children);
+      if (text) {
+        position = Number(child.attribs.value) || position;
+        const label = isLettered ? String.fromCharCode(96 + position) : String(position);
+        const marker = element.name === "ol" ? `${label}. ` : "- ";
+        position += 1;
+        lines.push(marker + indent(text, marker.length));
+      }
     }
+    flushBetween();
     return lines.join("\n");
+  }
+
+  /** Adds lines of code, to the listing before them if nothing is in between. */
+  private code(text: string, gap: number): void {
+    const previous = this.blocks.at(-1);
+    this.codeGap = 0;
+    if (previous?.startsWith("```")) {
+      this.blocks.splice(-1, 1, `${previous.slice(0, -3)}${"\n".repeat(gap)}${text}\n\`\`\``);
+    } else {
+      this.blocks.push(`\`\`\`\n${text}\n\`\`\``);
+    }
+  }
+
+  private isCode(element: Element): boolean {
+    if (SENTENCE.test(cleanText(this.$(element).text()))) {
+      return false;
+    }
+    if (element.name === "pre" || CODE_CLASS.test(element.attribs.class ?? "")) {
+      return element.name === "pre" || !TEXT_FONT.test(this.$(element).html() ?? "");
+    }
+    const other = this.$(element).clone();
+    other.find("[style*='Courier'], [face*='Courier']").remove();
+    return /courier/i.test(element.attribs.style ?? "") || (cleanText(other.text()) === "" && cleanText(this.$(element).text()) !== "");
+  }
+
+  /** A paragraph of code: its line breaks are <br>, its indentation no-break spaces. */
+  private codeParagraph(element: Element): string {
+    const read = (nodes: readonly AnyNode[]): string =>
+      nodes
+        .map((node) => {
+          if (node.type === "text") {
+            return node.data.replace(/[ \t\r\n]+/g, " ");
+          }
+          return isElement(node) ? (node.name === "br" ? "\n" : read(node.children)) : "";
+        })
+        .join("");
+    return read(element.children)
+      .split("\n")
+      .map((line) => line.replace(/^ +/, "").replaceAll("\u00a0", " ").trimEnd())
+      .join("\n")
+      .trimEnd();
   }
 
   /** Gives the rows below a cell that spans several of them a cell of their own in its place. */
@@ -165,18 +242,33 @@ class Converter {
     }
     if (name === "br") {
       this.inline += "\n";
-    } else if (name === "pre") {
+    } else if (name === "img") {
+      const file = node.attribs.src ?? "";
+      if (file && !PAGE_CONTROLS.test(file)) {
+        this.inline += ` [Picture on the help page: ${file.split("/").at(-1) ?? ""}] `;
+      }
+    } else if (name === "pre" && this.isCode(node)) {
       this.flush();
       const code = this.$(node).text().replaceAll("\u00a0", " ").replace(/\r/g, "").trimEnd();
       if (code.trim()) {
-        const block = `\`\`\`\n${code.replace(/^\n+/, "")}\n\`\`\``;
-        const previous = this.blocks.at(-1);
-        // Listings come in several elements with nothing in between.
-        if (previous?.startsWith("```")) {
-          this.blocks.splice(-1, 1, `${previous.slice(0, -3)}\n${block.slice(4)}`);
-        } else {
-          this.blocks.push(block);
-        }
+        this.code(code.replace(/^\n+/, ""), 1);
+      }
+    } else if (name === "p" && this.isCode(node)) {
+      this.flush();
+      const code = this.codeParagraph(node);
+      if (code) {
+        this.code(code, this.codeGap);
+      } else {
+        this.codeGap += 1;
+      }
+    } else if (/^symbol$/i.test(node.attribs.face ?? "")) {
+      this.inline += this.$(node).text().replace(/\w/g, (letter) => SYMBOL_FONT[letter] ?? letter);
+    } else if (name === "blockquote" && /^(?:- |\d+\. )/.test(this.inline.trim() || (this.blocks.at(-1) ?? ""))) {
+      // What is set in below an item belongs to it.
+      this.flush();
+      const text = this.nested(node.children).replace(/\n{2,}/g, "\n").replace(/^/gm, "  ");
+      if (text.trim()) {
+        this.blocks.splice(-1, 1, `${this.blocks.at(-1) ?? ""}\n${text}`);
       }
     } else if (name === "ul" || name === "ol") {
       this.flush();

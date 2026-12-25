@@ -30,11 +30,11 @@ This method receives a notification when dragging or spinning of the slider is c
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2Handler9 examples.
 
 ## See Also
 

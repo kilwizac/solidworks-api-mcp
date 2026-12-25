@@ -35,7 +35,7 @@ Use IAnnotation::SetArrowHeadStyleAtIndex to set the arrow head style of a speci
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

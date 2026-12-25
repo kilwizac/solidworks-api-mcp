@@ -26,8 +26,8 @@ Distance from the section line of the section view
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 
-See the examples.
+See the IDrSection examples.

@@ -30,4 +30,4 @@ Position of the component's center of mass
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

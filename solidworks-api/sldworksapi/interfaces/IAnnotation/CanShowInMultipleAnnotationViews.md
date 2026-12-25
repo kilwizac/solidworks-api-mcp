@@ -25,7 +25,7 @@ True if this annotation can be shown in multiple annotation views, false if not
 
 ## Availability
 
-SOLIDWORKS 2015 SP1 and later
+SOLIDWORKS 2015 SP1, Revision Number 23.1
 
 ## Examples
 

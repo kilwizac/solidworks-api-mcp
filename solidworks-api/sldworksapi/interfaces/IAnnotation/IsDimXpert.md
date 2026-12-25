@@ -31,7 +31,7 @@ DimXpert annotations such as datums and GTols can be hidden, shown, or hidden as
 
 ## Availability
 
-SOLIDWORKS 2009 SP2 and later
+SOLIDWORKS 2009 SP2, Revision Number 17.2
 
 ## Examples
 

@@ -16,7 +16,9 @@ Click Tools > Options > System Options > Export > PLY in File Format.
 2. In Save as type, select Polygon File Format.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAsPLYOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Output as | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swPLYBinaryFormat); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swPLYBinaryFormat, <OnFlag>) | Boolean value |  |
 | Output as - Unit | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swExportPlyUnits); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swExportPlyUnits, swLengthUnit_e.<Value>) | Integer value as defined in swLengthUnit_e |  |

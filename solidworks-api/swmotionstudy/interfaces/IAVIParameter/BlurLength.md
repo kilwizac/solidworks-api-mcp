@@ -26,13 +26,13 @@ System.Int32 BlurLength {get; set;}
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 
-- [Duplicate, Delete, and Create Motion Study (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_CSharp.htm)
-- [Duplicate, Delete, and Create Motion Study(VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_VBNET.htm)
-- [Duplicate, Delete, and Create Motion Study (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_VB.htm)
+- [Duplicate, Delete, and Create Motion Study (C#)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_CSharp.htm)
+- [Duplicate, Delete, and Create Motion Study(VB.NET)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_VBNET.htm)
+- [Duplicate, Delete, and Create Motion Study (VBA)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_VB.htm)
 
 ## See Also
 

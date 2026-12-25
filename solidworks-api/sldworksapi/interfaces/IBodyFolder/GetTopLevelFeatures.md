@@ -29,4 +29,4 @@ Use IBodyFolder::GetTopLevelFeatureCount to determine the size of this method's 
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

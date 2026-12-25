@@ -25,4 +25,4 @@ Name of the model referenced by this BOM feature
 
 ## Availability
 
-SOLIDWORKS 2007 SP5 and later
+SOLIDWORKS 2007 SP5, Revision Number 15.5

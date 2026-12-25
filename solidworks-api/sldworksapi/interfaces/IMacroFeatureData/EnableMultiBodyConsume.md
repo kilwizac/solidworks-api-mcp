@@ -32,7 +32,7 @@ Always set this property to true in the rebuild function when working with macro
 
 ## Availability
 
-SOLIDWORKS 2013 SP5 and later
+SOLIDWORKS 2013 SP05, Revision Number 21.5
 
 ## Examples
 

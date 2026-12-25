@@ -34,4 +34,4 @@ NOTE: A derived pattern feature is also called a pattern driven pattern feature.
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0

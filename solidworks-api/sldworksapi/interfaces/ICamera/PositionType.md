@@ -26,7 +26,7 @@ Camera position type as defined in swCameraPositionType_e.
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 14
 
 ## Examples
 

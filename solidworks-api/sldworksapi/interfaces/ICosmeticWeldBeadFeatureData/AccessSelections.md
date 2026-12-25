@@ -41,4 +41,8 @@ This method puts the model into a rollback state to allow access to the selectio
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
+
+## Examples
+
+See ICosmeticWeldBeadFeatureData examples.

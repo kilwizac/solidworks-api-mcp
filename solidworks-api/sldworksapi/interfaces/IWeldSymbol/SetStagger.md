@@ -33,8 +33,8 @@ To retrieve the stagger property of a weld symbol, use IWeldSymbol::GetStagger.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 
-See the examples.
+See the IWeldSymbol examples.

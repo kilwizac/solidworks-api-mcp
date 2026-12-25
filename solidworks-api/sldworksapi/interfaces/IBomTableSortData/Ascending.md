@@ -34,8 +34,8 @@ BOM tables may be sorted by up to three columns. This property maps the sort ord
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 
-See the examples.
+See the IBomTableSortData examples.

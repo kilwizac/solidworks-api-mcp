@@ -24,7 +24,7 @@ public delegate System.Int32 DPartDocEvents_SensorAlertPreNotifyEventHandler(Sys
 
 ## Availability
 
-SOLIDWORKS 2009 SP2 and later
+SOLIDWORKS 2009 SP2, Revision Number 17.2
 
 ## Examples
 

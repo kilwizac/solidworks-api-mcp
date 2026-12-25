@@ -53,7 +53,7 @@ When you add an equation, you are adding it to the list of relations. Thus, do n
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

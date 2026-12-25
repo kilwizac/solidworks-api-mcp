@@ -30,11 +30,11 @@ If this property is set to true, then the default KFactor is 0.5.
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 
-See the examples.
+See the IEdgeFlangeFeatureData examples.
 
 ## See Also
 

@@ -30,7 +30,7 @@ This property is one of a set of standard constants defined by the operating sys
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP3 and later
+SOLIDWORKS 2001Plus SP3, Revision Number 10.3
 
 ## See Also
 

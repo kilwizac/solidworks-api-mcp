@@ -30,4 +30,4 @@ This property is valid only if IMate2::Type is set to swMateType_e.swMateMAGNETI
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0

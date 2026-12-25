@@ -29,7 +29,7 @@ Use this method from within the FileSaveAsNotify2 event handler. When setting th
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

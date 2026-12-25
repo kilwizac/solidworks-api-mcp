@@ -33,13 +33,15 @@ This method is equivalent to interactively getting document properties in the SO
 
 The value returned is true if the item is currently turned on, and false if the item is currently turned off. For example:
 
-boolean curState = m_ModelDoc2.GetUserPreferenceToggle(swIgnoreFeatureColors)
+```
+boolean curState = m_ModelDoc2.GetUserPreferenceToggle( swIgnoreFeatureColors )
+```
 
 See System Options and Document Properties for details.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

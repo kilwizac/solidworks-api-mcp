@@ -29,4 +29,4 @@ Call this method before calling IBreakCornerFeatureData::IGetEntities.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision NUmber 10.1

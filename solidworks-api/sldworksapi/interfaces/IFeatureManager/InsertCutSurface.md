@@ -48,7 +48,7 @@ When there is ambiguity in the result of a cut, KeepPieceIndex is used to resolv
 
 ## Availability
 
-SOLIDWORKS 2013 SP1 and later
+SOLIDWORKS 2013 SP1, Revision Number 21.1
 
 ## Examples
 

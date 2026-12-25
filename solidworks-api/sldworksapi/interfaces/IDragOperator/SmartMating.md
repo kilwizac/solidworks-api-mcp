@@ -30,4 +30,4 @@ SmartMates is an assembly mating relation that SOLIDWORKS creates automatically.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

@@ -26,16 +26,16 @@ IStructureSystemMemberProfile
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30
 
 ## Examples
 
-See the examples.
+See the ICornerManagementFolder examples.
 
-See the examples.
+See the IPrimaryMemberFacePlaneIntersectionFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberPointLengthFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberPathSegmentFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberRefPlaneFeatureData examples.

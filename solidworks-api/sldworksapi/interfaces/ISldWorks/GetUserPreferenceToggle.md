@@ -33,7 +33,9 @@ This method is intended for user preferences that can be toggled and is equivale
 
 For example:
 
-boolean curState = swapp.GetUserPreferenceToggle(swUseFolderSearchRules)
+```
+boolean curState = swapp.GetUserPreferenceToggle( swUseFolderSearchRules)
+```
 
 See System Options and Document Properties for details.
 

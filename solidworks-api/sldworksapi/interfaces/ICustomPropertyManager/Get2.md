@@ -27,7 +27,7 @@ void Get2(System.String FieldName, out System.String ValOut, out System.String R
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## Examples
 

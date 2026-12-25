@@ -48,7 +48,7 @@ You might experience decreased performance when updating the text in multiple ce
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

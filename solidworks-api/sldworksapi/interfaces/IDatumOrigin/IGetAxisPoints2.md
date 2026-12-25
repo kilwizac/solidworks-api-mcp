@@ -32,7 +32,7 @@ See In-process Methods for details about this type of method.
 
 ## Availability
 
-SOLIDWORKS 2005 SP1 and later
+SOLIDWORKS 2005 SP1, Revision Number 13.1
 
 ## See Also
 

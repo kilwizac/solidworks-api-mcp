@@ -38,6 +38,7 @@
  ],
  "returns": "True if the dimension tolerance values are set, false if not",
  "remarks": "You cannot set the dimension tolerance values if the tolerance type is swTolType_e.swTolNONE. Depending on the tolerance type, the dimension tolerance minimum and maximum values might not be visible.\n\n| To get the dimension tolerance... | Use... |\n|---|---|\n| Minimum value | IDimensionTolerance::GetMinValue |\n| Maximum value | IDimensionTolerance::GetMaxValue |\n\nTo see the effects of changing the dimension tolerance values, call IModelView::GraphicsRedraw.",
+ "availability": "SOLIDWORKS 2013 SP04, Revision Number 21.4",
  "examples": [
   {
    "title": "Change Dimension Tolerance in a Configuration (C#)",

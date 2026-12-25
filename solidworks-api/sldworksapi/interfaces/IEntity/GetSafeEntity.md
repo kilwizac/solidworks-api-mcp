@@ -31,7 +31,7 @@ To determine if an entity is safe, use the IEntity::IsSafe property. This proper
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

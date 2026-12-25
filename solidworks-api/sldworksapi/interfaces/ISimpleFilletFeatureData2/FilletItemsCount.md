@@ -30,7 +30,11 @@ This method returns -1 if this simple fillet feature is not multiple radius.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
+
+## Examples
+
+See ISimpleFilletFeatureData2 examples.
 
 ## See Also
 

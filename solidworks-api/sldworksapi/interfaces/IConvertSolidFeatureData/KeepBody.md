@@ -26,8 +26,8 @@ True to keep the original solid body, false to let the original body be consumed
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+SOLIDWORKS 2025 SP02, Revision Number 33.2
 
 ## Examples
 
-See the examples.
+See the IConvertSolidFeatureData examples.

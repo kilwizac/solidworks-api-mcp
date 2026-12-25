@@ -41,7 +41,7 @@ This method is valid only for table-based bills of materials; it does not work f
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## See Also
 

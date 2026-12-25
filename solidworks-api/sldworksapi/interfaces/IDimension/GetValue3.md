@@ -34,7 +34,7 @@ The Config_names argument is only used if WhichConfigurations is set to swSpecif
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

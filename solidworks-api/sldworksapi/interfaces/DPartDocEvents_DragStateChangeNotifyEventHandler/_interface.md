@@ -27,7 +27,7 @@ If developing a C++ application, use swPartDragStateChangeNotify to register for
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

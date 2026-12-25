@@ -26,4 +26,4 @@ True to prevent the detail view from moving if the parent view changes size, fal
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

@@ -26,8 +26,10 @@ Value for the bend radius
 
 ## Availability
 
-SOLIDWORKS 2001 SP1 and later
+SOLIDWORKS 2001 SP1, Revision Number 9.1
 
 ## Examples
+
+See ISheetMetalFeatureData examples.
 
 - [Change Bend Radius of Sheet Metal Part (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Bend_Radius_of_Sheet_Metal_Part_Example_VB.htm)

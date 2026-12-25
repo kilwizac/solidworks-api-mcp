@@ -29,7 +29,7 @@ This method is only available through early binding and with 64-bit versions of 
 
 ## Availability
 
-SOLIDWORKS 2008 SP2 and later
+SOLIDWORKS 2008 SP2, Revision Number 16.2
 
 ## See Also
 

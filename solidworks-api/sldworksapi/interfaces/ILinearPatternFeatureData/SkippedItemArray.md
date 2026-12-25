@@ -54,7 +54,7 @@ For more information, see the Linear Patterns and the Linear Pattern PropertyMan
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

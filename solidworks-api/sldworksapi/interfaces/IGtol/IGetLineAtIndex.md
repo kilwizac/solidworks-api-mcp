@@ -34,7 +34,9 @@ System.Double IGetLineAtIndex(System.Int32 Index)
 
 The return value is the following array of doubles:
 
+```
 [ lineType, startPt[3], endPt[3] ]
+```
 
 where:
 - lineType = the line type

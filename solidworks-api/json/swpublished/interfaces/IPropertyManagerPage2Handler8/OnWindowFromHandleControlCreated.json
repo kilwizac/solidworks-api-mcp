@@ -28,6 +28,7 @@
  ],
  "returns": "If Status = true, return nothing\n\nIf Status = false, return an action as defined in swHandleWindowFromHandleCreationFailure_e\n\n(see Remarks)",
  "remarks": "If the .NET control is not successfully created (Status = false), the program creating the PropertyManager page should receive notification from this handler. Return one of the following options in swHandleWindowFromHandleCreationFailure_e:\n- swHandleWindowFromHandleCreationFailure_Cancel. Continue creating the PropertyManager page without the .NET control. This is the default.\n- swHandleWindowFromHandleCreationFailure_Retry. Try to create the .NET control again. You can call the IPropertyManagerPageWindowFromHandle::SetWindowHandle method to change the .NET control handle to perhaps use another similar control or another version of the control, and then return swHandleWindowFromHandleCreationFailure_Retry. Avoid an endless loop situation.\n- swHandleWindowFromHandleCreationFailure_Continue. Cancel creating PropertyManager page. For example, it might be that the PropertyManager page is useless without the control, so the calling add-in might want to quit and handle the situation on its own.\n\nFor example if the control is created successfully, then SOLIDWORKS passes Status = true to the add-in, and nothing is returned. If the control fails to be created, SOLIDWORKS passes Status = false to the add-in, and the handler returns swHandleWindowFromHandleCreationFailure_Continue.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [],
  "related": []
 }

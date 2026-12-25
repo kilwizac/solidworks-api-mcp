@@ -29,4 +29,4 @@ Call this method before calling ILayerMgr::IGetLayerList to determine the size o
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207

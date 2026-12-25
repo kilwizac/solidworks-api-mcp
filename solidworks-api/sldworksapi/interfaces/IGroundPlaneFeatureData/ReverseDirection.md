@@ -26,4 +26,4 @@ True to reverse the alignment of assembly faces relative to the ground plane, fa
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

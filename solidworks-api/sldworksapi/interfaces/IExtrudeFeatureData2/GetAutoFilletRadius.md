@@ -33,7 +33,7 @@ To get whether automatic corner fillet is enabled, use IExtrudeFeatureData2::Get
 
 ## Availability
 
-SOLIDWORKS 2004 SP5 and later
+SOLIDWORKS 2004 SP5, Revision Number 12.5
 
 ## See Also
 

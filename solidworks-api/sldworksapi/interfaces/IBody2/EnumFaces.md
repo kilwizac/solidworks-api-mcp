@@ -29,7 +29,7 @@ OLE automation applications should use IBody2::GetFirstFace and IFace2::GetNextF
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -29,4 +29,4 @@ True if this body is the seed of the patterned body, false if not
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15

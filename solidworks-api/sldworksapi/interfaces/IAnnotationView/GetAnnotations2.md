@@ -30,7 +30,7 @@ Annotations
 
 ## Availability
 
-SOLIDWORKS 2015 SP1 and later
+SOLIDWORKS 2015 SP1, Revision number 23.1
 
 ## Examples
 

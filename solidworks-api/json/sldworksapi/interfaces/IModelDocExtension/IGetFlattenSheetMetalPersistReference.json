@@ -29,6 +29,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to a byte array of persistent reference IDs\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The sheet metal part must be in the flattened state when this method is called. You can pass the byte array of persistent reference IDs to IModelDocExtension::GetSheetMetalObjectsByPersistReference or IModelDocExtension::IGetSheetMetalObjectsByPersistReference, which gets the objects that correspond to the persistent reference IDs in the folded configuration of the sheet metal part.\n\nSee Persistent Reference IDs for more information.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [],
  "related": [
   "IModelDocExtension.GetFlattenSheetMetalPersistReference",

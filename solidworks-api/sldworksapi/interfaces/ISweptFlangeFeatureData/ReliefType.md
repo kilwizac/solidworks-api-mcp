@@ -37,4 +37,4 @@ The setter of this property is valid only if ISweptFlangeFeatureData::UseDefault
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

@@ -6,6 +6,14 @@ categories: [documents]
 
 # Route Properties PropertyManager
 
+[Picture on the help page: Routing-ElecCableTray.gif]
+
+[Picture on the help page: Routing-ElecDucting.gif]
+
+[Picture on the help page: Routing-HVACCircular.gif]
+
+[Picture on the help page: Routing-HVACRectangular.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Cable Tray - component path and file name | IModelDocExtension::GetUserPreferenceString(swUserPreferenceStringValue_e.swElecCableTrayDuctName, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceString(swUserPreferenceStringValue_e.swElecCableTrayDuctName, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | String value | See SOLIDWORKS Routing Help for details about the electrical cable tray sub-route type |

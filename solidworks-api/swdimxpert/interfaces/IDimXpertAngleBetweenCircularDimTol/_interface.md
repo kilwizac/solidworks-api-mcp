@@ -13,7 +13,7 @@ Allows you to access DimXpert angle-between circular dimension tolerances.
 
 ## Availability
 
-SOLIDWORKS 2026 SP2 and later
+Listed as new in SOLIDWORKS 2026 SP2 by the release notes.
 
 ## Accessors
 

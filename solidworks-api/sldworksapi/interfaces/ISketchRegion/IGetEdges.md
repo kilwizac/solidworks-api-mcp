@@ -36,7 +36,7 @@ Before calling this method, call ISketchRegion::GetEdgesCount to get the value f
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

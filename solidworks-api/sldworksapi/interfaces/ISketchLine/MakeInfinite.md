@@ -29,7 +29,7 @@ When you change a line from finite to infinite, you cannot change it back to fin
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

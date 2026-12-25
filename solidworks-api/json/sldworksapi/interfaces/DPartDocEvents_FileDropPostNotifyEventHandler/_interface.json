@@ -22,6 +22,7 @@
  ],
  "returns": "",
  "remarks": "The part document may be replaced by the dropped file.\n\nSOLIDWORKS passes the file name of the dropped part into the event handler. The event handler can use IPartDoc::SetDroppedFileName to replace this document with a temporary document. For example, this is useful when the file being dropped is managed by a project data management (PDM) system or otherwise not accessible directly by SOLIDWORKS. Your application (the PDM system in this example) is responsible for ensuring that the files and references are properly updated.\n\nIf developing a C++ application, use swPartFileDropPostNotify to register for this notification.",
+ "availability": "SOLIDWORKS 2004 SP4, Revision Number 12.4",
  "examples": [],
  "related": []
 }

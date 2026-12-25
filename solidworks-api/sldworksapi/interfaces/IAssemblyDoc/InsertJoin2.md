@@ -34,7 +34,7 @@ When you use this method, SOLIDWORKS must be in Edit Part mode for the target pa
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

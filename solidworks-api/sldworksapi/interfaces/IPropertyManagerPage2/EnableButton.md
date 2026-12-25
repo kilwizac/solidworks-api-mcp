@@ -38,7 +38,7 @@ NOTE: The intended use of this method is to disable the Previous Page button whe
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

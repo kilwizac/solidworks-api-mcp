@@ -38,7 +38,7 @@ See Eliminating 32-bit only API use for more information.
 
 ## Availability
 
-SOLIDWORKS 2010 SP1 and later
+SOLIDWORKS 2010 SP1, Revision Number 18.1
 
 ## Examples
 

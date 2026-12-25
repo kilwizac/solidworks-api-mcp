@@ -29,7 +29,7 @@ If the sheet does not have a sheet format, an empty string is returned.
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

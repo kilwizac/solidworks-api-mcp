@@ -52,7 +52,7 @@ The application must allocate the array of components, and it is also responsibl
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

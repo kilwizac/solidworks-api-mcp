@@ -25,7 +25,7 @@ void Insert3DSketch2(System.Boolean UpdateEditRebuild)
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

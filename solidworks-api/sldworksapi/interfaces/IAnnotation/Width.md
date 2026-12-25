@@ -34,4 +34,4 @@ Use the IAnnotation::LayerOverride to determine if this annotation is using its 
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207

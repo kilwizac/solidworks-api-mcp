@@ -28,4 +28,4 @@ If developing a C++ application, use swAppPropertySheetCreateNotify to register 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

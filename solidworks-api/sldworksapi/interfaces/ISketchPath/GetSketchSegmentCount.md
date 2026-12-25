@@ -29,11 +29,11 @@ Call this method before calling ISketch::IGetSketchSegments to get the size of t
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4
 
 ## Examples
 
-See the examples.
+See the ISketchPath examples.
 
 ## See Also
 

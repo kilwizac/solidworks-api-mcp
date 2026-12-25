@@ -32,7 +32,7 @@ To set the intensity of the jagged outline, call IDetailCircle::ShapeIntensity.
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

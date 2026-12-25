@@ -31,7 +31,7 @@ You can traverse the revision cloud annotations in a drawing view as follows:
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## See Also
 

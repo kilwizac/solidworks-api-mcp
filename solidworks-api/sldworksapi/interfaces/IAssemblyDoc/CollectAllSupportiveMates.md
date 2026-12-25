@@ -33,8 +33,8 @@ For more information about the Mate Controller feature, see the SOLIDWORKS Desig
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 
-See the examples.
+See the IMateControllerFeatureData examples.

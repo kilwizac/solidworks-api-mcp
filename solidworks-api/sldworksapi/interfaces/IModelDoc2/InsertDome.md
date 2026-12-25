@@ -31,7 +31,7 @@ Before using this method, you must select the face for the dome using a selectio
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

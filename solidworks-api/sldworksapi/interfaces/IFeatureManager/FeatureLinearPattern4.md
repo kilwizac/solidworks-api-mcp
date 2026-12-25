@@ -62,7 +62,7 @@ If VaryInstance = true, then to indicate how to vary the individual pattern inst
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

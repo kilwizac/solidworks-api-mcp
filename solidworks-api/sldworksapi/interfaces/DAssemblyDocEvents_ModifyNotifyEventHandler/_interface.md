@@ -25,4 +25,4 @@ If the user saves the document in the current SOLIDWORKS Design session, then th
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1

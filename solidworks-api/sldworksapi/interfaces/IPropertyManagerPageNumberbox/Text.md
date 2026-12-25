@@ -30,4 +30,4 @@ If a user changes the value in an number box by typing in a new value, the IProp
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

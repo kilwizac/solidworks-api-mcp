@@ -26,7 +26,7 @@ True to flip the mate, false to not
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## See Also
 

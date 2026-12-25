@@ -30,7 +30,7 @@ Although you get or set this property at any time, this property only applies to
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## See Also
 

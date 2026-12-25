@@ -20,6 +20,7 @@
  "parameters": [],
  "returns": "First feature in the document",
  "remarks": "This method:\n- is identical to IPartDoc::FirstFeature, but is available on the IModelDoc2 interface to include access to assemblies and drawings.\n- can access the first feature even if it is suppressed.\n- returns features in the current order for the model, and this order changes when the model is edited.\n\nYour application should not assume that:\n- features retain the same relative or absolute position throughout the model’s lifetime. For example, you should not assume that Sketch1 always appears before Sketch2.\n- any feature has a specific name. Because features can be renamed, you cannot assume that the first reference plane feature is named Plane1.\n\nWhen traversing the FeatureManager design tree, your application should use IFeature::GetTypeName2 and IFeature::GetSpecificFeature2 to identify specific features instead of relying solely on IFeature::Name.\n\nThis method returns features in the model definition order, which is not the same as the order displayed in the user interface. See ITreeControlItem for details.\n\nTo access the next feature in the FeatureManager design tree and subfeatures, use IFeature::GetNextFeature or IFeature::IGetNextFeature and IFeature::GetFirstSubFeature or IFeature::IGetFirstSubFeature methods, respectively.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Get All Sheet Metal Feature Data (VBA)",

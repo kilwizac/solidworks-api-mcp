@@ -29,6 +29,10 @@ If there is only one configuration of a part, this method returns True.
 
 This method applies only to dimensions that are driven by or drive geometry. For example, this method does not apply to reference dimensions (see IDimension::IsReference and IDimension::DrivenState). This method returns True for reference dimensions.
 
+## Availability
+
+SolidWork s98Plus, datecode 1999005
+
 ## Examples
 
 - [Get Dimension Values in All Configurations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dimension_Values_in_All_Configurations_Example_VB.htm)

@@ -6,7 +6,7 @@ returns: System.Boolean
 docset: sldworksapi
 deprecated: false
 since_version: 2003 SP0
-categories: [core, parts, ui]
+categories: [core, ui]
 ---
 
 # IModelDocExtension.IRelease3rdPartyStorageStore
@@ -33,11 +33,13 @@ You can use this method with IModelDocExtension::IGet3rdPartyStorageStore. You m
 
 NOTE: If you are using serialization, then be careful with the standard MFC macros; otherwise, you can get messages like "Unexpected File Format" after your application is unloaded. One way of using IMPLEMENT_SERIAL is:
 
-IMPLEMENT_SERIAL(CCustomAttr, CObject, VERSIONABLE_SCHEMA|0)
+```
+IMPLEMENT_SERIAL( CCustomAttr, CObject, VERSIONABLE_SCHEMA|0 )
+```
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

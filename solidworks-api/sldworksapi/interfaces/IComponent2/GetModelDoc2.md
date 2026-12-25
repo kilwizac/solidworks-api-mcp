@@ -40,7 +40,7 @@ Unlike the previous version of this method (IConfiguration::GetRootComponent), t
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

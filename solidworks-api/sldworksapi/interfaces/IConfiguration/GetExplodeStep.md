@@ -33,11 +33,11 @@ Before calling this method, call IConfiguration::GetNumberOfExplodeSteps to get 
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 
-See the examples.
+See the IExplodeStep examples.
 
 - [Get Explode Step (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Explode_Step_Example_CSharp.htm)
 - [Get Explode Step (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Explode_Step_Example_VBNET.htm)

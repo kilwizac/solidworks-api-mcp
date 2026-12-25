@@ -41,7 +41,7 @@ This method closes any component files when called in an assembly. If components
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

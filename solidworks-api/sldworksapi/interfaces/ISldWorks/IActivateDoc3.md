@@ -50,7 +50,7 @@ If the document needs a rebuild upon activation and you have passed false for th
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

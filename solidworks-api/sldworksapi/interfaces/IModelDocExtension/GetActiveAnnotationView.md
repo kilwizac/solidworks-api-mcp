@@ -25,4 +25,4 @@ IAnnotationView
 
 ## Availability
 
-SOLIDWORKS 2023 SP3 and later
+SOLIDWORKS 2023 SP03, Revision Number 31.3

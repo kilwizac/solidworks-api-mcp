@@ -25,11 +25,11 @@ Number of features used to create this pattern
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 
-See the examples.
+See the ISketchPatternFeatureData examples.
 
 ## See Also
 

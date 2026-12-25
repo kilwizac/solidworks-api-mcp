@@ -30,7 +30,7 @@ This method only affects menus. The toolbar for the CommandGroup will be visible
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

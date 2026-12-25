@@ -40,7 +40,7 @@ See Accessing Selections that Define Features for additional details on using th
 
 ## Availability
 
-SOLIDWORKS 2011 SP2 and later
+SOLIDWORKS 2011 SP02, Revision Number 19.2
 
 ## See Also
 

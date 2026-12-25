@@ -23,6 +23,7 @@
  ],
  "returns": "Dimension",
  "remarks": "The Index argument is valid for chamfer display dimensions only. If the display dimension is not a chamfer display dimension, then Index is ignored. To get both chamfer display dimensions, you must call this property twice; specify 0 for Index in the first call and 1 for Index in the second call.\n\nSOLIDWORKS can display a dimension more than once. For example, a base-extrude dimension can be brought into three different views on a drawing. These three dimensions are referred to as display dimensions and are represented by the DisplayDimension object in the SOLIDWORKS API. The original base-extrude dimension is represented by the Dimension object in the SOLIDWORKS API.",
+ "availability": "SOLIDWORKS 2008 FCS, Revision Number 16.0",
  "examples": [
   {
    "title": "Get and Set Sensor (C#)",

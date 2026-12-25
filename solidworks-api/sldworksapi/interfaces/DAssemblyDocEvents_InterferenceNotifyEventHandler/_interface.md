@@ -32,4 +32,4 @@ You can use this notification with IAssemblyDoc::IToolsCheckInterference3.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1

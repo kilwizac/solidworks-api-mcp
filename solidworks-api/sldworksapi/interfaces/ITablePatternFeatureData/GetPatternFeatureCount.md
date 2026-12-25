@@ -25,7 +25,7 @@ Number of distinct seed features used to create this table-driven pattern
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

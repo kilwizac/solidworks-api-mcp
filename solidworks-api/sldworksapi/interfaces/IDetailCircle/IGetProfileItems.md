@@ -38,7 +38,7 @@ Do not modify the sketch segments returned by this method. This method only prov
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number
 
 ## See Also
 

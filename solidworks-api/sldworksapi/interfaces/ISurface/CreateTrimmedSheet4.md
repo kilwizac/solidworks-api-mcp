@@ -40,7 +40,7 @@ Before calling this method, trim the curves created by IModeler::CreateArc and I
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4
 
 ## Examples
 

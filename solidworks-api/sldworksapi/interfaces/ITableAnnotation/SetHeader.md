@@ -42,7 +42,7 @@ If you are changing the header style and number of header lines in a single use 
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

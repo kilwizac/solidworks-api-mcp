@@ -25,7 +25,7 @@ True if all features in all configurations are rebuilt without activating each c
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

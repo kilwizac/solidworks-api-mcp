@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Pointer to the owning feature",
  "remarks": "In SOLIDWORKS, a face:\n- is the result of evaluating a feature.\n- can be owned by several features.\n\nIFeature::GetFaces or IFeature::IGetFaces2 returns all of the faces owned by a feature. This is different from the faces highlighted in the user interface when the feature is selected. The user interface filters out multiple feature faces. This filter is only for display purposes.\n\nTo filter out multiple feature faces using the SOLIDWORKS API, you must call IFace2::GetFeature or IFace2::IGetFeature. Only the oldest feature from the face is returned, that is, the first owning feature in the FeatureManager design tree.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IFace2.GetFeatureId"

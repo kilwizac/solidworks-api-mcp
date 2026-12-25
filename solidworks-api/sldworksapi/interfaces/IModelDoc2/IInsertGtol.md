@@ -31,7 +31,7 @@ This method creates an empty symbol. To fill in the text and symbols of this GTo
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

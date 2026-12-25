@@ -25,4 +25,4 @@ If developing a C++ application, use swPropertySheetOnOKNotify to register for t
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4

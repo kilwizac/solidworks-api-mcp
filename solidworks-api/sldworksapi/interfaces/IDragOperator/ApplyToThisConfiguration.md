@@ -26,4 +26,4 @@ True applies the movement of the components only to the active configuration, fa
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision number 10.0

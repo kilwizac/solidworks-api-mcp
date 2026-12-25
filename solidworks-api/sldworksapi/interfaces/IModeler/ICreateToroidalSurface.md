@@ -40,7 +40,7 @@ The resulting surface can be trimmed using a method like ISurface::CreateTrimmed
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

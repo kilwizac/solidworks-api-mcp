@@ -13,7 +13,7 @@ Allows access to an indent feature.
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+Listed as new in SOLIDWORKS 2016 SP0 by the release notes.
 
 ## Examples
 

@@ -30,4 +30,4 @@ This property is set to true by default. Setting this property to false will inc
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKSs 2007 SP4, Revision Number 15.4

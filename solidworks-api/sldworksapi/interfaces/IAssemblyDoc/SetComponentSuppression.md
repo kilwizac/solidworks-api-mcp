@@ -37,7 +37,7 @@ This method works on selected components in the active configuration only.
 
 ## Availability
 
-SOLIDWORKS 2006 SP1 and later
+SOLIDWORKS 2006 SP1, Revision Number 14
 
 ## See Also
 

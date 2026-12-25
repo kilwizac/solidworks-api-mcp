@@ -35,7 +35,7 @@ This method is intended to be used on components whose material property value h
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.o
 
 ## See Also
 

@@ -8,7 +8,9 @@ categories: [documents]
 
 System Options > Hole Wizard/Toolbox
 
-| Setting | Get/Set Methods | Return Value; or; <Value> | Comment |
+[Picture on the help page: SO_HoleWizardToolbox.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | Hole Wizard and Toolbox folder | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swHoleWizardToolBoxFolder) ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swHoleWizardToolBoxFolder, <Value>) | String value | Specifies the location of the Hole Wizard/Toolbox folder |
 | Make this folder the default search location for Toolbox components | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swUseFolderAsDefaultSearchLocation); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swUseFolderAsDefaultSearchLocation, <Value>) | Boolean value | Specifies whether to make the specified Hole Wizard and Toolbox folder the default search location for Toolbox components |

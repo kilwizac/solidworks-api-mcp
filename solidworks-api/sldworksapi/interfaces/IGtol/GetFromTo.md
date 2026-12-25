@@ -33,8 +33,8 @@ If this method returns true, then call IGtol::GetFromToText and IGtol::SetFromTo
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 
-See the examples.
+See the IGtolFrame examples.

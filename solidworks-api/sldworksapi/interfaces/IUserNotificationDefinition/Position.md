@@ -30,4 +30,4 @@ Default value of this property is swUserNotificationPosition_e.swUserNotificatio
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30

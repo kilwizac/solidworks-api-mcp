@@ -25,7 +25,7 @@ True if auto hatching is enabled for the section view, false if it is disabled
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

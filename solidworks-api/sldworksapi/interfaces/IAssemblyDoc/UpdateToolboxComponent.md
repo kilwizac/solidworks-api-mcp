@@ -29,7 +29,7 @@ Status of updating the SOLIDWORKS Toolbox components as defined in swAssemblyUpd
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

@@ -25,7 +25,7 @@ Type of entity of the origin as defined by swSelectType_e
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

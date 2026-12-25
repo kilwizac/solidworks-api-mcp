@@ -40,7 +40,7 @@ After you change a component's transform, you can call IAssemblyDoc::UpdateBox t
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

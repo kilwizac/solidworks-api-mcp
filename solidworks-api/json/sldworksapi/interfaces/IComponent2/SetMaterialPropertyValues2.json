@@ -33,6 +33,7 @@
  ],
  "returns": "",
  "remarks": "The material property values include the color (R,G,B values), reflectivity (ambient, diffuse, specular, shininess), transparency, and emission.\n\nThe format of Material_values is an array of doubles:\n\n[ R, G, B, Ambient, Diffuse, Specular, Shininess, Transparency, Emission ]\n\nTo see a color change, you must:\n1. Specify R, G, and B, each with a value between 0.0 and 1.0, inclusive. (These values are internally multiplied by 255.0 to determine the RGB color.)\n2. Specify the reflectivity properties (Diffuse, Specular, Shininess (1.0 - Specular spread/Blurriness)), each with a value greater than 0.0 and less than or equal to 1.0.\n3. Specify Ambient, Transparency and Emission, each with a value between 0.0 and 1.0, inclusive.\n4. Refresh the graphics area after calling this method.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "IComponent2.ISetMaterialPropertyValues2",

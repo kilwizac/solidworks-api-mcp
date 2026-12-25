@@ -30,4 +30,4 @@ This property corresponds to the Brightness control on the Illumination tab of t
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

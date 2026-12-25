@@ -38,7 +38,7 @@ To get the automatic corner fillet flag, use IExtrudeFeatureData2::GetAutoFillet
 
 ## Availability
 
-SOLIDWORKS 2004 SP5 and later
+SOLIDWORKS 2004 SP5, Revision Number 12.5
 
 ## See Also
 

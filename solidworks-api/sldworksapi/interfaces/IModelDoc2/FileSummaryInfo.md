@@ -25,7 +25,7 @@ When your application calls this method, SOLIDWORKS displays the dialog box but 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

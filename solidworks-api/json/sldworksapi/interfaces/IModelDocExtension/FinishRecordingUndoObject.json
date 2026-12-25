@@ -24,6 +24,7 @@
  ],
  "returns": "True if recording of the SOLIDWORKS Undo object ends, false if not",
  "remarks": "Place IModelDocExtension::StartRecordingUndoObject at the beginning and this method at the end of any SOLIDWORKS API calls in your application that you want your user to undo as a group.\n\nFor example, if your application creates a complex gear that requires many SOLIDWORKS API calls, place IModelDocExtension::StartRecordingUndoObject and this method around the SOLIDWORKS API calls that create that gear. Then your user need only select the string specified for UndoObjectName in the SOLIDWORKS Undo list to undo all of the SOLIDWORKS API calls that created the gear.\n\nNOTE: Only SOLIDWORKS operations that support Undo will be undone. Both SOLIDWORKS API and non-API operations are undone.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": [
   "IModelDoc2.ClearUndoList",

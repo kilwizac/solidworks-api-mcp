@@ -26,8 +26,8 @@ True to convert to high quality, false to not
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 
-See the examples.
+See the IPrintSpecification examples.

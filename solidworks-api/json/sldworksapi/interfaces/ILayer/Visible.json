@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True if the layer is visible, false if the layer is not visible (see Remarks)",
  "remarks": "After setting this property to the opposite state, call ILayer::Printable to check its state, because setting ILayer::Visible might change the state of ILayer::Printable.\n\nTo ensure that ILayer::Visible and ILayer::Printable are set to the desired states, perform the following steps in this order:\n1. Set ILayer::Visible.\n2. Get the state of ILayer::Printable.\n3. Set ILayer::Printable if necessary.",
+ "availability": "SOLIDWORKS 99 SP6, datecode 1999355",
  "examples": [
   {
    "title": "Determine if Layer is Visible (VBA)",

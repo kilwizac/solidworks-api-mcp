@@ -31,7 +31,7 @@ Perfect explode views often require user interaction. This method attempts to cr
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## Examples
 

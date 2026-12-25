@@ -41,4 +41,4 @@ void FeatureExtruRefSurface2(System.Boolean Sd, System.Boolean Flip, System.Bool
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

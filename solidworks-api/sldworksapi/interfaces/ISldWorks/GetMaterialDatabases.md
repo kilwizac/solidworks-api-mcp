@@ -29,7 +29,7 @@ Material database names must be unique. Do not re-use the name of a material dat
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

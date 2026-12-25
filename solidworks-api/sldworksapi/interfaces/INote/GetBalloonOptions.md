@@ -25,11 +25,11 @@ IBalloonOptions
 
 ## Availability
 
-SOLIDWORKS 2023 SP2 and later
+SOLIDWORKS 2023 SP02, Revision Number 31.2
 
 ## Examples
 
-See the examples.
+See the IBalloonOptions examples.
 
 ## See Also
 

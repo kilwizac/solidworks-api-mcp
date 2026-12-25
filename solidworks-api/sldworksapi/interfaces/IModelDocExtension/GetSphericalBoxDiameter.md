@@ -25,8 +25,8 @@ Diameter of the sphere that encloses this model's bounding box
 
 ## Availability
 
-SOLIDWORKS 2024 SP0 and later
+SOLIDWORKS 2024 FCS, Revision Number 32
 
 ## Examples
 
-See the examples.
+See the IBoundingBoxFeatureData examples.

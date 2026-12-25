@@ -25,4 +25,4 @@ If developing a C++ application, use swPartEquationPreNotify to register for thi
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4

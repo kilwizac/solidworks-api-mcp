@@ -41,7 +41,7 @@ This method puts the model into a rollback state to allow access to the selectio
 
 ## Availability
 
-SOLIDWORKS 2000 SP2 and later
+SOLIDWORKS 2000 SP2, Revision Number 8.2
 
 ## See Also
 

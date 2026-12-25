@@ -34,7 +34,7 @@ To detach surfaces from faces, use IFace2::DetachSurface. Neither IFace2::Attach
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## See Also
 

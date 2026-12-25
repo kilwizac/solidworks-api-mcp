@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True if the dimension is applied to all configurations, false if the dimension is applied only to the current configuration",
  "remarks": "If there is only one configuration of a part, this method returns True.\n\nThis method applies only to dimensions that are driven by or drive geometry. For example, this method does not apply to reference dimensions (see IDimension::IsReference and IDimension::DrivenState). This method returns True for reference dimensions.",
+ "availability": "SolidWork s98Plus, datecode 1999005",
  "examples": [
   {
    "title": "Get Dimension Values in All Configurations (VBA)",

@@ -17,11 +17,11 @@ For more information see SOLIDWORKS online Help > Assemblies > Detecting Problem
 
 ## Availability
 
-SOLIDWORKS 2024 SP1 and later
+Listed as new in SOLIDWORKS 2024 SP1 by the release notes.
 
 ## Examples
 
-See the examples.
+See the IClearanceVerificationMgr examples.
 
 ## Accessors
 

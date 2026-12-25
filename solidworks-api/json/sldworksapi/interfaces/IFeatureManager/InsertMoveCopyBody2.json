@@ -79,6 +79,7 @@
  ],
  "returns": "Pointer to the IFeature object",
  "remarks": "Specify either translation or rotation parameters. Translation and rotation cannot both be applied by a single move/copy body feature. If you specify both translation and rotation parameters, only the rotation parameters are applied.\n\nThis method requires selecting the body, surface, edge, and vertex using these marks:\n\n| Selection | Mark |\n|---|---|\n| Body or surface | 1 |\n| Rotation edge, vertex, coordinate system | 2 |\n| Translation edge, vertex, coordinate system | 4 |\n| Translation vertex | 8 |\n\nNOTE: To add the move/copy body as a sub-feature of a derived part, you must select the move/copy body feature first.\n\nSee IModelDocExtension::SelectByID2 for details on selecting and marking bodies, surfaces, edges, vertices, and coordinate systems.",
+ "availability": "SOLIDWORKS 2003 SP3, Revision Number 11.3",
  "examples": [
   {
    "title": "Move Bodies (C#)",

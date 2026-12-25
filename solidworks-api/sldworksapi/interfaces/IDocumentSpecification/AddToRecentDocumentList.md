@@ -26,4 +26,4 @@ Recent Document list actions as defined by swAddToRecentDocumentList_e
 
 ## Availability
 
-SOLIDWORKS 2022 SP3 and later
+SOLIDWORKS 2022 SP03, Revision Number 30.3

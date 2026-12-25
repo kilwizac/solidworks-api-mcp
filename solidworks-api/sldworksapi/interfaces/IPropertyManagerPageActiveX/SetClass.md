@@ -34,24 +34,21 @@ This method sets the class ID and license key information for the ActiveX contro
 
 VBA example:
 
+```
 ' ProgID
-
 bRet = m_pActiveXControl.SetClass("MSCAL.Calendar", "")
-
 bRet = m_pActiveXControl2.SetClass("MSComctlLib.ListViewCtrl", "")
-
 ' CLSID
-
 bRet = m_pActiveXControl.SetClass("{8E27C92B-1264-101C-8A2F-040224009C02}", "")
-
 bRet = m_pActiveXControl2.SetClass("{BDD1F04B-858B-11D1-B16A-00C0F0283628}", "")
+```
 
 This method does not check to determine if the creation of the control worked. Instead, the IPropertyManagerPage2Handler5::OnActiveXControlCreated sends notification when an attempt to create the ActiveX control occurs, regardless if it is created or not. Use the IPropertyManagerPage2Handler5::OnActiveXControlCreated method's return value to indicate what action to take if the creation of the control failed.
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPageActiveX examples.

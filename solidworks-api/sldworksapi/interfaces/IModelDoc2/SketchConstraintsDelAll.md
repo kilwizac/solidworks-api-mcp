@@ -25,7 +25,7 @@ Only the constraints on the currently selected sketch segment are deleted. If tw
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -82,6 +82,6 @@
    "description": "UserClearSelectionsNotify"
   }
  ],
- "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports model view events (e.g., DocView.h), include:\n\nBEGIN_SINK_MAP(CDocView)\n\nSINK_ENTRY_EX(ID_MODELVIEW_EVENTS, DIID_DModelViewEvents, swViewDestroyNotify, DestroyNotify)\n\nSINK_ENTRY_EX(ID_MODELVIEW_EVENTS, DIID_DModelViewEvents, swViewRepaintNotify, RepaintNotify)\n\nEND_SINK_MAP()\n\nIf developing a C++ application, use these enumerators to register for notifications for the IModelView events.",
+ "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports model view events (e.g., DocView.h), include:\n\n```\nBEGIN_SINK_MAP(CDocView)\nSINK_ENTRY_EX(ID_MODELVIEW_EVENTS, DIID_DModelViewEvents, swViewDestroyNotify, DestroyNotify)\nSINK_ENTRY_EX(ID_MODELVIEW_EVENTS, DIID_DModelViewEvents, swViewRepaintNotify, RepaintNotify)\nEND_SINK_MAP()\n```\n\nIf developing a C++ application, use these enumerators to register for notifications for the IModelView events.",
  "related": []
 }

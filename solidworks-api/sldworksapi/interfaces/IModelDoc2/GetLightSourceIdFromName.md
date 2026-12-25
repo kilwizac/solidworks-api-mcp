@@ -33,7 +33,7 @@ The ID for the light source can range from 0 to n, where n = (the total number o
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -31,11 +31,11 @@ For example, the symbol can be displayed with three 3 frames, but upon examinati
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 
-See the examples.
+See the IGtolFrame examples.
 
 - [Get Text Items in GTol Frame (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Text_Items_in_GTol_Frame_VB.htm)
 - [Get Text Items in GTol Frame (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Text_Items_in_GTol_Frame_Example_VBNET.htm)

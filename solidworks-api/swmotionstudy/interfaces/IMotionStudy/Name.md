@@ -26,8 +26,8 @@ Name of motion study
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 
-- [Create Motion Studies (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Motion_Studies_Example_VB.htm)
+- [Create Motion Studies (VBA)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Create_Motion_Studies_Example_VB.htm)

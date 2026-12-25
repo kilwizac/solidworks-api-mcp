@@ -26,7 +26,7 @@ True to keep specific display states linked to the active configuration, false t
 
 ## Availability
 
-SOLIDWORKS 2012 SP3 and later
+SOLIDWORKS 2012 SP03, Revision Number 20.3
 
 ## Examples
 

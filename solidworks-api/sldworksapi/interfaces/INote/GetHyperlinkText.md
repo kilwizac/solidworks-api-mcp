@@ -35,7 +35,7 @@ If no hyperlink is found, either embedded or explicitly entered within the note 
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1998319
 
 ## Examples
 

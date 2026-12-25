@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Annotation object",
  "remarks": "This method returns null or nothing for center marks created as features (earlier style of center marks). See ICenterMark for details about the old and new style center marks. See SOLIDWORKS Help for details about center marks.\n\nFor example, if ISelectionMgr::GetSelectedObjectType3 equals swSelCENTERMARKS, then ICenterMark::GetAnnotation equals null or nothing. But, if ISelectionMgr::GetSelectedObjectType3 equals swSelCENTERMARKSYMS, then ICenterMark::GetAnnotation points to the IAnnotation object.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [
   {
    "title": "Get Annotation Object (VBA)",

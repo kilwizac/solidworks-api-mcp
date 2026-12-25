@@ -22,7 +22,7 @@ See SOLIDWORKS Partner Program.
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+Listed as new in SOLIDWORKS 2021 SP0 by the release notes.
 
 ## Accessors
 

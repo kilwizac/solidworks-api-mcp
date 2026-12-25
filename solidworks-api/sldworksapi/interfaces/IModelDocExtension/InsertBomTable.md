@@ -41,7 +41,7 @@ If the BOM table is a parts-only or indented-style BOM and ConfigurationName is 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

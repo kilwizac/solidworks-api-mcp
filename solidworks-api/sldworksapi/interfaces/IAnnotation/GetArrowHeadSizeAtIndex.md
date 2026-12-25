@@ -44,7 +44,7 @@ Use IAnnotation::SetArrowHeadSizeAtIndex to set the arrow head size of a specifi
 
 ## Availability
 
-SOLIDWORKS 2008 SP1 and later
+SOLIDWORKS 2008 SP1, Revision Number 16.1
 
 ## See Also
 

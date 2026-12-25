@@ -54,7 +54,7 @@ You should use this method of assembly traversal to replace previous calls to th
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

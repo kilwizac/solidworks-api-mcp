@@ -48,7 +48,7 @@ Selections made after this method is called add angular dimensions to the set. W
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 

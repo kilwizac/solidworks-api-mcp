@@ -60,6 +60,7 @@
  ],
  "returns": "SOLIDWORKS runtime command ID or -1 if the method fails",
  "remarks": "Call this method for every unique set of DocumentType and SelectType in whose menus you want this menu item to display.\n\nIn PopupItemName use the at-sign (@) to create submenus. To add a separator bar after a menu item, append an at-sign to PopupItemName and enclose PopupItemName in double quotes (\"\").\n\nFor example, specifying:\n- Edge adds menu item Edge to the shortcut menu.\n- Edge@Color adds menu item Edge to the shortcut menu and submenu Color to Edge.\n- Edge@Appearance@Color adds menu item Edge to the shortcut menu, submenu Appearance to Edge, and submenu Color to Appearance.\n- \"Edge@\" adds menu item Edge to the shortcut menu and a separator bar after Edge.\n- \"Edge@Appearance@\" adds menu item Edge to the shortcut menu, submenu Appearance to Edge, and a separator bar after Appearance.\n\nSee Add-in Callback and Enable Methods to learn how to specify MenuCallback and MenuEnableMethod.",
+ "availability": "SOLIDWORKS 2009 FCS, Revision Number 17.0",
  "examples": [],
  "related": [
   "ISldWorks.AddMenu",

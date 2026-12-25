@@ -35,7 +35,7 @@ You can only create radial dimensions on sketch segments in an active sketch.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

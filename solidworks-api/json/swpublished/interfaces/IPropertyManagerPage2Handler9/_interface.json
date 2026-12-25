@@ -12,6 +12,7 @@
  "title": "IPropertyManagerPage2Handler9",
  "description": "Must be implemented by the add-in application to handle callbacks from IPropertyManagerPage2.",
  "remarks": "To use this interface:\n- In a SOLIDWORKS VBA macro, you must reference the SOLIDWORKS exposed type libraries for add-in use type library specific to the version of SOLIDWORKS that you are running.\n- In a SOLIDWORKS VB.NET or C# add-in, you must reference the SOLIDWORKS.interop.swpublished assembly and set ComVisibleAttribute to true (see ComVisibleAttribute in VB.NET or C# Macros and Add-ins).\n\nFor all unimplemented methods of this object, the add-in application can return E_NOTIMPL.",
+ "example_notes": "To create a SOLIDWORKS .NET add-in that implements this interface, open in Visual Studio one of these projects:\n- Visual Basic - SwVBAddin\n- Visual C# - SwCSharpAddin",
  "examples": [
   {
    "title": "Create PropertyManager Page (VBA)",

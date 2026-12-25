@@ -29,7 +29,7 @@ Use this method to obtain the array of weld beads all at once instead of calling
 
 ## Availability
 
-SOLIDWORKS 2009 SP1 and later
+SOLIDWORKS 2009 SP1, Revision Number 17.1
 
 ## Examples
 

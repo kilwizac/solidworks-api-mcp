@@ -32,7 +32,7 @@ If you call an IEquationMgr method or property that takes the index of an equati
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

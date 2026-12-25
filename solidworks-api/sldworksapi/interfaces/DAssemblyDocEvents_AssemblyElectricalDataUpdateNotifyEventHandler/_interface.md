@@ -34,4 +34,4 @@ Third-party applications should handle this notification to reload the electrica
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4

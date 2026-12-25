@@ -29,7 +29,7 @@ You must select a lightweight component before using this method. If the lightwe
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## See Also
 

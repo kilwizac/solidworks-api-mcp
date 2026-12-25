@@ -12,21 +12,16 @@ For example, you can create a VBA application in SOLIDWORKS that attaches to a r
 
 The following code shows how to attach to the active Microsoft Excel object, get the value in cell A1 in the active sheet, and use that value to set the density in a SOLIDWORKS part.
 
+```
 ' Attach to active Excel object
-
 Set xl = GetObject(, "Excel.Application")
-
 ' Get active sheet in Excel
-
 Set xlsh = xl.ActiveSheet
-
 ' Get value in Excel cell A1
-
 density = xlsh.Cells(1,1)
-
 ' Set density in SOLIDWORKS part
-
 Part.SetUserPreferenceDoubleValue swMaterialPropertyDensity, density
+```
 
 Alternatively you can also attach to a running instance of SOLIDWORKS from a VBA application created in Microsoft Excel.
 

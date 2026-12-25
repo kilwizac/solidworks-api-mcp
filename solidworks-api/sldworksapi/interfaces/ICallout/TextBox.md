@@ -30,7 +30,7 @@ You can only set this property before the callout is shown or while the callout 
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

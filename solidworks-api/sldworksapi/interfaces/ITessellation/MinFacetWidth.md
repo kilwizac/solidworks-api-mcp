@@ -30,7 +30,7 @@ The default value for the underlying modeler is used when tessellating.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SolidWork s2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

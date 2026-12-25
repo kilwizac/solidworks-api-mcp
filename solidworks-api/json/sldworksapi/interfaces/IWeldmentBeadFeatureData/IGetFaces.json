@@ -44,6 +44,7 @@
  ],
  "returns": "",
  "remarks": "Before calling this method, call IWeldmentBeadFeatureData::GetFacesCount.\n\nAfter using this method, use IWeldmentBeadFeatureData::IGetVirtualEdges to get the new intersections. Then use IWeldmentBeadFeatureData::ISetVirtualEdges to specify the edges to which you want the weld bead applied. By default, WeldmentBeadFeatureData::SetFaces creates the bead on all virtual edges. IWeldmentBeadFeatureData::ISetVirtualEdges lets you exclude any of these edges.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "IWeldmentBeadFeatureData.GetFaces",

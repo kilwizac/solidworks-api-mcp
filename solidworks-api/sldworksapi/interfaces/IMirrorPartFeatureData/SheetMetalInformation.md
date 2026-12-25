@@ -26,7 +26,7 @@ True to transfer the sheet-metal and flat-pattern information from the original 
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

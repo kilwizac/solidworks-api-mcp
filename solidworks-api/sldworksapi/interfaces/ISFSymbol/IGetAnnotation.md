@@ -29,7 +29,7 @@ This method gets the owning IAnnotation object, which is a higher-level object t
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

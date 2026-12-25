@@ -65,8 +65,8 @@ whether the chord joining the start and end points is drawn ]
 
 ## Availability
 
-SOLIDWORKS 2015 SP1 and later
+SOLIDWORKS 2015 SP01, Revision Number 23.1
 
 ## Examples
 
-See the examples.
+See the IEnvironment examples.

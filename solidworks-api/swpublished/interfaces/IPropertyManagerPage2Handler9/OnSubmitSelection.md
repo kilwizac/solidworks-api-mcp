@@ -38,7 +38,7 @@ This method is called by SOLIDWORKS when an add-in has a PropertyManager page di
 - Take the Dispatch pointer and the selection type.
 - QueryInterface the Dispatch pointer to get the specific interface.
 - Use methods or properties of that interface to determine if the selection should be allowed or not. If the selection is:
-- - accepted, return true, and processing continues normally.
+  - accepted, return true, and processing continues normally.
     - or -
   - rejected, return false, and SOLIDWORKS does not accept the selection, just as if the selection did not pass the selection filter criteria of the selection list box.
 
@@ -50,8 +50,8 @@ ItemText is returned to SOLIDWORKS and stored on the selected object and can be 
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2Handler9 examples.

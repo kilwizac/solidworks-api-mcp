@@ -30,4 +30,4 @@ Valid values are from 2 to 100. If you specify an invalid value for Length, SOLI
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

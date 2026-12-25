@@ -25,7 +25,7 @@ Number of rows visible in the design table
 
 ## Availability
 
-SOLIDWORKS 2000 SP1 and later
+SOLIDWORKS 2000 SP01, Revision Number 8.1
 
 ## Examples
 

@@ -12,6 +12,7 @@
  "title": "IRenamedDocumentReferences",
  "description": "Allows you to update references to a renamed file in unopened documents.",
  "remarks": "This interface corresponds to the Rename Documents dialog box in the SOLIDWORKS Design user interface.\n\nTo update references to a renamed file in unopened documents:\n1. Set IRenamedDocumentReferences::UpdateWhereUsedReferences to true.\n2. Set IRenamedDocumentReferences::IncludeFileLocations to true to search the folders listed under Referenced Documents in Tools > Options > System Options > File Locations.\n3. Add or remove folders in which to search using IRenamedDocumentReferences::AddSearchFolder or IRenamedDocumentReferences::RemoveSearchFolder, respectively.\n4. Get the folders to search using IRenamedDocumentReferences::GetSearchPath.\n5. Search for references using IRenamedDocumentReferences::Search.\n6. Get the references found in the previous step using IRenamedDocumentReferences::ReferenceArray.\n7. Remove a reference from the update using IRenamedDocumentReferences::RemoveReference.\n8. Set IRenamedDocumentReferences::CompletionAction to swRenamedDocumentFinalAction_e.swRenamedDocumentFinalAction_Ok.",
+ "availability": "Listed as new in SOLIDWORKS 2016 SP0 by the release notes.",
  "examples": [
   {
    "title": "Rename Component and Update References (C#)",

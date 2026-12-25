@@ -32,8 +32,8 @@ See the ICustomBendAllowance Remarks.
 
 ## Availability
 
-SOLIDWORKS 2025 SP3 and later
+SOLIDWORKS 2025 SP03, Revision Number 33.3
 
 ## Examples
 
-See the example.
+See the ICustomBendAllowance example.

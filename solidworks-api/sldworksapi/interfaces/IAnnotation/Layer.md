@@ -33,7 +33,7 @@ NOTE: The return value might be an empty string because an old document might no
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

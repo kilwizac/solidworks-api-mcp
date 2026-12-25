@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True to display the diameter/doubled distance dimension, false to display the radial/single distance dimension",
  "remarks": "Depending on the type of this display dimension, this property toggles between:\n- radial and diameter display dimensions\n- radial linear and diametric linear display dimensions\n\nThis property does not affect other types of dimensions.\n\nUse IModelDocExtension::AddSpecificDimension to create single or doubled distance display dimensions.\n\nAfter using this property, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window to see your changes.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [
   {
    "title": "Change Radial to Diametric Style (VBA)",

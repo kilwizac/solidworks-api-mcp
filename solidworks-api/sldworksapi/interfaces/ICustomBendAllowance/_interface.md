@@ -17,41 +17,31 @@ In your application, the ICustomBendAllowance::Type must always be set last, aft
 
 For example:
 
-cba.Type = swBendAllowanceTypes_e.swBendAllowanceDeduction '***set first, so will not hold***
-
-'***RESET THE VALUES***
-
-cba.KFactor = 0.08
-
-cba.BendDeduction = 0.1
-
-cba.BendAllowance = 0.11
-
-cba.BendTableFile = "E:\AAA Projects\sw2025\QA\SP02\Convert To Sheetmetal FUN156195\1-Staal.xls"
-
-cba.BendCalculationTableFile = "E:\AAA Projects\sw2025\QA\SP02\Convert To Sheetmetal FUN156195\1-Staal.xls"
-
-cba.Type = swBendAllowanceTypes_e.swBendAllowanceDirect '***set last, so holds****
+```
+    cba.Type = swBendAllowanceTypes_e.swBendAllowanceDeduction '***set first, so will not hold***
+    '***RESET THE VALUES***
+    cba.KFactor = 0.08
+    cba.BendDeduction = 0.1
+    cba.BendAllowance = 0.11
+    cba.BendTableFile = "E:\AAA Projects\sw2025\QA\SP02\Convert To Sheetmetal FUN156195\1-Staal.xls"
+    cba.BendCalculationTableFile = "E:\AAA Projects\sw2025\QA\SP02\Convert To Sheetmetal FUN156195\1-Staal.xls"
+    cba.Type = swBendAllowanceTypes_e.swBendAllowanceDirect '***set last, so holds****
+```
 
 The above code sets the ICustomBendAllowance::Type as swBendAllowanceTypes_e.swBendAllowanceDirect.
 
 Another example:
 
-cba.Type = swBendAllowanceTypes_e.swBendAllowanceDeduction '***set first, so will not hold***
-
-'***RESET THE VALUES***
-
-cba.KFactor = 0.08
-
-cba.BendDeduction = 0.1
-
-cba.BendAllowance = 0.11
-
-cba.BendTableFile = "E:\AAA Projects\sw2025\QA\SP02\Convert To Sheetmetal FUN156195\1-Staal.xls"
-
-cba.BendCalculationTableFile = "E:\AAA Projects\sw2025\QA\SP02\Convert To Sheetmetal FUN156195\1-Staal.xls"
-
-‘cba.Type = swBendAllowanceTypes_e.swBendAllowanceDirect '***set last would hold**** BUT COMMENTED OUT
+```
+    cba.Type = swBendAllowanceTypes_e.swBendAllowanceDeduction '***set first, so will not hold***
+    '***RESET THE VALUES***
+    cba.KFactor = 0.08
+    cba.BendDeduction = 0.1
+    cba.BendAllowance = 0.11
+    cba.BendTableFile = "E:\AAA Projects\sw2025\QA\SP02\Convert To Sheetmetal FUN156195\1-Staal.xls"
+    cba.BendCalculationTableFile = "E:\AAA Projects\sw2025\QA\SP02\Convert To Sheetmetal FUN156195\1-Staal.xls"
+    ‘cba.Type = swBendAllowanceTypes_e.swBendAllowanceDirect '***set last would hold****   BUT COMMENTED OUT
+```
 
 The above code sets the ICustomBendAllowance::Type as swBendAllowanceTypes_e.swBendAllowanceBendCalculationTable, because the last property set was BendCalculationTableFile.
 

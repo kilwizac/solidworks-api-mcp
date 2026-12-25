@@ -26,7 +26,7 @@ void GetLabelPosition(out System.Double XPosition, out System.Double YPosition)
 
 ## Availability
 
-SOLIDWORKS 2014 SP3 and later
+SOLIDWORKS 2014 SP3, Revision Number 22.3
 
 ## Examples
 

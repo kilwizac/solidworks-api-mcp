@@ -41,8 +41,8 @@ This method puts the model into a rollback state to allow access to the selectio
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 
-See the examples.
+See the ICornerManagementFolder examples.

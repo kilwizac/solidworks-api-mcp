@@ -27,4 +27,4 @@ Use this method to restore the rollback state if you did not modify the fill pat
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0

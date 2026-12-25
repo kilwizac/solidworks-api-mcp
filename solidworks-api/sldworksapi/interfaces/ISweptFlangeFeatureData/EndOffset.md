@@ -32,8 +32,8 @@ If you want the swept flange to span the entire edge of the model, set both this
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 
-See the examples.
+See the ISweptFlangeFeatureData examples.

@@ -50,31 +50,30 @@ NOTES:
 
 Examples
 
+```
 IFeatureManager.FeatureExtrusion3(Sd As Boolean, Flip As Boolean, Dir As Boolean, T1 As Long, T2 As Long, D1 As Double, D2 As Double, Dchk1 As Boolean, Dchk2 As Boolean, Ddir1 As Boolean, Ddir2 As Boolean, Dang1 As Double, Dang2 As Double, OffsetReverse1 As Boolean, OffsetReverse2 As Boolean, TranslateSurface1 As Boolean, TranslateSurface2 As Boolean, Merge As Boolean, UseFeatScope As Boolean, UseAutoSelect As Boolean, T0 as Long, StartOffset as Double, FlipStartOffset as Boolean) As Feature
-
 IFeatureManager.FeatureCut4(Sd As Boolean, Flip As Boolean, Dir As Boolean, T1 As Long, T2 As Long, D1 As Double, D2 As Double, Dchk1 As Boolean, Dchk2 As Boolean, Ddir1 As Boolean, Ddir2 As Boolean, Dang1 As Double, Dang2 As Double, OffsetReverse1 As Boolean, OffsetReverse2 As Boolean, TranslateSurface1 As Boolean, TranslateSurface2 As Boolean, NormalCut As Boolean, UseFeatScope As Boolean, UseAutoSelect As Boolean, AssemblyFeatureScope as Boolean, AutoSelectComponents as Boolean, PropagateFeatureToParts as Boolean, T0 as Long, StartOffset as Double, FlipStartOffset as Boolean, OptimizeGeometry as Boolean) As Feature
+```
 
 In the following example, three solid bodies exist: Extrude1, Extrude2, and Extrude3. To create a through-all cut through Extrude1 and Extrude3, you could do something like the following. Notice the use of the Mark parameter.
 
-Part.ModelDocExtension.SelectByID2 "Sketch5", "SKETCH", 0, 0, 0, 1, 0, Nothing, swSelectOptionDefault 'cut profile
-
-Part.ModelDocExtension.SelectByID2 "Extrude3", "SOLIDBODY", 0, 0, 0, 1, 1, Nothing, swSelectOptionDefault 'body to affect
-
-Part.ModelDocExtension.SelectByID2 "Extrude1", "SOLIDBODY", 0, 0, 0, 1, 1, Nothing, swSelectOptionDefault 'body to affect
-
+```
+Part.ModelDocExtension.SelectByID2 "Sketch5", "SKETCH", 0, 0, 0, 1, 0, Nothing, swSelectOptionDefault   'cut profile
+Part.ModelDocExtension.SelectByID2 "Extrude3", "SOLIDBODY", 0, 0, 0, 1, 1, Nothing, swSelectOptionDefault   'body to affect
+Part.ModelDocExtension.SelectByID2 "Extrude1", "SOLIDBODY", 0, 0, 0, 1, 1, Nothing, swSelectOptionDefault   'body to affect
 Part.FeatureManager.FeatureCut4 1, 0, 0, 1, 0, 0.058, 0.058, 0, 0, 0, 0, 0.01, 0.01, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0.0, 0, 0 'use feature scope, do not use Autoselect
+```
 
 You can observe this by recording a macro and playing it back.
 
 In the following example, again three solid bodies exist: Extrude1, Extrude2, and Extrude. However, in this example, a through-all extrusion boss is created and merges with Extrude1 and Extrude3. Notice the use of the Mark parameter and that Merge is set to true.
 
-Part.ModelDocExtension.SelectByID2 "Sketch4", "SKETCH", 0, 0, 0, 1, 0, Nothing, swSelectOptionDefault 'boss profile
-
-Part.ModelDocExtension.SelectByID2 "Extrude3", "SOLIDBODY", 0, 0, 0, 1, 1, Nothing, swSelectOptionDefault 'body to affect
-
-Part.ModelDocExtension.SelectByID2 "Extrude1", "SOLIDBODY", 0,0,0, 1, 1, Nothing, swSelectOptionDefault 'body to affect
-
+```
+Part.ModelDocExtension.SelectByID2  "Sketch4", "SKETCH", 0, 0, 0, 1, 0, Nothing, swSelectOptionDefault   'boss profile
+Part.ModelDocExtension.SelectByID2  "Extrude3", "SOLIDBODY", 0, 0, 0, 1, 1, Nothing, swSelectOptionDefault   'body to affect
+Part.ModelDocExtension.SelectByID2  "Extrude1", "SOLIDBODY", 0,0,0, 1, 1, Nothing, swSelectOptionDefault   'body to affect
 Part.FeatureManager.FeatureExtrusion3 1, 0, 1, 1, 0, 0.047, 0.047, 0, 0, 0, 0, 0.01, 0.01, 0, 0, 0, 0, 1, 1, 0, 0, 0.0, 0 'merge, use feature scope, do not use Autoselect
+```
 
 ## Modifying the definition of solid features that use feature scope
 

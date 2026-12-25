@@ -40,7 +40,7 @@ NOTE: SOLIDWORKS recommends that you use IAttribute, IAttributeDef, and IParamet
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

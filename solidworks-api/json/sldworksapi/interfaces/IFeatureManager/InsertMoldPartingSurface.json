@@ -8,8 +8,7 @@
   "deprecated": false,
   "since_version": "2004 SP0",
   "categories": [
-   "features",
-   "parts"
+   "features"
   ]
  },
  "title": "IFeatureManager.InsertMoldPartingSurface",
@@ -59,6 +58,7 @@
  ],
  "returns": "Pointer to IFeature object",
  "remarks": "f a parting line feature does not yet exist in the model, you must first select the direction of pull and the edges for the parting line using IModelDocExtension::SelectByID2. For example, a face (direction of pull) has a mark of 1 and edges (parting lines) a mark of 4.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "IPartingSurfaceFeatureData",

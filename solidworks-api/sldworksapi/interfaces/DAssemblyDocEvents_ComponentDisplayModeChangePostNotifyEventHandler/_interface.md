@@ -23,4 +23,4 @@ public delegate System.Int32 DAssemblyDocEvents_ComponentDisplayModeChangePostNo
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0

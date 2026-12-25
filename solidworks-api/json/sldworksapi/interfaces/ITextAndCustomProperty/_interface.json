@@ -12,6 +12,7 @@
  "title": "ITextAndCustomProperty",
  "description": "Gains access to the text and custom properties in a theme of a SOLIDWORKS MBD 3D PDF.",
  "remarks": "SOLIDWORKS Model Based Definition (MBD) is an integrated drawingless manufacturing solution for SOLIDWORKS.\n\nTypical steps for generating a SOLIDWORKS MBD 3D PDF using the SOLIDWORKS API are:\n1. Get the MBD3DPdfData object using IModelDocExtension::GetMBD3DPdfData.\n2. Set the path and file name of the SOLIDWORKS MBD 3D PDF theme using IMBD3DPdfData::ThemeName.\n3. Get standard and custom views using IMBD3DPdfData::GetStandardViews and IMBD3DPdfData::GetMoreViews.\n4. Set standard and custom views using IMBD3DPdfData::SetStandardViews and IMBD3DPdfData::SetMoreViews.\n5. Get and set text and custom properties in the theme using the array of objects returned by this interface's accessor. See the Accessors section.\n6. Set the path for the SOLIDWORKS MBD 3D PDF using IMBD3DPdfData::FilePath.\n7. Generate the SOLIDWORKS MBD 3D PDF using IModelDocExtension::PublishTo3DPDF.\n\nSee the SOLIDWORKS Help for details about MBD.",
+ "availability": "Listed as new in SOLIDWORKS 2016 SP0 by the release notes.",
  "examples": [
   {
    "title": "Publish Text and Custom Properties from Theme to MBD 3D PDF (C#)",

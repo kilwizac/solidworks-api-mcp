@@ -25,7 +25,7 @@ This is the Properties menu selection that appears on the shortcut menu for an e
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

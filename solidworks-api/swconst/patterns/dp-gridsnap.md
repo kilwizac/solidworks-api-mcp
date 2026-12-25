@@ -8,6 +8,8 @@ categories: [documents]
 
 Document Properties > Grip/Snap
 
+[Picture on the help page: DP_GridSnap.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Display grid | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swGridDisplay, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swGridDisplay, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Boolean value | Specifies whether to display sketch grid |

@@ -34,7 +34,7 @@ After calling this method, call IModelView::GraphicsRedraw to see the new text.
 
 ## Availability
 
-SOLIDWORKS 2011 SP3 and later
+SOLIDWORKS 2011 SP03, Revision Number 19.3
 
 ## Examples
 

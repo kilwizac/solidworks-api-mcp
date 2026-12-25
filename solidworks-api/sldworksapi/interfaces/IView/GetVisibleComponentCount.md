@@ -31,7 +31,7 @@ Call this method before calling IView::IGetVisibleComponents to get the size of 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

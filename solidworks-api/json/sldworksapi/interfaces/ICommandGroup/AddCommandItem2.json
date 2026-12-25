@@ -48,7 +48,7 @@
   {
    "name": "EnableMethod",
    "type": "System.String",
-   "description": "Optional function that controls the state of the item; if specified, then SOLIDWORKS calls this function before displaying the item\n\n| If your method; returns... | Then SOLIDWORKS... |\n|---|---|\n| 0 | Deselects and disables the item |\n| 1 | Deselects and enables the item; this is the default state if no update function is specified |\n| 2 | Selects and disables the item |\n| 3 | Selects and enables the item |\n| 4 | Not supported |\n\n(see Remarks)"
+   "description": "Optional function that controls the state of the item; if specified, then SOLIDWORKS calls this function before displaying the item\n\n| If your method returns... | Then SOLIDWORKS... |\n|---|---|\n| 0 | Deselects and disables the item |\n| 1 | Deselects and enables the item; this is the default state if no update function is specified |\n| 2 | Selects and disables the item |\n| 3 | Selects and enables the item |\n| 4 | Not supported |\n\n(see Remarks)"
   },
   {
    "name": "UserID",
@@ -63,6 +63,7 @@
  ],
  "returns": "Index of the item within the CommandGroup as assigned by SOLIDWORKS",
  "remarks": "See Add-in Callback and Enable Methods to learn how to specify CallbackFunction and EnableMethod.\n\nImageListIndex is 0-based. The size of the index is equal to number of the images in the image files for that CommandGroup. See ICommandGroup::IconList for details. You can use -1 for ImageListIndex to specify that no icon is needed for a command item of type swCommandItemType_e.swMenuItem; however, command items of type swCommandItemType_e.swToolbarItem always need an icon.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15",
  "examples": [
   {
    "title": "Create Flyouts in the CommandManager (C#)",

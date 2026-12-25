@@ -26,7 +26,7 @@ True to flip the direction of the camera 180°, false to not
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15
 
 ## See Also
 

@@ -30,9 +30,9 @@ The second row of the Geometric Tolerance Properties dialog comes into play for 
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 
-- [Get DimXpert Tolerance6 Example (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Tolerance6_Example_VB.htm)
-- [Get DimXpert Tolerance6 Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Tolerance6_Example_VBNET.htm)
+- [Get DimXpert Tolerance6 Example (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Tolerance6_Example_VB.htm)
+- [Get DimXpert Tolerance6 Example (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Tolerance6_Example_VBNET.htm)

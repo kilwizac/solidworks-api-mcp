@@ -36,7 +36,7 @@ Before calling this method, call IMidSurface3::GetFaceCount to get NumFaces.
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision 17.0
 
 ## See Also
 

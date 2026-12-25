@@ -25,4 +25,4 @@ True if the statistics are updated, false if not
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15.1

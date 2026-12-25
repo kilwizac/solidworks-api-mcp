@@ -29,7 +29,7 @@ After completely creating a CommandGroup, use this method to activate it. You on
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

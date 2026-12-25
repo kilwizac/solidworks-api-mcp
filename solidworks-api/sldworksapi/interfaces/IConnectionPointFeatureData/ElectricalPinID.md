@@ -26,7 +26,7 @@ Electrical pin ID
 
 ## Availability
 
-SOLIDWORKS 2010 SP1 and later
+SOLIDWORKS 2010 SP01, Revision Number 18.1
 
 ## Examples
 

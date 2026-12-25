@@ -41,7 +41,7 @@ You can assign tracking IDs to bodies, edges, faces, loops, and vertices in part
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

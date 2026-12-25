@@ -23,6 +23,7 @@
  ],
  "returns": "Target area size (see Remarks)",
  "remarks": "Use IDatumTargetSym::GetTargetShape to get the style for the target area.\n\n| If the target area style for this symbol is a... | Then... |\n|---|---|\n| Point | There is one size value, which might be empty. Retrieve the text using an index value of 0. SOLIDWORKS displays the text in the upper half of the symbol, preceded by a diameter character. |\n| Circle | There is one size value. Retrieve the text using an index value of 0. SOLIDWORKS displays the text in the upper half of the symbol, preceded by a diameter character. |\n| Rectangle | There are two size values. Retrieve the text using an index value of 0 and 1. SOLIDWORKS displays the texts in the upper half of the symbol, separated by an x character. |\n\nUse IDatumTargetSym::SetTargetArea to set the target area size.",
+ "availability": "SOLIDWORKS 2000 FCS, Revision Number 8.0",
  "examples": [],
  "related": [
   "IDatumTargetSym.GetDisplayTargetArea",

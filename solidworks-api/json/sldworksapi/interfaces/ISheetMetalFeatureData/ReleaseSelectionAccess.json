@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "",
  "remarks": "To release access to sheet metal feature data in sheet metal models created in SOLIDWORKS 2013 or later, follow the examples of IModelDocExtension::GetTemplateSheetMetal.\n\nISheetMetalFeatureData::AccessSelections and ISheetMetalFeatureData::IAccessSelections2 put the model in a rollback state to allow access to the selections that define the feature.\n\nUse this method to restore the rollback state if you did not modify the feature, or use IFeature::ModifyDefinition or IFeature::IModifyDefinition2 if you did modify the feature.",
+ "availability": "SOLIDWORKS 2001 SP1, Revision Number 9.1",
  "examples": [
   {
    "title": "Get Fixed Face of Sheet Metal Part (VBA)",

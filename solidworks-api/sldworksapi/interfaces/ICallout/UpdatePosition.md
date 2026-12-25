@@ -27,4 +27,4 @@ void UpdatePosition(System.Double XPos, System.Double YPos, System.Double ZPos)
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15

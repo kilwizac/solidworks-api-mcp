@@ -31,7 +31,7 @@ void GetPhysicalSimulationComponents(System.Double InDuration, out System.Int32 
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12
 
 ## See Also
 

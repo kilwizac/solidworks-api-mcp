@@ -29,3 +29,7 @@ Feature FeatureDimensionPattern(System.Int32 Num1, System.Double Spacing1, Syste
 - `DName1` (System.String)
 - `DName2` (System.String)
 - `VaryInstance` (System.Boolean)
+
+## Availability
+
+Not implemented

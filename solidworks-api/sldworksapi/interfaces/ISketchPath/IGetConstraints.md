@@ -37,7 +37,7 @@ Before calling this method, call ISketchPath::GetConstraintsCount to get the val
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4
 
 ## See Also
 

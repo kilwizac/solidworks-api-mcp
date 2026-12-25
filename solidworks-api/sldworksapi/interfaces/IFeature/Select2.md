@@ -34,7 +34,7 @@ If an object is already selected with a mark of x and you attempt to select the 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Numbe 10.0
 
 ## Examples
 

@@ -28,6 +28,8 @@
  ],
  "returns": "True if gauge thickness successfully set, false if not",
  "remarks": "If Override is:\n- true, then specify Thickness using an override gauge thickness. You should also use ISheetMetalGaugeTableParameters::SetRadius to override the bend radius.\n- false, instead of calling this method use ISheetMetalGaugeTableParameters::GetAvailableGaugeNumbers and ISheetMetalGaugeTableParameters::SetCurrentGaugeNumber to change the current gauge number. Each gauge number has a default thickness.",
+ "availability": "SOLIDWORKS 2021 FCS, Revision Number 29",
+ "example_notes": "See the ISheetMetalGaugeTableParameters examples.",
  "examples": [],
  "related": [
   "ISheetMetalGaugeTableParameters.GetThickness",

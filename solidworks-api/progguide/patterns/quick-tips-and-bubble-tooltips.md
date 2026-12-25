@@ -21,9 +21,9 @@ By default, the SOLIDWORKS Quick Tips is the active Quick Tips. When a user sele
 Because an add-in does not know whether or not its Quick Tips window is active, the add-in should assume that it is active. The state of the add-in application determines which HTML page of its Quick Tips is displayed.
 
 3. Calls ISwQuickTip::AppState to tell the Quick Tips interface that the state of the add-in application has changed. Examples of SOLIDWORKS states are:
-  1. Create a part.
-  2. Create a sketch.
-  3. Create an extrusion.
+  a. Create a part.
+  b. Create a sketch.
+  c. Create an extrusion.
 4. Calls ISldWorks::RefreshQuickTipWindow, which causes the SOLIDWORKS Design application to request a new URL to display in the Quick Tips window. The new URL is then returned to the SOLIDWORKS Design application and displayed in the Quick Tips window.
 5. When the add-in application is closing, calls ISldWorks::UnInstallQuickTipGuide to uninstall the add-in's Quick Tips.
 
@@ -31,17 +31,14 @@ Because an add-in does not know whether or not its Quick Tips window is active, 
 
 1. Must specify the correct background color of the Quick Tips HTML page as follows:
 
+```
 <style>
-
 body
-
-{
-
-background-color: #ffffe1;
-
-}
-
+   {
+   background-color: #ffffe1;
+   }
 </style>
+```
 
 2. Creates a copy of ISwHtmlInterface, which defines the add-in's Quick Tips environment for that HTML page.
 3. Calls ISwHtmlInterface::ShowBubbleToolTipAt or ISwHtmlInterface::ShowBubbleTooltip, which displays a Bubble ToolTip and causes a toolbar or toolbar buttons to flash, when a user clicks a link on the Quick Tips HTML page.

@@ -33,7 +33,7 @@ Use INote::GetLeaderCount to see how many leaders are on the note.
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## See Also
 

@@ -30,4 +30,4 @@ This property can be set only after creating the structural-member group.
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0

@@ -32,4 +32,4 @@ Because you cannot set the name of comment owned by a feature, use this property
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14

@@ -30,4 +30,4 @@ If developing a C++ application, use swDrawingRenamedDisplayTitleNotify to regis
 
 ## Availability
 
-SOLIDWORKS 2020 SP4 and later
+SOLIDWORKS 2020 SP4, Revision Number 28.4

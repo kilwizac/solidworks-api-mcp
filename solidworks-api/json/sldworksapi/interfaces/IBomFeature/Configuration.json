@@ -19,6 +19,8 @@
  "parameters": [],
  "returns": "Name of the configuration shown in the BOM table",
  "remarks": "You can only use this property for BOM tables that show one configuration at a time, such as for parts and indented subassembly style BOM tables.\n\nYou cannot use this property for top-level only BOM tables because information on multiple configurations can be shown at once in that style table. In that scenario, getting this property returns an empty string and setting the property has no effect. Use the IBomFeature::GetConfigurationCount, IBomFeature::GetConfigurations, IBomFeature::IGetConfigurations, IBomFeature::SetConfigurations, or IBomFeature::ISetConfigurations for that type of table.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12",
+ "example_notes": "See IBomFeature examples.",
  "examples": [
   {
    "title": "Insert BOM Table and BOM Balloon (VB.NET)",

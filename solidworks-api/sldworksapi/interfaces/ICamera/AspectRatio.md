@@ -32,4 +32,4 @@ The rectangle is best-fit into a rendering window to determine the actual compos
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14

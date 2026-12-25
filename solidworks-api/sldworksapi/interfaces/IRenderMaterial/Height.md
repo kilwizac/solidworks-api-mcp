@@ -32,7 +32,7 @@ To have the height and width of the appearance texture automatically stretch to 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

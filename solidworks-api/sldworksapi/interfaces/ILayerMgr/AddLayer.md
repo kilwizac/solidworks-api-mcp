@@ -33,4 +33,4 @@ System.Int32 AddLayer(System.String NameIn, System.String DescIn, System.Int32 C
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207

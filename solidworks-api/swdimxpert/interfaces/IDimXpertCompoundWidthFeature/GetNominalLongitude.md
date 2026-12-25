@@ -35,4 +35,4 @@ The i, j, and k components of the longitudinal vector indicate the direction of 
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

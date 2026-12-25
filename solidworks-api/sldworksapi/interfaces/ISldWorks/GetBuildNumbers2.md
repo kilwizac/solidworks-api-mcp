@@ -35,7 +35,7 @@ SOLIDWORKS build number: d080407.062
 
 ## Availability
 
-SOLIDWORKS 2011 SP5 and later
+SOLIDWORKS 2011 SP05, Revision Number 19.5
 
 ## Examples
 

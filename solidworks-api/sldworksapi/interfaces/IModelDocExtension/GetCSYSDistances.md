@@ -36,7 +36,7 @@ This method corresponds to the SOLIDWORKS measure tool's calculation of distance
 
 ## Availability
 
-SOLIDWORKS 2024 SP1 and later
+SOLIDWORKS 2024 SP01, Revision Number 32.1
 
 ## See Also
 

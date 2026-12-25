@@ -28,7 +28,7 @@ Approximate distance from the camera's focal plane to the point where focus is l
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

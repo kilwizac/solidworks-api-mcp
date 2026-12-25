@@ -44,11 +44,11 @@ This property can be set for a given hole element only when its corresponding ov
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the examples.
+See the IAdvancedHoleElementData examples.
 
 ## See Also
 

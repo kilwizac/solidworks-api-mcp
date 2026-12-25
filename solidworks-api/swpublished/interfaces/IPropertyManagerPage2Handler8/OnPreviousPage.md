@@ -25,4 +25,4 @@ True if the previous page displays successfully, false if not
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0

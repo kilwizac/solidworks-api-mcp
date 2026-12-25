@@ -28,6 +28,7 @@
  ],
  "returns": "",
  "remarks": "Although Value is declared as a double, the value of a slider is always a long. When this method is called, Value can be cast to a long.\n\nIf IPropertyManagerPageSlider::Style is set to swPropMgrPageSliderStyle_NotifyWhileTracking, then you can use:\n- IPropertyManagerPage2Handler5::OnSliderTrackingCompleted to receive one notification when dragging of the slider is completed.\n\n- IPropertyManagerPage2Handler5::OnSliderPositionChanged to receive notifications every time the position of the slider changes because the slider is being dragged.\n  NOTE: This might result in numerous calls to the handler, which is fine if the add-in responds quickly to each call. However, if the add-in responds slowly, then a performance bottleneck might occur.",
+ "availability": "SOLIDWORKS 2009 FCS, Revision Number 17.0",
  "examples": [],
  "related": []
 }

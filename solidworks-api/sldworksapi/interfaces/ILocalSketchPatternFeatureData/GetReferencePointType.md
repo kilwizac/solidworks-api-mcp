@@ -25,7 +25,7 @@ Type of reference point as defined in swLocalSketchPatternReferencePoint_e; -1 f
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

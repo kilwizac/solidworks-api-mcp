@@ -32,4 +32,4 @@ To change the endpoint from which the distance is measured, set ISlotMateFeature
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

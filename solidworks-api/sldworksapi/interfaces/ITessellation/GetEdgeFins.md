@@ -29,7 +29,7 @@ Array of long or integer values describing the unique fin ID of every fin shared
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

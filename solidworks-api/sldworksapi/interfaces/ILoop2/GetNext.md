@@ -25,7 +25,7 @@ Next loop in face, or null or nothing if it is the last loop
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

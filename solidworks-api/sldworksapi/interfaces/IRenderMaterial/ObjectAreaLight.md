@@ -26,4 +26,4 @@ True if the appearance has an object area light or it has realistic falloff, or 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

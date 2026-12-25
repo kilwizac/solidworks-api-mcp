@@ -23,6 +23,7 @@
  ],
  "returns": "True if setting the full outline flag is successful, false if not",
  "remarks": "This method:\n- is only available when IDetailCircle::NoOutline is false.\n- automatically loads the model for the detail view if necessary, without prompting the user.\n\nIf the style of the detail circle (see IDetailCircle::GetStyle) is swDetViewCONNECTED, then this method cannot disable the full outline because the full outline of the circle or profile must be shown.",
+ "availability": "SOLIDWORKS 2004 SP1, Revision Number 12.1",
  "examples": [],
  "related": [
   "IDetailCircle.HasFullOutline"

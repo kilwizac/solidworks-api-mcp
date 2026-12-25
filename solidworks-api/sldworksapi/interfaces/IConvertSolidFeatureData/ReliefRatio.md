@@ -42,8 +42,8 @@ d = the width of the relief cut and the depth by which it extends past the bend 
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+SOLIDWORKS 2025 SP02, Revision Number 33.2
 
 ## Examples
 
-See the examples.
+See the IConvertSolidFeatureData examples.

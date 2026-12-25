@@ -29,7 +29,7 @@
   }
  ],
  "returns": "",
- "remarks": "This method is intended for user preferences that can be toggled.\n\nThis method is equivalent to interactively setting system options in the SOLIDWORKS Design software.\n\nTo use this method, choose one of the available items from the swUserPreferenceToggle_e enumeration. Pass true to turn the item on, and false to turn the item off.\n\nFor example, the following command forces the SOLIDWORKS Design application to use the Search Folders when loading files:\n\nswapp.SetUserPreferenceToggle swUseFolderSearchRules, True\n\nSee System Options and Document Properties for details.",
+ "remarks": "This method is intended for user preferences that can be toggled.\n\nThis method is equivalent to interactively setting system options in the SOLIDWORKS Design software.\n\nTo use this method, choose one of the available items from the swUserPreferenceToggle_e enumeration. Pass true to turn the item on, and false to turn the item off.\n\nFor example, the following command forces the SOLIDWORKS Design application to use the Search Folders when loading files:\n\n```\nswapp.SetUserPreferenceToggle swUseFolderSearchRules, True\n```\n\nSee System Options and Document Properties for details.",
  "examples": [
   {
    "title": "Display Shadows in Shaded Mode (C++)",

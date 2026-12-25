@@ -38,4 +38,4 @@ The members of the array returned by this method map to the members of the array
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

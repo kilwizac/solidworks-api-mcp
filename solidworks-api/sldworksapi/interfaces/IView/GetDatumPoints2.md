@@ -49,7 +49,7 @@ The data returned from this method is in terms of view space. If you want the da
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

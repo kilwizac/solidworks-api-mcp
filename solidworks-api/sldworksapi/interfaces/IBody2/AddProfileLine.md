@@ -34,7 +34,7 @@ You can use this method with IBody2::CreateRevolutionSurface to generate a cylin
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

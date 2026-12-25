@@ -40,7 +40,7 @@ If this component is the root component, then this method returns a NULL pointer
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

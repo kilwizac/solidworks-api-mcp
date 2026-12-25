@@ -30,7 +30,7 @@ Surface feature array
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision number 9.0
 
 ## Examples
 

@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Units for this display dimension as defined in swLengthUnit_e or swAngleUnit_e (see Remarks)",
  "remarks": "A display dimension's units are controlled by a value stored in one of two places:\n- document setting.\n  - or -\n- local display dimension setting.\n\nUse IDisplayDimension::GetUseDocUnits to determine whether the display dimension's settings are from the document setting or local display dimension setting.\n\n| If the display dimension uses... | Then IDisplayDimension::GetUnits returns... |\n|---|---|\n| Document setting | -1 |\n| Local display dimension setting | swLengthUnit_e or swAngleUnit_e value |\n\nUse IDisplayDimension::SetUnits to set the display dimension's unit setting.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "IDisplayDimension.GetChamferUnits"

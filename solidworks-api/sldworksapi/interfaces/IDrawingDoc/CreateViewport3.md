@@ -46,7 +46,7 @@ After you use this method, you can create sketch entities in the new view. One a
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13.2
 
 ## See Also
 

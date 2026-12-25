@@ -34,4 +34,4 @@ The smart arrowhead style flag is a characteristic of the annotation, not indivi
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207

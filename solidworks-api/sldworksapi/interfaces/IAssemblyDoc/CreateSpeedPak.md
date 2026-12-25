@@ -36,7 +36,7 @@ If a selected subassembly already has SpeedPak, then calling this method again d
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS FCS 2017, Revision Number 25.0
 
 ## Examples
 

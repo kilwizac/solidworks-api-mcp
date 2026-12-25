@@ -23,6 +23,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of entities for this sketch relation\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "When you create a sketch relation, an internal entity may also be created to define that sketch relation. For example, if you add a sketch relation by specifying or selecting a point and an edge, a sketch segment may be created. If this happens, then ISketchRelation::GetEntities and ISketchRelation::IGetEntities return the point and sketch segment. To get the actual entities used to define the sketch relation, call ISketchRelation::GetDefinitionEntities or ISketchRelation::IGetDefinitionEntities.\n\nBecause some of the objects may be NULL, you should check for this before accessing them. You should deallocate any dynamically allocated memory.\n\nBefore calling this method, call ISketchRelation::GetEntitiesCount to get the value for NumEntities.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": []
 }

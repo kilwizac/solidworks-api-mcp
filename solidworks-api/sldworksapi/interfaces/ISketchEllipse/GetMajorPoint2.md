@@ -25,11 +25,11 @@ Major sketch point or null if the operation fails
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 
-See the examples.
+See the ISketchEllipse examples.
 
 ## See Also
 

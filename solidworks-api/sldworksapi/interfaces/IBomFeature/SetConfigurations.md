@@ -46,7 +46,7 @@ To get the number of configurations, use IBomFeature::GetConfigurationCount.
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12
 
 ## Examples
 

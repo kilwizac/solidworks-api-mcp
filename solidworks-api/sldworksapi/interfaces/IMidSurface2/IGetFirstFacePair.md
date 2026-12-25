@@ -38,7 +38,7 @@ Call IMidSurface2::IGetNextFacePair to get the next pair of faces in this midsur
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -56,7 +56,7 @@ If the document needs a rebuild upon activation and you have passed false for th
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

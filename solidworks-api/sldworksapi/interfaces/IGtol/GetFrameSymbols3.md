@@ -51,7 +51,7 @@ Use this method with IGtol::GetFrameDiameterSymbols, which determines whether di
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

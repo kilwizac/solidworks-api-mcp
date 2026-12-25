@@ -29,7 +29,7 @@ True if the coordinate system is set, false if not
 
 ## Availability
 
-SOLIDWORKS 2003 SP2 and later
+SOLIDWORKS 2003 SP2, Revision Number 11.2
 
 ## See Also
 

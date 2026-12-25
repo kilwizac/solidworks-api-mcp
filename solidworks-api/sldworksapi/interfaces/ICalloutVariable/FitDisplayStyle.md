@@ -30,7 +30,7 @@ To see the effects of changing the fit tolerance display style, use IModelView::
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## See Also
 

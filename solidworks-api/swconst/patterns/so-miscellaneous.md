@@ -19,7 +19,7 @@ See System Options and Document Properties for details about system options and 
 
 General
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | swEditDesignTableInSeparateWindow | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swEditDesignTableInSeparateWindow); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swEditDesignTableInSeparateWindow, <OnFlag>) | Boolean value | Specifies whether to open Excel worksheet in Excel window or in SOLIDWORKS graphics view |
 | swNotifySNLNotObtainedForEDrawingsSave | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swNotifySNLNotObtainedForEDrawingsSave); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swNotifySNLNotObtainedForEDrawingsSave, <OnFlag>) | Boolean value | Specifies whether to display message box each time eDrawings file saved |
@@ -27,7 +27,7 @@ General
 
 Drawings
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | swAutomaticDrawingViewUpdateForceOff | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swAutomaticDrawingViewUpdateForceOff); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutomaticDrawingViewUpdateForceOff, <OnFlag>) | Boolean value | Specifies whether to automatically update drawing views |
 | swDrawingAutomaticModelDimPlacement | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDrawingAutomaticModelDimPlacement); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDrawingAutomaticModelDimPlacement, <OnFlag>) | Boolean value | Specifies whether inserted dimensions are automatically placed at appropriate distance from geometry in view |
@@ -42,7 +42,7 @@ Colors
 
 NOTE: The input or output value is the corresponding IColorTable value unless otherwise specified.
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | swSystemColorsActiveSelectionListBox | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swSystemColorsActiveSelectionListBox); ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swSystemColorsActiveSelectionListBox, <Value>) | Integer value | RGB value |
 | swSystemColorsCrossHair | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swSystemColorsCrossHair); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swSystemColorsCrossHair, <Value>) | Integer value | RGB value |
@@ -57,20 +57,20 @@ NOTE: The input or output value is the corresponding IColorTable value unless ot
 
 Sketch
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | Display virtual sharps | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDisplayVirtualSharps); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDisplayVirtualSharps, <OnFlag>) | Boolean value | Specifies whether to create sketch point at the virtual intersection point of two sketch entities |
 
 Display
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | swDisplayMissingRefsWhenEditFeature | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDisplayMissingRefsWhenEditFeature); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDisplayMissingRefsWhenEditFeature, <OnFlag>) | Boolean value | Specifies whether to display missing references when editing features |
 | swEdgesShadedEdgesDifferentColor | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swEdgesShadedEdgesDifferentColor); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swEdgesShadedEdgesDifferentColor, <OnFlag>) | Boolean value | Specifies whether to apply specified color to model edges when model is in Shaded With Edges mode |
 
 Performance
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | swPerformanceDynamicUpdateOnMove | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swPerformanceDynamicUpdateOnMove); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swPerformanceDynamicUpdateOnMove, <OnFlag>) | Boolean value | Specifies whether to display feature preview while dragging entities of sketch |
 | swPerformanceWin95ZoomClipping | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swPerformanceWin95ZoomClipping); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swPerformanceWin95ZoomClipping, <OnFlag>) | Boolean value | Valid for Windows ME only; specifies whether selected portion of model can be zoomed in on |
@@ -79,7 +79,7 @@ Performance
 
 Assemblies
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | swClearanceShowIgnored | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swClearanceShowIgnored); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swClearanceShowIgnored, <OnFlag>) | Boolean value | Specifies whether to show ignored clearances |
 | swClearanceIgnoreEqual | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swClearanceIgnoreEqual); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swClearanceIgnoreEqual, <OnFlag>) | Boolean value | Specifies whether to ignore clearance equal to specified value |
@@ -90,13 +90,13 @@ Assemblies
 
 External References
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | swWarnSavingReferencedDoc | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swWarnSavingReferencedDoc); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swWarnSavingReferencedDoc, <OnFlag>) | Boolean value | Specifies whether to display a warning when saving an assembly that references models that have been modified |
 
 File Locations
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | swFileLocationsRouteCableLibrary | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swFileLocationsRouteCableLibrary); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swFileLocationsRouteCableLibrary, <Value>) | String value |  |
 | swFileLocationsRouteComponentLibary | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swFileLocationsRouteComponentLibary); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swFileLocationsRouteComponentLibary, <Value>) | String value |  |
@@ -104,14 +104,14 @@ File Locations
 
 FeatureManager
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | swFeatureManagerConfigTableFolderVisibility | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swFeatureManagerConfigTableFolderVisibility); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swFeatureManagerConfigTableFolderVisibility, swAutoHideShowResponse_e.<Value>) | See swAutoHideShowResponse_e for valid options |  |
 | swFeatureManagerLightVisibility | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swFeatureManagerLightVisibility); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swFeatureManagerLightFolderVisibility, swAutoHideShowResponse_e.<Value>) | See swAutoHideShowResponse_e for valid options |  |
 
 View
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | swInsertViewForNewDrawing | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swInsertViewForNewDrawing); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swInsertViewForNewDrawing, <OnFlag>) | Boolean value | Controls whether the Model View PropertyManager is automatically displayed when the user opens a new drawing |
 | swViewShowAnnotationLinkErrors | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swViewShowAnnotationLinkErrors); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swViewShowAnnotationLinkErrors, <OnFlag>) | Boolean value | Specifies whether to show annotation link errors |
@@ -119,19 +119,19 @@ View
 
 File Explorer
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | swLockRecentDocumentsList | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swLockRecentDocumentsList); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swLockRecentDocumentsList, <OnFlag>) | Boolean value | Specifies whether to lock the recent documents list to prevent opened documents from being added to it |
 
 Collaboration
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | swCollabTopDocsNoPromptOrSave | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swCollabTopDocsNoPromptOrSave); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swCollabTopDocsNoPromptOrSave, <OnFlag>) | Boolean value | Specifies to not prompt to save read-only referenced documents |
 
 Bill of Materials
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | swBomConfigurationAlignBottom | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swBomConfigurationAlignBottom); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swBomConfigurationAlignBottom, <OnFlag>) | Boolean value | For Excel-based BOMs only; specifies whether to add new items to BOM by extending top border of table |
 | swBOMConfigurationAnchorType | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swBOMConfigurationAnchorType); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swBOMConfigurationAnchorType, swBOMConfigurationAnchorType_e.<Value>) | See swBOMConfigurationAnchorType_e for valid options |  |
@@ -148,20 +148,20 @@ Bill of Materials
 
 Detailing
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | swDetailingDimFontHeight | ISldWorks::GetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swDetailingDimFontHeight) | Double value in meters | Read-only; specifies height of dimensions |
 | swDetailingNoteFontHeight | ISldWorks::GetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.wDetailingNoteFontHeight) | Double value in meters | Read-only; specifies height of notes |
 
 Display States
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | swDisplayStateCreationChoice | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swDisplayStateCreationChoice); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swDisplayStateCreationChoice, swDisplayStateCreationChoices_e.<Value>) | See swDisplayStateCreationChoices_e for valid options | Specifies which display states to preserve for documents that: have both SOLIDWORKS colors and PhotoWorks material display states; were saved in SOLIDWORKS 2009 or earlier |
 
 Large Assembly Mode
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | swLargeAsmModeAlwaysGenerateCurvature | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swLargeAsmModeAlwaysGenerateCurvature); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swLargeAsmModeAlwaysGenerateCurvature, <OnFlag>) | Boolean value | Specifies whether to always display curvatures for all shaded models |
 | swLargeAsmModeAntiAliasEdgesFastMode | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swLargeAsmModeAntiAliasEdgesFastMode); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swLargeAsmModeAntiAliasEdgesFastMode, <OnFlag>) | Boolean value | Specifies whether to set HLR edges in shaded and fast HLR/HLV modes to anti-alias |
@@ -203,7 +203,7 @@ PropertyManager
 
 Quick Tips
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | swQuickTipsAssembly | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swQuickTipsAssembly); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swQuickTipsAssembly, <OnFlag>) | Boolean value | Specifies whether to enable or disable Quick Tips in assembly documents |
 | swQuickTipsDrawing | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swQuickTipsDrawing); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swQuickTipsDrawing, <OnFlag>) | Boolean value | Specifies whether to enable or disable Quick Tips in drawing documents |
@@ -211,7 +211,7 @@ Quick Tips
 
 Reference Triad
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | swReferenceTriadUseAlternateLabel | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swReferenceTriadUseAlternateLabel); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swReferenceTriadUseAlternateLabel, <OnFlag>) | Boolean value | Indicates whether alternate text should replace the reference triad's standard text of X, Y, and Z; whenever you change this value, you must redraw the window to see the new text; use ISldWorks::SetUserPreferenceStringValue swUserPreferenceStringValue_e.swReferenceTriadXlabel, swUserPreferenceStringValue_e.swReferenceTriadYLabel, and swUserPreferenceStringValue_e.swReferenceTriadZLabel to specify the alternate text |
 | swReferenceTriadXLabel | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swReferenceTriadXLabel); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swReferenceTriadXLabel, <Value>) | String value | Alternate text for the reference triad's standard text of X |
@@ -222,19 +222,19 @@ NOTE: Use ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swReferenc
 
 Shaded Sketch Contours
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | swShadedSketchContours | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swShadedSketchContours); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swShadedSketchContours, <OnFlag>) | Boolean value | True to shade closed sketch contour areas, false to not |
 
 Viewpoint
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | swViewpointPreserveNormals | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swViewpointPreserveNormals); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swViewpointPreserveNormals, <OnFlag>) | Boolean value | Specifies whether to preserve normals when saving document as Viewpoint file |
 
 My SolidWorks
 
-| Enumerator | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | swMySldSettings | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swMySldSettings); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swMySldSettings, <Value>) | String value |  |
 

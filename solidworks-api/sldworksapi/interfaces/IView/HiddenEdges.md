@@ -26,7 +26,7 @@ Array of hidden edges
 
 ## Availability
 
-SOLIDWORKS 2008 SP5 and later
+SOLIDWORKS 2008 SP5, Revision Number 16.5
 
 ## Examples
 

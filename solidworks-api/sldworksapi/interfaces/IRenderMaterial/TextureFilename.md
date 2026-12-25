@@ -26,4 +26,8 @@ Path and filename of the texture
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
+
+## Examples
+
+See the "Add Decal" examples in IRenderMaterial::FileName.

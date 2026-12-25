@@ -35,7 +35,7 @@ You can obtain the StreamIn object by calling IModelDoc2::IGet3rdPartyStorage an
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

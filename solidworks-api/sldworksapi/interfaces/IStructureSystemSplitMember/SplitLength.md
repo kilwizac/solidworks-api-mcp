@@ -30,4 +30,4 @@ This property is valid only for IStructureSystemSplitMember::DimensionType set t
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30

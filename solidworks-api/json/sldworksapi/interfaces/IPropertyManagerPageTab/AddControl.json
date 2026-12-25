@@ -48,6 +48,7 @@
  ],
  "returns": "Newly created PropertyManager page tab control",
  "remarks": "You can only use this method to set properties on the PropertyManager page before it is displayed or while it is closed. See IPropertyManagerPage2::Show2 and IPropertyManagerPage2::Close.\n\nThis method associates controls with a tab. When a user clicks a tab, controls associated with that tab are automatically shown and controls not associated with that tab are automatically hidden.\n\nHowever, any controls added to a tab using IPropertyManagerPage2::AddControl or IPropertyManagerPage2::IAddControl are not associated with the tab; you must still hide and show those controls. But, because the name of this method and its parameters are identical to IPropertyManagerPage2::AddControl or IPropertyManagerPage2::IAddControl, switching to this method and cleaning up your handler code should be easy.\n\nTo add a control to a group box associated with a tab, add the controls from the group box. Only use this method to add controls not associated with group boxes.\n\nWhen you specify swControlOptions_SmallGapAbove for the Options parameter, gap is used between a new control and the previous control that is smaller than the typical gap.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": [
   "IPropertyManagerPageTab.IAddControl"

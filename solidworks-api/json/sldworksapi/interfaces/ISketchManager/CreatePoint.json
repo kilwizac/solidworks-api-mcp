@@ -33,6 +33,7 @@
  ],
  "returns": "Newly created sketch point",
  "remarks": "This method creates a point in the active 2D or 3D sketch. If a sketch is not active, the point is not created and NULL is returned. Use ISketchManager::ActiveSketch to check to see if the sketch is active.\n\nISketchManager::AddToDB and ISketchManager::DisplayWhenAdded increase performance during entity creation by adding entities directly to the SOLIDWORKS database. ISketchManager::AddToDB also avoids inferencing.",
+ "availability": "SOLIDWORKS 2008 FCS, Revision Number 16.0",
  "examples": [
   {
    "title": "Create Sketch Point (VBA)",

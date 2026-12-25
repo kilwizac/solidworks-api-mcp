@@ -44,7 +44,7 @@ VARIANT. Otherwise, SOLIDWORKS returns a SafeArray in Visual Basic for Applicati
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1999042
 
 ## See Also
 

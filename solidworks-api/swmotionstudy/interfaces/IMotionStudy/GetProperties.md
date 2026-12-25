@@ -29,11 +29,11 @@ Properties object for the specified motion study
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 
-- [Get Motion Study Properties and Results (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_COSMOSMotion_Motion_Study_Properties_and_Results_Example_VB.htm)
-- [Fire Events for External Output Time Step Changes (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_CSharp.htm)
-- [Fire Events for External Output Time Step Changes (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_VBNET.htm)
-- [Fire Events for External Output Time Step Changes (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_VB.htm)
+- [Get Motion Study Properties and Results (VBA)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Get_COSMOSMotion_Motion_Study_Properties_and_Results_Example_VB.htm)
+- [Fire Events for External Output Time Step Changes (C#)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_CSharp.htm)
+- [Fire Events for External Output Time Step Changes (VB.NET)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_VBNET.htm)
+- [Fire Events for External Output Time Step Changes (VBA)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Fire_Events_for_External_Output_Time_Step_Changes_Example_VB.htm)

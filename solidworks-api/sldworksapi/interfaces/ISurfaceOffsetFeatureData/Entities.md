@@ -30,7 +30,7 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2012 SP4 and later
+SOLIDWORKS 2012 SP04, Revision Number 20.4
 
 ## Examples
 

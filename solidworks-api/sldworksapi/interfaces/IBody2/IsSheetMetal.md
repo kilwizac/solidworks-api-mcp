@@ -29,4 +29,4 @@ This method returns false for sheet metal bodies that are obtained from lightwei
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

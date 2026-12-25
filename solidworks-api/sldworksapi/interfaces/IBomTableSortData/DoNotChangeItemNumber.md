@@ -26,8 +26,8 @@ True to preserve BOM item numbers, false to re-number them
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 
-See the examples.
+See the IBomTableSortData examples.

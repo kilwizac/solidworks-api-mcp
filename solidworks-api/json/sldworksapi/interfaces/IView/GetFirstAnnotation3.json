@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "First annotation in the drawing view",
  "remarks": "This method gets any display dimension, including suppressed, hidden, or dangling dimensions on the sheet and on the sheet format if it is visible. The sheet must be visible. See ISheet::SheetFormatVisible.\n\nA dimension becomes suppressed or hidden when you specifically select a dimension and hide it or when you select a feature and say hide all dimensions. If you need to filter out these dimensions, you must use IAnnotation::Visible to check that status.\n\nIf the annotation is on a layer that is not shown, the annotation is still returned.\n\nTo get the next annotation, call IAnnotation::GetNext3.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [
   {
    "title": "Get Display Dimensions, GTols, and Surface-finish Symbols (VBA)",

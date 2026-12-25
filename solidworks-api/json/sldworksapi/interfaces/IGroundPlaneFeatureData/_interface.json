@@ -13,6 +13,7 @@
  "title": "IGroundPlaneFeatureData",
  "description": "Allows access to a ground plane feature.",
  "remarks": "Use this interface to insert a ground plane at each level of a plant assembly. Ground planes are used as reference geometry when inserting published assets at each level.\n\nCall IAssemblyDoc::ActivateGroundPlane to activate the ground plane on the level where you want to insert a published asset; the asset's ground face snaps to the assembly's activated ground plane. Components with magnetic mates snap only to components that are also on the active ground plane.\n\nOnly one ground plane can be active at a given time in each assembly configuration.\n\nSee Large Assemblies > Facility Layout in the SOLIDWORKS Design user-interface help.",
+ "availability": "Listed as new in SOLIDWORKS 2019 SP0 by the release notes.",
  "examples": [
   {
    "title": "Create Ground Plane (C#)",

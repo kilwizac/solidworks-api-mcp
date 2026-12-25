@@ -36,13 +36,15 @@ Set the scaleFactor argument as appropriate for your casting material. The scali
 
 SOLIDWORKS uses the following formula to determine the size of the cavity:
 
+```
 cavitysize = partsize * (1 + scaleFactor/100)
+```
 
 When there is ambiguity in the result of a cut, SOLIDWORKS uses KeepPieceIndex to determine which result to use. You can set this parameter to -1 if there is no ambiguity; otherwise, you should use the index of the result, in the range between 0 and 1 less than the possible number of outcomes.
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

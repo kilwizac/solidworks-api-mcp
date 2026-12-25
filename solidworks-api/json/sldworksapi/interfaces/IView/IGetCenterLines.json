@@ -24,6 +24,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of centerlines\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "Use this method to obtain the array of centerlines all at once instead of calling IView::GetFirstCenterLine and then repeatedly calling ICenterLine::GetNext to obtain the remaining centerlines on the drawing view.\n\nBefore calling this method, call IView::GetCenterLineCount to get the value for numCenterLine.",
+ "availability": "SOLIDWORKS 2009 SP1, Revision Number 17.1",
  "examples": [],
  "related": [
   "IView.GetCenterLines"

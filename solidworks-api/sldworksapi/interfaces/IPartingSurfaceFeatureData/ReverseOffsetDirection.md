@@ -6,7 +6,7 @@ returns: System.Boolean
 docset: sldworksapi
 deprecated: false
 since_version: 2005 SP0
-categories: [features, parts]
+categories: [features]
 readonly: false
 ---
 
@@ -26,4 +26,4 @@ True to reverse the direction, false to not
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

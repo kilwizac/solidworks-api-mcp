@@ -17,7 +17,7 @@ You can access more general DimXpert feature information using IDimXpertFeature.
 
 ## Availability
 
-SOLIDWORKS 2026 SP2 and later
+Listed as new in SOLIDWORKS 2026 SP2 by the release notes.
 
 ## Accessors
 

@@ -29,7 +29,11 @@ To change the length of a handle, use IDragArrowManipulator::Length or IDragArro
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
+
+## Examples
+
+See IDragArrowManipulator examples.
 
 ## See Also
 

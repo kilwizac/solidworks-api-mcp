@@ -33,17 +33,21 @@ Click Tools > Options > System Options > File Locations > Material Databases to 
 
 If Database is an empty string, then the default sldmaterials is used. Otherwise, specify the material database file name with the .sldmat filename extension. For example:
 
+```
 PartDoc.SetMaterialPropertyName2 "AddHoles", "solidworks materials.sldmat", "Alloy Steel"
+```
 
 - or -
 
+```
 PartDoc.SetMaterialPropertyName2 "AddHoles", "c:\Program Files\SOLIDWORKS\lang\english\sldmaterials\solidworks materials.sldmat", "Alloy Steel"
+```
 
 To remove a material, pass an empty string to Name.
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

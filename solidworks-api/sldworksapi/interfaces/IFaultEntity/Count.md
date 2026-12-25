@@ -32,7 +32,7 @@ Call this property before calling IFaultEntity::Entity2 and IFaultEntity::ErrorC
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## Examples
 

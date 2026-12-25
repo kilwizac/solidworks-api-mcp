@@ -36,7 +36,7 @@ This method is equivalent to right-clicking a sketch segment and selecting Selec
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

@@ -29,4 +29,4 @@ This is the owning drawing view from which the detail view was derived.
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision number 9.0

@@ -26,7 +26,7 @@ True to scale the hatch pattern to the drawing view, false to not
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

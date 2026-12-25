@@ -35,7 +35,7 @@ Array containing new body (element 1) and two stop faces (elements 2 and 3)
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

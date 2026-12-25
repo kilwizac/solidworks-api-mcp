@@ -45,7 +45,7 @@ To get the timestamp of the last synchronization, call ISldWorks::GetUserPrefere
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## See Also
 

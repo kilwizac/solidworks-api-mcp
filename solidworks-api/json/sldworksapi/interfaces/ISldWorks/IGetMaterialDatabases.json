@@ -25,6 +25,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to the an array of the names of the material databases\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "Before calling this method, call ISldWorks::GetMaterialDatabaseCount to get the value for Count.\n\nMaterial database names must be unique. Do not re-use the name of a material database.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "ISldWorks.GetMaterialDatabases"

@@ -29,7 +29,9 @@ As you drag a geometric tolerance leader off an entity, SOLIDWORKS dynamically b
 
 The return value is the following array of six doubles:
 
+```
 [ startPt[3], endPt[3] ]
+```
 
 where:
 - startPt[3] = x,y,z start point coordinates of the witness line
@@ -37,7 +39,7 @@ where:
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

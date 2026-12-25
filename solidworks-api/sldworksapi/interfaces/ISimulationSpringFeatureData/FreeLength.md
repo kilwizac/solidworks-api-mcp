@@ -32,7 +32,7 @@ The spring does not exert any force when its length is equal to its free length.
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

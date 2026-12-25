@@ -37,7 +37,7 @@ For more information on the search criteria used by SOLIDWORKS when loading file
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1999087
 
 ## Examples
 

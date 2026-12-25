@@ -28,7 +28,7 @@ void ISetVisibility(System.Int32 State, System.Int32 Config_opt, System.Int32 Co
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

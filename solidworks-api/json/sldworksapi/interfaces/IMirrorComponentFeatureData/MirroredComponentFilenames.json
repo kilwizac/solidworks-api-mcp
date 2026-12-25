@@ -20,6 +20,8 @@
  "parameters": [],
  "returns": "Array of file names",
  "remarks": "This property is valid only if:\n- IMirrorComponentFeatureData::NameModifierType is set to swMirrorComponentNameModifier_e.swMirrorComponentName_Custom,\n\n- and -\n\n- IMirrorComponentFeatureData::OppositeHandComponents is not Nothing or null.\n\nIf IMirrorComponentFeatureData::CreateDerivedConfigurations is:\n- True, then use this property to specify the configuration names to be added to the opposite-hand versions.\n- False, then use this property to specify file names to use to create the opposite-hand versions.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
+ "example_notes": "See the IMirrorComponentFeatureData example.",
  "examples": [],
  "related": []
 }

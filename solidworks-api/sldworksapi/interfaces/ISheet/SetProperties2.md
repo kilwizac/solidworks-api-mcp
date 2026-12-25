@@ -43,7 +43,7 @@ NOTE: You can also use ISheet::SetSize to set the size of the sheet and the stan
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

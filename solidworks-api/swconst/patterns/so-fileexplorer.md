@@ -8,7 +8,9 @@ categories: [documents]
 
 The File Explorer settings are not supported in SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
 
-| Setting | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+[Picture on the help page: SO_FileExplorer.gif]
+
+| Setting | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | Show in File Explorer view - My Documents | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swFileExplorerShowMyDocuments) ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swFileExplorerShowMyDocuments, <OnFlag>) | Boolean value | Specifies whether to show My Documents folder in SOLIDWORKS File Explorer |
 | Show in File Explorer view - My Computer | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swFileExplorerShowMyComputer) ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swFileExplorerShowMyComputer, <OnFlag>) | Boolean value | Specifies whether to show My Computer folder in SOLIDWORKS File Explorer |

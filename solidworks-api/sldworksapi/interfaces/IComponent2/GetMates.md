@@ -29,7 +29,7 @@ This method eliminates iterating through the list of mates, which can adversely 
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

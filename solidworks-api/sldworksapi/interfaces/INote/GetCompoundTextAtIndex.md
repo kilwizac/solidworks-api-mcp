@@ -33,7 +33,7 @@ Before calling this method, call INote::GetCompoundTextCount to get the number o
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

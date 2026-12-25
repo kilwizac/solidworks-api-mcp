@@ -15,13 +15,12 @@ Provides a simplified interface for manipulating transformation matrix data.
 
 Transformation matrix data:
 
-|a b c. n |
-
-|d e f. o |
-
-|g h i. p |
-
-|j k l. m |
+```
+   |a b c . n |
+    |d e f . o |
+    |g h i . p |
+    |j k l . m |
+```
 
 The SOLIDWORKS transformation matrix is stored as a homogeneous matrix of 16 elements, ordered as shown. The first 9 elements (a to i) are elements of a 3x3 rotational sub-matrix, the next 3 elements (j,k,l) define a translation vector, and the next 1 element (m) is a scaling factor. The last 3 elements (n,o,p) are unused in this context.
 

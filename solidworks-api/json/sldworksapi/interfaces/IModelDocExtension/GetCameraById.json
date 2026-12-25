@@ -24,6 +24,7 @@
  ],
  "returns": "Camera",
  "remarks": "A valid ID is 0 <= ID <= (IModelDocExtension::GetCameraCount -1).\n\nCameraId is reassigned if there are multiple cameras and one of those cameras is deleted. For example:\n\n| If... | And Camera2 is deleted, then... |\n|---|---|\n| CameraId = 1 for Camera1 | CameraId = 1 for Camera1 |\n| CameraId = 2 for Camera2 | Deleted |\n| CameraId = 3 for Camera3 | CameraId = 2 for Camera3 |",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [
   {
    "title": "Turn Cameras On and Off (VBA)",

@@ -34,7 +34,7 @@ The leader attachment side setting is a characteristic of the annotation, not of
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

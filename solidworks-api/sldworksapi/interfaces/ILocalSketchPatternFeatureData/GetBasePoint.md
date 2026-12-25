@@ -25,4 +25,4 @@ Array of doubles describing the x, y, and z values of the base point
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0

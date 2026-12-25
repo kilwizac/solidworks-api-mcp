@@ -30,7 +30,7 @@ See Accessing Selections that Define Features for additional details on using th
 
 ## Availability
 
-SOLIDWORKS 2000 SP2 and later
+SOLIDWORKS 2000 SP2, Revision Number 8.2
 
 ## Examples
 

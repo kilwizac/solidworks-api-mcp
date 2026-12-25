@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > DimXpert > Chamfer Controls
 
+[Picture on the help page: DP_DimXpert-ChamferControls.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Width settings - Chamfer width ratio | IModelDocExtension::GetUserPreferenceDouble(swUserPreferenceDoubleValue_e.swPartDimXpertChamferWidthRatio, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceDouble(swUserPreferenceDoubleValue_e.swPartDimXpertChamferWidthRatio, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Double value | Sets the chamfer width ratio |

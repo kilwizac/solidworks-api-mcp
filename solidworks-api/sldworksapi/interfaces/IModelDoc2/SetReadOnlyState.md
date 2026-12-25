@@ -35,7 +35,7 @@ If the file is opened as read-only in SOLIDWORKS, then specifying read-write onl
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

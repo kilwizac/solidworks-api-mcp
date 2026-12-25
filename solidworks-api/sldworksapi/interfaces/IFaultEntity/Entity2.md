@@ -36,4 +36,4 @@ This method might return NULL if the entity is absorbed by the fault.
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2

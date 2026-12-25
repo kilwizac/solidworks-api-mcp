@@ -38,6 +38,7 @@
  ],
  "returns": "True if control point successfully modified, false if not",
  "remarks": "Before calling this method, call ISplineParamData::GetControlPoints and ISplineParamData::ControlPointsCount to help specify Index and the new coordinates.\n\nAfter calling this method, you must call IModelDoc2::ForceRebuild3 to update the sketch.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Edit Spline (VBA)",

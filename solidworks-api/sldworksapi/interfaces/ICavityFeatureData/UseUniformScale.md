@@ -30,7 +30,7 @@ Use ICavityFeatureData::UniformScale to set the uniform scaling value for this c
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13
 
 ## Examples
 

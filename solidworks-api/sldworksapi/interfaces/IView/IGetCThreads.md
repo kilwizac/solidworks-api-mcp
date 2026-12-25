@@ -38,7 +38,7 @@ Before calling this method, call IView::GetCThreadCount to get the value for num
 
 ## Availability
 
-SOLIDWORKS 2009 SP1 and later
+SOLIDWORKS 2009 SP1, Revision Number 17.1
 
 ## See Also
 

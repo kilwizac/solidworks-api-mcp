@@ -50,4 +50,4 @@ Only set this to reset specific visual properties back to the default visual pro
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207

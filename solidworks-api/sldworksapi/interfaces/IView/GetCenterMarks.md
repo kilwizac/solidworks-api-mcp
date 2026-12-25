@@ -29,7 +29,7 @@ Center marks are now annotations. Previously, center marks were features. This m
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

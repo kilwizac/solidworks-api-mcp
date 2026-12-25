@@ -29,7 +29,7 @@ Call this method before calling IPackAndGo::IGetDocumentNames and IPackAndGo::IG
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

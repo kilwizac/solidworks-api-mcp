@@ -30,7 +30,7 @@ This property corresponds to a Tree Display menu item when the right-mouse-butto
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

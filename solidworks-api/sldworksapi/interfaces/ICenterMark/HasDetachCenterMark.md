@@ -29,7 +29,7 @@ You must select the center mark set before calling this method. To determine if 
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

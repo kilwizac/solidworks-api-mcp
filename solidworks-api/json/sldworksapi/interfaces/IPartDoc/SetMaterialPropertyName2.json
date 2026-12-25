@@ -34,7 +34,8 @@
   }
  ],
  "returns": "",
- "remarks": "This method only supports parts.\n\nClick Tools > Options > System Options > File Locations > Material Databases to verify that a folder for Database is specified.\n\nIf Database is an empty string, then the default sldmaterials is used. Otherwise, specify the material database file name with the .sldmat filename extension. For example:\n\nPartDoc.SetMaterialPropertyName2 \"AddHoles\", \"solidworks materials.sldmat\", \"Alloy Steel\"\n\n- or -\n\nPartDoc.SetMaterialPropertyName2 \"AddHoles\", \"c:\\Program Files\\SOLIDWORKS\\lang\\english\\sldmaterials\\solidworks materials.sldmat\", \"Alloy Steel\"\n\nTo remove a material, pass an empty string to Name.",
+ "remarks": "This method only supports parts.\n\nClick Tools > Options > System Options > File Locations > Material Databases to verify that a folder for Database is specified.\n\nIf Database is an empty string, then the default sldmaterials is used. Otherwise, specify the material database file name with the .sldmat filename extension. For example:\n\n```\nPartDoc.SetMaterialPropertyName2 \"AddHoles\", \"solidworks materials.sldmat\", \"Alloy Steel\"\n```\n\n- or -\n\n```\nPartDoc.SetMaterialPropertyName2 \"AddHoles\", \"c:\\Program Files\\SOLIDWORKS\\lang\\english\\sldmaterials\\solidworks materials.sldmat\", \"Alloy Steel\"\n```\n\nTo remove a material, pass an empty string to Name.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [
   {
    "title": "Get and Set Material Visual Properties (VBA)",

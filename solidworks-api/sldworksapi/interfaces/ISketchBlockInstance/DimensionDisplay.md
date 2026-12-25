@@ -26,7 +26,7 @@ True if dimensions are displayed, false if not
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

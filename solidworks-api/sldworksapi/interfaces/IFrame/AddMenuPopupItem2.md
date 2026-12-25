@@ -45,7 +45,9 @@ You can add a new menu to any one of the four SOLIDWORKS frames (Main frame, par
 
 The CallbackFcnAndModule argument specifies which function to call when this menu item is selected by the user. The syntax is as follows:
 
+```
 "dllname@function@updatefunction,hintstring"
+```
 
 where:
 
@@ -59,7 +61,7 @@ CustomNames is semi-colon separated list of the names of the custom feature type
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

@@ -33,7 +33,7 @@ If you are using IFace2::GetTrimCurves2 or IFace2::IGetTrimCurves2, the number o
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

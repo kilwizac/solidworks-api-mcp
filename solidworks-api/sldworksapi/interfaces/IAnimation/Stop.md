@@ -25,4 +25,4 @@ True if the animation stops playing and is positioned at its beginning, false if
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14

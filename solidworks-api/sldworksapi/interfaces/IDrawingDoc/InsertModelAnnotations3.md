@@ -45,7 +45,7 @@ The Option argument was incorrectly documented in versions of the SOLIDWORKS API
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

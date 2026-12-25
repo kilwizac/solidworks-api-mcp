@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Array of solid bodies that the feature affects",
  "remarks": "This property is valid only if:\n- IMirrorPatternFeatureData::GeometryPattern is true, and\n- IMirrorPatternFeatureData::FeatureScope is not swFeatureScope_e.swFeatureScope_AllBodies.\n\nYou cannot edit this property to null or Nothing after the feature is created with feature scope bodies. If you try, IFeature::ModifyDefinition returns true but this property does not change.\n\nFor more information, see the Mirror Feature PropertyManager topic in the SOLIDWORKS Design user-interface help.\n\nSee Accessing Selections that Define Features for additional details.",
+ "availability": "SOLIDWORKS 2008 FCS, Revision Number 16.0",
  "examples": [],
  "related": [
   "IMirrorPatternFeatureData.GetFeatureScopeBodiesCount",

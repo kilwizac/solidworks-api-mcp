@@ -17,7 +17,8 @@
  "signature": "System.Double BendRadius {get; set;}",
  "parameters": [],
  "returns": "Bend radius",
- "remarks": "The setter of this property is valid only if ISweptFlangeFeatureData::OverrideDefaultSheetMetalParameters is true.\n\nThis property gets a:\n\n- Default bend radius if:\n- ISweptFlangeFeatureData::UseDefaultRadius is true,\n\n- and -\n\n- ISweptFlangeFeatureData::OverrideDefaultSheetMetalParameters is false.\n\n- Custom bend radius if:\n- ISweptFlangeFeatureData::UseDefaultRadius is false,\n\n- and -\n\n- ISweptFlangeFeatureData::OverrideDefaultSheetMetalParameters is true.",
+ "remarks": "The setter of this property is valid only if ISweptFlangeFeatureData::OverrideDefaultSheetMetalParameters is true.\n\nThis property gets a:\n\n- Default bend radius if:\n  - ISweptFlangeFeatureData::UseDefaultRadius is true,\n  - and -\n  - ISweptFlangeFeatureData::OverrideDefaultSheetMetalParameters is false.\n\n- Custom bend radius if:\n  - ISweptFlangeFeatureData::UseDefaultRadius is false,\n  - and -\n  - ISweptFlangeFeatureData::OverrideDefaultSheetMetalParameters is true.",
+ "availability": "SOLIDWORKS 2021 FCS, Revision Number 29",
  "examples": [],
  "related": []
 }

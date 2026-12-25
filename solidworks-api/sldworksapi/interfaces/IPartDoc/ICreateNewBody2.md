@@ -29,7 +29,7 @@ The intention is that with a handle on such a (initially empty) body, appropriat
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

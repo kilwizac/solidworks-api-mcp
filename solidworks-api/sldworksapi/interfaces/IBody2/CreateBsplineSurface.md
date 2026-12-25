@@ -43,15 +43,21 @@ The Props array contains the following elements. These are integers packed into 
 
 The number of elements in the UKnots array is given by:
 
+```
 numUKnots = numU_CtrlPoints + Uorder
+```
 
 The number of elements in the VKnots array is given by:
 
+```
 numVKnots = numV_CtrlPoints + Vorder
+```
 
 The number of elements in the ctrlPtCoords array is given by:
 
-numCtrlPtCoord =(NumV_CtrlPoints * NumU_CtrlPoints * DimensionControlPoints)
+```
+numCtrlPtCoord =( NumV_CtrlPoints * NumU_CtrlPoints * DimensionControlPoints )
+```
 
 NOTE: The order of the UV control points are reversed if you used ISurface::GetBSurfParams3 or ISurface::IGetBSurfParams to get the data. You do not need to reverse the UV control points; instead, you can switch the UV knots and related parameters.
 
@@ -63,7 +69,7 @@ Any existing object created by this method is destroyed if you call this method 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

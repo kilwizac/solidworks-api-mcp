@@ -32,7 +32,7 @@ If you do not set the initial position of a slider, then the value defaults to a
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

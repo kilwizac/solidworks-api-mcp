@@ -30,4 +30,8 @@ True if tolerance scheme successfully imported, false if not
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
+
+## Examples
+
+- [Example on the help page of IDimXpertPart.ImportScheme](https://help.solidworks.com/2026/english/api/swdimxpertapi/SolidWorks.Interop.swdimxpert~SolidWorks.Interop.swdimxpert.IDimXpertPart~ImportScheme.html)

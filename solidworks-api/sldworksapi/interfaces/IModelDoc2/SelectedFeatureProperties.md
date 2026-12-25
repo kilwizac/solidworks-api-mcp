@@ -49,7 +49,7 @@ This method requires that the feature to be selected. To select the feature prog
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

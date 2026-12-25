@@ -32,4 +32,4 @@ To set the width of the image, call AVIParameter::ScreenWidth. To preserve the a
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

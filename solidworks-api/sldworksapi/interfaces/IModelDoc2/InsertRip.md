@@ -35,7 +35,7 @@ The direction of the rip is determined by the Mark value used to select the edge
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

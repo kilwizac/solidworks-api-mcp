@@ -27,7 +27,11 @@ void GetCenterPoint2(out System.Double CenterPt_X, out System.Double CenterPt_Y,
 
 ## Availability
 
-SOLIDWORKS 2013 SP5 and later
+SOLIDWORKS 2013 SP05, Revision 21.5
+
+## Examples
+
+See IRenderMaterial examples.
 
 ## See Also
 

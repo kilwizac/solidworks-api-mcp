@@ -29,6 +29,7 @@
  ],
  "returns": "Loop",
  "remarks": "The index starts at 1, even when using C++. However, if you specify -1 for the Index argument, then the Mark argument is ignored and the dynamically highlighted loop is selected if dynamic highlighting is turned on. See also IAssemblyDoc event DynamicHighlightNotify, IDrawingDoc event DynamicHighlightNotify, and IPartDoc event DynamicHighlightNotify.\n\nIf a loop is not associated with an edge, then this method returns NULL.\n\nNOTE: Use this method to find out if the selected edge has an associated loop. IModelDoc2::SelectLoop does not add an item to the ISelectionMgr.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "ISelectionMgr.DeSelect2",

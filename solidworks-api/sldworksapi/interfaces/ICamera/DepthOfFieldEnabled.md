@@ -28,7 +28,7 @@ True if depth of field effects are enabled, false if they are disabled
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

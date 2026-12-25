@@ -33,7 +33,7 @@ You can use a value from 0 to the number of center marks in a center mark set fo
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

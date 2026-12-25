@@ -32,6 +32,7 @@
  ],
  "returns": "IFeature if successful; null or Nothing otherwise",
  "remarks": "To successfully use this method, you must first turn on 3D Interconnect by either:\n- Setting Tools > Options > System Options > Import > Enable 3D Interconnect\n\n- or -\n\n- Calling ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swMultiCAD_Enable3DInterconnect, True)\n\nThe feature is imported and positioned relative to the origin using coordinates of the imported file. To edit the feature, use IFeature::GetImportedFeatureParameters and IFeature::SetImportedFeatureParameters.\n\nSee the IImport3DInterconnectData Remarks.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
  "examples": [],
  "related": [
   "ISldWorks.LoadFile4",

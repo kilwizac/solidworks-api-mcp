@@ -23,6 +23,7 @@
  ],
  "returns": "Newly created folder feature",
  "remarks": "This method operates on the features that are selected before this method executes.\n\n| If creating... | Then... |\n|---|---|\n| A folder to contain preselected features | Certain types of features cannot be moved into that folder, such as the predefined planes that exist when a new part is created. These types of features are ignored by this method. If multiple features are selected when this method runs, all of the features are moved into the new folder; however, these features must be consecutive. If they are not, only the first group of consecutive features are moved into the new folder. |\n| An empty folder | The folder is created just before the first valid feature in the selections. The new folder cannot be placed before certain features, such as the predefined planes that exist when a new part is created. |\n| Mold folders | When a surface feature is pre-selected, three sub-folders are created in the Surface Bodies folder: Cavity Surface Bodies, Core Surface Bodies, and Parting Surface Bodies |\n\nBecause a folder cannot be created inside another folder, any selected features already inside a folder are ignored.\n\nThis method works with components and features.",
+ "availability": "SOLIDWORKS 2003 SP2, Revision Number 11.2",
  "examples": [
   {
    "title": "Move Assembly Components to New Folder (C#)",

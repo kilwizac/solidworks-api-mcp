@@ -19,6 +19,8 @@
  "parameters": [],
  "returns": "Entities to mate (see Remarks)",
  "remarks": "You can create tangent mates with the following mate entity combinations:\n\n| Mate entity/Mate entity | ISurface, IFace2; (cone, cylinder) | IFace2; (extrusion face, draft is not allowed) | IEdge, IRefAxis, ICenterLine, ISketchLine; (line) | IRefPlane | ISurface, IFace2; (sphere) | ISurface |\n|---|---|---|---|---|---|---|\n| ISurface, IFace2 (cone, cylinder) | ● | ● | ● | ● | ● | ● |\n| IFace2 (extrusion face; draft is not allowed) | ● |  |  |  | ● |  |\n| IEdge, IRefAxis, ICenterLine, ISketchLine (line) | ● |  |  |  | ● |  |\n| IRefPlane | ● |  |  |  | ● |  |\n| ISurface, IFace2 (sphere) | ● | ● | ● | ● | ● | ● |\n| ISurface | ● |  |  |  | ● |  |\n\nInstead of specifying this property, you can use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 1. You can pre-select mate entities during mate creation, but not during mate editing.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
+ "example_notes": "See the ITangentMateFeatureData example.",
  "examples": [],
  "related": []
 }

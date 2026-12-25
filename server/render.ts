@@ -7,7 +7,7 @@ const HELP_SITE = "https://help.solidworks.com/";
 const DEFAULT_RELEASE = "2026";
 
 /** Docset -> its folder on the help site and the assembly its pages are named after. */
-const PUBLISHED: Record<string, { folder: string; assembly: string }> = {
+export const PUBLISHED: Record<string, { folder: string; assembly: string }> = {
   sldworksapi: { folder: "sldworksapi", assembly: "sldworks" },
   swconst: { folder: "swconst", assembly: "swconst" },
   swpublished: { folder: "swpublishedapi", assembly: "swpublished" },
@@ -22,8 +22,8 @@ export function releaseOf(index: RootIndex): string {
 }
 
 /** Where an example's help page (`Save_File_Example_VB.htm`) is published. */
-export function exampleUrl(page: string, release: string): string {
-  return `${HELP_SITE}${release}/english/api/sldworksapi/${encodeURI(page)}`;
+export function exampleUrl(page: string, release: string, docset = "sldworksapi"): string {
+  return `${HELP_SITE}${release}/english/api/${PUBLISHED[docset]?.folder ?? docset}/${encodeURI(page)}`;
 }
 
 /** Where a page is published. Guides say so themselves; the address of all others follows from their id. */
@@ -74,23 +74,17 @@ export function renderJsonPage(page: Record<string, unknown>, release: string): 
     ...rest,
     ...(typeof returnType === "string" ? { return_type: returnType } : {}),
     ...(typeof returns === "string" ? { returns } : {}),
-    ...(Array.isArray(examples) ? { examples: describeExamples(examples, release) } : {}),
+    ...(Array.isArray(examples) ? { examples: describeExamples(page, release) } : {}),
     ...(Array.isArray(categories) ? { categories } : {}),
   };
 }
 
-/**
- * A page's examples, each with the address of its help page and its code when we
- * have it. Entries that are really links to other API pages are left out.
- */
-export function describeExamples(examples: readonly unknown[], release: string): Array<Record<string, unknown>> {
-  return examples.flatMap((entry) => {
-    const { href, code_blocks: code, ...rest } = asRecord(entry);
-    const hasCode = Array.isArray(code) && code.length > 0;
-    const isPage = isExamplePage(href);
-    if (typeof href === "string" && !isPage && !hasCode) {
-      return [];
-    }
-    return [{ ...rest, ...(isPage ? { url: exampleUrl(href, release) } : {}), ...(hasCode ? { code_blocks: code } : {}) }];
+/** The examples on a JSON page, each with the address of its help page. */
+export function describeExamples(page: Record<string, unknown>, release: string): Array<{ title: string; url: string }> {
+  const { examples, frontmatter } = page;
+  const docset = getString(asRecord(frontmatter).docset) || undefined;
+  return (Array.isArray(examples) ? examples : []).flatMap((entry) => {
+    const { title, href } = asRecord(entry);
+    return isExamplePage(href) ? [{ title: getString(title), url: exampleUrl(href, release, docset) }] : [];
   });
 }

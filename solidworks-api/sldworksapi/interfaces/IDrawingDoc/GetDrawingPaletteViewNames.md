@@ -32,7 +32,7 @@ Array of the names of the drawing views in the View Palette for the active drawi
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4
 
 ## Examples
 

@@ -31,7 +31,7 @@ Use this method before using ICThread::IGetPatternedTransforms to determine the 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

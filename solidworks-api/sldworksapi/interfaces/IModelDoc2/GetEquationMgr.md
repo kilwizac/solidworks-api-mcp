@@ -31,7 +31,7 @@ The IEquationMgr object is associated with the configuration that was active at 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

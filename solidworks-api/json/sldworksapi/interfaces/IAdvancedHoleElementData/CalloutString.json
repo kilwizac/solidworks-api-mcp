@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Hole callout string (see Remarks)",
  "remarks": "This property is valid only if IAdvancedHoleFeatureData::CustomizeCallout is set to true.\n\nThe hole callout string is formatted as follows:\n\n<LibraryName-SymbolName> <callout_var1> <callout_var2>... <callout_varn>\n\nwhere:\n- LibraryName and SymbolName are defined in c:\\ProgramData\\SolidWorks\\SolidWorks 20nn\\lang\\english\\gtol.sym.\n- callout_var1-n are callout variables. Use IModelDocExtension::GetCalloutVariableString to get the strings for hole callout variables defined in swCalloutVariable_e. You can also find the hole callout variable strings by clicking Hole Callout > Callout Variables in the Advanced Hole PropertyManager.\n\nNote: You must include the right- and left-angle brackets and the hyphens when setting the elements of this property string:\n\n```\n   \"<HOLE-SPOT><MOD-DIAM> <ah-cboredia> <HOLE-DEPTH> <ah-cboredepth><ah-cboreside>\"\n```",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
+ "example_notes": "See the IAdvancedHoleElementData examples.",
  "examples": [],
  "related": []
 }

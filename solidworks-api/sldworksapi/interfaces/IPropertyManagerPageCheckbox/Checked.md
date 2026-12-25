@@ -26,7 +26,7 @@ True if the check box is selected, false if not
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision number 10.0
 
 ## Examples
 

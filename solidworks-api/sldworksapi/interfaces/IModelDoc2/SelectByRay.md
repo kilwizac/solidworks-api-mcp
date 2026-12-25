@@ -41,7 +41,7 @@ Use model space view to determine the selection vector in a drawing.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

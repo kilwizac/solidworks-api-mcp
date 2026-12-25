@@ -32,7 +32,7 @@ The first three doubles returned are the X, Y, and Z rotation origin parameters.
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## See Also
 

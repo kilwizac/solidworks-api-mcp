@@ -33,7 +33,7 @@ Call this method before calling IConfiguration::GetPartExplodeStep.
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0
 
 ## See Also
 

@@ -26,11 +26,11 @@ Name of the hatch pattern
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 
-See the examples.
+See the ISketchHatch examples.
 
 ## See Also
 

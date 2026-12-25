@@ -27,4 +27,4 @@ When a user clicks the What's New button on this PropertyManager page, the appro
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0

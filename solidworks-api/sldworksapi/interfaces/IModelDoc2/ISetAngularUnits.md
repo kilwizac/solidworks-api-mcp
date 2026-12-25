@@ -28,7 +28,7 @@ void ISetAngularUnits(System.Int16 UType, System.Int16 FractBase, System.Int16 F
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

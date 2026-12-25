@@ -29,7 +29,7 @@ Do not use this method for general selection handling. If you want to handle ite
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

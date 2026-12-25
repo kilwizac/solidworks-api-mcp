@@ -46,4 +46,4 @@ Use this method with IModelViewManager::CreateFeatureMgrView2 or IModelDoc2::Add
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

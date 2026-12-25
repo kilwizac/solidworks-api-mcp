@@ -25,6 +25,7 @@
  ],
  "returns": "Array of INotes",
  "remarks": "This method automatically inserts BOM balloons for bill of materials items in selected drawing views. If a drawing sheet is selected, BOM balloons are automatically inserted for all of the drawing views on that drawing sheet.\n\nTo automatically insert BOM balloons:\n1. Select one or more views or sheets for which to automatically create BOM balloons.\n2. Call IDrawingDoc::CreateAutoBalloonOptions to create an IAutoBalloonOptions object.\n3. Set the properties on the IAutoBalloonOptions object.\n4. Call this method using the IAutoBalloonOptions object in the BalloonOptions argument.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [
   {
    "title": "Add Autoballoons to Drawing (VBA)",

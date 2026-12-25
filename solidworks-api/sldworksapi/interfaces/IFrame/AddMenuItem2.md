@@ -41,7 +41,9 @@ For example, if you want your menu to be available when a part document is activ
 
 The CallbackFcnAndModule argument specifies which function to call when this menu item is selected by the user. The syntax is as follows:
 
+```
 "dllname@function@updatefunction,hintstring"
+```
 
 where:
 
@@ -53,7 +55,7 @@ where:
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

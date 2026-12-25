@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Line Thickness
 
+[Picture on the help page: DP_LineThickness.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Line thickness print settings - Thin | IModelDocExtension::GetUserPreferenceDouble(swUserPreferenceDoubleValue_e.swPageSetupPrinterThinLineWeight, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceDouble(swUserPreferenceDoubleValue_e.swPageSetupPrinterThinLineWeight, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Double value in meters | Specifies weight of thin line setting |

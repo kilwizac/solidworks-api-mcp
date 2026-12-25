@@ -38,4 +38,4 @@ The AlignToEdge argument aligns the grid with the currently selected edge. If Al
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

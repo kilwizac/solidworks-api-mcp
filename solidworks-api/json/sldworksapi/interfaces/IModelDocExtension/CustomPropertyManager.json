@@ -25,6 +25,7 @@
  ],
  "returns": "ICustomPropertyManager object",
  "remarks": "File custom information is stored in the document file. It can be:\n- General to the file, in which case there is a single value whatever the model's configuration\n\n- or -\n\n- Configuration-specific, in which case a different value may be set for each configuration in the model\n\nTo access a general custom information value, set the configuration argument to an empty string. To get a document-level property, pass an empty string (\"\") to the configuration argument.\n\nAs per Microsoft recommendations for OLE support, the file summary information for SOLIDWORKS documents is written as an OLE property set into a stream named \"\\005Summary Information\" off the root storage of the SOLIDWORKS document's compound file.\n\nNOTE: MFC does not currently provide classes that manage summary information. However, the DRAWCLI application shipped with Visual C++ includes a sample implementation, in the form of the class CSummInfo, that you can use as an example when implementing your own. This class is used by the document class CDrawDoc. DRAWCLI also includes property pages for displaying and modifying Summary Information.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [
   {
    "title": "Get Custom Properties of Referenced Part (C#)",

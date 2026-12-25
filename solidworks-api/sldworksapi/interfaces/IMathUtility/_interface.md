@@ -28,3 +28,4 @@ Provides access to the SOLIDWORKS math objects. These objects can simplify commo
 ## Accessors
 
 - `ISldWorks.IGetMathUtility`
+- `ISldWorks.GetMathUtility`

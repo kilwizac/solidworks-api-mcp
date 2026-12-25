@@ -38,7 +38,7 @@ The list of available custom properties includes all of the items in the BOM tab
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision Number 12
 
 ## See Also
 

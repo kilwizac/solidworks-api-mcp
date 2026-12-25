@@ -12,6 +12,12 @@ function describeSchemaProblem(spec: Record<string, unknown>, value: unknown): s
       if (Array.isArray(spec.enum) && !spec.enum.includes(value)) {
         return `must be one of: ${spec.enum.join(", ")}`;
       }
+      if (typeof spec.minLength === "number" && value.trim().length < spec.minLength) {
+        return "must not be blank";
+      }
+      if (typeof spec.maxLength === "number" && value.length > spec.maxLength) {
+        return `must be at most ${spec.maxLength} characters long`;
+      }
       return null;
     }
     case "boolean":

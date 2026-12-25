@@ -29,7 +29,7 @@ This method does not return unique names for section views. Call IView::GetUniqu
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

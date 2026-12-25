@@ -34,6 +34,7 @@
  ],
  "returns": "Pointer to the profile B-spline curve",
  "remarks": "You can use this method with IBody2::ICreateRevolutionSurface to generate any surface\nof revolution or with IBody2::ICreateExtrusionSurface to generate a tabulated cylinder.\n\nThe Properties argument contains the following values:\n- DimensionControlPoints\n- Order\n- NumCtrlPoints\n- Periodicity\n\nThe length of the KnotArray argument is:\n\nnumKnots = NumCtrlPoints + Order\n\nThe length of the ControlPointCoordArray is:\n\nnumCtrlPtCoord = NumCtrlPoints * DimensionControlPoints",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": []
 }

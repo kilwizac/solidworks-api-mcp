@@ -20,6 +20,8 @@
  "parameters": [],
  "returns": "Array of existing file paths",
  "remarks": "This property is valid only if:\n- IMirrorComponentFeatureData::CreateDerivedConfigurations is false,\n\n- and -\n\n- IMirrorComponentFeatureData::OppositeHandComponents is not Nothing or null. There is a one-to-one mapping between this property's array and IMirrorComponentFeatureData::OppositeHandComponents.\n\nIf this property is not set, it defaults to the current assembly's folder.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
+ "example_notes": "See the IMirrorComponentFeatureData example.",
  "examples": [],
  "related": []
 }

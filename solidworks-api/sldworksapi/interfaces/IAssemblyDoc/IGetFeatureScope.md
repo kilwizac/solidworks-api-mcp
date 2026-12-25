@@ -38,7 +38,7 @@ This method gets both the components affected and potentially affected by this f
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

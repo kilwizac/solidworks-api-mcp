@@ -28,6 +28,7 @@
  ],
  "returns": "The material properties values include the color (R,G,B values), reflectivity (ambient, diffuse, specular, shininess), transparency, and emission.",
  "remarks": "If you set Config_opt to swThisConfiguration or swAllConfiguration, then pass an empty Variant, Nothing, or any Variant because Config_names is ignored.\n\nThe format of material_values is an array of doubles:\n\n[ R, G, B, Ambient, Diffuse, Specular, Shininess, Transparency, Emission ]\n\nValid values are from 0 to 1 for all variables. If material_values is all -1 values, then material property values were not assigned to the component. Therefore, the component will have the default properties in the user interface.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "IComponent2.RemoveMaterialProperty2",

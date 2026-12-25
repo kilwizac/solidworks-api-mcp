@@ -36,7 +36,7 @@ Before calling this method, call IVertex::IGetAdjacentFacesCount to get the numb
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12.2
 
 ## See Also
 

@@ -35,7 +35,7 @@ System.Int32 AddCommandItem2(System.String Name, System.Int32 Position, System.S
 
   Optional function that controls the state of the item; if specified, then SOLIDWORKS calls this function before displaying the item
 
-  | If your method; returns... | Then SOLIDWORKS... |
+  | If your method returns... | Then SOLIDWORKS... |
   |---|---|
   | 0 | Deselects and disables the item |
   | 1 | Deselects and enables the item; this is the default state if no update function is specified |
@@ -59,7 +59,7 @@ ImageListIndex is 0-based. The size of the index is equal to number of the image
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15
 
 ## Examples
 

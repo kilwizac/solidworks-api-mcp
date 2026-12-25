@@ -33,4 +33,4 @@ See IFeatMgrView::ActivateView for examples you can tailor to use this method in
 
 ## Availability
 
-SOLIDWORKS 2026 SP1 and later
+SOLIDWORKS 2026 SP01, Revision Number 34.1

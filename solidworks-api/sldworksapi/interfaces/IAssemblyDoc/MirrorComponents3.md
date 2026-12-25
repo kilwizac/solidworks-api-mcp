@@ -42,7 +42,7 @@ Array of mirror components
 
 ## Availability
 
-SOLIDWORKS 2016 SP5 and later
+SOLIDWORKS 2016 SP5, Revision Number 24.5
 
 ## Examples
 

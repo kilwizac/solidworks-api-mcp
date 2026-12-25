@@ -24,7 +24,7 @@
   }
  ],
  "returns": "True if UserPreferenceToggle is toggled on; false if toggled off",
- "remarks": "This method is intended for user preferences that can be toggled and is equivalent to interactively getting system options in the SOLIDWORKS Design software.\n\nFor example:\n\nboolean curState = swapp.GetUserPreferenceToggle(swUseFolderSearchRules)\n\nSee System Options and Document Properties for details.",
+ "remarks": "This method is intended for user preferences that can be toggled and is equivalent to interactively getting system options in the SOLIDWORKS Design software.\n\nFor example:\n\n```\nboolean curState = swapp.GetUserPreferenceToggle( swUseFolderSearchRules)\n```\n\nSee System Options and Document Properties for details.",
  "examples": [
   {
    "title": "Rename Assembly Components (VBA)",

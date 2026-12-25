@@ -25,4 +25,4 @@ If developing a C++ application, use swDrawingEquationEditorPreNotify to registe
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SoldiWorks 2007 SP4, Revision Number 15.4

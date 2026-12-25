@@ -41,4 +41,4 @@ For more information, see the Fill Pattern PropertyManager topic in the SOLIDWOR
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0

@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "- in-process, unmanaged C++: Pointer to an array of 5 shorts (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The format of the returned data is an array of shorts:\n\n[ LengthUnit, FractionBase, FractionValue, SignificantDigits, RoundToFraction ]\n\nwhere:\n- LengthUnit = current model units as defined in swLengthUnit_e.\n- FractionBase = decimal or fraction as defined in swFractionDisplay_e; fractional units are only valid if the model units are set to swINCHES or swFEETINCHES.\n- FractionValue = denominator value if using fractional units.\n- SignificantDigits = significant digits if using decimal units.\n- RoundToFraction = flag denoting whether or not to round to the fraction; for example, if 4 was the denominator value and the actual value was .27, it is rounded to .25\n\nYou can also use IModelDoc2::LengthUnit, which provides access to the LengthUnit parameter.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Get and Set Units (C++)",

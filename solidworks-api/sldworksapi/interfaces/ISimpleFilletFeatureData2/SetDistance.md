@@ -30,7 +30,7 @@ Call ISimpleFilletFeatureData2::SetRadius to set the Distance 1 radius.
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## See Also
 

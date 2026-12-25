@@ -29,7 +29,7 @@ This method returns the title of the design table. If the title row is absent, t
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

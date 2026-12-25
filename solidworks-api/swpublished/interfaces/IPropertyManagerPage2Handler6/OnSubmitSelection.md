@@ -50,4 +50,4 @@ ItemText is returned to SOLIDWORKS and stored on the selected object and can be 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

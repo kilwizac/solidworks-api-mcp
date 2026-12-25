@@ -29,8 +29,8 @@ After calling this method to get the IFeature, use IFeature::GetSpecificFeature2
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 
-See the examples.
+See the ICornerManagementFolder examples.

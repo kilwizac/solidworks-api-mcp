@@ -59,7 +59,7 @@ The total number of coefficients returned by this method is:
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

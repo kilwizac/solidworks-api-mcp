@@ -26,7 +26,7 @@ Child component display option as defined in swChildComponentInBOMOption_e
 
 ## Availability
 
-SOLIDWORKS 2013 SP3 and later
+SolidWorks 2013 SP3, Revision Number 22.3
 
 ## Examples
 

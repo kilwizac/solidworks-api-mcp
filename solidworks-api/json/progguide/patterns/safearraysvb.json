@@ -7,7 +7,7 @@
   ]
  },
  "title": "Passing SafeArrays in VBA",
- "body": "Passing SafeArrays in Visual Basic for Applications\n\nPassing array data to SOLIDWORKS in Visual Basic for Applications (VBA) requires the use of a VARIANT variable to hold the data. Put the data into an array and assign a VARIANT to the array. Pass the VARIANT enclosed in parentheses to the API function.\n\nDim varArray As Variant\n\nDim DataArray(9) As double\n\n' Assign values\n\nDataArray(0) = 0.1\n\n...\n\n' Pass the data in a VARIANT to a SOLIDWORKS method\n\nvarArray = DataArray\n\nResult = Object.Method((varArray)) ' The extra parentheses are required",
+ "body": "Passing SafeArrays in Visual Basic for Applications\n\nPassing array data to SOLIDWORKS in Visual Basic for Applications (VBA) requires the use of a VARIANT variable to hold the data. Put the data into an array and assign a VARIANT to the array. Pass the VARIANT enclosed in parentheses to the API function.\n\n```\nDim varArray As Variant\nDim DataArray(9) As double\n\n' Assign values\nDataArray(0) = 0.1\n...\n\n' Pass the data in a VARIANT to a SOLIDWORKS method\nvarArray = DataArray\nResult = Object.Method( (varArray) )  ' The extra parentheses are required\n```",
  "members": [],
  "related": []
 }

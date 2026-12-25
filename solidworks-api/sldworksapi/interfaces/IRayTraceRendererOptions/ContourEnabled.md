@@ -26,4 +26,4 @@ True to render with contour lines, false to not
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0

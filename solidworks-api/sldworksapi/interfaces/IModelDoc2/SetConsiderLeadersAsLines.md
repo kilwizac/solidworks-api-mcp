@@ -39,4 +39,4 @@ Use IModelDoc2::GetConsiderLeadersAsLines to determine the current behavior.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

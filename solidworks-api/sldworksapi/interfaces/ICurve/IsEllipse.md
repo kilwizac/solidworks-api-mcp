@@ -25,7 +25,7 @@ True if curve is an ellipse, false if other curve type
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1999042
 
 ## See Also
 

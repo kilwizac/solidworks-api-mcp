@@ -40,4 +40,4 @@ NOTE: In a previous version of this method, IPropertyManagerPage2Handler3::OnClo
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

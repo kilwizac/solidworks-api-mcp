@@ -32,4 +32,4 @@ To set the height of the image, call AVIParameter::ScreenHeight. To preserve the
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

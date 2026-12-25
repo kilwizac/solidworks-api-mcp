@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Name of the layer for this sketch point",
  "remarks": "Layers are only supported in drawing documents.\n\nEvery sketch point is on a layer. Sketch points can be created on a specific layer in drawings.\n\nThe return value may be an empty string because an older document may not contain layers. Also, this can occur if sketch points were generated in a new document that has no layers defined.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "ISketchPoint.LayerOverride"

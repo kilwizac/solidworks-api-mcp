@@ -30,7 +30,7 @@ See the SOLIDWORKS Motion Studies Help for details about which entities can be m
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

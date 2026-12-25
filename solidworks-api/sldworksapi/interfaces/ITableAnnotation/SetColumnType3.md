@@ -53,7 +53,7 @@ This method is consistent with the SOLIDWORKS Design user interface where you ca
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## Examples
 

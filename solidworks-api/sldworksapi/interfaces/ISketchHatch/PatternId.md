@@ -26,7 +26,7 @@ Pattern ID as defined in install_dir\lang\language\SLDWRKS.PTN
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

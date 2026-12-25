@@ -30,4 +30,4 @@ This property is valid only while the derived part is being inserted. It is not 
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0

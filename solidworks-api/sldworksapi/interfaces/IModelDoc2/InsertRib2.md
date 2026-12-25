@@ -37,4 +37,4 @@ This method supports multibody parts. You must select the input body by calling 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

@@ -32,7 +32,7 @@ This property is only meaningful for a perspective camera.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

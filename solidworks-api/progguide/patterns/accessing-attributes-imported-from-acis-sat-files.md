@@ -10,13 +10,12 @@ After an SAT file containing generic attributes has been imported into the SOLID
 
 The names of the attribute definitions are:
 
+```
 XLTR_ATTRIBUTE_DEFINITION_DOUBLE_TYPE for ATTRIB_GEN_REAL
-
 XLTR_ATTRIBUTE_DEFINITION_STRING_TYPE for ATTRIB_GEN_STRING
-
 XLTR_ATTRIBUTE_DEFINITION_INTEGER_TYPE for ATTRIB_GEN_INTEGER
-
 XLTR_ATTRIBUTE_DEFINITION_DVECTOR_TYPE for ATTRIB_GEN_POSITION & ATTRIB_GEN_VECTOR
+```
 
 Each attribute definition has two parameters:
 - Value. This parameter is of type swParamTypeString. It is of type swParamTypeDouble, swParamTypeString, swParamTypeInteger or swParamTypeDVector, depending on the attribute previously listed definitions.

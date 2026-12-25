@@ -30,7 +30,7 @@ IImportIgesData::IncludeCurves must be set to true for this property to have an 
 
 ## Availability
 
-SOLIDWORKS 2005 SP3 and later
+SOLIDWORKS 2005 SP3, Revision Number 13.3
 
 ## Examples
 

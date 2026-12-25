@@ -18,7 +18,7 @@
  "signature": "System.String FullName {get;}",
  "parameters": [],
  "returns": "Name of the dimension including the feature and model",
- "remarks": "The syntax of the name returned is:\n\n<Dimension Name>@<Feature Name>@<Model>\n\nwhere:\n- <Dimension Name> is the name of the dimension as returned from IDimension::Name\n- <Feature Name> is the name of the feature that the dimension is on\n- <Model> is the name of the model containing the feature\n\nFor example:\n\n\"D1@Sketch1@Part4.Part\"",
+ "remarks": "The syntax of the name returned is:\n\n```\n<Dimension Name>@<Feature Name>@<Model>\n```\n\nwhere:\n- <Dimension Name> is the name of the dimension as returned from IDimension::Name\n- <Feature Name> is the name of the feature that the dimension is on\n- <Model> is the name of the model containing the feature\n\nFor example:\n\n```\n\"D1@Sketch1@Part4.Part\"\n```",
  "examples": [
   {
    "title": "Determine if Display Dimension Marked for Drawing (VBA)",

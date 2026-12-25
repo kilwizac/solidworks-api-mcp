@@ -23,6 +23,7 @@
  ],
  "returns": "ITableAnchor",
  "remarks": "Before calling this method, you must call:\n1. IDrawingDoc::EditTemplate to edit the sheet format.\n2. IModelDoc2::EditSketch to create a sketch.\n3. ISketchManager::CreatePoint to create a sketch point where to position the table anchor.\n\nIf an anchor already exists for the table, then this method moves the anchor of that table to the selected position.\n\nAfter calling this method you must call:\n1. IDrawingDoc::EditSheet\n2. IModelDoc2::EditSketch\n3. IModelDoc2::ForceRebuild3",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Set Table Anchors in Sheet Formats (VBA)",

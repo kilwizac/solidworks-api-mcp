@@ -34,7 +34,7 @@ A datum target symbol is the only type of annotation that uses dashed leaders. F
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## See Also
 

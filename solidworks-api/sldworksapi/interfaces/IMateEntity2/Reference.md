@@ -30,7 +30,7 @@ Mate references can be one or more entities of a component used for automatic ma
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

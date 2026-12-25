@@ -28,7 +28,7 @@ System.Single IGetTessTextures()
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13.2
 
 ## See Also
 

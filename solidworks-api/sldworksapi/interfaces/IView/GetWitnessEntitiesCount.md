@@ -33,7 +33,7 @@ Call this method to get the sizes of the arrays returned by IView::GetWitnessGeo
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

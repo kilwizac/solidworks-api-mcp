@@ -26,4 +26,4 @@ True to include the dimension prefix, suffix, and tolerance; false to not
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

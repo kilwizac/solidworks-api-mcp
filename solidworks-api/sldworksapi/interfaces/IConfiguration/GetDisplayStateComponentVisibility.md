@@ -32,7 +32,7 @@ Array of longs or integers indicating component visibilities; 1 if visible, 0 if
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

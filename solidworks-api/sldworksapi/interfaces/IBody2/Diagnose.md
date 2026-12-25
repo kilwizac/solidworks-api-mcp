@@ -29,7 +29,7 @@ Use the IDiagnoseResult object to get the gaps and coedges in each gap on this b
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12
 
 ## Examples
 

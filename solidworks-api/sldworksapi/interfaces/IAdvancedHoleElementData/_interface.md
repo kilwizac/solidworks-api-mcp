@@ -26,7 +26,7 @@ To create an Advanced Hole feature, see the IFeatureManager::AdvancedHole Remark
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+Listed as new in SOLIDWORKS 2018 SP0 by the release notes.
 
 ## Examples
 

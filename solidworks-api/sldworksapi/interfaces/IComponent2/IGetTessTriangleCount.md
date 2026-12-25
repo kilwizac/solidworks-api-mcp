@@ -29,4 +29,4 @@ Tessellation information is available only when the component is loaded as light
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

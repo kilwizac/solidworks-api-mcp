@@ -26,7 +26,7 @@ Type of guide curve influence as defined in swGuideCurveInfluence_e
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

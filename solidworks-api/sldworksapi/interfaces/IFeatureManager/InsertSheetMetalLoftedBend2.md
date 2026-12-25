@@ -46,7 +46,7 @@ Before calling this method, you must select at least two sketch profiles that ar
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 

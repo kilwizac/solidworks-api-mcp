@@ -33,4 +33,8 @@ True to apply the weld bead to all edges that are tangent to the selected faces 
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
+
+## Examples
+
+See ICosmeticWeldBeadFeatureData examples.

@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Editing status of feature as defined in swFeatureEditStatus_e",
  "remarks": "Although swFeatureEditStatus_e is a bitmask, you currently cannot combine its mutually exclusive enumerators and you must examine the bit value of the return value for the editing status of the feature.\n\n| If... | Then the return value will be... |\n|---|---|\n| a feature and all of its dependent items are not currently being edited | 0 (swFeature_Editable) for the feature and all of its dependent items |\n| a feature is currently being edited | 1 (swFeature_NonEditable); this will also be the return value for all of the feature's dependent items |\n| a sketch is currently being edited | 2 (swFeature_UnderEditing) |",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [
   {
    "title": "Get Editing Status of Features (VB.NET)",

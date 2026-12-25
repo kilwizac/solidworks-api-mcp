@@ -6,7 +6,9 @@ categories: [documents]
 
 # Document Properties > Drafting Standard
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comments |
+[Picture on the help page: DP_DraftingStandard.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comments |
 |---|---|---|---|
 | Overall drafting standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base drafting standard to use |
 | Uppercase - All uppercase for notes | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDraftingStandardUppercase, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDraftingStandardUppercase, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <OnFlag>) | Boolean value | Specifies whether to set the drafting standard to all uppercase for notes |

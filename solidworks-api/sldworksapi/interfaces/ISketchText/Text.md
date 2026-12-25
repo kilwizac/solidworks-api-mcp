@@ -30,7 +30,7 @@ To set the text format, you must be editing the sketch. See IModelDoc2::EditSket
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -16,6 +16,8 @@ Select Tools > Options > System Options > Import > File Format > Parasolid.
 2. In Files of type, select Parasolid.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileOpenOptionsPARASOLID.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Apply templates during Parasolid import | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swImportPSEnableTemplates); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swImportPSEnableTemplates, <OnFlag>) | Boolean value |  |

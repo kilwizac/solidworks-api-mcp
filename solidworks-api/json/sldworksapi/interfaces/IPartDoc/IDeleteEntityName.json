@@ -25,6 +25,7 @@
  ],
  "returns": "True if the name is removed successfully, false if not",
  "remarks": "Deleting an entity name can cause references to fail.\n\nFor example, if an assembly contains a mate to a part face, then a name may automatically be assigned to that face. If you delete that name, then there is no guarantee that the mate will still be valid. This method was provided because the action is available in the core product. However, you should recognize the possibility of reference failures as just described.\n\nEntity names are kept with the part document, so this method resides on the IPartDoc object.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "IPartDoc.DeleteEntityName",

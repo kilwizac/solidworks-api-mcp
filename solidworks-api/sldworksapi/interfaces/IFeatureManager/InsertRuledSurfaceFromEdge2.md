@@ -49,7 +49,7 @@ If you select an edge with a selection mark of 4, the default face is used. If y
 
 ## Availability
 
-SOLIDWORKS 2004 SP3 and later
+SOLIDWORKS 2004 SP3, Revision Number 12.3
 
 ## See Also
 

@@ -35,7 +35,7 @@ The output values may not be accurate if a design table was not added to the mod
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

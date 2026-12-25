@@ -30,4 +30,4 @@ This property corresponds to the Simplify bends check box on the Parameters grou
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

@@ -35,7 +35,7 @@ To filter out multiple feature faces using the SOLIDWORKS API, you must call IFa
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

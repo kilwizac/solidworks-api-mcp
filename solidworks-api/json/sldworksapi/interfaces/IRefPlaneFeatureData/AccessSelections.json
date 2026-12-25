@@ -29,6 +29,7 @@
  ],
  "returns": "True if the selections were successfully accessed, false if not",
  "remarks": "Reference planes created in SOLIDWORKS 2010 or later are constraint based; reference planes created in SOLIDWORKS 2009 or earlier are not. See the Remarks section in the IRefPlaneFeatureData interface topic for details about reference planes and the methods and properties belonging to this interface.\n\n| To modify a feature in a... | Then... |\n|---|---|\n| Part | TopDoc argument is the IModelDoc2 for the part; Component argument is NULL |\n| Assembly | TopDoc is the IModelDoc2 object for the assembly; Component argument is the IComponent2 object in which the feature is to be modified |\n\nThis method puts the model into a rollback state to allow access to the selections that define this feature. You must use either of the following methods to restore the rollback state:\n- IFeature::ModifyDefinition or IFeature::IModifyDefinition2 if you modified the feature\n- IRefPlaneFeatureData::ReleaseSelectionAccess if you did not\n\nIMPORTANT: Reference planes created in SOLIDWORKS 2010 or later are constraint based; reference planes created in SOLIDWORKS 2009 or earlier are not. See the Remarks section in the IRefPlaneFeatureData interface topic for details about reference planes and this interface.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [
   {
    "title": "Modify Plane by Editing Its Definition (VBA)",

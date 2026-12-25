@@ -53,7 +53,7 @@ ImageListIndex is 0-based. The size of the index is equal to the number of image
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

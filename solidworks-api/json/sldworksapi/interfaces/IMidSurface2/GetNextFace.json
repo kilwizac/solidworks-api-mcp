@@ -33,6 +33,7 @@
  ],
  "returns": "Face in this midsurface feature",
  "remarks": "Call IMidSurface2::GetFirstFace before calling this method to get the first neutral face.\n\nThis method returns the next neutral face in this midsurface feature along with three other items.\n\n- The first two return values are the two faces from the original part body that were used to generate this neutral midsurface face.\n- The next return value is the thickness (in meters) between the two parallel faces from the original part body.\n- The last return value is the neutral face in this midsurface feature.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IMidSurface2.IGetNextFace",

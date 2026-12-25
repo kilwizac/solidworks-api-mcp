@@ -32,7 +32,7 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2001 SP1 and later
+SOLIDWORKS 2001 SP1, Revision Number 9.1
 
 ## Examples
 

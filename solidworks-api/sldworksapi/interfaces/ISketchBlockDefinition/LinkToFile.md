@@ -36,7 +36,7 @@ You can link a block definition to a .sldblk file. However, you cannot save a bl
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

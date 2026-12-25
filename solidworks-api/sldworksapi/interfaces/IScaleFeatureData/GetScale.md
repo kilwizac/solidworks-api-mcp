@@ -28,7 +28,11 @@ void GetScale(out System.Double X, out System.Double Y, out System.Double Z, out
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
+
+## Examples
+
+See IScaleFeatureData examples.
 
 ## See Also
 

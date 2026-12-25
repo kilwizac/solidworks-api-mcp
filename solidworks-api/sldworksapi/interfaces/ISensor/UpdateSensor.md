@@ -25,7 +25,7 @@ True if the sensor is updated, false if not
 
 ## Availability
 
-SOLIDWORKS 2009 SP2 and later
+SOLIDWORKS 2009 SP2, Revision Number 17.2
 
 ## Examples
 

@@ -30,7 +30,7 @@ Point where the input point is projected onto the surface
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 207 FCS, Revision Number 15.0
 
 ## Examples
 

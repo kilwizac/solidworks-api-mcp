@@ -40,7 +40,7 @@ This method creates a single area hatch/fill region hatch. All three point coord
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

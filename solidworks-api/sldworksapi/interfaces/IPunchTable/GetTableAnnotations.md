@@ -29,7 +29,7 @@ This method gets all of the table annotations of a split table. Many of the ITab
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

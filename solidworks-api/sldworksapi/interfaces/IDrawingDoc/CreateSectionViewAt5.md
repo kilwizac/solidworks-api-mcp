@@ -43,7 +43,7 @@ Use IView::GetSection to get the IDrSection object, and use IDrSection::SetLabel
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

@@ -31,7 +31,7 @@ The selected sketch segment must be an open entity; for example, the start and e
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -31,4 +31,4 @@ If this property is set to false, you should specify a detailed error message to
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

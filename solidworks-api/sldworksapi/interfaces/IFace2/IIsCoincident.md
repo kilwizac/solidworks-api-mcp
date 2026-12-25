@@ -34,7 +34,7 @@ For two faces to be considered coincident, they must have similar corresponding 
 
 ## Availability
 
-SOLIDWORKS 2007 SP3 and later
+SOLIDWORKS 2007 SP3, Revision Number 15.3
 
 ## See Also
 

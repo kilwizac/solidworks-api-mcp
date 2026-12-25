@@ -33,7 +33,7 @@ For more information on the search criteria used by the SOLIDWORKS Design applic
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1999087
 
 ## See Also
 

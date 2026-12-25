@@ -30,7 +30,7 @@ Add-in applications can call this method to determine whether to disable flyout 
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20
 
 ## Examples
 

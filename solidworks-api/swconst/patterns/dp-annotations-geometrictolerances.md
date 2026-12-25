@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Annotations > Geometric Tolerances
 
+[Picture on the help page: DP_Annotations-GeometricTolerances.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base geometric tolerance standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingGeometricTolerance); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingGeometricTolerance, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the geometric tolerance standard to use |

@@ -39,7 +39,7 @@ Call this method before calling IView::IGetBreakLines to determine the size of t
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

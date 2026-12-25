@@ -34,6 +34,7 @@
  ],
  "returns": "",
  "remarks": "Be aware that calling ISafeArrayUtility::PutBstr within a loop that inserts a BSTR repeatedly declared on the stack results in an array of pointers to the same BSTR; i.e., all elements of the SafeArray are the same, which is most likely not your intention. For example, you should avoid using code similar to the following:\n\nfor (ULONG ulIndex = 0L; ulIndex < ulSize; ulIndex++)\n{\nCString testString;\ntestString.Format(_T('Index = %d'), ulIndex);\nCComBSTR bstrTemp = testString;\nHRESULT hres = iSAUtil->PutBstr(&vPacked, ulIndex, bstrTemp);\n\nbstrArray[ulIndex] = bstrTemp;\n}",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [],
  "related": [
   "ISafeArrayUtility.GetBstr"

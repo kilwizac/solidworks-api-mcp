@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Axis, line, or edge around which the pattern components rotate",
  "remarks": "This property is valid only if ILocalLinearPatternFeatureData::RotateInstances is true.\n\nThe rotation axis must be parallel to ILocalLinearPatternFeatureData::D1Axis.\n\nUse:\n- ILocalLinearPatternFeatureData::FixedAxisOfRotation to specify whether all instances of components rotate about this rotation axis.\n\n- ILocalLinearPatternFeatureData::ReverseAxisOfRotation to reverse the direction of this rotation axis.\n\nYou cannot edit this property to null or Nothing after the feature is first created with a rotation axis. If you try, IFeature::ModifyDefinition returns false and the feature does not roll back. To roll back the feature, call IModelDoc2::ForceRebuild3 or move the rollback bar in the user interface to before and after the feature.\n\nSee Accessing Selections that Define Features for additional details on using this property.\n\nFor more information, see the Linear Component Pattern PropertyManager topic in the SOLIDWORKS Design user-interface help.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
  "examples": [],
  "related": []
 }

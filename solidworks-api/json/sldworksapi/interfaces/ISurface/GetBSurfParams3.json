@@ -43,6 +43,7 @@
  ],
  "returns": "An IBSurfParamData object",
  "remarks": "Before calling this method, call ISurface:Parameterization2 to populate VP0.\n\nIf you want to use the B-spline surface in combination with its trim curves, you should use the IFace2::GetTrimCurves2 method to extract both the trim curves and the B-spline surface. The IFace2::GetTrimCurves2 method provides much better alignment of the trim curves with the B-spline surface, because they are both generated at the same time.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Get B-Spline Surface Parameterization Data (C#)",

@@ -25,7 +25,7 @@ True if the equations are updated, false if not
 
 ## Availability
 
-SOLIDWORKS 2014 SP1 and later
+SOLIDWORKS 2014 SP1, Revision Number 22.1
 
 ## Examples
 

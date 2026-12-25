@@ -29,7 +29,7 @@ True if the drawing views are added to the View Palette, false if not
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4
 
 ## Examples
 

@@ -29,7 +29,8 @@
   }
  ],
  "returns": "",
- "remarks": "| If command specified is... | Then pass... |\n|---|---|\n| swOpenHTMLHelp | Path and filename for the compiled HTML file (has .chm filename extension) |\n| swFileOpen; swFileNew; swOpenRecentFile | Empty VARIANT; for example: VARIANT args; V_VT(&args) = VT_EMPTY; // Call Command API and open the File, Open dialog; swApp->Command(0, args, &retval); |",
+ "remarks": "| If command specified is... | Then pass... |\n|---|---|\n| swOpenHTMLHelp | Path and filename for the compiled HTML file (has .chm filename extension) |\n| swFileOpen; swFileNew; swOpenRecentFile | Empty VARIANT; for example:  VARIANT args;  V_VT(&args) = VT_EMPTY;  // Call Command API and open the File, Open dialog;  swApp->Command(0, args, &retval); |",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": []
 }

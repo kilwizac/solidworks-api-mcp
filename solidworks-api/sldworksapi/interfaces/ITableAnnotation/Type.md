@@ -26,7 +26,7 @@ Type of table as defined in swTableAnnotationType_e
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revisoin Number 12.0
 
 ## Examples
 

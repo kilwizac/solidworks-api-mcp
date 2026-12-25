@@ -28,6 +28,7 @@
  ],
  "returns": "True if text in this cell can be edited, false if not",
  "remarks": "The index for both rows and columns is 0-based.\n\nTables and cells:\n- BOM table annotation: All cells can be edited.\n- General table annotation: All cells can be edited.\n- Hole table annotation: Only some columns can be edited because some information is automatically generated, thus, that information cannot be edited. The header row and custom columns can be edited.\n- Revision table annotation: All cells can be edited.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "ITableAnnotation.GetCellRange",

@@ -44,7 +44,7 @@ Before calling this method, call ICurve::IGetTessPtsSize to determine the size o
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1998319
 
 ## See Also
 

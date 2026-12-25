@@ -26,4 +26,4 @@ True to scale the hatch pattern based on the scale of the detail view, false to 
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

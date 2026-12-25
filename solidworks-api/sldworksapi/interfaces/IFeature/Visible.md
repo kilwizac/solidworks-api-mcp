@@ -26,7 +26,7 @@ Visibility state as defined by swVisibilityState_e
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## See Also
 

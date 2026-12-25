@@ -33,7 +33,7 @@ For more information, read SOLIDWORKS Design user-interface help > Detailing and
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 

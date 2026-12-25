@@ -1,6 +1,6 @@
 import { currentReplacements, isObsolete } from "./obsolete";
 import type { EnumMemberIndex, ExampleEntry, SearchDocument, SearchResult } from "./types";
-import { LruCache, asStringList, cacheKey, eventOf, getString } from "./util";
+import { asStringList, eventOf, getString } from "./util";
 
 /**
  * Relevance engine for the API corpus: a field-weighted BM25 ranking over
@@ -18,7 +18,10 @@ import { LruCache, asStringList, cacheKey, eventOf, getString } from "./util";
  * - Members documented as obsolete rank below current ones, and pass their
  *   score on to the member that replaces them.
  * - A phrase that spells out an interface ("custom property manager") finds it.
- * - An exact match on a member's name or `Interface.Member` is always on top.
+ * - A lone word that is a member's name (unless many members share it) and a
+ *   qualified `Interface.Member` go on top.
+ * - `IGetFaces` next to `GetFaces`, and the pages on options and properties,
+ *   rank lower.
  * - The titles of published examples ("Save File as PDF") are indexed on the
  *   members they use, and members used by more examples rank slightly higher.
  *   Both count for every numbered version of a member.
@@ -66,8 +69,6 @@ const SETTINGS_FACTOR = 0.6;
 const SETTINGS_QUERY_RE = /\b(?:options?|settings?|preferences?|document propert(?:y|ies))\b/i;
 /** Share of an obsolete member's score that its current replacement gets at least. */
 const REPLACEMENT_FACTOR = 0.85;
-const RESULT_CACHE_SIZE = 256;
-const MAX_CACHED_RESULTS = 200;
 
 const STOPWORDS = new Set([
   "a", "an", "and", "are", "as", "at", "be", "by", "can", "could", "do", "does", "for", "from",
@@ -83,7 +84,7 @@ const NAME_STOPWORDS = new Set([
   "and", "as", "at", "by", "for", "from", "in", "into", "is", "not", "of", "on", "or", "to", "with",
 ]);
 
-/** Words treated as near-equivalent in SolidWorks API vocabulary (matched at reduced weight). */
+/** Words treated as near-equivalent in SOLIDWORKS API vocabulary (matched at reduced weight). */
 const SYNONYM_GROUPS: string[][] = [
   ["extrusion", "extrude", "boss"],
   ["revolve", "revolution"],
@@ -140,7 +141,7 @@ const ABBREVIATIONS: ReadonlyMap<string, string> = new Map([
 /** Verbs that ask for a thing itself, so the rest of the query is its name. */
 const GENERIC_VERBS = new Set(["get", "read", "find", "access", "need"]);
 /** Verbs that ask for a member doing something, rather than for the thing named. */
-const ACTION_VERBS = new Set(["creat", "add", "insert", "draw", "mak", "set", "chang", "delet", "remov", "edit", "hid", "show"]);
+const ACTION_VERBS = new Set(["creat", "add", "insert", "draw", "make", "set", "chang", "delet", "remov", "edit", "hide", "show"]);
 
 const WORD_RE = /[A-Za-z0-9]+/g;
 const PART_RE = /[A-Z]+(?![a-z])|[A-Z]?[a-z]+|[0-9]+/g;
@@ -165,14 +166,18 @@ export function stem(word: string): string {
   if (UNSTEMMED.has(w)) {
     return w;
   }
-  if (w.length > 5 && w.endsWith("ing")) {
+  const short = /^([^aeiou][aeiouy][^aeiouwxy])(?:ing|ed)$/.exec(w)?.[1];
+  if (short) {
+    // saved, making -> save, make
+    w = `${short}e`;
+  } else if (w.length > 5 && w.endsWith("ing")) {
     w = w.slice(0, -3);
-    if (/([^aeiouls])\1$/.test(w)) {
+    if (/..([^aeiouls])\1$/.test(w)) {
       w = w.slice(0, -1);
     }
   } else if (w.length > 4 && w.endsWith("ed")) {
     w = w.slice(0, -2);
-    if (/([^aeiouls])\1$/.test(w)) {
+    if (/..([^aeiouls])\1$/.test(w)) {
       w = w.slice(0, -1);
     }
   }
@@ -232,7 +237,8 @@ export interface SearchFilters {
   docset?: string | undefined;
   docType?: string | undefined;
   interfaceName?: string | undefined;
-  categories?: Iterable<string> | undefined;
+  /** Only documents with all of these. */
+  categories?: readonly string[] | undefined;
 }
 
 export interface SearchSignals {
@@ -376,7 +382,6 @@ export class SearchEngine {
   /** Obsolete documents and the current ones that replace them. */
   private readonly replacements = new Map<number, number[]>();
   private readonly usage: Float64Array;
-  private readonly cache = new LruCache<string, readonly SearchResult[]>(RESULT_CACHE_SIZE);
 
   constructor(documents: readonly SearchDocument[], signals: SearchSignals = {}) {
     this.docs = documents;
@@ -514,43 +519,14 @@ export class SearchEngine {
     }
   }
 
-  get size(): number {
-    return this.docs.length;
-  }
-
-  search(query: string, filters: SearchFilters = {}, limit: number | null = null): SearchResult[] {
-    if (limit === 0) {
-      return [];
-    }
-
-    const categories = Array.from(filters.categories ?? []).sort();
-    const key = cacheKey(
-      query,
-      filters.docset,
-      filters.docType,
-      filters.interfaceName?.toLowerCase(),
-      JSON.stringify(categories),
-    );
-    const cacheable = limit !== null && limit <= MAX_CACHED_RESULTS;
-    const cached = cacheable ? this.cache.get(key) : undefined;
-    if (cached) {
-      return cached.slice(0, limit ?? undefined);
-    }
-
-    const ranked = this.rank(query, filters, categories);
-    if (cacheable) {
-      this.cache.set(key, ranked.slice(0, MAX_CACHED_RESULTS));
-    }
-    return limit === null ? ranked : ranked.slice(0, limit);
-  }
-
-  private rank(query: string, filters: SearchFilters, categories: string[]): SearchResult[] {
+  /** Every match, best first. */
+  search(query: string, filters: SearchFilters = {}): SearchResult[] {
     const queryGroups = queryTermGroups(query);
     if (queryGroups.length === 0) {
       return [];
     }
 
-    const allowed = this.buildFilter(filters, categories);
+    const allowed = this.buildFilter(filters);
     const groups = queryGroups.map((group) => this.variantsFor(group));
 
     const scores = new Float64Array(this.docs.length);
@@ -836,10 +812,11 @@ export class SearchEngine {
     return matches;
   }
 
-  private buildFilter(filters: SearchFilters, categories: string[]): Uint8Array | null {
+  private buildFilter(filters: SearchFilters): Uint8Array | null {
     const docset = filters.docset || undefined;
     const docType = filters.docType || undefined;
     const interfaceName = filters.interfaceName?.toLowerCase() || undefined;
+    const categories = filters.categories ?? [];
     if (!docset && !docType && !interfaceName && categories.length === 0) {
       return null;
     }

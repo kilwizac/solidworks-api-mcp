@@ -17,13 +17,13 @@ See the IStructureSystemFolder Remarks.
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+Listed as new in SOLIDWORKS 2022 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the IPrimaryMemberFacePlaneIntersectionFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberPointLengthFeatureData examples.
 
 ## Accessors
 

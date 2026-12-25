@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Current pop-up menu mode:\n- 0 - Default shortcut mode. This presents end users with options to Select Other, manipulate the view, access the properties dialog of the selected item, and so on.\n- 1 - End users are presented with a limited set of choices including Select Other and Clear Selection. This mode is typically seen when a SOLIDWORKS dialog is active and the end user is restricted to entity selection.",
  "remarks": "When end users click the right-mouse button when the pointer is on an entity in the graphics window, they are presented with one of two distinct menu sets. These menu sets have been defined as mode 0 and mode 1.\n\nUsing IModelDoc2::SetPopupMenuMode, your application can simulate the same shortcut menu behavior as in the SOLIDWORKS Design user interface. If you have a dialog that requires end-user selection of entities, you can set the pop-up menu mode to 1 to simulate SOLIDWORKS behavior. Your application should always set the menu mode back to its previous value. You can determine the previous value by calling the IModelDoc2::GetPopupMenuMode before calling IModelDoc2::SetPopupMenuMode.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": []
 }

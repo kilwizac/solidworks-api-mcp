@@ -34,7 +34,7 @@ The value of CommandIndex is the value returned by ICommandGroup::AddCommandItem
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15
 
 ## Examples
 

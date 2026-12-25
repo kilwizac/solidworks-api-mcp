@@ -23,6 +23,7 @@
  ],
  "returns": "Array containing an array of doubles (see Remarks)",
  "remarks": "To determine a valid parameter range, use ICurve::GetEndParams or IEdge::GetCurveParams2 or IEdge::IGetCurveParams2.\n\nThe OLE Automation return value is an array of doubles with the following format:\n\n[ PointX, PointY, PointZ, TangentX, TangentY, TangentZ, Success ]\n\nwhere:\n- PointX, PointY, and PointZ represent the 3D point in space for the given parameter\n- TangentX, TangentY, and TangentZ represent the tangent vector at the point\n- True if the operation is successful\n\nThis method returns values in meters.",
+ "availability": "SOLIDWORKS 2001 FCS, Revision Number 9.0",
  "examples": [],
  "related": [
   "ICurve.IEvaluate"

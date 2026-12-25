@@ -30,7 +30,7 @@ If a square tag is attached to an edge that is not at a 0° or 90° angle, then 
 
 ## Availability
 
-SOLIDWORKS 2006 SP4 and later
+SOLIDWORKS 2006 SP4, Revision Number 14.4
 
 ## See Also
 

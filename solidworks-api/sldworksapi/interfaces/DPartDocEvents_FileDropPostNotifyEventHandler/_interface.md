@@ -31,4 +31,4 @@ If developing a C++ application, use swPartFileDropPostNotify to register for th
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4

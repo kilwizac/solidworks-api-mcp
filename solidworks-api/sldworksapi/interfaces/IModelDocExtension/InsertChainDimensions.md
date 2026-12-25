@@ -37,7 +37,7 @@ For more information, see the SOLIDWORKS help > Detailing and Drawings > Drawing
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 

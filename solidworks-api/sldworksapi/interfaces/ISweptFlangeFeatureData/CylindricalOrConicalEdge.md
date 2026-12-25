@@ -41,4 +41,4 @@ For more information, read the SOLIDWORKS Help > Sheet Metal > Using Sheet Metal
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

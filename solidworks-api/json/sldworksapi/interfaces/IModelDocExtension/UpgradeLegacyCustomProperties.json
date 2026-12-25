@@ -24,6 +24,7 @@
  ],
  "returns": "True if custom properties are successfully upgraded, false if not",
  "remarks": "This method is valid only for parts, assemblies, and drawings:\n- created prior to 2018.\n- opened in resolved mode.\n- corresponds to the user-interface command, feature_manager_design_tree_top_node RMB > Upgrade custom properties.\n\nThis method upgrades the custom properties of:\n- parent parts only, not derived parts\n- drawings, but not models in drawing views\n- weldment cutlists\n- (optionally) all components in assemblies\n\nAfter running this method, you:\n- must rebuild configurations to have their custom properties updated.\n- cannot return to the old custom properties architecture.",
+ "availability": "SOLIDWORKS 2022 FCS, Revision Number 30",
  "examples": [],
  "related": []
 }

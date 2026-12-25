@@ -30,7 +30,7 @@ Call IModelDoc2::EditRebuild3 after flipping the dowel pin symbol.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

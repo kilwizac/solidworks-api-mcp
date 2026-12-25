@@ -38,7 +38,7 @@ You must select a drawing view, drawing sheet, or an out-of-date lightweight com
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

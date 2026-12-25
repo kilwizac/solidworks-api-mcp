@@ -31,7 +31,9 @@ True if the setting specified is turned on, false if not
 
 By passing in an available DisplayType option, you can check various display conditions for the view. For example, if you want to know if a view is shaded, you could make the following call in Visual Basic:
 
-res = mView.GetDisplayState(swIsViewShaded)
+```
+res = mView.GetDisplayState( swIsViewShaded )
+```
 
 ## Examples
 

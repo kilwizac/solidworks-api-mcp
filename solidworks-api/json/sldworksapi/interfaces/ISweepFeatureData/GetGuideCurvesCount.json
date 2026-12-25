@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Number of guide curves",
  "remarks": "This method is not valid if:\n- ISweepFeatureData::Direction is set to swSweepDirection_e.swSweepBiDirectional.\n\n- or -\n\n- ISweepFeatureData::TwistControlType is set to swTwistControlType_e.swTwistControlConstantTwistAlongPath.\n\nCall this method before calling ISweepFeatureData::IGetGuideCurves to get the size of the array for that method.\n\nSee Accessing Selections that Define Features for additional details.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "ISweepFeatureData.GetGuideCurvesType",

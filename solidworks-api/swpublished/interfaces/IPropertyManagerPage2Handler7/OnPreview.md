@@ -31,4 +31,4 @@ You can do whatever you want in response to the Preview button being clicked. Yo
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

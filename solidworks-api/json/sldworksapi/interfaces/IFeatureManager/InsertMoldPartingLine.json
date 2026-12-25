@@ -8,8 +8,7 @@
   "deprecated": false,
   "since_version": "2004 SP0",
   "categories": [
-   "features",
-   "parts"
+   "features"
   ]
  },
  "title": "IFeatureManager.InsertMoldPartingLine",
@@ -24,6 +23,7 @@
  ],
  "returns": "Pointer to the IFeature object",
  "remarks": "Before calling this method, you must select the direction of pull and the edges for the parting line by calling IModelDocExtension::SelectByID2 with the following Marks:\n\n| Selection | Mark |\n|---|---|\n| Direction of pull | 1 |\n| Parting line edges | 4 |",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "IPartingLineFeatureData",

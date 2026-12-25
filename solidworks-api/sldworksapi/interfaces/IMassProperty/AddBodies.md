@@ -44,7 +44,7 @@ If the document from which the MassProperty object came is an assembly, then any
 
 ## Availability
 
-SOLIDWORKS 2003 SP2 and later
+SOLIDWORKS 2003 SP2, Revision Number 11.2
 
 ## Examples
 

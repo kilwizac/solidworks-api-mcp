@@ -42,7 +42,7 @@ For reference, the SOLIDWORKS IGES processor lets you control the swUVCurveOutpu
 
 ## Availability
 
-SOLIDWORKS 2000 SP3 and later
+SOLIDWORKS 2000 SP3, Revision Number 8.3
 
 ## See Also
 

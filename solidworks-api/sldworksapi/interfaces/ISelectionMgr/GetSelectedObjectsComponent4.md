@@ -41,7 +41,7 @@ The difference between this method and the now obsolete ISelectionMgr::GetSelect
 
 ## Availability
 
-SOLIDWORKS 2013 SP3 and later
+SOLIDWORKS 2013 SP03, Revision Number 21.3
 
 ## Examples
 

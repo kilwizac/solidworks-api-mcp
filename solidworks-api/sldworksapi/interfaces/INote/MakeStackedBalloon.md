@@ -33,7 +33,7 @@ After calling this method to convert the balloon to a stacked balloon, add more 
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## See Also
 

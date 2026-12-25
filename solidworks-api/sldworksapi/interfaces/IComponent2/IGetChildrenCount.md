@@ -29,7 +29,7 @@ This method returns a single-level count. The IComponent2::GetChildren and IComp
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

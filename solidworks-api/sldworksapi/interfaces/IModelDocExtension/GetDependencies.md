@@ -59,7 +59,7 @@ When calling this method with Searchflag set to true, you can explicitly set the
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 

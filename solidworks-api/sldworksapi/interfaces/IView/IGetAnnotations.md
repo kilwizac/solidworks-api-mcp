@@ -36,7 +36,7 @@ Call IView::GetAnnotationCount before calling this method to get the value for N
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

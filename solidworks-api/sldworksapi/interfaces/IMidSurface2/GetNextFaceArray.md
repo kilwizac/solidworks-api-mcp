@@ -47,7 +47,7 @@ Call IMidSurface2::GetFirstFaceArray to get the first face from the original pai
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

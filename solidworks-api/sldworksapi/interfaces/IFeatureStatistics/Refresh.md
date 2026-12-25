@@ -25,7 +25,7 @@ True to refresh the feature statistics, false to not
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

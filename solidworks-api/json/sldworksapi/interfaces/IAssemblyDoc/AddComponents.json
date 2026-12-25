@@ -30,6 +30,7 @@
  ],
  "returns": "Array of objects of newly created components",
  "remarks": "The array of file names represents all of the components that are added to the assembly. If there is more than one instance of a given component, make sure you add the file name of the component for each instance of the component.\n\nThe array of transforms consists of [count x 16] doubles. There should be one transform for each component being added.\n\nTIP: See ISldWorks::OpenDoc6 for tips on how to avoid using large amounts of memory when opening up multiple parts to add to an assembly",
+ "availability": "SOLIDWORKS 2000 FCS, Revision Number 8.0",
  "examples": [
   {
    "title": "Add Components (VBA)",

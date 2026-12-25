@@ -50,7 +50,7 @@ For example, if an assembly contains a mate to a face on a part, then a name is 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

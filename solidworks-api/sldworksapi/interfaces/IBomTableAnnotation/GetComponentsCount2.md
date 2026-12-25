@@ -36,7 +36,7 @@ Call this method before calling IBomTableAnnotation::IGetComponents2 to determin
 
 ## Availability
 
-SOLIDWORKS 2011 SP3 and later
+SOLIDWORKS 2011 SP03, Revision Number 19.3
 
 ## Examples
 

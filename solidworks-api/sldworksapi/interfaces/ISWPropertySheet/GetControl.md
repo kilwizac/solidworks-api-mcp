@@ -33,4 +33,4 @@ Typically, you would call this method from the ISWPropertySheet OnOKNotify event
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4

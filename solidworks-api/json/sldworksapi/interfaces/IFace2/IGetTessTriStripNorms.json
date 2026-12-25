@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "- in-process, unmanaged C++: Pointer to an array of floats (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The format of the returned data is:\n\nDWORD NumStrips\n\nDWORD [VertexPerStrip]\n\nFloat [Normals]\n\nwhere:\n\nNumStrips = Number of strips on a particular face\n\nVertexPerStrip = Array containing the number of vertex points on each face strip\n\nNormals = Array of X,Y,Z normal components for each vertex on each face strip",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IFace2.GetTessNorms",

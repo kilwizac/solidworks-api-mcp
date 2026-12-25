@@ -39,7 +39,7 @@ To get the sketch segments that form the border of this broken-out section featu
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## See Also
 

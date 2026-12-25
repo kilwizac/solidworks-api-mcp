@@ -39,7 +39,7 @@ To create a weld bead by preselecting the top, stop, and contact faces, use IAss
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## See Also
 

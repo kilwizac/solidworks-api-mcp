@@ -13,7 +13,7 @@ Allows access to a configuration-specific cut list folder.
 
 ## Availability
 
-SOLIDWORKS 2024 SP0 and later
+Listed as new in SOLIDWORKS 2024 SP0 by the release notes.
 
 ## Examples
 

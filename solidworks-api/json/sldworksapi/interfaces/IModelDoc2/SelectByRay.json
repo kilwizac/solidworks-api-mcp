@@ -31,6 +31,7 @@
  ],
  "returns": "True if a selection is made, false if not",
  "remarks": "This method:\n- Defines a cylindrical region of infinite length that begins at pointIn, runs parallel to VectorIn, and has a radius of RadiusIn. If you specified edge or vertex entities, then the first edge or vertex found within the selection cylinder is selected.\n- Only selects entity objects, which include faces, edges, vertices, and so on. You cannot select sketch objects using this method.\n- Does not support the selection of silhouette edges.\n\nOnly a single entity is selected within the distance radius regardless of multiple entities existing within that radius. For selecting face entities, RadiusIn is ignored and a cylinder of infinitely small radius is used.\n\nUse model space view to determine the selection vector in a drawing.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.GetRayIntersectionsPoints",

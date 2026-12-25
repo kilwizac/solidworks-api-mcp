@@ -43,4 +43,4 @@ You must call this method to initialize the .NET control handle whenever you cal
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Views > Detail
 
+[Picture on the help page: DP_ViewLabels-Detail.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base detail view standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingDetailView); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingDetailView, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base detail view standard to use |

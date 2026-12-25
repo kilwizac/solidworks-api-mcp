@@ -37,17 +37,15 @@ This method sets the class ID and license key information for the ActiveX contro
 
 For example:
 
+```
 ' ProgID
-
 bRet = m_pActiveXControl.SetClass("MSCAL.Calendar", "")
-
 bRet = m_pActiveXControl2.SetClass("MSComctlLib.ListViewCtrl", "")
 
 ' CLSID
-
 bRet = m_pActiveXControl.SetClass("{8E27C92B-1264-101C-8A2F-040224009C02}", "")
-
 bRet = m_pActiveXControl2.SetClass("{BDD1F04B-858B-11D1-B16A-00C0F0283628}", "")
+```
 
 To delete a tab created by this method, use IModelViewManager::DeleteControlTab.
 
@@ -55,7 +53,7 @@ See also Keystrokes and Accelerator Keys in ActiveX Modeless Dialogs and Propert
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

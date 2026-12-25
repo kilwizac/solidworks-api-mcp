@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Current grid settings (see Remarks)",
  "remarks": "The return format is the following array of doubles:\n\n[ dispGrid, gridSpacing, snap, dotStyle, nMajor, nMinor, angleSnap, angleUnit, minorAuto ]\n\nwhere:\n- dispGrid - can be interpreted as a BOOLEAN: True if grid displayed, false otherwise\n- gridSpacing - snap distance\n- snap - can be interpreted as a BOOLEAN: True if snap to grid is on, false otherwise\n- dotStyle - can be interpreted as a BOOLEAN: True if dotted grids, false otherwise\n- nMajor - number of minors in major\n- nMinor - number of snaps in minor\n- angleSnap - can be interpreted as a BOOLEAN: True if snap to angle is on, false otherwise\n- angleUnit - value of angle to which to snap\n- minorAuto - an be interpreted as a BOOLEAN: True if the minor grids are set automatically, false otherwise",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.GridOptions",

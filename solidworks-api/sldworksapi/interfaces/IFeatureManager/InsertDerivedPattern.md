@@ -31,7 +31,7 @@ Use IModelDocExtension::SelectByID2 to select the components, which must be orde
 
 ## Availability
 
-SOLIDWORKS 2003 SP4 and later
+SOLIDWORKS 2003 SP4, Revision Number 11.4
 
 ## See Also
 

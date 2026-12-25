@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > DimXpert > Display Options
 
+[Picture on the help page: DP_DimXpert-DisplayOptions.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Slot dimensions - Combined or Separate | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPartDimXpertDisplaySlotDimensionType_e, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPartDimXpertDisplaySlotDimensionType_e, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swDimXpertDisplaySlotDimensionType_e.<Value>) | See swDimXpertDisplaySlotDimensionType_e for valid options | Specifies whether the length and width dimensions applied to slots are combined as a callout or placed separately |

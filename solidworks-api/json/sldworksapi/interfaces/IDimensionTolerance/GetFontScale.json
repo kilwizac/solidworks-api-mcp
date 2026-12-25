@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Ratio of the height of the tolerance font to the height of the dimension font",
  "remarks": "If IDimensionTolerance::GetFontUseDimension is true, then the value returned by the IDimensionTolerance::GetFontUseScale is True and the value returned by IDimensionTolerance::GetFontScale is 1.0.\n\nTo get other tolerance font information, use IDimensionTolerance::GetFontHeight.\n\nTo set the tolerance font information, use IDimensionTolerance::SetFont.\n\nThis method deals with the tolerance font information, not the fit tolerance font information. To get or set fit tolerance information, use IDimensionTolerance::GetFitFontUseDimension, IDimensionTolerance::GetFitFontUseScale, IDimensionTolerance::GetFitFontScale, IDimensionTolerance::GetFitFontHeight, and IDimensionTolerance::SetFitFont.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [
   {
    "title": "Get Dimension Tolerance (VBA)",

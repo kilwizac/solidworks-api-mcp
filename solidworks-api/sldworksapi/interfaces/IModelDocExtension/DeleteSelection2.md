@@ -33,7 +33,7 @@ This method does not ask the user to confirm the deletion.
 
 ## Availability
 
-SOLIDWORKS 2006 SP1 and later
+SOLIDWORKS 2006 SP1, Revision Number 14.1
 
 ## Examples
 

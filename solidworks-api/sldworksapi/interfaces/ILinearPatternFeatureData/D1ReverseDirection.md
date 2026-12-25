@@ -30,11 +30,11 @@ This property is valid only if ILinearPatternFeatureData::D1EndCondition is set 
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 
-See the example.
+See the ILinearPatternFeatureData example.
 
 ## See Also
 

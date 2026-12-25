@@ -30,7 +30,7 @@ If this property is not set, tessellation rendering data is returned by default.
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

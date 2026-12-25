@@ -25,4 +25,4 @@ Sweep path type as defined in swSelectType_e
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

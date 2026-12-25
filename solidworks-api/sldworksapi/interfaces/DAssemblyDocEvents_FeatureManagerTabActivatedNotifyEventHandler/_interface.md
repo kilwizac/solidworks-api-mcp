@@ -28,7 +28,7 @@ If developing a C++ application, use swAssemblyFeatureManagerTabActivatedNotify 
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS FCS 2017, Revision Number 25.0
 
 ## Examples
 

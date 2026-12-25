@@ -23,6 +23,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of strings of the names of the library feature configurations\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Before calling this method, call ILibraryFeatureData::GetConfigurationCount to determine the size of the array.\n\nIf the library feature part document is not open or the library feature is not linked to the library feature part, then only the name of the active library feature configuration is returned.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "ILibraryFeatureData.GetAllConfigurationNames",

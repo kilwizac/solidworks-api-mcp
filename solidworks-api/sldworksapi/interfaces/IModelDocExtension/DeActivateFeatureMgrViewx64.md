@@ -29,7 +29,7 @@ True if view deactivated, false if not
 
 ## Availability
 
-SOLIDWORKS 2026 SP1 and later
+SOLIDWORKS 2026 SP01, Revision Number 34.1
 
 ## See Also
 

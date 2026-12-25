@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "True to render annotations and dimensions visible in the model to a separate image file, false to not",
  "remarks": "This property is only available when:\n- rendering to a file. This property is not available when only invoking the final render window.\n- IRayTraceRendererOptions::IncludeAnnotationsInRendering is set to true.\n\nWhen this property is set to true, then SOLIDWORKS API appends _1 to the name of the render file. For example, if you named the render file abc.png, then this property creates a file named abc_1.png that contains only the annotations and dimensions visible in the model.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Render Annotations to Separate Image File (C#)",

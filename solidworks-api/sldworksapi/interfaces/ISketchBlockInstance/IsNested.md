@@ -25,4 +25,4 @@ True if nested within another block definition, false if not
 
 ## Availability
 
-SOLIDWORKS 2024 SP1 and later
+SOLIDWORKS 2024 SP01, Revision Number 32.1

@@ -62,7 +62,7 @@ An anchor point can be a vertex or point on an edge.
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

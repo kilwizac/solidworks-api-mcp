@@ -25,7 +25,7 @@ Number of points on the path of this revision cloud annotation
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## See Also
 

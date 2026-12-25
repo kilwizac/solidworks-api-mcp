@@ -24,6 +24,7 @@
  ],
  "returns": "- In-process, unmanaged C++: Pointer to the IPunchTableAnnotation objects for this punch table feature\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "This method gets all of the table annotations of a split table. Many of the ITableAnnotation methods and properties get table annotation information that is common to all table annotations. You should apply these ITableAnnotation methods and properties to only one of the split table annotations returned by this method. Otherwise, you will get redundant data.\n\nFor example, if you change the thickness of the grid line, then changing it on one table annotation affects all splits of that table annotation. Thus, for this method, you might want to specify 1 for Count so that a single value is returned. Or, you can call IPunchTable::GetTableAnnotationCount if you want the total number of table annotations, including any splits, for this punch table feature.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [],
  "related": [
   "IPunchTable.GetTableAnnotations"

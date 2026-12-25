@@ -20,6 +20,7 @@
  "parameters": [],
  "returns": "True if this document needs to be saved, false if not",
  "remarks": "This flag:\n- determines if the Do you wish to save changes? dialog is displayed when the user tries to close the document. Many operations cause this flag to be set, and you can use IModelDoc2::SetSaveFlag to set this flag.\n- is set to true if the document was created in an older version of SOLIDWORKS.\n- is set to true for assemblies only when a subassembly has been saved. If this flag is set to true for a subassembly, then the assembly is not marked as dirty until the subassembly is saved.\n- is reset to false after an end-user has saved the file.\n\nNOTE: This method returns true if the model is opened read-only, the system option Don't prompt to save read-only referenced documents is not selected, and the model is dirty and visible.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Determine If Document Is Dirty (VBA)",

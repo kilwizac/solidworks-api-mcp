@@ -29,6 +29,7 @@
  ],
  "returns": "True if table is saved as a text file, false if not",
  "remarks": "You must specify a filename. It should include the path, filename, and filename extension to which to save the table as a text file.\n\n| If a file of the specified name in the specified path... | Then it is... |\n|---|---|\n| Exists | Overwritten |\n| Does not exist | Created |\n\nThe Separator argument is typically a single character, but it can be a string. If Separator is empty, then the tab character is used.\n\nNOTE: Although you can save a table as a text file for use with other applications like Microsoft Excel, you cannot currently import a text file to a table in SOLIDWORKS.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "ITableAnnotation.SaveAsPDF",

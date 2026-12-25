@@ -33,4 +33,4 @@ Third-party applications should use this method to tell the SOLIDWORKS Design so
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14

@@ -10,6 +10,8 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the Document Properties - Section dialog corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the Document Properties - Section dialog, but are now obsolete and no longer appear on that dialog.
 
+[Picture on the help page: DP_ViewLabels-Section.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base section view standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingSectionView); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingSectionView, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base section view standard to use |

@@ -49,7 +49,8 @@
   }
  ],
  "returns": "",
- "remarks": "This operation is performed in the context of an assembly document. The component being edited in the context of the assembly receives the new cavity feature.\n\nSet the scaleFactor argument as appropriate for your casting material. The scaling factor is expressed as a percentage (+/- 20%) of the size of the cavity part. Pass it in as a value within the range of -20 to +20.\n\nSOLIDWORKS uses the following formula to determine the size of the cavity:\n\ncavitysize = partsize * (1 + scaleFactor/100)\n\nWhen there is ambiguity in the result of a cut, SOLIDWORKS uses KeepPieceIndex to determine which result to use. You can set this parameter to -1 if there is no ambiguity; otherwise, you should use the index of the result, in the range between 0 and 1 less than the possible number of outcomes.",
+ "remarks": "This operation is performed in the context of an assembly document. The component being edited in the context of the assembly receives the new cavity feature.\n\nSet the scaleFactor argument as appropriate for your casting material. The scaling factor is expressed as a percentage (+/- 20%) of the size of the cavity part. Pass it in as a value within the range of -20 to +20.\n\nSOLIDWORKS uses the following formula to determine the size of the cavity:\n\n```\ncavitysize = partsize * (1 + scaleFactor/100)\n```\n\nWhen there is ambiguity in the result of a cut, SOLIDWORKS uses KeepPieceIndex to determine which result to use. You can set this parameter to -1 if there is no ambiguity; otherwise, you should use the index of the result, in the range between 0 and 1 less than the possible number of outcomes.",
+ "availability": "SOLIDWORKS 2000 FCS, Revision Number 8.0",
  "examples": [
   {
    "title": "Insert Cavity (C#)",

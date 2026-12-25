@@ -25,7 +25,7 @@ True if the characteristics of the design table are updated, false if not
 
 ## Availability
 
-SOLIDWORKS 2004 SP3 and later
+SOLIDWORKS 2004 SP3, Revision Number 12.3
 
 ## Examples
 

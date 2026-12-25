@@ -26,7 +26,7 @@ True to reverse the direction of the motor, false to not
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

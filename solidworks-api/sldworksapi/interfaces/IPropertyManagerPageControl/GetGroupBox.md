@@ -25,4 +25,4 @@ PropertyManager page group box or NULL if the control is not in a PropertyManage
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

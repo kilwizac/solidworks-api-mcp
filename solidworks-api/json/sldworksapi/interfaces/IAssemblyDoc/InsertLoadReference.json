@@ -25,6 +25,7 @@
  ],
  "returns": "IMateLoadReference",
  "remarks": "The supplemental faces for the mate load reference must be selected before using this method. SOLIDWORKS determines which components own the selected supplemental faces and matches them to the components associated with the specified or selected mate. If the component of a selected supplemental face does not match either of the components of the mate, then that face is ignored.\n\nThis method rebuilds the FeatureManager design tree, which can be a time-consuming operation if the FeatureManage design tree is large. If using this method to add many load references at once, use IFeatureManager::EnableFeatureTree before and after using IAssemblyDoc::InsertLoadReference to disable and then re-enable rebuilding the FeatureManager design tree.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14",
  "examples": [
   {
    "title": "Insert Mate Load Reference (C#)",

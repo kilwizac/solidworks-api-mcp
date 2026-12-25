@@ -41,7 +41,7 @@ The text and reference box are visible if Process is true.
 
 ## Examples
 
-See the examples.
+See the IWeldSymbol examples.
 
 ## See Also
 

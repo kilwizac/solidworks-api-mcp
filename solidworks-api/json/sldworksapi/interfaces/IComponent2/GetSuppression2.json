@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Suppression state of this component or internal ID mismatch error code as defined in swComponentSuppressionState_e",
  "remarks": "The difference between this method and the now obsolete IComponent2::GetSuppression is that this method returns an error code (5 = swComponentSuppressionState_e.swComponentInternalIdMismatch) if there is an internal ID mismatch.\n\nUse this method to determine if the component is suppressed, lightweight, or fully resolved. It is critical to know the component's suppression state because lightweight and suppressed components contain only a small subset of data compared to a fully resolved component. For more information, see Work With Lightweight Components.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
  "examples": [
   {
    "title": "Get and Set Component's Suppression State (VBA)",

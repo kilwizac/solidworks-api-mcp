@@ -42,7 +42,7 @@ The radius, angle, and number of instances dimensions displayed in the graphics 
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

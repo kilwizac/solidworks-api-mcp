@@ -38,7 +38,7 @@ Typically a user will specify 0, 0, 1 for the x, y, z destination point coordina
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

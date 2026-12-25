@@ -27,4 +27,4 @@ void SetIgesInfo(System.String SystemName, System.Double Granularity, System.Boo
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0

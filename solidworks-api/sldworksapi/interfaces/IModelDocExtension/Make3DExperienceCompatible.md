@@ -28,4 +28,4 @@ The help page gives `Result` as `out`; the SOLIDWORKS type library defines `ref`
 
 ## Availability
 
-SOLIDWORKS 2022 SP1 and later
+SOLIDWORKS 2022 SP01, Revision Number 30.1

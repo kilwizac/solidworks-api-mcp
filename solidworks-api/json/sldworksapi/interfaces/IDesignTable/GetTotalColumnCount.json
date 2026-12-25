@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Number of columns in the design table",
  "remarks": "The column index ranges from 1 to the return value.\n\nBefore you use any of the IDesignTable methods, use IDesignTable::Attach to activate the IDesignTable. After you finish getting IDesignTable data, use IDesignTable::Detach to deactivate the table.\n\nThis method differs from IDesignTable::GetColumnCount in that it counts all the columns in the design table. IDesignTable::GetColumnCount counts only the columns that are currently visible in the IModelView.\n\nTo get information outside of the visible region of the design table, get the Microsoft Excel worksheet activated by IDesignTable::Attach. Then, you can use the Microsoft Excel API to make additional queries.",
+ "availability": "SOLIDWORKS 2000 FCS, Revision Number 8.0",
  "examples": [
   {
    "title": "Get Microsoft Excel Design Table Worksheet (VBA)",

@@ -29,6 +29,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array to hold the edge pointers\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "These edges are not added to the face and cannot be found using IFace2::IGetEdges. They are created and handed back to the caller as an array of edges packed with edges.\n\nThe vector root point (root) and a vector direction (normal) define the orientation for the silhouette edge creation.\n\nThe return array has two elements for each edge: the first is the silhouette edge and the second is not used. To iterate through the edges, an application needs to step through every second element.\n\nBefore calling this method, call IFace2::IGetSilhoutteEdgeCount to get the size of array required to hold the edges.\n\nThe returned edges are transient and cannot be selected.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IFace2.GetSilhoutteEdgesVB"

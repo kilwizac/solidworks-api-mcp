@@ -7,7 +7,7 @@
   ]
  },
  "title": "Standalone and Add-in Applications: Visual Basic .NET",
- "body": "## Standalone Applications (.exe files)\n\nTo create an instance of SOLIDWORKS, your project should contain lines of code similar to the following:\n\nSub Main\n\nDim swApp As SldWorks.SldWorks\n\nswApp = New SldWorks.SldWorks()\n\nswApp.ExitApp\n\nswApp = Nothing\n\nEnd Sub\n\nAdditionally, you must have added references to the SOLIDWORKS type libraries.\n\n## Add-in Applications (.dll files)\n\nYou can create a Visual Basic .NET DLL add-in using the SOLIDWORKS VB.NET Add-in Template included in the SOLIDWORKS API SDK. See SOLIDWORKS VB.NET Add-in Template for details.",
+ "body": "## Standalone Applications (.exe files)\n\nTo create an instance of SOLIDWORKS, your project should contain lines of code similar to the following:\n\n```\nSub Main\n    Dim swApp As SldWorks.SldWorks\n    swApp = New SldWorks.SldWorks()\n    swApp.ExitApp\n    swApp = Nothing\nEnd Sub\n```\n\nAdditionally, you must have added references to the SOLIDWORKS type libraries.\n\n## Add-in Applications (.dll files)\n\nYou can create a Visual Basic .NET DLL add-in using the SOLIDWORKS VB.NET Add-in Template included in the SOLIDWORKS API SDK. See SOLIDWORKS VB.NET Add-in Template for details.",
  "members": [],
  "related": [
   "Type Libraries",

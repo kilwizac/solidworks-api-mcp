@@ -36,7 +36,7 @@ In OLE, Config_names can be either a BSTR array or a single BSTR.
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

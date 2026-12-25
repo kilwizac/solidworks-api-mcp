@@ -41,7 +41,7 @@ This method supersedes the now obsolete ISurface::MakeIsoCurve by normalizing Uv
 
 ## Availability
 
-SOLIDWORKS 2013 SP5 and later
+SOLIDWORKS 2013 SP05, Revision Number 21.5
 
 ## Examples
 

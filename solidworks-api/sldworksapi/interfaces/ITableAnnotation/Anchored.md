@@ -34,7 +34,7 @@ If the drawing sheet format does not contain an anchor point for this type of ta
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12.2
 
 ## Examples
 

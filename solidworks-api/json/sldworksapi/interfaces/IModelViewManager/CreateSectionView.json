@@ -23,6 +23,7 @@
  ],
  "returns": "True if the section view is created, false if not (see Remarks)",
  "remarks": "To create a section view in a part or assembly:\n1. Use IModelViewManager::CreateSectionViewData to create the SectionViewData object.\n2. Set the properties of ISectionViewData.\n3. Use IModelViewManager::CreateSectionView to create the section view. This method only returns whether it successfully created the section view. It does not return whether it created valid section bodies. Set ISectionViewData::Redraw to true to have IModelViewManager::CreateSectionView validate and return a status for section bodies instead of section views.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [
   {
    "title": "Create Section View in Model (C#)",

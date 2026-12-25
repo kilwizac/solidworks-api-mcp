@@ -52,7 +52,7 @@ If the document needs a rebuild upon activation, and you have specified Option w
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

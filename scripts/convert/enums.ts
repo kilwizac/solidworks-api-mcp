@@ -20,16 +20,19 @@ const CORRECTIONS = corrections as unknown as Record<string, Record<string, [str
 
 /** Splits a description that starts with the member's number: `0x2000; Opens ...`, `10 or 0x10`, `3 = Foo`. */
 export function readEnumEntry(enumName: string, member: string, text: string): EnumEntry {
-  const [found = "", hex, decimal, restated] =
-    /^(?:0x([0-9a-f]+)\b(?:\s+or\s+\d+\b)?|(-?\d+)\b(?!\.\d)(?:\s+or\s+0x([0-9a-f]+)\b)?)/i.exec(text) ?? [];
+  const [found = "", hex, alternative, first, restated] =
+    /^(?:0x([0-9a-f]+)\b(?:\s+or\s+(\d+)\b)?|(-?\d+)\b(?!\.\d)(?:\s+or\s+0x([0-9a-f]+)(?![0-9a-f]))?)/i.exec(text) ?? [];
   const digits = hex ?? restated;
+  const decimal = first ?? alternative;
   let value = digits !== undefined ? String(Number.parseInt(digits, 16)) : (decimal ?? "");
   let description = text.slice(found.length).replace(/^\s*[=;:,]\s*/, "").trim();
 
   const correction = CORRECTIONS[enumName]?.[member];
-  if (correction && value === correction[0]) {
-    value = correction[1];
-    const reason = `The help page says ${correction[0]}; the SOLIDWORKS type library defines ${correction[1]}.`;
+  const isCorrected = correction !== undefined && value === correction[0];
+  if (isCorrected || (decimal !== undefined && decimal !== value)) {
+    const published = isCorrected ? correction[0] : found;
+    value = isCorrected ? correction[1] : value;
+    const reason = `The help page says ${published}; the SOLIDWORKS type library defines ${value}.`;
     description = description ? `${description.replace(/\.?$/, ".")} ${reason}` : reason;
   }
   return { member, value, description };

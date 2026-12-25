@@ -29,7 +29,7 @@ To handle selection box focus, use IPropertyManagerPage2Handler9::OnSelectionbox
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2Handler9 examples.
 
 ## See Also
 

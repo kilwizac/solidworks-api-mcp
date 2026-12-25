@@ -26,7 +26,7 @@ Total number of visible and hidden columns in this table
 
 ## Availability
 
-SOLIDWORKS 2011 SP5 and later
+SOLIDWORKS 2011 SP05, Revision Number 19.5
 
 ## Examples
 

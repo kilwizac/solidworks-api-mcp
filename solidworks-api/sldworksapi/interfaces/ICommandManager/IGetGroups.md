@@ -36,7 +36,7 @@ Before calling this method, call ICommandManager::NumberOfGroups to determine th
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## See Also
 

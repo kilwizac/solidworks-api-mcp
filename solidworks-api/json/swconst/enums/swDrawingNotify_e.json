@@ -327,6 +327,6 @@
    "description": "ViewPositionChangeNotify"
   }
  ],
- "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports drawing events (e.g., Drawing.h), include:\n\nBEGIN_SINK_MAP(CSwDrawing)\n\nSINK_ENTRY_EX(ID_DRAWINGDOC_EVENTS, DIID_DDrawingDocEvents, swDrawingDestroyNotify, DestroyNotify)\n\nSINK_ENTRY_EX(ID_DRAWINGDOC_EVENTS, DIID_DDrawingDocEvents, swDrawingNewSelectionNotify, NewSelectionNotify)\n\nEND_SINK_MAP()\n\nIf developing a C++ application, use the enumerators to register for notifications for IDrawingDoc events.",
+ "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports drawing events (e.g., Drawing.h), include:\n\n```\nBEGIN_SINK_MAP(CSwDrawing)\nSINK_ENTRY_EX(ID_DRAWINGDOC_EVENTS, DIID_DDrawingDocEvents, swDrawingDestroyNotify, DestroyNotify)\nSINK_ENTRY_EX(ID_DRAWINGDOC_EVENTS, DIID_DDrawingDocEvents, swDrawingNewSelectionNotify, NewSelectionNotify)\nEND_SINK_MAP()\n```\n\nIf developing a C++ application, use the enumerators to register for notifications for IDrawingDoc events.",
  "related": []
 }

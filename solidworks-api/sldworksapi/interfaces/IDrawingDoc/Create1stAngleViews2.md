@@ -33,7 +33,7 @@ The views honor the automatic scaling behavior as specified in the document sett
 
 ## Availability
 
-SOLIDWORKS 1999 SP1 and later
+SOLIDWORKS 99 SP01, datecode 1999229
 
 ## See Also
 

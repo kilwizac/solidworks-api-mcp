@@ -33,7 +33,7 @@ Call IMidSurface2::IGetNextNeutralSheet to get the next reference surface in thi
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Pus FCS, Revision Number 10.0
 
 ## See Also
 

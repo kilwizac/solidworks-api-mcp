@@ -6,7 +6,9 @@ categories: [documents]
 
 # System Options > View
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_View.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Reverse mouse wheel zoom direction | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swViewReverseWheelZoomDirection); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swViewReverseWheelZoomDirection, <OnFlag>) | Boolean value | Specifies whether to reverse a mouse's wheel zoom direction |
 | Zoom to fit when changing to standard views | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swViewZoomFitAndCenter); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swViewZoomFitAndCenter, <OnFlag>) | Boolean value | Specifies whether to zoom-to-fit view when changing to standard views |

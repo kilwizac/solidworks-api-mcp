@@ -32,8 +32,8 @@ If you set this property to true, then changes made to the original component do
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0
 
 ## Examples
 
-See the example.
+See the IMirrorComponentFeatureData example.

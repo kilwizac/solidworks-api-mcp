@@ -48,7 +48,7 @@ See INote::PropertyLinkedText for examples of link strings usable with swBalloon
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision number 18.0
 
 ## See Also
 

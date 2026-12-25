@@ -100,6 +100,7 @@
  ],
  "returns": "",
  "remarks": "To edit:\n- Standard, advanced, and mechanical mates created using IAssemblyDoc::CreateMate, follow the steps to edit the mate in the Remarks of the mate's feature data interface.\n- Misaligned concentric mates, use IAssemblyDoc::EditConcentricMate.\n- Distance mates, use IAssemblyDoc::EditDistanceMate.\n\nIf repairing all mates missing the same mate entity, then select the following items in the following order before calling this method:\n1. Mate feature to repair.\n2. Two model items to mate (that is, two faces, edge and face, and so on). The two model items must be selected with a selection mark of 1. See ISelectData or IModelDocExtension::SelectByID2 for details on using selection marks.\n\nIf MateTypeFromEnum is swMateType_e.swMateDISTANCE or swMateType_e.swMateANGLE, and the mate is applied to the closest position that meets the mate condition specified by Distance or Angle, then setting Flip to true moves the components to the other possible mate position.\n\nThis method does not support editing Inplace mates.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Repair Mates Missing Same Mate Entity (C#)",

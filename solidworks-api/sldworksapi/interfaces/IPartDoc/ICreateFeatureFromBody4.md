@@ -42,7 +42,7 @@ If this method fails, the error might be caused by creating a sheet (surface) bo
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

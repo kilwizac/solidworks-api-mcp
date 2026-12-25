@@ -6,7 +6,9 @@ categories: [documents]
 
 # System Options > Default Templates
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_DefaultTemplates.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Parts | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swDefaultTemplatePart); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swDefaultTemplatePart, <Value>) | String value |  |
 | Assemblies | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swDefaultTemplateAssembly); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swDefaultTemplateAssembly, <Value>) | String value |  |

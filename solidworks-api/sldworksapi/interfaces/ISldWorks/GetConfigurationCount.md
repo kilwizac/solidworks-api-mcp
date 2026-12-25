@@ -33,7 +33,7 @@ Call this method before calling ISldWorks::IGetConfigurationNames to get the siz
 
 ## Availability
 
-SOLIDWORKS 2003 SP1 and later
+SOLIDWORKS 2003 SP1, Revision Number 11.1
 
 ## Examples
 

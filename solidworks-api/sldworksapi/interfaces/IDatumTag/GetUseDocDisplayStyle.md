@@ -25,7 +25,7 @@ True to use the document setting for the datum feature symbol's display style, f
 
 ## Availability
 
-SOLIDWORKS 2006 SP4 and later
+SOLIDWORKS 2006 SP4, Revision Number 14.4
 
 ## See Also
 

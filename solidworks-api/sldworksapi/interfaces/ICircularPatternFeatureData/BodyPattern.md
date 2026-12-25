@@ -34,7 +34,7 @@ See Accessing Selections that Define Features for additional details on using th
 
 ## Availability
 
-SOLIDWORKS 2015 SP4 and later
+SOLIDWORKS 2015 SP4, Revision Number 23.4
 
 ## See Also
 

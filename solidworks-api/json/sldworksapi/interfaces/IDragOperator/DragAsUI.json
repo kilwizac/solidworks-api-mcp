@@ -23,6 +23,7 @@
  ],
  "returns": "True if the move was successful, false if not (see Remarks)",
  "remarks": "This method returns false if the drag cannot be performed. This typically occurs because of a collision.\n\nThis method does not set IDragOperator::DragCorrected.\n\nThis method is not as precise as the IDragOperator::Drag or IDragOperator::IDrag method. IDragOperator::DragAsUI is more like an interactive drag operation performed in the SOLIDWORKS 2001Plus software. This method may give better graphics performance than IDragOperator::Drag.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [
   {
    "title": "Rotate Assembly Component on Axis Using IDragOperator::DragAsUI (VBA)",

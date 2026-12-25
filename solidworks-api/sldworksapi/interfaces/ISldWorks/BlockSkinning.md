@@ -29,4 +29,4 @@ You must call ISldWorks::ResumeSkinning after creating your unskinned window so 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

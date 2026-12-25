@@ -31,7 +31,9 @@ Pointer to an array of doubles (see Remarks)
 
 The return value is the following array of doubles:
 
+```
 [ color, lineType, Unused, Unused, startPt[3], endPt[3] ]
+```
 
 where:
 

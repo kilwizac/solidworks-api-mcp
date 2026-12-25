@@ -6,7 +6,11 @@ categories: [documents]
 
 # System Options > FeatureManager
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_FeatureManager.gif]
+
+[Picture on the help page: img5.jpg]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Scroll selected item into view | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swFeatureManagerEnsureVisible); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swFeatureManagerEnsureVisible, <OnFlag>) | Boolean value | Specifies whether FeatureManager design tree should automatically scroll to display feature icon related to selected items in graphics area |
 | Name feature on creation | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swFeatureManagerNameFeatureWhenCreated); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swFeatureManagerNameFeatureWhenCreated, <OnFlag>) | Boolean value | Specifies to automatically select new feature in FeatureManager design tree to name it |

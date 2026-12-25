@@ -26,7 +26,7 @@ Angular units used in equations as defined in swAngularEquationUnits_e
 
 ## Availability
 
-SOLIDWORKS 2006 SP5 and later
+SOLIDWORKS 2006 SP5, Revision Number 14.5
 
 ## See Also
 

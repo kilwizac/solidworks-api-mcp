@@ -26,8 +26,8 @@ System.Double Angle {get; set;}
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 
-See the examples.
+See the ITexture examples.

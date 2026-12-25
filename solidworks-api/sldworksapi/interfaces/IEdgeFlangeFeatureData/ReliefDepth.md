@@ -44,7 +44,7 @@ This property is valid only if:
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2201 SP2, Revision Number 9.2
 
 ## See Also
 

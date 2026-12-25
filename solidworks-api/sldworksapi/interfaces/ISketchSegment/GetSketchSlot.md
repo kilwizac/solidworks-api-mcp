@@ -25,7 +25,7 @@ Sketch slot if the sketch segment is associated with a sketch slot, or null if t
 
 ## Availability
 
-SOLIDWORKS 2009 SP2 and later
+SOLIDWORKS 2009 SP2, Revision Number 17.2
 
 ## Examples
 

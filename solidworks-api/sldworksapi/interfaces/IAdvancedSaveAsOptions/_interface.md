@@ -13,7 +13,7 @@ Allows access to all File > Save As options when saving a SOLIDWORKS Part, Assem
 
 ## Availability
 
-SOLIDWORKS 2020 SP2 and later
+Listed as new in SOLIDWORKS 2020 SP2 by the release notes.
 
 ## Examples
 

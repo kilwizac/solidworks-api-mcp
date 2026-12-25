@@ -31,7 +31,7 @@ void ISetBodies(System.Int32 Count, ref Body2 BodyArray)
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## See Also
 

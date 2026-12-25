@@ -33,6 +33,7 @@
  ],
  "returns": "True if feature scope set successfully, false if not (see Remarks)",
  "remarks": "If this method returns false, then default values for FeatureScopeOption and AutoSelectBodies are set. A subsequent call to IFeatureManager::CreateFeature creates the feature with a FeatureScopeOption of true and an AutoSelectBodies of true.\n\nAfter calling IFeature::ModifyDefinition, call IFeature::GetErrorCode2 to determine what's wrong and then take necessary remedial action.\n\nFor more information, see the Curve Driven Patterns and the Curve Driven Pattern PropertyManager topic in the SOLIDWORKS Design user-interface help.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
  "examples": [],
  "related": [
   "ICurveDrivenPatternFeatureData.AutoSelect",

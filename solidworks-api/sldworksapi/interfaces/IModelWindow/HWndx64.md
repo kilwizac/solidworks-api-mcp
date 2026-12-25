@@ -30,7 +30,7 @@ This property is only available through early binding and with 64-bit versions o
 
 ## Availability
 
-SOLIDWORKS 2010 SP4 and later
+SOLIDWORKS 2010 SP4, Revision 18.4
 
 ## See Also
 

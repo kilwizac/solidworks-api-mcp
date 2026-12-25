@@ -82,7 +82,7 @@ There will be (NumRowsControlPoints + Vorder) knot values. If the surface is per
 
 ## Availability
 
-SOLIDWORKS 2000 SP3 and later
+SOLIDWORKS 2000 SP3, Revision Number 8.3
 
 ## See Also
 

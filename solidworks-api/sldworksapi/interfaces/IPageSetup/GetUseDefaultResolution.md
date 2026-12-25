@@ -25,7 +25,7 @@ True if printer default resolution is in use, false if not
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

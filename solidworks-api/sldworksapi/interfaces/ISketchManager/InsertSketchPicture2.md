@@ -34,7 +34,7 @@ If the document type is not a drawing, then HighestResolution defaults to false.
 
 ## Availability
 
-SOLIDWORKS 2019 SP4 and later
+SOLIDWORKS 2019 SP04, Revision Number 27.4
 
 ## Examples
 

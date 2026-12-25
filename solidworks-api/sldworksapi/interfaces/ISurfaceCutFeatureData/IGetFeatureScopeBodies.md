@@ -38,7 +38,7 @@ Before calling this method, call ISurfaceCutFeatureData::GetFeatureScopeBodiesCo
 
 ## Availability
 
-SOLIDWORKS 2013 SP1 and later
+SOLIDWORKS 2013 SP1, Revision Number 21.1
 
 ## See Also
 

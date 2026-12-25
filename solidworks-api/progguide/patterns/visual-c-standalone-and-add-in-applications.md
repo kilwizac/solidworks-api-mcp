@@ -12,19 +12,15 @@ Visual C# .NET Standalone and Add-in Applications
 
 To create an instance of SOLIDWORKS, your executable project should contain lines of code similar to the following:
 
+```
 static void Main(string[] args)
-
 {
-
-SldWorks.SldWorks swApp;
-
-swApp = new SldWorks.SldWorks();
-
-swApp.ExitApp();
-
-swApp = null;
-
+    SldWorks.SldWorks swApp;
+    swApp = new SldWorks.SldWorks();
+    swApp.ExitApp();
+    swApp = null;
 }
+```
 
 Additionally, you must have added references to the SOLIDWORKS type libraries.
 

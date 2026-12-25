@@ -33,7 +33,7 @@ If you do not set the any display properties, then the value is set to 0, which 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

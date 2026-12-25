@@ -34,7 +34,7 @@ Percentage value between 0 and 1, which sets the location of the split bar in th
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

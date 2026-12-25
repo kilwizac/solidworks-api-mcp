@@ -30,4 +30,4 @@ If this property is true, use IRenderMaterial::GetDSPBRMaterial to obtain the DS
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

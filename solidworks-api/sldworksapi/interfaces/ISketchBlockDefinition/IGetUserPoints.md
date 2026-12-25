@@ -50,7 +50,7 @@ This set of data repeats for each user point in the sketch. The size of the arra
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

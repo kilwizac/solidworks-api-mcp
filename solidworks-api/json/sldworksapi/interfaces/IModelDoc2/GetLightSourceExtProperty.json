@@ -30,6 +30,7 @@
  ],
  "returns": "Value stored for the light source",
  "remarks": "The type returned is based on the how the data was placed. See IModelDoc2::AddLightSourceExtProperty for details.\n\nValues for Id can range from 0 to n, where n = (the total number of light sources - 1). To get the total number of light sources, use IModelDoc2::GetLightSourceCount.\n\nThe PropertyId parameter takes a 0-based index of the property. Values returned from IModelDoc2::AddLightSourceExtProperty must be decremented by 1 when used as input to IModelDoc2::GetLightSourceExtProperty. However, do not decrement the error value of -1.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.AddLightSource",

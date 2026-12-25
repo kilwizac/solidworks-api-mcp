@@ -29,4 +29,4 @@ Array of values for all mates in PositionName
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31

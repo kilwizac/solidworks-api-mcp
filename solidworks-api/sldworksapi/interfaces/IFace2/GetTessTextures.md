@@ -25,7 +25,7 @@ Array of doubles containing the texture coordinates for the triangles
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13.2
 
 ## See Also
 

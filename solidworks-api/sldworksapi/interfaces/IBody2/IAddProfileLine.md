@@ -34,7 +34,7 @@ You can use this method with IBody2::ICreateRevolutionSurface to generate a cyli
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

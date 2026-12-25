@@ -35,7 +35,7 @@ Call this method before calling ISimpleFilletFeatureData2::IGetSetbackVertexDist
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

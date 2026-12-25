@@ -88,6 +88,7 @@
  ],
  "returns": "Circular pattern feature",
  "remarks": "| If... | To select a feature, use... | To select a component, use... |\n|---|---|---|\n| Using IModelDocExtension::SelectByID2 to select features and components, ordered selection of the features and components is required | 1 to mark the direction axis; 4 to mark the features to pattern | 1 to mark the components to pattern; 2 to mark the direction axis |\n| Directly selecting a feature or axis using IFeature::Select2 | 1 to mark the direction axis; 4 to mark the features to pattern | ISelectData::Mark and Component2::Select3; 1 to mark the components to pattern; 2 to mark the direction axis |\n\nIf VaryInstance = true, then to indicate how to vary the individual pattern instances, decide on the type of pattern and call its corresponding method before calling this method:\n\n| Type | Method |\n|---|---|\n| Increment | IFeatureManager::InsertVaryInstanceIncrement |\n| Override | IFeatureManager::InsertVaryInstanceOverride |",
+ "availability": "SOLIDWORKS 2017 FCS, Revision Number 25.0",
  "examples": [],
  "related": []
 }

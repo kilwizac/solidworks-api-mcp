@@ -10,7 +10,9 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the dialog but are now obsolete.
 
-| Setting | Get/Set Method | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_Assemblies.gif]
+
+| Setting | Get/Set Method | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Move components by dragging | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swAssemblyAllowComponentMoveByDragging); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAssemblyAllowComponentMoveByDragging, <OnFlag>) | Boolean value | Specifies whether to move assembly components by dragging them or using the Move with Triad and Move Component tools |
 | Optimize component placement when adding mates | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swOptimizeMatePlacement); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swOptimizeMatePlacement, <OnFlag>) | Boolean value |  |

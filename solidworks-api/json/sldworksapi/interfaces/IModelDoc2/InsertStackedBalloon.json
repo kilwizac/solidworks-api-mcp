@@ -50,6 +50,7 @@
  ],
  "returns": "Newly created note",
  "remarks": "This method adds a single balloon note attached to the pre-selected entity. The note is located near the pre-selection.\n\nThis method returns a Note object, which you can then use to access the note; for example, setting the font of the note text or setting the position of the Note. You can stack notes on the Note object returned by this method.\n\nUse INote::GetBalloonStack with this note to get the IBalloonStack object. You can control various properties of the stack, such as the direction and size. You can also use the BalloonStack to stack more balloons on this first balloon.\n\nIf the balloon style is split circle, both the lower- and upper-text arguments are used. If the balloon style is anything other than split circle, the upper-text arguments are used and the lower-text arguments are ignored.\n\nIf the text style is item number or quantity, the note text is determined through the pres-selected entity to which this note is attached and the corresponding text argument is ignored. If the pre-selection is just a location on the drawing, not an entity, then the text style should be custom and you must specify the text to use.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "INote.IsStackedBalloon",

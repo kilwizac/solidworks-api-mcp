@@ -29,7 +29,7 @@ Call this method before calling ILoftFeatureData::IGetProfiles to determine the 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

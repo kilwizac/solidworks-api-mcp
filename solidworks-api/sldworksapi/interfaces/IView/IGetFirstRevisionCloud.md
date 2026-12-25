@@ -29,7 +29,7 @@ See In-process Methods for details about this type of method.
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## See Also
 

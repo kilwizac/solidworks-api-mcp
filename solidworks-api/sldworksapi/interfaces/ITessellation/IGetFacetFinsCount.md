@@ -33,7 +33,7 @@ A cache is created when you use this method. This cache is released when you use
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

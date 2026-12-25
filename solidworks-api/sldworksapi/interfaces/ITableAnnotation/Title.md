@@ -30,7 +30,7 @@ You can set the title of the table even if the title is not currently visible. S
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

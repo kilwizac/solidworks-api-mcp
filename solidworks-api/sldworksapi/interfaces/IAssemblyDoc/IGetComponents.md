@@ -39,7 +39,7 @@ The components returned by this method can be in any order. You should not rely 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.
 
 ## See Also
 

@@ -30,7 +30,7 @@ True if the component is virtual, false if not
 
 ## Availability
 
-SOLIDWORKS 2008 SP4 and later
+SOLIDWORKS 2008 SP4, Revision Number 16.4
 
 ## Examples
 

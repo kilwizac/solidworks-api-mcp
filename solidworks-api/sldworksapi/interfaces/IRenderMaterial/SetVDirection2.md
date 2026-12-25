@@ -38,7 +38,7 @@ Call IRenderMaterial::SetUDirection2 to set the U direction.
 
 ## Availability
 
-SOLIDWORKS 2013 SP5 and later
+SOLIDWORKS 2013 SP05, Revision 21.5
 
 ## See Also
 

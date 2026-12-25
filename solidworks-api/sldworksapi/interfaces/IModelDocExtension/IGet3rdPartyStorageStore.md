@@ -6,7 +6,7 @@ returns: System.Object
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories: [core, parts, ui]
+categories: [core, ui]
 ---
 
 # IModelDocExtension.IGet3rdPartyStorageStore
@@ -76,4 +76,6 @@ SwRootStorage --|
 
 NOTE: If you are using serialization, then be careful with the standard MFC macros; otherwise, you may get a message like "Unexpected File Format" after your application is unloaded. One way of using IMPLEMENT_SERIAL is:
 
-IMPLEMENT_SERIAL(CCustomAttr, CObject, VERSIONABLE_SCHEMA|0)
+```
+IMPLEMENT_SERIAL( CCustomAttr, CObject, VERSIONABLE_SCHEMA|0 )
+```

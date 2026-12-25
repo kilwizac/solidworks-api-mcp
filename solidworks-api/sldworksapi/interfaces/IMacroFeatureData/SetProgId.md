@@ -29,7 +29,7 @@ See Exposed COM DLL or Executable and Macro Features for details about macro fea
 
 ## Availability
 
-SOLIDWORKS 2006 SP4 and later
+SOLIDWORKS 2006 SP4, Revision Number 14.4
 
 ## See Also
 

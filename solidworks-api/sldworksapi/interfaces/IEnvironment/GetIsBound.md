@@ -38,8 +38,8 @@ Bound controls the horizontal spacing of a geometric tolerance symbol within a r
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 
-See the examples.
+See the IEnvironment examples.

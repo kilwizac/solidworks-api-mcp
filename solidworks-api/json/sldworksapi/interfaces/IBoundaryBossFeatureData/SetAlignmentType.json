@@ -33,6 +33,7 @@
  ],
  "returns": "",
  "remarks": "This method is only available for a single-direction boundary feature.\n\nYou must use the appropriate combination of tangents and alignments.\n\n| Type of tangency as defined in swBoundaryBossTangencyType_e | Type of alignment as defined in swBoundaryBossAlignment_e |\n|---|---|\n| swBoundaryBossTangency_DirectionVector; or -; swBoundaryBossTangency_NormalToProfile | swAlignWithNextSection; swAlignWithSectionNormal |\n| swBoundaryBossTangency_TangencyToFace; -or -; swBoundaryBossTangency_CurvatureToFace | swAlignWithNextSection; swAlignWithSectionNormal; swAlignWithIsoParameter; swAlignWithOtherGeometry |\n\nCall IBoundaryBossFeatureData::GetCurvesCount to get a valid range of values for GuideIndex.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [],
  "related": [
   "IBoundaryBossFeatureData.GetAlignmentType"

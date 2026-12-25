@@ -15,6 +15,7 @@
  "parameters": [],
  "returns": "",
  "remarks": "This event:\n- is always fired after rendering to Layer2. Depending on optimization:\n  - RenderLayer0Notify is fired when SOLIDWORKS renders to Layer0.\n  - BufferSwapNotify is fired after rendering to Layer0.\n- allows third-party applications to draw graphics in the SOLIDWORKS model window without worrying about SOLIDWORKS graphics being drawn over them.\n- does not support depth buffering.\n\nIf developing a C++ application, use swViewGraphicsRenderPostNotify to register for this notification.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [],
  "related": []
 }

@@ -43,6 +43,7 @@
  ],
  "returns": "IFeature",
  "remarks": "Use IModelDocExtension::SelectByID2 and specify the following marks to select the body, or bodies, to trim and the trimming boundaries:\n- 1 = Body or bodies to trim\n- 2 = Trimming boundaries (body or face)\n\nIf you include swWeldmentTrimExtendOption_WeldGap in the Options parameter, then the GapValue parameter is used. Specify 0 for GapValue to ensure that there is no weld gap.\n\nIf you exclude swWeldmentTrimExtendOption_WeldGap from the Options parameter, then the weld gap defaults to the last value specified in the SOLIDWORKS Design user-interface.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [
   {
    "title": "Insert Weldment Features (VBA)",

@@ -43,11 +43,11 @@ This method:
 
 ## Availability
 
-SOLIDWORKS 2009 SP4 and later
+SOLIDWORKS 2009 SP4, Revision Number 17.4
 
 ## Examples
 
-Also see the examples.
+Also see the IView::GetVisibleDrawingComponents examples.
 
 - [Get Bodies in Components (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Bodies_in_Components_Example_CSharp.htm)
 - [Get Bodies in Components (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Bodies_in_Components_Example_VBNET.htm)

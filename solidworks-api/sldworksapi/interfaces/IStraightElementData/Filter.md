@@ -35,4 +35,4 @@ This property is valid only if IAdvancedHoleElementData::Standard is set to swWz
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0

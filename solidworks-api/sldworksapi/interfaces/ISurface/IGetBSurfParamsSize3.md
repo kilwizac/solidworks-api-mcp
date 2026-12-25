@@ -39,4 +39,4 @@ Range contains the following values that can be obtained using ISurface::Paramet
 
 ## Availability
 
-SOLIDWORKS 2000 SP3 and later
+SOLIDWORKS 2000 SP3, Revision Number 8.3

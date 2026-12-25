@@ -35,7 +35,11 @@ NOTE: To get or set the scaling factor when uniform scaling is enabled, use ISca
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
+
+## Examples
+
+See IScaleFeatureData examples.
 
 ## See Also
 

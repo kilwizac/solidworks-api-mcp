@@ -24,6 +24,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of weld symbols\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "Use this method to obtain the array of weld symbols all at once instead of calling IView::GetFirstWeldSymbol and then repeatedly calling IWeldSymbol::GetNext to obtain the weld symbols in the drawing view.\n\nBefore calling this method, call IView::GetWeldSymbolCount to get the value for numWeldSymbol.",
+ "availability": "SOLIDWORKS 2009 SP1, Revision Number 17.1",
  "examples": [],
  "related": [
   "IView.GetWeldSymbols"

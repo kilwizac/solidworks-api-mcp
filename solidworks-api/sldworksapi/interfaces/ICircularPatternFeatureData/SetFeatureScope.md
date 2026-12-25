@@ -39,7 +39,7 @@ For more information, see the Circular Pattern PropertyManager topic in the SOLI
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0
 
 ## See Also
 

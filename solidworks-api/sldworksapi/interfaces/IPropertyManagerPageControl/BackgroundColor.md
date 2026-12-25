@@ -26,4 +26,4 @@ RGB value for the color of an edit box, a list box, or a label on the PropertyMa
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

@@ -30,11 +30,11 @@ Call this method before calling ISwOLEObject::IGetBuffer to get the size of the 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 
-See the examples.
+See the ISwOLEObject examples.
 
 ## See Also
 

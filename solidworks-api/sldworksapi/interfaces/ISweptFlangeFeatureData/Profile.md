@@ -30,11 +30,11 @@ Splines are not supported in sweep profile sketches.
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 
-See the and examples.
+See the ISweptFlangeFeatureData and ISheetMetalGaugeTableParameters examples.
 
 ## See Also
 

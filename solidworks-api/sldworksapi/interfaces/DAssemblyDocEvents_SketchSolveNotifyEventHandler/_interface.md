@@ -31,4 +31,4 @@ Pressing the Ctrl+Q keys in an assembly-level sketch does not always result in a
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

@@ -26,7 +26,7 @@ True shows the active configuration's component configuration descriptions, fals
 
 ## Availability
 
-SOLIDWORKS 2007 SP3 and later
+SOLIDWORKS 2007 SP3, Revision Number 15.3
 
 ## Examples
 

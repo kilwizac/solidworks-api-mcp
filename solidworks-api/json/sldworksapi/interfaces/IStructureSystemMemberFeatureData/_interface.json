@@ -12,6 +12,7 @@
  "title": "IStructureSystemMemberFeatureData",
  "description": "Allows access to a structure system member.",
  "remarks": "This interface is the superclass of IPrimaryStructuralMemberFeatureData and ISecondaryStructuralMemberFeatureData.\n\nSee the IStructureSystemFolder Remarks.\n\nFor more information about structure system members, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Primary Member PropertyManager and Secondary Member PropertyManager topics.",
+ "example_notes": "See the IPrimaryMemberFacePlaneIntersectionFeatureData examples.\n\nSee the IPrimaryMemberPointLengthFeatureData examples.\n\nSee the IPrimaryMemberPathSegmentFeatureData examples.\n\nSee the IPrimaryMemberRefPlaneFeatureData examples.\n\nSee the ISecondaryMemberBetweenPointsFeatureData examples.",
  "examples": [],
  "related": [],
  "accessors": [
@@ -26,5 +27,8 @@
   "ISecondaryMemberUpToMembersFeatureData.GetFromPointMembers",
   "ISecondaryMemberUpToMembersFeatureData.GetPointMemberPairs",
   "ITwoMemberCornerTreatmentFeatureData.GetCornerGroupMembers"
+ ],
+ "accessor_notes": [
+  "ICornerMember::GetUnderlyingMemberFeature and then IFeature::GetSpecificFeature2"
  ]
 }

@@ -33,4 +33,4 @@ This method works with IModelDoc2::InsertFeatureShell to create a multi-thicknes
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

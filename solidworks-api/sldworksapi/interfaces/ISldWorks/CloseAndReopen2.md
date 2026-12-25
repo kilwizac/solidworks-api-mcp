@@ -39,7 +39,7 @@ See IModelDoc2::ReloadOrReplace to perform a similar function with part and asse
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30
 
 ## Examples
 

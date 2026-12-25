@@ -41,4 +41,8 @@ This method puts the model into a rollback state to allow access to the selectio
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
+
+## Examples
+
+See IShutOffSurfaceFeatureData examples.

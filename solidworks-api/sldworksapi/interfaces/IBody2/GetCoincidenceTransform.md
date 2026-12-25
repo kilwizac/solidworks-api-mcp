@@ -30,4 +30,4 @@ True if the bodies (the body on which the method is invoked and the input body) 
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15

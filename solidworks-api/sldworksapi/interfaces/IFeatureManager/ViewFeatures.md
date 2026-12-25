@@ -30,7 +30,7 @@ Setting IFeatureManager::ViewFeatures to true sets IFeatureManager::ViewDependen
 
 ## Availability
 
-SOLIDWORKS 2010 SP5 and later
+SOLIDWORKS 2010 SP5, Revision Number 18.5
 
 ## Examples
 

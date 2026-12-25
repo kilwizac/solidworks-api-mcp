@@ -25,7 +25,7 @@ Number of items in the What's Wrong dialog
 
 ## Availability
 
-SOLIDWORKS 2009 SP3 and later
+SOLIDWORKS 2009 SP3, Revision Number 17.3
 
 ## Examples
 

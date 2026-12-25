@@ -29,7 +29,11 @@ Call this method before calling IShutOffSurfaceFeatureData::IGetEdges to get the
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
+
+## Examples
+
+See IShutOffSurfaceFeatureData examples.
 
 ## See Also
 

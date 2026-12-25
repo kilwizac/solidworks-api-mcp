@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True if pushpin is pressed, false if not",
  "remarks": "| If the user clicks... | And PropertyManagerPage2::GetPinned is... | Then... |\n|---|---|---|\n| x | True or false | IPropertyManagerPage2Handler8::OnClose(swPropertyManagerPageClose_Closed) is called, the dialog closes, and IPropertyManagerPage2Handler8::AfterClose is called. |\n| check mark | True | IPropertyManagerPage2Handler8::OnClose(swPropertyManagerPageClose_Apply) is called, the dialog is not closed, IPropertyManagerPage2Handler8::AfterClose is not called. |\n|  | false | IPropertyManagerPage2Handler8::OnClose(swPropertyManagerPageClose_Okay) is called, the dialog is closed, and IPropertyManagerPage2Handler8::AfterClose is called. |",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": []
 }

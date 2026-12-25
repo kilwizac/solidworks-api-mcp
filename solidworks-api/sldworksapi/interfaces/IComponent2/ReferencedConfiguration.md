@@ -36,7 +36,7 @@ After changing the referenced configuration, you must call IModelDoc2::EditRebui
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

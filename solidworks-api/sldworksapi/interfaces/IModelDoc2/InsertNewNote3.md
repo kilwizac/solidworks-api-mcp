@@ -33,7 +33,7 @@ void InsertNewNote3(System.String UpperText, System.Boolean NoLeader, System.Boo
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

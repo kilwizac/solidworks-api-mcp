@@ -27,4 +27,4 @@ void OnListboxRMBUp(System.Int32 Id, System.Int32 PosX, System.Int32 PosY)
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0

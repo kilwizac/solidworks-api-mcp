@@ -38,7 +38,7 @@ To get the number of bodies in the folder, use IBodyFolder::GetBodyCount before 
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13
 
 ## See Also
 

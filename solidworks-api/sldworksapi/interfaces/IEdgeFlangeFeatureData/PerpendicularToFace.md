@@ -30,4 +30,4 @@ This property is valid only if IEdgeFlangeFeatureData::AngleReference is not nul
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

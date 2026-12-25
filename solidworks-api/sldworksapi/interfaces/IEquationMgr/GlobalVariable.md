@@ -30,7 +30,7 @@ True if the equation at the specified index is a global variable, false if not
 
 ## Availability
 
-SOLIDWORKS 2016 SP4 and later
+SOLIDWORKS 2016 SP4, Revision Number 24.4
 
 ## Examples
 

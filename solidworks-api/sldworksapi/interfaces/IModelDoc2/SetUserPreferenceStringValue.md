@@ -34,4 +34,4 @@ This method is equivalent to interactively setting document properties in the SO
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

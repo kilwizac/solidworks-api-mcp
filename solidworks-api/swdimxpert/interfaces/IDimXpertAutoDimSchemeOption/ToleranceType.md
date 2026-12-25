@@ -26,10 +26,10 @@ Type of tolerance as defined in swDimXpertAutoDimSchemeToleranceType_e; default 
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 
-- [Auto Dimension Scheme Example (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Auto_Dimension_Scheme_Example_CSharp.htm)
-- [Auto Dimension Scheme Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Auto_Dimension_Scheme_Example_VBNET.htm)
-- [Auto Dimension Scheme Example (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Auto_Dimension_Scheme_Example_VB.htm)
+- [Auto Dimension Scheme Example (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Auto_Dimension_Scheme_Example_CSharp.htm)
+- [Auto Dimension Scheme Example (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Auto_Dimension_Scheme_Example_VBNET.htm)
+- [Auto Dimension Scheme Example (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Auto_Dimension_Scheme_Example_VB.htm)

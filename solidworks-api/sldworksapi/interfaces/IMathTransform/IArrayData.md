@@ -33,4 +33,4 @@ The array data argument should be in a form that allows the direct calling of me
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0

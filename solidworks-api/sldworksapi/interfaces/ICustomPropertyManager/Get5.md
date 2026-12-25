@@ -52,7 +52,7 @@ This method does not preface the resolved evaluated values of external reference
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## See Also
 

@@ -29,7 +29,7 @@ Use this method to determine if the component is suppressed, lightweight, or ful
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

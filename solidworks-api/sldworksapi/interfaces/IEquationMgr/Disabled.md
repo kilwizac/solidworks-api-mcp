@@ -34,7 +34,7 @@ When you disable an equation, you are removing it from the list of relations. Th
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

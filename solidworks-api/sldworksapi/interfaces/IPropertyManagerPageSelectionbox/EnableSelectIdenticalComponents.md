@@ -26,4 +26,4 @@ True to enable Select Identical Components in this selection box's context menu,
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

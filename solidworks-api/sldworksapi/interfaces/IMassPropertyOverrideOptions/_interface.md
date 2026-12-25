@@ -19,11 +19,11 @@ For more information, see the Mass Properties Dialog Box topic in the SOLIDWORKS
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+Listed as new in SOLIDWORKS 2020 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the IMassProperty2 examples.
 
 ## Accessors
 

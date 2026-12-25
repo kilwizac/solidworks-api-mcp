@@ -29,7 +29,7 @@ The split is defined by calling IModeler::ISplitFaceOnParamCount2. Then call thi
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

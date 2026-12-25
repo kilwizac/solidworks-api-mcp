@@ -51,7 +51,7 @@ When UseAutoSelect is set to false and bodies are selected using IModelDocExtens
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

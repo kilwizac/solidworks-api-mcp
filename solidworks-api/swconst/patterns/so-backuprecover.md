@@ -10,7 +10,9 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the dialog but are now obsolete.
 
-| Setting | Get/Set Methods | Return value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_BackupRecover.gif]
+
+| Setting | Get/Set Methods | Return value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Auto-recover - Save auto-recover info every | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swAutoSaveEnable) ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutoSaveEnable, <OnFlag>) | Boolean value | Specifies whether auto-recovery is enabled |
 | Auto-recover - Save auto-recover info every - <n> | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swAutoSaveInterval) ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swAutoSaveInterval, <Value>) | Integer value: 0 = Turn off auto-recovery; non-0 = number of operations between auto-recoveries, up to 120 |  |

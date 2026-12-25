@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Dimensions > Ordinate
 
+[Picture on the help page: DP_Dimensions-Ordinate.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base ordinate dimension standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingOrdinateDimension); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingOrdinateDimension, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base ordinate dimensioning standard to use |

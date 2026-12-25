@@ -40,7 +40,7 @@ Valid values are between 0.0 and 1.0, inclusive. Multiply the R, G, and B values
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

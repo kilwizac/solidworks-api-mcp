@@ -45,7 +45,7 @@ If you change the bitmaps after inserting them with a macro feature into a SOLID
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

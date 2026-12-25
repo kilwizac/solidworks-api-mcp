@@ -38,7 +38,7 @@ The retval argument indicates the success or failure of the set width operation:
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

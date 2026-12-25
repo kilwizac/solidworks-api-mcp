@@ -31,7 +31,7 @@ True if the leader is converted to a multi-jog leader, false if not
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15
 
 ## Examples
 

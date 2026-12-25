@@ -47,4 +47,4 @@ If you always want up-to-date data, then you should set UseCached to false. This
 
 ## Availability
 
-SOLIDWORKS 2008 SP4 and later
+SOLIDWORKS 2008 SP4, Revision Number 16.4

@@ -30,4 +30,4 @@ Call IModelDocExtension::SaveAs after setting this property.
 
 ## Availability
 
-SOLIDWORKS 2008 SP1 and later
+SOLIDWORKS 2008 SP1, Revision Number 16.1

@@ -30,4 +30,4 @@ Ambient occlusion is a global lighting method that adds realism to models by con
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0

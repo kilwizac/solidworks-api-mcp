@@ -32,11 +32,11 @@ If a reference point is not set, the offset is applied to an assumed reference p
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 
-See the examples.
+See the ISMGussetFeatureData examples.
 
 ## See Also
 

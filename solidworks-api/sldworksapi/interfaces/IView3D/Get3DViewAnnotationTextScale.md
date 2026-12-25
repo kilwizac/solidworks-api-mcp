@@ -30,4 +30,4 @@ This method gets the Text scale on the Annotation Properties dialog that appears
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

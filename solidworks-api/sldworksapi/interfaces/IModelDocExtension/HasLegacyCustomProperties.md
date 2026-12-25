@@ -26,4 +26,4 @@ True if the model has legacy custom properties, false if not
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31

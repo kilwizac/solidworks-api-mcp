@@ -25,4 +25,4 @@ Use this method if IBody2::Operations2 or IBody2::IOperations2 returns a non-man
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15

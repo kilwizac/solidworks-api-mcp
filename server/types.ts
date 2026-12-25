@@ -8,20 +8,14 @@ export interface SearchDocument {
   interface?: string | null;
   type?: string | null;
   docset?: string | null;
-  href?: string | null;
   /** More text to find the page by, such as what its parameters are for. Not shown in results. */
   details?: string;
   [key: string]: unknown;
 }
 
-export interface SearchIndex {
-  documents?: SearchDocument[];
-}
-
 export interface InterfaceIndexEntry {
   file?: string;
   members?: Record<string, string>;
-  member_count?: number;
 }
 
 export interface DocsetIndex {
@@ -51,6 +45,8 @@ export type EnumMemberIndex = Record<string, Record<string, string>>;
 export interface ExampleEntry {
   title: string;
   page: string;
+  /** Where the page is published, if not with the main API. */
+  docset?: string;
   members: string[];
 }
 

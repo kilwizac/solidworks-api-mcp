@@ -29,8 +29,8 @@ This method is valid only if ISecondaryMemberUpToMembersFeatureData::MemberPoint
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 
-See the examples.
+See the ISecondaryMemberBetweenPointsFeatureData examples.

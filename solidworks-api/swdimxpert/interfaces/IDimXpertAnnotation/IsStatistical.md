@@ -29,4 +29,4 @@ This tolerance modifier is set by clicking the ST option at the top of the Geome
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

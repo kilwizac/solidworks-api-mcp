@@ -26,7 +26,7 @@ Length of arc or -1 if this property is invalid for the selected entity
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

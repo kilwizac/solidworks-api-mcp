@@ -123,6 +123,7 @@
  ],
  "returns": "",
  "remarks": "Before calling this method:\n- Select the base of the extrusion surface:\n  - Sketch; call IModelDocExtension::SelectByID2 with selection mark 0.\n  - Sketch segments; call IModelDocExtension::SelectByID2 with selection mark 0 or 4.\n  - Single planar face; call IModelDocExtension::SelectByID2 with selection mark 0.\n  - Multiple co-planar faces; call IModelDocExtension::SelectByID2 with selection mark 0 for the first planar face and selection mark 256 for other co-planar faces.\n- Select the entity reference for the direction of the extrusion by calling IModelDocExtension::SelectByID2 with selection mark 16. If no entity is selected, the direction of extrusion is normal to the selected extrusion surface.\n\nDeleteOriginalFace and KnitResult are ignored if the extrusion is in two directions.\n\nKnitResult is ignored if DeleteOriginalFace is false.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [
   {
    "title": "Create Trimmed Surface Feature (C#)",

@@ -29,4 +29,8 @@ You must call this method after all revision cloud path points have been added t
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
+
+## Examples
+
+See IRevisionCloud examples.

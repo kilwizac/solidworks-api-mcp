@@ -30,7 +30,7 @@ This property is valid only if IEdgeFlangeFeatureData::UsePositionOffset is set 
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2001 SP2, Revision Number 9.2
 
 ## See Also
 

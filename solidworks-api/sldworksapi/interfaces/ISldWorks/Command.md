@@ -29,8 +29,8 @@ System.Object Command(System.Int32 Command, System.Object Args)
 | If command specified is... | Then pass... |
 |---|---|
 | swOpenHTMLHelp | Path and filename for the compiled HTML file (has .chm filename extension) |
-| swFileOpen; swFileNew; swOpenRecentFile | Empty VARIANT; for example: VARIANT args; V_VT(&args) = VT_EMPTY; // Call Command API and open the File, Open dialog; swApp->Command(0, args, &retval); |
+| swFileOpen; swFileNew; swOpenRecentFile | Empty VARIANT; for example:  VARIANT args;  V_VT(&args) = VT_EMPTY;  // Call Command API and open the File, Open dialog;  swApp->Command(0, args, &retval); |
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0

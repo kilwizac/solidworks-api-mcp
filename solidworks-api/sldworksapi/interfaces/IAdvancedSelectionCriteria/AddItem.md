@@ -32,7 +32,7 @@ Index number of the newly added criteria in the advanced component selection lis
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

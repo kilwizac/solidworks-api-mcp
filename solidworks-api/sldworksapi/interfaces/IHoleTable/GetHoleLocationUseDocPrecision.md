@@ -25,7 +25,7 @@ True to display the location of this hole table using the document's location pr
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

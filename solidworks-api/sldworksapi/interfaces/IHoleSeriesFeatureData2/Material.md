@@ -30,11 +30,11 @@ The material value is not available in the SOLIDWORKS Toolbox database.
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 
-See the examples in.
+See the examples in IHoleSeriesFeatureData2.
 
 ## See Also
 

@@ -37,7 +37,7 @@ Before calling this method, call IAnnotation::GetMultiJogLeaderCount to get Coun
 
 ## Availability
 
-SOLIDWORKS 2008 SP1 and later
+SOLIDWORKS 2008 SP1, Revision Number 16.1
 
 ## See Also
 

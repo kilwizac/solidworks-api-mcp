@@ -26,11 +26,11 @@ Value of the relief ratio
 
 ## Availability
 
-SOLIDWORKS 2001 SP1 and later
+SOLIDWORKS 2001 SP1, Revision Number 9.1
 
 ## Examples
 
-See the examples.
+See the IBaseFlangeFeatureData examples.
 
 ## See Also
 

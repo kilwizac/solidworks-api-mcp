@@ -38,7 +38,7 @@ To insert a forming tool from the Design Library, call IFeatureManager::InsertFo
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## Examples
 

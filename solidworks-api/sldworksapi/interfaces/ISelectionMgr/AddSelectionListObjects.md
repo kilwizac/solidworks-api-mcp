@@ -44,7 +44,7 @@ To programmatically preselect objects in the user interface and add them to a se
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

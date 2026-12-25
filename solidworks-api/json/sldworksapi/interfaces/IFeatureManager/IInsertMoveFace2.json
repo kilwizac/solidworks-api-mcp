@@ -49,6 +49,7 @@
  ],
  "returns": "Pointer to the IFeature object",
  "remarks": "Use the following marks with IModelDocExtension::SelectByID2:\n- 1 = face\n- 2 = direction reference (plane, planar face, linear edge, or reference axis) for translate\n- 4 = axis reference (linear edge or reference axis) for rotate\n\nIf you specify a value for TranslationParms or RotationParams, then do not specify a value for Distance or Angle, respectively. The translation or rotation parameters are calculated internally when Distance or Angle is specified.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [],
  "related": [
   "IMoveFaceFeatureData",

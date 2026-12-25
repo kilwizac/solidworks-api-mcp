@@ -61,7 +61,7 @@ The size of the knot array (NumKnots) is based on the Order returned in packedDo
 
 ## Availability
 
-SOLIDWORKS 2009 SP2 and later
+SOLIDWORKS 2009 SP2, Revision Number 17.2
 
 ## Examples
 

@@ -34,7 +34,7 @@ If the selection filter is active, then the settings found in ISldWorks::GetSele
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

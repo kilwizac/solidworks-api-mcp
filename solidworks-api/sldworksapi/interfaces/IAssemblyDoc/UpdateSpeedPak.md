@@ -29,7 +29,7 @@ If no out-of-date SpeedPak configurations exist for the selected subassemblies, 
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## See Also
 

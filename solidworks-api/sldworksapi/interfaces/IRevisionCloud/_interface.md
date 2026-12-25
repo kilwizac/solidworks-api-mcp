@@ -36,7 +36,7 @@ To create a revision cloud in a drawing document, call:
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+Listed as new in SOLIDWORKS 2013 SP0 by the release notes.
 
 ## Examples
 

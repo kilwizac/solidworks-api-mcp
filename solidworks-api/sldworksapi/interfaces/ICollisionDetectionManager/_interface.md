@@ -41,7 +41,7 @@ The workflow to detect collisions:
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+Listed as new in SOLIDWORKS 2019 SP0 by the release notes.
 
 ## Examples
 

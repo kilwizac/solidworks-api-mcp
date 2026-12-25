@@ -31,7 +31,7 @@ To find out if the part contains a weldment feature, use IPartDoc::IsWeldment. I
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SOLIDWORKS 2006 SP2, Revision Number 14
 
 ## See Also
 

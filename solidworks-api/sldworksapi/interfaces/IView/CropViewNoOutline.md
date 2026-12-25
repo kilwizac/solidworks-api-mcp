@@ -30,7 +30,7 @@ Call IView::IsCropped to find out if this drawing view is cropped.
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

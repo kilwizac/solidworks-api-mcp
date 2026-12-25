@@ -40,7 +40,7 @@ You must first enable a presentation transform by setting IAssemblyDoc::EnablePr
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

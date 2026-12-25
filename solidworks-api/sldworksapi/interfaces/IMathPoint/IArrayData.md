@@ -28,7 +28,7 @@ System.Double IArrayData {get; set;}
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

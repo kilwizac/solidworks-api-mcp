@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Array of doubles (see Remarks)",
  "remarks": "The material values include the face color (R,G,B values), reflectivity (ambient, diffuse, specular, shininess), transparency, and emission. Valid settings are from 0 to 1 for all values.\n\nThis property is intended to be used on bodies other than the base body and should follow a call to IPartDoc::EnumRelatedBodies2. The format of the parameters or return values is an array of 9 doubles as follows:\n\n[ R, G, B, Ambient, Diffuse, Specular, Shininess, Transparency, Emission ]\n\nTo see a color change, you must:\n1. Specify R, G, and B, each with a value between 0.0 and 1.0, inclusive. (These values are internally multiplied by 255.0 to determine the RGB color.)\n2. Specify the reflectivity properties (Diffuse, Specular, Shininess (1.0 - Specular spread/Blurriness)), each with a value greater than 0.0 and less than or equal to 1.0.\n3. Specify Ambient, Transparency and Emission, each with a value between 0.0 and 1.0, inclusive.\n4. Refresh the graphics area after setting this property.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [
   {
    "title": "Get Material Property Values (VBA)",

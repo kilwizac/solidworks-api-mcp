@@ -118,6 +118,7 @@
  ],
  "returns": "Pointer to the IFeature object",
  "remarks": "The default direction for cut operations are opposite the sketch normal. The default direction for boss operations is along the sketch normal. Setting the direction arguments to true reverse the default direction. For double-ended extrusions, Direction 2 is always be opposite to Direction 1.\n\nThe default sketch normal is the same as the face or plane normal where the sketch was placed. To determine this normal vector, see IFace2::Normal and IRefPlane::Transform, respectively.\n\nWhen UseAutoSelect is false, the user must select the bodies that the feature will affect.\n\nWhen using cut or cavity features that result in multiple bodies, you cannot select to keep all of the resulting bodies or one or more selected bodies.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [],
  "related": [
   "IFeatureManager.FeatureCutThicken",

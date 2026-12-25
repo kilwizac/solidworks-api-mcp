@@ -29,7 +29,7 @@ Use this method to delete a tab created by IModelViewManager::AddControl.
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

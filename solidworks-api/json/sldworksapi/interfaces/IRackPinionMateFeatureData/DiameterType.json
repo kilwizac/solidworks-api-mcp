@@ -19,6 +19,8 @@
  "parameters": [],
  "returns": "Type of diameter to set as defined in swRackPinionMateDistanceOptions_e",
  "remarks": "For each full rotation of the pinion, the rack translates a distance = (pi * pinion pitch diameter). Use this property to set either the pinion pitch diameter or the rack translation distance per pinion revolution.\n\nIf this property is set to swRackPinionMateDistanceOptions_e:\n- swPinionPitchDiameter, then set IRackPinionMateFeatureData::DiameterVal with the pinion pitch diameter.\n- swRackTravelPerRevolution, then set IRackPinionMateFeatureData::DiameterVal with the rack translation distance per revolution of the pinion.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
+ "example_notes": "See the IRackPinionMateFeatureData example.",
  "examples": [],
  "related": []
 }

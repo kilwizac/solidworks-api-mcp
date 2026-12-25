@@ -56,7 +56,7 @@ After using this method, use IModelDoc2::GraphicsRedraw2 to redraw the graphics 
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

@@ -27,6 +27,10 @@ void SetCompositeFrame(System.Boolean Composite)
 
 Sets whether to put the first two frames of this Gtol into a composite frame.
 
+## Availability
+
+SOLIDWORKS 998Plus, datecode 1998319
+
 ## See Also
 
 - `IGtol.GetCompositeFrame`

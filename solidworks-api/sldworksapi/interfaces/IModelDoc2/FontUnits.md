@@ -29,7 +29,7 @@ You can also use ITextFormat for full control of text formatting. Obtain ITextFo
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

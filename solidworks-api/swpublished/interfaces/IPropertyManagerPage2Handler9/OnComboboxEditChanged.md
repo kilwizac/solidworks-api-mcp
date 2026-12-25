@@ -34,8 +34,8 @@ When this method is called, the control may not yet be updated with the current 
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2Handler9 examples.

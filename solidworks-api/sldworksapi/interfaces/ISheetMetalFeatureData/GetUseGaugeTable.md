@@ -30,7 +30,11 @@ Result code as defined in swSheetMetalModifierError_e
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
+
+## Examples
+
+See ISheetMetalFeatureData examples.
 
 ## See Also
 

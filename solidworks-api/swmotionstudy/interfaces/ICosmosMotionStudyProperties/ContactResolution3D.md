@@ -26,4 +26,4 @@ System.Int32 ContactResolution3D {get; set;}
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

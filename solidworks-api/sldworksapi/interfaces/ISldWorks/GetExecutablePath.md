@@ -25,7 +25,7 @@ Path for sldworks.exe
 
 ## Availability
 
-SOLIDWORKS 2003 SP3 and later
+SOLIDWORKS 2003 SP3, Revision Number 11.3
 
 ## Examples
 

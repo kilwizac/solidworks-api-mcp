@@ -30,4 +30,4 @@ If this property is set to false, call IModelDoc2::GraphicsRedraw2 when you want
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4

@@ -29,7 +29,7 @@ You can use this method instead of using IBody2::GetFirstFace and IFace2::GetNex
 
 ## Availability
 
-SOLIDWORKS 2008 SP1 and later
+SOLIDWORKS 2008 SP1, Revision Number 16.1
 
 ## See Also
 

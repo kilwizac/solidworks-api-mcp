@@ -33,6 +33,7 @@
  ],
  "returns": "False",
  "remarks": "Before calling this method:\n1. Call IDimXpertPart::GetDimOption to get an instance of IDimXpertDimensionOption.\n2. Set IDimXpertDimensionOption::FeatureSelectorOptions to swDimXpertFeatureSelectorOption_Default to enable the FindAll property. If IDimXpertDimensionOption::FeatureSelectorOptions is set to anything other than the default, the FindAll setting is not in force.)\n3. Populate Option with the instance of IDimXpertDimensionOption.\n4. Select the features according to PatternType:\n   1. If PatternType is linked, then select one feature to automatically select all features of the pattern.\n   2. If PatternType is manual or collection and FindAll is set to true, then select one feature to automatically select all similar features on the face.\n5. Set the selection mark for each selected feature to a unique value that is greater than 50.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Get and Set Pattern (C#)",

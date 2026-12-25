@@ -37,4 +37,4 @@ If changing the standard requires you to change the type, then you must call IWi
 
 ## Availability
 
-SOLIDWORKS 2005 SP3 and later
+SOLIDWORKS 2005 SP3, Revision Number 13.3

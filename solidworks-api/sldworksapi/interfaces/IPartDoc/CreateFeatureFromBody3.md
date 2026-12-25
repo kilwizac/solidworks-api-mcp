@@ -41,7 +41,7 @@ If this method fails, the error might be caused by creating a sheet (surface) bo
 
 ## Availability
 
-SOLIDWORKS 2000 SP1 and later
+SOLIDWORKS 2000 SP1, Revision Number 8.1
 
 ## Examples
 

@@ -29,7 +29,7 @@ Use IAnnotation::SetLeader3 to set the leader style.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## See Also
 

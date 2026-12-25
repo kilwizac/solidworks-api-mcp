@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Dimensions > Linear
 
+[Picture on the help page: DP_Dimensions-Linear.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base linear dimension standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingLinearDimension); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingLinearDimension, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base linear dimensioning standard to use |

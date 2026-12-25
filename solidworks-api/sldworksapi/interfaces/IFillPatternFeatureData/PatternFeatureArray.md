@@ -30,4 +30,4 @@ This property is valid only if IFillPatternFeatureData::PatternElement is swPatt
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0

@@ -30,7 +30,7 @@ True if the texture is applied to the feature, false if not
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## See Also
 

@@ -37,7 +37,7 @@ If either of these conditions is not met, then this method returns false, and th
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

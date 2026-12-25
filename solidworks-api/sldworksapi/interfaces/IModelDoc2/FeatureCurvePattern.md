@@ -36,4 +36,4 @@ void FeatureCurvePattern(System.Int32 Num1, System.Double Spacing1, System.Int32
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

@@ -45,7 +45,7 @@ You can extend the edges by a specified distance or up to a vertex or up to a fa
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 

@@ -30,7 +30,7 @@ Call this property before calling IChamferFeatureData2::IGetLoops.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

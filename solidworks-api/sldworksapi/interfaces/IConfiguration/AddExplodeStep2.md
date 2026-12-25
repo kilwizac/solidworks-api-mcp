@@ -63,11 +63,11 @@ To create an explode step for the explode view of a multibody part, see IConfigu
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the examples.
+See the IExplodeStep examples.
 
 ## See Also
 

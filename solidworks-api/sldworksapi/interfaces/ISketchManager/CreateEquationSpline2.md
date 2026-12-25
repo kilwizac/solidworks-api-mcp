@@ -70,7 +70,7 @@ In general, these parameters are not needed. They are for legacy support only. T
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

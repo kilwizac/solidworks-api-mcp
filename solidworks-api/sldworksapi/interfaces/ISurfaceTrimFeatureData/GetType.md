@@ -25,8 +25,8 @@ Surface trim feature type as defined in swSurfaceTrimType_e
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP2 and later
+SOLIDWORKS 2001Plus SP2, Revision Number 10.2
 
 ## Examples
 
-See the examples.
+See the ISurfaceTrimFeatureData examples.

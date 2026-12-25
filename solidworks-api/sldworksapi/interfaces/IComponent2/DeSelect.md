@@ -29,7 +29,7 @@ Use IModelDoc2::DeSelectByID instead of this method. This method does not work w
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

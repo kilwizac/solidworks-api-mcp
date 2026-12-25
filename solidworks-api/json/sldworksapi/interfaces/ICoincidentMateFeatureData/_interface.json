@@ -13,6 +13,7 @@
  "title": "ICoincidentMateFeatureData",
  "description": "Allows access to a coincident mate feature.",
  "remarks": "A coincident mate:\n- Positions the selected faces, edges, and planes so they share the same infinite plane.\n- Positions two vertices so they touch.\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create a coincident mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify ICoincidentMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 1.\n3. Specify other properties of the CoincidentMateFeatureData object.\n\nTo edit a coincident mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a CoincidentMateFeatureData object.\n3. You cannot change the entities to mate by pre-selection. You must use ICoincidentMateFeatureData::EntitiesToMate to modify them.\n4. Modify other properties of the CoincidentMateFeatureData object.\n5. Call IFeature::ModifyDefinition.\n\nTo delete this coincident mate, use IModelDocExtension::DeleteSelection2.",
+ "availability": "Listed as new in SOLIDWORKS 2019 SP0 by the release notes.",
  "examples": [
   {
    "title": "Create Standard Mates (VBA)",

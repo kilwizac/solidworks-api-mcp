@@ -31,7 +31,7 @@ Because some of the objects may be NULL, you should check for this before access
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## See Also
 

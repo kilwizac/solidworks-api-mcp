@@ -35,7 +35,7 @@ This method is analogous to the Reload dialog that appears when you right-click 
 
 ## Availability
 
-SOLIDWORKS 2001Plus and later
+SOLIDWORKS 2001Plus
 
 ## Examples
 

@@ -30,7 +30,7 @@ The associated IComponent2 object should have the same properties as the referen
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

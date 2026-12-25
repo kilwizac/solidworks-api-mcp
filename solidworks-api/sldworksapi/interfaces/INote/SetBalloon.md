@@ -38,7 +38,7 @@ If an invalid style or size is specified (one that is not in the enumeration), t
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

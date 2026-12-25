@@ -25,6 +25,7 @@
  ],
  "returns": "True if method executes successfully, false if not",
  "remarks": "If the file is opened as read-write, specifying read-only should work except if it is a new file that has not yet been saved.\n\nIf the file is opened as read-only in SOLIDWORKS, then specifying read-write only changes the internal SOLIDWORKS state (not the access rights on disk) and only succeeds if it would be possible to open this file with write access. If the file is read-only on disk or if another user has it open with write access, then this method does not change the internal state to writeable; the document remains read-only.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.IsOpenedReadOnly",

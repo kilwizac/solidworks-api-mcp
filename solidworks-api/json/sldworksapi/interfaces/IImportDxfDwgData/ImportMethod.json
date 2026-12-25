@@ -25,6 +25,7 @@
  ],
  "returns": "Import method as defined in swImportDxfDwg_ImportMethod_e",
  "remarks": "By default, all sheets are imported into a new drawing.\n\n| If you want to import... | Then set... |\n|---|---|\n| All sheets except for a specific one into a new drawing | ImportDxfDwgData.ImportMethod(\"<sheet to exclude>\") = swImportDxfDwg_DoNotImportSheet |\n| Only a single sheet into a sketch in a new part | ImportDxfDwgData.ImportMethod(\"\") = swImportDxfDwg_DoNotImportSheet; to make the default not to import sheets. Then set: ImportDxfDwgData.ImportMethod(\"<sheet to import>\") = swImportDxfDwg_ImportToPartSketch; to import only this sheet. |",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [
   {
    "title": "Import DXF File into Part Sketch (VBA)",

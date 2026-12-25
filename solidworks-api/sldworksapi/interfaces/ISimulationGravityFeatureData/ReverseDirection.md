@@ -26,11 +26,11 @@ True to reverse the direction of gravity, false to not
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 
-See the examples.
+See the ISimulationGravityFeatureData examples.
 
 ## See Also
 

@@ -33,7 +33,7 @@ Use IDisplayDimension::SetUnits to set the units settings of a display dimension
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

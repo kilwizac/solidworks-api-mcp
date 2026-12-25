@@ -26,7 +26,7 @@ Array of percentages of time it takes to update (rebuild) each feature in a part
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

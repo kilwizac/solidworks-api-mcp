@@ -30,7 +30,7 @@ Use ISketchManager::CurvatureScale to adjust the size of all of the curvature co
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

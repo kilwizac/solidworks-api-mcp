@@ -26,4 +26,4 @@ True if extrusion is in both directions, false if not
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

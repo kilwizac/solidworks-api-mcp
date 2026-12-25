@@ -41,11 +41,15 @@ The help page gives `Status` as `out`; the SOLIDWORKS type library defines `ref`
 
 The return value is a 0-based array of doubles as follows:
 
+```
 [ CenterOfMassX, CenterOfMassY, CenterOfMassZ, Volume, Area, Mass, MomXX, MomYY, MomZZ, MomXY, MomZX, MomYZ, Accuracy ]
+```
 
 You can use ISldWorks::GetUserPreferenceDoubleValue and swMaterialPropertyDensity to get the density of the SOLIDWORKS part. If the user did not explicitly set the density, then SOLIDWORKS uses a value of 1.0. You can also derive the density of the body by calculating:
 
-Density = (Mass / Volume)
+```
+Density = ( Mass / Volume )
+```
 
 This method returns metric units unless explicitly specified otherwise.
 
@@ -58,7 +62,7 @@ This method supports multibody parts.
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

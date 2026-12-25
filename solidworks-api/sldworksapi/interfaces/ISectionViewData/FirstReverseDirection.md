@@ -26,7 +26,7 @@ True to reverse the first direction of the section view, false to not
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

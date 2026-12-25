@@ -6,7 +6,9 @@ categories: [documents]
 
 # File > Print > Margins
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FilePageSetupPrintSystemOptionsMargins.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Paper margins - Top | ISldWorks::GetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swPageSetupPrinterTopMargin); ISldWorks::SetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swPageSetupPrinterTopMargin, <Value>) | Double value in meters | Specifies width of left margin |
 | Paper margins - Bottom | ISldWorks::GetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swPageSetupPrinterBottomMargin); ISldWorks::SetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swPageSetupPrinterBottomMargin, <Value>) | Double value in meters | Specifies width of left margin |

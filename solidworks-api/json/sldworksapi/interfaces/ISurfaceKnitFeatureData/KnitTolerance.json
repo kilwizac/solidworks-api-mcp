@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Knit tolerance (see Remarks)",
  "remarks": "ISurfaceKnitFeatureData::UseGapFilters must be true for this property to have an effect.\n\nA knit tolerance's:\n- lower limit is 0.0001 mm\n- upper limit is 0.1 mm\n\nThe knit tolerance value should be in a gap range such that:\n\n(Minimum gap) <= (Knit tolerance) <= MIN(0.1 mm, Maximum gap)\n\nSee Accessing Selections that Define Features for additional details.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [
   {
    "title": "Create Knit Surface Feature (VB.NET)",

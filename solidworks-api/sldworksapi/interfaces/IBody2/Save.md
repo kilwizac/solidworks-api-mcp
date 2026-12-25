@@ -29,7 +29,7 @@ If you want to save the solid body associated with the document, then save the d
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

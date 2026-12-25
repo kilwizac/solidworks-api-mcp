@@ -30,7 +30,7 @@ Only one title block can exist in a sheet. This property gets that title block, 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

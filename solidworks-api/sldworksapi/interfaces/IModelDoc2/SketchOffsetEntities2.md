@@ -39,7 +39,7 @@ NOTE: If the selected geometry is a sketch item, it must be an external sketch c
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

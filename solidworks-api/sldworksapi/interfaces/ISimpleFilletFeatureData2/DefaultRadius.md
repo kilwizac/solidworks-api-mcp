@@ -26,7 +26,11 @@ Default radius of the symmetric fillet; default Distance 1 radius of the asymmet
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
+
+## Examples
+
+See ISimpleFilletFeatureData2 examples.
 
 ## See Also
 

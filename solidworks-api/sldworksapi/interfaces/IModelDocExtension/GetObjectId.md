@@ -29,7 +29,7 @@ Object ID
 
 ## Availability
 
-SOLIDWORKS 2014 SP5 and later
+SOLIDWORKS 2014 SP5, Revision Number 22.5
 
 ## Examples
 

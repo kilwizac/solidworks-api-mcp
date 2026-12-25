@@ -26,4 +26,8 @@ True to use edit balloon option as specified in IAutoBalloonOption::EditBalloonO
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
+
+## Examples
+
+See IAutoBalloonOptions examples.

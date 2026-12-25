@@ -25,7 +25,7 @@ Path or the path and filename of the Zip file set by IPackAndGo::SetSaveToName
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

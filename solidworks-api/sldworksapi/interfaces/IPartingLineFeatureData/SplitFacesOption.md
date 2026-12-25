@@ -6,7 +6,7 @@ returns: System.Int32
 docset: sldworksapi
 deprecated: false
 since_version: 2007 SP0
-categories: [features, geometry, parts]
+categories: [features, geometry]
 readonly: false
 ---
 
@@ -26,7 +26,7 @@ Split faces option as defined in swSplitFacesOption_e
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

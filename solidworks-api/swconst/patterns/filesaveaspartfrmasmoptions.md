@@ -16,7 +16,9 @@ Click Tools > Options > System Options > Export > SLDPRT from assembly in File F
 2. In Save as type, select Part (*.prt, *.sldprt).
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAsSLDPRTFrmAsmOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Specified components - Remove - Visibility threshold (internal components) | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swASMSLDPRT_ExcludeComponentsByVisibility); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swASMSLDPRT_ExcludeComponentsByVisibility, <OnFlag>) | Boolean value | Specifies whether to remove from the export list those internal components whose visibility is less than the threshold specified by swASMSLDPRT_ExcludeComponentsByVisibilityThreshold |
 | Specified components - Remove - Visibility threshold (internal components) - (slider amount) | ISldWorks::GetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swASMSLDPRT_ExcludeComponentsByVisibilityThreshold); ISldWorks::SetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swASMSLDPRT_ExcludeComponentsByVisibilityThreshold, <Value>) | Double value in meters-cubed | Valid only if swASMSLDPRT_ExcludeComponentsByVisibility is set to true |

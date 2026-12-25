@@ -40,13 +40,13 @@ Examine the examples to see the calls for these steps.
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 
-- [Create Plots and Get Values (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Plots_and_Get_Values_Example_CSharp.htm)
-- [Create Plots and Get Values (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Plots_and_Get_Values_Example_VBNET.htm)
-- [Create Plots and Get Values (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Plots_and_Get_Values_Example_VB.htm)
+- [Create Plots and Get Values (C#)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Create_Plots_and_Get_Values_Example_CSharp.htm)
+- [Create Plots and Get Values (VB.NET)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Create_Plots_and_Get_Values_Example_VBNET.htm)
+- [Create Plots and Get Values (VBA)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Create_Plots_and_Get_Values_Example_VB.htm)
 
 ## See Also
 

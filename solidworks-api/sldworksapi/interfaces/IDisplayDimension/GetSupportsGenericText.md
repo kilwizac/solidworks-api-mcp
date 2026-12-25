@@ -25,7 +25,7 @@ True if the display dimension was created in SOLIDWORKS 2011 or later and is gen
 
 ## Availability
 
-SOLIDWORKS 2011 SP4 and later
+SOLIDWORKS 2011 SP4, Revision 19.4
 
 ## Examples
 

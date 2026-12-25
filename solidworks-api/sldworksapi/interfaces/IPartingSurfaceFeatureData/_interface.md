@@ -4,7 +4,7 @@ interface: IPartingSurfaceFeatureData
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories: [features, parts]
+categories: [features]
 ---
 
 # IPartingSurfaceFeatureData

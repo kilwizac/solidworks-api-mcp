@@ -30,4 +30,4 @@ A component is one of the vector elements. To define a vector, you need to speci
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0

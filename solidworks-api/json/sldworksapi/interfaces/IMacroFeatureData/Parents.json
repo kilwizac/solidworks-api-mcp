@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Array of parent features for this macro feature",
  "remarks": "Parent features set by this property are not persistent when the macro feature is regenerated. Reset the parent features in the SwComFeature::Regenerate handler.\n\n| To get the parent features... | Use... |\n|---|---|\n| assigned to a macro feature by IMacroFeatureData::Parents or IMacroFeatureData::ISetParents | IMacroFeatureData::Parents or IMacroFeatureData::IGetParents;   - or-; IFeature::GetParents or IFeature::IGetParents |\n| of a macro feature created by first selecting objects and then calling IFeatureManager::InsertMacroFeature3 or IFeatureManager::IInsertMacroFeature3 | IMacroFeatureData::GetSelections3 or IMacroFeatureData::IGetSelections3;   - or -; IFeature::GetParents or IFeature::IGetParents |\n\nSee Accessing Selections that Define Features for additional details on using this method.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "IMacroFeatureData.GetParentsCount"

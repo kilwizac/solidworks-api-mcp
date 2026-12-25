@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Model document",
  "remarks": "Because section views do not have referenced documents, this method returns an empty string for this type of view. Instead, use IView::GetBaseView or IView::IGetBaseView to get the parent view of a section, and then get its referenced document from that view.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [
   {
    "title": "Get Document Referenced by Drawing View (VBA)",

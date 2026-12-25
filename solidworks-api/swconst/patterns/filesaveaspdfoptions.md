@@ -16,7 +16,9 @@ Click Tools > Options > System Options > Export > PDF in File Format.
 2. In Save as type, select Adobe Portable Document Format.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAsPDFOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | Export PDF in color | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swPDFExportInColor); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swPDFExportInColor, <OnFlag>) | Boolean value | Specifies whether to save documents in color when saving to PDF |
 | Embed fonts | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swPDFExportEmbedFonts); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swPDFExportEmbedFonts, <OnFlag>) | Boolean value | Specifies whether to embed fonts when saving documents to PDF |

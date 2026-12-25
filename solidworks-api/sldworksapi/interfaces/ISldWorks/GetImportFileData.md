@@ -33,7 +33,7 @@ Getting the interface object does not retrieve any information from the input fi
 
 ## Availability
 
-SOLIDWORKS 2005 SP3 and later
+SOLIDWORKS 2005 SP3, Revision Number 13.3
 
 ## Examples
 

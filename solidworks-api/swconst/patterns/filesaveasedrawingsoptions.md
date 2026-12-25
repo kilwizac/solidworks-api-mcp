@@ -22,7 +22,9 @@ Click Tools > Options > System Options > Export > EDRW/EPRT/EASM in File Format.
 
 Exporting in the EDRW/EPRT/EASM file format is not supported in SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
 
-| Setting | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAseDrawingsOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | Enable Measure | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swEDrawingsOkayToMeasure); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swEDrawingsOkayToMeasure, <OnFlag>) | Boolean value | Specifies whether to enable measurement of geometry in eDrawings file |
 | Allow STL export | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swEDrawingsExportSTLOkay); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swEDrawingsExportSTLOkay, <OnFlag>) | Boolean value | Specifies whether to allow recipients of eDrawings file to save it as STL file from eDrawings Viewer |

@@ -25,4 +25,4 @@ Representation parent of this SOLIDWORKS Design connected to the 3DEXPERIENCE pl
 
 ## Availability
 
-SOLIDWORKS 2024 SP1 and later
+SOLIDWORKS 2024 SP01, Revision Number 32.1

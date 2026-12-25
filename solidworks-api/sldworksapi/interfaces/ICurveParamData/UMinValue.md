@@ -34,7 +34,7 @@ If the curve is closed and the curve starts and ends at the same point, then ICu
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

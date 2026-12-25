@@ -44,7 +44,7 @@ number_of_configurations = number of configurations specified by Config_opt and 
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

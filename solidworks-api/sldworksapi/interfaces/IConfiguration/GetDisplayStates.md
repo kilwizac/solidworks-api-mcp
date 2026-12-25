@@ -29,7 +29,7 @@ The first name in the list is the active display state. If more than one display
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

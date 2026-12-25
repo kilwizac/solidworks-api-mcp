@@ -1,3 +1,14 @@
+import {
+  detectLanguage,
+  GENERIC,
+  isVisualBasic,
+  maskCode,
+  matchBrackets,
+  readOwnNames,
+  readProcedures,
+  type CodeLanguage,
+  type Scope,
+} from "./source";
 import { suggestNames } from "./suggest";
 
 /**
@@ -6,9 +17,6 @@ import { suggestNames } from "./suggest";
  * only reports what it can tell for certain from declarations, casts and the
  * documented return types, and lists the objects whose type it could not work out.
  */
-
-export const CODE_LANGUAGES = ["vba", "vbnet", "csharp", "cpp", "python"] as const;
-export type CodeLanguage = (typeof CODE_LANGUAGES)[number];
 
 export type ParameterMode = "in" | "ref" | "out";
 
@@ -85,11 +93,6 @@ interface Declaration {
   scope: Scope;
 }
 
-interface Scope {
-  start: number;
-  end: number;
-}
-
 type CallStyle = "call" | "index" | "statement" | "none";
 
 /** The arguments of a call. `list` holds where each begins and ends; it is undefined when they can't be told apart. */
@@ -106,11 +109,14 @@ const MAX_PATH_CHARS = 200;
 const MAX_ISSUES_WITH_SUGGESTIONS = 50;
 const NAMESPACE_WORDS = new Set(["solidworks", "interop", "sldworks", "swconst", "swpublished", "swcommands", "swdimxpert", "swmotionstudy"]);
 /** Members every .NET, COM or Python object has. */
-const COMMON_MEMBERS = new Set(["tostring", "equals", "gethashcode", "queryinterface", "release", "addref", "_oleobj_"]);
+const COMMON_MEMBERS = new Set(["tostring", "equals", "gethashcode", "gettype", "queryinterface", "release", "addref", "_oleobj_"]);
 /** Members of the arrays and lists that late-bound objects may come in. */
 const COLLECTION_MEMBERS = new Set([
   "length", "count", "getlength", "getupperbound", "getlowerbound", "getvalue", "cast", "oftype", "select", "where",
-  "any", "all", "first", "last", "tolist", "toarray", "add", "append", "foreach", "clone", "copyto",
+  "any", "all", "first", "last", "tolist", "toarray", "add", "append", "foreach", "clone", "copyto", "contains", "orderby",
+  "orderbydescending", "distinct", "reverse", "skip", "take", "firstordefault", "lastordefault", "single", "singleordefault",
+  "todictionary", "tolookup", "groupby", "selectmany", "aggregate", "sum", "min", "max", "concat", "except", "union",
+  "intersect", "elementat", "index", "indexof", "sort", "insert", "remove", "pop", "extend", "getenumerator",
 ]);
 /** Words that may come before a bracket or a dot without being the object it belongs to. */
 const KEYWORDS = new Set([
@@ -139,74 +145,6 @@ export function releaseNumber(release: string): number | undefined {
   return year === undefined ? undefined : Number(year) * 100 + (plus ? 50 : 0) + Number(pack);
 }
 
-/** Lines that only Visual Basic code has. */
-const VB_LINE_RE =
-  /^[ \t]*(?:Option Explicit\b|Dim[ \t]+\w|Set[ \t]+\w+[ \t]*=|End (?:Sub|Function|If|With|Property)\b|(?:(?:Public|Private)[ \t]+)?(?:Sub|Function)[ \t]+\w+[ \t]*\()/im;
-
-export function detectLanguage(code: string): CodeLanguage {
-  if (VB_LINE_RE.test(code)) {
-    return /^[ \t]*(?:Imports[ \t]|Try[ \t]*\r?$|End Try\b)|\b(?:DirectCast|CType)[ \t]*\(|\bDim[ \t][^\n']*=/im.test(code) ? "vbnet" : "vba";
-  }
-  // What comments and strings say doesn't tell the language.
-  const bare = code.replace(
-    /"(?:[^"\\\n]|\\.)*"|\/\/[^\n]*|\/\*[\s\S]*?\*\/|#(?!include\b|import\b|define\b|pragma\b|if|else\b|endif\b)[^\n]*/g,
-    (text) => (text.startsWith('"') ? '""' : ""),
-  );
-  if (/^[ \t]*#include\b|\bCCom(?:QI)?Ptr[ \t]*<|\w->\w|\bHRESULT\b/m.test(bare)) {
-    return "cpp";
-  }
-  if (/^[ \t]*(?:Sub|Function|Call)\b/im.test(bare) && !/;[ \t]*\r?$/m.test(bare)) {
-    return "vba";
-  }
-  if (/^[ \t]*(?:def \w+\(.*:[ \t]*\r?$|import \w+|from [\w.]+ import )/m.test(bare)) {
-    return "python";
-  }
-  if (/;[ \t]*\r?$|^[ \t]*using[ \t]/m.test(bare)) {
-    return "csharp";
-  }
-  return /^[ \t]*\w+[ \t]*=[ \t]*[\w.]+\(.*\)[ \t]*\r?$/m.test(bare) && /#|None|True/.test(code) ? "python" : "vba";
-}
-
-/** Blanks out comments and the contents of strings, keeping every character's position. */
-export function maskCode(code: string, language: CodeLanguage): string {
-  const isVb = language === "vba" || language === "vbnet";
-  const pattern = isVb
-    ? /"(?:[^"\n]|"")*"?|'[^\n]*|(?<=^|[\n:])[ \t]*Rem\b[^\n]*/gi
-    : language === "python"
-      ? /"""[\s\S]*?(?:"""|$)|'''[\s\S]*?(?:'''|$)|"(?:[^"\\\n]|\\.)*"?|'(?:[^'\\\n]|\\.)*'?|#[^\n]*/g
-      : /\/\/[^\n]*|\/\*[\s\S]*?(?:\*\/|$)|\$?@\$?"(?:[^"]|"")*"?|"(?:[^"\\\n]|\\.)*"?|'(?:[^'\\\n]|\\.)*'?/g;
-  let masked = code.replace(pattern, (text) => {
-    const quote = /^\$?@?\$?(["'])/.exec(text);
-    const isString = quote && !(isVb && text.startsWith("'"));
-    const blank = text.replace(/[^\n]/g, " ");
-    // A string stays visible as an argument, `""`, without its contents.
-    return isString && text.length > 1 ? `"${blank.slice(1, -1)}"` : isString ? '"' : blank;
-  });
-  if (isVb) {
-    masked = masked.replace(/ _[ \t]*\r?\n/g, (text) => " ".repeat(text.length));
-  }
-  return language === "cpp" ? masked.replaceAll("->", ". ") : masked;
-}
-
-/** Where each opening bracket is closed: the position after it, or the end of the text. */
-function matchBrackets(text: string): Map<number, number> {
-  const ends = new Map<number, number>();
-  const open: number[] = [];
-  for (let index = 0; index < text.length; index += 1) {
-    const char = text[index] as string;
-    if (char === "(" || char === "[" || char === "{") {
-      open.push(index);
-      ends.set(index, text.length);
-    } else if ((char === ")" || char === "]" || char === "}") && open.length > 0) {
-      ends.set(open.pop() as number, index + 1);
-    }
-  }
-  return ends;
-}
-
-/** An array or list type: `IFeature[]`, `List<IFeature>`. */
-const GENERIC = "<(?:[^<>;(){}=]|<(?:[^<>;(){}=]|<[^<>;(){}=]*>)*>)*>";
-
 class CodeChecker {
   private readonly code: string;
   private readonly text: string;
@@ -220,6 +158,8 @@ class CodeChecker {
   private readonly variables = new Map<string, Declaration[]>();
   /** Names the code gives a meaning itself, by assigning or defining them. */
   private readonly own: ReadonlySet<string>;
+  /** Classes and enums the code defines. They may be called what a SOLIDWORKS interface is, such as Body. */
+  private readonly ownTypes: ReadonlySet<string>;
   private readonly unrecognized = new Set<string>();
   /** Names used like an object somewhere: `swFeat.Name`, `For Each swFeat`. */
   private readonly objects: ReadonlySet<string>;
@@ -239,12 +179,15 @@ class CodeChecker {
     // Code copied from a web page has other spaces than a compiler accepts.
     this.code = code.replace(/[\u00a0\u2002-\u200a\u202f\u3000]/g, " ");
     this.text = maskCode(this.code, language);
-    this.isVb = language === "vba" || language === "vbnet";
+    this.isVb = isVisualBasic(language);
     this.endsAtNewline = this.isVb || language === "python";
     this.brackets = matchBrackets(this.text);
     this.opened = [...this.brackets.keys()];
-    this.procedures = this.readProcedures();
-    this.own = this.readOwnNames();
+    this.procedures = readProcedures(this.text, language);
+    this.own = readOwnNames(this.text, language);
+    this.ownTypes = new Set(
+      Array.from(this.text.matchAll(/\b(?:class|struct|structure|enum)[ \t]+(\w+)/gi), ([, name = ""]) => this.key(name)),
+    );
     this.objects = new Set(
       Array.from(this.text.matchAll(/\b(?:Each\s+(sw\w+)|(sw\w+)\s*[.(:])/gi), ([, each, object = ""]) => (each ?? object).toLowerCase()),
     );
@@ -288,60 +231,6 @@ class CodeChecker {
     if (!this.issues.has(key)) {
       this.issues.set(key, { line, ...issue });
     }
-  }
-
-  /** Procedures in Visual Basic and Python. The other languages have brackets around every scope. */
-  private readProcedures(): Scope[] {
-    const found: Scope[] = [];
-    if (this.isVb) {
-      const line = /^[ \t]*(?:(?:End[ \t]+(Sub|Function|Property)\b)|(?:(?:Public|Private|Friend|Protected|Static|Shared|Overrides|Overridable|Async)[ \t]+)*(?:Sub|Function|Property)[ \t]+\w)/gim;
-      let start: number | undefined;
-      for (const { index, 0: text, 1: end } of this.text.matchAll(line)) {
-        if (end && start !== undefined) {
-          found.push({ start, end: index + text.length });
-          start = undefined;
-        } else if (!end) {
-          start = index;
-        }
-      }
-      if (start !== undefined) {
-        found.push({ start, end: this.text.length });
-      }
-    } else if (this.language === "python") {
-      const open: Array<{ start: number; indent: number }> = [];
-      let last = 0;
-      for (const { index, 0: text, 1: indent = "", 2: definition } of this.text.matchAll(/^([ \t]*)(?:(def)\b|\S)/gm)) {
-        while (open.length > 0 && indent.length <= (open.at(-1) as { indent: number }).indent) {
-          found.push({ start: (open.pop() as { start: number }).start, end: index });
-        }
-        if (definition) {
-          open.push({ start: index, indent: indent.length });
-        }
-        last = index + text.length;
-      }
-      found.push(...open.map(({ start }) => ({ start, end: Math.max(last, this.text.length) })));
-    }
-    return found.sort((left, right) => left.start - right.start);
-  }
-
-  private readOwnNames(): Set<string> {
-    const patterns = this.isVb
-      ? [
-          /\bConst[ \t]+(\w+)/gi,
-          /\b(?:Sub|Function|Enum|Property(?:[ \t]+(?:Get|Let|Set))?)[ \t]+(\w+)/gi,
-          /(?:^|[\n:])[ \t]*(?:(?:Set|Let)[ \t]+)?(\w+)[ \t]*=/gi,
-        ]
-      : [/\b(\w+)[ \t]*(?:[-+*/|&]|\/\/)?=(?!=)/g, /\b(?:enum|class|def|struct|for|as|#define)[ \t]+(\w+)/g];
-    const names = patterns.flatMap((pattern) => Array.from(this.text.matchAll(pattern), ([, name = ""]) => name));
-    const lists = this.isVb
-      ? [/^[ \t]*(?:Dim|Private|Public|Static|Global|ReDim(?:[ \t]+Preserve)?)[ \t]+([^\n]*)/gim, /\bEnum[ \t]+\w+([\s\S]*?)\bEnd[ \t]+Enum\b/gi]
-      : [/\benum\b[^{;]*\{([^}]*)\}/g, /^[ \t]*([\w \t,()]*,[\w \t,()]*)=(?!=)/gm, /\bdef[ \t]+\w+\(([^)]*)\)/g, /\bfor[ \t]+([\w \t,()]+?)[ \t]+in\b/g];
-    for (const pattern of lists) {
-      for (const [, list = ""] of this.text.matchAll(pattern)) {
-        names.push(...Array.from(list.matchAll(/(?:^|[,\n(])[ \t]*(\w+)/g), ([, name = ""]) => name));
-      }
-    }
-    return new Set(names.map((name) => this.key(name)));
   }
 
   /** The brackets or procedure a declaration at `at` is limited to. */
@@ -412,7 +301,11 @@ class CodeChecker {
 
   /** The interface a type written in code names, or FOREIGN. Reports SOLIDWORKS types that don't exist. */
   private declaredType(written: string, at: number): TypeInfo {
-    const name = this.api.interface(written);
+    if (this.ownTypes.has(this.key(written))) {
+      return FOREIGN;
+    }
+    // #import names the smart pointer to IFoo IFooPtr.
+    const name = this.api.interface(this.language === "cpp" ? written.replace(/Ptr$/, "") : written);
     if (!name) {
       const [, prefix, bare = ""] = /^((?:SolidWorks\.Interop\.)?sldworks)\.(\w+)$/i.exec(written) ?? [];
       if (prefix && !this.api.enumeration(bare)) {
@@ -448,13 +341,16 @@ class CodeChecker {
         const element = generic && !pointer ? /^<\s*([\w.]+)\s*>$/.exec(generic)?.[1] : undefined;
         const type = element && this.api.interface(element) ? element : written;
         const isCollection = /[[(]/.test(array) || type !== written || (this.isVb && /^\([\d\sTo,]*\)$/i.test(list));
-        // `Dim x As Object` says nothing; an assignment may.
-        if (!/^(?:object|variant|dynamic|var|auto|return|new|else|case|throw|goto|await|using|namespace|in|out|ref|is|as)$/i.test(type)) {
-          const declared = generic && !pointer && type === written ? FOREIGN : this.declaredType(type, index);
-          this.setType(name, at, isCollection && declared.name ? { ...declared, isCollection } : declared, scope);
-        } else if (!/^(?:return|new|else|case|throw|goto|await|using|namespace|in|out|ref|is|as)$/i.test(type)) {
-          this.setType(name, at, { name: undefined, declared: false }, scope);
+        if (/^(?:return|new|else|case|throw|goto|await|using|namespace|in|out|ref|is|as)$/i.test(type)) {
+          continue;
         }
+        if (/^(?:object|variant|dynamic|var|auto)$/i.test(type)) {
+          // `Dim x As Object` says nothing; an assignment may.
+          this.setType(name, at, { name: undefined, declared: false }, scope);
+          continue;
+        }
+        const declared = generic && !pointer && type === written ? FOREIGN : this.declaredType(type, index);
+        this.setType(name, at, isCollection && declared.name ? { ...declared, isCollection } : declared, scope);
       }
     };
     if (this.isVb) {
@@ -496,8 +392,9 @@ class CodeChecker {
         const outer = withs.at(-1)?.type;
         const type = this.text[start] === "." ? this.follow(outer, start, "With", false) : this.chain(start)?.type;
         // The rest of this line still refers to the block around it.
-        const lineEnd = this.text.indexOf("\n", start);
-        withs.push({ type, from: lineEnd < 0 ? this.text.length : lineEnd });
+        const lineEnd = /\n|:(?!=)/g;
+        lineEnd.lastIndex = start;
+        withs.push({ type, from: lineEnd.exec(this.text)?.index ?? this.text.length });
       } else if (found.startsWith("(")) {
         // ((IFeature)expression).Member
         const cast = /[A-Za-z_][\w.]*/.exec(found + this.text.slice(at + found.length)) as RegExpExecArray;
@@ -585,9 +482,14 @@ class CodeChecker {
     // A variable that isn't declared belongs to the procedure that assigns it.
     const scope = known?.scope ?? this.scopeOf(target.at);
     const set = (type: TypeInfo): void => this.setType(target.name, target.at + 1, type, scope);
-    // (IFoo)expression, expression as IFoo, or DirectCast(expression, IFoo)
+    // The statement ends at its separator, or where a block or the bracket around it does: `using (var x = y)`.
     const separator = this.endsAtNewline ? "\n" : ";";
-    const statement = this.text.slice(target.at, at + 400).split(separator)[0] ?? "";
+    let stop = target.at;
+    while (stop < Math.min(at + 400, this.text.length) && !`${separator}{})]`.includes(this.text[stop] as string)) {
+      stop = "([".includes(this.text[stop] as string) ? this.closing(stop) : stop + 1;
+    }
+    const statement = this.text.slice(target.at, stop);
+    // (IFoo)expression, expression as IFoo, or DirectCast(expression, IFoo)
     const cast =
       /=\s*\(\s*([A-Za-z_][\w.]*)\s*\)\s*[\w(]/.exec(statement)?.[1] ??
       /\bas\s+([A-Za-z_][\w.]*)\s*$/.exec(statement)?.[1] ??
@@ -747,12 +649,16 @@ class CodeChecker {
     }
     // C# spells the accessors of properties with parameters get_X and set_X.
     const accessor = /^([gs]et|put)_(\w+)$/.exec(written);
-    const found = this.api.member(type, written) ?? (accessor ? this.api.member(type, accessor[2] as string) : undefined);
+    let found = this.api.member(type, written) ?? (accessor ? this.api.member(type, accessor[2] as string) : undefined);
+    // #import also writes GetX and PutX for the property X.
+    const imported = !found && this.language === "cpp" ? /^(?:Get|Put|PutRef)(\w+)$/.exec(written)?.[1] : undefined;
+    const property = imported ? this.api.member(type, imported) : undefined;
+    found ??= property?.isProperty ? property : undefined;
     if (!found) {
       return this.unknownMember(receiver, written, at, object);
     }
     this.checked.members.add(at);
-    const bare = this.api.member(type, written) ? written : (accessor?.[2] ?? written);
+    const bare = this.api.member(type, written) ? written : (accessor?.[2] ?? imported ?? written);
     if ((this.language === "csharp" || this.language === "cpp") && bare !== found.name) {
       this.report(at, {
         kind: "case",
@@ -916,7 +822,10 @@ class CodeChecker {
       return;
     }
     const members = owners.flatMap((owner) => this.api.member(owner, written) ?? []);
-    if (written.length > 6 && members.length > 0 && members.every(({ obsolete, supersededBy }) => obsolete && this.isOutdated(supersededBy))) {
+    // Forms and Excel have an AddItem or a PrintOut as well. FeatureCut3 is SOLIDWORKS's, and so are objects
+    // called swName, or Part as in recorded macros.
+    const isSolidWorks = /^(?:sw[A-Z]|Part\b)/.test(object) || /[A-Za-z]{6}\d$/.test(written);
+    if (isSolidWorks && members.length > 0 && members.every(({ obsolete, supersededBy }) => obsolete && this.isOutdated(supersededBy))) {
       this.report(at, {
         kind: "obsolete",
         symbol: written,
@@ -980,10 +889,8 @@ class CodeChecker {
     const isEnumType = /_e$/.test(name);
     // Without a declaration, swFeat is far more likely a variable from elsewhere than a constant.
     if (!isEnumType && (next === "." || next === "(" || !/_|[A-Z]{3}/.test(name.slice(2)))) {
-      if (next !== "." && next !== "(" && !this.objects.has(name.toLowerCase())) {
-        if (!/^swApp$/i.test(name)) {
-          this.unrecognized.add(name);
-        }
+      if (next !== "." && next !== "(" && !this.objects.has(name.toLowerCase()) && !/^swApp$/i.test(name)) {
+        this.unrecognized.add(name);
       }
       return false;
     }

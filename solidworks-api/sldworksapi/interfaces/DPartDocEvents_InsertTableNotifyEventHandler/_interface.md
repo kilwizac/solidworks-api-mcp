@@ -29,7 +29,7 @@ If developing a C++ application, use swPartInsertTableNotify to register for thi
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

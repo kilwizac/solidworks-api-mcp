@@ -35,6 +35,7 @@
  ],
  "returns": "1 if menu item is added successfully added or 0 if adding the menu item failed",
  "remarks": "If the name of a parent menu is not specified in Menu, then:\n- the menu item appears on the Tools menu below the XPress products menu item.\n- Position is ignored.\n\nMenus items are automatically created at the end of the parent menu when using ISldWorks::AddMenuItem5. Therefore, if your menu structure is created using sequential calls to SldWorks::AddMenuItem5, then all the menu items are positioned based on their order of creation.\n\nThis method is only required when a menu needs to be placed into an existing menu at a specific position.\n\nRead about Add-in Shortcut Menus.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [
   {
    "title": "Add Menu and Menu Item (C#)",

@@ -25,7 +25,7 @@ Array of intersecting solids, surfaces, and planes in this intersect feature
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## See Also
 

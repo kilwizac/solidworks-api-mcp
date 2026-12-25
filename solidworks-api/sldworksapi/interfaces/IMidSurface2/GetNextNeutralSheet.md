@@ -31,7 +31,7 @@ The sheet body returned from this method has the normal topology that you would 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SolidWork s2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

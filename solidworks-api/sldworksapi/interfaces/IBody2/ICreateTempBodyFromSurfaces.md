@@ -31,7 +31,7 @@ The first call in this process should be to IPartDoc::CreateNewBody2, so as to a
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

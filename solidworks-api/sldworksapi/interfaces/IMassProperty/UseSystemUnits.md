@@ -30,7 +30,7 @@ The default value is True. Thus, system units (meters, radians, and kilograms) a
 
 ## Availability
 
-SOLIDWORKS 2003 SP2 and later
+SOLIDWORKS 2003 SP2, Revision Number 11.2
 
 ## Examples
 

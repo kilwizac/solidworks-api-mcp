@@ -26,4 +26,4 @@ True to print to a file, false to print to a printer queue
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0

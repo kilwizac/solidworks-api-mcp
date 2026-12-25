@@ -40,7 +40,7 @@ Points will contain six (6) doubles (three (3) each for the start point and endp
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

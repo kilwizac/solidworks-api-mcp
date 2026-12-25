@@ -26,7 +26,11 @@ void GetMaterialIds(out System.Int32 PWMaterialId1, out System.Int32 PWMaterialI
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
+
+## Examples
+
+See IRenderMaterial examples.
 
 ## See Also
 

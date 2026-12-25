@@ -33,7 +33,7 @@ You can reverse the direction in which the curve is projected. This is necessary
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -26,7 +26,7 @@ Line style as defined in swLineStyles_e, -1 if not defined
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

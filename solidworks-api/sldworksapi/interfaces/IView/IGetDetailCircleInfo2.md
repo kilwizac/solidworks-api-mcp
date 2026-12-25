@@ -71,7 +71,7 @@ To get the actual text value, see IView::GetDetailCircleStrings or IView::IGetDe
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

@@ -33,7 +33,7 @@ Fraction display is valid only for unit types swINCHES or swFEETINCHES. In all o
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

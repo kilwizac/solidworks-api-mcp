@@ -29,8 +29,8 @@ If this method returns true, call IGtol::ConvertFormat to convert the Gtol to th
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 
-See the examples.
+See the IGtolFrame examples.

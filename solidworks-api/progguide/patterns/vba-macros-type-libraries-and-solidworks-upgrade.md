@@ -8,13 +8,16 @@ categories: [documents]
 
 When upgrading to a newer version of SOLIDWORKS, an existing VBA macro might fail on this line of code:
 
+```
 Set swApp = Application.SldWorks
+```
 
 with this message:
 
+```
 Compile error:
-
 Object library feature not supported
+```
 
 ## To resolve compile error:
 1. Click Tools, References in the IDE.

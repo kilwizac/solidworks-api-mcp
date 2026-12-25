@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Tables > General
 
+[Picture on the help page: DP_Tables-General.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Border - Box Border | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingGeneralTableBorderLineWeight, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingGeneralTableBorderLineWeight, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swLineWeights_e.<Value>) | See swLineWeights_e for valid options |  |

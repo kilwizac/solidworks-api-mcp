@@ -8,6 +8,8 @@ categories: [documents]
 
 Configurations settings are not supported in SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
 
+[Picture on the help page: DP_Configurations.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Add Rebuild/Save mark to new configurations | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swRebuildSaveNewConfig, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swRebuildSaveNewConfig, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Boolean value | Specifies whether to apply the Rebuild/Save mark to new configurations. |

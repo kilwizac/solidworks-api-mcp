@@ -26,7 +26,7 @@ True to update the reference plane so that it is parallel to the screen, false t
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

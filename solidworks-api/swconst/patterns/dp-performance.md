@@ -8,6 +8,8 @@ categories: [documents]
 
 The Performance tab appears only when a drawing is open.
 
+[Picture on the help page: DP_Performance.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Detailing mode - Save model data | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDetailingModeSaveModelData, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDetailingModeSaveModelData, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <OnFlag>) | Boolean value | Valid only for drawings |

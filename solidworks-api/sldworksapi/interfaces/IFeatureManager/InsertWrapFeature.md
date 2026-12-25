@@ -39,7 +39,7 @@ Use IModelDocExtension::SelectByID2 and these values to mark these selections:
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

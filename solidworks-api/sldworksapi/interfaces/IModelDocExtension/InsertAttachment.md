@@ -30,7 +30,7 @@ True if the file is inserted as an Attachment, false if not
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

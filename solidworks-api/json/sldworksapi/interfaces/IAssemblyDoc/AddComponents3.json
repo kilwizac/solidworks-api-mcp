@@ -35,6 +35,7 @@
  ],
  "returns": "Array of IComponent2 objects",
  "remarks": "Transforms contains an array of [(Names count) x 16] doubles. This parameter stores one transformation matrix of 16 doubles for each component in Names. If a component's transformation matrix is null, then the component is placed in the assembly such that the component's user-defined coordinate system coincides exactly with the default coordinate system of the assembly (no transformation). See IMathTransform for details about transformation matrices.\n\nCoordinateSystemNames contains a user-defined coordinate system name for each component in Names. If a component's user-defined coordinate system is an empty string, then the component is placed in the assembly with respect to the default coordinate system of the component.\n\nTIP: See ISldWorks::OpenDoc6 for tips on how to avoid using large amounts of memory when opening up multiple parts to add to an assembly",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Add Components (C#)",

@@ -29,7 +29,7 @@ This method returns the section lines regardless if the view is visible. If the 
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

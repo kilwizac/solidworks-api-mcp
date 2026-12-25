@@ -29,7 +29,7 @@ This method is only valid if the selected subassemblies are set to the parent co
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

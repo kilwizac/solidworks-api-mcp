@@ -26,7 +26,7 @@ True to mirror only the geometry of the feature, false to solve the entire featu
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

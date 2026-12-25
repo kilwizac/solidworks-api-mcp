@@ -25,6 +25,7 @@
  ],
  "returns": "True if the model is inserted, false if not",
  "remarks": "| If you... | Then... |\n|---|---|\n| Preselect drawing views | This method inserts the model in those predefined drawing views. |\n| Do not preselect any drawing views | This method inserts the model in all predefined views in the drawing. |\n| Specify an empty filename | SOLIDWORKS prompts the user for the desired model's filename. |\n| Specify a filename | SOLIDWORKS inserts that model into the predefined drawing views, without displaying any dialogs. |\n\nIf the model is not already open, SOLIDWORKS attempts to open it hidden.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "IDrawingDoc.ActivateView",

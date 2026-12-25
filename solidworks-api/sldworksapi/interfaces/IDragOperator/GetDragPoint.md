@@ -33,7 +33,7 @@ Unless set to another value by IDragOperator::SetDragPoint, this value is the or
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

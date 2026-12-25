@@ -34,6 +34,7 @@
  ],
  "returns": "Curve",
  "remarks": "You can use this method with IBody2::CreateRevolutionSurface to generate any surface of revolution or with IBody2::CreateExtrusionSurface to generate a tabulated cylinder.\n\nThe Props argument contains the following values:\n- DimensionControlPoints\n- Order\n- NumCtrlPoints\n- Periodicity\n\nThe length of the knots array is given by:\n\nnumKnots = NumCtrlPoints + Order\n\nThe length of the CtrlPtCoords is given by:\n\nNumCtrlPtCoord = NumCtrlPoints + DimensionControlPoints",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Create Reference Curve (C#)",

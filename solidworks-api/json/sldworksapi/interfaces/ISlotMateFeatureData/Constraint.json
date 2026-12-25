@@ -19,6 +19,8 @@
  "parameters": [],
  "returns": "Constraint option as defined in swSlotMateConstraintOptions_e",
  "remarks": "If this property is set to swSlotMateConstraintOptions_e:\n- swSlotMateConstraintOption_Distance, specify the ISlotMateFeatureData::Distance from the end of the slot where to place the component axis.\n- swSlotMateConstraintOption_Percent, specify the distance as a ISlotMateFeatureData::Percent of the slot length where to place the component axis.\n\nIf this is a slot-to-slot mate, the only valid constraints are:\n- swSlotMateConstraintOptions_e.swSlotMateConstraintOption_Free\n- swSlotMateConstraintOptions_e.swSlotMateConstraintOption_Centered\n\nTo change the endpoint from which the distance is measured, set ISlotMateFeatureData::FlipDirection to true.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
+ "example_notes": "See the ISlotMateFeatureData example.",
  "examples": [],
  "related": []
 }

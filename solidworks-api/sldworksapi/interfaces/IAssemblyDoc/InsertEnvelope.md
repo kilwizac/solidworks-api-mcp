@@ -41,7 +41,7 @@ The X, Y, Z parameters of this method are the center of the component bounding b
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## See Also
 

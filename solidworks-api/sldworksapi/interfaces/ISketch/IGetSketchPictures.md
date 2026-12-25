@@ -36,7 +36,7 @@ Call ISketch::GetSketchPictureCount before calling this method to get the value 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

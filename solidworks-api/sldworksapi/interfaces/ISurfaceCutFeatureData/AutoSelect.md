@@ -34,7 +34,7 @@ See Accessing Selections that Define Features for additional details.
 
 ## Availability
 
-SOLIDWORKS 2013 SP1 and later
+SOLIDWORKS 2013 SP1, Revision Number 21.1
 
 ## Examples
 

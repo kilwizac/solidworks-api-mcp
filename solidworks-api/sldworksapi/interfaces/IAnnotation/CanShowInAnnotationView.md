@@ -33,7 +33,7 @@ Use IFeature::Name to get the name of the annotation view. See the examples for 
 
 ## Availability
 
-SOLIDWORKS 2015 SP1 and later
+SOLIDWORKS 2015 SP1, Revision Number 23.1
 
 ## Examples
 

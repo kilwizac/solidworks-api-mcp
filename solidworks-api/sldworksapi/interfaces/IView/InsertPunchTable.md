@@ -62,7 +62,7 @@ Specify a StartValue that matches the table you want to create. For example, to 
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

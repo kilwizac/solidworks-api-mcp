@@ -34,7 +34,7 @@ This method is designed to be used with body-related edges, not reference curve 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -26,4 +26,4 @@ True to reverse the direction of this simulation spring feature, false to not
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

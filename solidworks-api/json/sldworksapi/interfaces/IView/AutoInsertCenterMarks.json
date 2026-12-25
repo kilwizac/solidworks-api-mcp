@@ -64,6 +64,7 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "Call this method on each active view in which you want to insert center marks.\n\nBefore calling this method:\n1. Call IDrawingDoc::ActivateView with the name of the view to activate.\n2. Call IDrawingDoc::ActiveDrawingView to get a handle on the activated view.\n\nCall IDrawingDoc::InsertCenterMark3 if you want to insert one center mark in one view.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [],
  "related": [
   "IView.GetCenterMarkCount2",

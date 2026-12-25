@@ -33,7 +33,7 @@ See the SOLIDWORKS Help for more information about the advanced properties of sp
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

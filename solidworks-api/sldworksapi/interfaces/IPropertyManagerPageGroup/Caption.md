@@ -30,4 +30,4 @@ See IPropertyManagerPage2::AddGroupBox or IPropertyManagerPage2::IAddGroupBox to
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13.2

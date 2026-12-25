@@ -38,7 +38,7 @@ The value returned by this method does not include this cosmetic thread, which i
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

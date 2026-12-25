@@ -23,6 +23,7 @@
  ],
  "returns": "Temporary sheet body",
  "remarks": "The array of curves represents all of the curves required to add the appropriate trimming loops to the surface. An empty entry in the array represents the separation between loops.\n\nThe curves supplied are assumed to lie on the surface. If the curves are 2D curves, then they should be created using this surface.\n\nIf your application is creating a trimmed sheet body from a periodic surface without trimming curves, then the curve array must contain one entry: null or Nothing.\n\nIf your application uses ISurface::CreateTrimmedSheet, then your application must also use ICurve::CreateTrimmedCurve2 for the curves created by IModeler::CreateArc or IModeler::ICreateArc and IModeler::CreateLine or IModeler::ICreateLine.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [
   {
    "title": "Create Temporary Extruded Body (C#)",

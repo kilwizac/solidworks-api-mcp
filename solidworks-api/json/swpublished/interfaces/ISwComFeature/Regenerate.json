@@ -34,6 +34,7 @@
  ],
  "returns": "Any one of the following values:\n- True if the rebuild is successful (independent and modify)\n- False if the rebuild failed\n- String, as displayed in an error message to the user (see Remarks)\n- Body, if a body was created",
  "remarks": "This method is required.\n\nExamples of string return values:\n- VBA\n  swmRebuild = \"Macro feature output error message\"\n- C++ COM\n  CComBSTR bMsg = _T(\"Macro feature output error message\");\n  _variant_t vBSTRRet = bMsg;\n  *retval = vBSTRRet;\n- C#\n  functionReturnValue = \"Macro feature output error message\";\n  return functionReturnValue;\n- VB.NET\n  Regenerate = \"Macro feature output error message\"\n\nSee Exposed COM DLL or Executable and Macro Features and Overview of Macro Features for more information.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [],
  "related": []
 }

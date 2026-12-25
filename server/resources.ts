@@ -1,6 +1,6 @@
-import type { DataStoreLike } from "./store";
+import type { Pages } from "./pages";
+import type { DataStore } from "./store";
 import { suggestNames } from "./suggest";
-import type { SolidWorksTools } from "./tools";
 import { asRecord, getString } from "./util";
 
 const URI_PREFIX = "solidworks://docs/";
@@ -15,13 +15,14 @@ const MAX_COMPLETIONS = 100;
  */
 export class DocResources {
   constructor(
-    private readonly store: DataStoreLike,
-    private readonly tools: SolidWorksTools,
+    private readonly store: DataStore,
+    private readonly pages: Pages,
   ) {}
 
   list(): Record<string, unknown> {
-    const guides = (this.store.page_ids?.() ?? [])
-      .map((id) => this.store.resolve_page?.(id)?.doc)
+    const guides = this.store
+      .pageIds()
+      .map((id) => this.store.page(id)?.doc)
       .filter((doc) => doc?.type === "pattern");
     return {
       resources: guides.map((doc) => ({
@@ -40,7 +41,7 @@ export class DocResources {
         {
           uriTemplate: URI_TEMPLATE,
           name: "solidworks-page",
-          title: "SolidWorks API page",
+          title: "SOLIDWORKS API page",
           description:
             "Any documentation page: an interface with all its members ('ISketchManager'), a member " +
             "('IModelDocExtension.SelectByID2'), an enum ('swSelectType_e') or a guide.",
@@ -61,18 +62,19 @@ export class DocResources {
     } catch {
       return null;
     }
-    const page = this.tools.page(id);
+    const page = this.pages.read(id);
     return page ? { contents: [{ uri, mimeType: MIME_TYPE, text: page.content }] } : null;
   }
 
-  /** Page ids matching what has been typed so far, or null if `params` names nothing completable. */
+  /** Page ids matching what has been typed so far, or null if `params` asks for nothing completable. */
   complete(params: Record<string, unknown>): Record<string, unknown> | null {
     const ref = asRecord(params.ref);
     const argument = asRecord(params.argument);
-    if (ref.type !== "ref/resource" || ref.uri !== URI_TEMPLATE || argument.name !== "id") {
+    const { name, value } = argument;
+    if (ref.type !== "ref/resource" || ref.uri !== URI_TEMPLATE || name !== "id" || typeof value !== "string") {
       return null;
     }
-    const matches = this.matchingIds(getString(argument.value).trim());
+    const matches = this.matchingIds(value.trim());
     return {
       completion: {
         values: matches.slice(0, MAX_COMPLETIONS),
@@ -84,7 +86,7 @@ export class DocResources {
 
   /** Ids starting with `typed`, then ids containing it, then close spellings; shorter ones first. */
   private matchingIds(typed: string): string[] {
-    const ids = this.store.page_ids?.() ?? [];
+    const ids = this.store.pageIds();
     const needle = typed.toLowerCase();
     const starting: string[] = [];
     const containing: string[] = [];

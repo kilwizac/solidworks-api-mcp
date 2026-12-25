@@ -81,7 +81,7 @@ When using cut or cavity features that result in multiple bodies, you cannot sel
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

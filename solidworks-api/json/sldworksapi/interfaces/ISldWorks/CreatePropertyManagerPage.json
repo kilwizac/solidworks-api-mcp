@@ -41,6 +41,8 @@
  ],
  "returns": "PropertyManager page",
  "remarks": "Specify swPropertyManagerPageOptions_e.swPropertyManagerOptions_LockedPage in the Options parameter when you create your PropertyManager page. It is important that when a handler (such as IPropertyManagerPage2Handler5::OnButtonPress or IPropertyManagerPage2Handler5::OnClose) is finished and control returns to SOLIDWORKS that the PropertyManager page is still there. If the PropertyManager page is not there, SOLIDWORKS might crash. Some methods try to close the PropertyManager page, but you can avoid this scenario by creating the PropertyManager page as Locked.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
+ "example_notes": "See the IPropertyManagerPage2 examples.",
  "examples": [
   {
    "title": "Cut Body In Half Using Macro Feature (VBA)",

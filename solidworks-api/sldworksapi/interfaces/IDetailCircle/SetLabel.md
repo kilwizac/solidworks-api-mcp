@@ -33,7 +33,7 @@ Setting the detail circle label also updates the detail view label.
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision Number 12.1
 
 ## See Also
 

@@ -38,7 +38,7 @@ If the loop is a singular loop, use ILoop2::IGetVertices to get its position (a 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

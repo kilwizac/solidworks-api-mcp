@@ -50,7 +50,7 @@ For a curve of type swCurveTypes_e::TRIMMED_TYPE, the number of derivatives is d
 
 ## Availability
 
-SOLIDWORKS 2007 SP5 and later
+SOLIDWORKS 2007 SP5, Revision Number 15.5
 
 ## See Also
 

@@ -29,11 +29,11 @@ This method returns the face in the space of the sketch or drawing view. You sho
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 
-See the examples.
+See the ISketchHatch examples.
 
 ## See Also
 

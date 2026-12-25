@@ -30,4 +30,4 @@ True if the equation is suppressed, false if not
 
 ## Availability
 
-SOLIDWORKS 2001Plus and later
+SOLIDWORKS 2001Plus, Revision Number 10.0

@@ -31,7 +31,7 @@ This method does not apply search criteria or look in the current working direct
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

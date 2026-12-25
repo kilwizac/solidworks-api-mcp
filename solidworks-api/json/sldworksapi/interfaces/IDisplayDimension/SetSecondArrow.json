@@ -28,6 +28,7 @@
  ],
  "returns": "",
  "remarks": "For diameter dimensions, the second outside arrow is the arrow that appears on the opposite side of the arc from the dimension text. This occurs only when the text is outside of the arc.\n\nDisplay of this arrow is optional, and is controlled by a value stored in one of two places: on the owning document or on the individual display dimension. This method allows you to determine which setting to use: the document default or the value specified in the secondArrow argument.\n\nThe UseDoc argument indicates whether to use the document default setting for second arrows. If it is false, then the SecondArrow argument indicates whether or not the second arrow is enabled.\n\nUse IDisplayDimension::GetUseDocSecondArrow and IDisplayDimension::GetSecondArrow to get the current values for these settings.\n\nThis method applies to only diameter dimensions. If you execute this method with any other types of dimensions, SOLIDWORKS returns false.\n\nAfter using this method, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window to see your changes.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "IDisplayDimension.ArrowSide"

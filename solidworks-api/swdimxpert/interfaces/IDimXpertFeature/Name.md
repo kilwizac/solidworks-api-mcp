@@ -26,10 +26,10 @@ Name of DimXpert feature
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 
-- [Get DimXpert Display Dimensions and Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_CSharp.htm)
-- [Get DimXpert Display Dimensions and Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VBNET.htm)
-- [Get DimXpert Display Dimensions and Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VB.htm)
+- [Get DimXpert Display Dimensions and Feature (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_CSharp.htm)
+- [Get DimXpert Display Dimensions and Feature (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VBNET.htm)
+- [Get DimXpert Display Dimensions and Feature (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VB.htm)

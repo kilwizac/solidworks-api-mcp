@@ -26,7 +26,7 @@ True if projection arrow is visible, false if not
 
 ## Availability
 
-SOLIDWORKS 2009 SP3 and later
+SOLIDWORKS 2009 SP03, Revision Number 17.3
 
 ## Examples
 

@@ -49,4 +49,4 @@ NOTE: Setting the degree of tessellation to a higher value results in:
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

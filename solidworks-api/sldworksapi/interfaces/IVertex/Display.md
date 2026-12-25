@@ -39,7 +39,7 @@ void Display(ModelDoc2 TopDoc, System.Int32 Color, System.Double Scale, System.B
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

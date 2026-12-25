@@ -29,7 +29,7 @@ Call this method before calling ISketch::IGetSketchRegions to get the size of th
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

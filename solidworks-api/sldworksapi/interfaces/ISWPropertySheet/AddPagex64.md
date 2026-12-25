@@ -33,7 +33,7 @@ This method is only available through early binding and with 64-bit versions of 
 
 ## Availability
 
-SOLIDWORKS 2010 SP1 and later
+SOLIDWORKS 2010 SP01, Revision Number 18.1
 
 ## See Also
 

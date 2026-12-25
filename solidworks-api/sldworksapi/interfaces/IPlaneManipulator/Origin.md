@@ -30,4 +30,4 @@ If a plane with a manipulator is already displayed, then do not set a new normal
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0

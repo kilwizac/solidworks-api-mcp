@@ -37,7 +37,7 @@ If GeometryRef is set to true, then select a geometry reference before calling t
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## See Also
 

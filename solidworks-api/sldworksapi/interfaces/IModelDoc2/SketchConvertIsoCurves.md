@@ -28,7 +28,7 @@ void SketchConvertIsoCurves(System.Double PercentRatio, System.Boolean VORuDir, 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

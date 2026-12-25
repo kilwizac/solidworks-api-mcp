@@ -32,6 +32,7 @@
  ],
  "returns": "True if successful, false if not (see Remarks)",
  "remarks": "This method only works for assemblies that are opened in Large Design Review mode.\n\nTo open an assembly in Large Design Review mode:\n1. Call ISldWorks::GetOpenDocSpec to create an instance of IDocumentSpecification.\n2. Set IDocumentSpecification::ViewOnly to true.\n3. Call ISldWorks::OpenDoc7, passing it the instance of IDocumentSpecification.\n\nBefore calling this method, call IModelDocExtension::SelectByID2 to select the components that you want to open.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [
   {
    "title": "Open Assembly in Large Design Review Mode (VBA)",

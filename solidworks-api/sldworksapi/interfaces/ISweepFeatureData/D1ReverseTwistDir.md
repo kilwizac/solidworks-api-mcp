@@ -32,11 +32,11 @@ This property reverses the twist in Direction 1 of a bidirectional sweep.
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the examples.
+See the ISweepFeatureData examples.
 
 ## See Also
 

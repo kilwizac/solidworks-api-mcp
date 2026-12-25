@@ -29,7 +29,7 @@ Most of the time, the return value is the vector from the camera position to the
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## See Also
 

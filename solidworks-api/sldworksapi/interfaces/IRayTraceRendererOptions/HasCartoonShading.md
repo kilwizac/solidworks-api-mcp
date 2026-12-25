@@ -36,7 +36,7 @@ This property is only available when IRayTraceRendererOptions::ContourCartoonRen
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## See Also
 

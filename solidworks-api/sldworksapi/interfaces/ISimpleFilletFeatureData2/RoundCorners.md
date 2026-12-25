@@ -30,4 +30,8 @@ This property is valid only if ISimpleFilletFeatureData2::CurvatureContinuous is
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
+
+## Examples
+
+See ISimpleFilletFeatureData2 examples.

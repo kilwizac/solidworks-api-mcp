@@ -33,7 +33,7 @@ Use IDimPatternFeatureData::GetInstanceCount to get the number of pattern instan
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

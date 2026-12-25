@@ -32,8 +32,8 @@ The height is in dialog-box units. You can convert these values to screen units 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPageCombobox examples.

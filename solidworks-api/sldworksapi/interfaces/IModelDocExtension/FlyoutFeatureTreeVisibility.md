@@ -26,7 +26,7 @@ State of the flyout FeatureManager design tree as defined in swFeatureTreeState_
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## Examples
 

@@ -37,7 +37,7 @@ NOTE: You cannot delete a column containing the dimensions of a parent sketch or
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

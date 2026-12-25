@@ -29,7 +29,7 @@ SOLIDWORKS Costing and its API are only available in SOLIDWORKS Professional and
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS API 2013 FCS, Revision Number 21.0
 
 ## Examples
 

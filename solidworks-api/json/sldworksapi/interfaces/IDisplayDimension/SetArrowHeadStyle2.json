@@ -33,6 +33,7 @@
  ],
  "returns": "True if the arrowhead styles are set, false if not",
  "remarks": "The arrowhead style for a display dimension is controlled by a value stored in one of two places: on the owning document or on the individual display dimension. Use IDisplayDimension::GetUseDocArrowHeadStyle and IDisplayDimension::GetArrowHeadStyle2 to get the current values for these settings.\n\nSetting UseDoc to True indicates that the document default setting for arrowhead style should be used, and Style1 and Style2 will be ignored.\n\nAfter using this method, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window to see your changes.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": []
 }

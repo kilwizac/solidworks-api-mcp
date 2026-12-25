@@ -36,7 +36,7 @@ This method is only available through early binding and with 64-bit versions of 
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

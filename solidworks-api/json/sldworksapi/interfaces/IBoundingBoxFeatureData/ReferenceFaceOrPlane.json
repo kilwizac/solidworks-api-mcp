@@ -19,6 +19,8 @@
  "parameters": [],
  "returns": "Fit type as defined in swGlobalBoundingBoxFitOptions_e",
  "remarks": "If this property is set to:\n- swGlobalBoundingBoxFitOptions_e.swBoundingBoxType_CustomPlane, then select a face or plane using IModelDocExtension::SelectByRay with TypeWanted set to swSelectType_e.swSelFACES before calling this method.\n\n- swGlobalBoundingBoxFitOptions_e.swBoundingBoxType_CustomCoordSys, then use IBoundingBoxFeatureData::CoordinateSystem to specify the reference coordinate system and use IBoundingBoxFeatureData::lwtaDirectionType to specify the length, width, thickness, or axis direction mapping with respect to the reference coordinate system.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
+ "example_notes": "See the IBoundingBoxFeatureData example.",
  "examples": [],
  "related": [
   "IBoundingBoxFeatureData.PlanarEntity"

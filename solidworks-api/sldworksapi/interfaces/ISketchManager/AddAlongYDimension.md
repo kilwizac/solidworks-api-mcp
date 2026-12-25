@@ -35,7 +35,7 @@ This method works only for 3D sketches in edit mode, and the display dimension i
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

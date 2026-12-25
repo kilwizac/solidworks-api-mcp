@@ -25,7 +25,7 @@ IExtrudeFeatureData2::AccessSelections or IExtrudeFeatureData2::IAccessSelection
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -34,7 +34,7 @@ The bitmap should be 16 colors and 16 x 18 (width x height) pixels. Any portions
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

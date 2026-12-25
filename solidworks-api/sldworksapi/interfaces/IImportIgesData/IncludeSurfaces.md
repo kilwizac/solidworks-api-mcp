@@ -30,7 +30,7 @@ To import curves, use IImportIgesData::IncludeCurves and IImportIgesData::Curves
 
 ## Availability
 
-SOLIDWORKS 2005 SP3 and later
+SOLIDWORKS 2005 SP3, Revision Number 13.3
 
 ## Examples
 

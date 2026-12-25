@@ -41,7 +41,7 @@ To construct a solid body from bounded surfaces, call IPartDoc::ICreateNewBody2 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

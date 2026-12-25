@@ -17,7 +17,7 @@ See Using PropertyManagerPage2 and the Related Objects for more information. See
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2 examples.
 
 ## Accessors
 

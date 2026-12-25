@@ -10,7 +10,9 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the dialog corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the dialog but are now obsolete.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comments |
+[Picture on the help page: DP_Tables-BillOfMaterials.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comments |
 |---|---|---|---|
 | Border - Box Border | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBillOfMaterialBorderLineWeight, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBillOfMaterialBorderLineWeight, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swLineWeights_e.<Value>) | See swLineWeights_e for valid options |  |
 | Border - Grid Border | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBillOfMaterialGridLineWeight, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBillOfMaterialGridLineWeight, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swLineWeights_e.<Value>) | See swLineWeights_e for valid options |  |

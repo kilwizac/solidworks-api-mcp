@@ -29,4 +29,4 @@ If developing a C++ application, use swDrawingViewPositionChange to register for
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

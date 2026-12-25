@@ -32,8 +32,8 @@ The restitution coefficient is the ratio of relative velocities of two elastic s
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 
-See the examples.
+See the ISimulation3DContactFeatureData examples.

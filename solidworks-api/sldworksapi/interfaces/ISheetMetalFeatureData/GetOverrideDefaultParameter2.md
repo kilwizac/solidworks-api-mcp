@@ -34,7 +34,7 @@ This property is only valid for multibody sheet metal parts created in SOLIDWORK
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

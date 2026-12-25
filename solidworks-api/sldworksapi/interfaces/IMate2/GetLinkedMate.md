@@ -29,4 +29,4 @@ This mate and its linked mate are siblings in a Hole Set, which is defined as tw
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0

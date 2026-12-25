@@ -29,7 +29,7 @@ Call this method before calling IDimension::IGetReferencePoints.
 
 ## Availability
 
-SOLIDWORKS 2004 and later
+SOLIDWORKS 2004 Revision Number 12.0
 
 ## See Also
 

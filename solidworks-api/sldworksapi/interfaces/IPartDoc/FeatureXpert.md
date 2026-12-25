@@ -25,11 +25,13 @@ FeatureXpert works behind the scenes to resolve feature errors in constant radiu
 
 You must enable the FeatureXpert system option before using this method:
 
+```
 swApp.SetUserPreferenceToggle swUserEnableAutoFix, True
+```
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

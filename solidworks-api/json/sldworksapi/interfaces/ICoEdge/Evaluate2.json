@@ -28,7 +28,8 @@
   }
  ],
  "returns": "Array of doubles (see Remarks)",
- "remarks": "The tangency vector is defined to be in the direction of the coedge.\n\nThe format of the return value is an array of (NumberOfDerivatives + 1) * 3 doubles:\n\n[evaluated point], [evaluated derivative 1],...[evaluated derivative NumberOfDerivatives]\n\nIn pseudo mathematical notation, this can be written as:\n\nP(t) P(t)/dt P(t)/dtdt..........\n\nIn terms of the number of derivatives that can be returned for a curve type, you could write:\n\n| Curve type | Maximum number of derivatives |\n|---|---|\n| Line/circle/ellipse | 2 |\n| Intersection curve | 2 |\n| Constant parameter line | Determined by underlying surface |\n| SP-curve | 2 |\n| B-curve | Any number |\n\nwhere the curve type is from ICurve::Identity.\n\nFor a curve of type swCurveTypes_e::TRIMMED_TYPE, the number of derivatives is determined by the base curve as obtained from ICurve::GetBaseCurve.",
+ "remarks": "The tangency vector is defined to be in the direction of the coedge.\n\nThe format of the return value is an array of (NumberOfDerivatives + 1) * 3 doubles:\n\n[evaluated point], [evaluated derivative 1],...[evaluated derivative NumberOfDerivatives]\n\nIn pseudo mathematical notation, this can be written as:\n\n```\n    P(t)  P(t)/dt  P(t)/dtdt ..........\n```\n\nIn terms of the number of derivatives that can be returned for a curve type, you could write:\n\n| Curve type | Maximum number of derivatives |\n|---|---|\n| Line/circle/ellipse | 2 |\n| Intersection curve | 2 |\n| Constant parameter line | Determined by underlying surface |\n| SP-curve | 2 |\n| B-curve | Any number |\n\nwhere the curve type is from ICurve::Identity.\n\nFor a curve of type swCurveTypes_e::TRIMMED_TYPE, the number of derivatives is determined by the base curve as obtained from ICurve::GetBaseCurve.",
+ "availability": "SOLIDWORKS 2007 SP5, Revision Number 15.5",
  "examples": [],
  "related": [
   "ICoEdge.IEvaluate2",

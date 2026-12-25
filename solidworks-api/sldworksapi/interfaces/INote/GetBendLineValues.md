@@ -35,7 +35,7 @@ True if the note is a bend note, false if not
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SolidWorisk 2007 SP2, Revision Number 15.2
 
 ## Examples
 

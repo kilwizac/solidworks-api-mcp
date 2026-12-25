@@ -71,7 +71,7 @@ End Sub
 
 ## Availability
 
-SOLIDWORKS 2025 SP1 and later
+Listed as new in SOLIDWORKS 2025 SP1 by the release notes.
 
 ## Examples
 

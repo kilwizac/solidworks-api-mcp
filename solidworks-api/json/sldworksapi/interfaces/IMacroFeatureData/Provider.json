@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Error message",
  "remarks": "This property allows you to replace the generic error message that appears in the What's Wrong dialog with a more detailed error message when this non-embedded macro feature fails to load or rebuild due to missing files.\n\nPossible causes of macro feature rebuild failure:\n- The model contains this COM-based macro feature, but the rebuild, edit, and security callbacks exist in an add-in that SOLIDWORKS cannot locate.\n- The model references this non-embedded macro feature which exists in a VBA macro that SOLIDWORKS cannot locate.\n- Third-party DLLs, add-in files, or other files associated with this non-embedded macro feature are missing.\n\nNOTE: All files required by embedded macro features are serialized with the model, so File not found errors do not occur for embedded macros, and this property need not be set for them.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [],
  "related": [
   "IMacroFeatureData.EmbedMacroFile",

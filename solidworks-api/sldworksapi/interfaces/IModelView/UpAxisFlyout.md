@@ -26,4 +26,4 @@ Up axis flyout option as defined by swViewOrientationUpAxisFlyout_e
 
 ## Availability
 
-SOLIDWORKS 2026 SP1 and later
+SOLIDWORKS 2026 SP01, Revision Number 34.1

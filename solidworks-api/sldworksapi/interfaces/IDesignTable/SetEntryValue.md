@@ -32,7 +32,7 @@ This method lets you change the data type from text to general and from general 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

@@ -33,7 +33,7 @@ To change the currently active layer, use ILayerMgr::SetCurrentLayer.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

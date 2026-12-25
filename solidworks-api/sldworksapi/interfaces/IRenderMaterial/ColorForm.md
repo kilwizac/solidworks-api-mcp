@@ -30,4 +30,4 @@ For example, blue glass is defined by two colors. To see the corresponding user-
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

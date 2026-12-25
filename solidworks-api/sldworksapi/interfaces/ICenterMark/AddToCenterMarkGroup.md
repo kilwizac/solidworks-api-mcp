@@ -31,7 +31,7 @@ To determine if a center mark is in a center mark set, use ICenterMark::IsGroupe
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## See Also
 

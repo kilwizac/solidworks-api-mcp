@@ -25,4 +25,4 @@ If developing a C++ application, use swPropertySheetDestroyNotify to register fo
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

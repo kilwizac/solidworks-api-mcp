@@ -26,4 +26,8 @@ Edit balloon option as specified in swEditBalloonOption_e; valid only if IAutoBa
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
+
+## Examples
+
+See IAutoBalloonOptions examples.

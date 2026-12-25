@@ -27,4 +27,4 @@ If developing a C++ application, use swAppReferencedFilePreNotify to register fo
 
 ## Availability
 
-SOLIDWORKS 2005 SP1 and later
+SOLIDWORKS 2005 SP1, Revision Number 13.1

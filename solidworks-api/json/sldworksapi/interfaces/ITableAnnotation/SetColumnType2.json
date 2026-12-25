@@ -33,6 +33,7 @@
  ],
  "returns": "True if column type is set, false if not",
  "remarks": "The index for both rows and columns is 0-based.\n\nWhen you set a column type, the title is automatically changed to match that column type. If you change the column type to be a custom property column, then the column title is empty and you must set the column title using ITableAnnotation::SetColumnTitle2.\n\nA BOM table column cannot be changed to a Quantity type column in the SOLIDWORKS Design user interface. This method is consistent with the user interface.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Insert Column in BOM Table (VBA)",

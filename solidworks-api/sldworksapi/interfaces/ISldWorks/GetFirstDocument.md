@@ -29,7 +29,7 @@ If the document first opened is an assembly, then this method returns the name o
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1998319
 
 ## Examples
 

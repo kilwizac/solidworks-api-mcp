@@ -25,7 +25,7 @@ Number of parallel face pairs from the original part body
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

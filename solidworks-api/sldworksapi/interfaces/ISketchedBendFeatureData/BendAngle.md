@@ -26,10 +26,10 @@ System.Double BendAngle {get; set;}
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2001 SP2, Revision Number 9.2
 
 ## Examples
 
-See the examples.
+See the ISketchedBendFeatureData::OverrideValue examples.
 
 - [Change Bend Radius of Sketched Bend (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm)

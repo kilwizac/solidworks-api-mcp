@@ -29,7 +29,7 @@ This method obtains the owning IAnnotation object for this INote object. The IAn
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

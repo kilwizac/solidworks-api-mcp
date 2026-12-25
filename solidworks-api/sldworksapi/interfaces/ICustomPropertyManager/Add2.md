@@ -33,7 +33,7 @@ System.Int32 Add2(System.String FieldName, System.Int32 FieldType, System.String
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

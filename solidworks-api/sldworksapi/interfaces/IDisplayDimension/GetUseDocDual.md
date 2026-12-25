@@ -29,7 +29,7 @@ Use IDisplayDimension::SetDual to set the dual dimension's top, bottom, right, o
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

@@ -29,4 +29,4 @@ The update stamp is not changed if the features contributing to the body geometr
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

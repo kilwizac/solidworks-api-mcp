@@ -26,7 +26,7 @@ Pitch
 
 ## Availability
 
-SOLIDWORKS 2009 SP4 and later
+SOLIDWORKS 2009 SP4, Revision Number 17.4
 
 ## Examples
 

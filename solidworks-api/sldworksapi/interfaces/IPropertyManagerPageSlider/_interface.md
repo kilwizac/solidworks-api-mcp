@@ -17,7 +17,7 @@ See Using PropertyManagerPage2 and the Related Objects for more information.
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2 examples.
 
 - [Set Up PropertyManager Page Slider Control (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Up_PropertyManager_Page_Slider_Control_Example_CPlusPlus_COM.htm)
 

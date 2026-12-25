@@ -26,11 +26,11 @@ Number of instances in Direction 1
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2001 SP2, Revision Number 9.2
 
 ## Examples
 
-See the example.
+See the ILocalCircularPatternFeatureData example.
 
 ## See Also
 

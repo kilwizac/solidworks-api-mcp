@@ -43,6 +43,7 @@
  ],
  "returns": "Feature",
  "remarks": "Specify:\n- coordinates for the input points in system units in a .sldptab or .txt file for FileName.\n  - or -\n- input points in system units in PointVar. Because each point has two coordinates (x, y), the size of PointVar is (2 x number_of_points).\n\nThis method requires selecting the input entities using these selection marks:\n\n| Input entity | Mark |\n|---|---|\n| Seed feature | 4 |\n| Coordinate system | 16 |\n| Reference point | 32 |\n| Seed face | 128 |\n| Seed body | 256 |\n\nIf UseCentroid is false, then you must specify a reference point.\n\nSee the SOLIDWORKS Help for more information about table-driven patterns.",
+ "availability": "SOLIDWORKS 2017 FCS, Revision Number 25.0",
  "examples": [],
  "related": []
 }

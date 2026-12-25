@@ -36,4 +36,4 @@ NOTE: Use only the following IAnimation property and method with ISimulation::An
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

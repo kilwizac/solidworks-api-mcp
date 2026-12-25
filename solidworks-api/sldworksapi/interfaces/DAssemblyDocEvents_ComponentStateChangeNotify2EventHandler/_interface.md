@@ -37,4 +37,4 @@ When a component is resolved or unsuppressed, its model document becomes availab
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1

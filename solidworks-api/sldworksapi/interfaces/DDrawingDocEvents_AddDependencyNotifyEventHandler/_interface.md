@@ -27,4 +27,4 @@ If developing a C++ application, use swDrawingAddDepndencyNotify to register for
 
 ## Availability
 
-SOLIDWORKS 2026 SP3 and later
+SOLIDWORKS 2026 SP03, Revision Number 34.3

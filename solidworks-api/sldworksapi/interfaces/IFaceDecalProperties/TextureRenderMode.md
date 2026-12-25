@@ -28,4 +28,8 @@ Render mode of the texture of the decal:
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
+
+## Examples
+
+See IFaceDecalProperties examples.

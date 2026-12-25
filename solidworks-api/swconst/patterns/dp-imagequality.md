@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Image Quality
 
+[Picture on the help page: DP_ImageQuality.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Shaded and draft quality HLR/HLV resolution - Quality | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swImageQualityShaded, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swImageQualityShaded, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swImageQualityShaded_e.<Value>) | See swImageQualityShaded_e for valid options | Specifies the tessellation of cylindrical surfaces for shaded rendering output |

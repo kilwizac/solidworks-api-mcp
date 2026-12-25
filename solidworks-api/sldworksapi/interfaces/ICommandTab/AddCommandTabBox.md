@@ -31,7 +31,7 @@ The CommandManager tab box is not immediately visible. You must first add button
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

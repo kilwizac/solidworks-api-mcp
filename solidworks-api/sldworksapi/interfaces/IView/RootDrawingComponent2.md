@@ -34,4 +34,4 @@ For all drawing views except section views, this property returns the root drawi
 
 ## Availability
 
-SOLIDWORKS 2026 SP2 and later
+SOLIDWORKS 2026 SP02, Revision Number 34.2

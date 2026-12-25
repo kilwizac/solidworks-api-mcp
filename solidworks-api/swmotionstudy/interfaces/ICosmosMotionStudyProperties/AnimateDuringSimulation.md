@@ -26,8 +26,8 @@ True to show the motion during the calculation of the simulation, false to not a
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 
-- [Get Study Properties and Results (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_COSMOSMotion_Motion_Study_Properties_and_Results_Example_VB.htm)
+- [Get Study Properties and Results (VBA)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Get_COSMOSMotion_Motion_Study_Properties_and_Results_Example_VB.htm)

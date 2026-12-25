@@ -24,6 +24,7 @@
  ],
  "returns": "True if BOM table is successfully sorted, false if not",
  "remarks": "Before calling this method, you must:\n1. Set IBomTableSortData::SaveCurrentSortParameters to true to indicate that the sort settings should be saved in the BOM table in the drawing.\n2. IBomTableAnnotation::Sort to actually save the sort settings in the BOM table in the drawing.\n3. IBomTableAnnotation::GetBomTableSortData to populate SortData.\n\nSee Sorting Tables for more information.",
+ "availability": "SOLIDWORKS 2014 FCS, Revision Number 22.0",
  "examples": [
   {
    "title": "Sort Table (VBA)",

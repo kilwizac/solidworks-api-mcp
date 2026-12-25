@@ -17,9 +17,9 @@ This interface is the base class for three types of annotation interface: IDimXp
 
 ## Examples
 
-- [Get DimXpert Tolerance Example (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Tolerance_Example_VB.htm)
-- [Get DimXpert Tolerance Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Tolerance_Example_VBNET.htm)
-- [Get DimXpert Features and Annotations Example (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Features_and_Annotations_in_a_Model_Example_CSharp.htm)
+- [Get DimXpert Tolerance Example (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Tolerance_Example_VB.htm)
+- [Get DimXpert Tolerance Example (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Tolerance_Example_VBNET.htm)
+- [Get DimXpert Features and Annotations Example (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Features_and_Annotations_in_a_Model_Example_CSharp.htm)
 
 ## Accessors
 

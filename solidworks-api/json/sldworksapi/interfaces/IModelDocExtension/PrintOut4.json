@@ -34,6 +34,7 @@
  ],
  "returns": "",
  "remarks": "This method supports printing parts, assemblies, and both single and multisheet drawings.\n\nBefore calling this method:\n1. Call IModelDocExtension::GetPrintSpecification to get the IPrintSpecification object for this document.\n2. Set IPrintSpecification::PrintToFile to:\n   - true to print to PrintFileName.\n   - false to print to Printer.\n3. Set other properties on the IPrintSpecification object.\n4. Use the IPrintSpecification object to specify PrintSpecification.\n\nIf Printer, PrintFileName, and PrintSpecification are not specified, then this method prints to the default printer specified by IModelDoc2::Printer.",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Print Drawing (VBA)",

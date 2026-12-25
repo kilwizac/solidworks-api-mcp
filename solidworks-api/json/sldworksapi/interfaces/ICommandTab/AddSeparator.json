@@ -28,6 +28,7 @@
  ],
  "returns": "New CommandManager tab box",
  "remarks": "The specified CommandManager tab is split into two. The left side is the original CommandManager tab box, and the right side is the new CommandManager tab box. The first button on the new CommandManager tab box is the button specified by CommandID.\n\nIf the CommandManager tab box has multiple commands with the same CommandID, then a separator is added before the first matching CommandID.\n\nYou can get the CommandID using ICommandGroup::CommandID or ICommandGroup::ToolbarId after calling ICommandGroup::Activate.",
+ "availability": "SOLIDWORKS 2008 FCS, Revision Number 16.0",
  "examples": [
   {
    "title": "Create CommandManager Tab and Tab Boxes (VB.NET)",

@@ -38,7 +38,7 @@ If the section view contains only one section and you specify 1 for Index, then 
 
 ## Availability
 
-SOLIDWORKS 2015 SP2 and later
+SOLIDWORKS 2015 SP2, Revision Number 23.2
 
 ## Examples
 

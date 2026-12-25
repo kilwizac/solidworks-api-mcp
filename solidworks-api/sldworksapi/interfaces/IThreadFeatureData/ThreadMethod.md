@@ -26,8 +26,8 @@ Thread method as defined in swThreadMethod_e; default is swThreadMethod_e.swThre
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the examples.
+See the IThreadFeatureData examples.

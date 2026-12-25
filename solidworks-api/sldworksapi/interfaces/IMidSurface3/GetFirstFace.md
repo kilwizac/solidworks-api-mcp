@@ -39,7 +39,7 @@ Use IMidSurface3::GetNextFace to get the next neutral face in this midsurface fe
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

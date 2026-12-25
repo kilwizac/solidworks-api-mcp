@@ -37,7 +37,7 @@ If the owning sketch of a sketch segment was active, or inactive, when the sketc
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

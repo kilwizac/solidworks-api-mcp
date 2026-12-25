@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Views > Other
 
+[Picture on the help page: DP_ViewLabels-Other.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Add view label on view creation | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDetailingMiscView_AddViewLabelOnViewCreation, swUserPreferenceOption_e.swDetailingMiscView); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDetailingMiscView_AddViewLabelOnViewCreation, swUserPreferenceOption_e.swDetailingMiscView, <Value>) | Boolean value | Specifies whether to add a view label when the view is created |

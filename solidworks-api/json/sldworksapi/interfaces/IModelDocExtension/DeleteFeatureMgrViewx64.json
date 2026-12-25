@@ -25,6 +25,7 @@
  ],
  "returns": "",
  "remarks": "This method is only available through early binding and with 64-bit versions of the SOLIDWORKS Design software.\n\nOn the appropriate notification, you can call this method to clean up and delete your FeatureManager design tree view.\n\nUse this method with IModelViewManager::CreateFeatureMgrView2 or IModelDoc2::AddFeatureMgrView3.\n\n| If you created the FeatureManager design tree view using... | Then... |\n|---|---|\n| IModelViewManager::CreateFeatureMgrView2 | Calling IModelDocExtension::DeleteFeatureMgrViewx64 destroys the CView object used for the FeatureManager design tree view. |\n| IModelDoc2::AddFeatureMgrView3 | Your application allocated the CView object and calling IModelDocExtension::DeleteFeatureMgrViewx64 does not destroy the CView object. In this case, you must destroy the CView object using the appropriate destructor. Never use the delete operator directly on the CView object. Always use one of the appropriate MFC view destructors. |",
+ "availability": "SOLIDWORKS 2007 SP3, Revision Number 15.3",
  "examples": [],
  "related": [
   "IFeatMgrView.GetFeatMgrViewWndx64",

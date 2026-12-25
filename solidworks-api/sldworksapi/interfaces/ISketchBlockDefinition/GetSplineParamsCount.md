@@ -35,7 +35,7 @@ The ArraySize value is intended to be used as the input ArraySize argument to IS
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2
 
 ## See Also
 

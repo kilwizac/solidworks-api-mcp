@@ -26,7 +26,7 @@ True to use the document's frame's line style and thickness, false to use a spec
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

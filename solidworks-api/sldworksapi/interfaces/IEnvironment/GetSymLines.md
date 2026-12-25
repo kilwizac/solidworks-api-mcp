@@ -55,7 +55,7 @@ retval[6 * i + 5] = z coordinate of second point
 
 ## Examples
 
-See the examples.
+See the IEnvironment examples.
 
 ## See Also
 

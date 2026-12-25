@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Array with two longs or integers (see Long vs. Integer) identifying this sketch hatch ID (see Remarks)",
  "remarks": "The ID of the sketch hatch:\n- is an ordered pair (i1, i2). The combination of these two numbers is always unique within a specific sketch.\n- cannot be assigned by applications or users.\n- is not the same as a persistent reference ID.\n\nEach entity within a specific sketch has a unique ID. However, a sketch line can have the same ID values as a sketch arc within the same sketch. Likewise, in a second sketch, you may find a different sketch element with the same ID. Therefore, your application must keep track of:\n- sketch element type (that is, point, line, arc, spline, and so on)\n- owning sketch name\n- sketch element ID to uniquely identify a sketched item\n\nYou can determine the sketch element type by using ISketchSegment::GetType.",
+ "availability": "SOLIDWORKS 2000 FCS, Revision Number 8.0",
  "examples": [],
  "related": [
   "ISketchHatch.GetID"

@@ -29,7 +29,7 @@ True if the design table is saved to a Microsoft Excel file, false if not
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## Examples
 

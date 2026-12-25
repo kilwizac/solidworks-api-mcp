@@ -35,12 +35,12 @@ True if method call is successful; false otherwise
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 
-- [Get and Set Size Dimension Example (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Size_Dimension_Example_CSharp.htm)
-- [Get and Set Size Dimension Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Size_Dimension_Example_VBNET.htm)
-- [Get and Set Size Dimension Example (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Size_Dimension_Example_VB.htm)
-- [Get DimXpert Width And Best Fit Plane Features Example (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Width_And_BestFitPlane_Features_Example_VB.htm)
-- [Get DimXpert Width And Best Fit Plane Features Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Width_And_BestFitPlane_Features_Example_VBNET.htm)
+- [Get and Set Size Dimension Example (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Size_Dimension_Example_CSharp.htm)
+- [Get and Set Size Dimension Example (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Size_Dimension_Example_VBNET.htm)
+- [Get and Set Size Dimension Example (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_and_Set_Size_Dimension_Example_VB.htm)
+- [Get DimXpert Width And Best Fit Plane Features Example (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Width_And_BestFitPlane_Features_Example_VB.htm)
+- [Get DimXpert Width And Best Fit Plane Features Example (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Width_And_BestFitPlane_Features_Example_VBNET.htm)

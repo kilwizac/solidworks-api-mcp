@@ -17,9 +17,9 @@ You can access more general DimXpert feature information using IDimXpertFeature.
 
 ## Examples
 
-- [Get More DimXpert Feature Examples (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Feature2_Example_VB.htm)
-- [Get More DimXpert Feature Examples (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Feature2_Example_VBNET.htm)
-- [Get DimXpert Features and Annotations Example (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Features_and_Annotations_in_a_Model_Example_CSharp.htm)
+- [Get More DimXpert Feature Examples (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Feature2_Example_VB.htm)
+- [Get More DimXpert Feature Examples (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Feature2_Example_VBNET.htm)
+- [Get DimXpert Features and Annotations Example (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Features_and_Annotations_in_a_Model_Example_CSharp.htm)
 
 ## Accessors
 

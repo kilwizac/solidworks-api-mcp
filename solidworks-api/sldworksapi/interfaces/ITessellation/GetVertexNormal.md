@@ -29,7 +29,7 @@ Array of 3 doubles describing the normal vector direction of this vertex corresp
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

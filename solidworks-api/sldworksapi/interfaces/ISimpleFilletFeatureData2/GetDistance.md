@@ -33,7 +33,7 @@ Call ISimpleFilletFeatureData2::GetRadius to get the Distance 1 radius at PFille
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## See Also
 

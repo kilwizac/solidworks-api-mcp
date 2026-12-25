@@ -25,7 +25,7 @@ Array of four longs (win_x_min, win-y_min, win_x_max, and win_y_max) in screen p
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

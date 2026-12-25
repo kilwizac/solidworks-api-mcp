@@ -30,4 +30,4 @@ After you set the pick points for a given selection of ITangentMateFeatureData::
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

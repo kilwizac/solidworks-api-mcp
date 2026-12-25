@@ -30,7 +30,7 @@ The setter of this property works only after you have set IEquationMgr::FilePath
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

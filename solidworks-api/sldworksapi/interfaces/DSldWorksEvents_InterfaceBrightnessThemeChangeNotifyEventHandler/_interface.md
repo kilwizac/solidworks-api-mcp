@@ -34,7 +34,7 @@ If developing a C++ application, use swAppInterfaceBrightnessThemeChangeNotify t
 
 ## Availability
 
-SOLIDWORKS 2016 SP1 and later
+SOLIDWORKS 2016 SP1, Revision Number 24.1
 
 ## Examples
 

@@ -30,7 +30,7 @@ The property is valid only if IMoveFaceFeatureData::MoveType is swMoveFaceType_e
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

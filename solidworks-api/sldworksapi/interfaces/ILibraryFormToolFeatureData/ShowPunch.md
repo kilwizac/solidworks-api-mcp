@@ -26,7 +26,7 @@ True to display the cut of this forming tool when the part is flattened, false t
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+SOLIDWORKS 2025 SP02, Revision Number 33.2
 
 ## See Also
 

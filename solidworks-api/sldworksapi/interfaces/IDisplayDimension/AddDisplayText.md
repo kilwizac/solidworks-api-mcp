@@ -37,7 +37,7 @@ The new graphics displayed by this method are temporary. When the user changes t
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

@@ -17,4 +17,9 @@ To use this interface in a SOLIDWORKS VB.NET or C# macro or add-in, see ComVisib
 
 ## Examples
 
-- [Create Multi-row Callouts (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Multi-row_Callouts_Example_VB.htm)
+- [Create Multi-row Callouts (VBA)](https://help.solidworks.com/2026/english/api/swpublishedapi/Create_Multi-row_Callouts_Example_VB.htm)
+
+## See Also
+
+- `ISelectionMgr.CreateCallout2`
+- `ISelectionMgr.SetCallout`

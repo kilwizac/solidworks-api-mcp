@@ -26,7 +26,7 @@ True to display the center mark where this forming tool is located in the flat p
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+SOLIDWORKS 2025 SP02, Revision Number 33.2
 
 ## See Also
 

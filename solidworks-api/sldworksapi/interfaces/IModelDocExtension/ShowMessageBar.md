@@ -34,8 +34,8 @@ This method is called by an add-in to display the specified message bar in this 
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30
 
 ## Examples
 
-See the examples.
+See the IMessageBarHandler examples.

@@ -27,4 +27,8 @@ Use this method to restore the rollback state if you did not modify the feature,
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
+
+## Examples
+
+See IRefPointFeatureData examples.

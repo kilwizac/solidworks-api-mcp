@@ -41,7 +41,7 @@ You must use this method to set the data for each curve in a boundary feature or
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

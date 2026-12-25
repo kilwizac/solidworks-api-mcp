@@ -30,8 +30,8 @@ You can only use this method to set properties on the PropertyManager page befor
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2 examples.

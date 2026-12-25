@@ -33,7 +33,7 @@ Set the Side parameter to 0 or 1. For angle-distance chamfers, set side to 0.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

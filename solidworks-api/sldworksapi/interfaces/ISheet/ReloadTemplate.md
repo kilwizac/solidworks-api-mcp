@@ -36,7 +36,7 @@ If new notes are added or existing notes modified or deleted on the sheet format
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

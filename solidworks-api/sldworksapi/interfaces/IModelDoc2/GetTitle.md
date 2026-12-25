@@ -29,7 +29,7 @@ The document name that appears in the window header changes based on your File E
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

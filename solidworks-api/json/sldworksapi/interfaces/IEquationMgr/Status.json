@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "0-based index of the last equation to successfully execute; -1 if there was an error (see Remarks)",
  "remarks": "If you call an IEquationMgr method or property that takes the index of an equation as an argument (e.g., IEquationMgr::Value) and call IEquationMgr::Status, then the return value is:\n- index of the equation if the call is successful.\n- -1 if there is an error.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Get Equation Values (C#)",

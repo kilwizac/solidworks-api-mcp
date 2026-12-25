@@ -25,7 +25,7 @@ NOTE: Reference planes created in SOLIDWORKS 2010 or later are constraint based;
 
 The following table shows which IRefPlaneFeatureData methods and properties to use with which types of reference planes.
 
-| Method or property | Constraint-based | Constraint-based; with angle or offset distance; references | Not; constraint-based |
+| Method or property | Constraint-based | Constraint-based with angle or offset distance references | Not constraint-based |
 |---|---|---|---|
 | AccessSelections | ? | ? | ? |
 | GetSelectionsCount | ? | ? | ? |

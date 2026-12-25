@@ -48,8 +48,8 @@ For more information, see the SOLIDWORKS Design user-interface help > Parts and 
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 
-See the examples.
+See the IBody2::ConvertToMeshBody examples.

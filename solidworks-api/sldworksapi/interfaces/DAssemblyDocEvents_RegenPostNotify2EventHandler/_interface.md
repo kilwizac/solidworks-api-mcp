@@ -35,7 +35,7 @@ You can also use IModelDoc2::GetUpdateStamp to determine when changes take place
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

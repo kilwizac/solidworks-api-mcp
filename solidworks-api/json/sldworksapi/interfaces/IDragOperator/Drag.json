@@ -23,6 +23,7 @@
  ],
  "returns": "True if the move was successful, false if not (see Remarks)",
  "remarks": "This method is more precise than the IDragOperator::DragAsUI method. IDragOperator::DragAsUI is more like an interactive drag operation performed in the SOLIDWORKS 2001Plus software and it may give better graphics performance than IDragOperator::Drag.\n\nYou will see an improvement in performance when this method is used in the default state. If collision detection or clearance is enabled, then the original mode is used. This method is more efficient than making multiple calls to IComponent2::SetTransformAndSolve because this method reuses the solver.\n\nUse IDragOperator::UseAbsoluteTransforms to set the transforms type to absolute or relative.\n\nIf the desired orientation set by this method was not honored and remedial action occurred, then the IDragOperation::DragCorrected property is set.\n\nThis method returns false if the drag cannot be performed. This typically occurs because of a collision.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Rotate Assembly Component on Axis Using IDragOperator::Drag (VBA)",

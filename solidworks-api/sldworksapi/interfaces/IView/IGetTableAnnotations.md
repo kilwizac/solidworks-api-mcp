@@ -38,7 +38,7 @@ Before calling this method, call IView::GetTableAnnotationCount to get the value
 
 ## Availability
 
-SOLIDWORKS 2009 SP1 and later
+SOLIDWORKS 2009 SP1, Revision Number 17.1
 
 ## See Also
 

@@ -35,61 +35,48 @@ If you have existing animation sequences, then the start time of this animation 
 
 Example:
 
-'Precondition: Active document contains an exploded view of an assembly.
-
+```
+      'Precondition: Active document contains an exploded view of an assembly.
 Option Explicit
 
 Dim swApp As SldWorks.SldWorks
-
 Dim swModel As SldWorks.ModelDoc2
-
 Dim swModelDocExt As SldWorks.ModelDocExtension
-
 Dim swMotionMgr As SwMotionStudy.MotionStudyManager
-
 Dim swMotion As SwMotionStudy.MotionStudy
-
 Dim boolstatus As Boolean
 
 Sub main()
 
 Set swApp = Application.SldWorks
-
 '
-
 Set swModel = swApp.ActiveDoc
-
 Set swModelDocExt = swModel.Extension
-
 Set swMotionMgr = swModelDocExt.GetMotionStudyManager
 
 ' Create a new motion study
-
 Set swMotion = swMotionMgr.CreateMotionStudy
 
 ' Delete any existing animation sequences,
-
 ' set the animation duration to 5 seconds, and play
-
 ' the animation immediately when IMotionStudy::Play is called
 
 boolstatus = swMotion.CreateByCollapse(True, 5, 0)
-
 ' Play the animation
-
 swMotion.Play
 
 End Sub
+```
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 
-- [Duplicate, Delete, and Create Motion Study (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_CSharp.htm)
-- [Duplicate, Delete, and Create Motion Study (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_VBNET.htm)
-- [Duplicate, Delete, and Create Motion Study (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_VB.htm)
+- [Duplicate, Delete, and Create Motion Study (C#)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_CSharp.htm)
+- [Duplicate, Delete, and Create Motion Study (VB.NET)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_VBNET.htm)
+- [Duplicate, Delete, and Create Motion Study (VBA)](https://help.solidworks.com/2026/english/api/swmotionstudyapi/Duplicate,_Delete,_and_Create_Motion_Study_Example_VB.htm)
 
 ## See Also
 

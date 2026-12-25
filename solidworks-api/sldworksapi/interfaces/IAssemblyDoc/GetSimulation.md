@@ -29,4 +29,4 @@ The Simulation folder is returned even if the folder does not yet exist or does 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14

@@ -31,7 +31,7 @@ NOTE: Support for ellipse, line, and arc segments was introduced in SOLIDWORKS 2
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

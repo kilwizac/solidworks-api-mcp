@@ -30,7 +30,7 @@ This property corresponds to selecting From File as the surface finish type on t
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

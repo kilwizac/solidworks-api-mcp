@@ -33,7 +33,7 @@ This method returns section lines whether the view is visible or not. If the vie
 
 ## Availability
 
-SOLIDWORKS 2024 SP1 and later
+SOLIDWORKS 2024 SP01, Revision Number 32.1
 
 ## See Also
 

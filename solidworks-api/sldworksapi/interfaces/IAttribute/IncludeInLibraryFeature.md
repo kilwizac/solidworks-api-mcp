@@ -30,7 +30,7 @@ Attributes included in a library feature are propagated to each instance of that
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

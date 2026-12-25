@@ -37,7 +37,7 @@ To set the coordinates of a sketch point on a spline, the location of the sketch
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## See Also
 

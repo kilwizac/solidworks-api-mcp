@@ -33,6 +33,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of doubles of size 9 doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "If you set Config_opt to swThisConfiguration or swAllConfiguration, then pass an empty array because Config_names is ignored.\n\nThe format of material_values is an array of doubles:\n\n[ R, G, B, Ambient, Diffuse, Specular, Shininess, Transparency, Emission ]\n\nValid values are from 0 to 1 for all variables. If material_values is all -1 values, then material property values were not assigned to the component. Therefore, the component will have the default properties in the user interface.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "IComponent2.IRemoveMaterialProperty2",

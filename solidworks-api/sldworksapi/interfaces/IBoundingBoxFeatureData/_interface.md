@@ -21,7 +21,7 @@ For more information about the properties of this feature, see SOLIDWORKS web he
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+Listed as new in SOLIDWORKS 2019 SP0 by the release notes.
 
 ## Examples
 

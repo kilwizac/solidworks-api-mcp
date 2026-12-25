@@ -54,6 +54,7 @@
  ],
  "returns": "Number of curves that form the outline",
  "remarks": "When rendered, the array of curves returned in Curves might not display as a continuous outline of the body.\n\nTo close gaps:\n1. Call this method with ProjectOnPlane = true.\n2. Post-process the array of curves returned in Curves to interpolate the end points of each curve to generate a continuous outline of the body. See the Get Body Outline examples.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [
   {
    "title": "Get Curves that Form Outline of Bodies (VBA)",

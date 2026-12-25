@@ -28,7 +28,9 @@ Name of the dimension including the feature and model
 
 The syntax of the name returned is:
 
+```
 <Dimension Name>@<Feature Name>@<Model>
+```
 
 where:
 - <Dimension Name> is the name of the dimension as returned from IDimension::Name
@@ -37,7 +39,9 @@ where:
 
 For example:
 
+```
 "D1@Sketch1@Part4.Part"
+```
 
 ## Examples
 

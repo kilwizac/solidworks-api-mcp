@@ -38,6 +38,7 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "This method is only available through early binding and with 64-bit versions of the SOLIDWORKS Design software.\n\nThe ModuleHandle argument for this method is the handle to the instance (HINSTANCE) of the user DLL, and the resource IDs for the not-clicked, clicked, and disabled states are the image resource integers. The SOLIDWORKS Design application loads the images from the user DLL and uses them on this bitmap button control.\n\nYou must call this method after calling either of the following methods to create the bitmap button control:\n- IPropertyManagerPage2::AddControl or IPropertyManagerPage2::IAddControl\n- IPropertyManagerPageGroup::AddControl or IPropertyManagerPageGroup::IAddControl",
+ "availability": "SOLIDWORKS 2010 SP4, Revision Number 18.4",
  "examples": [],
  "related": [
   "IPropertyManagerPageBitmapButton.SetBitmaps"

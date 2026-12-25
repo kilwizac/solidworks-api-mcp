@@ -55,6 +55,7 @@
  ],
  "returns": "Newly created sketch segments enumeration",
  "remarks": "The rectangle lies in the space of the active 2D sketch. The results are undefined for calls made in an active 3D sketch.\n\nThe arrays are as follows:\n- PropArray = [ Dimension, Order, NumControlPoints, Periodicity ]\n- KnotsArray = [ NumControlPoints + Order ]\n- CntrlPntCoordArray = [ NumControlPoints * Dimension ]\n\nIf Dimension = 3, then CntrlPntCoordArray is an array of 3 doubles (x, y, z).\n\nIf Dimension = 4, then CntrlPntCoordArray is an array of 4 doubles (x, y, z, w) where w = weight.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.CreateClippedSplines"

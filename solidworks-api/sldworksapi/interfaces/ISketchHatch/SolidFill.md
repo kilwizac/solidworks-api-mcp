@@ -26,8 +26,8 @@ True to enable solid fill, false to not
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 
-See the examples.
+See the ISketchHatch examples.

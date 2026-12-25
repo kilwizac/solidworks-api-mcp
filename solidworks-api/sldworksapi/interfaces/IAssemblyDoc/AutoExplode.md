@@ -31,7 +31,7 @@ It is difficult to get the exploded view perfect without some user interaction. 
 
 ## Examples
 
-See the examples.
+See the IExplodeStep examples.
 
 - [Access Assembly (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Access_Assembly_Example_CPlusPlus_COM.htm)
 - [Insert Explode Line Sketch and Route Line (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Exploded_Line_Sketch_and_Route_Line_Example_VBNET.htm)

@@ -29,7 +29,7 @@ You should not select the returned face. Only use the returned face for getting 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

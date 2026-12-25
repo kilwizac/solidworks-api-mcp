@@ -29,10 +29,14 @@ Balloon size as defined in swBalloonFit_e; specify -1 to use the document defaul
 | To get or set document default values for Size... | Use... |
 |---|---|
 | Get | IModelDocExtension::GetUserPreferenceInteger((swUserPreferenceIntegerValue_e.swDetailingBOMBalloonFit, swUserPreferenceOption_e.swDetailingNoOptionSpecified) |
-| Set | IModelDocExtension::SetUserPreferenceInteger; (swUserPreferenceIntegerValue_e.swDetailingBOMBalloonFit, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swBalloonFit_e.<Value>) |
+| Set | IModelDocExtension::SetUserPreferenceInteger (swUserPreferenceIntegerValue_e.swDetailingBOMBalloonFit, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swBalloonFit_e.<Value>) |
 
 See the SOLIDWORKS Help for additional details about stacked balloons.
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
+
+## Examples
+
+See IStackedBalloonOptions examples.

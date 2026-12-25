@@ -36,7 +36,7 @@ If you want to retrieve the current, minimum, and maximum values for a document 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

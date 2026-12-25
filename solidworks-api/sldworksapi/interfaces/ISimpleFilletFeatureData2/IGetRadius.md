@@ -33,7 +33,7 @@ To obtain a pointer to a fillet item, see ISimpleFilletFeatureData2::GetFilletIt
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

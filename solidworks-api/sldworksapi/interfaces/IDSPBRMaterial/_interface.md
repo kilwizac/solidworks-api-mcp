@@ -29,7 +29,7 @@ To activate the DSPBR appearance in the SOLIDWORKS Design user interface:
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+Listed as new in SOLIDWORKS 2026 SP0 by the release notes.
 
 ## Accessors
 

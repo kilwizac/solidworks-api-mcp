@@ -34,6 +34,7 @@
  ],
  "returns": "IDisplayDimension",
  "remarks": "Before calling this method to create a path length dimension:\n\n| If a path... | Then... |\n|---|---|\n| Exists | Call IModelDocExtension::SelectByID2 to select one sketch segment on the existing path. |\n| Does not exist | Call IModelDocExtension::SelectByID2 to select two or more sketch segments that are end-to-end coincident and form a single chain. Call ISketchManager::MakeSketchChain to create a path with the selected sketch segments. Call IModelDocExtension::SelectByID2 to select one sketch segment on the path. |",
+ "availability": "SOLIDWORKS 2014 FCS, Revision Number 22.0",
  "examples": [
   {
    "title": "Create Path Length Dimension (VBA)",

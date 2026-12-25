@@ -44,21 +44,23 @@ You should first specify the behavior that applies to all layers, using an empty
 
 To import all layers with the same visibility as in the DXF/DWG file (this is the default behavior):
 
+```
 boolstatus = ImportDxfDwgData.SetImportLayerVisibility (emptyVariant, swImportDxfDwg_LayerMaintain)
+```
 
 To import layer "A" hidden and the remaining layers visible:
 
+```
 boolstatus = ImportDxfDwgData.SetImportLayerVisibility (emptyVariant, swImportDxfDwg_LayerVisible)
-
 layerName = "A"
-
 layerVariant = layerName
 
 boolstatus = ImportDxfDwgData.SetImportLayerVisibility ((layerVariant), swImportDxfDwg_LayerHidden)
+```
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

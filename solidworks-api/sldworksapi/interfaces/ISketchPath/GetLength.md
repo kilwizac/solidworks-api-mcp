@@ -25,8 +25,8 @@ Length of the sketch path
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4
 
 ## Examples
 
-See the examples.
+See the ISketchPath examples.

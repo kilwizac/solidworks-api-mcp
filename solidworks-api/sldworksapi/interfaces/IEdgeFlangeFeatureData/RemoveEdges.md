@@ -29,7 +29,7 @@ Error code as defined by swEdgeFlangeError_e
 
 ## Availability
 
-SOLIDWORKS 2012 SP2 and later
+SOLIDWORKS 2012 SP02, Revision Number 20.2
 
 ## Examples
 

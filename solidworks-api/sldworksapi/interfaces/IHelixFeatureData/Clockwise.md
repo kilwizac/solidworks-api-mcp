@@ -26,4 +26,4 @@ True if direction of turns is clockwise, false if counterclockwise
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

@@ -133,6 +133,7 @@
  ],
  "returns": "IFeature",
  "remarks": "The difference between this method and the now obsolete IFeatureManager::FeatureExtrusion2 is that this method supports the selection of surface, face, and plane references for start and end conditions.\n\nBefore calling this method to extrude a 3D sketch:\n\n| Call IModelDocExtension::SelectByID2 to select... | With selection mark... |\n|---|---|\n| 3D sketch | 0 |\n| Extrusion direction edge | 16 |\n| Start condition reference entity | 32 |\n| End condition reference entity | 1 |\n\nThe default direction for cut operations is opposite the sketch normal. The default direction for boss operations is along the sketch normal. Setting the Dir argument to True reverses the default direction. For double-ended extrusions, Direction 2 is always opposite to Direction 1.\n\nThe default sketch normal is the same as the face or plane normal where the sketch was placed. To determine this normal vector, see IFace2::Normal and IRefPlane::Transform, respectively.\n\nWhen UseAutoSelect is false, the user must select the bodies that the feature affects. Use a selection mark of 8 for each selected body.\n\nWhen using cut or cavity features that result in multiple bodies, you cannot select to keep all of the resulting bodies or one or more selected bodies.",
+ "availability": "SOLIDWORKS 2014 FCS, Revision Number 22.0",
  "examples": [
   {
    "title": "Create Extrusion Feature (VBA)",

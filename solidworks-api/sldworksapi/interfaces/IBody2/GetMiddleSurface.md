@@ -35,7 +35,7 @@ The help page gives `Face1List`, `Face2List`, `MiddleSurfaceBody` and `Thickness
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revsion Number 17.0
 
 ## See Also
 

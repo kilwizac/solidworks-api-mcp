@@ -34,4 +34,4 @@ By default, the left edge of a control is either the left edge of its group box 
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

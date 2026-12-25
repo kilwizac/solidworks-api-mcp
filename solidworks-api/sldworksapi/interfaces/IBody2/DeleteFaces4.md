@@ -49,7 +49,7 @@ It is possible to generate invalid geometry when you use this method because che
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

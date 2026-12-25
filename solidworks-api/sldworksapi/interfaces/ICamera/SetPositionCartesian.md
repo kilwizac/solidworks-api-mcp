@@ -27,7 +27,7 @@ void SetPositionCartesian(System.Double X, System.Double Y, System.Double Z)
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15
 
 ## See Also
 

@@ -26,7 +26,7 @@ True to mark the configuration as needing to be rebuilt and its configuration da
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## Examples
 

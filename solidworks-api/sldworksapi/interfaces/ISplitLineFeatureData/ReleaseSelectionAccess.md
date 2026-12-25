@@ -27,10 +27,10 @@ Use this method to restore the rollback state if you did not modify the feature,
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 
-See the examples.
+See the ISplitLineFeatureData examples.
 
 - [Get Type of Split Line (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Type_of_Split_Line_Example_VB.htm)

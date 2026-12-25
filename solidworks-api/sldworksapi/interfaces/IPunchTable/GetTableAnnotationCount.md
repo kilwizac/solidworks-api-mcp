@@ -31,7 +31,7 @@ Call this method before calling IPunchTable::IGetTableAnnotations to get the tot
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

@@ -29,7 +29,7 @@ Call this method before IView::GetAnnotations to determine the size of the array
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

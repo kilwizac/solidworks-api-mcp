@@ -37,4 +37,4 @@ After calling this method, call ISketchManager::InsertSketch to rebuild the mode
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0

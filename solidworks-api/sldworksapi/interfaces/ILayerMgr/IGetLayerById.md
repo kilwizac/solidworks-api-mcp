@@ -33,7 +33,7 @@ You can get the layer ID from several places. IView::IGetUserPoints2 and IView::
 
 ## Availability
 
-SOLIDWORKS 1999 SP7 and later
+SOLIDWORKS 99 SP7, datecode 2000004
 
 ## See Also
 

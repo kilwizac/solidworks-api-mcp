@@ -67,7 +67,7 @@ You cannot directly set the leader coordinate information. The leader coordinate
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

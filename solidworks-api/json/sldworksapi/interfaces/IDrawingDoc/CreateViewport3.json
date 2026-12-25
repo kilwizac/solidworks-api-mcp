@@ -40,6 +40,7 @@
  ],
  "returns": "Pointer to the newly created IView object",
  "remarks": "You cannot set the size of an empty view or resize it. Instead, resizing of the view occurs automatically when you add sketch or model geometry to the view.\n\nThe center of the empty view is computed from the specified lower-left corner and default values for the upper-right corner. The latter is set to (0.001, 0.001). The center is computed as follows:\n\ncenter = lower-left_corner + (upper-right_corner - lower-left_corner) / 2.0\n\nTo move the view, use IView::Position or IView::IPosition.\n\nThe default SketchSize value is 0. If you are creating more than 500 sketch entities, specify a value instead of using the default.\n\nAfter you use this method, you can create sketch entities in the new view. One advantage is that users can move the entities around the drawing by dragging the view instead of selecting all the entities.",
+ "availability": "SOLIDWORKS 2005 SP2, Revision Number 13.2",
  "examples": [],
  "related": [
   "IDrawingDoc.Create1stAngleViews2",

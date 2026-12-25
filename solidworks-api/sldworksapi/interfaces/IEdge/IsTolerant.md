@@ -37,7 +37,7 @@ Traverse part body edges and use this method to find the maximum edge gap (toler
 
 ## Availability
 
-SOLIDWORKS 2009 SP2 and later
+SOLIDWORKS 2009 SP2, Revision Number 17.2
 
 ## Examples
 

@@ -25,4 +25,4 @@ Returning S_false from your notification handler prevents deletion of the select
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1

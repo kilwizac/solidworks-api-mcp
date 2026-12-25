@@ -33,7 +33,7 @@ Call IDiagnoseResult::GetGapsCount before calling this method to determine the i
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## Examples
 

@@ -33,7 +33,7 @@ Curve
 
 ## Availability
 
-SOLIDWORKS 2012 SP1 and later
+SOLIDWORKS 2012 SP01, Revision Number 20.1
 
 ## Examples
 

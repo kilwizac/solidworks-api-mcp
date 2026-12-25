@@ -6,7 +6,7 @@ returns: System.Boolean
 docset: sldworksapi
 deprecated: false
 since_version: 2010 SP0
-categories: [core, documents, parts, ui]
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.SetThirdPartyPopupMenuState
@@ -43,4 +43,4 @@ Typical steps in creating and displaying your shortcut menu:
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

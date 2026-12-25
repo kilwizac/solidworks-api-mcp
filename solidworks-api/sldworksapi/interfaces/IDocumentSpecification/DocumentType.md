@@ -30,7 +30,7 @@ This property is not valid for opening 3DEXPERIENCE files using SOLIDWORKS Desig
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

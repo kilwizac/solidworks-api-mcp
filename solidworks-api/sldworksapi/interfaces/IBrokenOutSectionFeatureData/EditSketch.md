@@ -36,7 +36,7 @@ To set the depth or depth reference for this broken-out section feature:
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

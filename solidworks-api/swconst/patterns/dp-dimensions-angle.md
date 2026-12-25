@@ -6,7 +6,9 @@ categories: [documents]
 
 # Document Properties > Dimensions > Angle
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comments |
+[Picture on the help page: DP_Dimensions-Angle.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comments |
 |---|---|---|---|
 | Base angle dimension standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingAngleDimension); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingAngleDimension, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base angle dimensioning standard to use |
 | Leader/Dimension Line Style - Leader Style | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swLineFontDimensionsStyle, swUserPreferenceOption_e.swDetailingAngleDimension); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swLineFontDimensionsStyle, swUserPreferenceOption_e.swDetailingAngleDimension, swLineStyles_e.<Value>) | See swLineStyles_e for valid options | Specifies style of leader lines for angle dimensions |

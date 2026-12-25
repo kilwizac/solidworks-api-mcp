@@ -27,7 +27,7 @@ Use this method to restore the rollback state if you did not modify the feature 
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

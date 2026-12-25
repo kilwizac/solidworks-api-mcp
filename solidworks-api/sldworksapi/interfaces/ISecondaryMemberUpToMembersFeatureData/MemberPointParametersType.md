@@ -30,8 +30,8 @@ The setter of this method is valid only during creation. As in the user interfac
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 
-See the examples.
+See the ISecondaryMemberBetweenPointsFeatureData examples.

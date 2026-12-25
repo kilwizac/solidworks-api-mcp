@@ -33,7 +33,7 @@ Call this method before calling IBomTableAnnotation::IGetModelPathNames to deter
 
 ## Availability
 
-SOLIDWORKS 2011 SP1 and later
+SOLIDWORKS 2011 SP01, Revision Number 19.1
 
 ## Examples
 

@@ -29,7 +29,7 @@ True if either the selected components of a subassembly are deleted or the subas
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

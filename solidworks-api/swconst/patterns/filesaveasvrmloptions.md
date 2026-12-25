@@ -20,7 +20,9 @@ Click Tools > Options > System Options > Export > VRML in File Format.
 2. In Save as type, select VRML.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAsVRMLOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Output as - Version | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swExportVrmlVersion); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swExportVrmlVersion, swVrmlOutputVersion_e.<Value>) | Values as defined in swVrmlOutputVersion_e |  |
 | Output as - Unit | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swExportVrmlUnits); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swExportVrmlUnits, swLengthUnit_e.<Value>) | Any of the following swLengthUnit_e values: 0 = swMM (millimeters); 1 = swCM (centimeters); 2 = swMETER; 3 = swINCHES; 4 = swFEET |  |

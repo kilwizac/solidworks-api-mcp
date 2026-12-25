@@ -19,7 +19,8 @@
  "signature": "void FeatureXpert()",
  "parameters": [],
  "returns": "",
- "remarks": "FeatureXpert works behind the scenes to resolve feature errors in constant radius fillets, neutral plane drafts, and reference planes.\n\nYou must enable the FeatureXpert system option before using this method:\n\nswApp.SetUserPreferenceToggle swUserEnableAutoFix, True",
+ "remarks": "FeatureXpert works behind the scenes to resolve feature errors in constant radius fillets, neutral plane drafts, and reference planes.\n\nYou must enable the FeatureXpert system option before using this method:\n\n```\nswApp.SetUserPreferenceToggle swUserEnableAutoFix, True\n```",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": [
   "IFeatureManager.DraftXpertChange",

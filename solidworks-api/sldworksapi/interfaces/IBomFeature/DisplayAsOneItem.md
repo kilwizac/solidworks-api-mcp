@@ -32,7 +32,11 @@ This property applies to top-level only BOM tables. Use IBomFeature::TableType t
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12
+
+## Examples
+
+See IBomFeature examples.
 
 ## See Also
 

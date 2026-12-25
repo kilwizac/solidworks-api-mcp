@@ -38,7 +38,7 @@ A BOM table column cannot be changed to a Quantity type column in the SOLIDWORKS
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

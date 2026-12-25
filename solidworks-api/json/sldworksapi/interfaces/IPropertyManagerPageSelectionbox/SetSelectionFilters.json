@@ -24,6 +24,8 @@
  ],
  "returns": "",
  "remarks": "You can only use this method to set properties on the PropertyManager page before it is displayed or while it is closed. See IPropertyManagerPage2::Show2 and IPropertyManagerPage2::Close.\n\nWhen a user makes a selection in the graphics area, SOLIDWORKS must decide whether to select a face, body, or component. The following table shows what appears in a selection box created with the specifed filters after a selection occurs in the graphics area.\n\n| Filters | Result |\n|---|---|\n| swSelFACES, swSelSOLIDBODIES | Face; If you want a body to appear in the selection box, then use swSelSOLIDBODIESFIRST. |\n| swSelFACES, swSelCOMPONENTS | Component; If you want a face to appear in the selection box, then use swSELCOMPSDONTOVERRIDE. |\n| swSelSOLIDBODIES, swSelCOMPONENTS | Component; If you want a body to appear in the selection box, then use swSelSOLIDBODIESFIRST. |\n| swSelFACES, swSelSOLIDBODIES, swSelCOMPONENTS | Component; If you want a face to appear in the selection box, then use swSelCOMPSDONTOVERRIDE. or -; If you want a body to appear in the selection box, then use swSelSOLIDBODIESFIRST. |\n\nswSelSURFACEBODIES and swSelSURFBODIESFIRST behave simliar to swSelSOLIDBODIES and swSelSOLIDBODIESFIRST. swSelEDGES and swSelVERTICES behave similar to swSelFACES. If the Filters is set to swSelNOTHING or swSelUNSUPPORTED, this the call to this method fails.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
+ "example_notes": "See the IPropertyManagerPage2 examples.",
  "examples": [
   {
    "title": "Cut Body in Half Using Macro Feature (VBA)",

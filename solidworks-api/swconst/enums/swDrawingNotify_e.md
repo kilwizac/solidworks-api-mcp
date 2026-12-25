@@ -84,12 +84,11 @@ To receive notifications, a DLL application must register for the notifications 
 
 For example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports drawing events (e.g., Drawing.h), include:
 
+```
 BEGIN_SINK_MAP(CSwDrawing)
-
 SINK_ENTRY_EX(ID_DRAWINGDOC_EVENTS, DIID_DDrawingDocEvents, swDrawingDestroyNotify, DestroyNotify)
-
 SINK_ENTRY_EX(ID_DRAWINGDOC_EVENTS, DIID_DDrawingDocEvents, swDrawingNewSelectionNotify, NewSelectionNotify)
-
 END_SINK_MAP()
+```
 
 If developing a C++ application, use the enumerators to register for notifications for IDrawingDoc events.

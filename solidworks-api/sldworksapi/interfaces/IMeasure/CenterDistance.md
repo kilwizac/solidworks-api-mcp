@@ -26,7 +26,7 @@ Distance between cylinder axes, circle centers, or both or -1 if this property i
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

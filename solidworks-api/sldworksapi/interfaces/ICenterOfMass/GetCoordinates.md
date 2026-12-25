@@ -25,7 +25,7 @@ Array of doubles of the x, y, and z coordinates of the center of mass
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## Examples
 

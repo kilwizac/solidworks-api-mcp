@@ -30,4 +30,4 @@ Use this property in out-of-process add-in applications to ensure that SOLIDWORK
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0

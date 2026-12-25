@@ -34,7 +34,7 @@ For more information, see the SOLIDWORKS Design user-interface help > Weldments 
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 

@@ -24,6 +24,7 @@
  ],
  "returns": "Pointer to the corresponding object in this drawing view; null or Nothing if none found",
  "remarks": "InputObject can be any object assigned a persistent reference or object ID; for example, IAnnotation, IFeature, ISketch, ISketchSegment, etc.\n\nAnnotation objects will be found only if they were previously imported into this drawing view.\n\nUse IModelDocExtension::GetCorresponding2 to get the part or assembly object that corresponds to an object in a drawing view.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Get Corresponding Entities Between Parts and Drawing Views (VBA)",

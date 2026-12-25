@@ -27,7 +27,7 @@ void SetScale(System.Double Xscale, System.Double YScale, System.Double ZScale)
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13
 
 ## See Also
 

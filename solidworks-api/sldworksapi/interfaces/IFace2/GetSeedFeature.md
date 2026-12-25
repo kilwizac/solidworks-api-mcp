@@ -25,7 +25,7 @@ Seed feature of a patterned, mirrored, or copied body
 
 ## Availability
 
-SOLIDWORKS 2008 SP4 and later
+SOLIDWORKS 2008 SP4, Revision Number 16.4
 
 ## See Also
 

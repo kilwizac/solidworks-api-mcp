@@ -38,7 +38,7 @@ Specifying true for Chain offsets the selected sketch entities and any other ske
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

@@ -33,7 +33,7 @@ Not all annotations can be attached to a different entity (i.e., face, edge, or 
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+2007 FCS, Revision Number 15
 
 ## Examples
 

@@ -35,7 +35,7 @@ To ensure that ILayer::Visible and ILayer::Printable are set to the desired stat
 
 ## Availability
 
-SOLIDWORKS 1999 SP6 and later
+SOLIDWORKS 99 SP6, datecode 1999355
 
 ## Examples
 

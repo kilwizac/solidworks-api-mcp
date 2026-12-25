@@ -25,7 +25,7 @@ True if successful, false if not
 
 ## Availability
 
-SOLIDWORKS 2024 SP3 and later
+SOLIDWORKS 2024 SP03, Revision Number 32.3
 
 ## See Also
 

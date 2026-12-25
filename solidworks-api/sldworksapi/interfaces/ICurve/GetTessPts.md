@@ -38,7 +38,7 @@ The array returned contains the x, y, z location of the tessellation points:
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1998319
 
 ## Examples
 

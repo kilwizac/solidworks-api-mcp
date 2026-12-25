@@ -88,6 +88,7 @@
  ],
  "returns": "True if the connection is inserted, false if not",
  "remarks": "This method only works when the SOLIDWORKS Routing add-in is loaded (click Tools > Add-Ins and select SOLIDWORKS Routing). This method currently supports part documents only.\n\nUse IModelDocExtension::SelectByID2 with:\n- Mark = 1, which can be any one of the following entities to indicate the origin of a route:\n  - Circular edge\n  - Circular face\n  - Face or plane plus a sketch point or vertex (select the plane or face where the routing segment exits the fitting, then select the sketch point that defines the end of the adjoining route segment)\n- Mark = 2, which can be a reference axis or edge to indicate which entity to align the width of the cable (for ribbon cables only)\n\nSee the SOLIDWORKS Help for details about connection points and routing.",
+ "availability": "SOLIDWORKS 2009 SP03, Revision Number 17.03",
  "examples": [
   {
    "title": "Insert Connection Point (C#)",

@@ -27,7 +27,7 @@ Use this method to restore the rollback state if you did not modify the feature 
 
 ## Availability
 
-SOLIDWORKS 2003 SP1 and later
+SOLIDWORKS 2003 SP1, Revision Number 11.1
 
 ## Examples
 

@@ -31,6 +31,7 @@
  ],
  "returns": "",
  "remarks": "If your add-in wants to use the Dispatch pointer to the new document, then your add-in must increment the reference count using AddRef. When your add-in is done with the new document, it must decrement the reference count using Release.\n\nIf developing a C++ application, use swAppFileNewNotify2 to register for this notification.",
+ "availability": "SoildWorks 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Create CommandManager Tab and Tab Boxes (VB.NET)",

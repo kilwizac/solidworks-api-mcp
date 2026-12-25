@@ -26,7 +26,7 @@ True to use the aspect ratio of the scene's background image for ray-trace rende
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

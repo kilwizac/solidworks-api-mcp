@@ -23,4 +23,4 @@ If developing a C++ application, use swDrawingFileReloadPreNotify to register fo
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0

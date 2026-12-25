@@ -25,7 +25,7 @@ True if this sketch is 3D, false if it is 2D
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

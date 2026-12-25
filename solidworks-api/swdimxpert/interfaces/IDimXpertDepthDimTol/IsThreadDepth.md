@@ -25,4 +25,4 @@ True if the tolerance is for thread depth; false otherwise
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0

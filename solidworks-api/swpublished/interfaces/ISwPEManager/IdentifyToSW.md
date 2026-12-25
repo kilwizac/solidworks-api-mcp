@@ -29,4 +29,4 @@ After receiving the ClassFactory dispatch object, the partner add-in calls ISwPE
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

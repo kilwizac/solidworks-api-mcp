@@ -6,6 +6,10 @@ categories: [documents]
 
 # System Options > Messages/Errors/Warnings
 
+[Picture on the help page: SO_Messages.gif]
+
+[Picture on the help page: SO_DismissedMessages.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | Notifications - Remind me when a document has not been saved for | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swSaveReminderEnable) ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swSaveReminderEnable, <OnFlag>) | Boolean value | Specifies whether to display a reminder if document has not been saved |

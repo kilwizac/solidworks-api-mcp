@@ -33,4 +33,4 @@ To insert a Task Pane view window, create your Task Pane view window and pass it
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

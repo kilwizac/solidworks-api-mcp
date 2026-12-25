@@ -80,6 +80,7 @@
  ],
  "returns": "",
  "remarks": "The first selection should be the two items that are mated (that is, two faces, edge and face, and so on), and the third selection should be the mate feature to be edited. The mate feature must be selected last. The two mated items must be selected with a selection mark of 1. See ISelectData or IModelDocExtension::SelectByID2 for details on using selection marks.\n\nIf mateType is swMateDISTANCE or swMateANGLE when the mate is applied to the closest position that meets the mate condition specified by distance or angle, then setting flip to True moves the assembly to the other possible mate position.\n\nThis method does not support editing Inplace mates.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12",
  "examples": [],
  "related": [
   "IAssemblyDoc.AddMate3"

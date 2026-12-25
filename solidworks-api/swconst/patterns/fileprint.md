@@ -6,7 +6,9 @@ categories: [documents]
 
 # File > Print
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FilePrint.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Name | See Comment | See Comment | Not currently available in SOLIDWORKS API |
 | Document Options - Header/Footer | See Comment | See Comment | Not currently available in SOLIDWORKS API |

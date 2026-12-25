@@ -25,7 +25,7 @@ Array of the names of the configurations in the order they are created in this d
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

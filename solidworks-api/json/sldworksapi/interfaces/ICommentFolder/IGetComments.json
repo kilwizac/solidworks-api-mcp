@@ -23,6 +23,8 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of IComment objects\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14",
+ "example_notes": "Before calling this method, call ICommentFolder::GetCommentCount before to determine the size of the array.",
  "examples": [],
  "related": [
   "ICommentFolder.GetComments"

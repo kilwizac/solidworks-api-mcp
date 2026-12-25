@@ -10,6 +10,8 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the Document Properties - Orthographic dialog corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the Document Properties - Orthographic dialog, but are now obsolete and no longer appear on that dialog.
 
+[Picture on the help page: DP_ViewLabels-Orthographic.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Add view label on creation | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDetailingOrthoView_AddViewLabelOnViewCreation, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDetailingOrthoView_AddViewLabelOnViewCreation, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Boolean value | Specifies whether to add a view label when a view is created |

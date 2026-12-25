@@ -48,7 +48,7 @@ It is possible to generate invalid geometry when you use this method because che
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision Number 12
 
 ## Examples
 

@@ -32,7 +32,7 @@ To set the drawing view's scale to be the same as the drawing sheet's scale, use
 
 ## Availability
 
-SOLIDWORKS 2004 SP5 and later
+SOLIDWORKS 2004 SP5, Revision Number 12.5
 
 ## Examples
 

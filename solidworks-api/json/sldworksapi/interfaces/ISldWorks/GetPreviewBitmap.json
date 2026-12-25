@@ -30,6 +30,7 @@
  ],
  "returns": "Dispatch pointer to IPictureDisp interface, the preview bitmap (.bmp) (see Remarks)",
  "remarks": "The preview bitmap is the bitmap (.bmp) that appears in the Preview box on the Open dialog.\n\nNOTES:\n- Currently only in-process applications (that is, macros or add-ins) can use this method; out-of-process applications (that is, executables) will get an automation error because the IPictureDisp interface cannot be marshalled across process boundaries. This is a Microsoft behavior by design. See the Microsoft Knowledge Base for details.\n- This method is not supported in macros or out-of-process applications in SOLIDWORKS x64.",
+ "availability": "SOLIDWORKS 2003 SP1, Revision Number 11.1",
  "examples": [
   {
    "title": "Get Preview Bitmap (VBA)",

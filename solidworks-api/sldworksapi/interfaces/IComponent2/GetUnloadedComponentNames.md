@@ -38,7 +38,7 @@ To get whether a component has hidden or suppressed children components, call IC
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

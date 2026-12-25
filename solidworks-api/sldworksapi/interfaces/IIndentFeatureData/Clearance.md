@@ -26,7 +26,7 @@ Clearance between the target and tool bodies
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## See Also
 

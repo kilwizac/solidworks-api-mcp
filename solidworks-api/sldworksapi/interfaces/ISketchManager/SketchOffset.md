@@ -38,4 +38,4 @@ Specifying true to the Chain argument offsets the selected entity and any other 
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

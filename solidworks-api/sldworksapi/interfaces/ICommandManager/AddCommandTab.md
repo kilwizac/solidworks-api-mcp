@@ -34,7 +34,7 @@ The CommandManager tab is always created in the last position on the CommandMana
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

@@ -31,19 +31,15 @@ The setter of this property is valid only if ISweptFlangeFeatureData::OverrideDe
 This property gets a:
 
 - Default bend radius if:
-- ISweptFlangeFeatureData::UseDefaultRadius is true,
-
-- and -
-
-- ISweptFlangeFeatureData::OverrideDefaultSheetMetalParameters is false.
+  - ISweptFlangeFeatureData::UseDefaultRadius is true,
+  - and -
+  - ISweptFlangeFeatureData::OverrideDefaultSheetMetalParameters is false.
 
 - Custom bend radius if:
-- ISweptFlangeFeatureData::UseDefaultRadius is false,
-
-- and -
-
-- ISweptFlangeFeatureData::OverrideDefaultSheetMetalParameters is true.
+  - ISweptFlangeFeatureData::UseDefaultRadius is false,
+  - and -
+  - ISweptFlangeFeatureData::OverrideDefaultSheetMetalParameters is true.
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

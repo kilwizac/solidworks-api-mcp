@@ -37,7 +37,7 @@ To get the drawing view object corresponding to a given part or assembly object,
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 

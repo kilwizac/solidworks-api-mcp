@@ -101,7 +101,7 @@ If you want to export only the bounding box, then Bit 12 is 1, the bitmask is 10
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## See Also
 

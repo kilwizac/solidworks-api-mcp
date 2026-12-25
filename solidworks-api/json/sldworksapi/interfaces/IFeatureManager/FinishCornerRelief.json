@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "IFeature",
  "remarks": "Before calling this method, call:\n1. IModelDocExtension::SelectByID2 with Mark = 0 and Append = true to select the sheet metal body in which to create a corner relief feature.\n2. IModelDocExtension::SelectByID2 with Mark = 4 and Append = true to select two faces that form a bend corner.\n3. Call IFeatureManager::AddCornerReliefCorner to add the corner to the corner relief feature.\n4. Call IFeatureManager::AddCornerReliefType to specify the corner relief for the corner.\n5. Repeat steps 2 - 4 to add another corner to the corner relief feature.",
+ "availability": "SOLIDWORKS 2014 FCS, Revision Number 22.0",
  "examples": [
   {
    "title": "Create Corner Relief Feature (C#)",

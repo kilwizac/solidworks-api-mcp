@@ -30,7 +30,7 @@ See SOLIDWORKS Help for the filename extensions to use for styles.
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

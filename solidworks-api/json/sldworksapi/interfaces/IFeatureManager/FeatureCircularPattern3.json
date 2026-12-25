@@ -48,6 +48,7 @@
  ],
  "returns": "Circular pattern feature",
  "remarks": "This method requires ordered selection of the features and components.\n\n- Features and axis: Use IModelDocExtension::SelectByID2 with a Mark of 4 for the features to pattern and a Mark of 1 for the axis. You can also use IFeature::Select2 to select the features and the axis.\n- Components and axis: Use IModelDocExtension::SelectByID2 with a Mark of 1 for the components to pattern and a Mark of 2 for the axis.\n\nYou must select the features or components before selecting the axis.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [],
  "related": [
   "ICircularPatternFeatureData"

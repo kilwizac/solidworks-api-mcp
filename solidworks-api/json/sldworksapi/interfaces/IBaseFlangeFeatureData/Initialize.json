@@ -63,6 +63,8 @@
  ],
  "returns": "",
  "remarks": "After you call this method to initialize the base flange feature, you cannot change any of the properties associated with this method's parameters. After initialization you can get, but not set, the following using this interface:\n- Whether to use default bend allowance\n- Whether to use default bend relief\n- Whether to use material sheet metal parameters\n- Whether to use relief ratio\n- Custom bend allowance\n- Relief depth\n- Relief ratio\n- Relief type\n- Relief width\n\nYou can, however, change any properties associated with the parent sheet metal after calling this method. For example:\n- ISheetMetalFeatureData::SetCustomBendAllowance\n- ISheetMetalFeatureData::SetOverrideDefaultParameter2\n- ISheetMetalFeatureData::AutoReliefType\n- ISheetMetalFeatureData::ReliefRatio\n- ISheetMetalFeatureData::UseMaterialSheetMetalParameters\n\nSee the Examples.",
+ "availability": "SOLIDWORKS 2022 FCS, Revision Number 30",
+ "example_notes": "See the IBaseFlangeFeatureData examples.",
  "examples": [],
  "related": [
   "IBaseFlangeFeatureData.GetCustomBendAllowance",

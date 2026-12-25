@@ -31,7 +31,7 @@ This method gets the number of direct parents for this feature, not including pa
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

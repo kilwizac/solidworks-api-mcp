@@ -25,7 +25,7 @@ True if the dimension is driven by a design table, false if not
 
 ## Availability
 
-SOLIDWORKS 2008 SP2 and later
+SOLIDWORKS 2008 SP2, Revision Number 16.2
 
 ## See Also
 

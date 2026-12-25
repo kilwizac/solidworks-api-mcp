@@ -29,4 +29,4 @@ You can use the ISketch interface for extracting information about geometry in t
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0

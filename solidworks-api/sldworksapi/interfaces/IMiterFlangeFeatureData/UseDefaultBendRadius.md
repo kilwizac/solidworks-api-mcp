@@ -26,7 +26,11 @@ True to use the default bend radius, false to use specified bend radius
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2001 SP2, Revision number 9.2
+
+## Examples
+
+See IMiterFlangeFeatureData examples.
 
 ## See Also
 

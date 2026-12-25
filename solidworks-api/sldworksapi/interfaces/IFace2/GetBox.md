@@ -33,11 +33,13 @@ This method returns X,Y,Z points that are the lower and upper diagonal corners t
 
 The return value is an array of doubles as follows:
 
+```
 [ XCorner1, YCorner1, ZCorner1, XCorner2, YCorner2, ZCorner2 ]
+```
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

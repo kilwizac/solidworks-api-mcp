@@ -82,11 +82,35 @@ For additional information, see:
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 
 See examples for:
+
+IBaseFlangeFeatureData
+
+IBeltChainFeatureData
+
+ICornerReliefFeatureData
+
+IEdgeFlangeFeatureData
+
+IMateControllerFeatureData
+
+IMirrorComponentFeatureData
+
+IPartialEdgeFilletData
+
+ISimpleFilletFeatureData2
+
+ISketchedBendFeatureData
+
+ISMGussetFeatureData
+
+ISweptFlangeFeatureData
+
+ITabAndSlotFeatureData
 
 - [Create a Thread Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_a_Thread_Feature_Example_VB.htm)
 - [Create a Thread Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_a_Thread_Feature_Example_VBNET.htm)

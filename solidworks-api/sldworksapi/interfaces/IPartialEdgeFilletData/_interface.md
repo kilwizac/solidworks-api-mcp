@@ -4,7 +4,7 @@ interface: IPartialEdgeFilletData
 docset: sldworksapi
 deprecated: false
 since_version: 2020 SP0
-categories: [features, geometry, parts]
+categories: [features, geometry]
 ---
 
 # IPartialEdgeFilletData
@@ -19,7 +19,7 @@ For more information, see the Partial Edge Parameters section of the Constant Si
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+Listed as new in SOLIDWORKS 2020 SP0 by the release notes.
 
 ## Examples
 

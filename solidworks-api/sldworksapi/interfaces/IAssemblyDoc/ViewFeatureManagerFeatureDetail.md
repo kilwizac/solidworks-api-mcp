@@ -29,7 +29,7 @@ This method affects the FeatureManager design tree view of the current configura
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

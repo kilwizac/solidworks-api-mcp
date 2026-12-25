@@ -31,7 +31,7 @@ After calling this method to retrieve the visible drawing components, use IDrawi
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 

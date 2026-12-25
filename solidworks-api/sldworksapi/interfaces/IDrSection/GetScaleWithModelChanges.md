@@ -25,7 +25,7 @@ True if the section line scales with changes to the model, false if it does not
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

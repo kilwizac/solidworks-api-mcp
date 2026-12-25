@@ -50,6 +50,7 @@
  ],
  "returns": "Pointer to the newly created IView object",
  "remarks": "Before calling this method, select the section line or the lines to use as a section line.\n\nThis method runs silently; the end-user is not prompted for a label.\n\nUse IView::GetSection to get the IDrSection object, and use IDrSection::SetLabel2 to set the name for the label, which provides a warning if the name is a duplicate and the standard does not accept duplicate names.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [],
  "related": [
   "IDrawingDoc.Create1stAngleViews2",

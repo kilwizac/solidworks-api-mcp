@@ -24,6 +24,7 @@
  ],
  "returns": "Corresponding object in the underlying part or subassembly; null or Nothing if none found (see Remarks)",
  "remarks": "InputObject can be any object assigned a persistent reference ID; for example, a IFeature, IAnnotation or ISketch object.\n\nTo get the assembly object corresponding to a given component object, use IComponent2::GetCorresponding.\n\nTo get the drawing view object corresponding to a given part or assembly object, use IView::GetCorresponding.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Get Corresponding Entities Between Parts and Drawing Views (VBA)",

@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Sheet Metal MBD
 
+[Picture on the help page: DP_SheetMetal_MBD.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Flat pattern colors - Bend Lines - Up Direction | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swFlatPatternColorsBendLinesUpDirection, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swFlatPatternColorsBendLinesUpDirection, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Integer RGB value |  |

@@ -33,7 +33,7 @@ Before calling this method, call IView::GetBendNoteAttributeString to specify Fo
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## See Also
 

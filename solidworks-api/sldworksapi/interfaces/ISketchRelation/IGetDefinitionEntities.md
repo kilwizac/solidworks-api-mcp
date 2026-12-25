@@ -40,4 +40,4 @@ Before calling this method, call ISketchRelation::GetEntitiesCount to get the va
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4

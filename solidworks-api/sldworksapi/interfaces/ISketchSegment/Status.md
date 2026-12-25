@@ -28,4 +28,4 @@ Sketch segment constraint status as defined in swConstrainedStatus_e
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SOLIDWORKS 2006 SP2, Revision Number 14.2

@@ -25,6 +25,7 @@
  ],
  "returns": "Number of center marks in the view",
  "remarks": "Center marks are now annotations. Previously, center marks were features. This method is only valid for center marks that are features.\n\nOne difference between this method and the now obsolete IView::GetCenterMarkCount is that this method also works if this view represents the drawing sheet. The original method always returns 0 if this view is the drawing sheet.\n\nCall this method before calling IView::IGetCenterMarks to get the size of the array for that method.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [],
  "related": [
   "IView.GetCenterMarkInfo",

@@ -31,7 +31,7 @@ This method may return NULL if no geometry is attached to the coedge. The edge m
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

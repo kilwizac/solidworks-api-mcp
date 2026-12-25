@@ -30,4 +30,4 @@ This property is valid only when a ray-trace rendering engine is activated.
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0

@@ -34,6 +34,7 @@
  ],
  "returns": "ICurve",
  "remarks": "You can use this method with IBody2::ICreateRevolutionSurface to generate any surface of revolution or with IBody2::ICreateExtrusionSurface to generate a tabulated cylinder.\n\nThe Props argument contains the following values:\n- DimensionControlPoints\n- Order\n- NumCtrlPoints\n- Periodicity\n\nThe length of the knots array is given by:\n\nnumKnots = NumCtrlPoints + Order\n\nThe length of the CtrlPtCoords is given by:\n\nnumCtrlPtCoord = NumCtrlPoints + DimensionControlPoints",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IBody2.AddProfileBspline"

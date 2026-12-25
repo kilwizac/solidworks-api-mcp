@@ -27,7 +27,7 @@ Type of object specified as the mirror plane:
 
 ## Availability
 
-SOLIDWORKS 2000 SP2 and later
+SOLIDWORKS 2000 SP2, Revision Number 8.2
 
 ## Examples
 

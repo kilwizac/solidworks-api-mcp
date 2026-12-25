@@ -29,7 +29,7 @@ True if the paths and filenames of the non-SOLIDWORKS files are returned, false 
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

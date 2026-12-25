@@ -32,4 +32,4 @@ In certain cases, the current assembly component tree is invalid.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207

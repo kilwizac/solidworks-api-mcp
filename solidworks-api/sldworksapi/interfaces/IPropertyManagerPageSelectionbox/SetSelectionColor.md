@@ -71,4 +71,4 @@ Although you should use the typical selection colors for a consistent look-and-f
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP4 and later
+SOLIDWORKS 2001Plus SP4, Revision Number 10.4

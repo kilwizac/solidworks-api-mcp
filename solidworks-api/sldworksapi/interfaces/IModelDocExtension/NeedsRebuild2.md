@@ -26,7 +26,7 @@ Rebuild status of model document as defined in swModelRebuildStatus_e
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

@@ -26,7 +26,7 @@ True to use the default bend relief, false to not
 
 ## Availability
 
-SOLIDWORKS 2001 and later
+SOLIDWORKS 2001 SP!, Revision Number 9.1
 
 ## See Also
 

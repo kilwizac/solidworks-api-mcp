@@ -26,7 +26,7 @@ True to display dual dimension units in the punch table, false to not; valid onl
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

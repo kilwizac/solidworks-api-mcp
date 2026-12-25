@@ -23,6 +23,7 @@
  ],
  "returns": "Array (see Remarks)",
  "remarks": "This method is valid only if this Gtol was created in a version of SOLIDWORKS earlier than 2022.\n\nThe return value should be an array of two Booleans, with the following format:\n\nretval[0] = True if the first tolerance value has a diameter symbol, false if it does not\n\nretval[1] = True if the second tolerance value has a diameter symbol, false if it does not\n\nUse this method in combination with IGtol::GetFrameSymbols2 that is used to retrieve the frame symbols.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "IGtol.GetFrameCount",

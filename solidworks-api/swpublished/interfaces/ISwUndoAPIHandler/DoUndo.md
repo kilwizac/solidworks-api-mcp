@@ -21,8 +21,8 @@ void DoUndo()
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 
-- [Automate Add-in's Undo Commands (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Automate_Add-in's_Undo_Commands_Example_VB.htm)
+- [Automate Add-in's Undo Commands (VBA)](https://help.solidworks.com/2026/english/api/swpublishedapi/Automate_Add-in's_Undo_Commands_Example_VB.htm)

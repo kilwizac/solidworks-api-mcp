@@ -15,7 +15,7 @@ NOTES:
 - If you recently edited the macro, you can select it from the menu when you click Tools > Macro. This menu lists the last nine macros that you edited.
 
 ## To edit or debug a SOLIDWORKS VBA macro:
-1. Click Edit Macro on the Macro toolbar, or click Tools > Macro > Edit.
+1. Click Edit Macro [Picture on the help page: TOOL_EDIT_MACRO.GIF] on the Macro toolbar, or click Tools > Macro > Edit.
 
 2. In the dialog, select SW VBA Macros (*.swp) in Files of type (selected by default).
 3. Click Open.

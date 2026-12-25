@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "True if the component tree is currently valid, false if the tree is currently invalid",
  "remarks": "In certain cases, the current assembly component tree is invalid.\n\n- You cannot query the assembly for a list of components (IComponent2::GetChildren) or use existing IComponent2 objects to make function calls.\n- If you use the IComponent2 object's methods, then this method returns a NULL or empty value.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": []
 }

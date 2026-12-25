@@ -29,7 +29,7 @@ void IGetErrorListCount(out System.Int32 FaceErrArrayCount, out System.Int32 Fac
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

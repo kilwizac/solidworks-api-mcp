@@ -24,6 +24,7 @@
  ],
  "returns": "",
  "remarks": "To add objects to a selection list without pre-selecting the objects in the user interface:\n1. Call ISelectionMgr::SuspendSelectionList to suspend the current selection list, preserving its contents and starting a new selection list.\n2. To populate the new selection list, call ISelectionMgr::AddSelectionListObject, ISelectionMgr::AddSelectionListObjects, or IModelDocExtension::SelectByID2.\n   NOTE: To add objects in a selection set to a new selection list, call ISelectionSet::Select.\n3. Process the objects in the new selection list.\n4. Call this method to reinstate the suspended selection list, setting Append to true to append the new selection list.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
  "examples": [
   {
    "title": "Add Objects to Selection List (VBA)",

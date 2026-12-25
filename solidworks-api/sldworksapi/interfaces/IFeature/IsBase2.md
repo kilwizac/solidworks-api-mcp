@@ -35,7 +35,7 @@ In a multibody environment, more than one feature can return true. Thus, a lot o
 
 ## Availability
 
-SOLIDWORKS 2003 SP3 and later
+SOLIDWORKS 2003 SP3, Revision Number 11.3
 
 ## See Also
 

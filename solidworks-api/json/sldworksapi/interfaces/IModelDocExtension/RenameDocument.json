@@ -24,6 +24,7 @@
  ],
  "returns": "Status of temporarily renaming the component as defined in swRenameDocumentError_e (see Remarks)",
  "remarks": "If this method returns swRenameDocumentError_e.swRenameDocumentError_None, then the new name of the component is shown in the FeatureManager design tree and the file name of the component changes in memory. All currently open documents that reference the renamed file are updated to reference the new file name.\n\nTo:\n- get whether the document has renamed components, call IModelDocExtension::HasRenamedDocuments.\n- to avoid an error when attempting to save the document without first saving its references, use IRenamedDocumentReferences to update references to the renamed component in unopened documents.\n- permanently rename the component, save the document.\n\nSee the SOLIDWORKS Help for details about renaming components.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Rename Components and Save Assembly (C#)",

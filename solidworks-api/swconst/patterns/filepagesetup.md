@@ -10,7 +10,9 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the Page Setup dialog corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the Page Setup dialog, but are now obsolete and no longer appear on that dialog.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FilePageSetup.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Use system settings | See Comment | See Comment | Not currently available in SOLIDWORKS API |
 | Use this document settings | See Comment | See Comment | Not currently available in SOLIDWORKS API |
@@ -31,7 +33,7 @@ This topic contains two tables. The information in the table:
 
 Obsolete Enumerators
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | swPageSetupPrinterPartAsmPrintWindow | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swPageSetupPrinterPartAsmPrintWindow) ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swPageSetupPrinterPartAsmPrintWindow, <OnFlag>) | Boolean value | Obsolete; for parts and assemblies only; specified whether to print current view of the graphics area; Use system settings on Page Setup dialog must be selected when changing this setting |
 | swPageSetupDrawingScale | ISldWorks::GetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e, swPageSetupDrawingScale); ISldWorks::SetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e, swPageSetupDrawingScale, <Value>) | Double value | Obsolete |

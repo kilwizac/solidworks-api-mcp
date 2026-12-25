@@ -29,7 +29,7 @@ The number is calculated as (3 + FaceCount + StripCount + EdgeCount).
 
 ## Availability
 
-SOLIDWORKS 1999 SP2 and later
+SOLIDWORKS 99 SP2, datecode 1999250
 
 ## See Also
 

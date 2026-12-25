@@ -58,7 +58,7 @@ To create a complete ellipse, use IModelDoc2::CreateEllipse2 or IModelDoc2::ICre
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

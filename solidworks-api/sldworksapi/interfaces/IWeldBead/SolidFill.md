@@ -30,8 +30,8 @@ To get the triangular-shaped weld treatment, use the polygon-related IDisplayDat
 
 ## Availability
 
-SOLIDWORKS 2007 SP3 and later
+SOLIDWORKS 2007 SP3, Revision Number 15.3
 
 ## Examples
 
-See the examples.
+See the IWeldBead examples.

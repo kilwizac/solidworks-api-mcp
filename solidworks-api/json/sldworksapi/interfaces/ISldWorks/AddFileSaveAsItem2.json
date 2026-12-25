@@ -46,6 +46,7 @@
  ],
  "returns": "True if the file type is added to the Save as type list, false if not",
  "remarks": "Call this method in your add-in's ConnectToSW method.\n\nImplement the function specified by MethodName with a string parameter that is the file name.\n\nIf your application is unloaded using the Add-In Manager, then you must remove any file types added with this method using ISldWorks::RemoveFileSaveAsItem2.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [
   {
    "title": "Add and Remove Items to File Save As and Open Menus (VB.NET)",

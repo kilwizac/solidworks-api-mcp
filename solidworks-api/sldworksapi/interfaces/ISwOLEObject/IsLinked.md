@@ -26,11 +26,11 @@ True if the OLE objects are linked to external files, false if they are embedded
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 
-See the examples.
+See the ISwOLEObject examples.
 
 - [Determine If OLE Objects are Linked or Embedded (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Determine_if_OLE_Objects_are_Linked_or_Embedded_Example_VB.htm)
 

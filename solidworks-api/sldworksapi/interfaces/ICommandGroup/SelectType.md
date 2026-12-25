@@ -35,4 +35,4 @@ then you must use ICommandGroup::CustomNames to set the name of the attribute de
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14

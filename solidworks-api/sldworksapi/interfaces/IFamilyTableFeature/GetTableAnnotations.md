@@ -29,4 +29,4 @@ Use IFamilyTableFeature::GetTableAnnotationCount to determine the size of the ar
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

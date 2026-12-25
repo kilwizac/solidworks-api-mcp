@@ -25,7 +25,7 @@ If you select a reference plane and call this method, then the plane will be vis
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

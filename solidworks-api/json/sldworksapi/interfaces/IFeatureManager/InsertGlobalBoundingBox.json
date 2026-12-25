@@ -38,6 +38,7 @@
  ],
  "returns": "IFeature",
  "remarks": "If BBoxType is set to swGlobalBoundingBoxFitOptions_e.swBoundingBoxType_CustomPlane, then select a face or plane using IModelDocExtension::SelectByRay with TypeWanted set to swSelectType_e.swSelFACES before calling this method.\n\nTo display or hide the Bounding Box sketch, call IModelDoc2::SetUserPreferenceToggle to set swUserPreferenceToggle_e.swViewDispGlobalBBox to true or false, respectively.\n\nAfter calling this method, use IModelDoc2::ClearSelection2 to clear the selection made when the Bounding Box is created.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Example on the help page of IFeatureManager.InsertGlobalBoundingBox",

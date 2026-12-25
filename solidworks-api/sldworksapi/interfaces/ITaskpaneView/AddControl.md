@@ -36,7 +36,7 @@ See also Keystrokes and Accelerator Keys in ActiveX Modeless Dialogs and Propert
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

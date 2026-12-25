@@ -38,7 +38,7 @@ Use ISpring::ProfileType to set the spring's type of profile.
 
 ## Availability
 
-SOLIDWORKS 2005 SP1 and later
+SOLIDWORKS 2005 SP1, Revision Number 13.1
 
 ## See Also
 

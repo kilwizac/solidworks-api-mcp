@@ -33,7 +33,7 @@ The label can consist of up to two characters. If the specified label is more th
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## See Also
 

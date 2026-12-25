@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Array of bodies that result from splitting a part (see Remarks)",
  "remarks": "The difference between this method and the now obsolete IFeatureManager::PreSplitBody is that this method supports the splitting of surfaces.\n\nTo create a Split feature:\n1. Select the cutting tools to use to split the part into multiple bodies.\n2. Call this method to get all of the split bodies.\n3. Create the Split feature using IFeatureManager::PostSplitBody.\n\nTo find out whether the bodies in a Split feature are consumed, use ISplitBodyFeatureData::Consume.",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Create Split Feature (VBA)",

@@ -30,5 +30,5 @@ To use this interface in a SOLIDWORKS VB.NET or C# macro or add-in, see ComVisib
 
 ## Examples
 
-- [Custom Colorize a Model Example (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Custom_Colorize_a_Model_Example_CSharp.htm)
-- [Custom Colorize a Model Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Custom_Colorize_a_Model_Example_VBNET.htm)
+- [Custom Colorize a Model Example (C#)](https://help.solidworks.com/2026/english/api/swpublishedapi/Custom_Colorize_a_Model_Example_CSharp.htm)
+- [Custom Colorize a Model Example (VB.NET)](https://help.solidworks.com/2026/english/api/swpublishedapi/Custom_Colorize_a_Model_Example_VBNET.htm)

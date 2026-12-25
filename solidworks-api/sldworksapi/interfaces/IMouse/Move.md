@@ -37,7 +37,7 @@ In window space, the origin of the coordinate system is the upper-left corner of
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

@@ -26,7 +26,7 @@ True for the item numbers in the BOM to follow the order in which the assembly a
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13
 
 ## See Also
 

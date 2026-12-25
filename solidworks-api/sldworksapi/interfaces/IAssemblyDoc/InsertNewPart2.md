@@ -34,7 +34,7 @@ The Face_or_Plane_to_select argument can be a face or reference plane, which mea
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12
 
 ## Examples
 

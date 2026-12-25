@@ -30,7 +30,7 @@ Number of strings returned by IModelDoc2::GetDependencies2
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

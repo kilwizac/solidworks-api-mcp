@@ -36,7 +36,7 @@ These values are the same as some of the information in the array returned by th
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## See Also
 

@@ -33,4 +33,4 @@ See SOLIDWORKS Help for details about free-point curve files.
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

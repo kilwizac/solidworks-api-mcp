@@ -25,7 +25,7 @@ Array of 6 doubles; the lower left (x,y,z) and upper right (x,y,z) values indica
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

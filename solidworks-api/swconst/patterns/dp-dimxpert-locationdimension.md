@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > DimXpert > Location Dimension
 
+[Picture on the help page: DP_DimXpert-LocationDimension.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Distance - Tolerance type | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPartDimXpertLocationDistanceTolType, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPartDimXpertLocationDistanceTolType, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swDimXpertTolType_e.<Value>) | See swDimXpertTolType_e for valid options | Sets the tolerance type for linear dimensions between two features |

@@ -36,8 +36,8 @@ If you use this method to set a selected item in a single-selection style list b
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPageListbox examples.

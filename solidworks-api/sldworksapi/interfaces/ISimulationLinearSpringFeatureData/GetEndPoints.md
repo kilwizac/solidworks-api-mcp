@@ -28,7 +28,7 @@ void GetEndPoints(out System.Object PDirDisp1, out System.Object PDirDisp2, out 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Pattern direction entity (see Remarks)",
  "remarks": "The pattern direction can be a curve, edge, sketch entity, or a sketch. You must pre-select the direction entity using selection Mark = 1 before creating the feature definition. If you are using a 3D curve for Direction 1, then you must also pre-select the face normal entity using selection Mark = 1024.\n\nUse this property only when editing the pattern feature.\n\nIf you specify this property using a 3D curve, you should also specify ICurveDrivenPatternFeatureData::D1FaceNormal.\n\nSee Accessing Selections that Define Features for additional details on using this property.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Create and Access Curve-driven Pattern Feature (C#)",

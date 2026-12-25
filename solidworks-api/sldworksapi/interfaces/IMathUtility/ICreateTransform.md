@@ -36,13 +36,12 @@ Newly created math transform or null if the operation fails
 
 Transformation matrix data:
 
-|a b c. n |
-
-|d e f. o |
-
-|g h i. p |
-
-|j k l. m |
+```
+   |a b c . n |
+    |d e f . o |
+    |g h i . p |
+    |j k l . m |
+```
 
 The SOLIDWORKS transformation matrix is stored as a homogeneous matrix of 16 elements, ordered as shown. The first 9 elements (a to i) are elements of a 3x3 rotational sub-matrix, the next 3 elements (j,k,l) define a translation vector, and the next 1 element (m) is a scaling factor. The last 3 elements (n,o,p) are unused in this context.
 
@@ -60,7 +59,7 @@ If the 3 axis sets of the 3x3 rotational sub-matrix are not orthogonal or unifie
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

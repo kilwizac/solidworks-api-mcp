@@ -52,7 +52,7 @@ NOTE: Use IView::InsertBomTable or IView::IInsertBomTable to insert a BOM using 
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## See Also
 

@@ -21,6 +21,7 @@
  ],
  "returns": "",
  "remarks": "When changing configurations, the following events are fired in this order:\n- ActiveConfigChangeNotify\n- ActiveDisplayStateChangePreNotify\n- ActiveConfigChangePostNotify\n- ActiveDisplayStateChangePostNotify\n\nWhen changing the display state of a configuration, only ActiveDisplayStateChangePreNotify and ActiveDisplayStateChangePostNotify are fired.\n\nThis event is fired even when configurations and display states are not linked; however, the initial and final display states will be the same.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 17.0",
  "examples": [
   {
    "title": "Fire Events When Display State Changes in Part Document (C#)",

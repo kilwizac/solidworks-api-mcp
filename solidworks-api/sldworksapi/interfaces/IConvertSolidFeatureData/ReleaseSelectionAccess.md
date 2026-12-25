@@ -27,4 +27,4 @@ Use this method to restore the rollback state if you did not modify the feature 
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+SOLIDWORKS 2025 SP02, Revision Number 33.2

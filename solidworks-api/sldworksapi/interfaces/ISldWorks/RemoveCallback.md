@@ -25,7 +25,7 @@ void RemoveCallback(System.Int32 Cookie)
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 14.0
 
 ## See Also
 

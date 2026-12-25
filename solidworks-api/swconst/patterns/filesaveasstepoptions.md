@@ -21,7 +21,9 @@ Click Tools > Options > System Options > Export > STEP in File Format.
 2. In Save as type, select STEP AP203 or STEP AP214.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value> | Comment |
+[Picture on the help page: FileSaveAsSTEPOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | Output as - Solid/Surface geometry | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swStepExportPreference); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swStepExportPreference, swAcisOutputGeometryPreference_e.swAcisOutputAsSolidAndSurface) | swAcisOutputGeometryPreference_e.swAcisOutputAsSolidAndSurface |  |
 | Output as - Wireframe | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swStepExportPreference); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swStepExportPreference, swAcisOutputGeometryPreference_e.swAcisOutputAs3DCurves) | swAcisOutputGeometryPreference_e.swAcisOutputAs3DCurves |  |
@@ -36,7 +38,7 @@ Click Tools > Options > System Options > Export > STEP in File Format.
 
 Miscellaneous Enumerators
 
-| Enumerator | Get/Set Methods | Return Value; or; <Value> | Comment |
+| Enumerator | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | swStepAP | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swStepAP); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swStepAP, <Value>) | Integer value: 203 = STEP AP203 format; 214 = STEP AP214 format | Specifies STEP version number for files saved as STEP |
 

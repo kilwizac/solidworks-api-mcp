@@ -26,7 +26,7 @@ True to include the mass properties of hidden components in the assembly, false 
 
 ## Availability
 
-SOLIDWORKS 2009 SP3 and later
+SOLIDWORKS 2009 SP03, Revision Number 17.3
 
 ## Examples
 

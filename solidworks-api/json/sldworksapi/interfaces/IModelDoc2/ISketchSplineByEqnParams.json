@@ -36,6 +36,7 @@
  ],
  "returns": "True if created successfully, false if not",
  "remarks": "The PropArray argument contains 4 integers packed into the first two doubles in the array:\n- Dimension\n- Order\n- Number of Control Points\n- Periodicity (True or false)\n\nThe KnotsArray argument is an array of doubles with (Number of Control Points + Order) elements.\n\nThe size of the CntrlPntCoordArray array is based upon the curve dimension:\n- Dimension = 2 then each control point is an array of 2 doubles (x, y)\n- Dimension = 3 then each control point is an array of 3 doubles (x, y, z)\n- Dimension = 4 then each control point is an array of 4 doubles (x, y, z, w) where w = weight\n\nThe parameters are provided as 3 arrays, which for COM applications are passed separately.\n\nPass control point coordinates to this method in sketch space. The Z value is interpreted as 0. In certain situations, you must transform your b-curve parameters to sketch space with the help of ISketch::ModelToSketchTransform.\n\nNOTE: If the spline being generated is a closed spline, then it must be flagged as periodic. In addition, splines generated in sketches must be G1 continuous. If the data passed to this method does not generate a G1 continuous spline, then it is rejected and a spline is not created.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Insert Spline in Drawing (C++)",

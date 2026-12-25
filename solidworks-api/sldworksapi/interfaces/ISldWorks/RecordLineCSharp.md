@@ -44,7 +44,7 @@ Exercise caution when recording lines that include string literals. String liter
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 16.0
 
 ## Examples
 

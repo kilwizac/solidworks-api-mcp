@@ -29,7 +29,7 @@ True if selection of the specified type is allowed, false if selection of the sp
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

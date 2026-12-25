@@ -40,7 +40,7 @@ Before calling this method to create a path length dimension:
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 

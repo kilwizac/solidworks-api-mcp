@@ -24,6 +24,7 @@
  ],
  "returns": "Comment folder",
  "remarks": "A comment is added to the document's Comment folder, and the comment is associated with the preselected item when this method is run.\n\nFor example:\n\n| If... | Then the comment is... |\n|---|---|\n| A feature is preselected | Associated with the feature (equivalent to running the IFeature::AddComment on the selected feature) |\n| The Comment folder is preselected | Not associated with any feature, but is added to the Comment folder (equivalent to running the ICommentFolder::AddComment method) |\n\nAlthough it might appear that ModelDocExtension::AddComment duplicates IFeature::AddComment and ICommentFolder::AddComment, IModelDocExtension::AddComment is used when recording macros, so it is different. IModelDocExtension::AddComment shares code with the user interface, so it should behave identical to the user interface.\n\nIModelDocExtension::AddComment rebuilds the FeatureManager design tree automatically, which can be a time-consuming operation if the FeatureManager design tree gets large. Take this into consideration before using it.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [
   {
    "title": "Add Comment to Assembly Component (VBA)",

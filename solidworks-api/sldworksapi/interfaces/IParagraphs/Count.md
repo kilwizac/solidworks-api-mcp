@@ -26,11 +26,11 @@ Number of paragraphs in the annotation
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 
-See the examples.
+See the IParagraphs examples.
 
 ## See Also
 

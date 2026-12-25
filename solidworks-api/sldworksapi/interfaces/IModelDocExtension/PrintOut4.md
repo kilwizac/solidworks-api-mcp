@@ -41,7 +41,7 @@ If Printer, PrintFileName, and PrintSpecification are not specified, then this m
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 

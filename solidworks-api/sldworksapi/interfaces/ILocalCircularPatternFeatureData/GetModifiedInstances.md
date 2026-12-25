@@ -25,7 +25,7 @@ Array of modified pattern instance numbers
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## See Also
 

@@ -30,7 +30,7 @@ True if this body and the input body can coincide by applying the transformation
 
 ## Availability
 
-SOLIDWORKS 2013 SP1 and later
+SOLIDWORKS 2013 SP1, Revision Number 21.1
 
 ## Examples
 

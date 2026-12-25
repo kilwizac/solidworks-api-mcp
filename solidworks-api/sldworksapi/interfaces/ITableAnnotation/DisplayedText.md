@@ -37,7 +37,7 @@ To get the string that drives the text displayed in the specified cell, use ITab
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

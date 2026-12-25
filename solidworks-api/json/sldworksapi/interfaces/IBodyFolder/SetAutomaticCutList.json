@@ -24,6 +24,8 @@
  ],
  "returns": "True if enabled, false if not (see Remarks)",
  "remarks": "Use IBodyFolder::GetAutomaticCutList to find out if automatic generation of a cut list is enabled.\n\nThis method returns false if:\n- the part does not contain a weldment feature. Use IPartDoc::IsWeldment to find out\n  if the part contains this feature.\n- a cut list folder already exists in the part. You must delete the cut list before\n  you can enable automatic generation.",
+ "availability": "SOLIDWORKS 2006 SP2, Revision Number 14",
+ "example_notes": "See the IBodyFolder examples.",
  "examples": [],
  "related": [
   "IBodyFolder.UpdateCutList",

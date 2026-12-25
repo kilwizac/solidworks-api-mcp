@@ -32,7 +32,7 @@ This property applies only to assembly configurations. SOLIDWORKS always returns
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

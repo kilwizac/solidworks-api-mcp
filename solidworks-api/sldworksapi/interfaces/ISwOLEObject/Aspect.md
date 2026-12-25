@@ -36,8 +36,8 @@ See the MSDN documentation for additional details about the DVASPECT enumeration
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 
-See the examples.
+See the ISwOLEObject examples.

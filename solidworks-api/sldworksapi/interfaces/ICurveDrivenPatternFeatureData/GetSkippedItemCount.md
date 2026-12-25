@@ -25,7 +25,7 @@ Number of skipped items
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, revision Number 10.0
 
 ## See Also
 

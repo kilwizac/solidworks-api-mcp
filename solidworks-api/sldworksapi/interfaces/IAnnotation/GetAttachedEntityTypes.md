@@ -37,7 +37,7 @@ NOTE: If this annotation is not associated with any geometry, then this method a
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

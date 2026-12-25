@@ -58,6 +58,8 @@
  ],
  "returns": "Pointer to the IFeature object",
  "remarks": "Both swChamferType_e.swChamferAngleDistance and swChamferType_e.swChamferDistanceDistance are edge chamfers. This means that all measurements are from edges. An angle-distance chamfer requires an angle and a distance; a distance-distance chamfer requires two distances, one for each side of the chamfered edge.\n\nA swChamferType_e.swChamferVertex chamfer only works on a vertex with three adjacent edges of the same convexity. A vertex chamfer requires three distances along three adjacent edges. For non-linear edges, this value is an arc length value; it is not a chordal value. See IVertex::EnumEdgesOriented to determine the edge order used by this method.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
+ "example_notes": "See the IChamferFeatureData2 examples.",
  "examples": [],
  "related": []
 }

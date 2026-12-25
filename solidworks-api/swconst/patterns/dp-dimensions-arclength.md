@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Dimensions > Arc Length
 
+[Picture on the help page: DP_Dimensions-ArcLength.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base arc length dimension standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingArcLengthDimension); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingArcLengthDimension, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base arc length dimensioning standard to use |

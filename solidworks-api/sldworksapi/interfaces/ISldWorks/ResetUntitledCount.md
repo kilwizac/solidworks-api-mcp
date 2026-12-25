@@ -39,7 +39,7 @@ To ensure reproducible results, call ISldWorks::ResetUntitledCount at the beginn
 
 ## Availability
 
-SOLIDWORKS 2009 SP1 and later
+SOLIDWORKS 2009 SP1, Revision Number 17.1
 
 ## Examples
 

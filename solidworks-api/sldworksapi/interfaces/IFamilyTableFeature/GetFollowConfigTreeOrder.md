@@ -25,4 +25,4 @@ True if uses the configuration tree order, false if not
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

@@ -29,7 +29,7 @@ To isolate changed dimensions:
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision 20.0
 
 ## Examples
 

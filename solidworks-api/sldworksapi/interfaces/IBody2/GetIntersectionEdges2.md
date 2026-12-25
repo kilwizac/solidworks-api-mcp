@@ -46,4 +46,4 @@ AddFaceIds allows you to add IDs to any newly created faces. This may be useful 
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0

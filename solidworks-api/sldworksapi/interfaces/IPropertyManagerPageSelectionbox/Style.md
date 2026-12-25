@@ -32,4 +32,4 @@ For a selection list to automatically have a horizontal scroll bar if the text i
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

@@ -50,6 +50,7 @@
  ],
  "returns": "Newly created sketch line",
  "remarks": "If a sketch is not active, then the line is not created and NULL is returned. You can check for an active sketch using IModelDoc2::GetActiveSketch2 or IModelDoc2::IGetActiveSketch2.\n\nFor COM applications, the underlying ISketchLine object can be obtained using QueryInterface on the ISketchSegment object returned. C++ Dispatch applications can define a new ISketchLine or ISketchSegment object that uses this Dispatch pointer. Visual Basic applications interpret the pointer for you automatically so you can use the returned object to call ISketchSegment or ISketchLine functions.\n\nIModelDoc2::SetAddToDB and IModelDoc2::SetDisplayWhenAdded increase performance during entity creation by adding entities directly to the SOLIDWORKS database. IModelDoc2::SetAddToDB also avoids inferencing.\n\nWhen this method is used with a drawing document, this method creates the line relative to the active drawing view, IDrawingDoc::ActiveDrawingView or IDrawingDoc::IActiveDrawingView.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision 10.0",
  "examples": [
   {
    "title": "Calculate Closest Distance Between Faces (VBA)",

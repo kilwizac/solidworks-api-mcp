@@ -38,6 +38,7 @@
  ],
  "returns": "True if the pop-up menu item is added, false if not",
  "remarks": "This method requires that you implement these IPropertyManagerPage2Handler8 methods:\n- IPropertyManagerPage2Handler8::OnPopupMenuItem. When the user selects a pop-up menu item, this method determines which item was selected. The add-in should then perform the appropriate action.\n\n- IPropertyManagerPage2Handler8::OnPopupMenuItemUpdate. When Windows attempts to select or deselect and enable or disable the pop-up menu item, SOLIDWORKS calls IPropertyManagerPage2Handler8::OnPopupMenuItemUpdate to get the state of the pop-up menu item from the add-in. Thus, IPropertyManagerPage2Handler8::OnPopupMenuItemUpdate:\n  - Processes a request for the state of the specified pop-up menu item associated with the PropertyManager page.\n  - Passes the state back to SOLIDWORKS.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": []
 }

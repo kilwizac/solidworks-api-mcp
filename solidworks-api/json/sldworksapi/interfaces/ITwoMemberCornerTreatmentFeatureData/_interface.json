@@ -12,6 +12,8 @@
  "title": "ITwoMemberCornerTreatmentFeatureData",
  "description": "Allows access to a two member corner treatment feature of a structure system.",
  "remarks": "This interface is:\n- derived from ICornerTreatmentFeatureData.\n- valid only if ICornerTreatmentFeatureData::IgnoreCornerTreatment is false.\n\nA two member corner is the position in a structure system where two members intersect. You can assign one member as a trim tool and use it to add or remove material from the other member. The trim tool member may be assigned to either member in a planar or body trim type.\n\nIn the SOLIDWORKS Design user interface, the Two member Corner PropertyManager contains three lists that you can manage using the APIs in this interface and elsewhere:\n- Corner groups\n- Corner group members\n- Miter trim plane point\n\nFor more information, see:\n- SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Corner Management\n- SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Two Member PropertyManager",
+ "availability": "Listed as new in SOLIDWORKS 2023 SP0 by the release notes.",
+ "example_notes": "See the ICornerManagementFolder examples.",
  "examples": [],
  "related": [],
  "accessors": []

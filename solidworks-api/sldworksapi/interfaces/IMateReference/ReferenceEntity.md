@@ -34,7 +34,7 @@ Before calling this property, call IMateReference::ReferenceEntityCount to deter
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

@@ -29,4 +29,4 @@ This method determines the direction (counterclockwise or clockwise) that the sk
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

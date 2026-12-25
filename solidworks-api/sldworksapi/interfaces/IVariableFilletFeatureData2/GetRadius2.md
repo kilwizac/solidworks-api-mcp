@@ -34,11 +34,11 @@ Call IVariableFilletFeatureData2::GetDistance to get the Distance 2 radius at th
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 
-See the examples.
+See the IVariableFilletFeatureData2 examples.
 
 ## See Also
 

@@ -34,7 +34,7 @@ NOTE: This property corresponds to the Help point selection box that is availabl
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

@@ -30,4 +30,4 @@ Set this property only if ISplitBodyFeatureData::OverrideDefaultTemplateSettings
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0

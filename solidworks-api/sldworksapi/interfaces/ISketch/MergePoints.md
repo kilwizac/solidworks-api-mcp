@@ -33,7 +33,7 @@ This method requires that only one open contour exists in the sketch. To specify
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

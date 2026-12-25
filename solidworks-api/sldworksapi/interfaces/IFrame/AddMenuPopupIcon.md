@@ -38,9 +38,10 @@ This method is supported in C++ applications only, and it only works for C++ app
 
 The CallbackFcnAndModule argument specifies which function to call when the shortcut menu icon is clicked by the user. The syntax is as follows:
 
+```
 dllname@function
-
 where:
+```
 
 | dllname | Name of your library as specified in the project .def file. The actual file name and the definition in the .def file must be the same. |
 |---|---|
@@ -50,7 +51,7 @@ CustomNames is a semi-colon separated list of the names of the custom feature ty
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

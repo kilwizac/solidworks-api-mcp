@@ -34,6 +34,7 @@
  ],
  "returns": "Cell text",
  "remarks": "Index for both rows and columns is 0-based.\n\nThis property returns the string that drives the text displayed in the specified cell. For example, the string returned by this property would be the parameter string if the cell is linked to a dimension value or custom property. To get the text actually displayed in the cell, use ITableAnnotation::DisplayedText2.\n\nTable annotation:\n- BOM: All cells are editable.\n- General: All cells are editable.\n- Hole: Only columns that are not automatically generated are editable. The header row and custom columns are editable.\n- Revision: All cells are editable\n\nYou might experience decreased performance when updating the text in multiple cells in large tables, because the table automatically rebuilds each time you change the text in a cell. To increase performance while updating the text in large tables:\n1. Set IAnnotation::Visible to false. (The table is not rebuilt while the table is hidden.)\n2. Update the text in the table cells.\n3. Set IAnnotation::Visible to true.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Insert BOM Table and Extract Data (VBA)",

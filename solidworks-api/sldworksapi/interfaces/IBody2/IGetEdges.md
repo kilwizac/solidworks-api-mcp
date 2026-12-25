@@ -36,7 +36,7 @@ Before calling this method, call IBody2::GetEdgeCount to determine the size of t
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

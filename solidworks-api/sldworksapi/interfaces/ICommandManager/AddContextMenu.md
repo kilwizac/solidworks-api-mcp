@@ -36,7 +36,7 @@ You can turn off all menus or all toolbars for a CommandGroup. See ICommandGroup
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## See Also
 

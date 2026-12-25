@@ -24,6 +24,7 @@
  ],
  "returns": "",
  "remarks": "After your implemented interface is installed, the SOLIDWORKS Design software calls ISwColorContour::Value on each graphical update. Your implemented interface must provide the corresponding color for each vertex and the value associated with each vertex. This value is displayed when the cursor is over that vertex.\n\nAdditionally, when the cursor is over the model, the SOLIDWORKS Design software calls ISwColorContour::DisplayString and passes the value to be formatted by your implemented interface, which the SOLIDWORKS Design software will then display.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "IModelDocExtension.RemoveModelColorizer"

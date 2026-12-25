@@ -29,6 +29,7 @@
  ],
  "returns": "Indicates the success or failure of this method:\n\n| 0 | Command was successful; the arc end condition was set |\n|---|---|\n| -1 | Command failed for an unknown reason; the arc end condition was not set |\n| -2 | Index parameter is invalid |\n| -3 | Condition parameter is invalid |\n| -4 | Endpoint 1 is not related to an arc |\n| -5 | Endpoint 2 is not related to an arc |",
  "remarks": "Linear dimensions measure the distance from one point to another. If one or both of those points is on an arc, the point can be changed to the center point of the arc, the nearest point on the arc, or the furthest point on the arc. The arc end condition describes which point to use.\n\nUse IDimension::GetArcEndCondition to get the arc end conditions.\n\nTo see the effects of changing the arc endpoint conditions, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "IDimension.GetArcEndCondition"

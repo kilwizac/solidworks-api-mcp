@@ -35,7 +35,7 @@ Use:
 
 ## Availability
 
-SOLIDWORKS 2026 SP2 and later
+SOLIDWORKS 2026 SP2, Revision Number 34.2
 
 ## See Also
 

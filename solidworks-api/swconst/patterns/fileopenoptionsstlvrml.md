@@ -16,7 +16,9 @@ Click Tools > Options > System Options > Import > STL/OBJ/OFF/PLY/PLY2 in File F
 2. In Files of type, select Mesh Files.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileOpenOptionsSTLVRML.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Import as - Graphics body | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swImportStlVrmlModelType) ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swImportStlVrmlModelType, swImportStlVrmlModelType_e.swImportStlVrmlModelType_Graphics) | swImportStlVrmlModelType_e.swImportStlVrmlModelType_Graphics |  |
 | Import as - Solid body | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swImportStlVrmlModelType) ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swImportStlVrmlModelType, swImportStlVrmlModelType_e.swImportStlVrmlModelType_Solid) | swImportStlVrmlModelType_e.swImportStlVrmlModelType_Solid |  |

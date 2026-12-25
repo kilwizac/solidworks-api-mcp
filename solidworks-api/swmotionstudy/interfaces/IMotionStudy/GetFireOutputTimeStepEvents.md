@@ -34,4 +34,4 @@ If you want to fire these events at output time steps, then set IMotionStudy::Se
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

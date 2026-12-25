@@ -34,7 +34,9 @@ System.Double IGetPolygonAtIndex(System.Int32 Index)
 
 Format of return values is an array of doubles with the format:
 
+```
 [ Color, LineType, Unused, Unused, NumPolyPoints, [x,y,z] ]
+```
 
 where:
 

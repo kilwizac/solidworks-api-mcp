@@ -32,8 +32,8 @@ For more information, see the Linear Component Pattern PropertyManager topic in 
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## Examples
 
-See the example.
+See the ILocalLinearPatternFeatureData example.

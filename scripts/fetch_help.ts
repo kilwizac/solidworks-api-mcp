@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { PUBLISHED } from "../server/render";
 import guideTopics from "./convert/guide_topics.json" with { type: "json" };
 
 /**
@@ -22,15 +23,6 @@ const MAX_REFUSALS = 5;
 /** First release whose release notes list the API changes per service pack. */
 const FIRST_RELEASE_NOTES = 2010;
 
-/** Folder on the site -> assembly documented there. */
-export const REFERENCE_DOCSETS = {
-  sldworksapi: "sldworks",
-  swconst: "swconst",
-  swpublishedapi: "swpublished",
-  swcommands: "swcommands",
-  swdimxpertapi: "swdimxpert",
-  swmotionstudyapi: "swmotionstudy",
-} as const;
 const GUIDE = "sldworksapiprogguide";
 /** Pages on which enum member and method belong to each system option and document property. */
 export const SETTINGS_PAGE = /^swconst\/(?!SolidWorks\.Interop\.)[^/]+\.html?$/i;
@@ -50,14 +42,18 @@ export function normalizeLink(folder: string, href: string): string | undefined 
   return resolved.replace(/solidworks\.interop\.(\w+)/gi, (_match, assembly: string) => `SolidWorks.Interop.${assembly.toLowerCase()}`);
 }
 
-export function links(topic: Topic, folder: string): string[] {
+function links(topic: Topic, folder: string): string[] {
   const found = Array.from(topic.html.matchAll(/<a\b[^>]*?\bhref="([^"]+)"/gi), ([, href = ""]) => normalizeLink(folder, href.replaceAll("&amp;", "&")));
   return [...new Set(found.filter((link): link is string => link !== undefined))];
 }
 
 function topicIn(page: string): Topic | undefined {
   const json = /<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/.exec(page)?.[1];
-  const content = json ? JSON.parse(json)?.props?.pageProps?.helpContentData : undefined;
+  if (!json) {
+    // A maintenance or bot-check page: to be tried again, not to be noted as a page the site doesn't have.
+    throw new Error("not a help page");
+  }
+  const content = JSON.parse(json)?.props?.pageProps?.helpContentData;
   return typeof content?.helpText === "string" && content.helpText.trim() !== ""
     ? { title: String(content.title ?? ""), html: content.helpText }
     : undefined;
@@ -173,7 +169,7 @@ async function main(release: string, directory: string, known: string | undefine
   const isGuide = (page: string): boolean =>
     (page.startsWith(`${GUIDE}/`) || SETTINGS_PAGE.test(page)) && !seen.has(page);
 
-  for (const [folder, assembly] of Object.entries(REFERENCE_DOCSETS)) {
+  for (const [folder, assembly] of Object.values(PUBLISHED).map((site) => [site.folder, site.assembly] as const)) {
     const prefix = `${folder}/SolidWorks.Interop.${assembly}~SolidWorks.Interop.${assembly}`;
     const namespace = await fetcher.topic(`${prefix}_namespace.html`);
     if (!namespace) {

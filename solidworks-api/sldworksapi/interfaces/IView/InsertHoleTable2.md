@@ -57,7 +57,7 @@ Specify a TableTemplate and StartValue that matches the table you want to create
 
 ## Availability
 
-SOLIDWORKS 2011 SP2 and later
+SOLIDWORKS 2011 SP02, Revision 19.2
 
 ## Examples
 

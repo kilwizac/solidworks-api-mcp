@@ -19,7 +19,7 @@ For more information, see the SOLIDWORKS Design user-interface help > Weldments 
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+Listed as new in SOLIDWORKS 2023 SP0 by the release notes.
 
 ## Examples
 
@@ -29,5 +29,4 @@ SOLIDWORKS 2023 SP0 and later
 
 ## Accessors
 
-- `IFeatureManager.GetCornerManagementFolders`
-- `IFeature.GetSpecificFeature2`
+- IFeatureManager::GetCornerManagementFolders and then IFeature::GetSpecificFeature2

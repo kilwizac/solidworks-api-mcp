@@ -93,7 +93,7 @@ NumPolyPoints = number of XYZ points found in the [x,y,z] return value
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

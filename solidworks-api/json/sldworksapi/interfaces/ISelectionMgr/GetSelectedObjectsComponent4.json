@@ -29,6 +29,7 @@
  ],
  "returns": "Component or Drawing component",
  "remarks": "The index starts at 1, even when using C++. However, if you specify -1 for the Index argument, then the Mark argument is ignored and the dynamically highlighted component is selected if dynamic highlighting is turned on. See also IAssemblyDoc event DynamicHighlightNotify.\n\nThe difference between this method and the now obsolete ISelectionMgr::GetSelectedObjectsComponent3 is that ISelectionMgr::GetSelectedObjectsComponent4 can return an IDrawingComponent and ISelectionMgr::GetSelectedObjectsComponent3 cannot.",
+ "availability": "SOLIDWORKS 2013 SP03, Revision Number 21.3",
  "examples": [
   {
    "title": "Move Assembly Components to New Folder (C#)",

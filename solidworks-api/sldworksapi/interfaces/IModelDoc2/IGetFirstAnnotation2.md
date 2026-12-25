@@ -35,7 +35,7 @@ To get the next annotation in the model, call IAnnotation::GetNext3.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

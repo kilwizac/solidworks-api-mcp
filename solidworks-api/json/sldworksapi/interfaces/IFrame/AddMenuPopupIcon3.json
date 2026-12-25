@@ -58,6 +58,7 @@
  ],
  "returns": "True if the context-sensitive menu icon is added, false if not",
  "remarks": "See Add-in Callback and Enable Methods to learn how to specify CallbackFunction and CallbackUpdateFunction.\n\nWhen the icon is clicked, the function specified in CallbackFunction can perform actions such as displaying a third-party pop-up menu.\n\nCustomNames is a semi-colon separated list of the names of the custom feature types. This argument is applicable only if SelectType is a custom feature type (like swSelATTRIBUTES); in the case of swSelATTRIBUTES, set this field to the name of the attribute definition.\n\nThis method supports scaling for high resolution screens with high resolution operating system scaling options.\n\nImageList images can be:\n- 20 x 20 pixels\n- 32 x 32 pixels\n- 40 x 40 pixels\n- 64 x 64 pixels\n- 96 x 96 pixels\n- 128 x128 pixels\n\nImages should use 256-color palette.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Add Button to Context-sensitive Menu (C#)",

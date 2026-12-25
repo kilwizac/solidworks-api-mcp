@@ -35,6 +35,7 @@
  ],
  "returns": "Success indicator as defined in swSetValueReturnStatus_e",
  "remarks": "The WhichConfigs argument is equivalent to the Change Parameter dialog in the SOLIDWORKS Design user interface, which gives the user the option of having the value set in all configurations or the current configuration. If there is one configuration in the part, SOLIDWORKS ignores this argument.\n\nThis method allows you to change the value of a read-only dimension. You can use IDimension::ReadOnly to determine if a dimension is read-only.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IDimension.GetSystemValue3",

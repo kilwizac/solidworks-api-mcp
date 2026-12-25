@@ -26,7 +26,7 @@ True to propagate this assembly extrude feature to the parts that it affects in 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

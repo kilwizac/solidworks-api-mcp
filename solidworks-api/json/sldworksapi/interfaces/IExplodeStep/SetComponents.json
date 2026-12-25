@@ -23,6 +23,7 @@
  ],
  "returns": "",
  "remarks": "Modifying components during editing of this regular explode step modifies the rotational axis if:\n- the rotational axis was not provided during creation,\n\n- and -\n\n- the component to which it referred (the last component in the selection list) was removed during editing.\n\nIn that case, a rotational axis using the last selected component in the selection list is created.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [],
  "related": [
   "IExplodeStep.GetComponents"

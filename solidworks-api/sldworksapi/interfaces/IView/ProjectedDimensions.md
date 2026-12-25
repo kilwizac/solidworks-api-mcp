@@ -30,7 +30,7 @@ Existing dimensions in this drawing view are deleted when this property is chang
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

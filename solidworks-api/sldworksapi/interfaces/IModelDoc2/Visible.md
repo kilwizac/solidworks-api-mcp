@@ -32,7 +32,7 @@ Instead of setting this property to false to hide a document, consider calling I
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

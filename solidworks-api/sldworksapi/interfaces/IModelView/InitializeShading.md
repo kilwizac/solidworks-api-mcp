@@ -27,23 +27,25 @@ This method is provided so third-party applications do not need to use any of th
 
 To make OpenGL calls, you must get an OpenGL render context (RC). We keep our render context private so that there are not any problems with corruption of SOLIDWORKS RC by an application. To get a rendering context to make OpenGL calls, you must:
 
+```
 uiModelView_c::InitializeShading()
-
 CClientDC dC(CWnd* parentWindow);
-
-HGLRC hRc =::wglCreateContext(dC.m_hDC);
-
+HGLRC hRc = ::wglCreateContext(dC.m_hDC);
 ::wglMakeCurrent(dC.m_hDC, hRc); (call this before each 'paint' operation)
+```
 
 When you are done using OpenGL for this paint'operation, call:
 
+```
 ::wglMakeCurrent(NULL, NULL);
+```
 
 When the DLL shuts down or the IModelView object is destroyed (watch for a DModelViewEvents DestroyNotify2), your application must do the following:
 
+```
 ::wglMakeCurrent(NULL, NULL);
-
 ::wglDeleteContext(hRc);
+```
 
 ## See Also
 

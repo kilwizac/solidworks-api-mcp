@@ -15,6 +15,7 @@
  "parameters": [],
  "returns": "",
  "remarks": "The OpenGL context contains matrices such that graphics are drawn correctly relative to the part or top-level assembly, but not any components within the assembly. This event is also sent when the model is in HLR or HLV mode and being dynamically rotated.\n\nThis event is sent for any other wireframe repainting. (GDI is used for all other wireframe painting). You can determine if a model is shaded by using IModelView::GetDisplayState.\n\nThis event is fired after rendering to Layer0.\n\nNOTE: When SOLIDWORKS renders to a frame, it renders two layers:\n      - Layer0: The model, usually shaded, but may be Fast HLR/LG and inactive sketch data.\n      - Layer2: Active sketch, annotations, and temporary graphic objects like the reference triad, View Orientation box, and the flyout FeatureManager design tree.\n\nRenderLayer0Notify is fired when SOLIDWORKS renders to Layer0, depending on optimization. GraphicsRenderPostNotify is always fired after rendering to Layer2.\n\nIf developing a C++ application, use swViewBufferSwapNotify to register for this notification.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": []
 }

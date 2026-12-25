@@ -6,7 +6,7 @@ returns: System.Int32
 docset: sldworksapi
 deprecated: false
 since_version: 2020 SP0
-categories: [features, geometry, parts]
+categories: [features, geometry]
 readonly: true
 ---
 
@@ -26,4 +26,4 @@ End condition offset reference type as defined in swSelectType_e
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0

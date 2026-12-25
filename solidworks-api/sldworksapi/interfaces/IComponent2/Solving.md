@@ -32,7 +32,7 @@ This property only applies to subassembly components, not part components. If yo
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -33,4 +33,4 @@ This method closes any component files when called in an assembly. If the compon
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

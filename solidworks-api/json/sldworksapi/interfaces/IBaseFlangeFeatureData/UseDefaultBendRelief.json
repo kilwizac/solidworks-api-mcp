@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "True uses the default bend relief, false uses a custom bend relief (see Remarks)",
  "remarks": "If this property is false, then you can get the type of bend relief and whether a relief ratiois used. Both were set during initialization of this base flange:\n- IBaseFlangeFeatureData::ReliefType\n- IBaseFlangeFeatureData::UseReliefRatio\n\nIf IBaseFlangeFeatureData::UseReliefRatio is:\n- True, then you can use IBaseFlangeFeatureData::ReliefRatio to get the relief ratio\n- False, then you can use IBaseFlangeFeatureData::ReliefDepth and IBaseFlangeFeatureData::ReliefWidth to get the relief depth and width.\n\nWhether to use the default bend relief was set during the initialization of this base flange and cannot be changed.",
+ "availability": "SOLIDWORKS 2022 FCS, Revision Number 30",
+ "example_notes": "See the IBaseFlangeFeatureData examples.",
  "examples": [],
  "related": []
 }

@@ -31,4 +31,4 @@ SOLIDWORKS passes the file name of the dropped part into the event handler. The 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

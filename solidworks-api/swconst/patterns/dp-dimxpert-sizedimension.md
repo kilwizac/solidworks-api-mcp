@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > DimXpert > Size Dimension
 
+[Picture on the help page: DP_DimXpert-SizeDimension.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Diameter - Tolerance type | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPartDimXpertDiameterTolType, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPartDimXpertDiameterTolType, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swDimXpertTolType_e.<Value>) | See swDimXpertTolType_e for valid options | Sets the diameter tolerance type for bosses, cylinders, counterbore holes, countersink holes, and simple holes |

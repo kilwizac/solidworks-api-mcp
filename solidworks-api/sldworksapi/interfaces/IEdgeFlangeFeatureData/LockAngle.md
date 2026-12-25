@@ -35,8 +35,8 @@ This property is valid only when:
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 
-See the examples.
+See the IEdgeFlangeFeatureData examples.

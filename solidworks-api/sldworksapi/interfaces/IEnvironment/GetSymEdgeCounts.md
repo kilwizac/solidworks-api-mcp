@@ -51,7 +51,7 @@ retval[4] = triangle count
 
 ## Examples
 
-See the examples.
+See the IEnvironment examples.
 
 ## See Also
 

@@ -10,7 +10,11 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the dialog corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the dialog but are now obsolete.
 
-| Setting | Get/Set Methods | Return Value; or; <OnFlag> | Comment |
+[Picture on the help page: SO_Sketch.gif]
+
+[Picture on the help page: RightMouseButtonSketchEntity.gif] [Picture on the help page: Sketch_PropMgrPage.gif]
+
+| Setting | Get/Set Methods | Return Value or <OnFlag> | Comment |
 |---|---|---|---|
 | Auto-rotate view normal to sketch plane on sketch creation and sketch edit | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swAutoNormalToSketchMode); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutoNormalToSketchMode, <OnFlag>) | Boolean value | Specifies whether to automatically rotate the view normal to the sketch plane when creating subsequent sketches; the very first sketch is always rotated normal to the sketch plane, even if this setting is set to false |
 | Use fully defined sketches | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swFullyConstrainedSketchMode); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swFullyConstrainedSketchMode, <OnFlag>) | Boolean value | Specifies whether sketches must be fully defined to create features |

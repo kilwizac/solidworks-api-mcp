@@ -37,4 +37,4 @@ When a component is resolved or unsuppressed, its model document becomes availab
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0

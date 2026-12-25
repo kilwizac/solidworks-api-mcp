@@ -31,4 +31,4 @@ SOLIDWORKS calculates this number as (3 + FaceCount + StripCount + 3 * VertexCou
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

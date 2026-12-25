@@ -32,11 +32,11 @@ To get or set the diameter of a circular profile, use ISweepFeatureData::Circula
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 
-See the examples.
+See the ISweepFeatureData examples.
 
 ## See Also
 

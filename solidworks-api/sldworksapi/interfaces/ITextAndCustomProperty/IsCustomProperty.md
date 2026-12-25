@@ -30,7 +30,7 @@ This property corresponds to a Text Field or Custom Property Field group box in 
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

@@ -30,4 +30,4 @@ This method can only be set with an application-level (IModelDocExtension::AppPa
 
 ## Availability
 
-SOLIDWORKS 2008 SP4 and later
+SOLIDWORKS 2008 SP4, Revision Number 17.0

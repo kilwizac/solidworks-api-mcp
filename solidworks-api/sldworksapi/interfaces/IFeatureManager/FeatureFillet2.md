@@ -71,7 +71,7 @@ If the conic rho value specified in parameter, Rho, is not in the valid range, t
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## See Also
 

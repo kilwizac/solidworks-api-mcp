@@ -25,6 +25,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of display dimensions\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "Use this method to obtain the array of display dimensions all at once instead of calling IView::GetFirstDisplayDimension5 and then repeatedly calling IDisplayDimension::GetNext5 to obtain the remaining display dimensions on this drawing view.\n\nBefore calling this method, call IView::GetDisplayDimensionCount to get the value for numDisplayDim.\n\nNOTE: Display dimensions are not the same as actual model dimensions.",
+ "availability": "SOLIDWORKS 2009 SP1, Revision Number 17.1",
  "examples": [],
  "related": [
   "IView.GetDisplayDimensions"

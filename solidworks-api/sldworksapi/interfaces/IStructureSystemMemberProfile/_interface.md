@@ -19,19 +19,19 @@ For more information, read the SOLDWORKS user-interface help > Weldments and Str
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+Listed as new in SOLIDWORKS 2022 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the IPrimaryMemberFacePlaneIntersectionFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberPointLengthFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberPathSegmentFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberRefPlaneFeatureData examples.
 
-See the examples.
+See the ISecondaryMemberBetweenPointsFeatureData examples.
 
 ## Accessors
 

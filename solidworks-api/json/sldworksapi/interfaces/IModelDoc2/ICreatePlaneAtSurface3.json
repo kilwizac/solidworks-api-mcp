@@ -50,6 +50,7 @@
  ],
  "returns": "Newly created reference plane",
  "remarks": "This method uses the current document setting for displaying of the reference plane as it is created.\n\n| If display of reference planes is... | Then you... |\n|---|---|\n| Enabled | See the reference plane on the screen as it is created |\n| Disabled | Do not see the reference plane on the screen as it is created |\n\nThe IModelDocExtension::GetUserPreferenceToggle and IModelDocExtension::SetUserPreferenceToggle methods, with swDisplayPlanes, get or set this display preference.\n\nThis method does not select the reference plane after it is created. Objects that are selected before running this method are still selected when the method completes, not the newly created reference plane.\n\nThis method returns a RefPlane object. You can use this object for further operations on the reference plane feature. Although just having a reference plane may not be useful, it is a feature, which is an entity, so methods available on those objects are available.\n\n| For this type of user... | Those functions are... |\n|---|---|\n| OLE | Directly accessible |\n| COM | Available via use of a QueryInterface |\n\nFor example, if the reference plane must be selected, use IEntity::Select4.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.CreatePlaneAtAngle3",

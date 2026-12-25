@@ -2,8 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { PUBLISHED } from "../server/render";
 import type { EnumMemberIndex, ExampleEntry, GuideIndex, UsageIndex } from "../server/types";
-import { asRecord, asStringList, getString, isExamplePage, resolve_data_root } from "../server/util";
+import { asRecord, asStringList, getString, isExamplePage, resolveDataRoot } from "../server/util";
 
 /**
  * Rebuilds the lookup files the server derives from the JSON pages:
@@ -20,7 +21,7 @@ function readJson(file: string): Record<string, unknown> {
   return asRecord(JSON.parse(fs.readFileSync(file, "utf8")));
 }
 
-const REFERENCE_DOCSETS = ["sldworksapi", "swconst", "swpublished", "swcommands", "swdimxpert", "swmotionstudy"];
+const REFERENCE_DOCSETS = Object.keys(PUBLISHED);
 
 function jsonFiles(directory: string): string[] {
   if (!fs.existsSync(directory)) {
@@ -80,7 +81,8 @@ export function buildExamples(pages: readonly MemberPage[]): ExampleEntry[] {
       }
       // The same page is linked under slightly different titles and capitalizations.
       const key = href.toLowerCase();
-      const example = examples.get(key) ?? { title, page: href, members: [] };
+      const docset = getString(asRecord(page.frontmatter).docset);
+      const example = examples.get(key) ?? { title, page: href, ...(docset === "sldworksapi" ? {} : { docset }), members: [] };
       examples.set(key, example);
       if (id.includes(".") && !example.members.includes(id)) {
         example.members.push(id);
@@ -238,13 +240,14 @@ export function buildUsages(all: readonly MemberPage[], enumNames: readonly stri
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const root = resolve_data_root(process.env.SW_API_DATA_ROOT);
+  const root = resolveDataRoot(process.env.SW_API_DATA_ROOT);
   const write = (name: string, data: unknown): void =>
     fs.writeFileSync(path.join(root, name), `${JSON.stringify(data, null, 1)}\n`);
-  write("_enum_members.json", buildEnumMembers(root));
+  const enums = buildEnumMembers(root);
+  write("_enum_members.json", enums);
   const pages = interfacePages(root);
   const examples = buildExamples(pages);
   write("_examples.json", examples);
-  write("_usages.json", buildUsages(pages, Object.keys(buildEnumMembers(root)), examples));
+  write("_usages.json", buildUsages(pages, Object.keys(enums), examples));
   write("_guides.json", buildGuides(root));
 }

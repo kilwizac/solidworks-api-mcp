@@ -34,7 +34,7 @@ This method gets only the direct parents of this feature. It does not get parent
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

@@ -29,4 +29,4 @@ See Accessing Bodies in Body Folders for details about the BodyFolder interface.
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13

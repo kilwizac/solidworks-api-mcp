@@ -32,11 +32,11 @@ After setting this property, set ILoftedBendsFeatureData::FacetValue.
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 
-See examples for.
+See examples for ILoftedBendsFeatureData.
 
 ## See Also
 

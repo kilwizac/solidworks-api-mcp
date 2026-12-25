@@ -25,6 +25,7 @@
  ],
  "returns": "True if current query is saved successfully, false if not",
  "remarks": "Call this method after adding criteria to the current advanced component selection criteria list.\n\nAs of SOLIDWORKS 2021, you can save queries only in XML format.\n\nAs is done using the Advanced Component Selection dialog (Standard toolbar > Advanced Select), this method creates a query file in XML format with one or more <Query> and <Boolean> elements. Each <Query> element represents a particular search by Category (Category1 in the user interface) and SubCategory (Category2 in the user interface) to satisfy a Condition expression:\n\n```\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<SWQueryList>\n<Query Name=\"SelectPegs\" Favourites_Index=\"1\">\n<Boolean Name=\"And\" Category=\"Custom Property\" SubCategory=\"IsPeg\" Condition=\"=\" Value=\"Yes\"/>\n</Query>\n<Query Name=\"SelectBlockParts\" Favourites_Index=\"2\">\n<Boolean Name=\"And\" Category=\"Custom Property\" SubCategory=\"IsBlockPart\" Condition=\"=\" Value=\"Yes\"/>\n</Query>\n</SWQueryList>\n```",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14",
  "examples": [],
  "related": []
 }

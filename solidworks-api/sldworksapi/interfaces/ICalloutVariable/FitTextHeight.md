@@ -30,7 +30,7 @@ This property supports fit and fit-with-tolerance types only.
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## See Also
 

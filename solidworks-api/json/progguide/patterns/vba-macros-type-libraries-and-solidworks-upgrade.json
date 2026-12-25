@@ -7,7 +7,7 @@
   ]
  },
  "title": "VBA Macros, Type Libraries, and SOLIDWORKS Upgrade",
- "body": "When upgrading to a newer version of SOLIDWORKS, an existing VBA macro might fail on this line of code:\n\nSet swApp = Application.SldWorks\n\nwith this message:\n\nCompile error:\n\nObject library feature not supported\n\n## To resolve compile error:\n1. Click Tools, References in the IDE.\n2. Select the SOLIDWORKS type libraries referenced by the VBA macro.\n3. Use the up- and down-arrow buttons to change the priority of the selected SOLIDWORKS type libraries.\n4. Click OK.\n\nThe type libraries should be reread by VBA. However, if the previous procedure fails:\n1. Click Tools, References again.\n2. Select a type library that is not used in the macro.\n3. Click OK.\n\nThe type libraries should be reread by VBA. Once the macro runs, you can deselect the type library just selected.",
+ "body": "When upgrading to a newer version of SOLIDWORKS, an existing VBA macro might fail on this line of code:\n\n```\nSet swApp = Application.SldWorks\n```\n\nwith this message:\n\n```\nCompile error:\nObject library feature not supported\n```\n\n## To resolve compile error:\n1. Click Tools, References in the IDE.\n2. Select the SOLIDWORKS type libraries referenced by the VBA macro.\n3. Use the up- and down-arrow buttons to change the priority of the selected SOLIDWORKS type libraries.\n4. Click OK.\n\nThe type libraries should be reread by VBA. However, if the previous procedure fails:\n1. Click Tools, References again.\n2. Select a type library that is not used in the macro.\n3. Click OK.\n\nThe type libraries should be reread by VBA. Once the macro runs, you can deselect the type library just selected.",
  "members": [],
  "related": []
 }

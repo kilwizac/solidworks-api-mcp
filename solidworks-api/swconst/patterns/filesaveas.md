@@ -6,7 +6,13 @@ categories: [documents]
 
 # File > Save As
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAsPartWithoutCostingData.gif]
+
+[Picture on the help page: FileSaveAsPartFrmAsmOptions.gif]
+
+[Picture on the help page: FileSaveAsIFC.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Save without Costing data | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swSaveWithoutCostingData); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swSaveWithoutCostingData, <OnFlag>) | Boolean value | Specifies whether to save the sheet metal part without any Costing data |
 | Geometry to save: Exterior faces; Exterior components; All components | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swSaveAssemblyAsPartOptions); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swSaveAssemblyAsPartOptions, swSaveAsmAsPartOptions_e.<Value>) | See swSaveAsmAsPartOptions_e for valid options | Specifies the geometry of an assembly to save as a multi-body part |

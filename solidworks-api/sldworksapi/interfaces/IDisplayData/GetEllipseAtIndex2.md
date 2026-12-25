@@ -31,7 +31,9 @@ Array of doubles (see Remarks)
 
 The return value is the following array of doubles:
 
+```
 [ color, lineType, Unused, Unused, StartPt[3], EndPt[3], CenterPt[3], MajorPt[3], MinorPt[3], ]
+```
 
 where:
 

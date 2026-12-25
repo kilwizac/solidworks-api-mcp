@@ -30,7 +30,7 @@ Call this method before calling IAnnotationView::IGetAnnotations to get the size
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

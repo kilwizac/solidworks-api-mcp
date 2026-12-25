@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Name of the configuration",
  "remarks": "You can use this property to change the active configuration of:\n- a pattern seed component.\n- pattern instance components, but only when the pattern's ForceUseSeedConfiguration property is set to false.\n\nWhen the configuration is changed, components might become suppressed or unsuppressed. This means that the array previously returned from IComponent2::GetChildren or IComponent2::IGetChildren becomes invalid. If an application is traversing an assembly and calls IComponent2::ReferencedConfiguration, then it should stop the traversal and start again by getting the assembly's IModelDoc2 and active configuration. The array previously returned from IComponent2::GetChildren or IComponent2::IGetChildren should be released before calling IComponent2::ReferencedConfiguration. To hold onto the changed component, you can perform an extra AddRef() on that component before freeing the array.\n\nAfter changing the referenced configuration, you must call IModelDoc2::EditRebuild3 to display the changes.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Get Names of Bodies in Multibody Part (VBA)",

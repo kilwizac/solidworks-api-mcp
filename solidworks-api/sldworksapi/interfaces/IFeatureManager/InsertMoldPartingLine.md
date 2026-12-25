@@ -6,7 +6,7 @@ returns: Feature
 docset: sldworksapi
 deprecated: false
 since_version: 2004 SP0
-categories: [features, parts]
+categories: [features]
 ---
 
 # IFeatureManager.InsertMoldPartingLine
@@ -38,7 +38,7 @@ Before calling this method, you must select the direction of pull and the edges 
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

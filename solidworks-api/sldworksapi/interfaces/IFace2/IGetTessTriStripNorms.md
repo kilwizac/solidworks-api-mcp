@@ -46,7 +46,7 @@ Normals = Array of X,Y,Z normal components for each vertex on each face strip
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

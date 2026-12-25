@@ -31,7 +31,7 @@ A drawing view can have break lines without the break being applied. To determin
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

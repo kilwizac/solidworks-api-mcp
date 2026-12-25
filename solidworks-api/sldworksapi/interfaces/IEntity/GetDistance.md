@@ -52,7 +52,7 @@ To populate Parameter you can find the UV parameter ranges as follows:
 
 ## Availability
 
-SOLIDWORKS 2009 SP5 and later
+SOLIDWORKS 2009 SP5, Revision Number 17.5
 
 ## Examples
 

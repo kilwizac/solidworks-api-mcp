@@ -26,4 +26,4 @@ True to extend the chamfer feature to all affected parts in the assembly, false 
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0

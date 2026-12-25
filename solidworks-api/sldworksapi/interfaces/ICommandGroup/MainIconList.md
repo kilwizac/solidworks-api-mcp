@@ -42,7 +42,7 @@ The order in which you specify the icons must be the same for this property and 
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

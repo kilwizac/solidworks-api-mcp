@@ -34,4 +34,4 @@ Regardless of how many items the user selects, this method is called only once p
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0

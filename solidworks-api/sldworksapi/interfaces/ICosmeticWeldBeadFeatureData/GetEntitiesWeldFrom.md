@@ -29,7 +29,7 @@ Array of weld-from entities of faces or edges
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2105 FCS, Revision Number 23.0
 
 ## Examples
 

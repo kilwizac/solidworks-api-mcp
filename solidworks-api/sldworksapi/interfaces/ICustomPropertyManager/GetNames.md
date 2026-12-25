@@ -25,7 +25,7 @@ Names of the custom properties
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision number 12.0
 
 ## Examples
 

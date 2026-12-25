@@ -33,7 +33,7 @@ Although this setting can be returned or set at any time, SOLIDWORKS sets it to 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

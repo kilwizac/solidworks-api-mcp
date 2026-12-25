@@ -33,7 +33,7 @@ For more information, see the Assemblies > Basic Component Operations > Componen
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+Listed as new in SOLIDWORKS 2015 SP0 by the release notes.
 
 ## Examples
 

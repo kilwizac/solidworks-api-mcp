@@ -28,10 +28,9 @@ System.String IGetDependencies2(System.Boolean Traverseflag, System.Boolean Sear
 ## Return Value
 
 - in-process, unmanaged C++: Pointer to an array of strings; there are two strings for each document returned in this list of dependent files:
-- first string is the file name
-- second string is the filename with the complete pathname
-
-NOTE: This combination repeats itself for each dependent file found for this IModelDoc2.
+  - first string is the file name
+  - second string is the filename with the complete pathname
+  NOTE: This combination repeats itself for each dependent file found for this IModelDoc2.
 
 - VBA, VB.NET, C#, and C++/CLI: Not supported
 
@@ -59,39 +58,30 @@ NOTE: For assemblies containing suppressed or lightweight components, file refer
 
 When calling this method with Seachflag set to True, you can explicitly set the search folders first. This is important because this method uses the current SOLIDWORKS directory as its second search criteria. Because the user may have interactively opened files from some random directory, you cannot be certain the current SOLIDWORKS directory is pointing to the desired location. You may want to consider setting the search folders to that of the document being used in this method. For example:
 
+```
 // Get the current search folder settings so that you can reset them later
-
-VARIANT_BOOL currentSearchFolderSetting = false;
-
-BSTR currentSearchFolders = NULL;
-
-hres = TheApplication->m_pSldWorks->GetUserPreferenceToggle (swUseFolderSearchRules, &currentSearchFolderSetting);
-
-hres = TheApplication->m_pSldWorks->GetSearchFolders (swDocumentType, &currentSearchFolders);
+ VARIANT_BOOL currentSearchFolderSetting = false;
+ BSTR currentSearchFolders = NULL;
+ hres = TheApplication->m_pSldWorks->GetUserPreferenceToggle ( swUseFolderSearchRules, &currentSearchFolderSetting );
+ hres = TheApplication->m_pSldWorks->GetSearchFolders ( swDocumentType, &currentSearchFolders );
 
 // Set the search folders to use the path of the document being queried with GetDependencies
+ BSTR bdocName;
+ hres = pModelDoc2->GetPathName(&bdocName);
+ CString docName(bdocName);
 
-BSTR bdocName;
-
-hres = pModelDoc2->GetPathName(&bdocName);
-
-CString docName(bdocName);
-
-VARIANT_BOOL ok = false;
-
-CString searchFolder = getFileLocation(docName); // Function to extract directory from full filename
-
-hres = TheApplication->m_pSldWorks->SetSearchFolders (swDocumentType, au2B(searchFolder), &ok);
+ VARIANT_BOOL ok = false;
+ CString searchFolder = getFileLocation(docName); // Function to extract directory from full filename
+ hres = TheApplication->m_pSldWorks->SetSearchFolders ( swDocumentType, au2B(searchFolder), &ok );
 
 // Reset search folders to previous values
-
-hres = TheApplication->m_pSldWorks->SetUserPreferenceToggle (swUseFolderSearchRules, currentSearchFolderSetting);
-
-hres = TheApplication->m_pSldWorks->SetSearchFolders (swDocumentType, currentSearchFolders, &ok);
+ hres = TheApplication->m_pSldWorks->SetUserPreferenceToggle ( swUseFolderSearchRules, currentSearchFolderSetting );
+ hres = TheApplication->m_pSldWorks->SetSearchFolders ( swDocumentType, currentSearchFolders, &ok );
+```
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -31,4 +31,4 @@ Use IDisplayDimension::SetOverride to set whether to override the actual dimensi
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

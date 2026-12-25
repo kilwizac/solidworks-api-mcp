@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "IMassProperty2",
  "remarks": "| If this document is a... | Then this method returns... |\n|---|---|\n| Part | A mass properties object with information about one or more bodies. Before calling this method, call IModelDocExtension::SelectByID2 to pre-select the bodies. You can also specify more bodies after calling this method by setting IMassProperty2::SelectedItems. |\n| Assembly | A mass properties object with information about one or more components. Before calling this method, call IModelDocExtension::SelectByID2 to pre-select the components. You can also specify more components after calling this method by setting IMassProperty2::SelectedItems. Bodies from multibody part components cannot be selected for mass properties calculations. |\n| Model that does not apply (e.g., a part with surface bodies only) | Null or Nothing. |",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
  "examples": [
   {
    "title": "Get and Override Mass Properties (VBA)",

@@ -31,4 +31,4 @@ If the user attempts to close the document and S_false is returned, then the doc
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1

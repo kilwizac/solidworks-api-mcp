@@ -26,4 +26,4 @@ Dimension position type as defined in swJogDimensionPositionType_e
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1

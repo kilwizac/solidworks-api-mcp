@@ -39,7 +39,7 @@ The Where argument indicates where the Source should be moved relative to the Ta
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2
 
 ## Examples
 

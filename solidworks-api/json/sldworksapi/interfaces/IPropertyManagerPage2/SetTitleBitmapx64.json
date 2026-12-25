@@ -28,6 +28,7 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "This method is only available through early binding and with 64-bit versions of the SOLIDWORKS Design software. Its intended use is for SOLIDWORKS PropertyManager .NET add-ins. For VBA PropertyManager pages, use IPropertyManagerPage2::SetTitleBitmap2.\n\nYou can only use this method to set properties on the PropertyManager page before it is displayed or while it is closed. See IPropertyManagerPage2::Show2 and IPropertyManagerPage2::Close for details.\n\nThe bitmap:\n- must have less than 256 colors. Its recommended size is 18 - 22 cells wide. However, the bitmap can be any size, as long as it fits on the title bar.\n- appears transparent by mapping any white (RGB(255,255,255)) cells to the current PropertyManager page title bar background color. Remember the special use of this color as you design your bitmap.\n- must be a resource in your Visual Studio application. You must discover its resource ID before you can specify Identifier.\n\nSpecify ModuleHandle using the add-in ID.\n\n| If this method is... | Then the title bar contains... |\n|---|---|\n| Used | Specified bitmap starting at the left edge of the PropertyManager title bar, followed by the title bar text (see ISldWorks::CreatePropertyManagerPage or ISldWorks::ICreatePropertyManagerPage). |\n| Not used | Only the text, centered on the title bar. |",
+ "availability": "SOLIDWORKS 2010 SP3, Revision Number 18.3",
  "examples": [],
  "related": []
 }

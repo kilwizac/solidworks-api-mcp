@@ -29,7 +29,7 @@ After getting the curve, then you can create annotations on that curve.
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

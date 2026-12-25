@@ -25,4 +25,4 @@ Type of 3DEXPERIENCE owner as defined by sw3DExperienceModelType_e
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

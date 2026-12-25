@@ -25,4 +25,4 @@ Name of referenced model
 
 ## Availability
 
-SOLIDWORKS 2023 SP1 and later
+SOLIDWORKS 2023 SP1, Revision Number 31.1

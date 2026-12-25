@@ -43,7 +43,7 @@ TIP: The assembly component name designation is shown in the lower-left corner o
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -26,4 +26,4 @@ Mode in which this animation is playing as defined in swAnimationPlayMode_e
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14

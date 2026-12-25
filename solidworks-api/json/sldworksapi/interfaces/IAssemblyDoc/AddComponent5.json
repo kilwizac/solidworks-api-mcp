@@ -60,6 +60,7 @@
  ],
  "returns": "IComponent2",
  "remarks": "The specified file must be loaded in memory. A file is loaded into memory when you load the file in your SOLIDWORKS Design session (ISldWorks::OpenDoc6) or open an assembly that already contains the file.\n\nTo add a new instance of an existing virtual component, use IComponent2::GetPathName to get the virtual component's path and file name.\n\nIf you want to add the component at a position relative to the root component, use IComponent2::Transform2 to reposition the component immediately after calling this method. Or, you can use IAssemblyDoc::AddComponents or IAssemblyDoc::AddComponents2 to specify the transform when inserting a component, insert as many components as you want at once, and rotate and scale the component through the transform matrix.\n\nIMPORTANT: X, Y, and Z are relative to the bounding box of the component. Use this method to approximately position the component. Then use IComponent2::Transform2 to more precisely position the component.",
+ "availability": "SOLIDWORKS 2010 FCS, Revision Number 18.0",
  "examples": [
   {
    "title": "Insert New Instance of Virtual Component (VBA)",

@@ -31,7 +31,7 @@ If this method returns false, then the curve direction and edge direction are th
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## See Also
 

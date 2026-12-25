@@ -24,6 +24,7 @@
  ],
  "returns": "True if location dimension is created, false if not",
  "remarks": "Before calling this method:\n1. Call IDimXpertPart::GetDimOption to get an instance of IDimXpertDimensionOption.\n2. For distance-between dimensions, set IDimXpertDimensionOption::TextPosition or IDimXpertDimensionOption::DimensionPositionOption (if both are set, only DimensionPositionOption is in force). For angle-between dimensions, set IDimXpertDimensionOption::TextPosition.\n3. Populate Option with the instance of IDimXpertDimensionOption.\n4. Multi-select:\n   1. Origin Feature\n   2. Tolerance (locating) Feature",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Get and Set Location Dimension (C#)",

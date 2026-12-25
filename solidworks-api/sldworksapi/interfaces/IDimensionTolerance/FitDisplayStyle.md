@@ -32,7 +32,7 @@ To see the effects of changing the fit tolerance display style, use IModelDoc2::
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

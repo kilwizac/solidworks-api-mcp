@@ -31,7 +31,7 @@ This method supersedes the now obsolete IView::GetDisplayData2 and should be use
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## See Also
 

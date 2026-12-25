@@ -29,4 +29,4 @@ The returned sketch defines this block. The sketch does not appear in the Featur
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

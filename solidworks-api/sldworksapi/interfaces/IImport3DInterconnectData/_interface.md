@@ -51,7 +51,7 @@ The transfer properties of this interface apply to a subset of supported third-p
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+Listed as new in SOLIDWORKS 2020 SP0 by the release notes.
 
 ## Examples
 

@@ -19,7 +19,7 @@ For more information about the Instance to Vary option, see the SOLIDWORKS Help 
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+Listed as new in SOLIDWORKS 2021 SP0 by the release notes.
 
 ## Examples
 

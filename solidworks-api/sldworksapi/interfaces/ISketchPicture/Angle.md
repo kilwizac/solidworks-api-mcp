@@ -26,8 +26,8 @@ Rotation angle in radians of the picture; counter-clockwise from the positive X
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 
-See the examples.
+See the ISketchPicture examples.

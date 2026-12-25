@@ -30,4 +30,4 @@ The getter of this property is obsolete. It has been superseded by ISketchBlockI
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2

@@ -31,7 +31,7 @@ After calling this method, call IDrawingDoc::SetupSheet6 to specify how to modif
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

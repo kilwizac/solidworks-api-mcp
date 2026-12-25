@@ -37,7 +37,7 @@ To control the accuracy of the curve data, see IModeler::SetToleranceValue.
 
 ## Availability
 
-SOLIDWORKS 2007 SP5 and later
+SOLIDWORKS 2007 SP5, Revision Number 15.5
 
 ## See Also
 

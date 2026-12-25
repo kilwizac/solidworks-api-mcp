@@ -44,7 +44,7 @@ NOTE: Types 1 and 3 relate to one another, as do types 2 and 5. This means that 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

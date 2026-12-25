@@ -31,4 +31,4 @@ Because FileOpenNotify2 and FileNewNotify2 are post-notifications, SOLIDWORKS De
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1

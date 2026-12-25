@@ -27,7 +27,7 @@ If developing a C++ application, use swAppDisplayPaneActivationNotify to registe
 
 ## Availability
 
-SOLIDWORKS 2024 SP2 and later
+SOLIDWORKS 2024 SP02, Revision Number 32.2
 
 ## Examples
 

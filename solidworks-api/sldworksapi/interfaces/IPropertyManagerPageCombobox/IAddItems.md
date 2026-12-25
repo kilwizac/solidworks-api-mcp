@@ -31,7 +31,7 @@ void IAddItems(System.Int16 TextCount, ref System.String Texts)
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

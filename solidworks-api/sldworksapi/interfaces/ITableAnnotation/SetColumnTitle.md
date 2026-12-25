@@ -36,7 +36,7 @@ False is returned if the table does not have a header enabled. The title cannot 
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

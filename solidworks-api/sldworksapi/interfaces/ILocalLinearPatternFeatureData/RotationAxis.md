@@ -43,4 +43,4 @@ For more information, see the Linear Component Pattern PropertyManager topic in 
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+SOLIDWORKS 2020 FCS, Revision Number 28.0

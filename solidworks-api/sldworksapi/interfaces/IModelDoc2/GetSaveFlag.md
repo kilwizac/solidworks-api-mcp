@@ -35,7 +35,7 @@ NOTE: This method returns true if the model is opened read-only, the system opti
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

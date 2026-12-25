@@ -26,4 +26,4 @@ Sketch point relation status as defined in swConstrainedStatus_e
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207

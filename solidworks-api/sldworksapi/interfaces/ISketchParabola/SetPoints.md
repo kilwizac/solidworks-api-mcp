@@ -40,4 +40,4 @@ True if all four sketch points are set, false if not
 
 ## Availability
 
-SOLIDWORKS 2007 SP5 and later
+SOLIDWORKS 2007 SP5, Revision Number 15.5

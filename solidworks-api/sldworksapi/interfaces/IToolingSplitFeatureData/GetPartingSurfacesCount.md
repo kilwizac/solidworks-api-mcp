@@ -6,7 +6,7 @@ returns: System.Int32
 docset: sldworksapi
 deprecated: false
 since_version: 2005 SP0
-categories: [features, parts]
+categories: [features]
 ---
 
 # IToolingSplitFeatureData.GetPartingSurfacesCount
@@ -29,11 +29,11 @@ Call this method before calling IToolingSplitFeatureData::IGetPartingSurfaces to
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 
-See the examples.
+See the IToolingSplitFeatureData examples.
 
 ## See Also
 

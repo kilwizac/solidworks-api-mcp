@@ -32,7 +32,7 @@ A transparency level of 0.0 indicates that the transparency level is not set for
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

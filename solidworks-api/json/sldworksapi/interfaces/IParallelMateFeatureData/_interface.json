@@ -13,6 +13,7 @@
  "title": "IParallelMateFeatureData",
  "description": "Allows access to a parallel mate feature.",
  "remarks": "A parallel mate places selected items a constant distance apart.\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create a parallel mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify IParallelMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 1.\n3. Specify other properties of the ParallelMateFeatureData object.\n\nTo edit a parallel mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a ParallelMateFeatureData object.\n3. Modify the ParallelMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete this parallel mate, use IModelDocExtension::DeleteSelection2.",
+ "availability": "Listed as new in SOLIDWORKS 2019 SP0 by the release notes.",
  "examples": [
   {
    "title": "Create Standard Mates (VBA)",

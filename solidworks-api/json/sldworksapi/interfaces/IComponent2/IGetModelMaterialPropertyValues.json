@@ -23,6 +23,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of 9 doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The contents of the returned array:\n\n[ R, G, B, Ambient, Diffuse, Specularity, Shininess, Transparency, Emission ]\n\nValid values are between 0.0 and 1.0, inclusive. Multiply the R, G, and B values by 255 to obtain the red, green, and blue component values. Multiply the other values in the array by 100 to obtain percentages. If all values in the array are -1, then material property values were not assigned to this component, and the component has the same default properties as the user interface.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [],
  "related": [
   "IComponent2.GetModelMaterialPropertyValues",

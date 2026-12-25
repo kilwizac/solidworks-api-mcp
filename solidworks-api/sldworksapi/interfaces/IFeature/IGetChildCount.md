@@ -31,7 +31,7 @@ This method gets the number of direct children belonging to this feature, not in
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

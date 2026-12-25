@@ -44,6 +44,7 @@
  ],
  "returns": "True if the position of the selection point is set, false if not",
  "remarks": "This method allows an application to provide an XYZ position to a selected object at the given index in the ISelectionMgr object. This XYZ position represents a world-coordinate location in the context of that ISelectionMgr object.\n\nThe index starts at 1, even when using C++. However, if you specify -1 for the Index argument, then the Mark argument is ignored and the dynamically highlighted view is selected if dynamic highlighting is turned on. See also IAssemblyDoc event DynamicHighlightNotify, IDrawingDoc event DynamicHighlightNotify, and IPartDoc event DynamicHighlightNotify.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "ISelectionMgr.GetSelectionPoint2",

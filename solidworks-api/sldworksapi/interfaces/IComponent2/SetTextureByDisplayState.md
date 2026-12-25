@@ -30,7 +30,7 @@ True if texture is applied to the component, false if not
 
 ## Availability
 
-SOLIDWORKS 2010 SP1 and later
+SOLIDWORKS 2010 SP1, Revision Number 18.1
 
 ## Examples
 

@@ -33,4 +33,4 @@ Using IModelDoc2::SetPopupMenuMode, your application can simulate the same short
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

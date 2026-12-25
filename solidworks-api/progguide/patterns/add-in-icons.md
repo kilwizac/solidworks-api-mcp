@@ -38,6 +38,7 @@ SOLIDWORKS loads the add-in icon in the following order of precedence:
 
 It is recommended that you add your scaled icons to the add-in project's DLL folder. But if your scaled icons must reside in a folder other than the DLL folder, then you must explicitly register them in SwAddin.RegisterFunction() as follows:
 
+```
 #region SOLIDWORKS Registration
 
 [ComRegisterFunctionAttribute]
@@ -45,56 +46,57 @@ It is recommended that you add your scaled icons to the add-in project's DLL fol
 public static void RegisterFunction(Type t)
 
 {
-Microsoft.Win32.RegistryKey hklm = Microsoft.Win32.Registry.LocalMachine;
+     Microsoft.Win32.RegistryKey hklm = Microsoft.Win32.Registry.LocalMachine;
 
-Microsoft.Win32.RegistryKey hkcu = Microsoft.Win32.Registry.CurrentUser;
+     Microsoft.Win32.RegistryKey hkcu = Microsoft.Win32.Registry.CurrentUser;
 
-string keyname = "SOFTWARE\\SOLIDWORKS\\Addins\\{" + t.GUID.ToString() + "}";
+     string keyname = "SOFTWARE\\SOLIDWORKS\\Addins\\{" + t.GUID.ToString() + "}";
 
-Microsoft.Win32.RegistryKey addinkey = hklm.CreateSubKey(keyname);
+     Microsoft.Win32.RegistryKey addinkey = hklm.CreateSubKey(keyname);
 
-addinkey.SetValue(null, 0);
+     addinkey.SetValue(null, 0);
 
-addinkey.SetValue("Description", SWattr.Description);
+     addinkey.SetValue("Description", SWattr.Description);
 
-addinkey.SetValue("Title", SWattr.Title);
+     addinkey.SetValue("Title", SWattr.Title);
 
-#region Extract icon during registration
+     #region Extract icon during registration
 
-BitmapHandler iBmp = new BitmapHandler();
+          BitmapHandler iBmp = new BitmapHandler();
 
-Assembly thisAssembly;
+          Assembly thisAssembly;
 
-thisAssembly = System.Reflection.Assembly.GetExecutingAssembly();
+          thisAssembly = System.Reflection.Assembly.GetExecutingAssembly();
 
-String tempPath =
-iBmp.CreateFileFromResourceBitmap("_2012_PMP_Interfaces.AddInMgrIcon.bmp",
-thisAssembly);
+          String tempPath =
+          iBmp.CreateFileFromResourceBitmap("_2012_PMP_Interfaces.AddInMgrIcon.bmp",
+          thisAssembly);
 
-// Copy the bitmap to a suitable permanent location with a meaningful filename
+          // Copy the bitmap to a suitable permanent location with a meaningful filename
 
-String addInPath = System.IO.Path.GetDirectoryName(thisAssembly.Location);
+          String addInPath = System.IO.Path.GetDirectoryName(thisAssembly.Location);
 
-String iconPath = System.IO.Path.Combine(addInPath, "AddInMgrIcon.bmp");
+          String iconPath = System.IO.Path.Combine(addInPath, "AddInMgrIcon.bmp");
 
-System.IO.File.Copy(tempPath, iconPath, true);
+          System.IO.File.Copy(tempPath, iconPath, true);
 
-// Register the icon location
+          // Register the icon location
 
-addinkey.SetValue("Icon Path", iconPath);
+          addinkey.SetValue("Icon Path", iconPath );
 
-// Repeat steps above for all of your scaled icons
+          // Repeat steps above for all of your scaled icons
 
-#endregion
+     #endregion
 
-keyname = "Software\\SOLIDWORKS\\AddInsStartup\\{" + t.GUID.ToString() + "}";
+     keyname = "Software\\SOLIDWORKS\\AddInsStartup\\{" + t.GUID.ToString() + "}";
 
-addinkey = hkcu.CreateSubKey(keyname);
+     addinkey = hkcu.CreateSubKey(keyname);
 
-addinkey.SetValue(null, Convert.ToInt32(SWattr.LoadAtStartup),
-Microsoft.Win32.RegistryValueKind.DWord);
+     addinkey.SetValue(null, Convert.ToInt32(SWattr.LoadAtStartup),
+     Microsoft.Win32.RegistryValueKind.DWord);
 
 }
+```
 
 Changes to the icon file or registry take effect only after SOLIDWORKS is restarted.
 

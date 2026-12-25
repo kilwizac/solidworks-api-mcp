@@ -40,6 +40,7 @@
  ],
  "returns": "Status upon return from this method; see Remarks",
  "remarks": "This method is equivalent to interactively getting document properties in the SOLIDWORKS Design software.\n\nThe return value indicates the status upon return from this method:\n- 0 indicates that the current, minimum, and maximum user preference values were retrieved.\n- 1 indicates that the current user preference value was retrieved, but the minimum and maximum user preference values were not. This most likely occurred because the SOLIDWORKS API code was not implemented to retrieve the minimum and maximum allowed values, so the return value is warning you that not all information was returned. It does not indicate a fatal error. The SOLIDWORKS API code is only implemented for returning the minimum and maximum value in cases where those values are not obvious to the user, such as with user preference swImageQualityShadedDeviation.\n- -1 indicates that the current user preference value could not be retrieved. This most likely occurred because UserPref was not recognized as a valid user preference value.\n\nIf you want to retrieve the current user preference value only (i.e., you do not want to retrieve the valid minimum and maximum user preference values), use IModelDocExtension::GetUserPreferenceDouble.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15.0",
  "examples": [],
  "related": [
   "ISldWorks.GetUserPreferenceDoubleValue",

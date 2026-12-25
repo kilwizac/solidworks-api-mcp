@@ -19,6 +19,8 @@
  "parameters": [],
  "returns": "Prefix or suffix text; \"Mirror\" by default",
  "remarks": "This property is valid only if:\n- IMirrorComponentFeatureData::NameModifierType is either swMirrorComponentNameModifier_e.swMirrorComponentName_Prefix or swMirrorComponentNameModifier_e.swMirrorComponentNameName_Suffix,\n\n- and -\n\n- IMirrorComponentFeatureData::OppositeHandComponents is not Nothing or null,\n\n- and -\n\n- IMirrorComponentFeatureData::MirroredComponentFilenames is not Nothing or null.\n\nIf IMirrorComponentFeatureData::CreateDerivedConfigurations is:\n- True, then this property prepends a prefix or appends a suffix to the configuration name of the original component to create new opposite-hand version configuration names.\n- False, then this property prepends a prefix or appends a suffix to the orginal component file name to create new opposite-hand version file names.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
+ "example_notes": "See the IMirrorComponentFeatureData example.",
  "examples": [],
  "related": []
 }

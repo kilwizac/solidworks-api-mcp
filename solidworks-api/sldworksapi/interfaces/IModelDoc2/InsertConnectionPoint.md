@@ -27,4 +27,4 @@ The connection point is the point on the fitting that defines where the connecti
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

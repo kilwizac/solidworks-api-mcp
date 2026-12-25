@@ -24,6 +24,7 @@
  ],
  "returns": "True if the name of the drawing view is set, false if not",
  "remarks": "The drawing view name that you specify:\n- must be unique in the FeatureManager design tree.\n- not contain any of the SOLIDWORKS reserved special characters.\n\nIf either of these conditions is not met, then this method returns false and the name of the drawing view is not changed.\n\nYou cannot change the drawing view name for detail views and section views. If you attempt to do so, then false if returned and the drawing view name is not changed.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [],
  "related": [
   "IView.GetName2"

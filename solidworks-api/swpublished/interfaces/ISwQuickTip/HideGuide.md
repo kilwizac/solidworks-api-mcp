@@ -26,4 +26,4 @@ True if add-in's Quick Tips is hidden, false if it is shown
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

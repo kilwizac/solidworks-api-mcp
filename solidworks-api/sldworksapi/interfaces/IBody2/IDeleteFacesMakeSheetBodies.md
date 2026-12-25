@@ -43,7 +43,7 @@ Before calling this method, call IBody2:IDeleteFacesMakeSheetBodiesCount to get 
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12
 
 ## See Also
 

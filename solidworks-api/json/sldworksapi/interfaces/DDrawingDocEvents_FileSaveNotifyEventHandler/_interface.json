@@ -22,6 +22,7 @@
  ],
  "returns": "",
  "remarks": "When a user selects File, Save for a document that has never been saved, SOLIDWORKS generates FileSaveAsNotify2 instead of FileSaveNotify. You can return S_false to stop SOLIDWORKS from proceeding with the action that generated the notification.\n\nIf the user attempts to close the document and S_false is returned, then the document does not close; it remains open and is not saved.\n\nIf developing a C++ application, use swDrawingFileSaveAsNotify2 to register for this notification.",
+ "availability": "SOLIDWORKS 2001Plus SP1, Revision Number 10.1",
  "examples": [],
  "related": []
 }

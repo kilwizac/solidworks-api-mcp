@@ -49,7 +49,7 @@ You might also find that IBody2::IOperations2 provides an adequate solution. Thi
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

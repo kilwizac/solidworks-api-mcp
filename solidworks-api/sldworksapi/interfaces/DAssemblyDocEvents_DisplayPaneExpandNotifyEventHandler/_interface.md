@@ -23,7 +23,7 @@ If developing a C++ application, use swAssemblyDisplayPaneExpandNotify to regist
 
 ## Availability
 
-SOLIDWORKS 2024 SP2 and later
+SOLIDWORKS 2024 SP02, Revision Number 32.2
 
 ## Examples
 

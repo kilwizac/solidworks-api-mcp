@@ -30,4 +30,4 @@ To get or set the display title of an assembly, drawing or part, use IModelDocEx
 
 ## Availability
 
-SOLIDWORKS 2021 SP3 and later
+SOLIDWORKS 2021 SP03, Revision Number 29.3

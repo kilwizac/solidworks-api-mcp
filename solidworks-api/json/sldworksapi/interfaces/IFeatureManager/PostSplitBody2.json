@@ -44,6 +44,7 @@
  ],
  "returns": "Split feature",
  "remarks": "To create a Split feature:\n1. Select the entities to use to split the part into multiple bodies.\n2. Call IFeatureManager::PreSplitBody to get all of the bodies created by splitting the part.\n3. Call this method to create the Split feature.\n\nThe size of the BodiesToMark, Origins, and SavePaths arrays must be equal and greater than 0. If you pass an empty path and filename for a body, then that body is only marked, is not saved to a separate part document, and remains with the original part.\n\nOverrideTemplateName overrides the default part or assembly template that is specified in Tools > Options > System Options > File Locations. The template is applied to all new part or assembly files created during the split operation.\n\nTo find out whether the bodies in a Split feature are consumed, use ISplitBodyFeatureData::Consume.\n\nIFeature::GetTypeName2 and IFeature::GetTypeName return:\n- Split for a feature that was created by splitting a part into multiple parts by using either this method or the Split feature in the user interface. You can access a split-body feature's data using ISplitBodyFeatureData.\n- SplitBody for a body created by splitting a part and saving the body to a part. You cannot access the data of a split body saved to a part.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Create Split Feature (VBA)",

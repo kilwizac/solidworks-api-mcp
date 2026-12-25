@@ -30,7 +30,7 @@ Direct caustics are only visible in the final render and only when reflected off
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## See Also
 

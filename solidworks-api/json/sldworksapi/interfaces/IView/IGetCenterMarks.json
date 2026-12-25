@@ -24,6 +24,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of centermarks that are features in this view\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "Before calling this method, call IView::GetCenterMarkCount2 to get the value for Count.\n\nCenter marks are now annotations. Previously, center marks were features. This method returns an empty array for center marks that are annotations; thus, this method is only valid for center marks that are features. See ICenterMark for details.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
  "examples": [],
  "related": [
   "IView.GetCenterMarkInfo",

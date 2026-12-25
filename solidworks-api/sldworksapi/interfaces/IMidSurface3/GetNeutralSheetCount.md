@@ -29,7 +29,7 @@ Each reference surface in the midsurface feature is considered to be a sheet bod
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

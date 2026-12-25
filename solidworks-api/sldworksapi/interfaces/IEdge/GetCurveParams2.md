@@ -31,7 +31,9 @@ You can use the data returned by this method to determine if a circular edge is 
 
 The return value is the following array of 11 doubles:
 
+```
 [ StartPtX, StartPtY, StartPtZ, EndPtX, EndPtY, EndPtZ, StartUParam, EndUParam, PackDouble1, PackDouble2, PackDouble3 ]
+```
 
 where PackDouble1, PackDouble2, and PackDouble3 are each a set of two integers packed into a double. These variables hold the following pair of integers:
 
@@ -48,7 +50,7 @@ If the curve is closed and the curve starts and ends at the same point, then Sta
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

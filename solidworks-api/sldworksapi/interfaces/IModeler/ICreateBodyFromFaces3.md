@@ -37,7 +37,7 @@ This method is the opposite of IBody2::DeleteFaces3 or IBody2::IDeleteFaces3, wh
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

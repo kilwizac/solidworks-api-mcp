@@ -118,7 +118,7 @@ This method also lets you include or exclude crosshatch lines. This method does 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

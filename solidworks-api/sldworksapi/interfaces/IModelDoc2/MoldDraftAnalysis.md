@@ -28,4 +28,4 @@ void MoldDraftAnalysis(System.Double Angle, System.Int32 Options, System.Object 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

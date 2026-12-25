@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True if the document is for a future version of SOLIDWORKS, false if not",
  "remarks": "As of 2012 SP5, loading future file versions is supported, and ISldWorks::OpenDoc6 no longer throws a swFileLoadError_e.swFutureVersion error.\n\nUse IModelDocExtension::IsFutureVersion to determine:\n- how to obtain the correct version history of a document. If a future version document is loaded in an older version of SOLIDWORKS, IModelDoc2::VersionHistory and IModelDoc2::IVersionHistory return the version history of the part template, not the version history of the future version document. To get the version history of a future version document, use ISldWorks::VersionHistory or ISldWorks::IVersionHistory to get the version history from its file.\n- whether a component is for a future version of SOLIDWORKS and should be hidden in the user interface of older versions. Although they can be loaded, future version components may not be actionable in older versions of SOLIDWORKS.",
+ "availability": "SOLIDWORKS 2012 SP5, Revision Number 20.5",
  "examples": [
   {
    "title": "Get Version History of Future Version Document (VBA)",

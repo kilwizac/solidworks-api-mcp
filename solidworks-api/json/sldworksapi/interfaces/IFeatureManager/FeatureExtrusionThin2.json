@@ -168,6 +168,7 @@
  ],
  "returns": "Pointer to the IFeature object",
  "remarks": "The default direction for cut operations is opposite the sketch normal. The default direction for boss operations is along the sketch normal. Setting the Dir argument to True reverses the default direction. For double-ended extrusions, Direction 2 is always opposite of Direction 1.\n\nThe default sketch normal is the same as the face or plane normal where the sketch was placed. To determine this normal vector, see IFace2::Normal and IRefPlane::Transform, respectively.\n\nWhen UseAutoSelect is false, the user must select the bodies that the feature will affect.\n\nWhen using cut or cavity features that result in multiple bodies, you cannot select to keep all of the resulting bodies or one or more selected bodies.",
+ "availability": "SoildWorks 2006 SP2, Revision Number 14.2",
  "examples": [
   {
    "title": "Create Extruded Thin Feature (VBA)",

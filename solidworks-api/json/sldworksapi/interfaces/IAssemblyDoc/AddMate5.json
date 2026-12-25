@@ -95,6 +95,7 @@
  ],
  "returns": "Mate",
  "remarks": "To create:\n- Standard, advanced, and mechanical mates, use IAssemblyDoc::CreateMate.\n- Misaligned concentric mates, use IAssemblyDoc::AddConcentricMateWithTolerance.\n- Cylindrical distance mates, use IAssemblyDoc::AddDistanceMate.\n\nThe difference between this method and the now obsolete IAssemblyDoc::AddMate4 is the WidthMateOption parameter.\n\nTo specify a distance mate without limits, set the DistanceAbsUpperLimit and DistanceAbsLowerLimit parameters equal to the Distance parameter.\n\nIf MateTypeFromEnum is swMateType_e.swMateDISTANCE or swMateType_e.swMateANGLE, and the mate is applied to the closest position that meets the mate condition specified by Distance or Angle, then setting Flip to true moves the components to the other possible mate position.\n\nTo add a standard or mechanical mate:\n1. Call IModelDoc2::ClearSelection2 before selecting entities to mate.\n2. Call IModelDocExtension::SelectByID2 to select each entity to mate.\n   | If MateTypeFromEnum is... | Use selection mark... |\n   |---|---|\n   | swMateType_e.swMateCAMFOLLOWER | 8 |\n   | swMateType_e.swMateWIDTH | 16 |\n   | Other swMateType_e option | 1 |\n3. Call this method.\n4. Call IModelDoc2::ClearSelection2 after the mate is created.\n\nIf entities are not preselected, then ErrorStatus is swAddMateError_e.swAddMateError_IncorrectSelections, and nothing is returned.",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Add and Mate Component (VBA)",

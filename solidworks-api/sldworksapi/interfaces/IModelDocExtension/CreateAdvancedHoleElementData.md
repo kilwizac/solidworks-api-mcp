@@ -40,7 +40,7 @@ To create and Advanced Hole, see the IFeatureManager::AdvancedHole Remarks.
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 

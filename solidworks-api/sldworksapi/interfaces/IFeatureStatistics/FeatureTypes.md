@@ -26,7 +26,7 @@ Array of the types of features as defined by swSelectType_e
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

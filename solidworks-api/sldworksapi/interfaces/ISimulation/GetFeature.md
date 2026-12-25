@@ -31,4 +31,4 @@ After using this method to get the feature, use either of the following methods 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

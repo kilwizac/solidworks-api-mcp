@@ -72,11 +72,13 @@ The data is returned in an array of doubles. Integer data is packed among the do
 
 The format of faceData[] is as follows:
 
+```
 [ packedDouble1, packedDouble2[ ], packedDouble3[ ], knotValues[ ], ctrlPointCoords[ ], packedDouble8 ]
+```
 
 | packedDouble1 | An integer pair containing number of loops and total number of SP-curves (trim curves). The length of any edge list generated immediately after a call to IFace2::GetTrimCurves2 will be equal to the number of SP-curves. |
 |---|---|
-| packedDouble2[ ] | Series of integer pairs containing the number of SP-curves in each loop. The first integer in each; pair represents the number of curves in the odd loops; the second represents the even. The total; number of integer pairs is half the number of loops, rounded up |
+| packedDouble2[ ] | Series of integer pairs containing the number of SP-curves in each loop. The first integer in each pair represents the number of curves in the odd loops; the second represents the even. The total number of integer pairs is half the number of loops, rounded up |
 | packedDouble3[ ] | For each SP-curve, a set of two integer pairs. The first contains the order of the curve and a Boolean indicating if it is periodic. If the curve is periodic, it is clamped (that is, knots of multiplicity = order exists at each end of the curve). The second contains the dimension of the curve and the number of control points in it. If the dimension is 2, then the curve is non-rational; if the dimension is 3, then the curve is rational. NOTE: An SP-curve might be treated as periodic if it is closed and G1 continuous even if the b-spline representation returned is not periodic. For example, the periodic flag returned for the boundary curve of a sheet body with a circle as the boundary loop is true, because the circle is closed and is tangent-continuous at the start/end point, but the data returned for the b-spline representation is in the clamped format, i.e., for a non-periodic b-spline. |
 | knotValues[ ] | Array of doubles containing the knot values for all the SP-curves in order. The number of knots for each curve is equal to the order of the curve plus the number of control points. |
 | ctrlPointCoords[ ] | Array of doubles containing the coordinates of the control points for all the SP-curves in order. These are given as a sequence of (U,V) pairs if non-rational, and (U,V,W) triples if rational, where W is the homogeneous coordinate known as the weight. |
@@ -84,7 +86,9 @@ The format of faceData[] is as follows:
 
 If b-splines were requested (WantCubic = True), then the underlying Bsurface is also returned. The faceData[ ] array would be as follows:
 
+```
 [ packedDouble1, packedDouble2[ ], packedDouble3[ ], knotValues[ ], ctrlPointCoords[ ], packedDouble4, packedDouble5, packedDouble6, packedDouble7, surfaceKnotValuesU[ ], surfaceKnotValuesV[ ], surfaceCtrlPointCoords[ ], packedDouble8 ]
+```
 
 | packedDouble1 | See previous definition. |
 |---|---|
@@ -103,7 +107,7 @@ If b-splines were requested (WantCubic = True), then the underlying Bsurface is 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

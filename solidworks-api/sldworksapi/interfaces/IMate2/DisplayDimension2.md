@@ -36,7 +36,7 @@ A gear mate has two feature dimensions whose values form the gear ratio. All oth
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

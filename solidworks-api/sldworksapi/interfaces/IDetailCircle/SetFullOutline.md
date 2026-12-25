@@ -37,7 +37,7 @@ If the style of the detail circle (see IDetailCircle::GetStyle) is swDetViewCONN
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision Number 12.1
 
 ## See Also
 

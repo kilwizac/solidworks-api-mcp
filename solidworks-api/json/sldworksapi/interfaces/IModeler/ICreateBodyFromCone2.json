@@ -24,6 +24,7 @@
  ],
  "returns": "Body",
  "remarks": "The ConeArray argument is the following array of doubles:\n\n[ coneFaceCenter[3], coneAxis[3], coneBaseRadius, coneTopRadius, coneHeight ]\n\nwhere:\n\n| coneFaceCenter[3] | XYZ location that represents the center of one of the cone faces |\n|---|---|\n| coneAxis[3] | XYZ direction; the cone is extruded along this vector from the coneFaceCenter location, a distance of coneHeight |\n| coneBaseRadius | Cone radius at the coneFaceCenter plane |\n| coneTopRadius | Cone radius at coneHeight from the coneFaceCenter along the axis |\n| coneHeight | Length to extrude along the coneAxis direction; if coneHeight is 0, then a sheet body is created of dimension coneBaseRadius and normal is defined by coneAxis |",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModeler.CreateBodiesFromSheets2",

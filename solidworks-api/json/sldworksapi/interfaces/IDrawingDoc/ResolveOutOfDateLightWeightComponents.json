@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "True if out-of-date lightweight components are resolved, false if not",
  "remarks": "This method also resolves a selected out-of-date lightweight component and any out-of-date lightweight sub-components, in a drawing document.\n\nYou must select a drawing view, drawing sheet, or an out-of-date lightweight component before using this method.\n\n| If... | Then... |\n|---|---|\n| Drawing view is selected | All out-of-date lightweight components in that drawing view are resolved |\n| Drawing sheet is selected | All-out-of-date lightweight components in that drawing sheet are resolved |\n| Out-of-date lightweight component is selected | It and any out-of-date lightweight sub-components are resolved |\n| Your selection is invalid | This method returns false |",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "IAssemblyDoc.ResolveOutOfDateLightWeightComponents",

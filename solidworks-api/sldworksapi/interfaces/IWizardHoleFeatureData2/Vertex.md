@@ -32,7 +32,7 @@ To set the end condition to a vertex, use IWizardHoleFeatureData2::SetEndConditi
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

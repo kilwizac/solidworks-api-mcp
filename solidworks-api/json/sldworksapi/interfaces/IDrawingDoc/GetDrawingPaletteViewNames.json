@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Array of the names of the drawing views in the View Palette for the active drawing sheet",
  "remarks": "| If... | Then this method... |\n|---|---|\n| a part or assembly was not pre-selected for the View Palette (i.e., the View Palette is empty) | returns an empty array. |\n| an end-user moves a drawing view from the View Palette to the drawing sheet (either through the user-interface or via an API) | does not include that drawing name the next time this method is called. |",
+ "availability": "SOLIDWORKS 2007 SP4, Revision Number 15.4",
  "examples": [
   {
    "title": "Drop Drawing Views from View Palette (VBA)",

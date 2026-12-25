@@ -34,7 +34,7 @@ Button images can be either BMP (bitmap) or PNG and should be 16 pixels wide x 1
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

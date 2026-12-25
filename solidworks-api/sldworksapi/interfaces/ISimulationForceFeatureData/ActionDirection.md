@@ -33,7 +33,7 @@ If you are creating an action/reaction force, then the direction along which you
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

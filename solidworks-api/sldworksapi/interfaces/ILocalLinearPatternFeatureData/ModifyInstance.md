@@ -55,4 +55,4 @@ In the pattern's PropertyManager, find n2 in the Direction 2 > Spacing and Insta
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

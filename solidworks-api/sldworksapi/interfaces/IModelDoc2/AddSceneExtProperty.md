@@ -33,4 +33,4 @@ This scene extension property is stored on the model document, but is unique to 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

@@ -23,4 +23,4 @@ If developing a C++ application, use swAssemblyDestroyNotify to register for thi
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision 10.1

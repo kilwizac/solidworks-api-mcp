@@ -29,7 +29,7 @@ When a feature is frozen, you cannot edit the feature and the feature is exclude
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

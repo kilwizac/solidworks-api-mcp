@@ -43,7 +43,7 @@ ViewName must exactly match the name of the model view. For example, the names o
 
 ## Availability
 
-SOLIDWORKS 2005 SP2 and later
+SOLIDWORKS 2005 SP2, Revision Number 13.2
 
 ## Examples
 

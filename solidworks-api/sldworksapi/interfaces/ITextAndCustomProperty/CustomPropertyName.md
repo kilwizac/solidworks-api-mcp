@@ -30,7 +30,7 @@ This property corresponds to the Custom property text box in a Custom Property F
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

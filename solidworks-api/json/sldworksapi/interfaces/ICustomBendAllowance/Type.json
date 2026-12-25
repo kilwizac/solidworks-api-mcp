@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Bend allowance type as defined in swBendAllowanceTypes_e",
  "remarks": "After setting ICustomBendAllowance::BendAllowance, ICustomBendAllowance::BendDeduction, ICustomBendAllowance::BendTableFile, ICustomBendAllowance::BendCalculationTableFile, and ICustomBendAllowance::KFactor use this property to set the value for the type. If you do not set this property last, the ICustomBendAllowance property set last automatically overrides any previously set custom bend allowance type.\n\nSee the ICustomBendAllowance Remarks.\n\nSee Accessing Selections that Define Features for additional details on using this property.",
+ "availability": "SOLIDWORKS 2003 FCS, Revision Number 11.0",
+ "example_notes": "See the ICustomBendAllowance examples.\n\nSee the IBaseFlangeFeatureData examples.",
  "examples": [
   {
    "title": "Change Bend Radius of Sketch Bend (VBA)",

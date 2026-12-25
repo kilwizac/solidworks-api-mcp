@@ -36,7 +36,7 @@ The parametric range is the valid range for the curve. If the curve is infinite 
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

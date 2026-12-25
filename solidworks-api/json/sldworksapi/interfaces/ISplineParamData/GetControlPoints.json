@@ -23,6 +23,7 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "Control points determine the shape of a spline or curve. Starting with a set of control points, all other points of a spline can be calculated. A given point on the spline is calculated using the polynomial basis functions of its nearest control points. The knot vector determines which control point basis functions are in force for calculating each point along a curve.\n\nThe size of the ControlPoints array is based on the curve dimension:\n- if dimension = 2, then each control point has 2 doubles (x, y)\n- if dimension = 3, then each control point has 3 doubles (x, y, z)\n- if dimension = 4, and the curve is closed or periodic, then each control point has 4 doubles (x, y, z, w), where w = weight\n- if dimension = 4, and the curve is open or non-periodic, then each control point has 4 doubles (w*x, w*y, w*z, w), where w = weight\n\nSize of ControlPoints array = control points count * dimension",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Get BCurve Spline Points (C#)",

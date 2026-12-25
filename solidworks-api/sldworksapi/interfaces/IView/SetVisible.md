@@ -26,7 +26,7 @@ void SetVisible(System.Boolean Visible, System.Boolean DependentsToo)
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 10.0
 
 ## See Also
 

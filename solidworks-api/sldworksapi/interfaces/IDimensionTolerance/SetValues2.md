@@ -43,7 +43,7 @@ To see the effects of changing the dimension tolerance values, call IModelView::
 
 ## Availability
 
-SOLIDWORKS 2013 SP4 and later
+SOLIDWORKS 2013 SP04, Revision Number 21.4
 
 ## Examples
 

@@ -52,25 +52,25 @@ To filter out multiple feature faces using the SOLIDWORKS API, you must call IFa
 
 Example
 
-HRESULT hr = S_OK;
-
-long lNumFaces = 0;
+```
+HRESULT    hr = S_OK;
+long       lNumFaces = 0;
 
 hr = feat->GetFaceCount(&lNumFaces);
 
-LPFACE2* aFaces = new LPFACE2[lNumFaces];
+LPFACE2*   aFaces = new LPFACE2[lNumFaces];
 
 hr = feat->IGetFaces2(&lNumFaces, aFaces);
 
 ...
 
 delete [] aFaces;
-
 aFaces = 0;
+```
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

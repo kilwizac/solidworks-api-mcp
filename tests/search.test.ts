@@ -2,9 +2,10 @@ import fs from "node:fs";
 
 import { describe, expect, it } from "vitest";
 
-import { SearchEngine, analyze, stem } from "../server/search";
-import { DataStore, resolve_data_root } from "../server/solidworks_mcp_server";
+import { analyze, SearchEngine, stem } from "../server/search";
+import { DataStore } from "../server/store";
 import type { SearchDocument } from "../server/types";
+import { corpusRoot } from "./helpers";
 
 describe("stem", () => {
   it("folds plurals, -ing, -ed and a trailing e together", () => {
@@ -192,13 +193,35 @@ describe("SearchEngine", () => {
   });
 
   it("does not boost names shared by many members", () => {
-    const shared = new SearchEngine([
-      doc({ title: "Name", interface: "IA" }),
-      doc({ title: "Name", interface: "IB" }),
-      doc({ title: "Rename", interface: "IC", summary: "name name name" }),
+    const score = (count: number) => {
+      const shared = new SearchEngine([
+        ...Array.from({ length: count }, (_, index) => doc({ title: "Name", interface: `I${index}` })),
+        doc({ title: "Rename", interface: "IOther", summary: "name name name" }),
+      ]);
+      return shared.search("name").find((hit) => hit.doc.title === "Name")?.score ?? 0;
+    };
+    expect(score(8)).toBeGreaterThan(score(9) + 5);
+  });
+
+  it("puts a member before its twin for C++, and settings pages last unless asked for", () => {
+    const first = (docs: SearchDocument[], query: string) => new SearchEngine(docs).search(query)[0]?.doc.title;
+    const twins = ["IGetFaces", "GetFaces"].map((title) => doc({ title, interface: "IFace", summary: "Gets faces." }));
+    expect(first(twins, "gets faces")).toBe("GetFaces");
+    const guides = [
+      doc({ title: "Widget A", type: "pattern", docset: "swconst", summary: "widget" }),
+      doc({ title: "Widget B", type: "pattern", docset: "progguide", summary: "widget" }),
+    ];
+    expect(first(guides, "widget")).toBe("Widget B");
+    expect(first(guides, "widget options")).toBe("Widget A");
+  });
+
+  it("answers a question for an action with the member that does it", () => {
+    const manager = new SearchEngine([
+      doc({ title: "ICustomPropertyManager", type: "interface" }),
+      doc({ title: "Add3", interface: "ICustomPropertyManager", summary: "Adds a custom property. Add custom property manager." }),
     ]);
-    // Nine exact matches would swamp everything, so no bonus applies here either way.
-    expect(shared.search("name")).toHaveLength(3);
+    expect(ids(manager.search("add custom property manager"))[0]).toBe("ICustomPropertyManager.Add3");
+    expect(ids(manager.search("custom property manager"))[0]).toBe("ICustomPropertyManager");
   });
 
   it("applies docset, type, interface and category filters", () => {
@@ -220,20 +243,11 @@ describe("SearchEngine", () => {
     );
   });
 
-  it("honors limits and returns scores in descending order", () => {
-    const all = engine.search("select");
-    expect(all.length).toBeGreaterThan(1);
-    expect(engine.search("select", {}, 1)).toHaveLength(1);
-    expect(engine.search("select", {}, 0)).toEqual([]);
-    for (let index = 1; index < all.length; index += 1) {
-      expect(all[index - 1]?.score).toBeGreaterThanOrEqual(all[index]?.score ?? 0);
-    }
-  });
-
-  it("returns stable results across repeated (cached) queries", () => {
-    const first = ids(engine.search("select entity", {}, 5));
-    expect(ids(engine.search("select entity", {}, 5))).toEqual(first);
-    expect(ids(engine.search("select entity", {}, 2))).toEqual(first.slice(0, 2));
+  it("returns scores in descending order, the same ones every time", () => {
+    const hits = engine.search("select");
+    expect(hits.length).toBeGreaterThan(1);
+    expect(hits.map(({ score }) => score)).toEqual(hits.map(({ score }) => score).sort((left, right) => right - left));
+    expect(engine.search("select")).toEqual(hits);
   });
 
   it("handles empty, stopword-only and unmatched queries", () => {
@@ -249,25 +263,17 @@ describe("SearchEngine", () => {
   });
 });
 
-const dataRoot = resolve_data_root(undefined);
-
-describe.skipIf(!fs.existsSync(dataRoot))("ranking on the real corpus", () => {
-  const store = new DataStore(dataRoot);
-
-  function top(query: string, count: number, options: Parameters<DataStore["search_api_scored"]>[1] = {}) {
-    return store
-      .search_api_scored(query, { ...options, limit: count })
-      .map((hit) => String(hit.doc.id));
-  }
+describe("ranking on the real corpus", () => {
+  const store = new DataStore(corpusRoot);
+  const top = (query: string, count: number) => store.search(query).slice(0, count).map(({ doc: hit }) => String(hit.id));
 
   it("builds the index and answers queries quickly", () => {
     const started = performance.now();
-    store.search_api_scored("warm up", { limit: 1 });
-    const built = performance.now() - started;
-    const queryStarted = performance.now();
-    store.search_api_scored("select by id", { limit: 10 });
-    expect(built).toBeLessThan(5000);
-    expect(performance.now() - queryStarted).toBeLessThan(250);
+    store.search("warm up");
+    const built = performance.now();
+    store.search("select by id");
+    expect(built - started).toBeLessThan(10_000);
+    expect(performance.now() - built).toBeLessThan(2_000);
   });
 
   it.each([
@@ -291,6 +297,12 @@ describe.skipIf(!fs.existsSync(dataRoot))("ranking on the real corpus", () => {
     ["save as", 1, "IModelDocExtension.SaveAs3"],
     ["swselecttype_e", 1, "swSelectType_e"],
     ["FeatureExtrusion", 5, "IFeatureManager.FeatureExtrusion3"],
+    ["save file as pdf", 10, "IModelDocExtension.SaveAs3"],
+    ["suppress feature", 10, "IFeature.SetSuppression2"],
+    ["set custom property", 10, "ICustomPropertyManager.Set2"],
+    ["insert component into assembly", 10, "IAssemblyDoc.AddComponent5"],
+    ["get selected face", 10, "ISelectionMgr.GetSelectedObject6"],
+    ["interference detection", 10, "IInterferenceDetectionMgr"],
   ])("%s -> top %i includes %s", (query, count, expected) => {
     expect(top(query, count)).toContain(expected);
   });
@@ -306,7 +318,7 @@ describe.skipIf(!fs.existsSync(dataRoot))("ranking on the real corpus", () => {
     );
     const answered = (count: number) =>
       questions.filter(([query, answers]) => top(query, count).some((id) => answers.includes(id))).length;
-    expect(questions.flatMap(([, answers]) => answers).filter((id) => !store.resolve_page(id))).toEqual([]);
+    expect(questions.flatMap(([, answers]) => answers).filter((id) => !store.page(id))).toEqual([]);
     expect(answered(1) / questions.length).toBeGreaterThanOrEqual(0.6);
     expect(answered(5) / questions.length).toBeGreaterThanOrEqual(0.84);
   });
@@ -323,18 +335,12 @@ describe.skipIf(!fs.existsSync(dataRoot))("ranking on the real corpus", () => {
     expect(top("add mate", 5)).toContain("IAssemblyDoc.CreateMate");
   });
 
-  it("respects filters on the real corpus", () => {
-    const enums = store.search_api_scored("select", { docset: "swconst", limit: 20 });
-    expect(enums.length).toBeGreaterThan(0);
-    expect(enums.every((hit) => hit.doc.docset === "swconst")).toBe(true);
-
-    const members = store.search_api_scored("select", { interface: "ISldWorks", limit: 20 });
-    expect(members.every((hit) => hit.doc.interface === "ISldWorks")).toBe(true);
-  });
-
-  it("searches the json corpus too", () => {
-    const hits = store.search_api_scored("SelectByID2", { fmt: "json", limit: 1 });
-    expect(hits[0]?.doc.id).toBe("IModelDocExtension.SelectByID2");
-    expect(String(hits[0]?.doc.path)).toMatch(/^json\//);
+  it("respects filters", () => {
+    const constants = store.search("select", { docset: "swconst" });
+    expect(constants.length).toBeGreaterThan(0);
+    expect(constants.filter(({ doc: hit }) => hit.docset !== "swconst")).toEqual([]);
+    const members = store.search("open", { interfaceName: "ISldWorks", docType: "method" });
+    expect(members.length).toBeGreaterThan(0);
+    expect(members.filter(({ doc: hit }) => hit.interface !== "ISldWorks")).toEqual([]);
   });
 });

@@ -40,8 +40,8 @@ For a list of possible Category1, Category2, Condition, and Value values, see As
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 
-See the examples.
+See the IAdvancedSelectionCriteria examples.

@@ -33,7 +33,7 @@ By design, a temporary body is added to the part and displayed in the assembly. 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP2 and later
+SOLIDWORKS 2001Plus SP2, Revision Number 10.2
 
 ## Examples
 

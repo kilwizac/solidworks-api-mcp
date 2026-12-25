@@ -36,7 +36,7 @@ When you use this property to change the visibility of an annotation, you also c
 
 ## Availability
 
-SOLIDWORKS 1999 SP5 and later
+SOLIDWORKS 99 SP05 datecode 1999313
 
 ## Examples
 

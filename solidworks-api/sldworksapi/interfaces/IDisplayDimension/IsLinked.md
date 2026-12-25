@@ -26,7 +26,7 @@ True if the text is linked to the dimension, false if not
 
 ## Availability
 
-SOLIDWORKS 2003 SP2 and later
+SOLIDWORKS 2003 SP2, Revision Number 11.2
 
 ## Examples
 

@@ -31,7 +31,7 @@ For more information about converting solids or surface bodies to sheet metal pa
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+Listed as new in SOLIDWORKS 2025 SP2 by the release notes.
 
 ## Examples
 

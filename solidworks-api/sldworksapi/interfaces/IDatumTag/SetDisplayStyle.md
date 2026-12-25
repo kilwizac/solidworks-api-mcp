@@ -30,7 +30,7 @@ True if the specified display style is set, false if not
 
 ## Availability
 
-SOLIDWORKS 2006 SP4 and later
+SOLIDWORKS 2006 SP4, Revision Number 14.4
 
 ## See Also
 

@@ -35,4 +35,4 @@ CAUTION: This method is intended to be used by PDM systems. Using this method in
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

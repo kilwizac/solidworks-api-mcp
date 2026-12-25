@@ -31,7 +31,7 @@ Index of the toolbar or -1 if the button is not added
 
 ## Availability
 
-SOLIDWORKS 2008 SP4 and later
+SOLIDWORKS 2008 SP4, Revision Number 16.4
 
 ## See Also
 

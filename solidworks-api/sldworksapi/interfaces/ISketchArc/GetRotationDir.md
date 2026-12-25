@@ -33,10 +33,10 @@ This method determines the direction that the sketch proceeds around this arc, b
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 
-See the examples.
+See the ISketchArc examples.
 
 - [Get All Elements in Sketch (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Elements_of_Sketch_Example_VB.htm)

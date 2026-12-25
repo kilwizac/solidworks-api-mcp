@@ -35,6 +35,7 @@
  ],
  "returns": "True if feature moved successfully, false if not",
  "remarks": "This method functions just like the now obsolete IModelDocExtension::ReorderFeature, but also supports reordering of cut list folders and cut list sub-weldment folders.\n\nWhen reordering cut list folders and sub-weldment folders, the following restrictions apply:\n- FeatToMove is a folder feature: cut list / solid body / sub-weldment folder; FeatToMove is not a cut list item/solid body.\n- This method:\n  - reorders solid folders in parts and assembly components.\n  - is called after assigning a ModelDoc variable to the part or assembly component whose cut list folders you want to reorder.\n  - only affects cut lists in the active configuration. To reorder a cut list folder in another configuration, you must make it active before calling this method.\n  - returns false if you try to move of a cut list/solid body folder to the top using either MoveLocation = swMoveLocation_e.swMoveToTop or MoveLocation = swMoveLocation_e.swMoveBefore. For example, if TargetFeat is the top folder, then you cannot set MoveLocation to swMoveLocation_e.swMoveBefore.\n\nUse IBodyFolder::GetTopLevelFeatureCount and IBodyFolder::GetTopLevelFeatures to obtain top level folders in a body folder.",
+ "availability": "SOLIDWORKS 2025 SP02, Revision Number 33.2",
  "examples": [
   {
    "title": "Reorder Features (VBA)",

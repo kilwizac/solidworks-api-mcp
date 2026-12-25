@@ -63,7 +63,7 @@ NOTE: Just as displaying geometry precisely can decrease performance, setting th
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 

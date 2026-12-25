@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "True to generate a graphics-only section view, false to not",
  "remarks": "This property corresponds to the Graphics-only section check box on the Section View PropertyManager page.\n\nWhen a section view is created, the model is rebuilt. If the model is very large and complex, rebuilding the model slows down the creation of the section view. This property indicates whether to rebuild the model when a section view is created. When this property is set to true:\n- Keep cap color check box is selected and inactivated on the Section View PropertyManager page.\n- ISectionViewData::KeepCapColor returns only true; setting to false is ignored.\n- Model is not rebuilt, and the section view is quickly generated.",
+ "availability": "SOLIDWORKS 2014 FCS, Revision Number 22.0",
  "examples": [
   {
    "title": "Create Section View in Model (VBA)",

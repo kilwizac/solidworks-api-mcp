@@ -30,7 +30,7 @@ This property enables you to select regions that are defined by single, multiple
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 

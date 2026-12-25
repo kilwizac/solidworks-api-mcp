@@ -35,4 +35,4 @@ You cannot delete a group, if it is the only group that exists.
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

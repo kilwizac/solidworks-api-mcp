@@ -38,7 +38,7 @@ You can also create centerline construction geometry using ISketchManager::Creat
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

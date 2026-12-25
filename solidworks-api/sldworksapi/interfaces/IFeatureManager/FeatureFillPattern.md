@@ -110,14 +110,13 @@ To create a fill pattern:
 | Bodies | Pattern objects | 6 |
 
 2. Call this method, specifying the following parameters:
-- PatternLayoutType
-- LayoutSpacingType
-- FeaturesToPatternType
-- GeometryPattern
-- LoopSpacing (for all PatternLayoutTypes except swPatternLayoutType_e.swPatternLayoutPerforation)
-
-Depending on the settings above, other parameters might need to be specified.
+  - PatternLayoutType
+  - LayoutSpacingType
+  - FeaturesToPatternType
+  - GeometryPattern
+  - LoopSpacing (for all PatternLayoutTypes except swPatternLayoutType_e.swPatternLayoutPerforation)
+  Depending on the settings above, other parameters might need to be specified.
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0

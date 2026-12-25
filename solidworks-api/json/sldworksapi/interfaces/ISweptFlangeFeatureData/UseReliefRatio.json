@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True to use the relief ratio, false to not",
  "remarks": "This property is valid:\n- If ISweptFlangeFeatureData::UseDefaultBendRelief is false,\n\n- and -\n\n- For regular swept flanges, but for cylindrical/conical swept flanges only during creation,\n\n- and -\n\n- When ISweptFlangeFeatureData::ReliefType is swSheetMetalReliefTypes_e.swSheetMetalReliefRectangular or swSheetMetalReliefTypes_e.swSheetMetalReliefObround.\n\nIf this property is:\n- True, then use ISweptFlangeFeatureData::ReliefRatio to set a ratio of bend relief width to bend relief depth.\n- False, then specify ISweptFlangeFeatureData::ReliefWidth and ISweptFlangeFeatureData::ReliefDepth.",
+ "availability": "SOLIDWORKS 2021 FCS, Revision Number 29",
  "examples": [],
  "related": []
 }

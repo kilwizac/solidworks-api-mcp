@@ -31,19 +31,19 @@ The setter of this property is valid only if IBaseFlangeFeatureData::OverrideDef
 This property gets a:
 
 - Default bend radius if:
-- IBaseFlangeFeatureData::UseMaterialSheetMetalParameters is true,
-
-- and -
-
-- IBaseFlangeFeatureData:: OverrideDefaultSheetMetalParameters is false.
+  - IBaseFlangeFeatureData::UseMaterialSheetMetalParameters is true,
+  - and -
+  - IBaseFlangeFeatureData:: OverrideDefaultSheetMetalParameters is false.
 
 - Custom bend radius if:
-- IBaseFlangeFeatureData::UseDefaultRadius is false,
-
-- and -
-
-- IBaseFlangeFeatureData:: OverrideDefaultSheetMetalParameters is true.
+  - IBaseFlangeFeatureData::UseDefaultRadius is false,
+  - and -
+  - IBaseFlangeFeatureData:: OverrideDefaultSheetMetalParameters is true.
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2001 SP2, Revision 9.2
+
+## Examples
+
+See IBaseFlangeFeatureData examples.

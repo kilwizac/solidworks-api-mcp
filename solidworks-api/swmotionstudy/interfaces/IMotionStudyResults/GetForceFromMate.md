@@ -34,4 +34,4 @@ If the mate is purely angular, then the return value is [0, 0, 0].
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

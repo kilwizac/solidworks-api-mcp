@@ -33,7 +33,7 @@ Exported units, e.g. meters, of the document that owns the feature, and not nece
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

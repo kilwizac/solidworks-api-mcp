@@ -29,6 +29,7 @@
  ],
  "returns": "ISurface object",
  "remarks": "You can use this method with:\n- A set of related functions that construct a body from trimmed surfaces. The profile curve is extruded along the direction vector of axis direction, the new surface being the envelope of the curve. The profile curve must be of type line, circle, or B-spline curve.\n- Trimming curve creation routines (for example ISurface::IAddTrimmingLoop2) to construct a trimmed tabulated cylinder.\n\nAny existing object created by this method is destroyed if you call this method again.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Create Imported Surface Body from Sketch (C#)",

@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Dimensions > Diameter
 
+[Picture on the help page: DP_Dimensions-Diameter.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Base diameter dimension standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingDiameterDimension); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingDiameterDimension, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base diameter dimensioning standard to use |

@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Type of tolerance as defined in swTolType_e (see Remarks)",
  "remarks": "In SOLIDWORKS 2016 and later, use ICalloutVariable::ToleranceType to set the type of tolerance for a hole's display dimension with multiple values in a callout. Calling IDimensionTolerance::Type to set the type of tolerance for a hole's display dimension with multiple values in a callout does not override ICalloutVariable::ToleranceType's setting.\n\nTo see the effects of changing the tolerance type, use IModelDoc2::GraphicsRedraw2.",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
+ "example_notes": "See IDimensionTolerance examples.",
  "examples": [],
  "related": []
 }

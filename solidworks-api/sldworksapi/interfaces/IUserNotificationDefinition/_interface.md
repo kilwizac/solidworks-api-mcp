@@ -22,11 +22,11 @@ A user notification is an add-in dialog that:
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+Listed as new in SOLIDWORKS 2022 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the IUserNotificationHandler examples.
 
 ## See Also
 

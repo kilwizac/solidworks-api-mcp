@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Visibility state as defined in swAnnotationVisibilityState_e",
  "remarks": "There are several reasons why an annotation might or might not be visible on the screen.\n\nThis property determines whether an annotation has been individually displayed or hidden if you selected and specifically hid the annotation or if you selected and specifically hid the dimensions of a feature. This property cannot determine whether an annotation is hidden if it is on a layer that is hidden (all annotations of this type are hidden) or if the feature that owns it is suppressed. Therefore, even though this method indicates that an annotation is visible, it might not necessarily be visible on the screen.\n\nIf an annotation's visibility is set to swAnnotationHalfHidden, then that annotation is in a half-hidden state, which is not a permanent state. For example, during a Hide/Show Annotations operation in a drawing, a half-hidden annotation is displayed in gray if the interactive user selects to show all annotations. Any annotation set to swAnnotationHalfHidden is hidden when the interactive user finishes using Hide/Show Annotations.\n\nWhen you use this property to change the visibility of an annotation, you also cause changes to the visible model. To see those changes, redraw the graphics window using IModelDoc2::GraphicsRedraw2.",
+ "availability": "SOLIDWORKS 99 SP05 datecode 1999313",
  "examples": [
   {
    "title": "Get Patterned Cosmetic Thread Annotations Data (C#)",

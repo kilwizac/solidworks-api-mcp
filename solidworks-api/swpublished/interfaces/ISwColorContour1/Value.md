@@ -42,9 +42,9 @@ In VB.NET implementations, you need to change the name of the Value output param
 
 ## Availability
 
-SOLIDWORKS 2010 SP5 and later
+SOLIDWORKS 2010 SP05, Revision Number 18.5 and SOLIDWORKS 2011 SP01, Revision Number 19.1
 
 ## Examples
 
-- [Custom Colorize a Model Example (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Custom_Colorize_a_Model_Example_CSharp.htm)
-- [Custom Colorize a Model Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Custom_Colorize_a_Model_Example_VBNET.htm)
+- [Custom Colorize a Model Example (C#)](https://help.solidworks.com/2026/english/api/swpublishedapi/Custom_Colorize_a_Model_Example_CSharp.htm)
+- [Custom Colorize a Model Example (VB.NET)](https://help.solidworks.com/2026/english/api/swpublishedapi/Custom_Colorize_a_Model_Example_VBNET.htm)

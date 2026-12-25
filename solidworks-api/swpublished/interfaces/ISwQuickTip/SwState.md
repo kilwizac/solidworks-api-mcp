@@ -55,4 +55,4 @@ You can call this method to set the internal state of the Quick Tips portion of 
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

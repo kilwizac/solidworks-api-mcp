@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "True if this component is fixed, false if it is floating",
  "remarks": "This method only applies to the top level of components. To get the actual state of sub-assemblies, you must get the IModelDoc2 object of the subassembly, show the desired configuration, and get the state (fixed or floating) of the lower components.\n\nTo determine if a component is fixed or floating, you must begin the traversal from the subassembly document in the appropriate configuration instead of from the root level. At the root level, all of the components in the subassembly are allowed to move.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Get Component by Name (C#)",

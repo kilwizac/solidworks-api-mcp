@@ -30,4 +30,4 @@ Call IRenderMaterial::HeightMirror to flip the appearance texture about the sele
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

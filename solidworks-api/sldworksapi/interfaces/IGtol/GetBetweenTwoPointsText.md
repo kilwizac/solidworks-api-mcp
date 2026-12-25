@@ -35,7 +35,7 @@ Use IGtol::SetBetweenTwoPoints to enable this symbol and its texts.
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1998319
 
 ## See Also
 

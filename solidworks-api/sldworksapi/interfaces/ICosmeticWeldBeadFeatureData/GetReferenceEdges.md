@@ -25,4 +25,8 @@ Array of reference edges
 
 ## Availability
 
-SOLIDWORKS 2016 SP2 and later
+SOLIDWORKS 2016 SP2, Revision Number 24.2
+
+## Examples
+
+See ICosmeticWeldBeadFeatureData examples.

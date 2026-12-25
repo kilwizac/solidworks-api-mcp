@@ -36,7 +36,7 @@ See the Remarks in IModelDoc2::AddFeatureMgrView3 for more information about usi
 
 ## Availability
 
-SOLIDWORKS 2026 SP1 and later
+SOLIDWORKS 2026 SP01, Revision Number 34.1
 
 ## See Also
 

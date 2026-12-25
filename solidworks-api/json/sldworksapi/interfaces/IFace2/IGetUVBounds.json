@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The return values bound an area of the surface in which the face is defined. You can determine the surface U, V bounds using ISurface::Parameterization or ISurface::IParameterization.\n\nThe returned data is an array of 4 doubles arranged in the following order:\n\nretval[0] - Minimum U parameter of this face\n\nretval[1] - Maximum U parameter of this face\n\nretval[2] - Minimum V parameter of this face\n\nretval[3] - Maximum V parameter of this face\n\nThe minimum parameters are always less than the maximum parameters, and the range (for example, retval[1] - retval[0] and retval[3]-retval[2]) is always less than or equal to the U and V range of the underlying surface.\n\nFor surfaces with periodic parameters, the face parameter box can never be larger than the period of the corresponding surface parameter.\n\nuRange[0] <= retval[0] < uRange[1]\n\nvRange[0] <= retval[2] < vRange[1]\n\nwhere uRange and vRange describe the UV range of the surface\n\nTherefore, a face that straddles the boundary of a periodic parameter has an upper parameter value for the face that is greater than the upper parameter range of the surface.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IBody2.GetProcessedBody2",

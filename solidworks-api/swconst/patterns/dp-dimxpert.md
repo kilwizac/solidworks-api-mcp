@@ -6,7 +6,9 @@ categories: [documents]
 
 # Document Properties > DimXpert
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comments |
+[Picture on the help page: DP_DimXpert.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comments |
 |---|---|---|---|
 | Methods - Block Tolerance or General Tolerance or General Block Tolerance | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPartDimXpertToleranceMethod, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPartDimXpertToleranceMethod, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swPartDimXpertToleranceMethod_e.<Value>) | See swPartDimXpertToleranceMethod_e for valid options |  |
 | Block Tolerance - Length unit dimensions - Tolerance 1 - Decimals | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPartDimXpertLengthUnitTol1Decimals, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPartDimXpertLengthUnitTol1Decimals, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Integer value | Specifies number of decimal places for first tolerance |

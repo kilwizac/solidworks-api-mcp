@@ -30,7 +30,7 @@ If you use this property to set the state of a check box, then you must use this
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

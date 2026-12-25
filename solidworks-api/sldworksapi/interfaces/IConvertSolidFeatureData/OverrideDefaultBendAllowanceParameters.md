@@ -30,4 +30,4 @@ Set this property to true when you want to override the bend allowance that is i
 
 ## Availability
 
-SOLIDWORKS 2025 SP3 and later
+SOLIDWORKS 2025 SP03, Revision Number 33.3

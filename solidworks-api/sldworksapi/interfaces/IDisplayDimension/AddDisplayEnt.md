@@ -45,7 +45,7 @@ The type controls which geometry is added and what information is placed in the 
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

@@ -35,4 +35,4 @@ This property is valid only if IThreadFeatureData::EndCondition is set to swThre
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0

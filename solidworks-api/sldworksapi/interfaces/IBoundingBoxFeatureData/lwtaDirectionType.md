@@ -32,4 +32,4 @@ Set this property and IBoundingBoxFeatureData::CoordinateSystem to define a cust
 
 ## Availability
 
-SOLIDWORKS 2026 SP1 and later
+SOLIDWORKS 2026 SP01, Revision Number 34.1

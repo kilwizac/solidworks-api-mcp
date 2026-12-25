@@ -34,7 +34,7 @@ The light source ID ranges from 0 to n, where n = (the total number of light sou
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

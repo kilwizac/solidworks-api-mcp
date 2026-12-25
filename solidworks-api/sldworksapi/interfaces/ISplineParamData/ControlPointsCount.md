@@ -30,7 +30,7 @@ The number of control points must be greater than or equal to the order of the s
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

@@ -33,8 +33,8 @@ This method lists component references according to the Options parameter that w
 
 ## Availability
 
-SOLIDWORKS 2020 SP2 and later
+SOLIDWORKS 2020 SP02, Revision Number 28.2
 
 ## Examples
 
-See the example.
+See the IAdvancedSaveAsOptions example.

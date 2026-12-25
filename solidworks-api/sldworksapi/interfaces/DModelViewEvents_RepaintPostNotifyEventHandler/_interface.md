@@ -23,4 +23,4 @@ If developing a C++ application, use swViewRepaintPostNotify to register for thi
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

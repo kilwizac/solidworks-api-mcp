@@ -25,7 +25,7 @@ Vertical justification as defined in swTextAlignmentVertical_e
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## See Also
 

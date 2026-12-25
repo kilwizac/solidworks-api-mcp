@@ -30,4 +30,4 @@ Gets and sets the type of pierce point for the sketch of this member profile.
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30

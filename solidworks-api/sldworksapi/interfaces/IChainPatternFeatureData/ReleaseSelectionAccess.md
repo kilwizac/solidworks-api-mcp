@@ -25,4 +25,4 @@ IChainPatterneatureData::AccessSelections puts the model into a rollback state t
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0

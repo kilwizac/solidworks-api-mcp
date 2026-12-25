@@ -20,11 +20,11 @@ This interface is the base class for the following interfaces:
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+Listed as new in SOLIDWORKS 2023 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the ICornerManagementFolder examples.
 
 ## Accessors
 

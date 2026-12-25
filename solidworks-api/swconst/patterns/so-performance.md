@@ -12,7 +12,9 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the dialog corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the dialog but are now obsolete.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_Performance.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Verification on rebuild | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swPerformanceVerifyOnRebuild); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swPerformanceVerifyOnRebuild, <OnFlag>) | Boolean value | Controls the level of error checking when you create or modify features. For most applications, the default setting (cleared) is adequate and results in a faster rebuild of the model |
 | Ignores self-intersection check for some sheet metal features | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swPerformanceSheetMetalIgnoreSelfIntersect); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swPerformanceSheetMetalIgnoreSelfIntersect, <OnFlag>) | Boolean value | Specifies whether to suppress warning messages for certain sheet metal parts; for example, when flanges share a common edge and the part flattens correctly but displays a warning message |

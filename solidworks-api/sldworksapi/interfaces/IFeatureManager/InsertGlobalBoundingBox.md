@@ -40,7 +40,7 @@ After calling this method, use IModelDoc2::ClearSelection2 to clear the selectio
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 

@@ -36,7 +36,7 @@ The split is defined by calling this method. Then, you can retrieve the list of 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

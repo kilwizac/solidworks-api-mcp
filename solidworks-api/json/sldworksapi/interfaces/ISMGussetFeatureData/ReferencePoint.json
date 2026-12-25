@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Point (e.g., vertex, sketch point, or reference point) where to position this gusset",
  "remarks": "If you do not set this property, you must set ISMGussetFeatureData::UseOffset and ISMGussetFeatureData::OffsetDistance to offset the gusset from an assumed reference point. For insertion of the first gusset, the assumed reference point is on the end of the sheet metal bend. For second and subsequent gusset insertions, the assumed reference point is on the edge of the gusset last inserted.\n\nSee the ISMGussetFeatureData Remarks.",
+ "availability": "SOLIDWORKS 2014 FCS, Revision Number 22.0",
+ "example_notes": "See the IFeatureManager::InsertSheetMetalGussetFeature3 examples.",
  "examples": [],
  "related": [
   "ISMGussetFeatureData.ReferenceLine",

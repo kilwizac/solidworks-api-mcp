@@ -26,7 +26,7 @@ Docking state of the toolbar as defined in swToolbarDockStatePosition_e
 
 ## Availability
 
-SOLIDWORKS 2006 SP5 and later
+SOLIDWORKS 2006 SP5, Revision Number 14
 
 ## See Also
 

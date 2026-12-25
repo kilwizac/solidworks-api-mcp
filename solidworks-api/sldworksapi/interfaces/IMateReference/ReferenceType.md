@@ -36,7 +36,7 @@ This method returns -1 if there is no reference entity. See IMateReference::Refe
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

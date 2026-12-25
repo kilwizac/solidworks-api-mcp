@@ -26,8 +26,8 @@ True to link this forming tool to its part in the Design Library, false to not
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+SOLIDWORKS 2025 SP02, Revision Number 33.2
 
 ## Examples
 
-See the examples.
+See the ILibraryFormToolFeatureData examples.

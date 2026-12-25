@@ -32,8 +32,8 @@ You can reverse the direction in which the curve is projected when the selected 
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 
-See the example.
+See the IProjectionCurveFeatureData example.

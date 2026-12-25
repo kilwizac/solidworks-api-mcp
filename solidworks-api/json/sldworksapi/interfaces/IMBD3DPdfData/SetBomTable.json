@@ -33,6 +33,7 @@
  ],
  "returns": "0 = success; BOM table mapped\n\n1 = failure; specified BomTableName not found in model",
  "remarks": "| To get... | Call... |\n|---|---|\n| Index | IMBD3PdfData::GetBomAreaCount to find out the number of BOM Table Areas in the theme |\n| BOMTableName | IBomFeature::Name |\n| Columns | ITableAnnotation::ColumnCount to get the number of columns in the BOM table; ITableAnnotation::GetColumnTitle for each column you want to export after getting the table annotation for the BOM table annotation |",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Export BOM's Second Column to BOM Table Area (C#)",

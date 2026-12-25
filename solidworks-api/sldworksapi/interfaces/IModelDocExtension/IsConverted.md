@@ -25,7 +25,7 @@ True if the active document was converted to the current release uponing opening
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

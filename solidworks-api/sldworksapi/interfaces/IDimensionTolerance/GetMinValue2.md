@@ -37,7 +37,7 @@ To:
 
 ## Availability
 
-SOLIDWORKS 2015 SP3 and later
+SOLIDWORKS 2015 SP3, Revision Number 23.3
 
 ## Examples
 

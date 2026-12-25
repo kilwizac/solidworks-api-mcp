@@ -31,7 +31,7 @@ Array of full pathnames of the models in the specified BOM table row
 
 ## Availability
 
-SOLIDWORKS 2011 SP1 and later
+SOLIDWORKS 2011 SP01, Revision Number 19.1
 
 ## Examples
 

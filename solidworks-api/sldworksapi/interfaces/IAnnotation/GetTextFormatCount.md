@@ -31,7 +31,7 @@ This value is not necessarily the same as the number of text objects within a sy
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0.
 
 ## See Also
 

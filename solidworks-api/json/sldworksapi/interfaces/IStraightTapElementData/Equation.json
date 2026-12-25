@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Equation for the blind depth or offset distance as defined in swStraightTapHoleEquation_e",
  "remarks": "If IAdvancedHoleFeatureData::UseBaselineDimensions is set to false, and:\n- IAdvancedHoleElementData::EndCondition is set to swEndConditions_e.swEndCondBlind, then this property specifies the equation for the depth of the Blind end condition. If this property is set to swStraightTapeHoleEquation_e.swStraightTapHoleEquation_UserDefinedValue, then use IAdvancedHoleElementData::BlindDepth to set the custom Blind depth of this hole element.\n- IAdvancedHoleElementData::EndCondition is specifically set to anything other than Blind, then this property is not valid.\n\nIf IAdvancedHoleFeatureData::UseBaselineDimensions is set to true, then:\n- the end condition automatically becomes swEndConditions_e.swEndCondOffsetFromSurface,\n\n- and -\n\n- this property specifies the equation for the offset distance. If this property is set to swStraightTapHoleEquation_e.swStraightTapHoleEquation_UserDefinedValue, then use IAdvancedHoleElementData::OffsetDistance to set the custom offset distance of this hole element.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [],
  "related": []
 }

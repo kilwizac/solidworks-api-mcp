@@ -35,6 +35,7 @@
  ],
  "returns": "Newly created sketch point; this value is NULL if the operation fails",
  "remarks": "This method creates a point in the active 2D or 3D sketch. If a sketch is not active, the point is not created and NULL is returned. Use IModelDoc2::GetActiveSketch2 or IModelDoc2::IGetActiveSketch2 to check to see if the sketch is active.\n\nIModelDoc2::SetAddToDB and IModelDoc2::SetDisplayWhenAdded increase performance during entity creation by adding entities directly to the SOLIDWORKS database. IModelDoc2::SetAddToDB also avoids inferencing.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.CreatePoint2",

@@ -31,7 +31,9 @@ Array of doubles (see Remarks)
 
 Format of return values is an array of doubles with the format:
 
+```
 [ Color, LineType, Unused, Unused, NumPolyPoints, [x,y,z] ]
+```
 
 where:
 

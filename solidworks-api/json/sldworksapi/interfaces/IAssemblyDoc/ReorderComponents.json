@@ -35,6 +35,7 @@
  ],
  "returns": "True if the components are moved, false if not",
  "remarks": "The Source argument contains the components to reorder in the FeatureManager design tree.\n\nThe order of the elements in the array will be the order that the components appear after the reorder occurs. The components can only be moved within the same component of the model; you cannot move a component from a subassembly into the top-level assembly.\n\nThe Where argument indicates where the Source should be moved relative to the Target as defined by swReorderComponentsWhere_e. If the target is not a folder feature, then this method takes no action and returns false. Only folders that occur within the components section of the assembly FeatureManager design tree can be used; a folder that is among the body features will not be accepted. If the Where argument is specified as one of the two folder-related values, but the Target is a component, the method uses swReorderCompentsWhere_e.swReorderComponents_After.",
+ "availability": "SOLIDWORKS 2007 SP2, Revision Number 15.2",
  "examples": [
   {
    "title": "Move Assembly Components to New Folder (C#)",

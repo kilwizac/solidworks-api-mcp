@@ -37,4 +37,4 @@ Use these methods and properties to set up and control the attached drop-down li
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

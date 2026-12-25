@@ -30,4 +30,4 @@ If the Physical Simulation is not yet calculated, then the return value is 0.0.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

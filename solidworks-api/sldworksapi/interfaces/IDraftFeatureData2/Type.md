@@ -26,4 +26,8 @@ Type of draft feature as defined in swDraftType_e
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
+
+## Examples
+
+See IDraftFeatureData2 examples.

@@ -28,6 +28,7 @@
  ],
  "returns": "",
  "remarks": "Sometimes one reference entity can sufficiently define a direction; for example, an edge or axis. Other times, two reference entities are required to define a direction; for example, two vertices or two sketch points.\n\n| If... | Then... |\n|---|---|\n| One reference entity can sufficiently define the direction | Ref2 is NULL |\n| Two reference entities are required to define the direction | Both Ref1 and Ref2 are non-NULL |\n\nValid reference entities for type1 and type2:\n- line segment\n- edge\n- axis\n- vertex\n- face\n- plane\n- sketch point\n\nSee Accessing Selections that Define Features for additional details on using this method.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [],
  "related": [
   "IRuledSurfaceFeatureData.GetDirectionReference"

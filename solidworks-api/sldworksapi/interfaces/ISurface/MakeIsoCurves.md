@@ -44,7 +44,7 @@ The dir argument is an array of 3 doubles representing the unit vector:
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12.2
 
 ## See Also
 

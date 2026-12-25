@@ -33,7 +33,7 @@ Use IModelDocExtension::IsFutureVersion to determine:
 
 ## Availability
 
-SOLIDWORKS 2012 SP5 and later
+SOLIDWORKS 2012 SP5, Revision Number 20.5
 
 ## Examples
 

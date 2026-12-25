@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Pattern's up-to reference (vertex, edge, face, or plane) in Direction 1",
  "remarks": "This property is valid only if ILocalLinearPatternFeatureData::D1EndCondition is set to swPatternEndCondition_e.swPatternEndCondition_UpToReference.\n\nTo pre-select, use selection Mark = 256.\n\nDuring edit of this property, if you specify an invalid entity IFeature::ModifyDefinition returns false and the feature does not roll back. To roll back the feature, call IModelDoc2::ForceRebuild3 or move the rollback bar in the user interface to before and after the feature.\n\nSee Accessing Selections that Define Features for additional details on using this property.\n\nFor more information, see the Linear Component Pattern PropertyManager topic in the SOLIDWORKS Design user-interface help.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
  "examples": [],
  "related": [
   "ILocalLinearPatternFeatureData.D1EndReferenceType"

@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Style of the balloons as defined in swBalloonStyle_e; specify -1 to use the document default balloon style (see Remarks)",
  "remarks": "| To get or set document default values for Style... | Use... |\n|---|---|\n| Get | IModelDocExtension::GetUserPreferenceInteger((swUserPreferenceIntegerValue_e.swDetailingBOMBalloonStyle, swUserPreferenceOption_e.swDetailingNoOptionSpecified) |\n| Set | IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBOMBalloonStyle, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swBalloonStyle_e.<Value>) |\n\nSee the SOLIDWORKS Help for additional details about autoballoons.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
+ "example_notes": "See IAutoBalloonOptions examples.",
  "examples": [],
  "related": []
 }

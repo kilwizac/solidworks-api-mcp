@@ -17,11 +17,11 @@ For more information about graphics bodies, read the Graphics Mesh and Mesh BREP
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+Listed as new in SOLIDWORKS 2022 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the IFacet examples.
 
 ## See Also
 

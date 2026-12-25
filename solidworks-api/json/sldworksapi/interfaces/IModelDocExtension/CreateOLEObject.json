@@ -39,6 +39,7 @@
  ],
  "returns": "OLE object",
  "remarks": "| Argument | Information |\n|---|---|\n| Aspect | Uses the DVASPECT enumeration, which has the following values: DVASPECT_CONTENT = 1; DVASPECT_THUMBNAIL = 2; DVASPECT_ICON = 4; DVASPECT_DOCPRINT = 8; See the MSDN documentation for details about the DVASPECT enumeration. |\n| Position | Specify: Sheet coordinates for drawings. Screen pixel coordinates for parts and assemblies. |\n| Buffer | See ISwOLEObject::Buffer or specify ISwOLEObject::IGetBuffer; or -; Get the data from your own OLE object. The data is in the format obtained from the Microsoft MFC object COleClientItem using the GetHGlobalFromILockBytes. |",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [],
  "related": [
   "IModelDocExtension.GetOLEObjectCount",

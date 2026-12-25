@@ -26,7 +26,7 @@ Center point
 
 ## Availability
 
-SOLIDWORKS 2005 SP1 and later
+SOLIDWORKS 2005 SP1, Revision Number 13.1
 
 ## See Also
 

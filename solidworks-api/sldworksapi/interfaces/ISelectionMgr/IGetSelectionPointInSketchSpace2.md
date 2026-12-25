@@ -46,7 +46,7 @@ The index starts at 1. However, if you specify -1 for the Index argument, then t
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

@@ -34,7 +34,7 @@ By default, decal IDs are persistent, which means if three decals (IDs 1, 2, and
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

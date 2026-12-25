@@ -34,6 +34,7 @@
  ],
  "returns": "True if the current view of the rendered model is saved, false if not",
  "remarks": "Before calling this method:\n- you can call IRayTraceRendererOptions::ImageFormat to specify the image format in which to save the model and omit the file format extension when specifying ImageFileName.\n- set IRayTraceRendererOptions::IncludeAnnotationsInRendering to true to include annotations and dimensions visible in the model in the render file. You can also set IRayTraceRendererOptions::RenderAnnotationsToSeparateImage to true to render the annotations and dimensions visible in the model to a separate image file.\n\nYou can override the values set in IRayTraceRendererOptions::ImageWidth and IRayTraceRendererOptions::ImageHeight by calling this method with specific values for Width and Height. Set Width and Height to 0 to use values specified by IRayTraceRendererOptions::ImageWidth and IRayTraceRendererOptions::ImageHeight.\n\nAfter calling this method, call IRayTraceRenderer::CloseRayTraceRender.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Render Model (C#)",

@@ -52,7 +52,7 @@ This method is analogous to the SOLIDWORKS menu Insert > Mesh > Convert To Mesh 
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+SOLIDWORKS 2023 FCS, Revision Number 31
 
 ## Examples
 

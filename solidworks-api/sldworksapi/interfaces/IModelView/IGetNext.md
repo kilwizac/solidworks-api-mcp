@@ -31,7 +31,7 @@ See IModelDoc2::EnumModelViews for a method for traversing the model views on a 
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1998319
 
 ## See Also
 

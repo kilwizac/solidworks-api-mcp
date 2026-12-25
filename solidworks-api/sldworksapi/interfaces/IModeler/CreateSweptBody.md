@@ -55,7 +55,7 @@ The PathAlign argument is available when twistCtrlOption is set to 0 (follow pat
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

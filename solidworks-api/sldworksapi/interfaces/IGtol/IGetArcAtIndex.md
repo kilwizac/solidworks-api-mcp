@@ -34,7 +34,9 @@ System.Double IGetArcAtIndex(System.Int32 Index)
 
 The return value is the following array of doubles:
 
+```
 [ lineType, startPt[3], endPt[3], centerPt[3], rotationDir ]
+```
 
 where:
 

@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "Number of hidden children components of this component that were not loaded when an assembly was opened selectively",
  "remarks": "You can open an assembly with all components hidden except those that you select. The selected components are loaded lightweight. All other components become hidden and are not loaded into memory. This method returns the number of unloaded hidden children of this component. This method does not return the number of suppressed unloaded children components. Call IComponent2::GetUnloadedComponentNames for that type of related information.",
+ "availability": "SOLIDWORKS 2009 FCS, Revision Number 17.0",
  "examples": [],
  "related": [
   "ITreeControlItem",

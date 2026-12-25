@@ -34,7 +34,7 @@ You can add both CommandGroup and FlyoutGroup items to CommandManager. Populate 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

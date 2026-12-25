@@ -30,4 +30,8 @@ System.Int32 TrimAndAttachSurfaces {get; set;}
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
+
+## Examples
+
+See ISimpleFilletFeatureData2 examples.

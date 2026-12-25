@@ -23,4 +23,4 @@ If developing a C++ application, use swAppOnIdleNotify to register for this noti
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4

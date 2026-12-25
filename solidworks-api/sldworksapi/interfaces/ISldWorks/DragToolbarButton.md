@@ -36,7 +36,7 @@ Using this method to drag a toolbar button from one toolbar to another is persis
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 206 FCS, Revision Number 14.0
 
 ## See Also
 

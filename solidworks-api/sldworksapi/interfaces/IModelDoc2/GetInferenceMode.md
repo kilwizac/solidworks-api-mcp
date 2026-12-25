@@ -25,7 +25,7 @@ This method affects sketch-entity snapping or inferring constraints to other geo
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

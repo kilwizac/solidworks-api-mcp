@@ -35,7 +35,7 @@ When a section view is created, the model is rebuilt. If the model is very large
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 

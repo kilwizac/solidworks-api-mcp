@@ -29,7 +29,7 @@ Array of 3 doubles that describe the tessellation vertex's X, Y, and Z position
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

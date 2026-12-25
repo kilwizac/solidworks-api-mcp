@@ -36,7 +36,7 @@ The x, y, and z coordinates are in paper space. Thus, the drawing sheet scale is
 
 ## Availability
 
-SOLIDWORKS 2007 SP4 and later
+SOLIDWORKS 2007 SP4, Revision Number 15.4
 
 ## Examples
 

@@ -40,7 +40,7 @@ Calling this property to get the position of the CommandGroup returns the positi
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15
 
 ## See Also
 

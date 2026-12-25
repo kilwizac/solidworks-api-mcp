@@ -29,7 +29,7 @@ See ILoop2 accessors for a list of methods and properties that return loops.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

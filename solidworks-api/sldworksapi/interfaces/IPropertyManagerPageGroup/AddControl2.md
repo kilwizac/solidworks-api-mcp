@@ -40,10 +40,10 @@ When you specify swAddControlOptions_e.swControlOptions_SmallGapAbove for the Op
 
 ## Availability
 
-SOLIDWORKS 2014 SP1 and later
+SOLIDWORKS 2014 SP1, Revision Number 22.1
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPageGroup examples.
 
 - [Cut Body in Half Using Macro Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)

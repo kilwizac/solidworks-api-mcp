@@ -29,7 +29,7 @@ If more than one reference surface exists in the midsurface feature, then those 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

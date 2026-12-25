@@ -30,4 +30,4 @@ The angle is measured between an axis of the profile member as defined by IStruc
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30

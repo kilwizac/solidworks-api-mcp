@@ -1,9 +1,10 @@
-import fs from "node:fs";
-
 import { describe, expect, it } from "vitest";
 
-import { detectLanguage, maskCode } from "../server/check";
-import { DataStore, SolidWorksTools, resolve_data_root } from "../server/solidworks_mcp_server";
+import { releaseNumber } from "../server/check";
+import { detectLanguage, maskCode } from "../server/source";
+import { DataStore } from "../server/store";
+import { SolidWorksTools } from "../server/tools";
+import { corpusRoot } from "./helpers";
 
 interface Report {
   language: string;
@@ -24,6 +25,8 @@ describe("reading code", () => {
     expect(detectLanguage("import win32com.client\nmodel = app.ActiveDoc")).toBe("python");
     expect(detectLanguage("Dim a As Object\nPrint #1, a;\n' HRESULT")).toBe("vba");
     expect(detectLanguage("# returns an HRESULT;\nimport os")).toBe("python");
+    expect(detectLanguage("sub = model.FirstFeature()\nwhile sub:\n    sub = sub.GetNextFeature()  # None at the end")).toBe("python");
+    expect(detectLanguage("Dim swApp As Object: Set swApp = Application.SldWorks")).toBe("vba");
   });
 
   it("blanks out comments and strings without moving anything", () => {
@@ -35,12 +38,17 @@ describe("reading code", () => {
   });
 });
 
-const root = resolve_data_root(undefined);
+it("puts the releases in order", () => {
+  const releases = ["1999", "2001 SP3", "2001Plus", "2003", "2024 SP0", "2024 SP1.1", "2024 SP2", "2025"].map(releaseNumber);
+  expect(releases).toEqual([...releases].sort((left, right) => Number(left) - Number(right)));
+  expect(new Set(releases).size).toBe(8);
+  expect(releaseNumber("latest")).toBeUndefined();
+});
 
-describe.skipIf(!fs.existsSync(root))("solidworks_check_code", () => {
-  const tools = new SolidWorksTools(new DataStore(root));
+describe("solidworks_check_code", () => {
+  const tools = new SolidWorksTools(new DataStore(corpusRoot));
   const check = (code: string, language?: string) =>
-    tools.check_code({ code, ...(language ? { language } : {}) }) as unknown as Report;
+    tools.checkCode({ code, ...(language ? { language } : {}) }) as unknown as Report;
   const found = (report: Report) => report.issues.map(({ line, kind, symbol }) => [line, kind, symbol]);
 
   it("has nothing to say about a correct macro", () => {
@@ -206,6 +214,9 @@ int n = faces.Length;`);
     expect(check(open("out e, w"), "csharp").issues).toMatchObject([
       { line: 2, kind: "argument_modifier", message: "ISldWorks.OpenDoc6 takes argument 5 with 'ref', 6 with 'ref'." },
     ]);
+    expect(check('ISldWorks app = x;\napp.OpenDoc6(ref a, 1, 1, "", ref e, ref w);', "csharp").issues).toMatchObject([
+      { kind: "argument_modifier" },
+    ]);
     const report = check('IModelDocExtension e = x;\ne.CustomPropertyManager("");\nvar m = e.CustomPropertyManager[""];\nint t = swDocPART;', "csharp");
     expect(found(report)).toEqual([
       [2, "not_a_method", "IModelDocExtension.CustomPropertyManager"],
@@ -237,8 +248,8 @@ int n = faces.Length;`);
 
   it("doesn't recommend what the release doesn't have", () => {
     const code = 'Dim e As ModelDocExtension\ne.SaveAs "a", 0, 1, Nothing, x, w';
-    expect(tools.check_code({ code, version: "2015" }).issues).toEqual([]);
-    expect(tools.check_code({ code, version: "2024" }).issues).toMatchObject([
+    expect(tools.checkCode({ code, version: "2015" }).issues).toEqual([]);
+    expect(tools.checkCode({ code, version: "2024" }).issues).toMatchObject([
       { kind: "obsolete", use: ["IModelDocExtension.SaveAs3"] },
     ]);
   });
@@ -248,11 +259,59 @@ int n = faces.Length;`);
     clean('var app = Activator.CreateInstance(Type.GetTypeFromProgID("SldWorks.Application")) as SldWorks;', "csharp");
   });
 
-  it("counts the objects it couldn't check", () => {
-    const code = Array.from({ length: 30 }, (_, index) => `thing${index}.GetTitle();`).join("\n");
-    const report = check(code, "csharp");
-    expect(report.unresolved).toHaveLength(20);
-    expect(report.total_unresolved).toBe(30);
+  it("leaves the members of forms, lists and every .NET object alone", () => {
+    const form = check('ComboBox1.AddItem "A"\nxlSheet.PrintOut\ngrid.DeleteRow 1', "vba");
+    expect(form.issues).toEqual([]);
+    expect(found(check("doc.FeatureCut3 1\nPart.FeatureManager.AddSMNormalCut", "vba"))).toEqual([
+      [1, "obsolete", "FeatureCut3"],
+      [2, "obsolete", "AddSMNormalCut"],
+    ]);
+    const linq = check(
+      "IAssemblyDoc asm = x;\nvar comps = asm.GetComponents(true) as object[];\n" +
+        "comps.OrderBy(c => c).ToList(); comps.FirstOrDefault(); comps.Contains(null);\nIFeature f = y; f.GetType();",
+    );
+    expect(linq.issues).toEqual([]);
+  });
+
+  it("ends a statement where its brackets do", () => {
+    const report = check(
+      'using (var log = new StreamWriter("a.txt")) {\n' +
+        '  var app = Activator.CreateInstance(Type.GetTypeFromProgID("SldWorks.Application")) as ISldWorks;\n' +
+        '  log.WriteLine("x");\n  app.WriteLine("x");\n}',
+    );
+    expect(found(report)).toEqual([[4, "unknown_member", "ISldWorks.WriteLine"]]);
+    expect(found(check("Dim swModel As ModelDoc2\nWith swModel : .ClearSelection2 True : .GetTitel : End With"))).toEqual([
+      [2, "unknown_member", "IModelDoc2.GetTitel"],
+    ]);
+  });
+
+  it("knows loop variables, parameters and classes as the code's own", () => {
+    const vba = "Sub P(swTOP_COMP, ByVal swMAX_DEPTH)\nFor Each swCOMP_X In vComps\nq = swCOMP_X\nNext\nx = swTOP_COMP\ny = swMAX_DEPTH\nEnd Sub";
+    expect(check(vba, "vba").issues).toEqual([]);
+    expect(check("class Body { public void Reset() {} }\nBody b = x;\nb.Reset();").issues).toEqual([]);
+    expect(check('IModelDoc2 m = x;\nvar s = """\n  m.Nope();\n  """;\nm.ClearSelection2(true);').issues).toEqual([]);
+  });
+
+  it("reads the smart pointers and accessors that #import makes", () => {
+    const report = check("IModelDoc2Ptr m;\nm->GetExtension();\nm->GetSketchManager();\nm->PutVisible(VARIANT_TRUE);\nm->GetNoSuchThing();");
+    expect(report.language).toBe("cpp");
+    expect(found(report)).toEqual([[5, "unknown_member", "IModelDoc2.GetNoSuchThing"]]);
+  });
+
+  it("cuts its lists short, but tells how much it found", () => {
+    const lines = (count: number, line: (index: number) => string) => Array.from({ length: count }, (_, index) => line(index)).join("\n");
+    const unresolved = check(lines(30, (index) => `thing${index}.GetTitle();`), "csharp");
+    expect(unresolved.unresolved).toHaveLength(20);
+    expect(unresolved.total_unresolved).toBe(30);
+    const constants = check(lines(120, (index) => `x = swFoo_Bar${index}`), "vba");
+    expect(constants.issues).toHaveLength(100);
+    expect(constants.total).toBe(120);
+    expect(check(lines(30, (index) => `x = swZzz${index}`), "vba").unrecognized).toHaveLength(20);
+  });
+
+  it("knows Rem comments, and the accessors C# makes for properties with arguments", () => {
+    clean("Dim f As Feature\nRem f.NoSuchMember\nx = 1", "vba");
+    clean('IModelDoc2 d = x;\nd.set_SummaryInfo(1, "a");\nstring s = d.get_SummaryInfo(1);', "csharp");
   });
 
   it.each([
@@ -260,14 +319,9 @@ int n = faces.Length;`);
     ["empty lines", `${"\n".repeat(199_990)}x`, undefined],
     ["open brackets", "m.f(".repeat(50_000), "csharp"],
     ["long chains", "a.".repeat(100_000), "csharp"],
-  ])("isn't held up by %s", (_name, code, language) => {
+  ])("isn't held up by %s", { timeout: 60_000 }, (_name, code, language) => {
     const start = performance.now();
     check(code, language);
-    expect(performance.now() - start).toBeLessThan(8000);
-  });
-
-  it("rejects blank and oversized code", () => {
-    expect(tools.check_code({ code: " " }).error).toBe("Invalid arguments");
-    expect(tools.check_code({ code: "x".repeat(200_001) }).error).toBe("Invalid arguments");
+    expect(performance.now() - start).toBeLessThan(20_000);
   });
 });

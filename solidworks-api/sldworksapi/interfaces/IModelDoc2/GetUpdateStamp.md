@@ -29,7 +29,7 @@ The update stamp is an integer form of a time stamp. The update stamp is increme
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -29,7 +29,7 @@ This method gets the owning IAnnotation object for this cosmetic thread. The IAn
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

@@ -31,7 +31,9 @@ Array of doubles (see Remarks)
 
 The return value is the following array of doubles:
 
+```
 [ vertexPt1[3], vertexPt2[3], vertexPt3[3], isFilled, lineType ]
+```
 
 where:
 

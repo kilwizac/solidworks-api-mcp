@@ -40,6 +40,7 @@
  ],
  "returns": "True if the 3D sketch is created, false if not",
  "remarks": "To create a geodesic sketch offset along the curvature of a surface, use IModelDocExtension::GeodesicSketchOffset.\n\nBefore calling this method, call IModelDocExtension::SelectByID2 for each edge to offset and set Append to true and Mark to 1.\n\nAfter calling this method, call ISketchManager::InsertSketch to rebuild the model with the 3D sketch.",
+ "availability": "SOLIDWORKS 2017 FCS, Revision Number 25.0",
  "examples": [
   {
    "title": "Offset Edges to Create 3D Sketch (C#)",

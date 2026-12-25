@@ -30,7 +30,7 @@ The character spacing factor for a piece of text is normally 1. To make the spac
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision NUmber 10.0
 
 ## Examples
 

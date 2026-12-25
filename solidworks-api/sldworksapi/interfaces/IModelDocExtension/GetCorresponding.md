@@ -35,7 +35,7 @@ You can use this method with any object assigned a persistent reference ID; for 
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15.1
 
 ## Examples
 

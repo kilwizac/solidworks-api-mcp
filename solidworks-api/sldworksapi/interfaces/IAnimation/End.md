@@ -25,4 +25,4 @@ True if the animation is positioned at its ends, false if the animation controll
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14

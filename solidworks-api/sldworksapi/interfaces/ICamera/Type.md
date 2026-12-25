@@ -26,7 +26,7 @@ Type of camera as defined in swCameraType_e
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15
 
 ## Examples
 

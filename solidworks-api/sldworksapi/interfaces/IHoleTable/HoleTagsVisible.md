@@ -26,7 +26,7 @@ True if hole tags are visible, false if not
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision 12.1
 
 ## See Also
 

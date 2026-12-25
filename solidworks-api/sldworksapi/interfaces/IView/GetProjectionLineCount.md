@@ -31,7 +31,7 @@ Call this method before IView::IGetProjectionLines to get the size of the array 
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2
 
 ## See Also
 

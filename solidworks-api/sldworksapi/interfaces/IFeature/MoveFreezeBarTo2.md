@@ -36,7 +36,7 @@ System.Int32 MoveFreezeBarTo2(System.Int32 Location, System.Boolean UpdateAllCon
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## See Also
 

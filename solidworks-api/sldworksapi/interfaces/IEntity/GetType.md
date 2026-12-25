@@ -29,7 +29,7 @@ You can use this method to determine the entity type and the appropriate functio
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

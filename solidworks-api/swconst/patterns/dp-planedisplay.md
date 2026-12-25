@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Plane Display
 
+[Picture on the help page: DP_PlaneDisplay.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Faces - Front Face Color... | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPlaneDisplayFrontFaceColor, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swPlaneDisplayFrontFaceColor, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Integer RGB color value |  |

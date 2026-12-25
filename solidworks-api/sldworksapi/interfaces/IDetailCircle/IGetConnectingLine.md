@@ -40,7 +40,7 @@ This is only valid if there is a connecting line. Use IDetailCircle::GetStyle to
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

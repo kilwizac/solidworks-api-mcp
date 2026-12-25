@@ -26,7 +26,7 @@ True to override the mass value, false to use the calculated value
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## Examples
 

@@ -105,6 +105,7 @@
  ],
  "returns": "True if drawing sheet setup is successful, false if not",
  "remarks": "After calling this method, call IModelDoc2::ForceRebuild3 to update any changes to first angle/third angle projections in the drawing views.\n\nIf you specify a different filename for TemplateName than what is currently being used by SOLIDWORKS, then SOLIDWORKS updates the sheet format.\n\nThe drawing sheet can be set up with zones that annotations in other views can reference. Each zone is referenced by an alphanumeric label that is defined using the Zone Editor. See the SOLIDWORKS Help for more information about drawing sheet zones.\n\nMultiplying ZoneRow by ZoneCol equals the total number of zones in the zone area of this drawing sheet. The zone area is specified by ZoneLeftMargin, ZoneRightMargin, ZoneTopMargin, and ZoneBottomMargin.\n\nTo modify the setups of multiple drawing sheets with just one call to IDrawingDoc::SetupSheet6, call IDrawingDoc::SetSelectedSheets before calling IDrawingDoc::SetupSheet6.",
+ "availability": "SOLIDWORKS 2015 FCS, Revision Number 23.0",
  "examples": [
   {
    "title": "Create Drawing Sheet Zones (VBA)",

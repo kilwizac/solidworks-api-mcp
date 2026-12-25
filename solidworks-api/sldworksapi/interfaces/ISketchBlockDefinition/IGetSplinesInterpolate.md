@@ -41,7 +41,7 @@ The [x,y,z] points for each spline are the same points used to generate the spli
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2
 
 ## See Also
 

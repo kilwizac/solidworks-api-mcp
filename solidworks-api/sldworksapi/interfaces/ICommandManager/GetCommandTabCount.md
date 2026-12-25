@@ -35,7 +35,7 @@ All CommandManager tabs are returned. Some CommandManager tabs may not be active
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

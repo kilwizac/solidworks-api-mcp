@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Style of the lower text as defined in swBalloonTextContent_e; specify -1 to use the document default lower text style (see Remarks)",
  "remarks": "This property is valid only when IAutoBalloonOptions::Style is set to swBalloonStyle_e.swBS_SplitCirc.\n\n| To get or set document default values for LowerTextContent... | Use... |\n|---|---|\n| Get | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBOMLowerText, swUserPreferenceOption_e.swDetailingNoOptionSpecified) |\n| Set | IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBOMLowerText, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swBalloonTextContent_e.<Value>) |\n\nSee the SOLIDWORKS Help for additional details about autoballoons.",
+ "availability": "SOLIDWORKS 2012 FCS, Revision Number 20.0",
  "examples": [],
  "related": []
 }

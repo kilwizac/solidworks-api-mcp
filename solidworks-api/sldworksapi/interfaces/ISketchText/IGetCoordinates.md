@@ -32,7 +32,7 @@ To set the position of this sketch text, use ISketchText::SetCoordinates.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -30,4 +30,4 @@ If this property is set to true, then there is no thickness, but clearance is ap
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0

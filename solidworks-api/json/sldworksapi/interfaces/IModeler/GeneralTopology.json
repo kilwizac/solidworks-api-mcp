@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True to create general bodies, false to not",
  "remarks": "SOLIDWORKS expects this property be false because SOLIDWORKS does not support the creation of general bodies. If you set this property to True, then set it back to false as soon as your intended operations complete.\n\nTo tessellate a general body, set ITesssellation::MatchType to swTesselationMatchFacetGeometry, which sets the Parasolid facet match to clipping facet boundaries to a common edge",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14.0",
  "examples": [
   {
    "title": "Create and Convert Non-manifold Bodies (C#)",

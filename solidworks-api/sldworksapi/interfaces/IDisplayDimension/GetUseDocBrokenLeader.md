@@ -32,7 +32,7 @@ Use IDisplayDimension::SetBrokenLeader2 to set this value.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

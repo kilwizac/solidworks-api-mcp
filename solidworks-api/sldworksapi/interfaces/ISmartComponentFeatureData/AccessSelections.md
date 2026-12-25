@@ -58,7 +58,7 @@ To close the training assembly and release access to the selection lists on the 
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

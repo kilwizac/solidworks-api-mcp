@@ -27,4 +27,4 @@ If developing a C++ application, use swAssemblyPublishTo3DPDFNotify to register 
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0

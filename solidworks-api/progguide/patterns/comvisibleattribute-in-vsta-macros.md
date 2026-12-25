@@ -12,21 +12,20 @@ For example, when defining an object that implements any of the interfaces in So
 
 ## VB.NET
 
+```
 <System.Runtime.InteropServices.ComVisibleAttribute(True)> _
-
 Public Class clsPropMgr
-
-Implements PropertyManagerPage2Handler7
-
+       Implements PropertyManagerPage2Handler7
 {
+```
 
 ## C#
 
+```
 [System.Runtime.InteropServices.ComVisibleAttribute(true)]
-
-public class clsPropMgr: PropertyManagerPage2Handler7
-
+public class clsPropMgr : PropertyManagerPage2Handler7
 {
+```
 
 Use ComVisibleAttribute in VB.NET and C# macros and add-ins that implement these interfaces:
 - IPropertyManagerPage2Handler7

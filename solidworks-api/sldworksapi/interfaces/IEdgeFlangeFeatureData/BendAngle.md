@@ -30,8 +30,8 @@ If IEdgeFlangeFeatureData::OffsetType is set to swFlangeOffsetTypes_e.swFlangeOf
 
 ## Availability
 
-SOLIDWORKS 2001 SP2 and later
+SOLIDWORKS 2001 SP2, Revision Number 9.2
 
 ## Examples
 
-See the examples.
+See the IEdgeFlangeFeatureData examples.

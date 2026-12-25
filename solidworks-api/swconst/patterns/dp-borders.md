@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Borders (drawings only)
 
+[Picture on the help page: DP_Borders.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Border - Line Style of Border | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBorderLeaderLineStyle, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBorderLeaderLineStyle, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swLineStyles_e.<Value>) | See swLineStyles_e for valid options | Specifies the style of border lines |

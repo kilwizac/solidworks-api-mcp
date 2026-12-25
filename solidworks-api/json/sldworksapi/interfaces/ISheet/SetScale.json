@@ -38,6 +38,7 @@
  ],
  "returns": "True if the scale is set, false if not",
  "remarks": "You can get the two scale values from the sheet by using ISheet::GetProperties or ISheet::IGetProperties.\n\nYou can also set the two scale values by using IDrawingDoc::SetupSheet4 or ISheet::SetProperties. However, you cannot specify the scaling of the position or text height of the annotations. Instead, both of these methods automatically scale the position of the annotations but do not scale the text height of the annotations when the drawing is changed.",
+ "availability": "SOLIDWORKS 2001Plus SP5, Revision Number 10.5",
  "examples": [
   {
    "title": "Get Annotations Arrays (C#)",

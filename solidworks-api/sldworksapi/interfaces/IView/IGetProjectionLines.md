@@ -40,7 +40,7 @@ Before calling this method, call IView::GetProjectionLineCount to get the value 
 
 ## Availability
 
-SOLIDWORKS 2007 SP2 and later
+SOLIDWORKS 2007 SP2, Revision Number 15.2
 
 ## See Also
 

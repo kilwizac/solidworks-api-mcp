@@ -33,7 +33,7 @@ SOLIDWORKS does not allow suppressing components while a PropertyManager page is
 
 ## Availability
 
-SOLIDWORKS 2004 SP4 and later
+SOLIDWORKS 2004 SP4, Revision Number 12.4
 
 ## Examples
 

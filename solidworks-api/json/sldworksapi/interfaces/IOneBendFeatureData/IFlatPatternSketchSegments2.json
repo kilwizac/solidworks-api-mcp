@@ -24,6 +24,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of ISketchSegments\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
  "remarks": "Before calling this method, call\n\nIOneBendFeatureData::GetFlatPatternSketchSegmentCount2 to populate SegmentsCount.\n\nThe sketch segments are calculated in the flattened model. Before calling this method, flatten the model either by unsuppressing the flat pattern in the FeatureManager design tree or by calling IModelDoc2::SetBendState to set BendState to swSMBendState_e.swSMBendStateFlattened.\n\nThis property returns the bend lines for older parts that do not have flat patterns.\n\nSee Accessing Selections that Define Features for additional details on using this method.",
+ "availability": "SOLIDWORKS 2012 SP02, Revision Number 20.2",
  "examples": [],
  "related": [
   "IOneBendFeatureData.FlatPatternSketchSegments2"

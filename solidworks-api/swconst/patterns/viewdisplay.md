@@ -6,7 +6,9 @@ categories: [documents]
 
 # View > Display
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: ViewDisplay.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Shadows in Shaded Mode | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDisplayShadowsInShadedMode); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDisplayShadowsInShadedMode, <OnFlag>) | Boolean value | Specifies whether to display a shadow under the model |
 | Ambient Occlusion | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swDisplayAmbientOcclusionShadows); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swDisplayAmbientOcclusionShadows, <OnFlag>) | Boolean value | Specifies whether to use global lighting that adds realism to models by controlling the attenuation of ambient light due to occluded areas; available in all scenes when you use RealView graphics |

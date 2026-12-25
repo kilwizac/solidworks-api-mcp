@@ -27,6 +27,7 @@
  ],
  "returns": "0 to execute the command or open a PropertyManager page, 1 to not",
  "remarks": "If developing a C++ application, use swAppCommandOpenPreNotify to register for this notification.\n\nThe UserCommand argument is the ID assigned to your application's command item when it was added to a CommandGroup. For example:\n\n```\ncmdIndex0 = cmdGroup.AddCommandItem(\"CreateCube\", -1, \"Create a cube\", \"Create cube\", 0, \"CreateCube\", \"\", 0);\n\ncmdIds[0] = cmdGroup.get_CommandID(cmdIndex0);\n```\n\nSelecting the Create cube command in the user interface causes the CommandOpenPreNotify event to fire. The Command parameter is swCommands_e.swCommands_User_Toolbar_Min, and the userCommand parameter is cmdIDs[0].\n\nCall CommandCloseNotify to fire an event when the PropertyManager page is okay'd or canceled.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Fire Events When PropertyManager Page Opened and Canceled (VBA)",

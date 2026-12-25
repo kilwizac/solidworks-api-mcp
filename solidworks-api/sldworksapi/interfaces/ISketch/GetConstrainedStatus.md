@@ -25,7 +25,7 @@ Constrained status as defined in swConstrainedStatus_e
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

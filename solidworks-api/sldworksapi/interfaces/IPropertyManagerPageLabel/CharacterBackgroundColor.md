@@ -37,4 +37,4 @@ NOTE: If you want to set the background color of the message box to be the same 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

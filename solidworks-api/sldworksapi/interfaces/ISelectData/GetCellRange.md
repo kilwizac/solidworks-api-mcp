@@ -36,7 +36,7 @@ By default, the value for FirstRow, LastRow, FirstColumn, and LastColumn is -1, 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

@@ -29,8 +29,8 @@ For more information, see:
 
 ## Availability
 
-SOLIDWORKS 2023 SP0 and later
+Listed as new in SOLIDWORKS 2023 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the ICornerManagementFolder examples.

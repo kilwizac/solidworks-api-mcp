@@ -31,8 +31,8 @@ A bubble ToolTip is useful for validating data typed or selected by users in con
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPageControl examples.

@@ -26,6 +26,7 @@
  ],
  "returns": "",
  "remarks": "If developing a C++ application, use swAppCommandCloseNotify to register for this notification.\n\nYou can combine:\n- the IAssemblyDoc FeatureEditPreNotify event or the IPartDoc FeatureEditPreNotify event with the ISldWorks CommandCloseNotify event and swCommands_e.swCommands_EditFeature.\n- the IAssemblyDoc FeatureSketchEditPreNotify event or the IPartDoc FeatureSketchEditPreNotify event with the ISldWorks CommandCloseNotify event and swCommands_e.swCommands_Sketch.\n\nCall CommandOpenPreNotify to fire an event before a command executes or a PropertyManager page opens.",
+ "availability": "SOLIDWORKS 2008 FCS, Revision Number 16.0",
  "examples": [
   {
    "title": "Fire Events When PropertyManager Page Opened and Canceled (VBA)",

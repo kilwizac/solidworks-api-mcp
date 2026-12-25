@@ -35,4 +35,4 @@ Use IModelDoc2::EditRebuild3 to update the drawing, including the detail circle.
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

@@ -32,8 +32,8 @@ For this property to save a model as a previous version, you must also use IAdva
 
 ## Availability
 
-SOLIDWORKS 2024 SP0 and later
+SOLIDWORKS 2024 FCS, Revision Number 32
 
 ## Examples
 
-See the example.
+See the IAdvancedSaveAsOptions example.

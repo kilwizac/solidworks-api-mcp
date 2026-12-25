@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "True uses the relief ratio, false uses relief depth / relief width",
  "remarks": "This property is valid when:\n- IBaseFlangeFeatureData::UseDefaultBendRelief is false,\n\n- and -\n\n- IBaseFlangeFeatureData::ReliefType is swSheetMetalReliefTypes_e.swSheetMetalReliefRectangular or swSheetMetalReliefTypes_e.swSheetMetalReliefObround.\n\nIf this property is:\n- True, then use IBaseFlangeFeatureData::ReliefRatio to get the relief ratio used to initialize this base flange.\n- False, then use IBaseFlangeFeatureData::ReliefWidth and IBaseFlangeFeatureData::ReliefDepth to get the relief width and relief depth used to initialize this base flange.\n\nWhether to use a relief ratio was set during the initialization of this base flange and cannot be changed.",
+ "availability": "SOLIDWORKS 2022 FCS, Revision Number 30",
+ "example_notes": "See the IBaseFlangeFeatureData examples.",
  "examples": [],
  "related": []
 }

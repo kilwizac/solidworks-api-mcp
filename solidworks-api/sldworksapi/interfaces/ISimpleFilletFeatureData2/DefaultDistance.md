@@ -26,11 +26,11 @@ Default Distance 2 radius of this asymmetric fillet
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 
-See the introductory example.
+See the ISimpleFilletFeatureData2 introductory example.
 
 ## See Also
 

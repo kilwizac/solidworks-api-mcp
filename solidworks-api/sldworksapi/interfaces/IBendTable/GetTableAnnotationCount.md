@@ -29,7 +29,7 @@ There is usually only one annotation for each bend table. If a bend table is spl
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

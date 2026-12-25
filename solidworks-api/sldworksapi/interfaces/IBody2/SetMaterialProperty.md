@@ -39,7 +39,7 @@ You can also find out the names of the materials in the materials database by op
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

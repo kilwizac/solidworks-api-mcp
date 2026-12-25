@@ -38,7 +38,9 @@ The format of the return value is an array of (NumberOfDerivatives + 1) * 3 doub
 
 In pseudo mathematical notation, this can be written as:
 
-P(t) P(t)/dt P(t)/dtdt..........
+```
+    P(t)  P(t)/dt  P(t)/dtdt ..........
+```
 
 In terms of the number of derivatives that can be returned for a curve type, you could write:
 
@@ -56,7 +58,7 @@ For a curve of type swCurveTypes_e::TRIMMED_TYPE, the number of derivatives is d
 
 ## Availability
 
-SOLIDWORKS 2007 SP5 and later
+SOLIDWORKS 2007 SP5, Revision Number 15.5
 
 ## See Also
 

@@ -108,6 +108,7 @@
  ],
  "returns": "IFeature",
  "remarks": "Selection of guide curves and centerline is optional. However, you must select the profiles in an order consistent with the desired direction of the loft. Because a solid is being created, the section profiles must be closed.\n\nIt is best to use guide curves, especially when you select profiles in the FeatureManager design tree.\n\nYou can use any number of profiles; however, if you select only one profile, then any selected guide curves must be closed curves.\n\nUse IModelDocExtension::SelectByID2 to select the profiles and guide curves. Set the mark for:\n- 1 = profile selections\n- 2 = guide curve selections\n- 4 = centerline selection\n- 8 = start tangency vector selection\n- 16 = start tangency faces selection (not available)\n- 32 = end tangency vector selection\n- 64 = end tangency faces selection (not available)\n\nNOTE: Linear edge, sketch line, axis, plane and planar faces are qualified for tangency vector sections.\n\nWhen UseAutoSelect is false, the user must select the bodies that the feature will affect.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [
   {
    "title": "Insert Protrusion Blend (VBA)",

@@ -23,6 +23,7 @@
  ],
  "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The return value is the following array of doubles:\n\n[ arrowHeadPt[3], arrowHeadDir[3], arrowHeadWidth, arrowHeadHeight, arrowHeadStyle ]\n\nwhere:\n- arrowHeadPt[3] = XYZ arrow head tip location.\n- arrowHeadDir[3] = XYZ arrow head direction.\n- arrowHeadWidth = arrow head width where the width is measured along the arrow head direction.\n- arrowHeadHeight = arrow head height.\n- arrowHeadStyle = arrow head style; for example, open, closed, and so on. See swArrowStyle_e.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IMultiJogLeader.GetArrowHeadAtIndex",

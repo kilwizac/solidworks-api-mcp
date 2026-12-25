@@ -30,4 +30,4 @@ Various options can be passed to document operation APIs such as IModelDoc2::Sav
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0

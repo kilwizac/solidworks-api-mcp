@@ -33,7 +33,7 @@ Use IFace2::GetTrimCurveTopologyTypes or IFace2::IGetTrimCurveTopologyTypes to g
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

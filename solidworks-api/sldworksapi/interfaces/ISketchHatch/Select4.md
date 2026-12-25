@@ -30,7 +30,7 @@ True if the sketch hatch is selected, false if not
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

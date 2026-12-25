@@ -23,6 +23,8 @@
  ],
  "returns": "Array (see Remarks)",
  "remarks": "Each arc in the geometric tolerance symbol is defined by three points (center, arc start, and arc end), whether the arc is filled, and whether the chord joining the start and end points is drawn. The size of the array returned is based on the number of arcs within this geometric tolerance symbol. You can determine this number by calling IEnvironment::GetSymEdgeCounts.\n\nThe return value contains the following array for each arc:\n\n[ x coordinate of center point,\n\ny coordinate of center point,\n\nz coordinate of center point,\n\nx coordinate of start point,\n\ny coordinate of start point,\n\nz coordinate of start point,\n\nx coordinate of end point,\n\ny coordinate of end point,\n\nz coordinate of end point,\n\nwhether arch is filled,\n\nwhether the chord joining the start and end points is drawn ]",
+ "availability": "SOLIDWORKS 2015 SP01, Revision Number 23.1",
+ "example_notes": "See the IEnvironment examples.",
  "examples": [],
  "related": []
 }

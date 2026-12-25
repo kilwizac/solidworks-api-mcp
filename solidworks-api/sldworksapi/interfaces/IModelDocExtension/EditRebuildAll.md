@@ -25,7 +25,7 @@ True if only those features that need to be rebuilt are rebuilt in all configura
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

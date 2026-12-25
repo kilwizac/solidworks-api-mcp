@@ -25,7 +25,7 @@ Drawing sheets to export to PDF as defined in swExportDataSheetsToExport_e
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15
 
 ## See Also
 

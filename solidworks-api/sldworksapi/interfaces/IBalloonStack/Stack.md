@@ -30,7 +30,7 @@ This method does not return the master balloon in the stack, only the other stac
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

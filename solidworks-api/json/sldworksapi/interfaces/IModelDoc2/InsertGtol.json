@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Newly created GTol",
  "remarks": "The leader attachment point for the newly created GTol object comes from the selection made before calling this method. The initial location of the symbol is near the selection location. If there is no selection, then the GTol does not have a leader, is free standing, and is initially at the origin of the model or drawing.\n\nThis method creates an empty symbol. To fill in the text and symbols of this GTol, use the pointer returned by this method to access the various get and set methods of the IGTol interface, such as IGtol::SetFrameSymbols2 and IGtol::SetFrameValues. Use IGtol::GetAnnotation to retrieve the IAnnotation object.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Insert GTol (C#)",

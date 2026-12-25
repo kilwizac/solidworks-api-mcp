@@ -43,6 +43,7 @@
  ],
  "returns": "",
  "remarks": "Before using this method, make sure that you can retrieve the list for the tessellation data that you want to query error information from:\n- ITessellation::NeedVertexNormal\n- ITessellation::NeedVertexParams\n- ITessellation::NeedFaceFacetMap\n- ITessellation::NeedEdgeFinMap\n- ITessellation::NeedErrorList\n\nAfter using an ITessellation function, you can return error information about any of the tessellation data.\n\nThe arrays returned by ITessellation::GetErrorList contains the tessellation entity IDs that have errors:\n- Face error: The specified face could not be faceted.\n- Facet error: The specified facet is disconnected from its neighboring facets.\n- Vertex error: The specified vertex does not match any vertices on adjacent faces. There may be gaps between facets.\n- Vertex normal error: The tessellate function could not calculate an accurate vertex normal.\n- Vertex parameter error: The tessellate function could not calculate accurate vertex parameters.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "ITessellation.GetErrorList",

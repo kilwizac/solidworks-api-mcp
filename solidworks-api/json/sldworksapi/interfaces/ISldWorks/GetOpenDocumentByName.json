@@ -26,6 +26,7 @@
  ],
  "returns": "Open model document or NULL if the operation fails",
  "remarks": "Only call this method for a document that has already been opened in its own window. If you call this method for a document that has not been opened in its own window, then methods on the returned object may not work as expected.\n\nThis method is useful for getting a SOLIDWORKS document object when you only have the document name. For example, SOLIDWORKS event FileOpenNotify2 provides the file name of the document opened, and you can use that name with this method to get the document's object pointer.",
+ "availability": "SOLIDWORKS 2000 FCS, Revision Number 8.0",
  "examples": [
   {
    "title": "Get Differences Between Parts (VBA)",

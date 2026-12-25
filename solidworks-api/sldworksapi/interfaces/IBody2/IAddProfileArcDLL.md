@@ -33,4 +33,4 @@ Pointer to the arc profile curve
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision 10.0

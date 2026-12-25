@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Line Font
 
+[Picture on the help page: DP_LineFont.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Visible Edges - Style | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swLineFontVisibleEdgesStyle, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swLineFontVisibleEdgesStyle, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swLineStyles_e.<Value>) | See swLineStyles_e for valid options except swLineDEFAULT | Specifies style of visible edges |

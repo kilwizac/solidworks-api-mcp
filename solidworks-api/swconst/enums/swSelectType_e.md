@@ -166,7 +166,7 @@ Values for types of returned IDs.
 
 ## Remarks
 
-| swSelectType_e | IModelDocExtension::SelectByID2; string | ISelectionMgr::GetSelectedObject6; return value | IFeature::GetSpecificFeature2; return value |
+| swSelectType_e | IModelDocExtension::SelectByID2 string | ISelectionMgr::GetSelectedObject6 return value | IFeature::GetSpecificFeature2 return value |
 |---|---|---|---|
 | swSelNOTHING |  |  |  |
 | swSelEDGES | "EDGE" | IEdge |  |

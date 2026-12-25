@@ -13,6 +13,7 @@
  "title": "ILockMateFeatureData",
  "description": "Allows access to lock mate features.",
  "remarks": "A lock mate:\n- Maintains the position and orientation between two components.\n- Fully constrains the components.\n- Is like a rigid subasssembly of components.\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create a lock mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify ILockMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 1.\n\nTo edit a lock mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a LockMateFeatureData object.\n3. Modify the LockMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete this lock mate, use IModelDocExtension::DeleteSelection2.",
+ "availability": "Listed as new in SOLIDWORKS 2019 SP0 by the release notes.",
  "examples": [
   {
    "title": "Create Standard Mates (VBA)",

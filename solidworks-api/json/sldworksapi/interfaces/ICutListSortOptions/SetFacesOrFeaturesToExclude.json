@@ -25,6 +25,7 @@
  ],
  "returns": "Error code as defined in swCutListExclusionStatus_e",
  "remarks": "In order to avoid cut list sorting issues using IBodyFolder::SortCutList, the Entities array must contain entities of selection type BODYFEATURE or FACE.\n\nFaces and features you cannot exclude:\n- Chamfers that remove an entire face.\n- Suppressed features.\n- Features that create new bodies from sketches, such as boss-extrude, revolve, and sweep.\n- Certain sheet metal features.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
  "examples": [],
  "related": [
   "ICutListSortOptions.GetFacesOrFeaturesToExclude"

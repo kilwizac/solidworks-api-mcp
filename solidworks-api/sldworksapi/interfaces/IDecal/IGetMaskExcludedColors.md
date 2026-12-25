@@ -36,7 +36,7 @@ Before calling this method, call IDecal::GetMaskExcludedColorsCount to get the v
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008FCS, Revision Number 16.0
 
 ## See Also
 

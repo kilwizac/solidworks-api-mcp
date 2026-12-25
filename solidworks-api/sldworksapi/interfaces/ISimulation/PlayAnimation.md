@@ -29,4 +29,4 @@ If an animation is playing when this method is used, then this method returns th
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0

@@ -29,7 +29,7 @@ The order of the edges is counter-clockwise.
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12.2
 
 ## See Also
 

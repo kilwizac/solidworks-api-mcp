@@ -32,8 +32,8 @@ Use IPMIGtolFrameDatum::DatumModifierValue to get this datum modifier's value, i
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## Examples
 
-See the example.
+See the IAnnotation::GetPMIData example.

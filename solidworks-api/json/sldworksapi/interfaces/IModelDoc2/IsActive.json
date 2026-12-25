@@ -25,6 +25,7 @@
  ],
  "returns": "True if component is shown, false if component is hidden",
  "remarks": "The CompStr parameter is the full assembly component name designation. The format of the name designation is:\n\nparentModel/childModel\n\nwhere:\n\nchildModel is the model whose display status you want to determine. For example, if you want to determine the display status of a part named SPOKE.SLDPRT and if this part is a child of WHEEL.SLDPRT, which itself is a child of AXIS.SLDPRT, then you would specify CompStr as follows:\n\nAXIS/WHEEL/SPOKE\n\nTIP: The assembly component name designation is shown in the lower-left corner of the SOLIDWORKS Design application when an assembly component is selected.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.ShowComponent2",

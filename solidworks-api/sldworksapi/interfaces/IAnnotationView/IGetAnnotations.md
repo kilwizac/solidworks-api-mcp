@@ -37,7 +37,7 @@ Before calling this method, call IAnnotationView::AnnotationCount to get the val
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

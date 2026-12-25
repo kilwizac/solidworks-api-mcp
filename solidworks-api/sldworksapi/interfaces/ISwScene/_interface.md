@@ -17,7 +17,7 @@ Call IModelView::GraphicsRedraw to repaint the graphics area after changing any 
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+Listed as new in SOLIDWORKS 2015 SP0 by the release notes.
 
 ## Examples
 

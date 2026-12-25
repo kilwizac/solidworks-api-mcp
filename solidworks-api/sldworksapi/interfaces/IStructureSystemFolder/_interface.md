@@ -88,27 +88,26 @@ For more information, read the SOLIDWORKS Design user-interface help > Weldments
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+Listed as new in SOLIDWORKS 2022 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the ICornerManagementFolder examples.
 
-See the examples.
+See the IPrimaryMemberFacePlaneIntersectionFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberPointLengthFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberPathSegmentFeatureData examples.
 
-See the examples.
+See the IPrimaryMemberRefPlaneFeatureData examples.
 
-See the examples.
+See the ISecondaryMemberBetweenPointsFeatureData examples.
 
 ## Accessors
 
 - `ICircularPatternFeatureData.StructureSystemToPatternArray`
-- `ICornerManagementFolder.GetStructureSystemFolder`
-- `IFeature.GetSpecificFeature2`
-- `IFeatureManager.GetStructureSystemFolders`
 - `ILinearPatternFeatureData.StructureSystemToPatternArray`
 - `IMirrorSolidFeatureData.StructureSystemToPatternArray`
+- ICornerManagementFolder::GetStructureSystemFolder and then IFeature::GetSpecificFeature2
+- IFeatureManager::GetStructureSystemFolders and then IFeature::GetSpecificFeature2

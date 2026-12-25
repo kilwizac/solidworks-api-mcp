@@ -29,8 +29,8 @@ Call this method before calling IAdvancedSelectionCriteriaClass::GetItem and IAd
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14
 
 ## Examples
 
-See the examples.
+See the IAdvancedSelectionCriteria examples.

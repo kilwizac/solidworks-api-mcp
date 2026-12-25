@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "- in-process, unmanaged C++: Pointer to an array of floats (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Tessellation information is available only when the component is loaded as lightweight.\n\nThe format of retval is:\n- float x, y, z - first point's unit normal\n- float x, y, z - second point's unit normal\n- float x, y, z - third point's unit normal\n\nfor the set of triangles for the component.\n\nThe total size of the data is [ 9 x sizeof(float) x (number of triangles) ].",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision number 10.0",
  "examples": [],
  "related": [
   "IComponent2.GetTessNorms"

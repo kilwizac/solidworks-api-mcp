@@ -38,4 +38,4 @@ The interface returned by this method is IFeature, which gives you access to the
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

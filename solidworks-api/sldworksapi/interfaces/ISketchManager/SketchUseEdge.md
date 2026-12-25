@@ -37,7 +37,7 @@ See IModelDoc2::SketchOffsetEntities2 method for similar functionality.
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

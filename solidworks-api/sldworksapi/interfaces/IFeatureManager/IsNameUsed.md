@@ -34,4 +34,4 @@ Call this method before calling IBody2::Name to check to see if the new name spe
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0

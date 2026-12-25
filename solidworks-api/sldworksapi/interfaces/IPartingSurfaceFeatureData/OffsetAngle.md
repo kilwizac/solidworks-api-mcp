@@ -6,7 +6,7 @@ returns: System.Double
 docset: sldworksapi
 deprecated: false
 since_version: 2005 SP0
-categories: [features, parts]
+categories: [features]
 readonly: false
 ---
 
@@ -30,7 +30,7 @@ This property only applies if you set IPartingSurfaceFeatureData::PartingType to
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

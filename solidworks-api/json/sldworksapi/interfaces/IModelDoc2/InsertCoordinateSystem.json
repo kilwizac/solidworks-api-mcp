@@ -35,6 +35,7 @@
  ],
  "returns": "True if coordinate system is added successfully, false if not",
  "remarks": "Make the selections using IModelDocExtension::SelectByID2 with a mark of:\n- 1 - Origin\n- 2 - X axis\n- 4 - Y axis\n- 8 - Z axis\n\nThis method:\n- does not require all three axis to be selected. The behavior is the same as interactively creating a coordinate system. See the SOLIDWORKS Help for more information.\n- works in section-view mode, but not if temporary geometry that only exists in section-view mode is selected.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Insert Coordinate System at Center of Mass (VBA)",

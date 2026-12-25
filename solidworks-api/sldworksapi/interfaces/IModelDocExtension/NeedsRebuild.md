@@ -30,4 +30,4 @@ Because this now obsoleted property does not recognize frozen features, use IMod
 
 ## Availability
 
-SOLIDWORKS 2004 SP3 and later
+SOLIDWORKS 2004 SP3, Revision Number 12.3

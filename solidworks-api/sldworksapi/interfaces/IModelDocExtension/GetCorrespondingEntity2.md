@@ -35,7 +35,7 @@ To get the drawing view entity corresponding to a given part or assembly entity,
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 

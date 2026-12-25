@@ -28,4 +28,4 @@ If developing a C++ application, use swAssemblyFeatureManagerTabActivatedPreNoti
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0

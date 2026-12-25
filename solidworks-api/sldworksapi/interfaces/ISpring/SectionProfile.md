@@ -30,7 +30,7 @@ The profile refers to the body associated with a circular edge that determines t
 
 ## Availability
 
-SOLIDWORKS 2005 SP1 and later
+SOLIDWORKS 2005 SP1, Revision Number 13.1
 
 ## See Also
 

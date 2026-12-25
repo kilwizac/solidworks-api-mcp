@@ -35,4 +35,4 @@ This method creates an empty Gtol symbol with a default value of 0.02 for Tolera
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0

@@ -8,7 +8,11 @@ categories: [documents]
 
 For drawings:
 
+[Picture on the help page: DP_Detailing.gif]
+
 For parts and assemblies:
+
+[Picture on the help page: DP_Detailing-Parts.gif]
 
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|

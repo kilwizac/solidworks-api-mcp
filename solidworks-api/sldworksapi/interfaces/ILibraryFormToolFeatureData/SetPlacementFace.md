@@ -26,11 +26,11 @@ void SetPlacementFace(System.Object Face, System.Object PickPoint)
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+SOLIDWORKS 2025 SP02, Revision Number 33.2
 
 ## Examples
 
-See the examples.
+See the ILibraryFormToolFeatureData examples.
 
 ## See Also
 

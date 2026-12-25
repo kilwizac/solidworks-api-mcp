@@ -43,7 +43,7 @@ The elements of the arrays returned by this method map one to one.
 
 ## Availability
 
-SOLIDWORKS 2021 SP1 and later
+SOLIDWORKS 2021 SP01, Revision Number 29.1
 
 ## Examples
 

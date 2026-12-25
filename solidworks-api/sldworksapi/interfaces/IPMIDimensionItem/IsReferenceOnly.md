@@ -31,4 +31,4 @@ If this method returns true, then this dimension item is used for information pu
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

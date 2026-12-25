@@ -32,7 +32,7 @@ To make a multi-thickness shell, use this method with IModelDoc2::InsertFeatureS
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

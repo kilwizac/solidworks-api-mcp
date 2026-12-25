@@ -35,4 +35,4 @@ True if a Convert-Solid sheet metal feature is created, false if not
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SolidwWorks 2009 FCS, Revision Number 17.0

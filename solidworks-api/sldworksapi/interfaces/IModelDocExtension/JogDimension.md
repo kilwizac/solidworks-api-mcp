@@ -36,7 +36,7 @@ Call IModelView::GraphicsRedraw after setting jog points to redraw the graphics 
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

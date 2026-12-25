@@ -31,7 +31,7 @@ For an example of getting a sketch through feature traversal, see Get Sketches (
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

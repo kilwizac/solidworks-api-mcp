@@ -48,7 +48,7 @@ NOTE: Although SOLIDWORKS 2006 and later accepts the constraints shown in the fi
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

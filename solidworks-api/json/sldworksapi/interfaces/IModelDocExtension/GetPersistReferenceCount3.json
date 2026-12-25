@@ -24,6 +24,7 @@
  ],
  "returns": "Size of that object's persistent reference ID",
  "remarks": "Persistent reference ID values obtained using the now obsolete IModelDocExtension::GetPersistReference and its related obsolete methods, IModelDocExtension::GetPersistReferenceCount and IModelDocExtension::GetObjectByPersistReference2, are not compatible with persistent reference IDs obtained using IModelDocExtension::GetPersistReference3 or IModelDocExtension::IGetPersistReference3 and its related methods, IModelDocExtension::GetObjectByPersistReference3 or IModelDocExtension::IGetObjectByPersistReference3 and this method.\n\nIMPORTANT: SOLIDWORKS recommends not using this method with IModelDocExtension::IGetPersistReference3 because when these methods are used together, you will experience a significant decrease in performance.\n\nSee Persistent Reference IDs for more information.",
+ "availability": "SOLIDWORKS 2007 SP3, Revision Number 15.3",
  "examples": [
   {
    "title": "Get Object's Persistent Reference ID (C++)",

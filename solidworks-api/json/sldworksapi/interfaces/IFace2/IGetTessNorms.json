@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "- in-process, unmanaged C++: Pointer to an array of floats (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The data returned by this method takes the following format:\n- float x, y, z - First point's unit normal\n- float x, y, z - Second point's unit normal\n- float x, y, z - Third point's unit normal\n\nwhere this data repeats itself for the set of triangles on this IFace2.\n\nThe total size of the data is [ 9 x sizeof(float) x (number of triangles) ].",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IFace2.GetTessNorms",

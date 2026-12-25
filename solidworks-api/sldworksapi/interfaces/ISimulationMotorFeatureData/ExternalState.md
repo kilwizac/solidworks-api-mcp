@@ -30,7 +30,7 @@ When a motor's state is set to external, IMotionStudy MotorTimeStepChangeNotify 
 
 ## Availability
 
-SOLIDWORKS 2008 SP1 and later
+SOLIDWORKS 2008 SP1, Revision Number 16.1
 
 ## Examples
 

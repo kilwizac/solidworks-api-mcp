@@ -33,7 +33,7 @@ Call IRevisionTableAnnotation::GetIdForRowNumber to get the revision ID for the 
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

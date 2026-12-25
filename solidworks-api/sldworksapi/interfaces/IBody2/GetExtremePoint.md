@@ -41,17 +41,17 @@ If there is more than one point (for example, if there is a face perpendicular t
 
 COM example
 
-HRESULT auBody_c::XDispatch2::GetExtremePoint(double x, double y, double z, double*
-outx, double* outy, double* outz, VARIANT_BOOL* found) {
+```
 
+HRESULT auBody_c::XDispatch2::GetExtremePoint( double x, double y, double z, double*
+outx, double* outy, double* outz, VARIANT_BOOL* found ) {
 METHOD_PROLOGUE_EX_(auBody_c, Dispatch2)
-
 AU_INTERFACE_VERIFY_NOT_DISCONNECTED
-
 BOOL gotIt = pThis->GetExtremePoint(x, y, z, outx, outy, outz);
-*found = gotIt ? VARIANT_True: VARIANT_false;
-return gotIt ? S_OK: S_false;
+*found = gotIt ? VARIANT_True : VARIANT_false;
+return gotIt ? S_OK : S_false;
+```
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

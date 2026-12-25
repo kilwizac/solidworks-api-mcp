@@ -39,7 +39,7 @@ To more efficiently and programmatically open a drawing document that requires a
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

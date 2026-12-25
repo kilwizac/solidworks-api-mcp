@@ -41,7 +41,7 @@ When reference surfaces are selected, this method returns swSelFACES instead of 
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

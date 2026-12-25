@@ -27,7 +27,7 @@ void SetComponentVisibility(System.Boolean Visibility, System.Int32 Config_opt, 
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12
 
 ## See Also
 

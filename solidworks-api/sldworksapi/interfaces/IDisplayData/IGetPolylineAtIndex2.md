@@ -34,7 +34,9 @@ System.Double IGetPolylineAtIndex2(System.Int32 Index)
 
 Format of return values is an array of doubles with the format:
 
+```
 [ polyLineType, DataSize, Color, LineFont, Unused, Unused, NumPolyPoints, [x,y,z] ]
+```
 
 where:
 

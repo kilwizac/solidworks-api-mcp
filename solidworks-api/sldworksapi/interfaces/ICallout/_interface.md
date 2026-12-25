@@ -24,8 +24,8 @@ To create callouts, you must implement the ISwCalloutHandler interface.
 
 ## Accessors
 
-- `IModelDocExtension.CreateCallout`
 - `IModelView.CreateCallout`
 - `IPropertyManagerPageSelectionbox.Callout`
 - `ISelectData.Callout`
-- `ISelectionMgr.CreateCallout2`
+- IModelDocExtension::CreateCallout (independent of a selection)
+- ISelectionMgr::CreateCallout2 (dependent on a selection)

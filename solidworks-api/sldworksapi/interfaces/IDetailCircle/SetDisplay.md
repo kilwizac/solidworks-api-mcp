@@ -34,11 +34,11 @@ Use this method to display the detail circle or detail profile as a circle or as
 | If... | Then... |
 |---|---|
 | Detail circle was originally set up as a circle | there is no profile. using this method to set display to swDetCirclePROFILE has no effect. this method returns false. |
-| Style of the detail circle (see IDetailCircle::GetStyle) is swDetViewBROKEN or swDetViewSTANDARD; and the current detailing standard is ANSI | this method cannot set the display to swDetCirclePROFILE because the display must; be a circle. |
+| Style of the detail circle (see IDetailCircle::GetStyle) is swDetViewBROKEN or swDetViewSTANDARD and the current detailing standard is ANSI | this method cannot set the display to swDetCirclePROFILE because the display must be a circle. |
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision Number 12.1
 
 ## See Also
 

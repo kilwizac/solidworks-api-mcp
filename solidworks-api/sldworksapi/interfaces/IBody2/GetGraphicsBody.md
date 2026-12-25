@@ -29,8 +29,8 @@ This method is valid only if IBody2::IsGraphicsBody is true.
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30
 
 ## Examples
 
-See the examples.
+See the IFacet examples.

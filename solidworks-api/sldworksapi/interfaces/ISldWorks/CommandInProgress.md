@@ -30,4 +30,4 @@ SOLIDWORKS then reduces the number of updates it makes during these calls. Use o
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SOLIDWORKS 2006 SP2, Revision Number 14.2

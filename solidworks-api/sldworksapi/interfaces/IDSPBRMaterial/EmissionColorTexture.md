@@ -26,4 +26,4 @@ Name of the emission color texture map
 
 ## Availability
 
-SOLIDWORKS 2026 SP1 and later
+SOLIDWORKS 2026 SP01, Revision Number 34.1

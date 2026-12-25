@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "True if leaders are returned as line data, false if leaders are not returned as line data",
  "remarks": "The various GetLeaderCount and GetLeaderAtIndex mehtods return information about where the vertices of the leader are located. These methods also return the leader information as part of its line information.\n\nDepending on what your program is trying to accomplish and which APIs it is using, this duplication of information may not be desirable. IModelDoc2::SetConsiderLeadersAsLines controls this behavior by setting a flag on the document that indicates whether the leader information should be returned as part of the line information. IModelDoc2::GetConsiderLeadersAsLines gets the current behavior for this document.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": []
 }

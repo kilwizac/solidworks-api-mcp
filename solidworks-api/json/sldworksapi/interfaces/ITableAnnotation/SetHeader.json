@@ -28,6 +28,7 @@
  ],
  "returns": "True if header is set successfully, false if not",
  "remarks": "Tables created internally by the SOLIDWORKS Design software, such as Hole Charts, Revision Blocks, and BOM tables, are created with a specific number of headers lines.\n\nThis method cannot:\n- Change the number of lines in the header for these tables; thus, the Count argument is ignored.\n- Turn off the header in these types of tables; thus, this method has no effect, and FALSE is returned.\n\nEssentially, the only thing this method can do with these types of tables is to change the header between the top and the bottom.\n\nIf you are changing the header style and number of header lines in a single use of this method, the number of lines is considered before changing the header style. For example, if you are changing a table that had 1 header line at the top, by calling SetHeader (swTableHeader_Bottom, 3), the first 3 lines in the table are moved to the bottom of the table.",
+ "availability": "SOLIDWORKS 2004 FCS, Revision Number 12.0",
  "examples": [],
  "related": [
   "ITableAnnotation.GetHeaderCount",

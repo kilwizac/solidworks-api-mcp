@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Dimensions > Dimension Tolerance
 
+[Picture on the help page: DP_DimensionTolerance.gif]
+
 The dialog above appears when the Tolerance button is clicked on the following document property pages:
 
 | Document Properties page | <UserPrefOption> |

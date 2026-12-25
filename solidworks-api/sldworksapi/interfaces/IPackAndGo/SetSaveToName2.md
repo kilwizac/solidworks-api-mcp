@@ -34,7 +34,7 @@ The difference between this method and the now obsolete IPackAndGo::SetSaveToNam
 
 ## Availability
 
-SOLIDWORKS 2025 SP1 and later
+SOLIDWORKS 2025 SP01, Revision Number 33.1
 
 ## Examples
 

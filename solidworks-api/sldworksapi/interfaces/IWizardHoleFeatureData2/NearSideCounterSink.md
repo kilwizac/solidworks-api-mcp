@@ -32,7 +32,7 @@ If you set this property to true, you must also set IWizardHoleFeatureData2::Nea
 
 ## Availability
 
-SOLIDWORKS 2011 SP5 and later
+SOLIDWORKS 2011 SP05, Revision Number 19.5
 
 ## Examples
 

@@ -39,7 +39,7 @@ To see the effects of changing the tolerance fit values, use IModelDoc2::Graphic
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

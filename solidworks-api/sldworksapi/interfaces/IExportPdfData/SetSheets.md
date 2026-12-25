@@ -30,7 +30,7 @@ True if the drawings sheets are set to export to PDF, false if not
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15
 
 ## Examples
 

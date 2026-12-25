@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True to place this note, located on the sheet format in a drawing, behind the drawing sheet; false to not",
  "remarks": "This property places a note on the sheet format behind a drawing sheet, which allows you to display the note as watermark in a drawing. Before calling this property, you must call IDrawingDoc::EditTemplate and IDrawingDoc::EditSheet.\n\nUse these properties to modify watermarks in parts and assemblies:\n- INote::WatermarkNote\n- INote::WatermarkBehindGeometry\n- INote::WatermarkTransparencyLevel",
+ "availability": "SOLIDWORKS 2013 FCS, Revision Number 21.0",
  "examples": [
   {
    "title": "Place Note Behind Drawing Sheet (C#)",

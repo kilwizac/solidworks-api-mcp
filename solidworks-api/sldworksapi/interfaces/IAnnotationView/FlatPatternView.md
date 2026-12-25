@@ -26,7 +26,7 @@ True if this annotation view is a flat-pattern view, false if not
 
 ## Availability
 
-SOLIDWORKS 2015 SP1 and later
+SOLIDWORKS 2015 SP1, Revision Number 23.1
 
 ## Examples
 

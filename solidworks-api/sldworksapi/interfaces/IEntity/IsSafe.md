@@ -30,4 +30,4 @@ The IEntity::IsSafe property is read-only and does not persist from session to s
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0

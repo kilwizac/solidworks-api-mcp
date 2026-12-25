@@ -17,7 +17,7 @@ For more information about swept flanges, read the SOLIDWORKS Help > Sheet Metal
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+Listed as new in SOLIDWORKS 2021 SP0 by the release notes.
 
 ## Examples
 

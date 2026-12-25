@@ -29,7 +29,7 @@ Call this method before calling IDraftFeatureData2::IGetFacesToDraft to determin
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

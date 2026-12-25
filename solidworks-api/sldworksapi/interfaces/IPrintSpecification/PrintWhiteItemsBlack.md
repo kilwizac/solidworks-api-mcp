@@ -26,8 +26,8 @@ True to print white lines and white text in black
 
 ## Availability
 
-SOLIDWORKS 2015 SP0 and later
+SOLIDWORKS 2015 FCS, Revision Number 23.0
 
 ## Examples
 
-See the examples.
+See the IPrintSpecification examples.

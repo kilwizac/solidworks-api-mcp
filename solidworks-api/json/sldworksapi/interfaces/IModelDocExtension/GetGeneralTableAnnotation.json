@@ -55,6 +55,7 @@
  ],
  "returns": "ITableAnnotation",
  "remarks": "| If TableTemplate is... | Then this method.. |\n|---|---|\n| A valid path and file name | Ignores AnchorType, Rows, and Columns and creates a general table annotation based on TableTemplate. |\n| Empty | Creates a general table annotation using the specified parameters except TableTemplate. |\n\nThis method creates an object for the specified table annotation, but it does not insert the table annotation in the model.\n\nUse IModelDocExtension::InsertGeneralTableAnnotation to create and insert a table annotation in the model.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Create General Table Annotation for SOLIDWORKS MBD 3D PDF (C#)",

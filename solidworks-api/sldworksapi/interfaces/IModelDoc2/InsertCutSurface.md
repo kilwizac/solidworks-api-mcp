@@ -30,7 +30,7 @@ When there is ambiguity in the result of a cut, KeepPieceIndex is used to resolv
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

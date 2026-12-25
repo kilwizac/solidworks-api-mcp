@@ -13,7 +13,7 @@ Allows access to a selection set item.
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+Listed as new in SOLIDWORKS 2017 SP0 by the release notes.
 
 ## Examples
 

@@ -6,7 +6,7 @@ returns: System.Boolean
 docset: sldworksapi
 deprecated: false
 since_version: 2000 SP0
-categories: [drawings, parts]
+categories: [drawings]
 ---
 
 # IDrSection.GetPartialSection
@@ -25,7 +25,7 @@ True if this is a partial section cut, false if it is not
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

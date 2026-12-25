@@ -26,7 +26,7 @@ Text for this item in the FeatureManager design tree
 
 ## Availability
 
-SOLIDWORKS 2008 SP2 and later
+SOLIDWORKS 2008 SP2, Revision Number 16.2
 
 ## Examples
 

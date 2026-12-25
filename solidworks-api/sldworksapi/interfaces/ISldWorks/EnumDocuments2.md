@@ -31,7 +31,7 @@ You might want to use the IModelDoc::Visible property to determine if a particul
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

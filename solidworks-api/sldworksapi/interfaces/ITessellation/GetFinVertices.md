@@ -29,7 +29,7 @@ Array of two longs or two integers (see Long vs. Integer) describing the vertice
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 

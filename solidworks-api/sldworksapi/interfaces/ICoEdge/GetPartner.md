@@ -6,7 +6,7 @@ returns: System.Object
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories: [documents, geometry, parts]
+categories: [documents, geometry]
 ---
 
 # ICoEdge.GetPartner

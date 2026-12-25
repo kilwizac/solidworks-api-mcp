@@ -78,7 +78,7 @@ When using cut or cavity features that result in multiple bodies, you cannot sel
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SoildWorks 2006 SP2, Revision Number 14.2
 
 ## Examples
 

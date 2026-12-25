@@ -30,7 +30,7 @@ The component instance tree of a subassembly is not loaded because a subassembly
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 

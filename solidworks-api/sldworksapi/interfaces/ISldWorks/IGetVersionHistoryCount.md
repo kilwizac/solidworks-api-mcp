@@ -35,7 +35,7 @@ To get the version history of a document that is currently open, use IModelDoc2:
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1998319
 
 ## See Also
 

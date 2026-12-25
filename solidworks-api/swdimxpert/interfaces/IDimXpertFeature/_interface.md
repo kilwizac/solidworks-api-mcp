@@ -19,12 +19,12 @@ Note that some features, such as swDimXpertFeatureType_e.swDimXpertFeature_Surfa
 
 ## Examples
 
-- [Get DimXpert Feature Example (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Feature_Example_VB.htm)
-- [Get DimXpert Feature Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Feature_Example_VBNET.htm)
-- [Get DimXpert Features and Annotations Example (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Features_and_Annotations_in_a_Model_Example_CSharp.htm)
-- [Get DimXpert Display Dimensions and Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_CSharp.htm)
-- [Get DimXpert Display Dimensions and Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VBNET.htm)
-- [Get DimXpert Display Dimensions and Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VB.htm)
+- [Get DimXpert Feature Example (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Feature_Example_VB.htm)
+- [Get DimXpert Feature Example (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Feature_Example_VBNET.htm)
+- [Get DimXpert Features and Annotations Example (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Features_and_Annotations_in_a_Model_Example_CSharp.htm)
+- [Get DimXpert Display Dimensions and Feature (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_CSharp.htm)
+- [Get DimXpert Display Dimensions and Feature (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VBNET.htm)
+- [Get DimXpert Display Dimensions and Feature (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VB.htm)
 
 ## See Also
 

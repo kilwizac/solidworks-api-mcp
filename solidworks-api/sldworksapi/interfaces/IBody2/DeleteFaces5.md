@@ -44,13 +44,13 @@ Now consider the same cube with a through hole, except this through hole is a si
 
 It is possible to generate invalid geometry when you use this method because checking is disabled. Call IBody2::Check3 to verify that the body is a valid solid after using this method.
 
-swLoopProcess_Together
-
-swLoopProcess_Independent
+| swLoopProcess_Together | swLoopProcess_Independent |
+|---|---|
+| [Picture on the help page: swLoopProcess_Together.gif] | [Picture on the help page: swLoopProcess_Independent.gif] |
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 

@@ -26,8 +26,8 @@ True reverses the direction of the feature's extension, false does not
 
 ## Availability
 
-SOLIDWORKS 2001 SP1 and later
+SOLIDWORKS 2001 SP1, Revision Number 9.2
 
 ## Examples
 
-See the examples.
+See the IBaseFlangeFeatureData examples.

@@ -25,7 +25,7 @@ True if this drawing view is linked to a BOM or weldment cut-list table, false i
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SOLIDWORKS 2006 SP2, Revision Number 14.2
 
 ## See Also
 

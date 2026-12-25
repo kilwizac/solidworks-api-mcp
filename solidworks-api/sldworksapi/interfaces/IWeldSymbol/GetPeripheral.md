@@ -29,8 +29,8 @@ To set the peripheral property of a weld symbol, use IWeldSymbol::SetPeripheral.
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 
-See the examples.
+See the IWeldSymbol examples.

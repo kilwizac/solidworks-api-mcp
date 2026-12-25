@@ -16,44 +16,46 @@ To avoid problems, wrap the container elements in the templated helper class, CA
 
 For example, instead of defining:
 
+```
 typedef std::vector<IModelDoc2Ptr> IModelDoc2Vector_t;
+```
 
 define:
 
 #include <atlcomcli.h>
 
-typedef std::vector<CAdapt<IModelDoc2Ptr> > AdaptedIModelDoc2Vector_t;
+```
+       typedef std::vector<CAdapt<IModelDoc2Ptr> > AdaptedIModelDoc2Vector_t;
+```
 
 This can be used as follows:
 
+```
 swApp->GetDocumentCount(&lNumDocuments);
 
-AdaptedIModelDoc2Vector_t vDocuments(lNumDocuments);
+AdaptedIModelDoc2Vector_t  vDocuments(lNumDocuments);
 
 swApp->IGetDocuments(lNumDocuments, (IModelDoc2**)&vDocuments.front());
+```
 
 and iterated like this:
 
+```
 for (AdaptedIModelDoc2Vector_t::iterator itr = vDocuments.begin();
-
 itr != vDocuments.end(); itr++)
-
 {
+      IModelDoc2Ptr  swDocument(*itr);
 
-IModelDoc2Ptr swDocument(*itr);
+_bstr_t  bstrTitle;
 
-_bstr_t bstrTitle;
+      swDocument->GetTitle(bstrTitle.GetAddress());
 
-swDocument->GetTitle(bstrTitle.GetAddress());
-
-// This doesn't compile as operator-> is not a member of
-
+       // This doesn't compile as operator-> is not a member of
 // CAdapt<T>.
-
 //(*itr)->GetTitle(bstrTitle.GetAddress());
 
-(*itr).m_T->GetTitle(bstrTitle.GetAddress());
-
+      (*itr).m_T->GetTitle(bstrTitle.GetAddress());
 }
+```
 
 For more information about the CAdapt class, see Microsoft article CAdapt Class.

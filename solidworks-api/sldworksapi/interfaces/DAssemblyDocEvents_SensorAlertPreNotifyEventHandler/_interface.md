@@ -24,4 +24,4 @@ public delegate System.Int32 DAssemblyDocEvents_SensorAlertPreNotifyEventHandler
 
 ## Availability
 
-SOLIDWORKS 2009 SP2 and later
+SOLIDWORKS 2009 SP2, Revision Number 17.2

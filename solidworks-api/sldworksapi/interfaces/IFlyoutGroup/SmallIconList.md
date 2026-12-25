@@ -26,7 +26,7 @@ Path to the bitmap or PNG containing all of the small button and separator image
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## See Also
 

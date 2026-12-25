@@ -53,11 +53,12 @@
   {
    "name": "UpdateCallbackFunction",
    "type": "System.String",
-   "description": "Optional update function that controls the state of the item; if specified, then SOLIDWORKS calls this function before displaying the item (see Remarks)\n\n| If the update; function returns... | Then SOLIDWORKS... |\n|---|---|\n| 0 | Disables the item |\n| 1 | Enables the item; this is the default state if no update function is specified |"
+   "description": "Optional update function that controls the state of the item; if specified, then SOLIDWORKS calls this function before displaying the item (see Remarks)\n\n| If the update function returns... | Then SOLIDWORKS... |\n|---|---|\n| 0 | Disables the item |\n| 1 | Enables the item; this is the default state if no update function is specified |"
   }
  ],
  "returns": "IFlyoutGroup",
  "remarks": "After creating the flyout, display it on a CommandManager tab by calling ICommandTabBox::AddCommands. Call:\n- IFlyoutGroup::AddContextMenuFlyout to add the flyout to context menus.\n- IFlyoutGroup::AddCommandItem to add menu items to the flyout group.\n\nIf any flyout menu items are enabled, then the flyout button cannot be disabled by the flyout group's UpdateCallbackFunction. The sensitivity of the top-level flyout button is always determined by its enabled menu items. Disabled flyout menu items do not appear in the flyout menu. If there are no flyout menu items, then control of the top-level flyout button is returned to the flyout group's UpdateCallbackFunction.\n\nThis method supports scaling for high resolution screens with high resolution operating system scaling options.\n\nThe array of strings for the paths to the image files for MainIconList and IconList can contain images of the following sizes:\n- 20 x 20 pixels\n- 32 x 32 pixels\n- 40 x 40 pixels\n- 64 x 64 pixels\n- 96 x 96 pixels\n- 128 x128 pixels\n\nThe order in which you specify the image files must be the same for MainIconList and IconList. For example, if you specify an array of paths to 20 x 20 pixels, 32 x 32 pixels, and 40 x 40 pixels images for MainIconList, then you must specify an array of paths to 20 x 20 pixels, 32 x 32 pixels, and 40 x 40 pixels images for IconList. The images should use a 256-color palette.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Create Flyouts in the CommandManager (C#)",

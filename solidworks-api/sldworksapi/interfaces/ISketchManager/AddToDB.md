@@ -38,7 +38,7 @@ If you want to constrain all the sketch entities after creation, use ISketch::Co
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## Examples
 

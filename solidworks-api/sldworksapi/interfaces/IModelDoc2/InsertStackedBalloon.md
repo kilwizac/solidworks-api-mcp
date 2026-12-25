@@ -46,7 +46,7 @@ If the text style is item number or quantity, the note text is determined throug
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

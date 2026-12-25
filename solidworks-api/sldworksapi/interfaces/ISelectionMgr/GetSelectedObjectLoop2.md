@@ -43,7 +43,7 @@ NOTE: Use this method to find out if the selected edge has an associated loop. I
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

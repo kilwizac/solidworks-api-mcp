@@ -29,7 +29,7 @@ Every sketch is associated with a plane (for example, a reference plane or a pla
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

@@ -19,11 +19,11 @@ For more information, see the SOLIDWORKS Design user-interface help > Weldments 
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+Listed as new in SOLIDWORKS 2022 SP0 by the release notes.
 
 ## Examples
 
-See the examples.
+See the ISecondaryMemberBetweenPointsFeatureData examples.
 
 ## Accessors
 

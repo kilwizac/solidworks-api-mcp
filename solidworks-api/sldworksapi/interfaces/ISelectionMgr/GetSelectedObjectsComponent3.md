@@ -41,7 +41,7 @@ The difference between this obsolete method and ISelectionMgr::GetSelectedObject
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

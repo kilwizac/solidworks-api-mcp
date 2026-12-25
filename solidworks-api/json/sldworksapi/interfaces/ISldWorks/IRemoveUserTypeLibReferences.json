@@ -30,6 +30,7 @@
  ],
  "returns": "True if the user-specified type library references are removed, false if not",
  "remarks": "Before calling this method, call ISldWorks::GetUserTypeLibReferenceCount to get the value for NCount.\n\nAny macro recorded after this method is called will not have references to the removed user-specified type libraries.\n\nAn add-in can use this method to remove its type library references when the add-in is unloaded.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [],
  "related": [
   "ISldWorks.IGetUserTypeLibReferences",

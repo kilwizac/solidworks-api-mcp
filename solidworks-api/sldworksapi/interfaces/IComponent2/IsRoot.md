@@ -29,7 +29,7 @@ The root component is located at the top of the FeatureManager design tree in an
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

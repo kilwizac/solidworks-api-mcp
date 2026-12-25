@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Array of containing the hit points (see Remarks)",
  "remarks": "This method only returns information if the swRayPtsOptsTOPOLS option was specified in the Options argument of IModelDoc2::RayIntersections.\n\nThe array returned contains information about each entity hit of each ray on the given bodies. The topology hit can be coordinated with the hit point using the BodyIndex return value from IModelDoc2::GetRayIntersectionsPoints. You can determine the type of item hit (face, edge or vertex) by checking the IntersectionType return value in the IModelDoc2::GetRayIntersectionsPoints.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.IGetRayIntersectionsTopology",

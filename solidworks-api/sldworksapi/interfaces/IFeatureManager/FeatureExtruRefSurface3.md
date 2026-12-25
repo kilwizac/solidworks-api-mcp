@@ -57,7 +57,7 @@ Before calling this method, select the entities for the extruded surface using I
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## Examples
 

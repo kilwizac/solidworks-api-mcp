@@ -36,7 +36,7 @@ Unlike most other types of dimensions, the values returned for a chamfer dimensi
 
 ## Availability
 
-SOLIDWORKS 2006 SP1 and later
+SOLIDWORKS 2006 SP1, Revision Number 14.1
 
 ## Examples
 

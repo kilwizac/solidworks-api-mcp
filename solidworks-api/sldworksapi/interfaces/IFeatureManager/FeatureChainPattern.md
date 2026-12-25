@@ -60,4 +60,4 @@ To set equal spacing between chain pattern instances, edit the chain pattern fea
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0

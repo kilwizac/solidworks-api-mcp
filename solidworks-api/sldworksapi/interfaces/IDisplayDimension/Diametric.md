@@ -38,7 +38,7 @@ After using this property, use IModelDoc2::GraphicsRedraw2 to redraw the graphic
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

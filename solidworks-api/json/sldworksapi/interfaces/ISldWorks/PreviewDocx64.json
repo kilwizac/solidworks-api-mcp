@@ -30,6 +30,7 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "This method is only available through early binding and with 64-bit versions of the SOLIDWORKS Design software.\n\nThe bitmap is stored with the fixed size shown with the interactive SOLIDWORKS Design preview option. If your window is a different size, then the image is scaled appropriately. If scaling is needed, then shaded images may not be as crisp as the original.\n\nThis method works well in the WM_PAINT Windows Message handler. If used in WM_ONINITDIALOG the dialog only displays the preview for a brief moment. The reason is that the dialog should be initialized completely before calling SldWorks::PreviewDocx64.\n\nC++ programmers can also access this bitmap image from outside SOLIDWORKS Design. The bitmap was written with CArchive::Write() and is found in the Preview node in SOLIDWORKS Design part, assembly, and drawing files. The format of the Preview node is as follows: DWORD (data size) followed by continues chunk of memory of that size (data). The data being read can be cast to LPBITMAPINFO, which has all of the information required to display the bitmap. You may want to use StretchDIBits() when displaying your image of the bitmap.",
+ "availability": "SOLIDWORKS 2006 SP2, Revision Number 14.2",
  "examples": [],
  "related": [
   "ISldWorks.OpenDoc6",

@@ -35,4 +35,4 @@ A SOLIDWORKS add-in can:
 
 ## Availability
 
-SOLIDWORKS 2016 SP2 and later
+SOLIDWORKS 2016 SP2, Revision Number 24.2

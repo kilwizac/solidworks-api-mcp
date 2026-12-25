@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "True to replace the original edit body with multiple solid bodies, false to not",
  "remarks": "This method was designed to work specifically with macro features that generate multiple solid bodies. The rebuild function of a macro feature creates or regenerates the macro feature in the FeatureManager design tree. By default, if the rebuild function creates multiple solid bodies, it appends the new solid bodies to the original edit body in the Solid Bodies folder of the FeatureManager design tree.\n\nAlways set this property to true in the rebuild function when working with macro features involving multiple input or output bodies.",
+ "availability": "SOLIDWORKS 2013 SP05, Revision Number 21.5",
  "examples": [
   {
    "title": "Create Multibody Macro Feature (VBA)",

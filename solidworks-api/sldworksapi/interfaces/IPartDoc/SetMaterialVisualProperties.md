@@ -37,7 +37,7 @@ This method always affects the active configuration, regardless of the value spe
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

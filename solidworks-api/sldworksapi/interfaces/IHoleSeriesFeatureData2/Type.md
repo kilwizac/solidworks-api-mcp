@@ -30,8 +30,8 @@ Type of fastener as defined by swWzdHoleStandardFastenerTypes_e
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 
-See the examples in.
+See the examples in IHoleSeriesFeatureData2.

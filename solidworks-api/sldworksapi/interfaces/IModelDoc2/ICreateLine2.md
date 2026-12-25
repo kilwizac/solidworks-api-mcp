@@ -44,7 +44,7 @@ When this method is used with a drawing document, this method creates the line r
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision 10.0
 
 ## See Also
 

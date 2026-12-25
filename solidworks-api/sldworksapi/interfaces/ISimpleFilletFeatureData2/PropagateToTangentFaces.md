@@ -26,4 +26,8 @@ True if simple fillet feature should extend fillet to all faces tangent to the s
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
+
+## Examples
+
+See ISimpleFilletFeatureData2 examples.

@@ -38,4 +38,8 @@ NOTE: If uniform scaling is disabled, then use these properties to get or set th
 
 ## Availability
 
-SOLIDWORKS 2003 SP2 and later
+SOLIDWORKS 2003 SP2, Revision Number 11.2
+
+## Examples
+
+See IScaleFeatureData examples.

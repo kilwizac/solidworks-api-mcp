@@ -40,6 +40,7 @@
  ],
  "returns": "True if the components were moved, false if not",
  "remarks": "The Source argument contains the components to reorder in the FeatureManager tree.\n\nThe order of the items in the array will be the order that the components appear after the reorder occurs. The components can only be moved within the same component of the model; you cannot move a component from a subassembly into the top level assembly.\n\nThe Where argument indicates where the Source should be moved relative to the Target as defined by swReorderComponentsWhere_e. If the target is a feature, but not a folder feature, this method takes no action and returns false. Only folders that occur within the components section of the Assembly FeatureManager tree can be used; a folder that is among the body features will not be accepted. If the Where argument is specified as one of the two folder-related values, but the Target is a component, the method uses swReorderComponents_After.",
+ "availability": "SOLIDWORKS 2007 SP2, Revision Number 15.2",
  "examples": [],
  "related": [
   "IAssemblyDoc.ReorderComponents",

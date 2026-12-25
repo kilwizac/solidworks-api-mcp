@@ -36,7 +36,7 @@ In that case, a rotational axis using the last selected component in the selecti
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## See Also
 

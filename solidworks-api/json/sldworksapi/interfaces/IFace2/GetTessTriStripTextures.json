@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Array containing the triangle strip texture coordinate components (see Remarks)",
  "remarks": "Before calling this method, call IFace2::HasTextureCoordinates.\n\nThe format of the returned data is:\n\nDWORD NumStrips\n\nDWORD [] VertexesPerStrip\n\nDouble [] TextureCoords\n\nwhere:\n- NumStrips = Number of tri strips on this face\n- VertexPerStrip = Array containing the number of vertex points on each tri strip\n- TextureCoords = Array from 0 to (VertexPerStrip - 1) containing the U,V texture coordinate components for each vertex on each tri strip",
+ "availability": "SOLIDWORKS 2025 FCS, Revision Number 33",
  "examples": [],
  "related": [
   "IPartDoc.GetTessTriStripTextures",

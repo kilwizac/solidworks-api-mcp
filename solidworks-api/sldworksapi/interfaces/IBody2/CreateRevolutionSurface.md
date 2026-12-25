@@ -44,7 +44,7 @@ Any existing object created by this method is destroyed if you call this method 
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision Number 12
 
 ## See Also
 

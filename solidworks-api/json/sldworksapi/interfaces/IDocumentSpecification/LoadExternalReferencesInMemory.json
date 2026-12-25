@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True to load external references in memory, false (default) to not",
  "remarks": "This property is:\n- not valid for opening 3DEXPERIENCE files using SOLIDWORKS Design connected to the 3DEXPERIENCE platform.\n\n- valid only if swUserPreferenceIntegerValue_e.swLoadExternalReferences is not set to swLoadExternalReferences_e.swLoadExternalReferences_None.\n\nNote: The System Options > External References > Load documents in memory only user preference and swUserPreferenceToggle_e.swExtRefLoadRefDocsInMemory are ignored when opening documents through the API because this method and ISldWorks::OpenDoc6 (swOpenDocOptions_e.swOpenDocOptions_LoadExternalReferencesInMemory) have sole control of reference loading.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
  "examples": [],
  "related": []
 }

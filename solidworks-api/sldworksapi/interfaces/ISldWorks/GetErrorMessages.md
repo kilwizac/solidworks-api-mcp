@@ -43,7 +43,7 @@ The elements of the MsgTypes array are bitmasks of the Microsoft message-box sys
 
 ## Availability
 
-SOLIDWORKS 2006 SP1 and later
+SOLIDWORKS 2006 SP1, Revision Number 14.1
 
 ## Examples
 

@@ -28,4 +28,4 @@ If developing a C++ application, use swDrawingDrawingStateChangeNotify to regist
 
 ## Availability
 
-SOLIDWORKS 2025 SP0 and later
+SOLIDWORKS 2025 FCS, Revision Number 33

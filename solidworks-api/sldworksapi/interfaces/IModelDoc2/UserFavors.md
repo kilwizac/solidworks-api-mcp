@@ -25,4 +25,4 @@ If this option is on, then the cursor changes shape as you sketch to show you wh
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, RevisionNumber 10.0

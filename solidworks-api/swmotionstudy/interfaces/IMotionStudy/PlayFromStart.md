@@ -25,7 +25,7 @@ True if the motion study plays from where the animation timebar is located, fals
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

@@ -40,7 +40,7 @@ This method is intended to be used on features that have a changed material prop
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

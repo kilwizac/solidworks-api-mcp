@@ -37,7 +37,7 @@ See Persistent Reference IDs for more information.
 
 ## Availability
 
-SOLIDWORKS 2007 SP3 and later
+SOLIDWORKS 2007 SP3, Revision Number 15.3
 
 ## Examples
 

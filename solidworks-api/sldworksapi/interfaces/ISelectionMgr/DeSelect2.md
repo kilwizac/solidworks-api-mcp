@@ -41,7 +41,7 @@ AtIndex should be either an array of 32-bit integers or a single 32-bit integer.
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

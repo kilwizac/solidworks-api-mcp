@@ -30,11 +30,11 @@ See Accessing Selections that Define Features for additional details on using th
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1
 
 ## Examples
 
-See the examples.
+See the IRipFeatureData examples.
 
 ## See Also
 

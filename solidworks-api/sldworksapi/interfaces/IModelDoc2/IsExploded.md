@@ -29,4 +29,4 @@ To take advantage of the explode mechanism, see IAssemblyDoc::ShowExploded2, IAs
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

@@ -60,6 +60,7 @@
  ],
  "returns": "",
  "remarks": "Select these entities before calling this method:\n- Two entities that define the distance mate (use IEntity::Select4 with Data = Nothing)\n- Distance mate feature (use IFeature::Select2 with Mark = 0)\n\nIf the mate is applied to the closest position that meets the mate condition specified by Distance, then setting Flip to true moves the components to the other possible mate position.\n\nCall IModelDoc2::EditRebuild3 after calling this method.\n\nSee IAssemblyDoc::AddDistanceMate Remarks.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Add and Edit Distance Mate (VBA)",

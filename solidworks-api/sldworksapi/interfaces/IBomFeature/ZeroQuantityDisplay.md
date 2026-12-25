@@ -26,4 +26,8 @@ Character or value to display when value is 0 as defined by swZeroQuantityDispla
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12
+
+## Examples
+
+See IBomFeature examples.

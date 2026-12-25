@@ -40,7 +40,7 @@ This method closes any component files when called in an assembly. If the compon
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

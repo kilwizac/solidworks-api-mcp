@@ -26,7 +26,7 @@ True to expand, false to collapse
 
 ## Availability
 
-SOLIDWORKS 2012 SP4 and later
+SOLIDWORKS 2012 SP04, Revision 20.4
 
 ## Examples
 

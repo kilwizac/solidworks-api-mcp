@@ -49,4 +49,4 @@ As is done using the Advanced Component Selection dialog (Standard toolbar > Adv
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14

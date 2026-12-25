@@ -26,11 +26,11 @@ Advanced Hole element type as defined in swAdvWzdGeneralHoleTypes_e
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the examples.
+See the IAdvancedHoleElementData examples.
 
 ## See Also
 

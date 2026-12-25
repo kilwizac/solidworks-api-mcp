@@ -46,7 +46,7 @@ You might also find that IBody2::Operations2 provides an adequate solution. This
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

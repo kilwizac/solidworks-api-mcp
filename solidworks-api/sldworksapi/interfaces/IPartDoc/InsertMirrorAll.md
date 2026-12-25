@@ -29,7 +29,7 @@ This method returns a True or false to indicate whether or not the mirror-all fe
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -25,4 +25,4 @@ True if the selected surface bodies or solid bodies or sub-weldments are saved t
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0

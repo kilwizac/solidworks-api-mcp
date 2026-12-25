@@ -31,7 +31,7 @@ COM applications should avoid explicitly releasing the IBody2 object by calling 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -39,7 +39,7 @@ You must call IFeatureManager::CreateFeature after initializing this feature dat
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+Listed as new in SOLIDWORKS 2016 SP0 by the release notes.
 
 ## Examples
 

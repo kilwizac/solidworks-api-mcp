@@ -27,7 +27,7 @@ You should find this method helpful when developing a renderer add-in.
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## See Also
 

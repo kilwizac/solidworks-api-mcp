@@ -24,6 +24,7 @@
  ],
  "returns": "",
  "remarks": "TheCylArray argument is the following array of doubles:\n\n[ cylFaceCenter[3], cylAxis[3], cylRadius, cylHeight ]\n\nwhere:\n\n| cylFaceCenter[3] | XYZ location that represents the center of one of the cylinder faces |\n|---|---|\n| cylAxis[3] | XYZ direction; the cylinder is extruded along this vector from the cylFaceCenter location for a distance of cylHeight |\n| cylRadius | Cylinder radius |\n| cylHeight | Length to extrude along the cylAxis direction; if cylHeight is 0, then a sheet body is created of dimension cylRadius and whose normal is defined by cylAxis |",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModeler.CreateBodiesFromSheets2",

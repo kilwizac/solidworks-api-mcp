@@ -29,7 +29,7 @@ Use ITreeControlItem::GetPrevious to get the previous sibling of this item in th
 
 ## Availability
 
-SOLIDWORKS 2008 SP2 and later
+SOLIDWORKS 2008 SP2, Revision Number 16.2
 
 ## Examples
 

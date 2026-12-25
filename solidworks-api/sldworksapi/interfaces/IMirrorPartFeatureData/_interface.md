@@ -13,7 +13,7 @@ Allows access to a mirror part feature.
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+Listed as new in SOLIDWORKS 2014 SP0 by the release notes.
 
 ## Examples
 

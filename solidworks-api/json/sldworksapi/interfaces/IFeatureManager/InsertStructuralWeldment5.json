@@ -43,6 +43,7 @@
  ],
  "returns": "Structural weldment feature",
  "remarks": "Specify Path using either:\n- SOLIDWORKS-supplied weldment profile (*.sldlfp) from install_dir\\lang\\lang\\weldment profiles\n  - or -\n- custom weldment profile (*.sldlfp); see the SOLIDWORKS Help for details about custom weldment profiles\n\n| If using... | Then specify ConfigurationName as... |\n|---|---|\n| SOLIDWORKS-supplied weldment profile | Empty string |\n| Custom weldment profile | Name of the configuration in the custom weldment profile |\n\nUse IFeatureManager::CreateStructuralMemberGroup, IStructuralMemberFeatureData::Groups, or IStructuralMemberFeatureData::IGetGroups to populate the Groups parameter.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Insert Structural Weldments Using Custom Weldment Profile (C#)",

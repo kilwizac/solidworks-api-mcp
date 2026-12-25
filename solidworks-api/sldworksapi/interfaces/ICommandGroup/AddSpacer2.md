@@ -34,4 +34,4 @@ Index of the item within the CommandGroup as assigned by SOLIDWORKS
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15

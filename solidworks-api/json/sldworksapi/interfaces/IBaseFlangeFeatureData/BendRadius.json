@@ -17,7 +17,9 @@
  "signature": "System.Double BendRadius {get; set;}",
  "parameters": [],
  "returns": "Value of the bend radius",
- "remarks": "The setter of this property is valid only if IBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters is true and IBaseFlangeFeatureData::UseMaterialSheetMetalParameters is false.\n\nThis property gets a:\n\n- Default bend radius if:\n- IBaseFlangeFeatureData::UseMaterialSheetMetalParameters is true,\n\n- and -\n\n- IBaseFlangeFeatureData:: OverrideDefaultSheetMetalParameters is false.\n\n- Custom bend radius if:\n- IBaseFlangeFeatureData::UseDefaultRadius is false,\n\n- and -\n\n- IBaseFlangeFeatureData:: OverrideDefaultSheetMetalParameters is true.",
+ "remarks": "The setter of this property is valid only if IBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters is true and IBaseFlangeFeatureData::UseMaterialSheetMetalParameters is false.\n\nThis property gets a:\n\n- Default bend radius if:\n  - IBaseFlangeFeatureData::UseMaterialSheetMetalParameters is true,\n  - and -\n  - IBaseFlangeFeatureData:: OverrideDefaultSheetMetalParameters is false.\n\n- Custom bend radius if:\n  - IBaseFlangeFeatureData::UseDefaultRadius is false,\n  - and -\n  - IBaseFlangeFeatureData:: OverrideDefaultSheetMetalParameters is true.",
+ "availability": "SOLIDWORKS 2001 SP2, Revision 9.2",
+ "example_notes": "See IBaseFlangeFeatureData examples.",
  "examples": [],
  "related": []
 }

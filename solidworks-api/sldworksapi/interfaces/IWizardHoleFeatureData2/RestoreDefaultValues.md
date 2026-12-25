@@ -25,4 +25,4 @@ This method is not valid for legacy hole types.
 
 ## Availability
 
-SOLIDWORKS 2022 SP0 and later
+SOLIDWORKS 2022 FCS, Revision Number 30

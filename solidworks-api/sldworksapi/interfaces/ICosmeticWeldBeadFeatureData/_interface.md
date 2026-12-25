@@ -13,7 +13,7 @@ Allows access to a cosmetic weld bead feature.
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+Listed as new in SOLIDWORKS 2013 SP0 by the release notes.
 
 ## Examples
 

@@ -30,8 +30,8 @@ If this property is set to false, then you must specify ITablePatternFeatureData
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## Examples
 
-See the example.
+See the ITablePatternFeatureData example.

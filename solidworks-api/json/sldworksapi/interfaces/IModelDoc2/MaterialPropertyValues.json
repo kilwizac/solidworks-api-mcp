@@ -20,6 +20,7 @@
  "parameters": [],
  "returns": "Array of 9 doubles describing the material's values (see Remarks)",
  "remarks": "The format of the return values is an array of doubles:\n\n[ R, G, B, Ambient, Diffuse, Specular, Shininess, Transparency, Emission ]\n\nTo see a color change, you must:\n1. Specify R, G, and B, each with a value between 0.0 and 1.0, inclusive. (These values are internally multiplied by 255.0 to determine the RGB color.)\n2. Specify the reflectivity properties (Diffuse, Specular, Shininess (1.0 - Specular spread/Blurriness)), each with a value greater than 0.0 and less than or equal to 1.0.\n3. Specify Ambient, Transparency and Emission, each with a value between 0.0 and 1.0, inclusive.\n4. Refresh the graphics area after setting this property.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Change Color of Face (VBA)",

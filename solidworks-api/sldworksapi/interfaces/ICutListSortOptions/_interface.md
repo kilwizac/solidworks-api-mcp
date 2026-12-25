@@ -19,7 +19,7 @@ See Sorting Cut Lists in the SOLIDWORKS Design user-interface help.
 
 ## Availability
 
-SOLIDWORKS 2020 SP0 and later
+Listed as new in SOLIDWORKS 2020 SP0 by the release notes.
 
 ## Examples
 

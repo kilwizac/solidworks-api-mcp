@@ -21,7 +21,7 @@ File load warnings for ISldWorks::OpenDoc6. Bitmask.
 | `swFileLoadWarning_CriticalDataRepair` | 524288 | Warning appears that critical data in the document was automatically repaired. |
 | `swFileLoadWarning_DimensionsReferencedIncorrectlyToModels` | 16384 | Warning appears because some dimensions are referenced to the models incorrectly; these dimensions are highlighted in red in the drawing. |
 | `swFileLoadWarning_DrawingANSIUpdate` | 8 | Warning appears because radial dimension arrows now displayed outside when the dimension text is outside of the arc or circle. |
-| `swFileLoadWarning_DrawingSFSymbolConvert` | 2048 | or 0x800Warning appears asking the user if he or she wants to convert this drawing's surface finish symbols to the sizes specified in ANSI Y14.36M-1996 and ISO 1302-1978. |
+| `swFileLoadWarning_DrawingSFSymbolConvert` | 2048 | Warning appears asking the user if he or she wants to convert this drawing's surface finish symbols to the sizes specified in ANSI Y14.36M-1996 and ISO 1302-1978. |
 | `swFileLoadWarning_DrawingsOnlyRapidDraft` | 256 | Warning appears because the only RapidDraft format conversion that can take place is a drawing document that is not Detached. |
 | `swFileLoadWarning_IdMismatch` | 1 | Warning appears if the internal ID of the document does not match the internal ID saved with the referencing document. |
 | `swFileLoadWarning_InvisibleDoc_LinkedDesignTableUpdateFail` | 65536 | Warning issued because an attempt has been made to open an invisible document with a linked design table that was modified externally, and the design table cannot be updated because the document cannot be displayed; you must make the document visible to open it and update the design table. |

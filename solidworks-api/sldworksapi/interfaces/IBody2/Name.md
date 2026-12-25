@@ -30,7 +30,7 @@ If changing the name of the body, then the name must be unique and cannot contai
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13
 
 ## Examples
 

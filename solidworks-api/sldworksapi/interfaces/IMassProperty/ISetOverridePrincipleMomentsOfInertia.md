@@ -38,7 +38,7 @@ System.Boolean ISetOverridePrincipleMomentsOfInertia(ref System.Double Value, Sy
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## See Also
 

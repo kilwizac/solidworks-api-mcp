@@ -39,7 +39,7 @@ NOTE: The typical way to add a standard concentric mate is to use IAssemblyDoc::
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 

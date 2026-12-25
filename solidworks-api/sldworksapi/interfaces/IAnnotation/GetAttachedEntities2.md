@@ -46,7 +46,7 @@ If this annotation is not associated with any geometry (for example, a note with
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12
 
 ## Examples
 

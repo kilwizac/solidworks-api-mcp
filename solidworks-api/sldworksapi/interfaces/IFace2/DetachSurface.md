@@ -25,11 +25,11 @@ True if the surface is detached from this face, false if not
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
 
-Use to attach surfaces to faces. Neither IFace2::DetachFace nor IFace2::AttachFace affect body topology.
+UseIFace2::AttachSurface to attach surfaces to faces. Neither IFace2::DetachFace nor IFace2::AttachFace affect body topology.
 
 ## See Also
 

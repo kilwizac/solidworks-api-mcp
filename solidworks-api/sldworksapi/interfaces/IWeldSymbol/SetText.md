@@ -58,8 +58,8 @@ A list of weld symbol names can be found in the text file gtol.sym,, typically i
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 
-See the examples.
+See the IWeldSymbol examples.

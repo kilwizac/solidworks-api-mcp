@@ -29,7 +29,7 @@ This method forces the specified region or the entire SOLIDWORKS graphics window
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
 
 ## See Also
 

@@ -24,6 +24,7 @@
  ],
  "returns": "String containing the equation",
  "remarks": "The string set by this property must be formatted as if entered in the SOLIDWORKS Design user interface; that is, you must embed the names of the dimensions and global variables in double double quotes. To use the following examples to specify Equation, you must replace every double quote with double double quotes, and enclose the entire equation with double quotes.\n\nGlobal variable assignment:\n\n\"B\" = 2\n\nComponent equation:\n\n\"N_SPOKES@CirPattern1\" = \"BARLENGTH@Sketch2\" /10\n\nDimension equation that uses the Visual Basic IIf function:\n\n\"D1@Extrude2\" = ((\"D1@Extrude3\">20, 15, 6))+5\n\nDimension equation that sets a dimension to the current value:\n\n\"D1@Extrude2\" =\n\nDimension equation that modifies the right-hand side of an already existing dimension equation:\n\n\"D1@Extrude2\" = 0.05\n\nNOTE: To set an equation:\n- directly to an assembly component's model, you must call IAssemblyDoc::EditPart2 before calling this method.\n- for specific configurations in a model with multiple configurations, use IEquationMgr::SetEquationAndConfigurationOption.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Use IIf Function When Adding an Equation (VBA)",

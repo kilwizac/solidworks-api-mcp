@@ -7,7 +7,7 @@
   ]
  },
  "title": "System Options > Import > Parasolid",
- "body": "To display the dialog:\n\nSelect Tools > Options > System Options > Import > File Format > Parasolid.\n\n- or -\n\n1. Select File > Open.\n2. In Files of type, select Parasolid.\n3. Click Options.\n\n| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |\n|---|---|---|---|\n| Apply templates during Parasolid import | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swImportPSEnableTemplates); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swImportPSEnableTemplates, <OnFlag>) | Boolean value |  |",
+ "body": "To display the dialog:\n\nSelect Tools > Options > System Options > Import > File Format > Parasolid.\n\n- or -\n\n1. Select File > Open.\n2. In Files of type, select Parasolid.\n3. Click Options.\n\n[Picture on the help page: FileOpenOptionsPARASOLID.gif]\n\n| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |\n|---|---|---|---|\n| Apply templates during Parasolid import | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swImportPSEnableTemplates); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swImportPSEnableTemplates, <OnFlag>) | Boolean value |  |",
  "members": [],
  "related": []
 }

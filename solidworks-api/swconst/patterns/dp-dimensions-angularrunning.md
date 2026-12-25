@@ -6,7 +6,9 @@ categories: [documents]
 
 # Document Properties > Dimensions > Angular Running
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comments |
+[Picture on the help page: DP_Dimensions-AngularRunning.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comments |
 |---|---|---|---|
 | Base angular running dimension standard | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingAngularRunningDimension); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingDimensionStandard, swUserPreferenceOption_e.swDetailingAngularRunningDimension, swDetailingStandard_e.<Value>) | See swDetailingStandard_e for valid options | Specifies the base angular running dimensioning standard to use |
 | Leader/Dimension Line Style - Leader Style | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swLineFontDimensionsStyle, swUserPreferenceOption_e.swDetailingAngularRunningDimension); IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swLineFontDimensionsStyle, swUserPreferenceOption_e.swDetailingAngularRunningDimension, swLineStyles_e.<Value>) | See swLineStyles_e for valid options | Specifies style of leader lines for angular running dimensions |

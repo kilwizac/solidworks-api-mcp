@@ -26,7 +26,7 @@ True if the configuration needs to be rebuilt, false if not
 
 ## Availability
 
-SOLIDWORKS 2010 SP3 and later
+SOLIDWORKS 2010 SP3, Revision Number 18.3
 
 ## Examples
 

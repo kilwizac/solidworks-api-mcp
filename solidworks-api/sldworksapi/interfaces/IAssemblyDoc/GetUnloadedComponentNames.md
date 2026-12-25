@@ -38,7 +38,7 @@ To get whether an assembly has hidden or suppressed unloaded components, call IA
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

@@ -6,7 +6,7 @@ returns: Feature
 docset: sldworksapi
 deprecated: false
 since_version: 2004 SP0
-categories: [features, parts]
+categories: [features]
 ---
 
 # IFeatureManager.InsertMoldPartingSurface
@@ -40,7 +40,7 @@ f a parting line feature does not yet exist in the model, you must first select 
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

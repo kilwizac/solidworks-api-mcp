@@ -35,7 +35,7 @@ Before calling this method, you must select a reference plane or planar face abo
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## Examples
 

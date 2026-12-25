@@ -7,7 +7,7 @@
   ]
  },
  "title": "Packing and Unpacking Double Arrays and Integer Pairs: C++",
- "body": "Some API functions return integer information packed into arrays of double values.\n\nTo extract the pair of integers from a double in C++, SOLIDWORKS suggests using a union:\n\nunion PackedData_\n\n{\n\ndouble doubleValue;\n\nint intValues[2];\n\n} PackedData;\n\nint iValue1, iValue2;\n\nTo access the data, assign doubleValue to the array element containing the data, then use intValues to access the integers:\n\nPackedData.doubleValue = dArray[0];\n\niValue1 = PackedData.intValues[0];\n\niValue2 = PackedData.intValues[1];",
+ "body": "Some API functions return integer information packed into arrays of double values.\n\nTo extract the pair of integers from a double in C++, SOLIDWORKS suggests using a union:\n\n```\nunion PackedData_\n{\ndouble doubleValue;\nint intValues[2];\n} PackedData;\n\nint iValue1, iValue2;\n```\n\nTo access the data, assign doubleValue to the array element containing the data, then use intValues to access the integers:\n\n```\nPackedData.doubleValue = dArray[0];\n\niValue1 = PackedData.intValues[0];\niValue2 = PackedData.intValues[1];\n```",
  "members": [],
  "related": []
 }

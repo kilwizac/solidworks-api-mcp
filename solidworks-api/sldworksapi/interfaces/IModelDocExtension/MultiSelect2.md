@@ -44,7 +44,7 @@ NOTE: If an object is already selected with a mark of x and you attempt to selec
 
 ## Availability
 
-SOLIDWORKS 2012 SP4 and later
+SoidWorks 2012 SP04, Revision Number 20.4
 
 ## Examples
 

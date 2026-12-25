@@ -29,7 +29,7 @@ The initial length of an axis is 40 pixels, and the length is unrestricted. Each
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

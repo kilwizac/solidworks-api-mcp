@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Array of entities that lie on the selected faces or surfaces to flatten (see Remarks)",
  "remarks": "Map edges:\n- are entities to map to the flattened surface. By default, any entity that lies on top of a face or surface to flatten is ignored unless the user selects the entity as a map edge.\n- are useful when users want to see where a selected entity on the original body would lie on a flattened surface. For example, users might select edges as map lines to serve as bend lines in the flattened surface.\n- can be any of these types of selected entities:\n  - edges,\n  - reference curves,\n  - 2D/3D splines,\n  - sketches, and\n  - sketch text.\n\nThe SOLIDWORKS API returns edges for the entities selected for the map edges in a surface-flatten feature.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [],
  "related": [
   "ISurfaceFlattenFeatureData.TearEdges"

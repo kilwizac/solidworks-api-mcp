@@ -35,7 +35,7 @@ This method allows you to control the display of dialog boxes and edit a read-on
 
 ## Availability
 
-SOLIDWORKS 2000 SP0 and later
+SOLIDWORKS 2000 FCS, Revision Number 8.0
 
 ## Examples
 

@@ -26,8 +26,10 @@ Type of reference point as defined by swRefPointType_e
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## Examples
+
+See IRefPointFeatureData examples.
 
 - [Insert Reference Points (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Reference_Points_Example_VB.htm)

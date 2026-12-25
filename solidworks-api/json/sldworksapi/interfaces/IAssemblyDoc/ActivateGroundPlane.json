@@ -30,6 +30,7 @@
  ],
  "returns": "True if ground plane successfully activated in the specified configurations, false if not",
  "remarks": "To populate config_names, use IModelDoc2::GetConfigurationNames.\n\nBefore calling this method, use IModelDocExtension::SelectByID2 to select the ground plane to activate in the specified configurations.\n\nOnly one ground plane can be active at a given time in each assembly configuration.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
  "examples": [
   {
    "title": "Insert and Activate Ground Plane (VBA)",

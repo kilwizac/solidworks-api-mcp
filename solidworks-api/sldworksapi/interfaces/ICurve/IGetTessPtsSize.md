@@ -42,7 +42,7 @@ To get the actual tessellation points, use ICurve::IGetTessPts. Arguments passed
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1998319
 
 ## See Also
 

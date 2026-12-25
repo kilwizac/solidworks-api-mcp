@@ -48,6 +48,8 @@
  ],
  "returns": "Result code as defined in swCustomInfoGetResult_e",
  "remarks": "This method returns configuration-specific, linked, and evaluated custom-property data more quickly than the now obsolete ICustomPropertyManager::Get2, if the configuration is previously activated.\n\nThis method gets the cached custom property, even if its configuration is not currently active.\n\n| If UseCached is set to... | And the configuration has already been activated... | Then... |\n|---|---|---|\n| True | Yes | Up-to-date data is returned and WasResolved = true |\n| True | No | Cached data is returned and WasResolved = false |\n| False | Yes | Up-to-date data is returned and WasResolved = true |\n| False | No | Up-to-date data is returned and WasResolved = true |\n\nIf you always want up-to-date data, then you should set UseCached to false.\n\nIf the configuration is not previously activated, this method might take longer, as it loops through all of the model's configurations to find the specified custom property. When it finishes, the model might not be in its original configuration. To return the model to its original configuration, call IModelDoc2::ForceRebuild3 after calling this method.\n\nThis method does not preface the resolved evaluated values of external referenced documents with fromparent+, unlike the now obsolete ICustomPropertyManager::Get3.",
+ "availability": "SOLIDWORKS 2018 FCS, Revision Number 26.0",
+ "example_notes": "See the Get Custom Properties for Configuration examples in ICustomPropertyManager.",
  "examples": [],
  "related": [
   "ICustomPropertyManager.GetAll3",

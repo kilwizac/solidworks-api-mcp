@@ -20,7 +20,9 @@ Click Tools > Options > System Options > Export > STL in File Format.
 2. In Save as type, select STL.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAsSTLOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Output as - Binary | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swSTLBinaryFormat); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swSTLBinaryFormat, <OnFlag>) | True |  |
 | Output as - ASCII | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swSTLBinaryFormat); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swSTLBinaryFormat, <OnFlag>) | False |  |

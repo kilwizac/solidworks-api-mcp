@@ -29,7 +29,7 @@ This method is only available for distance and distance linkage chain patterns w
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## See Also
 

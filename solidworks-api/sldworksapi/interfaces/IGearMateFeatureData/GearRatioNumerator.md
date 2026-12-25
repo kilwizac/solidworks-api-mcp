@@ -26,11 +26,11 @@ Gear ratio numerator
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0
 
 ## Examples
 
-See the example.
+See the IGearMateFeatureData example.
 
 ## See Also
 

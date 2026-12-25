@@ -48,6 +48,7 @@
  ],
  "returns": "Sketch segment for the line",
  "remarks": "If a sketch is not active, then the line is not created and NULL is returned. You can check for an active sketch using the ISketchManager::ActiveSketch function.\n\nISketchManager::AddToDB and ISketchManager::DisplayWhenAdded increase performance during entity creation by adding entities directly to the SOLIDWORKS database. ISketchManager::AddToDB also avoids inferencing.\n\nWhen this method is used with a drawing document, this method creates the line relative to the active drawing view, IDrawingDoc::ActiveDrawingView or IDrawingDoc::IActiveDrawingView.",
+ "availability": "SOLIDWORKS 2008 FCS, Revision Number 16.0",
  "examples": [
   {
    "title": "Create Section View and Get Some Data (VB.NET)",

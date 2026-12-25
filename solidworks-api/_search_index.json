@@ -46563,8 +46563,7 @@
    "details": "Partner coedge",
    "categories": [
     "documents",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Object"
@@ -46792,8 +46791,7 @@
    "details": "Pointer to the partner coedge",
    "categories": [
     "documents",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "CoEdge"
@@ -48067,7 +48065,7 @@
     "tb",
     "option"
    ],
-   "details": "Name of the item to add to the CommandGroup Position of the item within the CommandGroup NOTE: Specify 0 to add this item to the beginning of the CommandGroup, or specify -1 to add it to the end of the CommandGroup. This argument specifies the position of the item in relation to its immediate parent item. Text displayed in the SOLIDWORKS status bar when the pointer is on the item ToolTip displayed when the pointer is on the item Index number of the image for the item in the parent CommandGroup (see Remarks) Function to call when this item is selected (see Remarks) Optional function that controls the state of the item; if specified, then SOLIDWORKS calls this function before displaying the item | If your method; returns... | Then SOLIDWORKS... | |---|---| | 0 | Deselects and disables the item | | 1 | Deselects and enables the item; this is the default state if no update function is specified | | 2 | Selects and disables the item | | 3 | Selects and enables the item | | 4 | Not supported | (see Remarks) User-defined command ID or 0 if not used Command item type as defined in swCommandItemType_e Index of the item within the CommandGroup as assigned by SOLIDWORKS",
+   "details": "Name of the item to add to the CommandGroup Position of the item within the CommandGroup NOTE: Specify 0 to add this item to the beginning of the CommandGroup, or specify -1 to add it to the end of the CommandGroup. This argument specifies the position of the item in relation to its immediate parent item. Text displayed in the SOLIDWORKS status bar when the pointer is on the item ToolTip displayed when the pointer is on the item Index number of the image for the item in the parent CommandGroup (see Remarks) Function to call when this item is selected (see Remarks) Optional function that controls the state of the item; if specified, then SOLIDWORKS calls this function before displaying the item | If your method returns... | Then SOLIDWORKS... | |---|---| | 0 | Deselects and disables the item | | 1 | Deselects and enables the item; this is the default state if no update function is specified | | 2 | Selects and disables the item | | 3 | Selects and enables the item | | 4 | Not supported | (see Remarks) User-defined command ID or 0 if not used Command item type as defined in swCommandItemType_e Index of the item within the CommandGroup as assigned by SOLIDWORKS",
    "categories": [
     "ui"
    ],
@@ -48897,7 +48895,7 @@
     "update",
     "flyoutgroup"
    ],
-   "details": "Unique user-defined ID for the new flyout Name of the flyout to create ToolTip for the new flyout Text displayed in SOLIDWORKS Design status bar when a user's mouse pointer is over the flyout Array of strings for the paths to the image files for this flyout button (see Remarks) Array of strings for the paths to the image files containing all of the flyout toolbar buttons and separators (see Remarks) Function to call when the flyout is selected Optional update function that controls the state of the item; if specified, then SOLIDWORKS calls this function before displaying the item (see Remarks) | If the update; function returns... | Then SOLIDWORKS... | |---|---| | 0 | Disables the item | | 1 | Enables the item; this is the default state if no update function is specified | IFlyoutGroup",
+   "details": "Unique user-defined ID for the new flyout Name of the flyout to create ToolTip for the new flyout Text displayed in SOLIDWORKS Design status bar when a user's mouse pointer is over the flyout Array of strings for the paths to the image files for this flyout button (see Remarks) Array of strings for the paths to the image files containing all of the flyout toolbar buttons and separators (see Remarks) Function to call when the flyout is selected Optional update function that controls the state of the item; if specified, then SOLIDWORKS calls this function before displaying the item (see Remarks) | If the update function returns... | Then SOLIDWORKS... | |---|---| | 0 | Disables the item | | 1 | Enables the item; this is the default state if no update function is specified | IFlyoutGroup",
    "categories": [
     "ui"
    ],
@@ -86918,8 +86916,7 @@
    ],
    "details": "True if this is a partial section cut, false if it is not",
    "categories": [
-    "drawings",
-    "parts"
+    "drawings"
    ],
    "parameters": [],
    "returns": "System.Boolean",
@@ -87683,8 +87680,7 @@
    ],
    "details": "True sets a partial section cut, false does not",
    "categories": [
-    "drawings",
-    "parts"
+    "drawings"
    ],
    "parameters": [
     "Partial"
@@ -88089,8 +88085,7 @@
    ],
    "details": "Number of parting lines",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int16",
@@ -88206,8 +88201,7 @@
    ],
    "details": "Number of parting lines - in-process, unmanaged C++: Pointer to an array of parting lines of size Count - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Count"
@@ -88270,8 +88264,7 @@
    ],
    "details": "Number of parting lines - in-process, unmanaged C++: Pointer to an array of parting lines of size Count - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Count",
@@ -88322,8 +88315,7 @@
    ],
    "details": "Array of parting lines",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Object",
@@ -124081,8 +124073,7 @@
    ],
    "details": "True to flip the direction of the pull, false to not Pointer to the IFeature object",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "BFlipDir"
@@ -124119,8 +124110,7 @@
    ],
    "details": "Radiate mold parting surface as defined by swPartingSurfaceMoldParmType_e True to reverse alignment, false to not; only available when radiate set to swPartingSurfaceMoldParmNormal and a parting line does not yet exist (see Remarks) True to reverse offset direction, false to not True to reverse offset direction, false to not Angle of mold parting surface; only available when radiate set to either swPartingSurfaceMoldParmTangent or swPartingSurfaceMoldParmNormal Smooth mold parting surface as defined by swPartingSurfaceSmoothingType_e Distance to smooth mold parting surface; only available when smooth set to swPartingSurfaceSmooth True to knit all surfaces, false to not Pointer to IFeature object",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Radiate",
@@ -186095,7 +186085,6 @@
    "categories": [
     "core",
     "documents",
-    "parts",
     "ui"
    ],
    "parameters": [
@@ -187738,7 +187727,6 @@
    "categories": [
     "core",
     "documents",
-    "parts",
     "ui"
    ],
    "parameters": [
@@ -204849,7 +204837,6 @@
    "details": "Name of the storage True if you are storing data, false if not Unknown type, the third-party IStorage storage",
    "categories": [
     "core",
-    "parts",
     "ui"
    ],
    "parameters": [
@@ -205715,7 +205702,6 @@
    "details": "Name of the third-party storage True if the data is released, false if not",
    "categories": [
     "core",
-    "parts",
     "ui"
    ],
    "parameters": [
@@ -219643,7 +219629,7 @@
    ],
    "details": "",
    "categories": [
-    "parts"
+    "documents"
    ],
    "parameters": [
     "StringIn",
@@ -220840,7 +220826,7 @@
    ],
    "details": "",
    "categories": [
-    "parts"
+    "documents"
    ],
    "parameters": [
     "StringIn"
@@ -252449,8 +252435,7 @@
    ],
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "",
@@ -252476,8 +252461,7 @@
    "details": "True to start the fillet at the start point of the edge, false to start the fillet at the end point of the edge",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Boolean",
@@ -252504,8 +252488,7 @@
    "details": "Distance offset from the end point",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Double",
@@ -252532,8 +252515,7 @@
    "details": "Distance offset from the start point",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Double",
@@ -252559,8 +252541,7 @@
    "details": "End condition as defined in swSimpleFilletPartialEdgeCondition_e",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -252587,8 +252568,7 @@
    "details": "0.0 <= percentage offset from the end point < 100.0",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Double",
@@ -252615,8 +252595,7 @@
    "details": "0.0 <= percentage offset from the start point < 100.0",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Double",
@@ -252643,8 +252622,7 @@
    "details": "Offset reference (2D/3D sketch point, reference point, planar face)",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Object",
@@ -252672,8 +252650,7 @@
    "details": "End condition offset reference type as defined in swSelectType_e",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -252700,8 +252677,7 @@
    "details": "Offset reference (2D/3D sketch point, reference point, planar face)",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Object",
@@ -252729,8 +252705,7 @@
    "details": "Start condition offset reference type as defined in swSelectType_e",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -252765,8 +252740,7 @@
    "details": "True to start the fillet at the start point of the edge, false to start the fillet at the end point of the edge Start condition as defined in swSimpleFilletPartialEdgeCondition_e (see Remarks) Distance or percent offset from the start point (see Remarks) Offset reference (2D/3D sketch point, reference point, planar face); valid only if StartCondition is swPartialEdgeReferenceOffset End condition as defined in swSimpleFilletPartialEdgeCondition_e (see Remarks) Distance or percent offset from the end point (see Remarks) Offset reference (2D/3D sketch point, reference point, planar face); valid only if EndCondition is swPartialEdgeReferenceOffset Result code as defined in swFeatureError_e",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [
     "AlongEdgeDirection",
@@ -252800,8 +252774,7 @@
    "details": "Start condition as defined in swSimpleFilletPartialEdgeCondition_e",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -252822,8 +252795,7 @@
     "data"
    ],
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": ""
@@ -252854,7 +252826,6 @@
    "details": "Top-level document (see Remarks) Component in which the feature is to be modified (see Remarks) True if the selections were successfully accessed, false if not",
    "categories": [
     "features",
-    "parts",
     "selections"
    ],
    "parameters": [
@@ -252882,8 +252853,7 @@
    ],
    "details": "Draft angle in radians",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Double",
@@ -252909,8 +252879,7 @@
    ],
    "details": "True to enable a core/cavity split, false to not",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Boolean",
@@ -252937,8 +252906,7 @@
    ],
    "details": "Draft angle True if draft analysis is performed, false if not",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Angle"
@@ -252967,8 +252935,7 @@
    ],
    "details": "Array of these entities as defined in swSelectType_e: - swSelVERTICES - swSelSKETCHSEGS Array of vertices or sketch segments",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "TypeArr"
@@ -252996,8 +252963,7 @@
    ],
    "details": "Number of entities",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -253024,8 +252990,7 @@
    "details": "Type of face as defined by swDraftAnalysisFaceType_e Array of faces",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [
     "Type"
@@ -253054,8 +253019,7 @@
    "details": "Type of faces as defined by swDraftAnalysisFaceType_e Number of faces",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [
     "Type"
@@ -253082,8 +253046,7 @@
    ],
    "details": "Number of edges",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -253112,8 +253075,7 @@
    ],
    "details": "Number of entities - in-process, unmanaged C++: Pointer to an array of these entities as defined in swSelectType_e: - swSelVERTICES - swSelSKETCHSEGS - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method. - in-process, unmanaged C++: Pointer to an array of vertices or sketch segments - VBA, VB.NET, C#, and C++/CLI: Not supported",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Count",
@@ -253144,8 +253106,7 @@
    "details": "Type of face as defined by swDraftAnalysisFaceType_e Number of faces - in-process, unmanaged C++: Pointer to an array of faces - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [
     "Type",
@@ -253174,8 +253135,7 @@
    ],
    "details": "Number of edges used as parting lines - in-process, unmanaged C++: Pointer to an array of edges used as parting lines of size Count - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Count"
@@ -253206,8 +253166,7 @@
    ],
    "details": "Number of entities - in-process, unmanaged C++: Pointer to an array of vertices or sketch segments - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Count",
@@ -253238,8 +253197,7 @@
    ],
    "details": "Number of edges to use as parting lines - in-process, unmanaged C++: Poitner to an array of edges to use as parting lines of size Count - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Count",
@@ -253266,8 +253224,7 @@
    ],
    "details": "Array of edges",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Object",
@@ -253292,8 +253249,7 @@
    ],
    "details": "True if the direction of pull is reversed, false if not",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Boolean",
@@ -253319,8 +253275,7 @@
    ],
    "details": "Entity that indicates the direction of pull: edge, face, plane, or axis",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Object",
@@ -253346,8 +253301,7 @@
    ],
    "details": "Type of entity indicating the direction of pull as defined in swSelectType_e: - swSelEDGES - swSelFACES - swSelDATUMAXES - swSelDATUMPLANES",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -253374,7 +253328,6 @@
    "details": "",
    "categories": [
     "features",
-    "parts",
     "selections"
    ],
    "parameters": [],
@@ -253402,8 +253355,7 @@
    ],
    "details": "Array of vertices or sketch segments",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "PVar"
@@ -253431,8 +253383,7 @@
    "details": "True to split faces, false to not",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Boolean",
@@ -253459,8 +253410,7 @@
    "details": "Split faces option as defined in swSplitFacesOption_e",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -253484,8 +253434,7 @@
    ],
    "details": "Status of parting line feature as defined in swPartingLineFeatureStatus_e",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -253506,8 +253455,7 @@
     "data"
    ],
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": ""
@@ -253538,7 +253486,6 @@
    "details": "Top-level document (see Remarks) Component in which the feature is to be modified (see Remarks) True if the selections were successfully accessed, false if not",
    "categories": [
     "features",
-    "parts",
     "selections"
    ],
    "parameters": [
@@ -253567,8 +253514,7 @@
    ],
    "details": "Number of parting lines",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -253593,8 +253539,7 @@
    ],
    "details": "- 0 = Parting-line feature - 1 = Edge",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -253620,8 +253565,7 @@
    ],
    "details": "Number of parting lines - in-process, unmanaged C++: Pointer to an array of edges or parting line features used as parting lines - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Count"
@@ -253651,8 +253595,7 @@
    ],
    "details": "Number of parting lines - in-process, unmanaged C++: Pointer to an array of edges or parting-line features used as parting lines - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Count",
@@ -253679,8 +253622,7 @@
    ],
    "details": "True to knit all surfaces, false to not",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Boolean",
@@ -253705,8 +253647,7 @@
    ],
    "details": "Angle",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Double",
@@ -253731,8 +253672,7 @@
    ],
    "details": "Distance",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Double",
@@ -253756,8 +253696,7 @@
    ],
    "details": "Array of edges or parting-line features to use as parting lines",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Object",
@@ -253781,8 +253720,7 @@
    ],
    "details": "Type of parting surface as defined in swPartingSurfaceMoldParmType_e (see Remarks)",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -253808,8 +253746,7 @@
    ],
    "details": "Edge, face, plane, or axis",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Object",
@@ -253835,8 +253772,7 @@
    ],
    "details": "Type of entity that represents the direction of pull as defined by swSelectType_e: - swSelEDGES - swSelDATUMAXES - swSelDATUMPLANES - swSelFaCES",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -253863,7 +253799,6 @@
    "details": "",
    "categories": [
     "features",
-    "parts",
     "selections"
    ],
    "parameters": [],
@@ -253889,8 +253824,7 @@
    ],
    "details": "True to reverse alignment, false to not",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Boolean",
@@ -253916,8 +253850,7 @@
    ],
    "details": "True to reverse the direction, false to not",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Boolean",
@@ -253942,8 +253875,7 @@
    ],
    "details": "Distance",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Double",
@@ -253968,8 +253900,7 @@
    ],
    "details": "Type of transition as defined in swPartingSurfaceSmoothingType_e",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -285470,8 +285401,7 @@
    "details": "True to enable partial edge properties for all edges, false to not",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [],
    "returns": "System.Boolean",
@@ -285796,8 +285726,7 @@
    "details": "IEdge IPartialEdgeFilletData; null if FilletItem is not an edge",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [
     "FilletItem"
@@ -287063,8 +286992,7 @@
    "details": "IEdge IPartialEdgeFilletData; null to remove existing partial edge fillet data from FilletItem True if partial edge fillet data successfully set, false if not",
    "categories": [
     "features",
-    "geometry",
-    "parts"
+    "geometry"
    ],
    "parameters": [
     "FilletItem",
@@ -307918,7 +307846,6 @@
    "categories": [
     "core",
     "documents",
-    "parts",
     "ui"
    ],
    "parameters": [
@@ -307974,7 +307901,6 @@
    "categories": [
     "core",
     "documents",
-    "parts",
     "ui"
    ],
    "parameters": [
@@ -315741,7 +315667,6 @@
    "categories": [
     "core",
     "documents",
-    "parts",
     "ui"
    ],
    "parameters": [],
@@ -316067,7 +315992,6 @@
    "categories": [
     "core",
     "documents",
-    "parts",
     "ui"
    ],
    "parameters": [
@@ -317291,7 +317215,6 @@
    "categories": [
     "core",
     "documents",
-    "parts",
     "ui"
    ],
    "parameters": [
@@ -317816,7 +317739,6 @@
    "categories": [
     "core",
     "documents",
-    "parts",
     "ui"
    ],
    "parameters": [
@@ -320591,7 +320513,7 @@
     "int32",
     "object"
    ],
-   "details": "Number of selected contours - in-process, unmanaged C++: Pointer to an array of contours of these types: - - Sketch contour - Sketch region - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
+   "details": "Number of selected contours - in-process, unmanaged C++: Pointer to an array of contours of these types: - Sketch contour - Sketch region - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
     "features"
    ],
@@ -320705,7 +320627,7 @@
     "object",
     "void"
    ],
-   "details": "Number of contours - in-process, unmanaged C++: Pointer to an array of contours of these types: - - Sketch contour - Sketch region - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
+   "details": "Number of contours - in-process, unmanaged C++: Pointer to an array of contours of these types: - Sketch contour - Sketch region - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
     "features"
    ],
@@ -331680,8 +331602,7 @@
    ],
    "details": "License key string (see Remarks) ISwPEToken (for future use only - see Remarks) Return code as defined by swPartnerEntitlementStatus_e",
    "categories": [
-    "documents",
-    "parts"
+    "documents"
    ],
    "parameters": [
     "StrPartnerEntitlement",
@@ -343637,8 +343558,7 @@
    ],
    "details": "Number of parting surface bodies",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Int32",
@@ -343723,8 +343643,7 @@
    ],
    "details": "Number of parting surface bodies - in-process, unmanaged C++: Pointer to an array of parting surface bodies - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Count"
@@ -343822,8 +343741,7 @@
    ],
    "details": "Number of parting surface bodies - in-process, unmanaged C++: Pointer to an array of parting surface bodies - VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [
     "Count",
@@ -343876,8 +343794,7 @@
    ],
    "details": "Array of parting surface bodies",
    "categories": [
-    "features",
-    "parts"
+    "features"
    ],
    "parameters": [],
    "returns": "System.Object",
@@ -406615,7 +406532,7 @@
    "type": "pattern",
    "interface": "",
    "title": "Record SOLIDWORKS Macro",
-   "summary": "To pause while recording a macro, click Record\\Pause Macro or Tools, Macro, Pause. Click Record\\Pause Macro again to continue recording.",
+   "summary": "To pause while recording a macro, click Record\\Pause Macro [Picture on the help page: TOOL_PAUSE_RECORD_MACRO.GIF] or Tools, Macro, Pause. Click Record\\Pause Macro [Picture on the help page: TOOL_PAUSE_RECORD_MACRO.GIF] again to continue recording.",
    "docset": "progguide",
    "keywords": [
     "record",
@@ -407228,7 +407145,7 @@
    "type": "pattern",
    "interface": "",
    "title": "Add-ins: Shortcut Menus",
-   "summary": "To create and display a shortcut (pop-up) menu in a SOLIDWORKS add-in, create a SOLIDWORKS C++, VB.NET, or C# add-in project in Visual Studio and do the following: 1. In SwAddin.AddCommandManager(): 1. Add a menu and menu item to the SOLIDWORKS main menu by calling ISldWorks::AddMenu and ISldWorks::",
+   "summary": "To create and display a shortcut (pop-up) menu in a SOLIDWORKS add-in, create a SOLIDWORKS C++, VB.NET, or C# add-in project in Visual Studio and do the following: 1. In SwAddin.AddCommandManager(): a. Add a menu and menu item to the SOLIDWORKS main menu by calling ISldWorks::AddMenu and ISldWorks::",
    "docset": "progguide",
    "keywords": [
     "add",
@@ -409310,7 +409227,7 @@
    "type": "pattern",
    "interface": "",
    "title": "Get Names of Configurations Using BSTR* C-array Example (C++)",
-   "summary": "CComPtr<ICommandGroup> icmdGroup;",
+   "summary": "CComBSTR title; title.LoadString(IDS_TOOLBAR_TITLE);",
    "docset": "progguide",
    "keywords": [
     "names",

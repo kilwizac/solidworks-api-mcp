@@ -29,7 +29,7 @@ Number used as a mark for the selected item; this number is used by certain API 
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

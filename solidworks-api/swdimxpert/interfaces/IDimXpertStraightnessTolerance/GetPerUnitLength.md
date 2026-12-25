@@ -30,9 +30,9 @@ True if the method call is successful; false otherwise
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 
-- [Get DimXpert Tolerance4 Example (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Tolerance4_Example_VB.htm)
-- [Get DimXpert Tolerance4 Example (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Tolerance4_Example_VBNET.htm)
+- [Get DimXpert Tolerance4 Example (VBA)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Tolerance4_Example_VB.htm)
+- [Get DimXpert Tolerance4 Example (VB.NET)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Tolerance4_Example_VBNET.htm)

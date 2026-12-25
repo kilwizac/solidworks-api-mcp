@@ -33,7 +33,7 @@ If the configuration name is set in response to the FileDropNotify event, SOLIDW
 
 ## Availability
 
-SOLIDWORKS 1999 SP3 and later
+SOLIDWORKS 99 SP03, datecode 1999271
 
 ## See Also
 

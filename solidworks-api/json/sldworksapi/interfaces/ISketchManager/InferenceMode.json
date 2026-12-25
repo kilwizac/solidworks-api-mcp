@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "True if sketch inference mode is on, false if off",
  "remarks": "This property affects sketch entity snapping and inferring constraints to other geometry during creation.\n\n| Setting inference mode to... | Allows... |\n|---|---|\n| True | Inferencing during sketch operations, subject to other settings that may disable inferencing such as ISketchManager::AutoInference, ISketchManager::AddToDB, and IDrawingDoc::StartDrawing. |\n| False | Faster sketching without inferencing, similar to SketchManager::AddToDB, except that using this method does not disable undo operations. |",
+ "availability": "SOLIDWORKS 2008 FCS, Revision Number 16.0",
  "examples": [],
  "related": []
 }

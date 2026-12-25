@@ -29,4 +29,4 @@ The tolerance zone types returned by this method map on-to-one and onto with tol
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

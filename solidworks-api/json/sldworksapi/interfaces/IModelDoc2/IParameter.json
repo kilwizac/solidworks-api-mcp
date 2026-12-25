@@ -25,6 +25,7 @@
  ],
  "returns": "Dimension",
  "remarks": "Most parameters are dimensions.\n\nThe StringIn argument must be the fully qualified dimension name (for example, \"D1@Base-Extrude\") for this method. However, the full dimension name is not needed if you use IFeature::IParameter or IFeature::Parameter.\n\nSome characters are recognized as special characters. The use of these characters in names or parts or features can cause this method to fail to return a dimension. These special characters are not recognized in names of parts or features:\n- at sign (@)\n- period (.)\n- backslash (/)",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IModelDoc2.Parameter",

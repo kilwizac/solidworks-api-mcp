@@ -26,4 +26,4 @@ True to link instances of the appearance to an appearance file (.p2m), false to 
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

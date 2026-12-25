@@ -10,7 +10,9 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture of the dialog corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the dialog but are now obsolete.
 
-| Setting | Get/Set Methods | Return Value; or; <Value> | Comment |
+[Picture on the help page: SO_FileLocations.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | Show folders for - Document Templates - Folders | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swFileLocationsDocumentTemplates); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swFileLocationsDocumentTemplates, <Value>) | String value |  |
 | Show folders for - Referenced Documents - Folders | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swFileLocationsDocuments); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swFileLocationsDocuments, <Value>) | String value |  |

@@ -26,8 +26,8 @@ Index number of the currently selected item in the 0-based list of items
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPageCombobox examples.

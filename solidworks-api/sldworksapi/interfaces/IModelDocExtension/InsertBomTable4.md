@@ -45,7 +45,7 @@ If the BOM table is a parts-only or indented-style BOM and ConfigurationName is 
 
 ## Availability
 
-SOLIDWORKS 2024 SP0 and later
+SOLIDWORKS 2024 FCS, Revision Number 32
 
 ## Examples
 

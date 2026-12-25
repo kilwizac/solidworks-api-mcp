@@ -26,4 +26,4 @@ Density of the holes of the mesh in corroded or eroded materials
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

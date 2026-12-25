@@ -33,7 +33,7 @@ The theme for the SOLIDWORKS MBD 3D PDF must contain an independent viewport. Se
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

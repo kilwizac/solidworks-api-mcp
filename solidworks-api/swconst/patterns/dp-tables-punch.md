@@ -6,6 +6,8 @@ categories: [documents]
 
 # Document Properties > Tables > Punch
 
+[Picture on the help page: DP_Tables-Punch.gif]
+
 NOTE: Setting any of the following punch table values means that new punch tables added to the drawing use these default values. However, a punch table that uses a template table for insertion might not use these default values because the template table contains certain properties that take precedence over these default values. These properties include the tag style, precision values, combine tag, and combine same size.
 
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |

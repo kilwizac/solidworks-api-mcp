@@ -37,4 +37,4 @@ void IAddDisplayDimensions(System.Int32 DimCount, ref System.Int32 DimTypes, ref
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0

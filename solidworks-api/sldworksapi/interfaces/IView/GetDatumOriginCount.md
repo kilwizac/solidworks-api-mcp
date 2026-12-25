@@ -29,7 +29,7 @@ Call this method before calling IView::IGetDatumOrigins to determine the size of
 
 ## Availability
 
-SOLIDWORKS 2009 SP1 and later
+SOLIDWORKS 2009 SP1, Revision Number 17.1
 
 ## See Also
 

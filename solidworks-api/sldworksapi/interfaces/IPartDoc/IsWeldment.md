@@ -25,7 +25,7 @@ True if part contains a weldment feature, false if not
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SOLIDWORKS 2006 SP2, Revision Number 14.2
 
 ## Examples
 

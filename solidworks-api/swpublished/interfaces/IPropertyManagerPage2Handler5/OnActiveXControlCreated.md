@@ -43,4 +43,4 @@ You cannot get a reference to the ActiveX control inside this event handler beca
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

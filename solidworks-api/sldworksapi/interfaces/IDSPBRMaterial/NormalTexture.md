@@ -30,4 +30,4 @@ Search for "Normal texture map" on the web to obtain more information about this
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

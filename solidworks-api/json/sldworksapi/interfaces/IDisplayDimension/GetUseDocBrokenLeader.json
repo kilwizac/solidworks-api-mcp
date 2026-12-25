@@ -17,6 +17,7 @@
  "parameters": [],
  "returns": "True if this display dimension uses the document setting, false if it uses a specific setting",
  "remarks": "SOLIDWORKS can display dimension text above a solid, unbroken leader line, or the dimension leader line can be broken with the text displayed either horizontal or aligned with the leader line. This method allows you to determine if this IDisplayDimension is using the document default setting for this value or if the user has applied a\nspecific setting to this specific IDisplayDimension.\n\nUse IDisplayDimension::SetBrokenLeader2 to set this value.",
+ "availability": "SOLIDWORKS 99, datecode 1999207",
  "examples": [],
  "related": [
   "IDisplayDimension.GetBrokenLeader2",

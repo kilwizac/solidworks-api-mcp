@@ -30,8 +30,8 @@ This property is valid only when creating the swept flange in a non-sheet-metal 
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 
-See the examples.
+See the ISweptFlangeFeatureData examples.

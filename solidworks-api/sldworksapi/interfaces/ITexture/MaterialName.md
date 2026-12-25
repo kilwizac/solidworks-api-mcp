@@ -42,10 +42,10 @@ Call this property before calling ITexture::GetSystemTextureName to obtain a val
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 
-See the examples.
+See the ITexture examples.
 
 - [Remove Textures From Assembly Components (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Remove_Textures_from_Assembly_Components_Example_VB.htm)

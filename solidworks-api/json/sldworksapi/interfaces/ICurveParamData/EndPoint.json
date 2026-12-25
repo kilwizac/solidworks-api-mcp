@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Array of three doubles",
  "remarks": "",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
+ "example_notes": "If ICurveParamData::Sense returns false, then the curve and edge are in opposite directions. In that case, ICurveParamData::StartPoint corresponds to the end of the edge, and end point corresponds to the start of the edge.",
  "examples": [
   {
    "title": "Get Edge Curve Parameterization (C#)",

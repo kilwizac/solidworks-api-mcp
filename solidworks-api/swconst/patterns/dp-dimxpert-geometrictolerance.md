@@ -10,6 +10,8 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the dialog, but are now obsolete and no longer appear on that dialog.
 
+[Picture on the help page: DP_DimXpert-GeometricTolerance.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Apply MMC to datum features of size | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swPartDimXpertGeometricApplyMMC, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swPartDimXpertGeometricApplyMMC, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Boolean value | Specifies whether an MMC (maximum material condition) symbol is placed in the datum fields when the datum feature is a feature of size |

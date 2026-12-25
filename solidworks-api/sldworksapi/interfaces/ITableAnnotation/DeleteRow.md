@@ -35,7 +35,7 @@ This method deletes the entire table if you try to delete the only row in the ta
 
 ## Availability
 
-SOLIDWORKS 2004 SP0 and later
+SOLIDWORKS 2004 FCS, Revision Number 12.0
 
 ## See Also
 

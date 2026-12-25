@@ -33,11 +33,11 @@ Installed sheet metal gauge tables are located in install_dir\lang\english\Sheet
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29
 
 ## Examples
 
-See the examples.
+See the ISheetMetalGaugeTableParameters examples.
 
 ## See Also
 

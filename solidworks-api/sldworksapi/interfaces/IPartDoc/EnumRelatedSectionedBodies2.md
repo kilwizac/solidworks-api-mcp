@@ -29,7 +29,7 @@ Enumeration of the related sectioned bodies
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number
 
 ## See Also
 

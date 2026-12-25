@@ -20,7 +20,9 @@ Click Tools > Options > System Options > Export > IGES 5.3 in File Format.
 2. In Save as type, select IGES.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAsIGESOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Solid/Surface features - Output as - IGES solid/surface entities | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swIGESExportSolidAndSurface); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swIGESExportSolidAndSurface, <OnFlag>) | Boolean value | Specifies whether to export data as solid or surface entities |
 | Solid/Surface features - Output as - IGES solid/surface entities <value> | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swIGESRepresentation); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swIGESRepresentation, swIGESRepresentation_e.<Value>) | See swIGESRepresentation_e for valid options | Specifies IGES representation type |

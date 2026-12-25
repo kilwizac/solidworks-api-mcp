@@ -35,6 +35,7 @@
  ],
  "returns": "True if the sketch offset is created, false if not",
  "remarks": "To create a Euclidean sketch offset, use IModelDocExtension::SketchOffsetOnSurface.\n\nBefore calling this method, call IModelDocExtension::SelectByID2 for each edge to offset and set Append to true and Mark to 1.\n\nAfter calling this method, call ISketchManager::InsertSketch to rebuild the model with the 3D sketch.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
  "examples": [],
  "related": [
   "ISketchManager.SketchOffset2",

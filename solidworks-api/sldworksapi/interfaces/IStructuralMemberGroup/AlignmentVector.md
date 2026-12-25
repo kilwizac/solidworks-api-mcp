@@ -26,4 +26,4 @@ Object in the model that provides location and direction in aligning this struct
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0

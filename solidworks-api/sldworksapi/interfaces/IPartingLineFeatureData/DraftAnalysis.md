@@ -6,7 +6,7 @@ returns: System.Boolean
 docset: sldworksapi
 deprecated: false
 since_version: 2005 SP0
-categories: [features, parts]
+categories: [features]
 ---
 
 # IPartingLineFeatureData.DraftAnalysis
@@ -33,7 +33,7 @@ If you want a different pull direction, then use IPartingLineFeatureData::PullDi
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

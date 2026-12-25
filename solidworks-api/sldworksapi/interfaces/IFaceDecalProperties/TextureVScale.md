@@ -26,7 +26,11 @@ Decal texture scale in the V direction
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0
+
+## Examples
+
+See IFaceDecalProperties examples.
 
 ## See Also
 

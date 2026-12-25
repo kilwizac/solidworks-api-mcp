@@ -128,6 +128,7 @@
  ],
  "returns": "",
  "remarks": "Before calling this method, select the entities for the extruded surface using IModelDocExtension::SelectByID2.\n\n| Entity | Mark |\n|---|---|\n| Base; 2D or 3D sketch; Sketch segments; Single planar face; Multiple co-planar faces | 0; 0 or 4; 0; 0 for first planar face and 256 for all other co-planar faces |\n| Direction edge | 16 |\n| Start condition entity | 32 |\n| End condition entity | 1 |",
+ "availability": "SOLIDWORKS 2017 FCS, Revision Number 25.0",
  "examples": [
   {
    "title": "Insert Extruded Surface (C#)",

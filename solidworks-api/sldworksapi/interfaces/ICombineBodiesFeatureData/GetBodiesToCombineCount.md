@@ -29,7 +29,7 @@ Call this method before calling ICombineBodiesFeatureData::IGetBodiesToCombine t
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13
 
 ## See Also
 

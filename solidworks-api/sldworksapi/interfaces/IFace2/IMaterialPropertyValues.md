@@ -32,7 +32,9 @@ This method returns a NULL VARIANT (or an S_false HRESULT for COM implementation
 
 The format of the parameters or return values is an array of doubles as follows:
 
+```
 [ R, G, B, Ambient, Diffuse, Specular, Shininess, Transparency, Emission ]
+```
 
 1. Specify R, G, and B, each with a value between 0.0 and 1.0, inclusive. (These values are internally multiplied by 255.0 to determine the RGB color.)
 2. Specify the reflectivity properties (Diffuse, Specular, Shininess (1.0 - Specular spread/Blurriness)), each with a value greater than 0.0 and less than or equal to 1.0.
@@ -45,7 +47,7 @@ This method does not support faces obtained from reference surface bodies.
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

@@ -33,7 +33,7 @@ You can get the layer name by calling ILayerMgr::GetCurrentLayer, create a new l
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, Revision Number 1999207
 
 ## Examples
 

@@ -33,7 +33,7 @@ For more information about DIBSECTION, see MicroSoft's documentation.
 
 ## Availability
 
-SOLIDWORKS 2006 SP2 and later
+SOLIDWORKS 2006 SP2, Revision Number 14.2
 
 ## See Also
 

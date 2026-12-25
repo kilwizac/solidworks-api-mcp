@@ -17,6 +17,8 @@
  "parameters": [],
  "returns": "For linear slicing:\n\n-500.0 < bottom manipulator < 0\n\nFor radial slicing:\n\nInner radius < outer radius < user-interface maximum for this case",
  "remarks": "This method is only valid after you have pre-selected the first slicing plane.\n\nUse these methods to get the slicing volume for including or excluding geometry for slicing:\n- ISlicingData::GetBoundingBoxDirection1\n- ISlicingData::GetBoundingBoxDirection2\n- ISlicingData::GetBoundingBoxDirection3\n- ISlicingData::GetBoundingBoxDirection4",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
+ "example_notes": "See the ISlicingData example.",
  "examples": [],
  "related": [
   "ISlicingData.SetBoundingBoxDirection4"

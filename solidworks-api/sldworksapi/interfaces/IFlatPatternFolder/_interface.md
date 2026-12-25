@@ -17,7 +17,7 @@ The FeatureManager design tree of a multi-body sheet metal part created in SOLID
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+Listed as new in SOLIDWORKS 2014 SP0 by the release notes.
 
 ## Examples
 

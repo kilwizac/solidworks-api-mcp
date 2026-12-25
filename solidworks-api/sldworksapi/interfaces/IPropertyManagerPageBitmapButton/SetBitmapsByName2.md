@@ -42,4 +42,4 @@ You must call this method after calling either of the following methods to creat
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0

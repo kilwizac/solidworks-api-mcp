@@ -30,4 +30,4 @@ This property is valid only if IRenderMaterial::SurfaceFinishShaderType is set t
 
 ## Availability
 
-SOLIDWORKS 2025 SP0 and later
+SOLIDWORKS 2025 FCS, Revision Number 33

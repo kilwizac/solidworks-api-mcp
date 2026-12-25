@@ -25,4 +25,4 @@ True if the weld symbol is attached with a leaderline, false if not
 
 ## Examples
 
-See the examples.
+See the IWeldSymbol examples.

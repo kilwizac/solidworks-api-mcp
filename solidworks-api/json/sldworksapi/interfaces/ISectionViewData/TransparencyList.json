@@ -19,6 +19,7 @@
  "parameters": [],
  "returns": "Array of bodies in the multibody part or an array of components to transparently section (see Remarks)",
  "remarks": "Call this property before calling ISectionViewData::SectionTransparentItemsTransparent to specify which sectioned bodies in the multibody part or which sectioned components in the assembly to transparently section.\n\nTo select each sectioned body or component, specify a Mark of 32 for IModelDocExtension::SelectByID2. Select the section planes after selecting the sectioned bodies or components.\n\nThis property is only available if ISectionViewData::ZonalSection and ISectionViewData::TransparentSection are true.",
+ "availability": "SOLIDWORKS 2017 FCS, Revision Number 25.0",
  "examples": [
   {
    "title": "Selectively and Transparently Section a Section View (C#)",

@@ -26,7 +26,7 @@ True if all of the tabs in the Manager Pane are visible, false if none of the ta
 
 ## Availability
 
-SOLIDWORKS 2017 SP0 and later
+SOLIDWORKS 2017 FCS, Revision Number 25.0
 
 ## See Also
 

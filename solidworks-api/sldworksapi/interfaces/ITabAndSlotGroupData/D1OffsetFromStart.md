@@ -32,4 +32,4 @@ If you want the tabs/slots to span the entire edge of the model, set both this p
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

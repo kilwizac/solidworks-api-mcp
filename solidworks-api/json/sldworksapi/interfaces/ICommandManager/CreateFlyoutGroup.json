@@ -68,6 +68,7 @@
  ],
  "returns": "IFlyoutGroup",
  "remarks": "After creating the flyout, display it on a CommandManager tab by calling ICommandTabBox::AddCommands. Call IFlyoutGroup::AddContextMenuFlyout to add it to context menus. Call IFlyoutGroup::AddCommandItem to add menu items to the flyout group.\n\nIf any flyout menu items are enabled, then the flyout button cannot be disabled by the flyout group's UpdateCallbackFunction. The sensitivity of the top-level flyout button is always determined by its enabled menu items. Disabled flyout menu items do not appear in the flyout menu. If there are no flyout menu items, then control of the top-level flyout button is returned to the flyout group's UpdateCallbackFunction.",
+ "availability": "SOLIDWORKS 2011 FCS, Revision Number 19.0",
  "examples": [],
  "related": [
   "ICommandManager.GetFlyoutGroup",

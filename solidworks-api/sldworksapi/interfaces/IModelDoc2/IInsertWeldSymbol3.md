@@ -47,7 +47,7 @@ A list of weld symbol names can be found in C:\ProgramData\SolidWorks\SolidWorks
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

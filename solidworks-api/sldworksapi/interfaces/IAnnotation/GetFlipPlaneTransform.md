@@ -25,7 +25,7 @@ Transformation matrix of the annotation plane in the opposite direction
 
 ## Availability
 
-SOLIDWORKS 2015 SP1 and later
+SOLIDWORKS 2015 SP1, Revision Number 23.1
 
 ## Examples
 

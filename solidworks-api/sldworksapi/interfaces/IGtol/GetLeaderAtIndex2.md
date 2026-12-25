@@ -35,7 +35,7 @@ Examine the return value to determine the number of items in the leader coordina
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12.2
 
 ## See Also
 

@@ -34,7 +34,7 @@ This method can get a pointer to the base surface and its sense. Both BaseSurf a
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0
 
 ## See Also
 

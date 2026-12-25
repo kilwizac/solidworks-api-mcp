@@ -48,4 +48,4 @@ Specify ModuleHandle using the add-in ID.
 
 ## Availability
 
-SOLIDWORKS 2010 SP3 and later
+SOLIDWORKS 2010 SP3, Revision Number 18.3

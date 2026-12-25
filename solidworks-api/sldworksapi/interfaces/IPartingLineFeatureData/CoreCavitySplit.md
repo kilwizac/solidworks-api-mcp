@@ -6,7 +6,7 @@ returns: System.Boolean
 docset: sldworksapi
 deprecated: false
 since_version: 2007 SP0
-categories: [features, parts]
+categories: [features]
 readonly: false
 ---
 
@@ -26,7 +26,7 @@ True to enable a core/cavity split, false to not
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

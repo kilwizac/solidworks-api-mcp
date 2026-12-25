@@ -33,11 +33,11 @@ True to use a ratio of the thickness, false to not
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 
-See the examples.
+See the IEndCapFeatureData examples.
 
 ## See Also
 

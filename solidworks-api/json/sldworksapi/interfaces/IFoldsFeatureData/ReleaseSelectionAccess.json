@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "",
  "remarks": "IFoldsFeatureData::AccessSelections and IFoldsFeatureData::IAccessSelections2 put the model into a rollback state to allow access to the selections that define the fold feature.\n\nUse this method to restore the rollback state if you did not modify the fold feature, or use IFeature::ModifyDefinition or IFeature::IModifyDefinition2 if you did modify the fold feature.",
+ "availability": "SOLIDWORKS 2001 SP2, Revision Number 9.2",
  "examples": [
   {
    "title": "Insert and Access Fold Feature (C#)",

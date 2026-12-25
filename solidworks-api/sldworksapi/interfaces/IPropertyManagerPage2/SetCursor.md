@@ -33,8 +33,8 @@ after making a selection in the SOLIDWORKS graphics area.
 
 ## Availability
 
-SOLIDWORKS 2010 SP0 and later
+SOLIDWORKS 2010 FCS, Revision Number 18.0
 
 ## Examples
 
-See the examples.
+See the IPropertyManagerPage2 examples.

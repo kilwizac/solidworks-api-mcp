@@ -29,4 +29,4 @@ See ISFSymbol::Orientation and ISFSymbol::SetAngle for details on how to set the
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0

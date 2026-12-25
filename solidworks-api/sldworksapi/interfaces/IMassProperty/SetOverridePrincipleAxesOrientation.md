@@ -37,7 +37,7 @@ True if orientation of principal axis is overridden, false if not
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## See Also
 

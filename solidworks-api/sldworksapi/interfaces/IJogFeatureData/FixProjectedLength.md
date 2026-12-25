@@ -26,4 +26,4 @@ True fixes the projected length, false does not
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP1 and later
+SOLIDWORKS 2001Plus SP1, Revision Number 10.1

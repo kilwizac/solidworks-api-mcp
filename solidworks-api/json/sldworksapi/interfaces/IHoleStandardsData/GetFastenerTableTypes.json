@@ -33,6 +33,8 @@
  ],
  "returns": "True if the fastener table type IDs are successfully retrieved, false if not",
  "remarks": "Each fastener in a given standard has three tables associated with it: size, thread data, and screw clearances. This method retrieves internal IDs of all three table types as defined in swFastenerTableTypes_e for FastenerID in StandardName.\n\nTo set:\n- StandardName, use IHoleStandardsData::GetHoleStandards.\n- FastenerID, use IHoleStandardsData::GetFastenerTypes.",
+ "availability": "SOLIDWORKS 2019 FCS, Revision Number 27.0",
+ "example_notes": "See the IHoleStandardsData example.",
  "examples": [],
  "related": []
 }

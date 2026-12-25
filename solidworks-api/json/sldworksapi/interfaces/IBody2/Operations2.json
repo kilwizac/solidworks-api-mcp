@@ -34,6 +34,7 @@
  ],
  "returns": "Array of pointers to the resulting bodies",
  "remarks": "If the target and tool bodies are the same in geometry, the result body of this method is NULL, and the return value is S_false.\n\nThis method works with two temporary bodies; one is the target and one is the tool. The output is a list of bodies resulting from the operation.\n\nThe two temporary bodies used in this function (the Body2 and ToolBody pointers) are invalid once the operation is complete. COM applications should release these two pointers after using this method. If your application needs to maintain these bodies, then you should make a copy of them using IBody2::Copy before passing them to this routine.\n\nTo perform a swBodyOperationType_e.SWBODYINTERSECT between a sheet (surface) and a solid body, the sheet body must be the target body.\n\nUse IBody2::Check3 for both bodies before using this method to ensure that both bodies are valid solids. Using this method with invalid bodies can cause unexpected results.\n\nIf a non-manifold error is returned, use IBody2::ResetEdgeTolerances to visit all of the edges in the body to reset their tolerances. Then use IBody2::Operations2 again.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [
   {
    "title": "Combine Assembly Components into Part (VBA)",

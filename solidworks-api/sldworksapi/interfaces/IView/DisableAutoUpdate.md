@@ -26,4 +26,4 @@ True to disable the automatic update, false to not
 
 ## Availability
 
-SOLIDWORKS 2020 SP5 and later
+SOLIDWORKS 2020 SP5, Revision Number 28.5

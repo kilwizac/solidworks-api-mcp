@@ -29,7 +29,7 @@ To traverse all documents open in this SOLIDWORKS Design session, ISldWorks::Get
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

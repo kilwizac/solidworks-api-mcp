@@ -31,4 +31,4 @@ TRUE to bold the specified range of characters, FALSE to not
 
 ## Availability
 
-SOLIDWORKS 2008 SP0 and later
+SOLIDWORKS 2008 FCS, Revision Number 16.0

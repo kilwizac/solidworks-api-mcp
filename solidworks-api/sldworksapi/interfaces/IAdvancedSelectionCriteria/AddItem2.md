@@ -41,4 +41,4 @@ After calling this method multiple times to add criteria:
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

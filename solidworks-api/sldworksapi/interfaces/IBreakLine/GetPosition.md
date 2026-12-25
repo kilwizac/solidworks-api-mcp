@@ -40,7 +40,7 @@ To determine the orientation of the break line, use IBreakLine::Orientation.
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision NUmber 11.0
 
 ## Examples
 

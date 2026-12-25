@@ -31,7 +31,7 @@ A sketch slot is returned if it is associated with the sketch point regardless i
 
 ## Availability
 
-SOLIDWORKS 2009 SP2 and later
+SOLIDWORKS 2009 SP2, Revision Number 17.2
 
 ## Examples
 

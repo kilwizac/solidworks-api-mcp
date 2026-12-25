@@ -30,4 +30,4 @@ If the desired orientation set by IDragOperator::Drag or IDragOperator::IDrag wa
 
 ## Availability
 
-SOLIDWORKS 2004 SP3 and later
+SOLIDWORKS 2004 SP3, Revision Number 12.3

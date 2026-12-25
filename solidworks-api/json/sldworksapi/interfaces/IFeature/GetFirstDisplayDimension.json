@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "First IDisplayDimension object for this feature, or Nothing or null if there are no dimensions for this feature",
  "remarks": "Before you can get a feature's IDisplayDimension, use IModelDoc2::SetUserPreferenceToggle and swDisplayFeatureDimensions to display them.\n\nAll dimensions on this feature its sub-features are returned by either IFeature::GetFirstDisplayDimension and IFeature::GetNextDisplayDimension or IFeature::EnumDisplayDimensions. In the user-interface, this is equivalent to double-clicking a feature in the FeatureManager design tree to display all of the feature and sub-feature dimensions.\n\nIf you call this method from a sub-feature (for example, the sketch of a boss-extrude), then the IDisplayDimension object returned by IFeature::GetFirstDisplayDimension and IFeature::GetNextDisplayDimension contain only the dimensions found in the sketch.\n\nDo not use IAnnotation::Visible property to modify this method's return value.\n\nThis method might not return the same display dimension every time it is called.",
+ "availability": "SOLIDWORKS 98Plus, datecode 1998319",
  "examples": [
   {
    "title": "Traverse Annotations (C#)",

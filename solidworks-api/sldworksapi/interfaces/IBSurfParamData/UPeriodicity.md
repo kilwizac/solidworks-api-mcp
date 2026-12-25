@@ -30,7 +30,7 @@ If a surface is periodic in one direction (that is, cylinder, cone, torus (apple
 
 ## Availability
 
-SOLIDWORKS 2011 SP0 and later
+SOLIDWORKS 2011 FCS, Revision Number 19.0
 
 ## Examples
 

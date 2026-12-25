@@ -30,7 +30,7 @@ If the return value is Nothing or NULL, then the camera view for this model is t
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

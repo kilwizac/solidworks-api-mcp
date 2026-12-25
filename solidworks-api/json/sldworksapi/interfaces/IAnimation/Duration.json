@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Length of time, in seconds, this animation plays",
  "remarks": "IAnimation::Speed affects the duration of the animation. Animation::Speed allows you\nto specify whether or not to play the animation at half speed or double speed, which\nhalves or doubles the animation duration.\n\nIf you use Animation::Duration while an animation is playing, then you might not get\nthe same result as when the animation is not running.\n\n| If you get the Animation object using... | And then use... | Then the duration... |\n|---|---|---|\n| ISimulation::Animation | Animation::Duration | Is at the normal playing speed |\n| ISimulation::PlayAnimation | Animation::Duration | Might be a different value because the animation is playing and the Animation; Controller speed may be set to Normal, Slow Play, or Fast Play |",
+ "availability": "SOLIDWORKS 2006 FCS, Revision Number 14",
  "examples": [],
  "related": []
 }

@@ -30,4 +30,4 @@ This property is valid only if IEdgeFlangeFeatureData::OffsetType is set to swFl
 
 ## Availability
 
-SOLIDWORKS 2021 SP0 and later
+SOLIDWORKS 2021 FCS, Revision Number 29

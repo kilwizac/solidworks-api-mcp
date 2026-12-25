@@ -30,4 +30,4 @@ Use ISpring::TaperAngle to set the angle by which to taper a spring.
 
 ## Availability
 
-SOLIDWORKS 2005 SP1 and later
+SOLIDWORKS 2005 SP1, Revision Number 13.1

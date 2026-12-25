@@ -34,7 +34,7 @@ The selected sketch segment must be a closed entity (for example, the start and 
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

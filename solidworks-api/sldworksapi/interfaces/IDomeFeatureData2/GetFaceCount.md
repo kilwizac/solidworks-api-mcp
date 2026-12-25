@@ -29,7 +29,7 @@ Call this method before calling IDomeFeatureData2::IGetFaces.
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

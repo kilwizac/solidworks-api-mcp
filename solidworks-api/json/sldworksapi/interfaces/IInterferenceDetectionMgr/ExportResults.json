@@ -29,6 +29,7 @@
  ],
  "returns": "True if the export is successful, false if not",
  "remarks": "This method corresponds to the Save Results button in the Interference Detection PropertyManager.\n\nFilename is a Microsoft Excel file or a *.csv file that contains the information presented in the Results list box of the Interference Detection PropertyManager:\n\n| A | B | C | D | E | F | G |\n|---|---|---|---|---|---|---|\n| Interference ID | Interference Preview | Interference volume (mm^3) | Component 1 name | Component 2 name | Component 1 full reference | Component 2 full reference |\n\nIncludeThumbnail is only valid if Filename is a Microsoft Excel file.\n\nIf IncludeThumbnail is true, then:\n- A thumbnail is created in each row of Column B (Interference Preview).\n- Each thumbnail has:\n  - 128X128 pixel resolution\n  - White background\n  - Isometric orientation",
+ "availability": "SOLIDWORKS 2021 FCS, Revision Number 29",
  "examples": [
   {
    "title": "Run Interference Detection (VBA)",

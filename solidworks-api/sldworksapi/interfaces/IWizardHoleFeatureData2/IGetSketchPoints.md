@@ -35,7 +35,7 @@ To add or remove sketch points in a Hole Wizard feature sketch (also called a lo
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## See Also
 

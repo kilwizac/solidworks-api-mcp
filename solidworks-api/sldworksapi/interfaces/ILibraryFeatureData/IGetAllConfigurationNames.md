@@ -38,7 +38,7 @@ If the library feature part document is not open or the library feature is not l
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## See Also
 

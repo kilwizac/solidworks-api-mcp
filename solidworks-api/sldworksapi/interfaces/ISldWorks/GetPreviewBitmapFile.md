@@ -31,7 +31,7 @@ True if the preview bitmap (.bmp) is saved, false if not
 
 ## Availability
 
-SOLIDWORKS 2008 SP2 and later
+SOLIDWORKS 2008 Sp2, Revision Number 16.2
 
 ## Examples
 

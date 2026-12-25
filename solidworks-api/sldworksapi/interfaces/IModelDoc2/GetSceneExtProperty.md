@@ -33,7 +33,7 @@ The type returned is based on the how the data was placed. See IModelDoc2::AddSc
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

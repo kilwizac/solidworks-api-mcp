@@ -38,7 +38,7 @@ You must specify a filename. It should include the path, filename, and the PDF f
 
 ## Availability
 
-SOLIDWORKS 2012 SP4 and later
+SOLIDWORKS 2012 SP04, Revision Number 20.4
 
 ## Examples
 

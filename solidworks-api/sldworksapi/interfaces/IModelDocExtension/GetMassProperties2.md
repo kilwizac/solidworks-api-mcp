@@ -42,7 +42,9 @@ Array of size 12 (see Remarks)
 
 The return value is a 0-based array of doubles as follows:
 
+```
 [ CenterOfMassX, CenterOfMassY, CenterOfMassZ, Volume, SurfaceArea, Mass, MomXX, MomYY, MomZZ, MomXY, MomZX, MomYZ ]
+```
 
 Where:
 - MomNN = NN-component of the moment of inertia taken at the center of mass and aligned with the output coordinate system
@@ -57,7 +59,7 @@ This method:
 
 ## Availability
 
-SOLIDWORKS 2016 SP0 and later
+SOLIDWORKS 2016 FCS, Revision Number 24.0
 
 ## Examples
 

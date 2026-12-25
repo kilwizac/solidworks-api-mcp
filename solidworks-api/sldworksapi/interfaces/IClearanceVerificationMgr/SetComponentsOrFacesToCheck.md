@@ -33,8 +33,8 @@ True if components and/or faces successfully set, false if not
 
 ## Availability
 
-SOLIDWORKS 2024 SP1 and later
+SOLIDWORKS 2024 SP01, Revision Number 32.1
 
 ## Examples
 
-See the examples.
+See the IClearanceVerificationMgr examples.

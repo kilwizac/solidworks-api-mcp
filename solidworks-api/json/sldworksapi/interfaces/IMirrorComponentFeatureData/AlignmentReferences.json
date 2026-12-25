@@ -19,6 +19,8 @@
  "parameters": [],
  "returns": "Array of IEdge, IFace2, IRefPlane, ISketchSegment (linear)",
  "remarks": "This property is valid only if IMirrorComponentFeatureData::ComponentsToInstanceAlignToSelection is not null or Nothing.\n\nThere is a one-to-one mapping between this property's array and IMirrorComponentFeatureData::ComponentsToInstanceAlignToSelection. If this array contains fewer elements than IMirrorComponentFeatureData::ComponentsToInstanceAlignToSelection, then the feature will fail to be created.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
+ "example_notes": "See the IMirrorComponentFeatureData example.",
  "examples": [],
  "related": [
   "IMirrorComponentFeatureData.FlipDirections"

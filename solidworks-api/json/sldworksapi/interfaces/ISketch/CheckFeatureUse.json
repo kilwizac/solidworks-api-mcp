@@ -35,6 +35,7 @@
  ],
  "returns": "swSketchCheckFeatureStatus_OK if this sketch can be used to create the specified feature; see swSketchCheckFeatureStatus_e for possible failure values",
  "remarks": "This method is equivalent to the SOLIDWORKS interactive tool Check Sketch for Feature Usage. See the SOLIDWORKS Help for details.\n\nThe OpenCount and ClosedCount arguments are output values. If this method returns swSketchCheckFeatureStatus_OK, meaning that the sketch can be used to create the specified feature, then these two arguments contain useful information. If this method returns something else, then OpenCount and ClosedCount both return 0.\n\nIf the featureType value is not valid, this method returns swSketchCheckFeatureStatus_UnknownError.",
+ "availability": "SOLIDWORKS 2000 SP03, Revision Number 8.3",
  "examples": [
   {
    "title": "Determine If Sketch Suitable for Feature (VBA)",

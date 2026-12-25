@@ -29,4 +29,4 @@ This method is valid only if IRenderMaterial::HasDSPBRProperties is true.
 
 ## Availability
 
-SOLIDWORKS 2026 SP0 and later
+SOLIDWORKS 2026 FCS, Revision Number 34

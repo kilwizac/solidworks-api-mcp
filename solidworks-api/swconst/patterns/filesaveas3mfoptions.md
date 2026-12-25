@@ -20,7 +20,9 @@ Click Tools > Options > System Options > Export > 3MF in File Format.
 2. In Save as type, select 3D Manufacturing Format.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileSaveAs3MFOptions.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Output as - Unit | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swExportStlUnits); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swExportStlUnits, swLengthUnit_e.<Value>) | Valid options as defined in swLengthUnit_e: 0 = swMM (millimeters); 1 = swCM (centimeters); 2 = swMETER; 3 = swINCHES; 4 = swFEET |  |
 | Resolution -; Coarse; Fine; Custom | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swSTLQuality); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swSTLQuality, swSTLQuality_e.<Value>) | See swSTLQuality_e for valid options | Specifies the resolution of the output for 3D manufacturing files |

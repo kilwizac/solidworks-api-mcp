@@ -59,4 +59,4 @@ Notice that AA1 is re-labeled to AB1, and AA2 - AA4 are re-numbered to AA1 - AA3
 
 ## Availability
 
-SOLIDWORKS 2019 SP0 and later
+SOLIDWORKS 2019 FCS, Revision Number 27.0

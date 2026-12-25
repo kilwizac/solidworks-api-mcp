@@ -45,7 +45,7 @@ NOTE: MFC does not currently provide classes that manage summary information. Ho
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 

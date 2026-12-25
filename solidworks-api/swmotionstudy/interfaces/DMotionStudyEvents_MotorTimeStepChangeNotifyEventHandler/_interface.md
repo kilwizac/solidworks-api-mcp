@@ -31,4 +31,4 @@ You can implement any motion law after catching this event. The return value is 
 
 ## Availability
 
-SOLIDWORKS 2008 SP1 and later
+SOLIDWORKS 2008 SP01, Revision Number 16.1

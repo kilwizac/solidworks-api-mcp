@@ -26,7 +26,7 @@ Pointer to the entity (line, edge, face, or plane) that defines the camera's rot
 
 ## Availability
 
-SOLIDWORKS 2007 SP1 and later
+SOLIDWORKS 2007 SP1, Revision Number 15
 
 ## See Also
 

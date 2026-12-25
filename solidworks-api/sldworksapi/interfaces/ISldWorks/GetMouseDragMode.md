@@ -41,7 +41,7 @@ There is currently no general method to enable these mouse modes. However, sever
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## See Also
 

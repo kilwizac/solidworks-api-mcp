@@ -29,7 +29,7 @@ This method is a simplified version of IDesignTable::UpdateTable.
 
 ## Availability
 
-SOLIDWORKS 2000 SP1 and later
+SOLIDWORKS 2000 SP01, Revision Number 8.1
 
 ## See Also
 

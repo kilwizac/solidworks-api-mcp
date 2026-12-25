@@ -30,8 +30,8 @@ Use ICosmeticThreadFeatureData::Diameter to get or set the diameter of the cosme
 
 ## Availability
 
-SOLIDWORKS 2003 SP1 and later
+SOLIDWORKS 2003 SP1, Revision Number 11.1
 
 ## Examples
 
-See the examples.
+See the ICosmeticThreadFeatureData examples.

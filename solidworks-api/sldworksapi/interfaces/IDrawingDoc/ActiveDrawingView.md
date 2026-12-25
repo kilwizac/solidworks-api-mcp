@@ -32,7 +32,7 @@ This is a read-only property. Use IDrawingDoc::ActivateView to set the active dr
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

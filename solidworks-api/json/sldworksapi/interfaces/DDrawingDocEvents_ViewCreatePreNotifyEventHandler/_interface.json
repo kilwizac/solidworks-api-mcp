@@ -22,6 +22,7 @@
  ],
  "returns": "",
  "remarks": "This notification occurs just before the drawing view is added as a feature to the drawing document. Use IModelDoc2::GetPathName and IConfigurationManager::ActiveConfiguration to get the model document's path, filename, and configuration to use to create the drawing view.\n\nThis notification also gets fired for empty drawing views. Because empty drawing views do not have a model document, the argument ModelDocBeingAdded is NULL or Nothing. Use the event handler to check ModelDocBeingAdded for NULL or Nothing before using this notification.\n\nIf developing a C++ application, then use swDrawingViewCreatePreNotify to register for this notification.",
+ "availability": "SOLIDWORKS 2005 FCS, Revision Number 13.0",
  "examples": [],
  "related": []
 }

@@ -41,7 +41,7 @@ CameraId is reassigned if there are multiple cameras and one of those cameras is
 
 ## Availability
 
-SOLIDWORKS 2006 SP0 and later
+SOLIDWORKS 2006 FCS, Revision Number 14.0
 
 ## Examples
 

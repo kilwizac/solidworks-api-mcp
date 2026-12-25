@@ -30,11 +30,11 @@ FaceArray contains the non-normal side walls of a cut in a sheet metal part.
 
 ## Availability
 
-SOLIDWORKS 2018 SP0 and later
+SOLIDWORKS 2018 FCS, Revision Number 26.0
 
 ## Examples
 
-See the example.
+See the IFeatureManager::AddSMNormalCutType example.
 
 ## See Also
 

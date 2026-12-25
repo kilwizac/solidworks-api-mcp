@@ -30,11 +30,11 @@ Curvature control must be enabled for this property to have an effect. Use ISpli
 
 ## Availability
 
-SOLIDWORKS 2007 SP0 and later
+SOLIDWORKS 2007 FCS, Revision Number 15.0
 
 ## Examples
 
-See the examples.
+See the ISplineHandle examples.
 
 ## See Also
 

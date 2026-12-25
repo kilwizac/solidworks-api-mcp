@@ -37,6 +37,7 @@
  ],
  "returns": "Newly created imported feature or NULL if the operation fails",
  "remarks": "This method:\n- Is intended as the final call in a knitting operation. The body that results from your knitting efforts can be converted into an imported body feature in the SOLIDWORKS model.\n- Is not limited to IBody2 objects obtained from knitting operations.\n- Allows the application to decide how much additional work must be done to the model before creating the feature. The options listed in the swCreateFeatureBodyOpts_e enumeration can be OR'd together to provide additional checking or simplification of the model. If you specify swCreateFeatureBodySimplify for Options, then swCreateFeatureBodyCheck is implied.\n\nIf the application passes 0 for the options argument, then the options are disabled and the model is passed without any checking. It is up to the application to ensure that the model is a valid model.\n\nIf this method fails, the error might be caused by creating a sheet (surface) body from a multiple shells body. If so, replace this method with IPartDoc::CreateSurfaceFeatureFromBody and IPartDoc::ICreateSurfaceFeatureFromBodyCount2.",
+ "availability": "SOLIDWORKS 2001Plus FCS, Revision Number 10.0",
  "examples": [],
  "related": [
   "IPartDoc.CreateFeatureFromBody3"

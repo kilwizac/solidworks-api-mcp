@@ -16,7 +16,9 @@ Select Tools > Options > System Options > Import > File Format > VRML or 3MF.
 2. In Files of type, select VRML or 3D Manufacturing Format.
 3. Click Options.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: FileOpenOptionsVRML.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Import as - Graphics body | ISldWorks::GetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlModelType) ISldWorks::SetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlModelType, swImportStlVrmlModelType_e.swImportStlVrmlModelType_Graphics) | swImportStlVrmlModelType_e.swImportStlVrmlModelType_Graphics |  |
 | Import as - Solid body | ISldWorks::GetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlModelType) ISldWorks::SetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlModelType, swImportStlVrmlModelType_e.swImportStlVrmlModelType_Solid) | swImportStlVrmlModelType_e.swImportStlVrmlModelType_Solid |  |

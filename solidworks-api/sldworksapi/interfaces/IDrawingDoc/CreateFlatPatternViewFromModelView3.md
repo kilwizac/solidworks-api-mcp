@@ -35,7 +35,7 @@ Flat-pattern view
 
 ## Availability
 
-SOLIDWORKS 2007 SP5 and later
+SOLIDWORKS 2007 SP5, Revision Number 15.5
 
 ## Examples
 

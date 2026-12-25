@@ -26,7 +26,7 @@ Layer description
 
 ## Availability
 
-SOLIDWORKS 1999 SP6 and later
+SOLIDWORKS 99 SP6, datecode 1999355
 
 ## Examples
 

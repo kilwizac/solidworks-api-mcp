@@ -6,6 +6,8 @@ categories: [documents]
 
 # System Options > Touch
 
+[Picture on the help page: SO_Touch.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comment |
 |---|---|---|---|
 | Rotate and Pan - Rotate width | ISldWorks::GetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swSystemTouchRotateWidth); ISldWorks::SetUserPreferenceDoubleValue(swUserPreferenceDoubleValue_e.swSystemTouchRotateWidth, <Value>) | Double value: 0 = Interpret the two-finger gesture as a Pan; >0 = Interpret this maximum initial two-finger distance as a Rotate |  |

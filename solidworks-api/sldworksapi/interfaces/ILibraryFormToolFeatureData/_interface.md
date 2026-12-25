@@ -34,7 +34,7 @@ Forming tools are dies that dent, bend, stretch, or otherwise form sheet metal. 
 
 ## Availability
 
-SOLIDWORKS 2025 SP2 and later
+Listed as new in SOLIDWORKS 2025 SP2 by the release notes.
 
 ## Examples
 

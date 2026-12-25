@@ -36,7 +36,7 @@ Use this method for an imported solid body that has rebuild errors or for an imp
 
 ## Availability
 
-SOLIDWORKS 1999 and later
+SOLIDWORKS 99, datecode 1999207
 
 ## Examples
 

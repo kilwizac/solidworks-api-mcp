@@ -47,7 +47,7 @@ Before calling this method, call ICurve::IIntersectCurveSize to determine the si
 
 ## Availability
 
-SOLIDWORKS 1998Plus and later
+SOLIDWORKS 98Plus, datecode 1988319
 
 ## See Also
 

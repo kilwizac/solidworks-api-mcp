@@ -10,7 +10,9 @@ This topic contains two tables. The information in the table:
 - appearing immediately after the screen capture corresponds to the settings on that dialog.
 - titled Obsolete Enumerators contains enumerators that previously appeared on the dialog but are now obsolete.
 
-| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |
+[Picture on the help page: SO_General.gif]
+
+| Setting | Get/Set Methods | Return Value or <Value> or <OnFlag> | Comment |
 |---|---|---|---|
 | Recent documents - Maximum recent documents displayed | ISldWorks::GetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swMaximumRecentDocuments); ISldWorks::SetUserPreferenceIntegerValue(swUserPreferenceIntegerValue_e.swMaximumRecentDocuments, <Value>) | 1 <= Integer value <= 100 | Specifies how many documents to display in the File > Open Recent list |
 | Recent documents - Include documents opened from other documents | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swIncludeDocumentsOpenedFromOtherDocuments); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swIncludeDocumentsOpenedFromOtherDocuments, <OnFlag>) | Boolean value | Specifies whether to include the documents opened from other documents in the File > Open Recent list |

@@ -25,7 +25,7 @@ Use IModelDocExtension::DeleteSelection2 to turn off prompting the user to confi
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## Examples
 

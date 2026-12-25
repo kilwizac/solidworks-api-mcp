@@ -27,7 +27,7 @@ To select entities different from the defaults, use selection filters. The See A
 
 ## Availability
 
-SOLIDWORKS 2012 SP0 and later
+SOLIDWORKS 2012 FCS, Revision Number 20.0
 
 ## Examples
 

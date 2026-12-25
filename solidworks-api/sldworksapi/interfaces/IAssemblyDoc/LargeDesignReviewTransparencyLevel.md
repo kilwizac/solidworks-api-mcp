@@ -35,7 +35,7 @@ When transparency levels are enabled, modified components are opaque, and unmodi
 
 ## Availability
 
-SOLIDWORKS 2013 SP0 and later
+SOLIDWORKS 2013 FCS, Revision Number 21.0
 
 ## Examples
 

@@ -43,7 +43,7 @@ You can use IComponent2::GetBody on each assembly component to get the body of e
 
 ## Availability
 
-SOLIDWORKS 2005 SP0 and later
+SOLIDWORKS 2005 FCS, Revision Number 13.0
 
 ## Examples
 

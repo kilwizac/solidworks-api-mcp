@@ -30,4 +30,4 @@ This angle is calculated as the sum of the two angles between a chord and the cu
 
 ## Availability
 
-SOLIDWORKS 2001 SP0 and later
+SOLIDWORKS 2001 FCS, Revision Number 9.0

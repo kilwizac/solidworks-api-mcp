@@ -29,7 +29,7 @@ The return value from this method is the number of longs returned from IFace2::G
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 

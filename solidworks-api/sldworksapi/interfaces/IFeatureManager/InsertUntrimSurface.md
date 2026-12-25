@@ -36,7 +36,7 @@ You must preselect the face or the edges you want to untrim.
 
 ## Availability
 
-SOLIDWORKS 2004 SP5 and later
+SOLIDWORKS 2004 SP5, Revision Number 12.5
 
 ## See Also
 

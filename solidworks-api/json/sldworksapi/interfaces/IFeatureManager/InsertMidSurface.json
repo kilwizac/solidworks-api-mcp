@@ -38,6 +38,7 @@
  ],
  "returns": "Newly created midsurface feature",
  "remarks": "The pPartDocIn parameter is the component's model document where you want to add the midsurface feature, and the pBody parameter is the body of that component.\n\nA midsurface feature is calculated from the solid body in your part document. This method first finds all parallel pairs of faces from the part solid. For each pair of parallel faces found, it creates a neutral reference surface between the two faces. The placement position of the reference surface is controlled by the placement parameter. This process repeats itself until all parallel body faces are processed. At the end of this process, all the reference surfaces are sewn into a single reference surface if knitFlag is set to true.\n\nThe hierarchy of a midsurface feature is a midsurface feature contains one or more reference surfaces. If sewn successfully using the KnitFlag = True option, then the midsurface feature contains only one reference surface. Each reference surface is considered a sheet body. The sheet body has the normal topology that you would expect to find on a body object (for example, faces, edges, and so on). See IMidSurface3 for methods that provide access to this topology.",
+ "availability": "SOLIDWORKS 2009 FCS, Revision Number 17.0",
  "examples": [
   {
    "title": "Insert MidSurface in Component (C#)",

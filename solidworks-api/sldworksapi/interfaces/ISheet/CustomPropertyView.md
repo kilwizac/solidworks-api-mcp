@@ -30,4 +30,4 @@ You can also use IDrawingDoc::SetupSheet4 to set the name of the drawing view to
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP5 and later
+SOLIDWORKS 2001Plus SP5, Revision Number 10.5

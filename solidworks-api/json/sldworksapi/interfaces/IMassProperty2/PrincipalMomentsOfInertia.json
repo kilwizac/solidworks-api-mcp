@@ -18,6 +18,8 @@
  "parameters": [],
  "returns": "Array of size 3 (see Remarks)",
  "remarks": "This property returns metric units unless explicitly specified otherwise.\n\nThe return value is a 0-based array of doubles:\n\n[ Px, Py, Pz ]\n\nIf IMassPropertyOverrideOptions::OverrideMomentsOfInertia is true or IMassProperty2::IncludeHiddenBodiesOrComponents is reset, then call IMassProperty2::Recalculate before using this property.",
+ "availability": "SOLIDWORKS 2020 FCS, Revision Number 28.0",
+ "example_notes": "See the IMassProperty2 examples.",
  "examples": [],
  "related": [
   "IMassPropertyOverrideOptions.SetOverrideMomentsOfInertiaValue",

@@ -31,18 +31,11 @@ Array of doubles (see Remarks)
 
 The return value is the following array of doubles:
 
+```
 [ color, lineType, Unused, Unused, startPt[3], endPt[3], centerPt[3], arcNormal[3], rotationDir ]
-
 where:
-
-| color | COLORREF returned as an integer; return value can be 0 or -1 for default color |
-|---|---|
-| LineType | Line type as defined in swLineTypes_e |
-| startPt[3] | XYZ arc start point |
-| endPt[3] | XYZ arc end point |
-| centerPt[3] | XYZ arc center point |
-| arcNormal[3] | XYZ arc normal vector |
-| rotationDir | Boolean returned as a double that represents the rotation direction, where CCW = True and CW = false |
+color  COLORREF returned as an integer; return value can be 0 or -1 for default color   LineType  Line type as defined in swLineTypes_e   startPt[3]  XYZ arc start point   endPt[3]  XYZ arc end point   centerPt[3]  XYZ arc center point   arcNormal[3]  XYZ arc normal vector   rotationDir  Boolean returned as a double that represents the rotation direction, where CCW = True and CW = false
+```
 
 ## See Also
 

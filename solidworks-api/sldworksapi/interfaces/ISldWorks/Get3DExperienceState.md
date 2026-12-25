@@ -25,4 +25,4 @@ State of SOLIDWORKS Design connected to the 3DEXPERIENCE platform as defined by 
 
 ## Availability
 
-SOLIDWORKS 2022 SP2 and later
+SOLIDWORKS 2022 SP02, Revision Number 30.2

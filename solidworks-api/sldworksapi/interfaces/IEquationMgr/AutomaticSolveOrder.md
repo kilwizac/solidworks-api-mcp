@@ -26,7 +26,7 @@ True to automatically sequence equations in an order determined by SOLIDWORKS to
 
 ## Availability
 
-SOLIDWORKS 2012 SP5 and later
+SOLIDWORKS 2012 SP5, Revision 20.5
 
 ## Examples
 

@@ -32,7 +32,7 @@ To convert the arc or line to a b-spline curve, use any of these methods:
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

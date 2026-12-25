@@ -42,7 +42,7 @@ The difference between this method and the now obsolete IView::IGetVisibleEntiti
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## See Also
 

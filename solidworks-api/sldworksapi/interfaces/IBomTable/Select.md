@@ -34,7 +34,7 @@ Before you use any of the IBomTable methods, activate the BOM table using IBomTa
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## See Also
 

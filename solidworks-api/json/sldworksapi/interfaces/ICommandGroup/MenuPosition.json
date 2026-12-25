@@ -24,6 +24,7 @@
  ],
  "returns": "Position of the CommandGroup in the CommandManager\n\nNOTE: Specify 0 to add the CommandGroup to the beginning of the CommandMananger, or specify -1 to add it to the end of the CommandManager.",
  "remarks": "If setting the position of the CommandGroup using this property, you must use it before using ICommandGroup::Activate. If you use this property after using ICommandGroup::Activate, then this property has no effect.\n\nIf you do not use this property to set the position of the ICommandGroup, then the position specified in ICommandManager::CreateCommandGroup is used.\n\nCalling this property to get the position of the CommandGroup returns the position of the CommandGroup set by either this property or ICommandManager::CreateCommandGroup.",
+ "availability": "SOLIDWORKS 2007 FCS, Revision Number 15",
  "examples": [],
  "related": [
   "ICommandGroup.HasMenu"

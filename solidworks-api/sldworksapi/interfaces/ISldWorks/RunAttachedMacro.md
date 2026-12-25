@@ -35,7 +35,7 @@ An example of an attached macro is a macro that is attached to the active docume
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## Examples
 

@@ -28,11 +28,11 @@ Type of head clearance as defined in swWzdHoleCounterSinkHeadClearanceTypes_e
 
 ## Availability
 
-SOLIDWORKS 2003 SP0 and later
+SOLIDWORKS 2003 FCS, Revision Number 11.0
 
 ## Examples
 
-See Create Holes Using Hole Wizard and Sketch Points examples in.
+See Create Holes Using Hole Wizard and Sketch Points examples in IWizardHoleFeatureData2.
 
 ## See Also
 

@@ -34,7 +34,7 @@ You can use this method instead of IBody2:CreateTrimmedSurface, IBody2::ICreateP
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision Number 12
 
 ## Examples
 

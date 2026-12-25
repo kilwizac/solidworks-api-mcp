@@ -25,7 +25,7 @@ True if extra leader line exists, false if not
 
 ## Examples
 
-See the examples.
+See the IWeldSymbol examples.
 
 ## See Also
 

@@ -1,5 +1,5 @@
 import type { InterfaceIndexEntry, RootIndex } from "./types";
-import { asRecord, buildNameLookup, cacheKey, getString, hasOwn, stripNamespace } from "./util";
+import { asRecord, buildNameLookup, getString, hasOwn, stripNamespace } from "./util";
 
 type NameLookup = Map<string, string>;
 
@@ -93,7 +93,7 @@ export class Catalog {
     } else {
       resolved = this.lookup(
         this.memberLookups,
-        cacheKey(docset, found.name),
+        `${docset}/${found.name}`,
         () => Object.keys(members),
       ).get(memberName.toLowerCase());
     }
@@ -152,16 +152,4 @@ export class Catalog {
     }
     return lookup;
   }
-}
-
-const catalogs = new WeakMap<object, Catalog>();
-
-/** Shared Catalog per index object, so name lookups are built once. */
-export function catalogFor(index: RootIndex): Catalog {
-  let catalog = catalogs.get(index);
-  if (!catalog) {
-    catalog = new Catalog(index);
-    catalogs.set(index, catalog);
-  }
-  return catalog;
 }

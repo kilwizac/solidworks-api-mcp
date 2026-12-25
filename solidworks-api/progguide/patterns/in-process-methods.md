@@ -29,251 +29,150 @@ In general:
 
 The following unmanaged C++ code example uses the flag, useInProcessMethod, to switch between the in-process method, IView::IGetCThreads, and the global method, IView::GetCThreads:
 
+```
 STDMETHODIMP CCTDemo::ToolbarCallback0(void)
-
 {
+            CComPtr<IModelDoc2> swModel;
+            iSwApp->get_IActiveDoc2(&swModel);
+            CComQIPtr<IDrawingDoc> swDraw = swModel;
+            if (swDraw)
+            {
 
-CComPtr<IModelDoc2> swModel;
+                  CComPtr<IView> viewSheet;
+                  swDraw->IGetFirstView(&viewSheet);
+                  CComPtr<IView> viewFirst;
+                  viewSheet->IGetNextView(&viewFirst);
 
-iSwApp->get_IActiveDoc2(&swModel);
+                  if (viewFirst)
+                  {
+                        bool useInProcessMethod = false;
 
-CComQIPtr<IDrawingDoc> swDraw = swModel;
+                        ///Using IGetCThreads
+                        if (useInProcessMethod)
+                        {
+                              long count;
+                              viewFirst->GetCThreadCount(&count);
+                              if (count > 0)
+                              {
+                                    CString msg;
+                                    msg.Format(_T("Number of threads:  %d"), count);
+                                    long res0;
+                                    iSwApp->SendMsgToUser2(CComBSTR(msg),0,0,&res0);
+                                    ICThread** rawThreadArray = new ICThread*[count];
 
-if (swDraw)
+                                    viewFirst->IGetCThreads(count, rawThreadArray);
+                                    CComPtr<INote> threadCalloutNote;
+                                    rawThreadArray[0]->get_ThreadCallout(&threadCalloutNote);
+                                    if (threadCalloutNote)
+                                    {
+                                          CComBSTR noteText;
+                                          threadCalloutNote->GetText(&noteText);
+                                          CComBSTR msg(_T("Cosmetic thread callout text: "));
+                                          if (noteText != NULL)
+                                                msg.Append(noteText);
+                                          long res1;
+                                          iSwApp->SendMsgToUser2(CComBSTR(msg),0,0,&res1);
+                                    }
+                                    //Be sure to release your resources when you are finished.
+                                    for (int arrayIndex = 0; arrayIndex != count; ++arrayIndex)
+                                          rawThreadArray[arrayIndex]->Release();
+                                    delete[] rawThreadArray;
+                              }
+                              else
+                              {
+                                    long res2;
+                                    iSwApp->SendMsgToUser2(CComBSTR(_T("No threads in drawing view.")),0,0,&res2);
+                              }
+                        }
 
-{
+                        ///Using GetCThreads
+                        ///Note the use of SafeDISPATCHArray. This is a VARIANT helper class
+                        ///that was defined in a template class.
+                        else
+                        {
+                              long count;
+                              viewFirst->GetCThreadCount(&count);
+                              if (count > 0)
+                              {
+                                    VARIANT vThreads;
+                                    VariantInit(&vThreads);
+                                    viewFirst->GetCThreads(&vThreads);
+                                    SafeDISPATCHArray variantThreadArray(&vThreads);
 
-CComPtr<IView> viewSheet;
+                                    CComQIPtr<ICThread> swThread = variantThreadArray[0];
+                                    CComPtr<INote> threadCalloutNote;
+                                    swThread->get_ThreadCallout(&threadCalloutNote);
+                                    if (threadCalloutNote)
+                                    {
+                                          CComBSTR noteText;
+                                          threadCalloutNote->GetText(&noteText);
+                                          CComBSTR msg(_T("Cosmetic thread callout text: "));
+                                          if (noteText != NULL)
+                                                msg.Append(noteText);
+                                          long res1;
+                                          iSwApp->SendMsgToUser2(CComBSTR(msg),0,0,&res1);
+                                    }
+                                    //Be sure to release your resources when you are finished.
+                                    for (int arrayIndex = 0; arrayIndex != count; ++arrayIndex)
+                                          variantThreadArray[arrayIndex]->Release();
+                              }
+                              else
+                              {
+                                    long res2;
+                                    iSwApp->SendMsgToUser2(CComBSTR(_T("No threads in drawing view.")),0,0,&res2);
+                              }
+                        }
+                  }
+                  else
+                  {
+                        long res3;
+                        iSwApp->SendMsgToUser2(CComBSTR(_T("No drawing view.")),0,0,&res3);
+                  }
 
-swDraw->IGetFirstView(&viewSheet);
+            }
+            else
+            {
+                  long res4;
+                  iSwApp->SendMsgToUser2(CComBSTR(_T("No drawing.")),0,0,&res4);
+            }
 
-CComPtr<IView> viewFirst;
-
-viewSheet->IGetNextView(&viewFirst);
-
-if (viewFirst)
-
-{
-
-bool useInProcessMethod = false;
-
-///Using IGetCThreads
-
-if (useInProcessMethod)
-
-{
-
-long count;
-
-viewFirst->GetCThreadCount(&count);
-
-if (count > 0)
-
-{
-
-CString msg;
-
-msg.Format(_T("Number of threads: %d"), count);
-
-long res0;
-
-iSwApp->SendMsgToUser2(CComBSTR(msg),0,0,&res0);
-
-ICThread** rawThreadArray = new ICThread*[count];
-
-viewFirst->IGetCThreads(count, rawThreadArray);
-
-CComPtr<INote> threadCalloutNote;
-
-rawThreadArray[0]->get_ThreadCallout(&threadCalloutNote);
-
-if (threadCalloutNote)
-
-{
-
-CComBSTR noteText;
-
-threadCalloutNote->GetText(&noteText);
-
-CComBSTR msg(_T("Cosmetic thread callout text: "));
-
-if (noteText != NULL)
-
-msg.Append(noteText);
-
-long res1;
-
-iSwApp->SendMsgToUser2(CComBSTR(msg),0,0,&res1);
-
+      return S_OK;
 }
-
-//Be sure to release your resources when you are finished.
-
-for (int arrayIndex = 0; arrayIndex != count; ++arrayIndex)
-
-rawThreadArray[arrayIndex]->Release();
-
-delete[] rawThreadArray;
-
-}
-
-else
-
-{
-
-long res2;
-
-iSwApp->SendMsgToUser2(CComBSTR(_T("No threads in drawing view.")),0,0,&res2);
-
-}
-
-}
-
-///Using GetCThreads
-
-///Note the use of SafeDISPATCHArray. This is a VARIANT helper class
-
-///that was defined in a template class.
-
-else
-
-{
-
-long count;
-
-viewFirst->GetCThreadCount(&count);
-
-if (count > 0)
-
-{
-
-VARIANT vThreads;
-
-VariantInit(&vThreads);
-
-viewFirst->GetCThreads(&vThreads);
-
-SafeDISPATCHArray variantThreadArray(&vThreads);
-
-CComQIPtr<ICThread> swThread = variantThreadArray[0];
-
-CComPtr<INote> threadCalloutNote;
-
-swThread->get_ThreadCallout(&threadCalloutNote);
-
-if (threadCalloutNote)
-
-{
-
-CComBSTR noteText;
-
-threadCalloutNote->GetText(&noteText);
-
-CComBSTR msg(_T("Cosmetic thread callout text: "));
-
-if (noteText != NULL)
-
-msg.Append(noteText);
-
-long res1;
-
-iSwApp->SendMsgToUser2(CComBSTR(msg),0,0,&res1);
-
-}
-
-//Be sure to release your resources when you are finished.
-
-for (int arrayIndex = 0; arrayIndex != count; ++arrayIndex)
-
-variantThreadArray[arrayIndex]->Release();
-
-}
-
-else
-
-{
-
-long res2;
-
-iSwApp->SendMsgToUser2(CComBSTR(_T("No threads in drawing view.")),0,0,&res2);
-
-}
-
-}
-
-}
-
-else
-
-{
-
-long res3;
-
-iSwApp->SendMsgToUser2(CComBSTR(_T("No drawing view.")),0,0,&res3);
-
-}
-
-}
-
-else
-
-{
-
-long res4;
-
-iSwApp->SendMsgToUser2(CComBSTR(_T("No drawing.")),0,0,&res4);
-
-}
-
-return S_OK;
-
-}
+```
 
 A VBA programmer might hope that IView::IGetCThreads returns an array. But this in-process method returns an array only for unmanaged C++. For VBA, the in-process method returns one strongly typed object, CThread. For example:
 
+```
 Dim instance As IView
-
 Dim numCThread As Integer
-
 Dim value As CThread
 
 value = instance.IGetCThreads(numCThread)
+```
 
 To reliably obtain the complete array of CThreads, a VBA programmer (or C# or C++/CLI programmer) should always use the global method (e.g., IView::GetCThreads). For VBA, IView::GetCThreads returns a VARIANT array of CThreads. For example:
 
+```
 Option Explicit
-
 Dim instance As IView
-
 Dim vObj As Variant
-
 Dim CurrCT As SldWorks.Annotation
-
 Dim value As Variant
 
 Sub main()
-
 Set swApp = Application.SldWorks
-
 Set swModel = swApp.GetFirstDocument
-
 Set instance = swModel.ActiveView
 
 value = instance.GetCThreads
-
 If Not value Is Nothing Then
-
-For i = 0 to UBound(value)
-
-Set CurrCT = value(i)
-
-Debug.Print CurrCT.GetName
-
-Next i
-
+        For i = 0 to UBound(value)
+            Set CurrCT = value(i)
+            Debug.Print CurrCT.GetName
+        Next i
 End If
-
 End Sub
+```
 
 For more information about using smart pointers with container classes, see STL Container Classes and Smart Pointers.
 

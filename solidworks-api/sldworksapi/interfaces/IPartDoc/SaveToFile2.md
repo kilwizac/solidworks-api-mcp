@@ -32,4 +32,4 @@ True if the save is successful, false if not
 
 ## Availability
 
-SOLIDWORKS 2004 SP2 and later
+SOLIDWORKS 2004 SP2, Revision Number 12.2

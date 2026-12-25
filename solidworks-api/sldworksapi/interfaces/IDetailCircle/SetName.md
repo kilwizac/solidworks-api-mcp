@@ -33,7 +33,7 @@ If setting the name of a feature, then the new name must be unique in the Featur
 
 ## Availability
 
-SOLIDWORKS 2004 SP1 and later
+SOLIDWORKS 2004 SP1, Revision Number 12.1
 
 ## See Also
 

@@ -8,6 +8,8 @@ categories: [documents]
 
 Document Properties > Centerlines/Center Marks
 
+[Picture on the help page: DP_CenterlinesCenterMarks.gif]
+
 | Setting | Get/Set Methods | Return Value or <Value> | Comments |
 |---|---|---|---|
 | Centerlines - Centerline extension | IModelDocExtension::GetUserPreferenceDouble(swUserPreferenceDoubleValue_e.swDetailingCenterlineExtension, swUserPreferenceOption_e.swDetailingNoOptionSpecified); IModelDocExtension::SetUserPreferenceDouble(swUserPreferenceDoubleValue_e.swDetailingCenterlineExtension, swUserPreferenceOption_e.swDetailingNoOptionSpecified, <Value>) | Double value in meters | Specifies length to extend the centerline beyond section geometry when in a drawing view |

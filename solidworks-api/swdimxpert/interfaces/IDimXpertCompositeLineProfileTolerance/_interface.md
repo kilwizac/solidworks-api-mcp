@@ -17,7 +17,7 @@ You can access more general geometric tolerance information using IDimXpertToler
 
 ## Examples
 
-- [Get DimXpert Features and Annotations Example (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Features_and_Annotations_in_a_Model_Example_CSharp.htm)
+- [Get DimXpert Features and Annotations Example (C#)](https://help.solidworks.com/2026/english/api/swdimxpertapi/Get_DimXpert_Features_and_Annotations_in_a_Model_Example_CSharp.htm)
 
 ## Accessors
 

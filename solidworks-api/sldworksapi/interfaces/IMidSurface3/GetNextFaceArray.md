@@ -47,7 +47,7 @@ Call IMidSurface3::GetFirstFaceArray to get the first face from the original pai
 
 ## Availability
 
-SOLIDWORKS 2009 SP0 and later
+SOLIDWORKS 2009 FCS, Revision Number 17.0
 
 ## See Also
 

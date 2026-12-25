@@ -43,7 +43,7 @@ Use Wikipedia to learn more about Euler's angles.
 
 ## Availability
 
-SOLIDWORKS 2024 SP1 and later
+SOLIDWORKS 2024 SP01, Revision Number 32.1
 
 ## See Also
 

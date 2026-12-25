@@ -6,7 +6,7 @@ returns: void
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories: [parts]
+categories: [documents]
 ---
 
 # IModelDoc.IRelease3rdPartyStorage

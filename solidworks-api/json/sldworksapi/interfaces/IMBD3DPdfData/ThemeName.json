@@ -18,6 +18,7 @@
  "parameters": [],
  "returns": "Path and file name of the theme",
  "remarks": "You can also get or set the SOLIDWORKS MBD 3D PDF path for a theme using:\n- SOLIDWORKS API. Call:\n  - ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swFileLocationsThemeFolder) or\n  - ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swFileLocationsThemeFolder, <Value>)\n- SOLIDWORKS Design user interface. Click Tools > System Options > File Locations > 3D PDF Themes in Show folders for.",
+ "availability": "SOLIDWORKS 2016 FCS, Revision Number 24.0",
  "examples": [
   {
    "title": "Publish Text and Custom Properties from Theme to MBD 3D PDF (C#)",

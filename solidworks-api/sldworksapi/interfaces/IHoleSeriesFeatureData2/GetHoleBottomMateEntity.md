@@ -30,7 +30,7 @@ Entity to which the bottom of the hole is mated
 
 ## Availability
 
-SOLIDWORKS 2014 SP0 and later
+SOLIDWORKS 2014 FCS, Revision Number 22.0
 
 ## See Also
 

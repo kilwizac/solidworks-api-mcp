@@ -29,31 +29,24 @@ If the model document does not have an externally referenced document, a NULL st
 
 This example shows how to get the names of any externally referenced document for the open model.
 
+```
 '------------------------------------------
-
 Option Explicit
-
 Sub main()
+    Dim swApp                   As SldWorks.SldWorks
+    Dim swModel                 As SldWorks.ModelDoc2
 
-Dim swApp As SldWorks.SldWorks
-
-Dim swModel As SldWorks.ModelDoc2
-
-Set swApp = Application.SldWorks
-
-Set swModel = swApp.ActiveDoc
-
-Debug.Print "File = " & swModel.GetPathName
-
-Debug.Print " ExtRefName = " & swModel.GetExternalReferenceName
-
+    Set swApp = Application.SldWorks
+    Set swModel = swApp.ActiveDoc
+    Debug.Print "File = " & swModel.GetPathName
+    Debug.Print "  ExtRefName = " & swModel.GetExternalReferenceName
 End Sub
-
 '------------------------------------------
+```
 
 ## Availability
 
-SOLIDWORKS 2001Plus SP0 and later
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
 
 ## See Also
 
