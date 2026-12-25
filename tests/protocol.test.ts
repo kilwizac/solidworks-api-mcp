@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import path from "node:path";
 
 import { afterEach, describe, expect, it, vi } from "vitest";
 
@@ -181,13 +182,12 @@ describe("tools/call", () => {
   });
 
   it("turns exceptions into tool errors that don't tell where the data is", () => {
-    const file = `${store.root}/json/sldworksapi/interfaces/IFoo/Bar.json`;
     vi.spyOn(store, "search").mockImplementation(() => {
-      throw new Error(`cannot open ${file}`);
+      throw new Error(`cannot open ${path.join(store.root, "json")}`);
     });
     const { isError, payload } = session.call("solidworks_search_api", { query: "bar" });
     expect(isError).toBe(true);
-    expect(payload).toEqual({ error: "Internal error", message: "cannot open json/sldworksapi/interfaces/IFoo/Bar.json" });
+    expect(payload).toEqual({ error: "Internal error", message: "cannot open json" });
   });
 });
 
