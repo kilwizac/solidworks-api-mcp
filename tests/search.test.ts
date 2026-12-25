@@ -20,6 +20,7 @@ describe("stem", () => {
   });
 
   it("leaves short words, words ending in ss/us/is, and alphanumerics alone", () => {
+    expect(stem("drawings")).toBe("drawing");
     for (const word of ["id", "ids", "mass", "status", "analysis", "id2", "3d"]) {
       expect(stem(word)).toBe(word);
     }
@@ -292,6 +293,34 @@ describe.skipIf(!fs.existsSync(dataRoot))("ranking on the real corpus", () => {
     ["FeatureExtrusion", 5, "IFeatureManager.FeatureExtrusion3"],
   ])("%s -> top %i includes %s", (query, count, expected) => {
     expect(top(query, count)).toContain(expected);
+  });
+
+  it("answers most everyday questions within five hits", () => {
+    // Questions as people ask them, with every page that would be a good answer.
+    // When tuning the ranking, compare these counts before and after.
+    const questions = Object.entries(
+      JSON.parse(fs.readFileSync(new URL("./fixtures/search-questions.json", import.meta.url), "utf8")) as Record<
+        string,
+        string[]
+      >,
+    );
+    const answered = (count: number) =>
+      questions.filter(([query, answers]) => top(query, count).some((id) => answers.includes(id))).length;
+    expect(questions.flatMap(([, answers]) => answers).filter((id) => !store.resolve_page(id))).toEqual([]);
+    expect(answered(1) / questions.length).toBeGreaterThanOrEqual(0.6);
+    expect(answered(5) / questions.length).toBeGreaterThanOrEqual(0.84);
+  });
+
+  it.each([
+    ["how do I get the sketch manager", "ISketchManager"],
+    ["custom property manager", "ICustomPropertyManager"],
+    ["selection manager", "ISelectionMgr"],
+  ])("finds the interface named in words by %s", (query, expected) => {
+    expect(top(query, 1)).toEqual([expected]);
+  });
+
+  it("leads from an obsolete name to the member that replaced it", () => {
+    expect(top("add mate", 5)).toContain("IAssemblyDoc.CreateMate");
   });
 
   it("respects filters on the real corpus", () => {

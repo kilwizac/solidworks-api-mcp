@@ -1,18 +1,17 @@
 import path from "node:path";
 
 import { catalogFor, type Catalog } from "./catalog";
-import { exampleUrl, type DataStoreLike } from "./store";
-import { isObsolete } from "./search";
+import { currentReplacements, isObsolete } from "./obsolete";
+import { describeExamples, exampleUrl, helpUrl, joinProse, renderJsonPage, renderPage } from "./render";
+import type { DataStoreLike } from "./store";
 import { suggestNames } from "./suggest";
 import type { DocFormat, SearchDocument, SearchResult, ToolDefinition } from "./types";
 import {
   asRecord,
   getString,
-  isExamplePage,
   load_json,
   parse_limit,
   read_text,
-  tidySignature,
 } from "./util";
 
 export type ToolArguments = Record<string, unknown>;
@@ -362,7 +361,7 @@ function paginate<T>(
 }
 
 function oneLine(text: unknown): string {
-  return getString(text).replace(/\s+/g, " ").trim();
+  return joinProse(getString(text)).replace(/\s+/g, " ");
 }
 
 function isMarkdownTableSeparator(cols: string[]): boolean {
@@ -374,6 +373,7 @@ interface MemberDetails {
   type: string;
   summary: string;
   obsolete?: true;
+  superseded_by?: string[];
 }
 
 interface EnumValue {
@@ -423,48 +423,8 @@ function enumValuesFromMarkdown(content: string): EnumValue[] {
   return values;
 }
 
-/** A document as reported to the client, without its (large, noisy) keyword list unless `verbose`. */
-function slimDoc(doc: Record<string, unknown>, verbose: boolean): Record<string, unknown> {
-  const { keywords, ...rest } = doc;
-  // Markdown pages are indexed relative to their docset; report them relative to the data root.
-  if (typeof rest.path === "string" && !rest.path.startsWith("json/")) {
-    rest.path = `${getString(rest.docset)}/${rest.path}`;
-  }
-  return verbose ? { ...rest, keywords } : rest;
-}
-
-function slimResults(results: SearchResult[], verbose: boolean): SearchResult[] {
-  return results.map((hit) => ({ ...hit, doc: slimDoc(hit.doc, verbose) }));
-}
-
 /** Event handler pages (`DPartDocEvents_...EventHandler`), listed after the interfaces proper. */
 const EVENT_HANDLER_RE = /^D\w+Events_/;
-
-/** A member page with its signature on one line. */
-function tidyMarkdown(content: string): string {
-  return content.replace(
-    /(## Signature(?:\r?\n)+```\w*\r?\n)([\s\S]*?)(\r?\n```)/,
-    (_match, open: string, signature: string, close: string) => open + tidySignature(signature) + close,
-  );
-}
-
-/**
- * A member page's example entry, with the address of its help page and its code
- * when we have it. Null for entries that are really links to other API pages.
- */
-function describeExample(entry: unknown): Record<string, unknown> | null {
-  const { href, code_blocks: code, ...rest } = asRecord(entry);
-  const hasCode = Array.isArray(code) && code.length > 0;
-  const isPage = isExamplePage(href);
-  if (typeof href === "string" && !isPage && !hasCode) {
-    return null;
-  }
-  return {
-    ...rest,
-    ...(isPage ? { url: exampleUrl(href) } : {}),
-    ...(hasCode ? { code_blocks: code } : {}),
-  };
-}
 
 const _lowercasedExampleMaps = new WeakMap<object, Map<string, string[]>>();
 
@@ -565,6 +525,38 @@ export class SolidWorksTools {
     return undefined;
   }
 
+  /** Marks an obsolete page as such, with the current ones to use instead. */
+  private status(doc: SearchDocument | undefined): { obsolete?: true; superseded_by?: string[] } {
+    if (!doc || !isObsolete(getString(doc.summary))) {
+      return {};
+    }
+    const replacements = currentReplacements(doc, (id) => this.store.resolve_page?.(id)?.doc);
+    return { obsolete: true, ...(replacements.length > 0 ? { superseded_by: replacements } : {}) };
+  }
+
+  /** What to say about a page next to its content: whether it is obsolete, and where it is published. */
+  private pageFacts(doc: SearchDocument | undefined): Record<string, unknown> {
+    const url = doc && helpUrl(doc);
+    return { ...this.status(doc), ...(url ? { url } : {}) };
+  }
+
+  /** A document as reported to the client, without its (large, noisy) keyword list unless `verbose`. */
+  private slimDoc(doc: SearchDocument, verbose: boolean): Record<string, unknown> {
+    const { keywords, ...rest } = doc;
+    // Markdown pages are indexed relative to their docset; report them relative to the data root.
+    if (typeof rest.path === "string" && !rest.path.startsWith("json/")) {
+      rest.path = `${getString(rest.docset)}/${rest.path}`;
+    }
+    if (typeof rest.summary === "string") {
+      rest.summary = oneLine(rest.summary);
+    }
+    return { ...rest, ...this.status(doc), ...(verbose ? { keywords } : {}) };
+  }
+
+  private slimResults(results: SearchResult[], verbose: boolean): Array<Record<string, unknown>> {
+    return results.map((hit) => ({ ...hit, doc: this.slimDoc(hit.doc, verbose) }));
+  }
+
   /** A doc file's location relative to the data root, so local directory layout stays private. */
   private displayPath(fullPath: string): string {
     return path.relative(this.store.root, fullPath).split(path.sep).join("/");
@@ -603,7 +595,13 @@ export class SolidWorksTools {
     const format = asDocFormat(args.format, "markdown");
     const catalog = this.catalog(format);
     const docset = str(args.docset) && this.docsetArg(args.docset, "", catalog);
-    const interfaceName = str(args.interface);
+    const requested = str(args.interface);
+    const interfaceName =
+      requested &&
+      ((docset ? [docset] : catalog.docsets())
+        .map((name) => catalog.findInterface(name, requested)?.name)
+        .find((name) => name !== undefined) ??
+        requested);
     const categories = strings(args.categories).map((category) => category.trim().toLowerCase());
 
     const results = this.store.search_api_scored(query, {
@@ -621,7 +619,7 @@ export class SolidWorksTools {
         : undefined;
     return {
       total: results.length,
-      results: slimResults(page, args.verbose === true),
+      results: this.slimResults(page, args.verbose === true),
       ...more,
       ...(note ? { note } : {}),
     };
@@ -634,7 +632,7 @@ export class SolidWorksTools {
       return null;
     }
     const raw = read_text(found.path);
-    const content = found.doc.type === "interface" ? this.withMembers(found.doc, raw) : tidyMarkdown(raw);
+    const content = found.doc.type === "interface" ? this.withMembers(found.doc, raw) : renderPage(raw);
     return { ...found, content };
   }
 
@@ -647,7 +645,7 @@ export class SolidWorksTools {
         name,
         type: getString(doc?.type),
         summary,
-        ...(isObsolete(summary) ? { obsolete: true } : {}),
+        ...this.status(doc),
       };
     });
   }
@@ -658,10 +656,7 @@ export class SolidWorksTools {
    */
   private withMembers(doc: SearchDocument, content: string): string {
     const members = this.memberDetails(getString(doc.docset), getString(doc.title));
-    const intro = content
-      .replace(/^common_members:.*\r?\n(?:[ \t]+-.*\r?\n)*/m, "")
-      .replace(/## Common Members[\s\S]*$/, "")
-      .trimEnd();
+    const intro = renderPage(content).replace(/## Common Members[\s\S]*$/, "").trimEnd();
     const current = members.filter((member) => !member.obsolete);
     const section = (heading: string, lines: string[]): string =>
       lines.length > 0 ? `\n\n## ${heading} (${lines.length})\n\n${lines.join("\n")}` : "";
@@ -673,7 +668,11 @@ export class SolidWorksTools {
       section("Methods", described(({ type }) => type !== "property")) +
       section(
         "Obsolete members",
-        members.filter((member) => member.obsolete).map(({ name }) => `- \`${name}\``),
+        members
+          .filter((member) => member.obsolete)
+          .map(({ name, superseded_by: instead }) =>
+            instead ? `- \`${name}\`: use ${instead.map((id) => `\`${id}\``).join(" or ")}` : `- \`${name}\``,
+          ),
       ) +
       "\n"
     );
@@ -699,6 +698,7 @@ export class SolidWorksTools {
       id: page.doc.id,
       type: page.doc.type,
       path: this.displayPath(page.path),
+      ...this.pageFacts(page.doc),
       content: content.slice(offset, end),
       ...(end < content.length ? { next_offset: end, total_chars: content.length } : {}),
     };
@@ -725,14 +725,11 @@ export class SolidWorksTools {
       interface: canonical?.interface ?? interfaceName,
       member: canonical?.member ?? memberName,
     };
-    const docPath = this.displayPath(resolvedPath);
-    if (format === "json") {
-      const data = asRecord(load_json(resolvedPath));
-      const signature =
-        typeof data.signature === "string" ? { signature: tidySignature(data.signature) } : {};
-      return { ...names, path: docPath, data: { ...data, ...signature } };
-    }
-    return { ...names, path: docPath, content: tidyMarkdown(read_text(resolvedPath)) };
+    const page = this.store.resolve_page?.(`${names.interface ?? ""}.${names.member ?? ""}`);
+    const header = { ...names, path: this.displayPath(resolvedPath), ...this.pageFacts(page?.doc) };
+    return format === "json"
+      ? { ...header, data: renderJsonPage(asRecord(load_json(resolvedPath))) }
+      : { ...header, content: renderPage(read_text(resolvedPath)) };
   }
 
   get_interface_members(args: ToolArguments): ToolResult {
@@ -887,9 +884,7 @@ export class SolidWorksTools {
         member: canonical?.member ?? memberName,
       };
       const data = asRecord(load_json(resolvedPath));
-      const examples = (Array.isArray(data.examples) ? data.examples : [])
-        .map(describeExample)
-        .filter((example) => example !== null);
+      const examples = describeExamples(Array.isArray(data.examples) ? data.examples : []);
 
       const docsByTitle = this.store.progguide_titles();
       const related: Array<Record<string, unknown>> = [];
@@ -898,7 +893,7 @@ export class SolidWorksTools {
           ? docsByTitle[title]
           : undefined;
         if (doc) {
-          related.push(slimDoc(doc, verbose));
+          related.push(this.slimDoc(doc, verbose));
         }
       }
 
@@ -921,7 +916,7 @@ export class SolidWorksTools {
       const examples = note ? [] : (this.store.search_examples?.(query) ?? []);
       const { page, more } = paginate(examples, args.offset, limit);
       return {
-        results: slimResults(results, verbose),
+        results: this.slimResults(results, verbose),
         total: examples.length,
         ...more,
         examples: page.map(({ title, page, members }) => ({

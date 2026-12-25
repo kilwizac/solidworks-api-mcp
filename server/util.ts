@@ -29,6 +29,14 @@ export function cacheKey(...parts: Array<string | undefined>): string {
   return JSON.stringify(parts.map((part) => part ?? ""));
 }
 
+/**
+ * An API name without the namespace code may put in front of it:
+ * `SolidWorks.Interop.sldworks.IModelDoc2` and VBA's `SldWorks.ModelDoc2`.
+ */
+export function stripNamespace(name: string): string {
+  return name.trim().replace(/^(?:SolidWorks\.Interop\.\w+|SldWorks|SwConst)\.(?=\w)/i, "");
+}
+
 /** Lowercased name -> canonical name, first spelling wins. */
 export function buildNameLookup(names: Iterable<string>): Map<string, string> {
   const lookup = new Map<string, string>();

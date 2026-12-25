@@ -1,3 +1,4 @@
+import { currentReplacements, isObsolete } from "./obsolete";
 import type { EnumMemberIndex, ExampleEntry, SearchDocument, SearchResult } from "./types";
 import { LruCache, asStringList, cacheKey, getString } from "./util";
 
@@ -14,7 +15,9 @@ import { LruCache, asStringList, cacheKey, getString } from "./util";
  * - Query terms also match longer words by prefix and a few domain synonyms,
  *   at reduced weight. An identifier also matches its numbered versions
  *   (`SaveAs` -> `SaveAs3`) at full weight.
- * - Members documented as obsolete rank below current ones.
+ * - Members documented as obsolete rank below current ones, and pass their
+ *   score on to the member that replaces them.
+ * - A phrase that spells out an interface ("custom property manager") finds it.
  * - An exact match on a member's name or `Interface.Member` is always on top.
  * - The titles of published examples ("Save File as PDF") are indexed on the
  *   members they use, and members used by more examples rank slightly higher.
@@ -30,28 +33,33 @@ const FIELD_WEIGHTS = {
   categories: 1,
   keywords: 0.8,
   type: 0.3,
-  examples: 2,
+  examples: 1,
 } as const;
 
 /** How strongly usage in published examples lifts a member. */
-const USAGE_WEIGHT = 0.12;
+const USAGE_WEIGHT = 0.16;
 
 const BM25_K1 = 1.2;
 const BM25_B = 0.3;
 const PREFIX_WEIGHT = 0.35;
 const SYNONYM_WEIGHT = 0.6;
+const ALIAS_WEIGHT = 0.8;
 const BRIDGE_WEIGHT = 0.7;
 const MIN_PREFIX_LENGTH = 4;
 const MAX_PREFIX_EXPANSIONS = 30;
 const MAX_PREFIX_EXTRA_CHARS = 6;
 const EXACT_NAME_BONUS = 10;
 const CONCEPT_BONUS = 12;
+const PHRASE_BONUS = 12;
+const MAX_PHRASE_WORDS = 4;
 const MAX_EXACT_NAME_MATCHES = 8;
 /** Score multiplier for members whose name is the query's words joined up ("create mate"). */
 const SPELLED_NAME_FACTOR = 1.35;
 const EXACT_QUALIFIED_BONUS = 25;
 /** Score multiplier (and exact-match bonus multiplier) for obsolete members. */
 const OBSOLETE_FACTOR = 0.5;
+/** Share of an obsolete member's score that its current replacement gets at least. */
+const REPLACEMENT_FACTOR = 0.85;
 const RESULT_CACHE_SIZE = 256;
 const MAX_CACHED_RESULTS = 200;
 
@@ -62,6 +70,11 @@ const STOPWORDS = new Set([
   "would", "you", "your", "about", "also", "any", "been", "between", "but", "each", "has", "have",
   "if", "its", "not", "one", "than", "their", "them", "then", "these", "those", "two", "was",
   "were", "will",
+]);
+
+/** Stopwords that also occur inside API names (`SaveAs`, `SelectByID`), unlike "I", "the" or "how". */
+const NAME_STOPWORDS = new Set([
+  "and", "as", "at", "by", "for", "from", "in", "into", "is", "not", "of", "on", "or", "to", "with",
 ]);
 
 /** Words treated as near-equivalent in SolidWorks API vocabulary (matched at reduced weight). */
@@ -81,14 +94,45 @@ const SYNONYM_GROUPS: string[][] = [
   ["configuration", "config"],
 ];
 
+/**
+ * What the API calls things people ask for in other words (matched at reduced
+ * weight). Only for the word as typed: "draw" is a verb, "drawing" a document.
+ */
+const EVERYDAY_WORDS: ReadonlyMap<string, readonly string[]> = new Map([
+  ["draw", ["create"]],
+  ["change", ["set"]],
+  ["modify", ["set", "edit"]],
+  ["update", ["set", "rebuild"]],
+  ["rename", ["name"]],
+  ["file", ["document"]],
+  ["message", ["msg"]],
+  ["picture", ["bitmap", "bmp"]],
+  ["image", ["bitmap", "bmp"]],
+  ["screenshot", ["bitmap", "bmp"]],
+  ["traverse", ["next", "first"]],
+  ["iterate", ["next", "first"]],
+  ["switch", ["activate", "show"]],
+  ["bom", ["bill", "materials"]],
+  ["stp", ["step"]],
+  ["igs", ["iges"]],
+]);
+
+/** Words the API abbreviates in names, by stem. */
+const ABBREVIATIONS: ReadonlyMap<string, string> = new Map([
+  ["mgr", "manager"],
+  ["doc", "document"],
+  ["config", "configuration"],
+]);
+
+/** Verbs that ask for a thing itself, so the rest of the query is its name. */
+const GENERIC_VERBS = new Set(["get", "read", "find", "access", "need"]);
+/** Verbs that ask for a member doing something, rather than for the thing named. */
+const ACTION_VERBS = new Set(["creat", "add", "insert", "draw", "mak", "set", "chang", "delet", "remov", "edit", "hid", "show"]);
+
 const WORD_RE = /[A-Za-z0-9]+/g;
 const PART_RE = /[A-Z]+(?![a-z])|[A-Z]?[a-z]+|[0-9]+/g;
-/** The docs mark superseded members with a summary like "Obsolete. Superseded by ...". */
-const OBSOLETE_RE = /^\s*obsolete\b/i;
-
-export function isObsolete(summary: string): boolean {
-  return OBSOLETE_RE.test(summary);
-}
+/** Nouns that look like a form of a verb: a drawing is a document, not an act of drawing. */
+const UNSTEMMED = new Set(["drawing"]);
 
 /** Conservative suffix stripping: plurals, -ing, -ed, a trailing -e and -ion after ct/ss. */
 export function stem(word: string): string {
@@ -104,6 +148,9 @@ export function stem(word: string): string {
     w = w.slice(0, -2);
   } else if (w.endsWith("s") && !/(ss|us|is)$/.test(w)) {
     w = w.slice(0, -1);
+  }
+  if (UNSTEMMED.has(w)) {
+    return w;
   }
   if (w.length > 5 && w.endsWith("ing")) {
     w = w.slice(0, -3);
@@ -190,10 +237,12 @@ interface QueryVariant {
   weight: number;
 }
 
-/** One distinct query term plus identifier forms it may be part of (`#saveas` for "save as"). */
+/** One distinct query term plus other words for it and identifier forms it may be part of (`#saveas` for "save as"). */
 interface QueryTermGroup {
   term: string;
   bridges: string[];
+  /** Stems of other words for the same thing. */
+  aliases: string[];
 }
 
 /**
@@ -203,9 +252,10 @@ interface QueryTermGroup {
 function queryTermGroups(query: string): QueryTermGroup[] {
   const words = query.match(WORD_RE) ?? [];
   const groups = new Map<string, QueryTermGroup>();
-  const add = (term: string, bridges: string[]): QueryTermGroup => {
-    const group = groups.get(term) ?? { term, bridges: [] };
+  const add = (term: string, bridges: string[], aliases: readonly string[] = []): QueryTermGroup => {
+    const group = groups.get(term) ?? { term, bridges: [], aliases: [] };
     group.bridges.push(...bridges);
+    group.aliases.push(...aliases.map(stem));
     groups.set(term, group);
     return group;
   };
@@ -217,6 +267,9 @@ function queryTermGroups(query: string): QueryTermGroup[] {
     const terms = analyze(raw);
     const first = terms[0];
     if (first === undefined) {
+      if (!NAME_STOPWORDS.has(lower)) {
+        return;
+      }
       const next = words[index + 1];
       if (previous) {
         previous.group.bridges.push(`#${previous.lower}${lower}`);
@@ -226,7 +279,7 @@ function queryTermGroups(query: string): QueryTermGroup[] {
       }
       return;
     }
-    const group = add(first, pendingBridges);
+    const group = add(first, pendingBridges, EVERYDAY_WORDS.get(lower));
     pendingBridges = [];
     for (const term of terms.slice(1)) {
       add(term, []);
@@ -241,6 +294,15 @@ function queryTermGroups(query: string): QueryTermGroup[] {
     }
   }
   return Array.from(groups.values());
+}
+
+/** The words of a name or phrase as one key, whatever abbreviation or version of the name is used. */
+function phraseKey(terms: readonly string[]): string {
+  return terms
+    .filter((term) => !term.startsWith("#") && !/^\d+$/.test(term))
+    .map((term) => ABBREVIATIONS.get(term) ?? term)
+    .join(" ")
+    .replace(/ featur data$/, "");
 }
 
 function pushIndexed<T>(map: Map<string, T[]>, key: string, value: T): void {
@@ -292,8 +354,12 @@ export class SearchEngine {
   private readonly byName = new Map<string, number[]>();
   private readonly byQualifiedName = new Map<string, number[]>();
   private readonly byConcept = new Map<string, number[]>();
+  /** Interfaces by the stems of their words: `mass property` -> IMassProperty, IMassProperty2. */
+  private readonly byPhrase = new Map<string, number[]>();
   private readonly byUnversionedName = new Map<string, number[]>();
   private readonly byEnumMember = new Map<string, { doc: number; member: string; value: string }>();
+  /** Obsolete documents and the current ones that replace them. */
+  private readonly replacements = new Map<number, number[]>();
   private readonly usage: Float64Array;
   private readonly cache = new LruCache<string, readonly SearchResult[]>(RESULT_CACHE_SIZE);
 
@@ -377,6 +443,9 @@ export class SearchEngine {
         // `ISketchManager` / `IBody2` are the pages for the concepts "sketch manager" / "body".
         if (this.types[index] === "interface" && /^I[A-Z]/.test(title)) {
           pushIndexed(this.byConcept, nameKey.slice(1).replace(/\d+$/, ""), index);
+          if (this.obsolete[index] === 0) {
+            pushIndexed(this.byPhrase, phraseKey(titleTerms), index);
+          }
         }
       }
       if (this.types[index] === "enum") {
@@ -385,6 +454,8 @@ export class SearchEngine {
         }
       }
     });
+
+    this.linkReplacements();
 
     const averageLength = count > 0 ? totalLength / count : 1;
     for (let index = 0; index < count; index += 1) {
@@ -397,6 +468,18 @@ export class SearchEngine {
     }
     this.stemVocabulary.sort();
     this.identifierVocabulary.sort();
+  }
+
+  private linkReplacements(): void {
+    const byId = new Map(this.docs.map((doc, index) => [getString(doc.id).toLowerCase(), index] as const));
+    for (const [index, doc] of this.docs.entries()) {
+      if (this.obsolete[index] === 1) {
+        const current = currentReplacements(doc, (id) => this.docs[byId.get(id.toLowerCase()) ?? -1]);
+        if (current.length > 0) {
+          this.replacements.set(index, current.map((id) => byId.get(id.toLowerCase()) as number));
+        }
+      }
+    }
   }
 
   get size(): number {
@@ -502,6 +585,17 @@ export class SearchEngine {
       }
     }
 
+    // What matches an obsolete member is usually after the one that replaced it.
+    for (const doc of touched) {
+      for (const current of this.replacements.get(doc) ?? []) {
+        if (!allowed || allowed[current] === 1) {
+          const inherited = ((finalScores.get(doc) as number) / OBSOLETE_FACTOR) * REPLACEMENT_FACTOR;
+          finalScores.set(current, Math.max(finalScores.get(current) ?? 0, inherited));
+        }
+      }
+    }
+
+    this.applyPhrases(queryGroups, finalScores, allowed);
     this.applyExactMatches(query, finalScores, allowed);
     const enumMatches = this.applyEnumMembers(query, finalScores, allowed);
 
@@ -515,6 +609,32 @@ export class SearchEngine {
           ...(matched ? { matched_members: matched } : {}),
         };
       });
+  }
+
+  /** Lifts the interface a query names in words: "custom property manager" -> ICustomPropertyManager. */
+  private applyPhrases(
+    groups: readonly QueryTermGroup[],
+    scores: Map<number, number>,
+    allowed: Uint8Array | null,
+  ): void {
+    const terms = groups.map(({ term }) => term).filter((term) => !term.startsWith("#"));
+    if (terms.some((term) => ACTION_VERBS.has(term))) {
+      return;
+    }
+    const subject = terms.filter((term) => !GENERIC_VERBS.has(term));
+    for (let length = Math.min(MAX_PHRASE_WORDS, subject.length); length >= 2; length -= 1) {
+      for (let start = 0; start + length <= subject.length; start += 1) {
+        const docs = this.byPhrase.get(phraseKey(subject.slice(start, start + length))) ?? [];
+        for (const doc of docs) {
+          if (!allowed || allowed[doc] === 1) {
+            scores.set(doc, (scores.get(doc) ?? 0) + (PHRASE_BONUS * length) / subject.length);
+          }
+        }
+        if (docs.length > 0) {
+          return;
+        }
+      }
+    }
   }
 
   /** Puts the enums that define members named in the query (`swDocPART`) on top. */
@@ -602,8 +722,9 @@ export class SearchEngine {
     }
   }
 
-  private variantsFor({ term, bridges }: QueryTermGroup): QueryVariant[] {
+  private variantsFor({ term, bridges, aliases }: QueryTermGroup): QueryVariant[] {
     const variants: QueryVariant[] = [{ term, weight: 1 }];
+    variants.push(...aliases.map((alias) => ({ term: alias, weight: ALIAS_WEIGHT })));
     if (term.startsWith("#")) {
       // `#featureextrusion` also means FeatureExtrusion2, FeatureExtrusion3, ...
       variants.push(...this.versionedForms(term));

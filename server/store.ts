@@ -12,14 +12,15 @@ import type {
   SearchIndex,
   SearchResult,
 } from "./types";
-import { asRecord, asStringList, getString, load_json, parse_limit, resolve_within_root } from "./util";
-
-const EXAMPLE_PAGE_BASE = "https://help.solidworks.com/2025/english/api/sldworksapi/";
-
-/** Where an example's help page (`Save_File_Example_VB.htm`) is published. */
-export function exampleUrl(page: string): string {
-  return EXAMPLE_PAGE_BASE + encodeURI(page);
-}
+import {
+  asRecord,
+  asStringList,
+  getString,
+  load_json,
+  parse_limit,
+  resolve_within_root,
+  stripNamespace,
+} from "./util";
 
 export const _EXAMPLE_MEMBER_RE = /^- `([^`]+)`/;
 
@@ -53,7 +54,7 @@ export interface DataStoreLike {
   ): string | null;
   resolve_enum_path(enumName: string | undefined, docset: string, format: DocFormat): string | null;
   search_api_scored(query: string, options?: SearchOptions): SearchResult[];
-  /** Optional: the document with this search-hit id (any capitalization) and its markdown file. */
+  /** Optional: the document with this search-hit id (or a variant spelling of it) and its markdown file. */
   resolve_page?(id: string): { doc: SearchDocument; path: string } | null;
   /** Optional: ids to suggest from when `resolve_page` finds nothing. */
   page_ids?(): string[];
@@ -125,8 +126,15 @@ export class DataStore implements DataStoreLike {
     return this._pages;
   }
 
+  /** Also accepts `IFoo::Bar`, a namespace in front, and names without their `I`, as in VBA. */
+  private find_page(id: string): SearchDocument | undefined {
+    const pages = this.pages();
+    const bare = stripNamespace(id).replace("::", ".").toLowerCase();
+    return pages.get(id.trim().toLowerCase()) ?? pages.get(bare) ?? pages.get(`i${bare}`) ?? pages.get(`${bare}_e`);
+  }
+
   resolve_page(id: string): { doc: SearchDocument; path: string } | null {
-    const doc = this.pages().get(id.trim().toLowerCase());
+    const doc = this.find_page(id);
     const file = this._full_doc_path(getString(doc?.path), getString(doc?.docset), "markdown");
     return doc && file ? { doc, path: file } : null;
   }

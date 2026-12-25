@@ -1,5 +1,5 @@
 import type { InterfaceIndexEntry, RootIndex } from "./types";
-import { asRecord, buildNameLookup, cacheKey, getString, hasOwn } from "./util";
+import { asRecord, buildNameLookup, cacheKey, getString, hasOwn, stripNamespace } from "./util";
 
 type NameLookup = Map<string, string>;
 
@@ -59,9 +59,10 @@ export class Catalog {
     if (hasOwn(interfaces, name) && interfaces[name]) {
       resolved = name;
     } else {
-      resolved = this.lookup(this.interfaceLookups, docset, () => Object.keys(interfaces)).get(
-        name.toLowerCase(),
-      );
+      const lookup = this.lookup(this.interfaceLookups, docset, () => Object.keys(interfaces));
+      const bare = stripNamespace(name).toLowerCase();
+      // VBA code and the type library's classes leave out the I: `ModelDoc2` is IModelDoc2.
+      resolved = lookup.get(bare) ?? lookup.get(`i${bare}`);
     }
     const entry = resolved !== undefined ? interfaces[resolved] : undefined;
     return resolved !== undefined && entry ? { name: resolved, entry } : null;
@@ -81,6 +82,8 @@ export class Catalog {
     if (!found || !memberName) {
       return null;
     }
+    // Accept a member spelled with its interface, `IModelDocExtension::SelectByID2`.
+    memberName = memberName.trim().replace(/^.*(?:::|\.)(?=\w+$)/, "");
     const members = asRecord(found.entry.members);
     let resolved: string | undefined;
     if (hasOwn(members, memberName) && members[memberName]) {
@@ -125,9 +128,9 @@ export class Catalog {
     if (hasOwn(enums, name) && getString(enums[name])) {
       resolved = name;
     } else {
-      resolved = this.lookup(this.enumLookups, docset, () => Object.keys(enums)).get(
-        name.toLowerCase(),
-      );
+      const lookup = this.lookup(this.enumLookups, docset, () => Object.keys(enums));
+      const bare = stripNamespace(name).toLowerCase();
+      resolved = lookup.get(bare) ?? lookup.get(`${bare}_e`);
     }
     const file = resolved !== undefined ? getString(enums[resolved]) : "";
     return resolved !== undefined && file ? { name: resolved, file } : null;
