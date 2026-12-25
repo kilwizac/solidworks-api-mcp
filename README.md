@@ -2,6 +2,8 @@
 
 An [MCP](https://modelcontextprotocol.io) server that gives an AI assistant search and lookup access to the SOLIDWORKS 2026 API documentation in this repository: about 15,000 pages on interfaces, methods, properties, events, enums and settings, the programming guide, and the release notes since 2013. It can also check code against that documentation.
 
+> This is an independent project. It is not affiliated with, endorsed by or supported by Dassault Systèmes. SOLIDWORKS is a trademark of Dassault Systèmes SolidWorks Corporation.
+
 ## Features
 
 - **Relevance-ranked search** over the whole corpus. Understands API names (`SelectByID2`, `IModelDocExtension.SelectByID2`), descriptions (`how do I create an extrusion feature`) and word variants. See [Search](#search).
@@ -156,3 +158,9 @@ solidworks-api-mcp/
 |- tests/
 `- bin/solidworks-mcp            starts the server
 ```
+
+## License
+
+The code is released under the [MIT License](LICENSE).
+
+The license does not cover the documentation text in `solidworks-api/`. It comes from the public SOLIDWORKS API help and belongs to Dassault Systèmes; the server gives the address of the original with every page.
