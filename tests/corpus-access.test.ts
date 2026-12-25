@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 
 import { describe, expect, it } from "vitest";
@@ -157,6 +158,23 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
   ])("ranks the usual member for the task %s in the top 10", (query, expected) => {
     expect(search({ query }).results.map(({ doc }) => doc.id)).toContain(expected);
   });
+});
+
+it("joins signatures in pages checked out with CRLF line endings", () => {
+  const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), "sw-mcp-crlf-"));
+  try {
+    const page = "## Signature\n\n```csharp\nSystem.Boolean Bar( \n   System.String\nName\n)\n```\n";
+    fs.mkdirSync(path.join(dataRoot, "sldworksapi"));
+    fs.writeFileSync(path.join(dataRoot, "sldworksapi", "Bar.md"), page.replaceAll("\n", "\r\n"));
+    fs.writeFileSync(
+      path.join(dataRoot, "_search_index.json"),
+      JSON.stringify({ documents: [{ id: "IFoo.Bar", path: "Bar.md", docset: "sldworksapi" }] }),
+    );
+    const { content } = new SolidWorksTools(new DataStore(dataRoot)).get_page({ id: "IFoo.Bar" });
+    expect(content).toContain("System.Boolean Bar(System.String Name)");
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
+  }
 });
 
 describe("validateArguments", () => {

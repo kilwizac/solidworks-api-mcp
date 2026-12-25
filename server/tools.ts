@@ -385,7 +385,7 @@ const EVENT_HANDLER_RE = /^D\w+Events_/;
 /** A member page with its signature on one line. */
 function tidyMarkdown(content: string): string {
   return content.replace(
-    /(## Signature\r?\n+```\w*\r?\n)([\s\S]*?)(\r?\n```)/,
+    /(## Signature(?:\r?\n)+```\w*\r?\n)([\s\S]*?)(\r?\n```)/,
     (_match, open: string, signature: string, close: string) => open + tidySignature(signature) + close,
   );
 }
