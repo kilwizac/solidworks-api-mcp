@@ -60,7 +60,7 @@ export interface DataStoreLike {
   /** Optional: every category documents are tagged with. */
   categories?(): string[];
   /** Optional: published examples whose title matches the query, best first. */
-  search_examples?(query: string, limit: number): ExampleEntry[];
+  search_examples?(query: string): ExampleEntry[];
   /** Optional: pre-build lazy structures so the first query is fast. */
   warmup?(): void;
 }
@@ -142,13 +142,13 @@ export class DataStore implements DataStoreLike {
     return this._categories;
   }
 
-  search_examples(query: string, limit: number): ExampleEntry[] {
+  search_examples(query: string): ExampleEntry[] {
     const examples = this.examples();
     this._example_engine ??= new SearchEngine(
       examples.map(({ title }, position) => ({ title, type: "example", position })),
     );
     return this._example_engine
-      .search(query, {}, limit)
+      .search(query)
       .flatMap(({ doc }) => examples[Number(doc.position)] ?? []);
   }
 

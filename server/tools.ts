@@ -2,8 +2,9 @@ import path from "node:path";
 
 import { catalogFor, type Catalog } from "./catalog";
 import { exampleUrl, type DataStoreLike } from "./store";
+import { isObsolete } from "./search";
 import { suggestNames } from "./suggest";
-import type { DocFormat, SearchResult, ToolDefinition } from "./types";
+import type { DocFormat, SearchDocument, SearchResult, ToolDefinition } from "./types";
 import {
   asRecord,
   getString,
@@ -27,6 +28,7 @@ const MAX_SEARCH_LIMIT = 50;
 const MAX_RELATED_LIMIT = 100;
 const MAX_EXAMPLES_LIMIT = 50;
 const MAX_LIST_LIMIT = 1000;
+const DEFAULT_DETAILS_LIMIT = 100;
 const DEFAULT_ENUM_LIMIT = 200;
 const MAX_ENUM_LIMIT = 1000;
 const MAX_PAGE_CHARS = 40_000;
@@ -87,6 +89,12 @@ function limitProperty(what: string, defaultValue: number, maximum: number) {
   } as const;
 }
 
+const OFFSET_PROPERTY = {
+  type: "integer",
+  minimum: 0,
+  description: "How many to skip (default 0). Pass the previous response's next_offset to continue.",
+} as const;
+
 const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
   {
     name: "solidworks_search_api",
@@ -95,7 +103,8 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
       "Search the SolidWorks API docs by keywords, a natural-language description, or part of an API name " +
       "('SelectByID2', 'IModelDocExtension.SelectByID2', 'create extrusion feature'). Returns ranked hits " +
       "(id, type, interface, title, summary, path). Start here when you don't know the exact interface or member, " +
-      "then pass a hit's id to solidworks_get_page for the full page. Enum members ('swDocPART') find their enum.",
+      "then pass a hit's id to solidworks_get_page for the full page. Enum members ('swDocPART') find their enum. " +
+      "'total' counts every match; pass next_offset as offset for more.",
     inputSchema: {
       type: "object",
       properties: {
@@ -113,6 +122,7 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
           description: `Only docs tagged with all of these categories: ${DOC_CATEGORIES.join(", ")}.`,
         },
         limit: limitProperty("hits", DEFAULT_SEARCH_LIMIT, MAX_SEARCH_LIMIT),
+        offset: OFFSET_PROPERTY,
         format: FORMAT_PROPERTY,
         verbose: {
           type: "boolean",
@@ -128,7 +138,8 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
     name: "solidworks_get_page",
     title: "Get documentation page",
     description:
-      "Get any documentation page by the 'id' of a search hit: a member, an interface or event handler, an enum, " +
+      "Get any documentation page by the 'id' of a search hit: a member, an interface (with a description of every " +
+      "member) or event handler, an enum, " +
       "or a programming guide such as 'API Getting Started'. Long pages come in parts; pass next_offset to continue.",
     inputSchema: {
       type: "object",
@@ -171,11 +182,28 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
   {
     name: "solidworks_get_interface_members",
     title: "List interface members",
-    description: "List the names of every member (method, property, event) of an interface.",
+    description:
+      "List every member (method, property, event) of an interface. Names only by default; with details, each " +
+      "member's kind and one-line description. Use filter to narrow large interfaces ('IModelDoc2' has 762 members).",
     inputSchema: {
       type: "object",
       properties: {
         interface: INTERFACE_PROPERTY,
+        filter: {
+          type: "string",
+          description: "Only members whose name or description contains this text (case-insensitive).",
+        },
+        details: {
+          type: "boolean",
+          description: "Return name, type, summary and whether the member is obsolete, instead of names.",
+        },
+        limit: {
+          type: "integer",
+          minimum: 1,
+          maximum: MAX_LIST_LIMIT,
+          description: `Maximum number of members (default ${DEFAULT_DETAILS_LIMIT} with details, otherwise all).`,
+        },
+        offset: OFFSET_PROPERTY,
         docset: DOCSET_PROPERTY,
         format: FORMAT_PROPERTY,
       },
@@ -199,6 +227,7 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
           description: "Only members whose name or description contains this text (case-insensitive).",
         },
         limit: limitProperty("members", DEFAULT_ENUM_LIMIT, MAX_ENUM_LIMIT),
+        offset: OFFSET_PROPERTY,
         docset: DOCSET_PROPERTY,
         format: FORMAT_PROPERTY,
       },
@@ -218,6 +247,7 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
         member: MEMBER_PROPERTY,
         docset: DOCSET_PROPERTY,
         limit: limitProperty("related members", DEFAULT_RELATED_LIMIT, MAX_RELATED_LIMIT),
+        offset: OFFSET_PROPERTY,
       },
       required: ["interface", "member"],
       additionalProperties: false,
@@ -238,6 +268,7 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
         member: MEMBER_PROPERTY,
         query: { type: "string", description: "Keywords to search the examples and programming guides." },
         limit: limitProperty("examples of each kind", DEFAULT_EXAMPLES_LIMIT, MAX_EXAMPLES_LIMIT),
+        offset: { ...OFFSET_PROPERTY, description: `Examples to skip. ${OFFSET_PROPERTY.description}` },
         docset: {
           ...DOCSET_PROPERTY,
           description: "Defaults to 'sldworksapi' for interface + member, 'progguide' for query.",
@@ -275,7 +306,9 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
           description: "What to list. Defaults to whatever the docset contains.",
         },
         filter: { type: "string", description: "Only names containing this text (case-insensitive)." },
+        details: { type: "boolean", description: "Return each name with its one-line description." },
         limit: limitProperty("names", DEFAULT_LIST_LIMIT, MAX_LIST_LIMIT),
+        offset: OFFSET_PROPERTY,
       },
       additionalProperties: false,
     },
@@ -314,8 +347,33 @@ function limitArg(value: unknown, defaultValue: number, maximum: number): number
   return Math.min(parse_limit(value, defaultValue) ?? defaultValue, maximum);
 }
 
+/** One page of `items`, with where the next one starts if there is more. */
+function paginate<T>(
+  items: readonly T[],
+  offset: unknown,
+  limit: number,
+): { page: T[]; more: { next_offset?: number } } {
+  const start = parse_limit(offset, 0) ?? 0;
+  const end = start + limit;
+  return {
+    page: items.slice(start, end),
+    more: limit > 0 && end < items.length ? { next_offset: end } : {},
+  };
+}
+
+function oneLine(text: unknown): string {
+  return getString(text).replace(/\s+/g, " ").trim();
+}
+
 function isMarkdownTableSeparator(cols: string[]): boolean {
   return cols.every((col) => /^:?-{3,}:?$/.test(col));
+}
+
+interface MemberDetails {
+  name: string;
+  type: string;
+  summary: string;
+  obsolete?: true;
 }
 
 interface EnumValue {
@@ -554,13 +612,71 @@ export class SolidWorksTools {
       doc_type: str(args.type),
       interface: interfaceName,
       categories: new Set(categories),
-      limit: limitArg(args.limit, DEFAULT_SEARCH_LIMIT, MAX_SEARCH_LIMIT),
     });
+    const limit = limitArg(args.limit, DEFAULT_SEARCH_LIMIT, MAX_SEARCH_LIMIT);
+    const { page, more } = paginate(results, args.offset, limit);
     const note =
       results.length === 0
         ? this.emptySearchNote(catalog, { docset, interface: interfaceName, categories })
         : undefined;
-    return { results: slimResults(results, args.verbose === true), ...(note ? { note } : {}) };
+    return {
+      total: results.length,
+      results: slimResults(page, args.verbose === true),
+      ...more,
+      ...(note ? { note } : {}),
+    };
+  }
+
+  /** A page's markdown as shown to readers, with every member listed on interface pages. */
+  page(id: string): { doc: SearchDocument; path: string; content: string } | null {
+    const found = this.store.resolve_page?.(id);
+    if (!found) {
+      return null;
+    }
+    const raw = read_text(found.path);
+    const content = found.doc.type === "interface" ? this.withMembers(found.doc, raw) : tidyMarkdown(raw);
+    return { ...found, content };
+  }
+
+  private memberDetails(docset: string, interfaceName: string): MemberDetails[] {
+    const names = this.catalog("markdown").memberNames(docset, interfaceName).sort();
+    return names.map((name) => {
+      const doc = this.store.resolve_page?.(`${interfaceName}.${name}`)?.doc;
+      const summary = oneLine(doc?.summary);
+      return {
+        name,
+        type: getString(doc?.type),
+        summary,
+        ...(isObsolete(summary) ? { obsolete: true } : {}),
+      };
+    });
+  }
+
+  /**
+   * The corpus lists only the first eight members of an interface, in alphabetical
+   * order, as its "common members". Lists all of them instead.
+   */
+  private withMembers(doc: SearchDocument, content: string): string {
+    const members = this.memberDetails(getString(doc.docset), getString(doc.title));
+    const intro = content
+      .replace(/^common_members:.*\r?\n(?:[ \t]+-.*\r?\n)*/m, "")
+      .replace(/## Common Members[\s\S]*$/, "")
+      .trimEnd();
+    const current = members.filter((member) => !member.obsolete);
+    const section = (heading: string, lines: string[]): string =>
+      lines.length > 0 ? `\n\n## ${heading} (${lines.length})\n\n${lines.join("\n")}` : "";
+    const described = (wanted: (member: MemberDetails) => boolean): string[] =>
+      current.filter(wanted).map(({ name, summary }) => `- \`${name}\`: ${summary}`);
+    return (
+      intro +
+      section("Properties", described(({ type }) => type === "property")) +
+      section("Methods", described(({ type }) => type !== "property")) +
+      section(
+        "Obsolete members",
+        members.filter((member) => member.obsolete).map(({ name }) => `- \`${name}\``),
+      ) +
+      "\n"
+    );
   }
 
   get_page(args: ToolArguments): ToolResult {
@@ -568,7 +684,7 @@ export class SolidWorksTools {
     if (!id) {
       return { error: "Invalid arguments", message: "id must not be blank" };
     }
-    const page = this.store.resolve_page?.(id);
+    const page = this.page(id);
     if (!page) {
       return {
         error: "Not found",
@@ -576,7 +692,7 @@ export class SolidWorksTools {
         suggestions: suggestNames(id, this.store.page_ids?.() ?? [], MAX_SUGGESTIONS),
       };
     }
-    const content = tidyMarkdown(read_text(page.path));
+    const { content } = page;
     const offset = parse_limit(args.offset, 0) ?? 0;
     const end = offset + MAX_PAGE_CHARS;
     return {
@@ -633,10 +749,31 @@ export class SolidWorksTools {
       return this.memberNotFound(catalog, docset, interfaceName, undefined);
     }
 
-    const members = Object.keys(asRecord(found.entry.members)).sort();
+    const names = Object.keys(asRecord(found.entry.members)).sort();
     const memberCount =
-      typeof found.entry.member_count === "number" ? found.entry.member_count : members.length;
-    return { interface: found.name, member_count: memberCount, members };
+      typeof found.entry.member_count === "number" ? found.entry.member_count : names.length;
+    const filter = str(args.filter)?.trim().toLowerCase();
+    const details = args.details === true;
+    const header = { interface: found.name, member_count: memberCount };
+    if (!filter && !details) {
+      const { page, more } = paginate(names, args.offset, limitArg(args.limit, names.length, MAX_LIST_LIMIT));
+      return { ...header, members: page, ...more };
+    }
+
+    const matching = this.memberDetails(docset, found.name).filter(
+      ({ name, summary }) => !filter || `${name}\n${summary}`.toLowerCase().includes(filter),
+    );
+    const { page, more } = paginate(
+      matching,
+      args.offset,
+      limitArg(args.limit, details ? DEFAULT_DETAILS_LIMIT : matching.length, MAX_LIST_LIMIT),
+    );
+    return {
+      ...header,
+      total: matching.length,
+      members: details ? page : page.map(({ name }) => name),
+      ...more,
+    };
   }
 
   get_enum_values(args: ToolArguments): ToolResult {
@@ -668,13 +805,18 @@ export class SolidWorksTools {
     const matching = filter
       ? all.filter(({ member, description }) => `${member}\n${description}`.toLowerCase().includes(filter))
       : all;
-    const values = matching.slice(0, limitArg(args.limit, DEFAULT_ENUM_LIMIT, MAX_ENUM_LIMIT));
+    const { page: values, more } = paginate(
+      matching,
+      args.offset,
+      limitArg(args.limit, DEFAULT_ENUM_LIMIT, MAX_ENUM_LIMIT),
+    );
     const undocumented = values.filter(({ value }) => value === null).length;
     return {
       enum: name,
       total: matching.length,
       values,
       truncated: matching.length > values.length,
+      ...more,
       path: docPath,
       ...(undocumented > 0
         ? {
@@ -704,11 +846,14 @@ export class SolidWorksTools {
 
     const canonical = catalog.findMember(docset, interfaceName, memberName);
     const data = asRecord(load_json(resolvedPath));
-    const related = Array.isArray(data.related) ? data.related : [];
+    const related: unknown[] = Array.isArray(data.related) ? data.related : [];
+    const { page, more } = paginate(related, args.offset, limit);
     return {
       interface: canonical?.interface ?? interfaceName,
       member: canonical?.member ?? memberName,
-      related: related.slice(0, limit),
+      total: related.length,
+      related: page,
+      ...more,
     };
   }
 
@@ -757,9 +902,12 @@ export class SolidWorksTools {
         }
       }
 
+      const { page, more } = paginate(examples, args.offset, limit);
       return {
         member: `${names.interface}.${names.member}`,
-        examples: examples.slice(0, limit),
+        total: examples.length,
+        examples: page,
+        ...more,
         related_examples: related.slice(0, limit),
       };
     }
@@ -770,10 +918,13 @@ export class SolidWorksTools {
       const results = this.store.search_api_scored(query, { docset: exampleDocset, limit });
       const note =
         results.length === 0 ? this.emptySearchNote(catalog, { docset: exampleDocset }) : undefined;
-      const examples = note ? [] : (this.store.search_examples?.(query, limit) ?? []);
+      const examples = note ? [] : (this.store.search_examples?.(query) ?? []);
+      const { page, more } = paginate(examples, args.offset, limit);
       return {
         results: slimResults(results, verbose),
-        examples: examples.map(({ title, page, members }) => ({
+        total: examples.length,
+        ...more,
+        examples: page.map(({ title, page, members }) => ({
           title,
           url: exampleUrl(page),
           members: members.slice(0, MAX_EXAMPLE_MEMBERS),
@@ -834,12 +985,17 @@ export class SolidWorksTools {
           Number(EVENT_HANDLER_RE.test(left)) - Number(EVENT_HANDLER_RE.test(right)) ||
           left.localeCompare(right, "en", { sensitivity: "base" }),
       );
+    const { page, more } = paginate(matching, args.offset, limit);
     return {
       docset,
       kind,
       total: matching.length,
-      names: matching.slice(0, limit),
-      truncated: matching.length > limit,
+      names:
+        args.details === true
+          ? page.map((name) => ({ name, summary: oneLine(this.store.resolve_page?.(name)?.doc.summary) }))
+          : page,
+      truncated: matching.length > page.length,
+      ...more,
     };
   }
 }

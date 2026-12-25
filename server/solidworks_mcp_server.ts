@@ -4,6 +4,7 @@ import readline from "node:readline";
 import { fileURLToPath } from "node:url";
 
 import { Outbox } from "./outbox";
+import { DocResources } from "./resources";
 import { validateArguments } from "./schema";
 import { _EXAMPLE_MEMBER_RE, DataStore, type DataStoreLike } from "./store";
 import { SolidWorksTools, type ToolResult } from "./tools";
@@ -23,7 +24,7 @@ const STATELESS_PROTOCOL_VERSIONS = ["2026-07-28"];
 const META_PROTOCOL_VERSION = "io.modelcontextprotocol/protocolVersion";
 const META_CLIENT_CAPABILITIES = "io.modelcontextprotocol/clientCapabilities";
 const META_SERVER_INFO = "io.modelcontextprotocol/serverInfo";
-/** The tool list only changes with a new release, so clients may keep it for an hour. */
+/** The tools and documentation only change with a new release, so clients may keep them for an hour. */
 const CACHE_HINTS = { ttlMs: 3_600_000, cacheScope: "public" } as const;
 const SERVER_NAME = "solidworks-mcp";
 const SERVER_TITLE = "SolidWorks API Documentation";
@@ -35,7 +36,8 @@ const INSTRUCTIONS =
   "solidworks_find_related and solidworks_get_examples for related members and example code. " +
   "Use solidworks_get_enum_values for sw*_e constants and solidworks_get_interface_members to see what an " +
   "interface offers. Names are case-insensitive; solidworks_list_docsets and solidworks_list_names show what " +
-  "exists. A failed lookup returns a tool error with suggestions.";
+  "exists. Lists report their total and a next_offset when there is more; pass it as offset. A failed lookup " +
+  "returns a tool error with suggestions.";
 
 const JSON_RPC_INVALID_REQUEST = -32600;
 const JSON_RPC_METHOD_NOT_FOUND = -32601;
@@ -43,6 +45,8 @@ const JSON_RPC_INVALID_PARAMS = -32602;
 const JSON_RPC_INTERNAL_ERROR = -32603;
 const JSON_RPC_PARSE_ERROR = -32700;
 const MCP_UNSUPPORTED_PROTOCOL_VERSION = -32022;
+/** Resource not found, for `initialize` clients; stateless versions use invalid params. */
+const MCP_RESOURCE_NOT_FOUND = -32002;
 
 /** A failure reported to the client as a JSON-RPC error. */
 class RpcError extends Error {
@@ -83,6 +87,8 @@ function isRequestId(value: unknown): value is JsonRpcId {
 export class MCPServer {
   readonly tools: SolidWorksTools;
   private readonly store: DataStoreLike;
+  /** Null when the store can't open pages by id. */
+  private readonly resources: DocResources | null;
   private readonly outbox: Outbox;
   /** Collects responses while a JSON-RPC batch is being handled. */
   private batchResponses: unknown[] | null = null;
@@ -90,6 +96,7 @@ export class MCPServer {
   constructor(store: DataStoreLike, outbox: Outbox = new Outbox()) {
     this.store = store;
     this.tools = new SolidWorksTools(store);
+    this.resources = store.resolve_page ? new DocResources(store, this.tools) : null;
     this.outbox = outbox;
   }
 
@@ -123,7 +130,7 @@ export class MCPServer {
       HANDSHAKE_PROTOCOL_VERSIONS[0];
     this.result(requestId, {
       protocolVersion,
-      capabilities: { tools: { listChanged: false } },
+      capabilities: { tools: { listChanged: false }, ...this.resource_capabilities() },
       serverInfo: SERVER_INFO,
       instructions: INSTRUCTIONS,
     });
@@ -160,6 +167,45 @@ export class MCPServer {
     return this.tool_result(result, typeof result.error === "string");
   }
 
+  private resource_capabilities(): Record<string, unknown> {
+    return this.resources ? { resources: {}, completions: {} } : {};
+  }
+
+  /** Answers a resource or completion request, or returns null for any other method. */
+  private resource_result(
+    method: string,
+    params: Record<string, unknown>,
+    notFoundCode: number,
+  ): Record<string, unknown> | null {
+    const { resources } = this;
+    if (!resources) {
+      return null;
+    }
+    switch (method) {
+      case "resources/list":
+        return resources.list();
+      case "resources/templates/list":
+        return resources.templates();
+      case "resources/read": {
+        const uri = typeof params.uri === "string" ? params.uri : "";
+        const result = resources.read(uri);
+        if (!result) {
+          throw new RpcError(notFoundCode, "Resource not found", { uri });
+        }
+        return result;
+      }
+      case "completion/complete": {
+        const result = resources.complete(params);
+        if (!result) {
+          throw new RpcError(JSON_RPC_INVALID_PARAMS, "Nothing to complete for this reference and argument");
+        }
+        return result;
+      }
+      default:
+        return null;
+    }
+  }
+
   /** Serves one request of a stateless protocol version (2026-07-28 and later). */
   private stateless_result(method: string, params: Record<string, unknown>): Record<string, unknown> {
     const meta = asRecord(params._meta);
@@ -189,7 +235,7 @@ export class MCPServer {
         this.scheduleWarmup();
         return complete({
           supportedVersions: STATELESS_PROTOCOL_VERSIONS,
-          capabilities: { tools: {} },
+          capabilities: { tools: {}, ...this.resource_capabilities() },
           instructions: INSTRUCTIONS,
           ...CACHE_HINTS,
         });
@@ -198,8 +244,13 @@ export class MCPServer {
         return complete({ tools: SolidWorksTools.definitions, ...CACHE_HINTS });
       case "tools/call":
         return complete(this.call_tool(params));
-      default:
-        throw new RpcError(JSON_RPC_METHOD_NOT_FOUND, "Method not found");
+      default: {
+        const result = this.resource_result(method, params, JSON_RPC_INVALID_PARAMS);
+        if (!result) {
+          throw new RpcError(JSON_RPC_METHOD_NOT_FOUND, "Method not found");
+        }
+        return complete(method.startsWith("resources/") ? { ...result, ...CACHE_HINTS } : result);
+      }
     }
   }
 
@@ -262,8 +313,13 @@ export class MCPServer {
       case "tools/call":
         this.result(requestId, this.call_tool(params));
         return;
-      default:
-        throw new RpcError(JSON_RPC_METHOD_NOT_FOUND, "Method not found");
+      default: {
+        const result = this.resource_result(method, params, MCP_RESOURCE_NOT_FOUND);
+        if (!result) {
+          throw new RpcError(JSON_RPC_METHOD_NOT_FOUND, "Method not found");
+        }
+        this.result(requestId, result);
+      }
     }
   }
 
