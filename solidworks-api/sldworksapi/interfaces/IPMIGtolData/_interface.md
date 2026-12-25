@@ -1,34 +1,29 @@
 ---
 type: interface
 interface: IPMIGtolData
-inherits: null
-description: Allows access to the Product and Manufacturing Information (PMI) for a Gtol annotation in a STEP 242 model.
-member_count: 12
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - GetFirstPoint
-  - GetFrameAtIndex
-  - GetFrameCount
-  - GetSecondPoint
-  - GetText
-  - GetTextBelowFrames
-  - InstanceCount
-  - IsComposite
+deprecated: false
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIGtolData
 
 Allows access to the Product and Manufacturing Information (PMI) for a Gtol annotation in a STEP 242 model.
 
-## Common Members
+## Remarks
 
-- `GetFirstPoint`
-- `GetFrameAtIndex`
-- `GetFrameCount`
-- `GetSecondPoint`
-- `GetText`
-- `GetTextBelowFrames`
-- `InstanceCount`
-- `IsComposite`
+This interface is valid only if IAnnotation::GetPMIType returns swPMIType_e.swPMIType_GTol.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
+## Examples
+
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
+
+## See Also
+
+- `IPMIDatumData`
+- `IPMIDimensionData`

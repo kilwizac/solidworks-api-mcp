@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swComponentResolveStatus_e
-description: States for resolving components.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swComponentResolveStatus_e

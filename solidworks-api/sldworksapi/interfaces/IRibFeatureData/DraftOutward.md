@@ -3,23 +3,11 @@ type: property
 interface: IRibFeatureData
 member: DraftOutward
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - draftoutward
-  - iribfeaturedata
-  - rib
-  - feature
-  - data
-  - draft
-  - outward
-  - boolean
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IRibFeatureData.DraftOutward
@@ -31,10 +19,3 @@ Obsolete. Superseded by IRibFeatureData2::DraftOutward.
 ```csharp
 System.Boolean DraftOutward {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

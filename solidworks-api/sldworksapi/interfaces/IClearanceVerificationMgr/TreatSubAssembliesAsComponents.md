@@ -3,25 +3,11 @@ type: property
 interface: IClearanceVerificationMgr
 member: TreatSubAssembliesAsComponents
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - treatsubassembliesascomponents
-  - iclearanceverificationmgr
-  - clearance
-  - verification
-  - mgr
-  - treat
-  - sub
-  - assemblies
-  - components
-  - boolean
-readonly: null
+since_version: 2024 SP1
+categories: [documents]
+readonly: false
 ---
 
 # IClearanceVerificationMgr.TreatSubAssembliesAsComponents
@@ -33,14 +19,15 @@ Gets or sets whether to treat subassemblies as single components for clearance v
 ```csharp
 System.Boolean TreatSubAssembliesAsComponents {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to not check clearances between components within subassemblies, false to check them
 
+## Availability
+
+SOLIDWORKS 2024 SP1 and later
+
 ## Examples
 
-- IClearanceVerificationMgr (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr)
+- [IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)

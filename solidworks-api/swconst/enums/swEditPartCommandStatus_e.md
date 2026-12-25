@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEditPartCommandStatus_e
-description: Return values during the activation of a part.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swEditPartCommandStatus_e

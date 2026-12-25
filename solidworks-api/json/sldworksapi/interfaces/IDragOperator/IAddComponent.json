@@ -1,66 +1,35 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IDragOperator",
-    "member": "IAddComponent",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "PComp",
-        "type": "Component2",
-        "description": ""
-      },
-      {
-        "name": "AppendFlag",
-        "type": "System.Boolean",
-        "description": ""
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "assemblies"
-    ],
-    "related": [
-      "IDragOperator.AddComponent"
-    ],
-    "keywords": [
-      "drag",
-      "see",
-      "also",
-      "idragoperator",
-      "components",
-      "iaddcomponent",
-      "operator",
-      "add",
-      "component",
-      "comp",
-      "component2",
-      "append",
-      "flag",
-      "boolean"
-    ]
-  },
-  "title": "IDragOperator.IAddComponent",
-  "description": "Adds a component to the list of components to drag. Overload List \" --&gt;Syntax \" --&gt;",
-  "signature": "System.Boolean IAddComponent( \n   Component2\nPComp\n,\n   System.Boolean\nAppendFlag\n)",
-  "parameters": [
-    {
-      "name": "PComp",
-      "type": "Component2",
-      "description": ""
-    },
-    {
-      "name": "AppendFlag",
-      "type": "System.Boolean",
-      "description": ""
-    }
-  ],
-  "returns": "",
-  "remarks": "Components that are constrained via mates are not considered fixed.",
-  "examples": [],
-  "related": [
-    "IDragOperator.AddComponent"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDragOperator",
+  "member": "IAddComponent",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "assemblies"
   ]
+ },
+ "title": "IDragOperator.IAddComponent",
+ "description": "Adds a component to the list of components to drag.",
+ "signature": "System.Boolean IAddComponent(Component2 PComp, System.Boolean AppendFlag)",
+ "parameters": [
+  {
+   "name": "PComp",
+   "type": "Component2",
+   "description": "Component to add to the list"
+  },
+  {
+   "name": "AppendFlag",
+   "type": "System.Boolean",
+   "description": "True to append the component to the list, false to clear the list before adding the component"
+  }
+ ],
+ "returns": "True if successful, false for failure; fixed components always return false (see Remarks)",
+ "remarks": "Components that are constrained via mates are not considered fixed.",
+ "examples": [],
+ "related": [
+  "IDragOperator.AddComponent"
+ ]
 }

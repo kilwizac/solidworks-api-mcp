@@ -3,22 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: Pitch
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IThreadFeatureData.MultipleStart
-keywords:
-  - pitch
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.Pitch
@@ -30,9 +19,6 @@ Gets or sets the pitch of the thread helix of this thread feature.
 ```csharp
 System.Double Pitch {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,13 +27,16 @@ None.
 ## Remarks
 
 Specify either a value or an equation that starts with an equal sign (=).
-This property is valid only if
-IThreadFeatureData::PitchOverride
-is set to true.
+
+This property is valid only if IThreadFeatureData::PitchOverride is set to true.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)
 
 ## See Also
 

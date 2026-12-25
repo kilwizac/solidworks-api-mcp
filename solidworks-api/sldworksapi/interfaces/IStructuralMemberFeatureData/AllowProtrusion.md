@@ -3,24 +3,11 @@ type: property
 interface: IStructuralMemberFeatureData
 member: AllowProtrusion
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - allowprotrusion
-  - istructuralmemberfeaturedata
-  - structural
-  - member
-  - feature
-  - data
-  - allow
-  - protrusion
-  - boolean
-readonly: null
+since_version: 2011 SP0
+categories: [features]
+readonly: false
 ---
 
 # IStructuralMemberFeatureData.AllowProtrusion
@@ -32,10 +19,11 @@ Gets or sets whether to allow protrusion.
 ```csharp
 System.Boolean AllowProtrusion {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to allow protrusion, false to not
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later

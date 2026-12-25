@@ -3,33 +3,10 @@ type: method
 interface: IFace2
 member: GetBody
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IFace2.IGetBody
-keywords:
-  - bodies
-  - see
-  - also
-  - ibody2
-  - faces
-  - getbody
-  - iface2
-  - face2
-  - body
-  - object
-  - create
-  - modify
-  - dome
-  - feature
-  - vb
-  - net
-  - vba
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IFace2.GetBody
@@ -41,19 +18,20 @@ Gets the body containing this face.
 ```csharp
 System.Object GetBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Body
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Create and Modify Dome Feature (C#) (Create_and_Modify_Dome_Feature_Example_CSharp.htm)
-- Create and Modify Dome Feature (VB.NET) (Create_and_Modify_Dome_Feature_Example_VBNET.htm)
-- Create and Modify Dome Feature (VBA) (Create_and_Modify_Dome_Feature_Example_VB.htm)
+- [Create and Modify Dome Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Dome_Feature_Example_CSharp.htm)
+- [Create and Modify Dome Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Dome_Feature_Example_VBNET.htm)
+- [Create and Modify Dome Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Dome_Feature_Example_VB.htm)
 
 ## See Also
 

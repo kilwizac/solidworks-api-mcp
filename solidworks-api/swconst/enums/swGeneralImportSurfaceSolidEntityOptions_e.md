@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGeneralImportSurfaceSolidEntityOptions_e
-description: Import surface solid entity options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swGeneralImportSurfaceSolidEntityOptions_e

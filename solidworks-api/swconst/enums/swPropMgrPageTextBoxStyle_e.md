@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropMgrPageTextBoxStyle_e
-description: PropertyManager page textbox styles. Bitmask.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPropMgrPageTextBoxStyle_e

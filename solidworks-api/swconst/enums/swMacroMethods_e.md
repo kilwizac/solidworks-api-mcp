@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMacroMethods_e
-description: Types of macro methods.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMacroMethods_e

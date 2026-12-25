@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBendNoteAttribute_e
-description: Bend note attributes.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swBendNoteAttribute_e

@@ -3,26 +3,11 @@ type: property
 interface: IAdvancedHoleElementData
 member: OffsetDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IAdvancedHoleElementData.OffsetReverseDirection
-  - IStraightTapElementData.Equation
-keywords:
-  - offsetdistance
-  - iadvancedholeelementdata
-  - advanced
-  - hole
-  - element
-  - data
-  - offset
-  - distance
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IAdvancedHoleElementData.OffsetDistance
@@ -34,25 +19,23 @@ Gets or sets the offset distance for this Advanced Hole element.
 ```csharp
 System.Double OffsetDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Offset distance (see Remarks )
+Offset distance (see Remarks)
 
 ## Remarks
 
-This property is valid only when
-IAdvancedHoleElementData::EndCondition
-is set to
-swEndConditions_e
-.swEndCondOffsetFromSurface.
+This property is valid only when IAdvancedHoleElementData::EndCondition is set to swEndConditions_e.swEndCondOffsetFromSurface.
+
 You can set this property only if this hole element's corresponding property is set to false:
-ICounterboreElementData::UseStandardDepth
-ICountersinkElementData::UseStandardDepth
-ITaperedTapElementData::UseStandardDepth
+- ICounterboreElementData::UseStandardDepth
+- ICountersinkElementData::UseStandardDepth
+- ITaperedTapElementData::UseStandardDepth
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## See Also
 

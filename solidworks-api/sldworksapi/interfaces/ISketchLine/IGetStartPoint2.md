@@ -3,22 +3,10 @@ type: method
 interface: ISketchLine
 member: IGetStartPoint2
 returns: SketchPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchLine.GetStartPoint2
-keywords:
-  - igetstartpoint2
-  - isketchline
-  - sketch
-  - line
-  - start
-  - point2
-  - point
+since_version: 2000 SP0
+categories: [sketches]
 ---
 
 # ISketchLine.IGetStartPoint2
@@ -30,13 +18,14 @@ Gets the sketch point for the start point of the line.
 ```csharp
 SketchPoint IGetStartPoint2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Start sketch point or NULL if operation fails
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 

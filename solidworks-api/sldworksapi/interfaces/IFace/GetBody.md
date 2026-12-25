@@ -3,19 +3,10 @@ type: method
 interface: IFace
 member: GetBody
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - getbody
-  - iface
-  - face
-  - body
-  - object
+categories: [geometry]
 ---
 
 # IFace.GetBody
@@ -27,10 +18,3 @@ Obsolete. Superseded by IFace2:: GetBody.
 ```csharp
 System.Object GetBody()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

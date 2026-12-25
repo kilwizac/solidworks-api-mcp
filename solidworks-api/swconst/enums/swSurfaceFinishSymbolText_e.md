@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSurfaceFinishSymbolText_e
-description: Types of surface finish symbol texts.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swSurfaceFinishSymbolText_e

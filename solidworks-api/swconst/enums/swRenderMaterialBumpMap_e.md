@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRenderMaterialBumpMap_e
-description: Render material (appearance) surface finish.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swRenderMaterialBumpMap_e

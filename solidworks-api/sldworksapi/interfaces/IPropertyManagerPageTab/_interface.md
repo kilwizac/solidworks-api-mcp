@@ -1,36 +1,24 @@
 ---
 type: interface
 interface: IPropertyManagerPageTab
-inherits: null
-description: Allows you to access a
-PropertyManager page
-tab control.
-member_count: 7
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - Activate
-  - AddControl
-  - AddControl2
-  - AddGroupBox
-  - Caption
-  - IAddControl
-  - IAddGroupBox
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IPropertyManagerPageTab
 
-Allows you to access a
-PropertyManager page
-tab control.
+Allows you to access a PropertyManager page tab control.
 
-## Common Members
+## Remarks
 
-- `Activate`
-- `AddControl`
-- `AddControl2`
-- `AddGroupBox`
-- `Caption`
-- `IAddControl`
-- `IAddGroupBox`
+See Using PropertyManagerPage2 and the Related Objects for more information.
+
+## Examples
+
+- [IPropertyManagerPage2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPage2.html)
+
+## Accessors
+
+- `IPropertyManagerPage2.AddTab`

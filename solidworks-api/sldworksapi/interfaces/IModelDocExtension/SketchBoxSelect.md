@@ -3,60 +3,10 @@ type: method
 interface: IModelDocExtension
 member: SketchBoxSelect
 returns: System.Boolean
-parameters:
-  -
-    name: FirstPtX
-    type: System.Double
-    description: x coordinate of the first corner of the box
-  -
-    name: FirstPtY
-    type: System.Double
-    description: y coordinate of the first corner of the box
-  -
-    name: FirstPtZ
-    type: System.Double
-    description: z coordinate of the first corner of the box
-  -
-    name: SecondPtX
-    type: System.Double
-    description: x coordinate of the opposite diagonal corner of the box
-  -
-    name: SecondPtY
-    type: System.Double
-    description: y coordinate of the opposite diagonal corner of the box
-  -
-    name: SecondPtZ
-    type: System.Double
-    description: z coordinate of the opposite diagonal corner of the box
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - selections
-  - sketches
-  - ui
-related: []
-keywords:
-  - box
-  - select
-  - sketch
-  - see
-  - also
-  - isketch
-  - sketchboxselect
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - first
-  - pt
-  - double
-  - second
-  - boolean
-  - vb
-  - net
-  - vba
+since_version: 2010 SP0
+categories: [core, selections, sketches, ui]
 ---
 
 # IModelDocExtension.SketchBoxSelect
@@ -66,26 +16,9 @@ Box selects all of the entities in a sketch within the specified coordinates of 
 ## Signature
 
 ```csharp
-System.Boolean SketchBoxSelect( 
-   System.Double
-FirstPtX
-,
-   System.Double
-FirstPtY
-,
-   System.Double
-FirstPtZ
-,
-   System.Double
-SecondPtX
-,
-   System.Double
-SecondPtY
-,
-   System.Double
-SecondPtZ
-)
+System.Boolean SketchBoxSelect(System.Double FirstPtX, System.Double FirstPtY, System.Double FirstPtZ, System.Double SecondPtX, System.Double SecondPtY, System.Double SecondPtZ)
 ```
+
 ## Parameters
 
 - `FirstPtX` (System.Double): x coordinate of the first corner of the box
@@ -99,8 +32,12 @@ SecondPtZ
 
 True if the sketch entities lying in the specified coordinates are box-selected, false if not
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Box Select a Sketch (VB.NET) (Box_Select_a_Sketch_Example_VBNET.htm)
-- Box Select a Sketch (VBA) (Box_Select_a_Sketch_Example_VB.htm)
-- Box Select a Sketch (C#) (Box_Select_a_Sketch_Example_CSharp.htm)
+- [Box Select a Sketch (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Box_Select_a_Sketch_Example_VBNET.htm)
+- [Box Select a Sketch (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Box_Select_a_Sketch_Example_VB.htm)
+- [Box Select a Sketch (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Box_Select_a_Sketch_Example_CSharp.htm)

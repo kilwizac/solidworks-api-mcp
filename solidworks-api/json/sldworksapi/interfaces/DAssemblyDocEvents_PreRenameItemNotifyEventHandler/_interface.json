@@ -1,17 +1,49 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_PreRenameItemNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a component document in an assembly is about to be renamed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_PreRenameItemNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2016 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_PreRenameItemNotifyEventHandler",
+ "description": "Fired when a component document in an assembly is about to be renamed.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_PreRenameItemNotifyEventHandler(System.Int32 EntityType, System.String oldName, System.String NewName)",
+ "parameters": [
+  {
+   "name": "EntityType",
+   "type": "System.Int32",
+   "description": "Type of item to rename as defined in swNotifyEntityType_e"
   },
-  "title": "DAssemblyDocEvents_PreRenameItemNotifyEventHandler",
-  "description": "Fired when a component document in an assembly is about to be renamed.",
-  "common_members": []
+  {
+   "name": "oldName",
+   "type": "System.String",
+   "description": "Current name of the component document"
+  },
+  {
+   "name": "NewName",
+   "type": "System.String",
+   "description": "New name of the component document"
+  }
+ ],
+ "returns": "",
+ "remarks": "This event is also fired when IComponent2::MakeVirtual is called.\n\nIf developing a C++ application, use swAssemblyPreRenameItemNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notifications When Renaming Components (C#)",
+   "href": "Fire_Notifications_When_Renaming_Components_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Notifications When Renaming Components (VB.NET)",
+   "href": "Fire_Notifications_When_Renaming_Components_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notifications When Renaming Components (VBA)",
+   "href": "Fire_Notifications_When_Renaming_Components_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_LoadFromStorageNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when it is safe to load data from third-party IStream storage.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_LoadFromStorageNotifyEventHandler",
-  "description": "Fired when it is safe to load data from third-party IStream storage.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_LoadFromStorageNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_LoadFromStorageNotifyEventHandler",
+ "description": "Fired when it is safe to load data from third-party IStream storage.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_LoadFromStorageNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyLoadFromStorageNotify to register for this notification.\n\nCall IModelDoc2::IGet3rdPartyStorage after receiving this notification. This notification is sent even when the third-party storage node is empty.",
+ "examples": [],
+ "related": []
 }

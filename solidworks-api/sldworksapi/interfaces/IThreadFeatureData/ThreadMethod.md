@@ -3,21 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: ThreadMethod
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - threadmethod
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - int32
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.ThreadMethod
@@ -29,14 +19,15 @@ Gets or sets the thread method for this thread feature.
 ```csharp
 System.Int32 ThreadMethod {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Thread method as defined in swThreadMethod_e ; default is swThreadMethod_e.swThreadMethod_CutThread
+Thread method as defined in swThreadMethod_e; default is swThreadMethod_e.swThreadMethod_CutThread
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)

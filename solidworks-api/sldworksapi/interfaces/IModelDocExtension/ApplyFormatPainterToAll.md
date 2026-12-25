@@ -3,31 +3,10 @@ type: method
 interface: IModelDocExtension
 member: ApplyFormatPainterToAll
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.StartFormatPainter
-  - IModelDocExtension.StopFormatPainter
-keywords:
-  - format
-  - painter
-  - annotation
-  - see
-  - also
-  - iannotation
-  - applyformatpaintertoall
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - apply
-  - all
-  - void
+since_version: 2009 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.ApplyFormatPainterToAll
@@ -39,13 +18,10 @@ Applies Format Painter to all dimensions and annotations in the active document.
 ```csharp
 void ApplyFormatPainterToAll()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

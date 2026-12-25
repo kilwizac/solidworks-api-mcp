@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_ComponentDisplayStateChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the display state, such as shaded, wireframe, and so on, of a component is changed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_ComponentDisplayStateChangeNotifyEventHandler",
-  "description": "Fired when the display state, such as shaded, wireframe, and so on, of a component is changed.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_ComponentDisplayStateChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_ComponentDisplayStateChangeNotifyEventHandler",
+ "description": "Fired when the display state, such as shaded, wireframe, and so on, of a component is changed.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_ComponentDisplayStateChangeNotifyEventHandler(System.Object Component)",
+ "parameters": [
+  {
+   "name": "Component",
+   "type": "System.Object",
+   "description": "IComponent2"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyComponentDisplayStateChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

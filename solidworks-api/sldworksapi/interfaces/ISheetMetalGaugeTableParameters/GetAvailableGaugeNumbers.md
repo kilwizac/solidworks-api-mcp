@@ -3,28 +3,10 @@ type: method
 interface: ISheetMetalGaugeTableParameters
 member: GetAvailableGaugeNumbers
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISheetMetalGaugeTableParameters.GetCurrentGaugeNumber
-  - ISheetMetalGaugeTableParameters.GetGaugeNumberCount
-  - ISheetMetalGaugeTableParameters.SetCurrentGaugeNumber
-  - ISheetMetalGaugeTableParameters.SetThickness
-keywords:
-  - getavailablegaugenumbers
-  - isheetmetalgaugetableparameters
-  - sheet
-  - metal
-  - gauge
-  - table
-  - parameters
-  - available
-  - numbers
-  - object
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # ISheetMetalGaugeTableParameters.GetAvailableGaugeNumbers
@@ -36,17 +18,18 @@ Gets the available gauge numbers in this gauge table.
 ```csharp
 System.Object GetAvailableGaugeNumbers()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of gauge number name strings
 
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
 ## Examples
 
-- ISheetMetalGaugeTableParameters (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters)
+- [ISheetMetalGaugeTableParameters](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html)
 
 ## See Also
 

@@ -1,34 +1,32 @@
 ---
 type: interface
 interface: ISlicingData
-inherits: null
-description: Allows access to slicing tool data.
-member_count: 14
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - AddSlicingPlanesAndSketchesToFolder
-  - GetBoundingBoxDirection1
-  - GetBoundingBoxDirection2
-  - GetBoundingBoxDirection3
-  - GetBoundingBoxDirection4
-  - NumberOfPlanes
-  - Offset
-  - PlaneReferences
+deprecated: false
+since_version: 2020 SP0
+categories: [documents]
 ---
 
 # ISlicingData
 
 Allows access to slicing tool data.
 
-## Common Members
+## Remarks
 
-- `AddSlicingPlanesAndSketchesToFolder`
-- `GetBoundingBoxDirection1`
-- `GetBoundingBoxDirection2`
-- `GetBoundingBoxDirection3`
-- `GetBoundingBoxDirection4`
-- `NumberOfPlanes`
-- `Offset`
-- `PlaneReferences`
+You must pre-select the first slicing plane before you can access the default bounding box directions for slicing.
+
+IFeatureManager::InsertSlicing takes this data object and invokes the Slicing tool. The Slicing tool creates a parallel or radial series of slicing planes with sketches that intersect, or slice, the model.
+
+For more information, see the Slicing Tool topics in the SOLIDWORKS Design user-interface help.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
+## Examples
+
+- [Slice a Model (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Slice_a_Model_Example_CSharp.htm)
+
+## Accessors
+
+- `IFeatureManager.GetSlicingData`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMouseDragMode_e
-description: Current command states.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swMouseDragMode_e

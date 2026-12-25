@@ -1,15 +1,30 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_DisplayPaneCollapseNotifyEventHandler
-inherits: null
-description: Fired when the display pane collapses in this assembly.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-common_members: []
+deprecated: false
+since_version: 2024 SP2
+categories: [assemblies]
 ---
 
 # DAssemblyDocEvents_DisplayPaneCollapseNotifyEventHandler
 
 Fired when the display pane collapses in this assembly.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_DisplayPaneCollapseNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAssemblyDisplayPaneCollapseNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2024 SP2 and later
+
+## Examples
+
+- [Create Task Pane View Add-in (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_TaskPaneView_Add-in_Example_CSharp.htm)

@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: IOneBendFeatureData
-inherits: null
-description: Allows access to a bend feature (sharp bend, round bend, or flat bend).
-member_count: 33
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - AutoReliefType
-  - BendAllowance
-  - BendAllowanceType
-  - BendAngle
-  - BendDirection
-  - BendDown
-  - BendOrder
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IOneBendFeatureData
 
 Allows access to a bend feature (sharp bend, round bend, or flat bend).
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `AutoReliefType`
-- `BendAllowance`
-- `BendAllowanceType`
-- `BendAngle`
-- `BendDirection`
-- `BendDown`
-- `BendOrder`
+- [Get Names of Sketch Segments (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Names_of_Sketch_Segments_Example_VB.htm)
+- [Get Names of Sketch Segments (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Names_of_Sketch_Segments_Example_VBNET.htm)
+- [Get Names of Sketch Segments (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Names_of_Sketch_Segments_Example_CSharp.htm)
+
+## See Also
+
+- `ISheetMetalFeatureData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

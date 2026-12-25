@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCurveDrivenPatternCurveMethod_e
-description: Curve methods.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCurveDrivenPatternCurveMethod_e

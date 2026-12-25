@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPartingSurfaceSmoothingType_e
-description: Smooth mold parting surfaces.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swPartingSurfaceSmoothingType_e

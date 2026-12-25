@@ -3,25 +3,10 @@ type: method
 interface: IDrawingDoc
 member: BreakLineStraightCut
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related: []
-keywords:
-  - breaklinestraightcut
-  - idrawingdoc
-  - drawing
-  - doc
-  - break
-  - line
-  - straight
-  - cut
-  - void
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.BreakLineStraightCut
@@ -33,10 +18,3 @@ Obsolete. Superseded by IBreakLine::Style.
 ```csharp
 void BreakLineStraightCut()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -1,35 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRefPointFeatureData",
-    "inherits": null,
-    "description": "Allows access to reference point feature data.",
-    "member_count": 10,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AlongCurveOption",
-      "Distance",
-      "GetSelectionsCount",
-      "IAccessSelections",
-      "IGetSelections",
-      "ISetSelections",
-      "ReleaseSelectionAccess"
-    ]
-  },
-  "title": "IRefPointFeatureData",
-  "description": "Allows access to reference point feature data.",
-  "common_members": [
-    "AccessSelections",
-    "AlongCurveOption",
-    "Distance",
-    "GetSelectionsCount",
-    "IAccessSelections",
-    "IGetSelections",
-    "ISetSelections",
-    "ReleaseSelectionAccess"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRefPointFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IRefPointFeatureData",
+ "description": "Allows access to reference point feature data.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Reference Point Data (VBA)",
+   "href": "Get_Reference_Point_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get Reference Point Data (VB.NET)",
+   "href": "Get_Reference_Point_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Reference Point Data (C#)",
+   "href": "Get_Reference_Point_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.IInsertReferencePoint",
+  "IFeatureManager.InsertReferencePoint",
+  "IRefPoint"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

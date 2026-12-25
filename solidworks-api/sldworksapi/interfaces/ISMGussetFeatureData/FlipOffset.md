@@ -3,25 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: FlipOffset
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISMGussetFeatureData.OffsetDistance
-keywords:
-  - flipoffset
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - flip
-  - offset
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMGussetFeatureData.FlipOffset
@@ -33,9 +19,6 @@ Gets or sets whether to offset the gusset section plane on the opposite side of 
 ```csharp
 System.Boolean FlipOffset {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,13 +26,15 @@ True to offset the gusset section plane on the opposite side of the reference po
 
 ## Remarks
 
-This property is valid only if
-ISMGussetFeatureData::UseOffset
-is true.
+This property is valid only if ISMGussetFeatureData::UseOffset is true.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html)
 
 ## See Also
 

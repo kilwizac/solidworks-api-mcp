@@ -3,30 +3,10 @@ type: method
 interface: IReferenceCurve
 member: GetFirstSegment
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - features
-related:
-  - IReferenceCurve.GetNextSegment
-  - IReferenceCurve.GetSegmentCount
-  - IReferenceCurve.GetSegments
-  - IReferenceCurve.IGetFirstSegment
-  - IReferenceCurve.IGetNextSegment
-  - IReferenceCurve.IGetSegments
-keywords:
-  - getfirstsegment
-  - ireferencecurve
-  - reference
-  - curve
-  - first
-  - segment
-  - object
-  - segments
-  - vba
-  - information
+categories: [features]
 ---
 
 # IReferenceCurve.GetFirstSegment
@@ -38,9 +18,6 @@ Gets the first curve segment in a reference curve feature.
 ```csharp
 System.Object GetFirstSegment()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -52,14 +29,14 @@ Because edges returned by this method are not selectable; you should not call an
 
 ## Examples
 
-- Get Curve Segments (VBA) (Get_Curve_Segments_Example_VB.htm)
-- Get Reference Curve Information (VBA) (Get_Reference_Curve_Information_Example_VB.htm)
+- [Get Curve Segments (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Curve_Segments_Example_VB.htm)
+- [Get Reference Curve Information (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Reference_Curve_Information_Example_VB.htm)
 
 ## See Also
 
 - `IReferenceCurve.GetNextSegment`
 - `IReferenceCurve.GetSegmentCount`
-- `IReferenceCurve.GetSegments`
 - `IReferenceCurve.IGetFirstSegment`
 - `IReferenceCurve.IGetNextSegment`
+- `IReferenceCurve.GetSegments`
 - `IReferenceCurve.IGetSegments`

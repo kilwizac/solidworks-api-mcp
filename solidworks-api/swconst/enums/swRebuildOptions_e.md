@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRebuildOptions_e
-description: Rebuild options. Bitmask.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swRebuildOptions_e

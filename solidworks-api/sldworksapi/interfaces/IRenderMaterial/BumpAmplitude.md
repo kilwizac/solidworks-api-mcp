@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: BumpAmplitude
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - bumpamplitude
-  - irendermaterial
-  - render
-  - material
-  - bump
-  - amplitude
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.BumpAmplitude
@@ -30,10 +19,11 @@ Obsolete. Superseded by IRenderMaterial::BumpStrength.
 ```csharp
 System.Double BumpAmplitude {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Amplitude
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

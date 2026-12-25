@@ -3,25 +3,11 @@ type: property
 interface: ISketchSpline
 member: ShowMinimumRadius
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - showminimumradius
-  - isketchspline
-  - sketch
-  - spline
-  - show
-  - minimum
-  - radius
-  - boolean
-  - properties
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchSpline.ShowMinimumRadius
@@ -33,14 +19,15 @@ Gets or sets the minimum radius of a curve for this spline.
 ```csharp
 System.Boolean ShowMinimumRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Minimum radius
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get and Set Spline Properties (VBA) (Get_and_Set_Spline_Properties_Example_VB.htm)
+- [Get and Set Spline Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Spline_Properties_Example_VB.htm)

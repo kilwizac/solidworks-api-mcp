@@ -3,29 +3,10 @@ type: method
 interface: IGtolFrame
 member: SetSymbolXml
 returns: System.Boolean
-parameters:
-  -
-    name: Xmlstring
-    type: System.String
-    description: XML string
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtolFrame.GetSymbolXml
-  - ISldWorks.GetGtolFrameXMLSchema
-keywords:
-  - setsymbolxml
-  - igtolframe
-  - gtol
-  - frame
-  - symbol
-  - xml
-  - xmlstring
-  - string
-  - boolean
+since_version: 2023 SP0
+categories: [dimensions]
 ---
 
 # IGtolFrame.SetSymbolXml
@@ -35,11 +16,9 @@ Sets the XML string for this Gtol frame.
 ## Signature
 
 ```csharp
-System.Boolean SetSymbolXml( 
-   System.String
-Xmlstring
-)
+System.Boolean SetSymbolXml(System.String Xmlstring)
 ```
+
 ## Parameters
 
 - `Xmlstring` (System.String): XML string
@@ -51,15 +30,18 @@ True if XML string successfully set, false if not
 ## Remarks
 
 This method is valid only for Gtols created in or converted to the SOLIDWORKS 2022 format.
-See
-Gtol Frame XML Schema
-.
+
+See Gtol Frame XML Schema.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- IGtolFrame (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame)
+- [IGtolFrame](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html)
 
 ## See Also
 
-- `IGtolFrame.GetSymbolXml`
 - `ISldWorks.GetGtolFrameXMLSchema`
+- `IGtolFrame.GetSymbolXml`

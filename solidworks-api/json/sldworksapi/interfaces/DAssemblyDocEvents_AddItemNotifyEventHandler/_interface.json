@@ -1,17 +1,44 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_AddItemNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user when a component is added to the FeatureManager design tree.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_AddItemNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_AddItemNotifyEventHandler",
+ "description": "Notifies the user when a component is added to the FeatureManager design tree.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_AddItemNotifyEventHandler(System.Int32 EntityType, System.String itemName)",
+ "parameters": [
+  {
+   "name": "EntityType",
+   "type": "System.Int32",
+   "description": "Type of item to add as defined in swNotifyEntityType_e"
   },
-  "title": "DAssemblyDocEvents_AddItemNotifyEventHandler",
-  "description": "Notifies the user when a component is added to the FeatureManager design tree.",
-  "common_members": []
+  {
+   "name": "itemName",
+   "type": "System.String",
+   "description": "Name of the added item"
+  }
+ ],
+ "returns": "",
+ "remarks": "RenameItemNotify is also fired when IComponent2::MakeVirtual is called.\n\nIf developing a C++ application, use swAssemblyAddItemNotify to register for this notification.\n\nNo explicit notification is available for reordering components. However, these actions generate this event and the DeleteItemNotify event.",
+ "examples": [
+  {
+   "title": "Add Component and Mate (VBA)",
+   "href": "Add_Component_and_Mate_Example_VB.htm"
+  },
+  {
+   "title": "Add Component and Mate (VB.NET)",
+   "href": "Add_Component_and_Mate_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Component and Mate (C#)",
+   "href": "Add_Component_and_Mate_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

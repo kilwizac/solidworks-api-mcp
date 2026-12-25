@@ -3,25 +3,10 @@ type: method
 interface: IDimension
 member: GetFeatureOwner
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-  - features
-related: []
-keywords:
-  - getfeatureowner
-  - idimension
-  - dimension
-  - feature
-  - owner
-  - component
-  - via
-  - display
-  - vba
+since_version: 2004 SP0
+categories: [dimensions, documents, features]
 ---
 
 # IDimension.GetFeatureOwner
@@ -33,14 +18,15 @@ Gets the feature for this dimension.
 ```csharp
 Feature GetFeatureOwner()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IFeature object for this dimension
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Component Via Display Dimension (VBA) (Get_Component_Via_Display_Dimension_Example_VB.htm)
+- [Get Component Via Display Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Component_Via_Display_Dimension_Example_VB.htm)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStraightTapHoleEquation_e
-description: Straight tap hole equation options for blind depth and offset distance.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swStraightTapHoleEquation_e

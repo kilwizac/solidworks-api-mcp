@@ -1,35 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchRelationManager",
-    "inherits": null,
-    "description": "Provides access to all sketch relations.",
-    "member_count": 10,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "AddRelation",
-      "DeleteAllRelations",
-      "DeleteRelation",
-      "GetAllowedRelations",
-      "GetRelations",
-      "GetRelationsCount",
-      "IAddRelation",
-      "IGetAllowedRelations"
-    ]
-  },
-  "title": "ISketchRelationManager",
-  "description": "Provides access to all sketch relations.",
-  "common_members": [
-    "AddRelation",
-    "DeleteAllRelations",
-    "DeleteRelation",
-    "GetAllowedRelations",
-    "GetRelations",
-    "GetRelationsCount",
-    "IAddRelation",
-    "IGetAllowedRelations"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchRelationManager",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchRelationManager",
+ "description": "Provides access to all sketch relations.",
+ "remarks": "You can get the associated entities for each sketch relation and vice versa.",
+ "examples": [
+  {
+   "title": "Replace Sketch Relation (VBA)",
+   "href": "Replace_Sketch_Relation_Example_VB.htm"
+  },
+  {
+   "title": "Get Sketch Relations (VBA)",
+   "href": "Get_Sketch_Relations_Example_VB.htm"
+  },
+  {
+   "title": "Get Sketch Relations (VB.NET)",
+   "href": "Get_Sketch_Relations_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Sketch Relations (C#)",
+   "href": "Get_Sketch_Relations_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ISketchRelation"
+ ],
+ "accessors": [
+  "ISketch.RelationManager"
+ ]
 }

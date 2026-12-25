@@ -3,21 +3,10 @@ type: method
 interface: ISelectionSet
 member: RemoveSelectionSet
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - selections
-  - ui
-related:
-  - IModelDocExtension.SaveSelection
-keywords:
-  - selection
-  - removeselectionset
-  - iselectionset
-  - remove
-  - boolean
+since_version: 2017 SP0
+categories: [selections, ui]
 ---
 
 # ISelectionSet.RemoveSelectionSet
@@ -29,13 +18,14 @@ Deletes this selection set from the Selection Sets folder.
 ```csharp
 System.Boolean RemoveSelectionSet()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this selection set is deleted from the Selection Sets folder, false if not
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## See Also
 

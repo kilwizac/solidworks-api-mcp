@@ -3,26 +3,10 @@ type: property
 interface: IBreakLine
 member: Orientation
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IBreakLine.GetPosition
-  - IBreakLine.SetPosition
-keywords:
-  - orientation
-  - ibreakline
-  - break
-  - line
-  - int32
-  - create
-  - view
-  - vb
-  - net
-  - vba
+since_version: 2003 SP0
+categories: [drawings]
 readonly: true
 ---
 
@@ -35,19 +19,20 @@ Gets the orientation of this break line in the drawing view.
 ```csharp
 System.Int32 Orientation {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Break orientation as defined in swBreakLineOrientation_e
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- Create Break View (C#) (Create_Broken_View_Example_CSharp.htm)
-- Create Break View (VB.NET) (Create_Broken_View_Example_VBNET.htm)
-- Create Break View (VBA) (Create_Broken_View_Example_VB.htm)
+- [Create Break View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Broken_View_Example_CSharp.htm)
+- [Create Break View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Broken_View_Example_VBNET.htm)
+- [Create Break View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Broken_View_Example_VB.htm)
 
 ## See Also
 

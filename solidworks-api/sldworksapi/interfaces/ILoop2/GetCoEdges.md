@@ -3,32 +3,10 @@ type: method
 interface: ILoop2
 member: GetCoEdges
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - ICoEdge.GetNext
-  - ICoEdge.IGetNext
-  - ILoop2.GetCoEdgeCount
-  - ILoop2.GetFirstCoEdge
-  - ILoop2.IGetCoEdges
-  - ILoop2.IGetFirstCoEdge
-keywords:
-  - getcoedges
-  - iloop2
-  - loop2
-  - co
-  - edges
-  - object
-  - sense
-  - each
-  - coedge
-  - loop
-  - vba
+since_version: 2009 SP0
+categories: [documents, geometry]
 ---
 
 # ILoop2.GetCoEdges
@@ -40,23 +18,24 @@ Gets the coedges in this loop.
 ```csharp
 System.Object GetCoEdges()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of coedges
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Get Sense for Each Coedge in a Loop (VBA) (Get_Sense_for_Each_Coedge_in_a_Loop_Example_VB.htm)
+- [Get Sense for Each Coedge in a Loop (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sense_for_Each_Coedge_in_a_Loop_Example_VB.htm)
 
 ## See Also
 
+- `ILoop2.GetCoEdgeCount`
+- `ILoop2.IGetCoEdges`
+- `ILoop2.GetFirstCoEdge`
+- `ILoop2.IGetFirstCoEdge`
 - `ICoEdge.GetNext`
 - `ICoEdge.IGetNext`
-- `ILoop2.GetCoEdgeCount`
-- `ILoop2.GetFirstCoEdge`
-- `ILoop2.IGetCoEdges`
-- `ILoop2.IGetFirstCoEdge`

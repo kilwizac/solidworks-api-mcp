@@ -3,24 +3,11 @@ type: property
 interface: IDragOperator
 member: UseAbsoluteTransform
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IDragOperator.TransformType
-keywords:
-  - useabsolutetransform
-  - idragoperator
-  - drag
-  - operator
-  - use
-  - absolute
-  - transform
-  - boolean
-readonly: null
+since_version: 2004 SP3
+categories: [assemblies]
+readonly: false
 ---
 
 # IDragOperator.UseAbsoluteTransform
@@ -32,13 +19,14 @@ Gets or sets whether the transforms to use with IDragOperator::Drag or IDragOper
 ```csharp
 System.Boolean UseAbsoluteTransform {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to use absolute transforms, false to use relative transforms
+
+## Availability
+
+SOLIDWORKS 2004 SP3 and later
 
 ## See Also
 

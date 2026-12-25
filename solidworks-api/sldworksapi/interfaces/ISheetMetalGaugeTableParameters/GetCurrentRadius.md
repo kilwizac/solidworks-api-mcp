@@ -3,28 +3,10 @@ type: method
 interface: ISheetMetalGaugeTableParameters
 member: GetCurrentRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISheetMetalGaugeTableParameters.GetAvailableRadii
-  - ISheetMetalGaugeTableParameters.GetRadiiCount
-  - ISheetMetalGaugeTableParameters.OverrideRadius
-  - ISheetMetalGaugeTableParameters.SetRadius
-keywords:
-  - getcurrentradius
-  - isheetmetalgaugetableparameters
-  - sheet
-  - metal
-  - gauge
-  - table
-  - parameters
-  - current
-  - radius
-  - double
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # ISheetMetalGaugeTableParameters.GetCurrentRadius
@@ -36,21 +18,22 @@ Gets the current bend radius for the gauge number currently selected from this g
 ```csharp
 System.Double GetCurrentRadius()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Current bend radius
 
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
 ## Examples
 
-- ISheetMetalGaugeTableParameters (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters)
+- [ISheetMetalGaugeTableParameters](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html)
 
 ## See Also
 
-- `ISheetMetalGaugeTableParameters.GetAvailableRadii`
-- `ISheetMetalGaugeTableParameters.GetRadiiCount`
 - `ISheetMetalGaugeTableParameters.OverrideRadius`
 - `ISheetMetalGaugeTableParameters.SetRadius`
+- `ISheetMetalGaugeTableParameters.GetAvailableRadii`
+- `ISheetMetalGaugeTableParameters.GetRadiiCount`

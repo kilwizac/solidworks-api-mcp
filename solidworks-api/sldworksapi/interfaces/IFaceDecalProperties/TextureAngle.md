@@ -3,23 +3,10 @@ type: property
 interface: IFaceDecalProperties
 member: TextureAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - ui
-related: []
-keywords:
-  - textureangle
-  - ifacedecalproperties
-  - face
-  - decal
-  - properties
-  - texture
-  - angle
-  - double
+since_version: 2008 SP0
+categories: [geometry, ui]
 readonly: true
 ---
 
@@ -32,14 +19,15 @@ Gets the angle of the texture of the decal.
 ```csharp
 System.Double TextureAngle {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Angle of the texture of the decal
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- IFaceDecalProperties (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties)
+- [IFaceDecalProperties](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties.html)

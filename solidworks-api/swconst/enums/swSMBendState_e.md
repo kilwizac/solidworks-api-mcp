@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSMBendState_e
-description: Bend state values for a sheet metal part.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSMBendState_e

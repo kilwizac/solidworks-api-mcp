@@ -3,26 +3,10 @@ type: method
 interface: ISurfaceRadiateFeatureData
 member: GetRadiatedEntitiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfaceRadiateFeatureData.ISetRadiatedEntities
-  - ISurfaceRadiateFeatureData.RadiatedEntities
-keywords:
-  - getradiatedentitiescount
-  - isurfaceradiatefeaturedata
-  - surface
-  - radiate
-  - feature
-  - data
-  - radiated
-  - entities
-  - count
-  - int32
+since_version: 2001Plus SP2
+categories: [features]
 ---
 
 # ISurfaceRadiateFeatureData.GetRadiatedEntitiesCount
@@ -34,9 +18,6 @@ Gets the number of radiated entities for this surface radiate feature.
 ```csharp
 System.Int32 GetRadiatedEntitiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,13 +25,15 @@ Number of radiated entities
 
 ## Remarks
 
-Call this method before calling
-ISurfaceRadiateFeatureData::IGetRadiatedEntities
-to get the size of the array for that method.
+Call this method before calling ISurfaceRadiateFeatureData::IGetRadiatedEntities to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
 
 ## Examples
 
-- ISurfaceRadiateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData)
+- [ISurfaceRadiateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData.html)
 
 ## See Also
 

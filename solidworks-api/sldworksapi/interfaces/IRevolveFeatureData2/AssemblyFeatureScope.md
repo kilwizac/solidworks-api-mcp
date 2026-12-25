@@ -3,31 +3,11 @@ type: property
 interface: IRevolveFeatureData2
 member: AssemblyFeatureScope
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related:
-  - IRevolveFeatureData2.AutoSelect
-  - IRevolveFeatureData2.AutoSelectComponents
-  - IRevolveFeatureData2.PropagateFeatureToParts
-keywords:
-  - feature
-  - scope
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - assemblyfeaturescope
-  - irevolvefeaturedata2
-  - revolve
-  - data2
-  - assembly
-  - boolean
-readonly: null
+since_version: 2009 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IRevolveFeatureData2.AssemblyFeatureScope
@@ -39,13 +19,14 @@ Gets or sets whether to use scope for this assembly revolve feature.
 ```csharp
 System.Boolean AssemblyFeatureScope {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to use feature scope, false to not
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

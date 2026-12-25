@@ -3,21 +3,11 @@ type: property
 interface: IParagraphs
 member: CurrentParagraph
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - currentparagraph
-  - iparagraphs
-  - paragraphs
-  - current
-  - paragraph
-  - int32
-readonly: null
+since_version: 2016 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IParagraphs.CurrentParagraph
@@ -29,9 +19,6 @@ Gets or sets the current paragraph.
 ```csharp
 System.Int32 CurrentParagraph {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,13 +26,14 @@ None.
 
 ## Remarks
 
-Before calling any of the methods of
-IParagraphs
-, you must call this method to set the current paragraph.
-Use
-IParagraphs::Count
-to determine the index with which to set this property.
+Before calling any of the methods of IParagraphs, you must call this method to set the current paragraph.
+
+Use IParagraphs::Count to determine the index with which to set this property.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- IParagraphs (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IParagraphs)
+- [IParagraphs](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IParagraphs.html)

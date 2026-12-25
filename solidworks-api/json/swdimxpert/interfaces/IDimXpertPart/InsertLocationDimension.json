@@ -1,0 +1,48 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertPart",
+  "member": "InsertLocationDimension",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "dimensions",
+   "parts"
+  ]
+ },
+ "title": "IDimXpertPart.InsertLocationDimension",
+ "description": "Inserts a linear or angular location dimension between a selected feature and its locating feature.",
+ "signature": "System.Boolean InsertLocationDimension(DimXpertDimensionOption Option)",
+ "parameters": [
+  {
+   "name": "Option",
+   "type": "DimXpertDimensionOption",
+   "description": "IDimXpertDimensionOption or Null to dimension the location of the face along an axis normal to the locating feature and to place the dimension text at a default position"
+  }
+ ],
+ "returns": "True if location dimension is created, false if not",
+ "remarks": "Before calling this method:\n1. Call IDimXpertPart::GetDimOption to get an instance of IDimXpertDimensionOption.\n2. For distance-between dimensions, set IDimXpertDimensionOption::TextPosition or IDimXpertDimensionOption::DimensionPositionOption (if both are set, only DimensionPositionOption is in force). For angle-between dimensions, set IDimXpertDimensionOption::TextPosition.\n3. Populate Option with the instance of IDimXpertDimensionOption.\n4. Multi-select:\n   1. Origin Feature\n   2. Tolerance (locating) Feature",
+ "examples": [
+  {
+   "title": "Get and Set Location Dimension (C#)",
+   "href": "Get_and_Set_Location_Dimension_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Set Location Dimension (VB.NET)",
+   "href": "Get_and_Set_Location_Dimension_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Location Dimension (VBA)",
+   "href": "Get_and_Set_Location_Dimension_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IDimXpertPart.AutoDimensionScheme",
+  "IDimXpertPart.InsertBasicDimension",
+  "IDimXpertPart.InsertDatum",
+  "IDimXpertPart.InsertPattern",
+  "IDimXpertPart.InsertSizeDimension"
+ ]
+}

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimensionToleranceWarning_e
-description: Dimension tolerance warnings.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDimensionToleranceWarning_e

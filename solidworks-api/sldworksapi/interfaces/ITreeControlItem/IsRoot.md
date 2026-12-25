@@ -3,21 +3,10 @@ type: property
 interface: ITreeControlItem
 member: IsRoot
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - isroot
-  - itreecontrolitem
-  - tree
-  - control
-  - item
-  - root
-  - boolean
+since_version: 2008 SP2
+categories: [ui]
 readonly: true
 ---
 
@@ -30,9 +19,6 @@ Gets whether this item is the root item of the FeatureManager design tree.
 ```csharp
 System.Boolean IsRoot {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,6 +26,8 @@ True if this item is the root item of the FeatureManager design tree, false if n
 
 ## Remarks
 
-Use
-ITreeControlItem::GetRoot
-to get the root item of the FeatureManager design tree.
+Use ITreeControlItem::GetRoot to get the root item of the FeatureManager design tree.
+
+## Availability
+
+SOLIDWORKS 2008 SP2 and later

@@ -1,17 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_RenameItemNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when an item is renamed in one of the SOLIDWORKS tree structures (for example, such as the FeatureManager design tree or the ConfigurationManager tree).",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_RenameItemNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_RenameItemNotifyEventHandler",
+ "description": "Notifies the user program when an item is renamed in one of the SOLIDWORKS tree structures (for example, such as the FeatureManager design tree or the ConfigurationManager tree).",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_RenameItemNotifyEventHandler(System.Int32 EntityType, System.String oldName, System.String NewName)",
+ "parameters": [
+  {
+   "name": "EntityType",
+   "type": "System.Int32",
+   "description": "Type of item renamed as defined in swNotifyEntityType_e"
   },
-  "title": "DDrawingDocEvents_RenameItemNotifyEventHandler",
-  "description": "Notifies the user program when an item is renamed in one of the SOLIDWORKS tree structures (for example, such as the FeatureManager design tree or the ConfigurationManager tree).",
-  "common_members": []
+  {
+   "name": "oldName",
+   "type": "System.String",
+   "description": "Previous item name"
+  },
+  {
+   "name": "NewName",
+   "type": "System.String",
+   "description": "New item name"
+  }
+ ],
+ "returns": "",
+ "remarks": "This supports the renaming of configurations.\n\nIf developing a C++ application, use swDrawingRenameItemNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

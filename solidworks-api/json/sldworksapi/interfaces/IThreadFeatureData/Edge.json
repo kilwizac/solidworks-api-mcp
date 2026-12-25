@@ -1,39 +1,29 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IThreadFeatureData",
-    "member": "Edge",
-    "returns": "Edge",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [],
-    "keywords": [
-      "edge",
-      "ithreadfeaturedata",
-      "thread",
-      "feature",
-      "data"
-    ],
-    "readonly": null
-  },
-  "title": "IThreadFeatureData.Edge",
-  "description": "Gets or sets the entity where to start the helix of this thread feature.",
-  "signature": "Edge Edge {get; set;}",
-  "parameters": [],
-  "returns": "Planar circular edge (see Remarks )",
-  "remarks": "Use\nIModelDocExtension::SelectByRay\nwith Mark = 1 to select the edge.\nIf this property does not set a planar circular edge, then you must use\nIThreadFeatureData::StartEntity\nto specify the start location of this thread's helix.\nSee\nAccessing Selections that Define Features\nfor additional details on using this method.",
-  "examples": [
-    {
-      "title": "IThreadFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IThreadFeatureData",
+  "member": "Edge",
+  "returns": "Edge",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "features",
+   "geometry"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "IThreadFeatureData.Edge",
+ "description": "Gets or sets the entity where to start the helix of this thread feature.",
+ "signature": "Edge Edge {get; set;}",
+ "parameters": [],
+ "returns": "Planar circular edge (see Remarks)",
+ "remarks": "Use IModelDocExtension::SelectByRay with Mark = 1 to select the edge.\n\nIf this property does not set a planar circular edge, then you must use IThreadFeatureData::StartEntity to specify the start location of this thread's helix.\n\nSee Accessing Selections that Define Features for additional details on using this method.",
+ "examples": [
+  {
+   "title": "IThreadFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html"
+  }
+ ],
+ "related": []
 }

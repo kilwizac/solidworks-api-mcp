@@ -3,25 +3,10 @@ type: method
 interface: IMiterFlangeFeatureData
 member: GetCustomBendAllowance
 returns: CustomBendAllowance
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IMiterFlangeFeatureData.SetCustomBendAllowance
-  - IMiterFlangeFeatureData.UseDefaultBendAllowance
-keywords:
-  - custom
-  - bend
-  - allowance
-  - getcustombendallowance
-  - imiterflangefeaturedata
-  - miter
-  - flange
-  - feature
-  - data
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IMiterFlangeFeatureData.GetCustomBendAllowance
@@ -33,9 +18,6 @@ Gets the custom bend allowance for this miter flange feature.
 ```csharp
 CustomBendAllowance GetCustomBendAllowance()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +25,11 @@ Custom bend allowance
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

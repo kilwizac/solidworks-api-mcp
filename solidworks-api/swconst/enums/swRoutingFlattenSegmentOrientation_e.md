@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRoutingFlattenSegmentOrientation_e
-description: Flattened route segment orientation.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swRoutingFlattenSegmentOrientation_e

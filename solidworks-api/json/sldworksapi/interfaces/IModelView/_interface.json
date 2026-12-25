@@ -1,35 +1,76 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IModelView",
-    "inherits": null,
-    "description": "Allows you access to the model view's orientation, translation, and the Microsoft handle to the window.",
-    "member_count": 75,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Activate",
-      "AddPerspective",
-      "Camera",
-      "CreateCallout",
-      "DisplayMode",
-      "DisplayZebraStripes",
-      "DrawHighlightedItems",
-      "DrawTransparentFeatureTree"
-    ]
-  },
-  "title": "IModelView",
-  "description": "Allows you access to the model view's orientation, translation, and the Microsoft handle to the window.",
-  "common_members": [
-    "Activate",
-    "AddPerspective",
-    "Camera",
-    "CreateCallout",
-    "DisplayMode",
-    "DisplayZebraStripes",
-    "DrawHighlightedItems",
-    "DrawTransparentFeatureTree"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IModelView",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IModelView",
+ "description": "Allows you access to the model view's orientation, translation, and the Microsoft handle to the window.",
+ "remarks": "Events are implemented with delegates in the Microsoft .NET Framework. See the Overview topic for a list of delegates for this interface.",
+ "examples": [
+  {
+   "title": "Access Assembly (C++)",
+   "href": "Access_Assembly_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Get Scale Factor of Each Model View (C++)",
+   "href": "Get_Scale_of_Each_Model_View_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Get Scale Factor of Each Model View (C#)",
+   "href": "Get_Scale_of_Each_Model_View_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Scale Factor of Each Model View (VB.NET)",
+   "href": "Get_Scale_of_Each_Model_View_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Scale Factor of Each Model View (VBA)",
+   "href": "Get_Scale_of_Each_Model_View_Example_VB.htm"
+  },
+  {
+   "title": "Create a Callout in a Model View (C#)",
+   "href": "Create_Model_View_Callouts_Example_CSharp.htm"
+  },
+  {
+   "title": "Create a Callout in a Model View (VB.NET)",
+   "href": "Create_Model_View_Callouts_Example_VBNET.htm"
+  },
+  {
+   "title": "Create a Callout in a Model View (VBA)",
+   "href": "Create_Model_View_Callouts_Example_VB.htm"
+  },
+  {
+   "title": "Get Names of Components, Window Handles, and DIBSECTIONs (C#)",
+   "href": "Get_Names_of_Components_and_Window_Handle,_and_DIBSECTION_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Names of Components, Window Handles, and DIBSECTIONs (VB.NET)",
+   "href": "Get_Names_of_Components_and_Window_Handle,_and_DIBSECTION_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Names of Components, Window Handles, and DIBSECTIONs (VBA)",
+   "href": "Get_Names_of_Components_and_Window_Handle,_and_DIBSECTION_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IModelViewManager",
+  "IModelWindow"
+ ],
+ "accessors": [
+  "IEnumModelViews.Next",
+  "IModelDoc2.ActiveView",
+  "IModelDoc2.IActiveView",
+  "IModelDoc2.GetFirstModelView",
+  "IModelDoc2.IGetFirstModelView",
+  "IModelDocExtension.GetModelViews",
+  "IModelDocExtension.IGetModelViews",
+  "IModelView.GetNext",
+  "IModelView.IGetNext"
+ ]
 }

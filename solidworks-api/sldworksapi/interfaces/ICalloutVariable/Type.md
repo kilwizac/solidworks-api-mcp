@@ -3,27 +3,10 @@ type: property
 interface: ICalloutVariable
 member: Type
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICalloutAngleVariable
-  - ICalloutLengthVariable
-  - ICalloutStringVariable
-keywords:
-  - type
-  - icalloutvariable
-  - callout
-  - variable
-  - int32
-  - hole
-  - variables
-  - vb
-  - net
-  - vba
+since_version: 2016 SP0
+categories: [dimensions]
 readonly: true
 ---
 
@@ -36,9 +19,6 @@ Gets the type of general hole callout variable.
 ```csharp
 System.Int32 Type {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,15 +26,17 @@ Type of general hole callout variable as defined in swCalloutVariableType_e
 
 ## Remarks
 
-Use
-ICalloutVariable::VariableType
-to get the type of specific callout variable.
+Use ICalloutVariable::VariableType to get the type of specific callout variable.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- Get and Set Hole Callout Variables (C#) (Get_and_Set_Hole_Callout_Variables_Example_CSharp.htm)
-- Get and Set Hole Callout Variables (VB.NET) (Get_and_Set_Hole_Callout_Variables_Example_VBNET.htm)
-- Get and Set Hole Callout Variables (VBA) (Get_and_Set_Hole_Callout_Variables_Example_VB.htm)
+- [Get and Set Hole Callout Variables (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_CSharp.htm)
+- [Get and Set Hole Callout Variables (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_VBNET.htm)
+- [Get and Set Hole Callout Variables (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_VB.htm)
 
 ## See Also
 

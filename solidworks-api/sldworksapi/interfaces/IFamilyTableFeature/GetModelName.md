@@ -3,23 +3,10 @@ type: method
 interface: IFamilyTableFeature
 member: GetModelName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - getmodelname
-  - ifamilytablefeature
-  - family
-  - table
-  - feature
-  - model
-  - name
-  - string
+since_version: 2026 SP0
+categories: [drawings, features]
 ---
 
 # IFamilyTableFeature.GetModelName
@@ -31,10 +18,11 @@ Gets the name of the part or assembly whose drawing contains this family table.
 ```csharp
 System.String GetModelName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of part or assembly
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

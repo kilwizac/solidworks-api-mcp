@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFileSaveTypes_e
-description: File save types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swFileSaveTypes_e

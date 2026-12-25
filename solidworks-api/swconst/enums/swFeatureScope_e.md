@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureScope_e
-description: Feature scope options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swFeatureScope_e

@@ -3,20 +3,10 @@ type: method
 interface: IFace
 member: GetFeature
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - getfeature
-  - iface
-  - face
-  - feature
-  - object
+categories: [features, geometry]
 ---
 
 # IFace.GetFeature
@@ -28,10 +18,3 @@ Obsolete. Superseded by IFace2::GetFeature.
 ```csharp
 System.Object GetFeature()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

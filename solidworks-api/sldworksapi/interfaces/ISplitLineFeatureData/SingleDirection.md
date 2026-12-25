@@ -3,28 +3,11 @@ type: property
 interface: ISplitLineFeatureData
 member: SingleDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISplitLineFeatureData.PullDirectionBase
-  - ISplitLineFeatureData.PullDirectionType
-  - ISplitLineFeatureData.ReverseDirection
-  - ISplitLineFeatureData.SplitType
-keywords:
-  - singledirection
-  - isplitlinefeaturedata
-  - split
-  - line
-  - feature
-  - data
-  - single
-  - direction
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISplitLineFeatureData.SingleDirection
@@ -36,9 +19,6 @@ Gets or sets whether the projection split line is in a single direction.
 ```csharp
 System.Boolean SingleDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,15 +26,15 @@ True if single direction, false if not
 
 ## Remarks
 
-This property is valid only if
-ISplitLineFeatureData::GetType
-is set to
-swSplitLineFeatureType_e
-.swSplitLineFeatureType_Projection.
+This property is valid only if ISplitLineFeatureData::GetType is set to swSplitLineFeatureType_e.swSplitLineFeatureType_Projection.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- ISplitLineFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplitLineFeatureData)
+- [ISplitLineFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplitLineFeatureData.html)
 
 ## See Also
 

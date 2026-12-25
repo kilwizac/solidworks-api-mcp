@@ -1,17 +1,49 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_RenameItemNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when an item is renamed in one of the SOLIDWORKS tree structures, such as the FeatureManager design tree or the ConfigurationManager.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_RenameItemNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_RenameItemNotifyEventHandler",
+ "description": "Fired when an item is renamed in one of the SOLIDWORKS tree structures, such as the FeatureManager design tree or the ConfigurationManager.",
+ "signature": "public delegate System.Int32 DPartDocEvents_RenameItemNotifyEventHandler(System.Int32 EntityType, System.String oldName, System.String NewName)",
+ "parameters": [
+  {
+   "name": "EntityType",
+   "type": "System.Int32",
+   "description": "Type of item renamed as defined in swNotifyEntityType_e"
   },
-  "title": "DPartDocEvents_RenameItemNotifyEventHandler",
-  "description": "Fired when an item is renamed in one of the SOLIDWORKS tree structures, such as the FeatureManager design tree or the ConfigurationManager.",
-  "common_members": []
+  {
+   "name": "oldName",
+   "type": "System.String",
+   "description": "Previous item name"
+  },
+  {
+   "name": "NewName",
+   "type": "System.String",
+   "description": "New item name"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartRenameItemNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notifications When Renaming Part Document Belonging to Assembly (C#)",
+   "href": "Fire_Notifications_When_Renaming_Part_Document_Belonging_to_Assembly_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Notifications When Renaming Part Document Belonging to Assembly (VB.NET)",
+   "href": "Fire_Notifications_When_Renaming_Part_Document_Belonging_to_Assembly_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notifications When Renaming Part Document Belonging to Assembly (VBA)",
+   "href": "Fire_Notifications_When_Renaming_Part_Document_Belonging_to_Assembly_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

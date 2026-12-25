@@ -3,25 +3,10 @@ type: method
 interface: IExportPdfData
 member: GetWhichSheets
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related:
-  - IExportPdfData.GetSheets
-  - IExportPdfData.SetSheets
-keywords:
-  - getwhichsheets
-  - iexportpdfdata
-  - export
-  - pdf
-  - data
-  - which
-  - sheets
-  - int32
+since_version: 2007 SP1
+categories: [documents, file-io]
 ---
 
 # IExportPdfData.GetWhichSheets
@@ -33,13 +18,14 @@ Gets the drawing sheets to export to PDF.
 ```csharp
 System.Int32 GetWhichSheets()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Drawing sheets to export to PDF as defined in swExportDataSheetsToExport_e
+
+## Availability
+
+SOLIDWORKS 2007 SP1 and later
 
 ## See Also
 

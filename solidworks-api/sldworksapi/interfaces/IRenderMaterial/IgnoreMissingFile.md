@@ -3,24 +3,11 @@ type: property
 interface: IRenderMaterial
 member: IgnoreMissingFile
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-  - ui
-related: []
-keywords:
-  - ignoremissingfile
-  - irendermaterial
-  - render
-  - material
-  - ignore
-  - missing
-  - file
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [file-io, ui]
+readonly: false
 ---
 
 # IRenderMaterial.IgnoreMissingFile
@@ -32,10 +19,11 @@ Gets or sets whether to ignore any missing image file warnings.
 ```csharp
 System.Boolean IgnoreMissingFile {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to ignore any missing image file warnings, false to not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

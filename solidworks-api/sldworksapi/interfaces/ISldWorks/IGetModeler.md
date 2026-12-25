@@ -3,23 +3,10 @@ type: method
 interface: ISldWorks
 member: IGetModeler
 returns: Modeler
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.GetModeler
-keywords:
-  - imodeler
-  - igetmodeler
-  - isldworks
-  - sld
-  - works
-  - modeler
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.IGetModeler
@@ -31,9 +18,6 @@ Gets the IModeler interface.
 ```csharp
 Modeler IGetModeler()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

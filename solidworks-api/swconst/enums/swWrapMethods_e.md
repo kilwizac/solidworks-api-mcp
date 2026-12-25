@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWrapMethods_e
-description: Wrap feature methods.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swWrapMethods_e

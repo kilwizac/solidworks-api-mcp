@@ -3,25 +3,11 @@ type: property
 interface: IMirrorComponentFeatureData
 member: PreserveZAxis
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - preservezaxis
-  - imirrorcomponentfeaturedata
-  - mirror
-  - component
-  - feature
-  - data
-  - preserve
-  - axis
-  - boolean
-readonly: null
+since_version: 2020 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IMirrorComponentFeatureData.PreserveZAxis
@@ -33,9 +19,6 @@ Gets or sets whether to preserve the orientation of the Z-axis in the opposite-h
 ```csharp
 System.Boolean PreserveZAxis {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,10 +26,12 @@ True to preserve the orientation of the Z-axis, false to not
 
 ## Remarks
 
-This property is valid only if
-IMirrorComponentFeatureData::CreateDerivedConfigurations
-is false.
+This property is valid only if IMirrorComponentFeatureData::CreateDerivedConfigurations is false.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- IMirrorComponentFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData)
+- [IMirrorComponentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData.html)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerPageControlLeftAlign_e
-description: Left alignments for controls on PropertyManager pages.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPropertyManagerPageControlLeftAlign_e

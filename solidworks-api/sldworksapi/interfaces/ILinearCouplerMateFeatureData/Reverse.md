@@ -3,24 +3,11 @@ type: property
 interface: ILinearCouplerMateFeatureData
 member: Reverse
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - reverse
-  - ilinearcouplermatefeaturedata
-  - linear
-  - coupler
-  - mate
-  - feature
-  - data
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # ILinearCouplerMateFeatureData.Reverse
@@ -32,14 +19,15 @@ Gets or sets whether to reverse the direction of motion of the second mated comp
 ```csharp
 System.Boolean Reverse {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to reverse the direction of motion, false to not
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- ILinearCouplerMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearCouplerMateFeatureData)
+- [ILinearCouplerMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearCouplerMateFeatureData.html)

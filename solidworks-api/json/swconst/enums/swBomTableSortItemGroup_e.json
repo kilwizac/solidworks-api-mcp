@@ -1,37 +1,37 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swBomTableSortItemGroup_e",
-    "description": "Categories for sorting bill of material table rows.",
-    "member_count": 4,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swBomTableSortItemGroup_e",
-  "description": "Categories for sorting bill of material table rows.",
-  "values": [
-    {
-      "member": "swBomTableSortItemGroup_Assemblies",
-      "value": "1",
-      "description": "Group table rows containing assemblies"
-    },
-    {
-      "member": "swBomTableSortItemGroup_None",
-      "value": "",
-      "description": "DO NOT USE"
-    },
-    {
-      "member": "swBomTableSortItemGroup_Other",
-      "value": "3",
-      "description": "Group table rows containing user-defined items"
-    },
-    {
-      "member": "swBomTableSortItemGroup_Parts",
-      "value": "2",
-      "description": "Group table rows containing parts"
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swBomTableSortItemGroup_e",
+  "docset": "swconst",
+  "member_count": 4,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swBomTableSortItemGroup_e",
+ "description": "Categories for sorting bill of material table rows.",
+ "values": [
+  {
+   "member": "swBomTableSortItemGroup_Assemblies",
+   "value": "1",
+   "description": "Group table rows containing assemblies"
+  },
+  {
+   "member": "swBomTableSortItemGroup_None",
+   "value": "",
+   "description": "DO NOT USE"
+  },
+  {
+   "member": "swBomTableSortItemGroup_Other",
+   "value": "3",
+   "description": "Group table rows containing user-defined items"
+  },
+  {
+   "member": "swBomTableSortItemGroup_Parts",
+   "value": "2",
+   "description": "Group table rows containing parts"
+  }
+ ],
+ "remarks": "These enumerator options are used by IBomTableSortData::ItemGroups to set the groupings for table sorting.\n\nFor example, when you set IBomTableSortData::ItemGroups to the following array, assemblies are grouped first, parts are grouped second, and other categories are grouped last:\n1. swBomTableSortItemGroup_e.swBomTableSortItemGroup_Assemblies\n2. swBomTableSortItemGroup_e.swBomTableSortItemGroup_Parts\n3. swBomTableSortItemGroup_e.swBomTableSortItemGroup_Other",
+ "related": []
 }

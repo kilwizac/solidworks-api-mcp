@@ -1,35 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IFlatPatternFeatureData",
-    "inherits": null,
-    "description": "Allows access to a Flat-Pattern feature.",
-    "member_count": 24,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "BreakCornerRadius",
-      "BreakCornerType",
-      "CornerTreatment",
-      "CornerTrimRatioToThickness",
-      "CornerTrimReliefDistance",
-      "CornerTrimReliefType",
-      "ExcludedFaces"
-    ]
-  },
-  "title": "IFlatPatternFeatureData",
-  "description": "Allows access to a Flat-Pattern feature.",
-  "common_members": [
-    "AccessSelections",
-    "BreakCornerRadius",
-    "BreakCornerType",
-    "CornerTreatment",
-    "CornerTrimRatioToThickness",
-    "CornerTrimReliefDistance",
-    "CornerTrimReliefType",
-    "ExcludedFaces"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IFlatPatternFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IFlatPatternFeatureData",
+ "description": "Allows access to a Flat-Pattern feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Fixed Face of Flat-Pattern Feature (VBA)",
+   "href": "Get_Fixed_Face_of_Flat-Pattern_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Exclude Faces Before Flattening (VBA)",
+   "href": "Exclude_Faces_Before_Flattening_Example_VB.htm"
+  },
+  {
+   "title": "Exclude Faces Before Flattening (VB.NET)",
+   "href": "Exclude_Faces_Before_Flattening_Example_VBNET.htm"
+  },
+  {
+   "title": "Exclude Faces Before Flattening (C#)",
+   "href": "Exclude_Faces_Before_Flattening_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ISheetMetalFeatureData",
+  "IFeatureManager.FinishCornerRelief"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

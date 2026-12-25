@@ -3,32 +3,10 @@ type: method
 interface: IComponent2
 member: GetParent
 returns: Component2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IAssemblyDoc.GetComponentCount
-  - IAssemblyDoc.GetComponents
-  - IComponent2.GetChildren
-  - IComponent2.IGetChildren
-  - IConfiguration.GetRootComponent3
-  - IConfiguration.IGetRootComponent2
-  - IConfigurationManager.ActiveConfiguration
-keywords:
-  - parents
-  - components
-  - getparent
-  - icomponent2
-  - component2
-  - parent
-  - component
-  - vba
-  - show
-  - selected
-  - only
+since_version: 2001Plus SP5
+categories: [assemblies]
 ---
 
 # IComponent2.GetParent
@@ -40,9 +18,6 @@ Gets the parent component.
 ```csharp
 Component2 GetParent()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -52,10 +27,14 @@ Parent component
 
 If the component is the root component or a top-level component, then this method returns NULL.
 
+## Availability
+
+SOLIDWORKS 2001Plus SP5 and later
+
 ## Examples
 
-- Get Parent Component (VBA) (Get_Parent_Component_Example_VB.htm)
-- Show Selected Components Only (VBA) (Only_Show_Selected_Components_Example_VB.htm)
+- [Get Parent Component (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Parent_Component_Example_VB.htm)
+- [Show Selected Components Only (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Only_Show_Selected_Components_Example_VB.htm)
 
 ## See Also
 

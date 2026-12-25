@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swNumberboxUnitType_e
-description: Number box units.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swNumberboxUnitType_e

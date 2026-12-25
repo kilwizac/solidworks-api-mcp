@@ -1,28 +1,28 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IGraphicsBody",
-    "inherits": null,
-    "description": "Allows access to a graphics body.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "geometry"
-    ],
-    "common_members": [
-      "GetBody",
-      "GetFacetCount",
-      "GetFacets",
-      "SurfaceFromMesh"
-    ]
-  },
-  "title": "IGraphicsBody",
-  "description": "Allows access to a graphics body.",
-  "common_members": [
-    "GetBody",
-    "GetFacetCount",
-    "GetFacets",
-    "SurfaceFromMesh"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IGraphicsBody",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "documents",
+   "geometry"
   ]
+ },
+ "title": "IGraphicsBody",
+ "description": "Allows access to a graphics body.",
+ "remarks": "For more information about graphics bodies, read the Graphics Mesh and Mesh BREP Bodies topic in SOLIDWORKS Design user-interface help > Parts and Features.",
+ "examples": [
+  {
+   "title": "IFacet",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet.html"
+  }
+ ],
+ "related": [
+  "IMeshBody"
+ ],
+ "accessors": [
+  "IBody2.GetGraphicsBody"
+ ]
 }

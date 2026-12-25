@@ -3,25 +3,11 @@ type: property
 interface: IOneBendFeatureData
 member: SimplifyGeometry
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - bends
-  - simplify
-  - simplifygeometry
-  - ionebendfeaturedata
-  - one
-  - bend
-  - feature
-  - data
-  - geometry
-  - boolean
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IOneBendFeatureData.SimplifyGeometry
@@ -33,10 +19,11 @@ Gets or sets whether to simplify the geometry for this bend feature.
 ```csharp
 System.Boolean SimplifyGeometry {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to simplify the geometry, false to not
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

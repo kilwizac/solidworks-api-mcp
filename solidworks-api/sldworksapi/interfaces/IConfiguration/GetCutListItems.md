@@ -3,22 +3,10 @@ type: method
 interface: IConfiguration
 member: GetCutListItems
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getcutlistitems
-  - iconfiguration
-  - configuration
-  - cut
-  - list
-  - items
-  - object
-  - icutlistitem
+since_version: 2024 SP0
+categories: [documents]
 ---
 
 # IConfiguration.GetCutListItems
@@ -30,14 +18,15 @@ Gets the cut list folders in this active or non-active configuration.
 ```csharp
 System.Object GetCutListItems()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of ICutListItem s
+Array of ICutListItems
+
+## Availability
+
+SOLIDWORKS 2024 SP0 and later
 
 ## Examples
 
-- ICutListItem (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICutListItem)
+- [ICutListItem](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICutListItem.html)

@@ -1,36 +1,48 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPartingLineFeatureData",
-    "inherits": null,
-    "description": "Allows access to a parting line feature.",
-    "member_count": 23,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "parts"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "Angle",
-      "CoreCavitySplit",
-      "DraftAnalysis",
-      "GetEntitiesToSplit",
-      "GetEntitiesToSplitCount",
-      "GetFacesByType",
-      "GetFacesByTypeCount"
-    ]
-  },
-  "title": "IPartingLineFeatureData",
-  "description": "Allows access to a parting line feature.",
-  "common_members": [
-    "AccessSelections",
-    "Angle",
-    "CoreCavitySplit",
-    "DraftAnalysis",
-    "GetEntitiesToSplit",
-    "GetEntitiesToSplitCount",
-    "GetFacesByType",
-    "GetFacesByTypeCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPartingLineFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features",
+   "parts"
   ]
+ },
+ "title": "IPartingLineFeatureData",
+ "description": "Allows access to a parting line feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Set Options for Parting Line (VBA)",
+   "href": "Set_Split_Faces_Option_for_Parting_Line_Example_VB.htm"
+  },
+  {
+   "title": "Get and Set Parting Line Feature Data (C#)",
+   "href": "Get_and_Set_Parting_Line_Feature_Data_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Set Parting Line Feature Data (VB.NET)",
+   "href": "Get_and_Set_Parting_Line_Feature_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Parting Line Feature Data (VBA)",
+   "href": "Get_and_Set_Parting_Line_Feature_Data_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertMoldPartingLine",
+  "ICavityFeatureData",
+  "ICoreFeatureData",
+  "IPartingSurfaceFeatureData",
+  "IRuledSurfaceFeatureData",
+  "IShutOffSurfaceFeatureData",
+  "IToolingSplitFeatureData",
+  "IMoveFaceFeatureData"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

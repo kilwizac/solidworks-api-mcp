@@ -3,23 +3,11 @@ type: property
 interface: ITablePatternFeatureData
 member: GeometryPattern
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - geometrypattern
-  - itablepatternfeaturedata
-  - table
-  - pattern
-  - feature
-  - data
-  - geometry
-  - boolean
-readonly: null
+since_version: 2001 SP0
+categories: [features]
+readonly: false
 ---
 
 # ITablePatternFeatureData.GeometryPattern
@@ -31,9 +19,6 @@ Gets or sets whether to create the pattern using only the geometry (faces and ed
 ```csharp
 System.Boolean GeometryPattern {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,14 +26,12 @@ True to pattern using only geometry of the features; false to pattern and solve 
 
 ## Remarks
 
-This property is valid with
-ITablePatternFeatureData::PatternFaceArray
-or
-ITablePatternFeatureData::PatternFeatureArray
-and is invalid with
-ITablePatternFeatureData::PatternBodyArray
-.
+This property is valid with ITablePatternFeatureData::PatternFaceArray or ITablePatternFeatureData::PatternFeatureArray and is invalid with ITablePatternFeatureData::PatternBodyArray.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- ITablePatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITablePatternFeatureData)
+- [ITablePatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITablePatternFeatureData.html)

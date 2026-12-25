@@ -3,26 +3,10 @@ type: method
 interface: ISketchPoint
 member: GetCoords
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchPoint.SetCoords
-  - ISketchPoint.X
-  - ISketchPoint.Y
-  - ISketchPoint.Z
-keywords:
-  - getcoords
-  - isketchpoint
-  - sketch
-  - point
-  - coords
-  - double
-  - points
-  - vba
+since_version: 1999
+categories: [sketches]
 ---
 
 # ISketchPoint.GetCoords
@@ -34,21 +18,22 @@ Gets the x coordinate of the sketch point.
 ```csharp
 System.Double GetCoords()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 x coordinate of the sketch point
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Get Sketch Points (VBA) (Get_Sketch_Points_Example_VB.htm)
+- [Get Sketch Points (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Points_Example_VB.htm)
 
 ## See Also
 
-- `ISketchPoint.SetCoords`
 - `ISketchPoint.X`
 - `ISketchPoint.Y`
 - `ISketchPoint.Z`
+- `ISketchPoint.SetCoords`

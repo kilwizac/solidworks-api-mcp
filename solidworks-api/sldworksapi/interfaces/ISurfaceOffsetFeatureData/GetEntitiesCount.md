@@ -3,29 +3,10 @@ type: method
 interface: ISurfaceOffsetFeatureData
 member: GetEntitiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfaceOffsetFeatureData.Entities
-  - ISurfaceOffsetFeatureData.IGetEntities
-  - ISurfaceOffsetFeatureData.ISetEntities
-keywords:
-  - getentitiescount
-  - isurfaceoffsetfeaturedata
-  - surface
-  - offset
-  - feature
-  - data
-  - entities
-  - count
-  - int32
-  - vba
-  - vb
-  - net
+since_version: 2012 SP4
+categories: [features]
 ---
 
 # ISurfaceOffsetFeatureData.GetEntitiesCount
@@ -37,22 +18,23 @@ Gets the number of offset surfaces and faces for this surface offset feature.
 ```csharp
 System.Int32 GetEntitiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of offset surfaces and faces
 
+## Availability
+
+SOLIDWORKS 2012 SP4 and later
+
 ## Examples
 
-- Get Offset Surface Data (VBA) (Get_Offset_Surface_Data_Example_VB.htm)
-- Get Offset Surface Data (VB.NET) (Get_Offset_Surface_Data_Example_VBNET.htm)
-- Get Offset Surface Data (C#) (Get_Offset_Surface_Data_Example_CSharp.htm)
+- [Get Offset Surface Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Offset_Surface_Data_Example_VB.htm)
+- [Get Offset Surface Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Offset_Surface_Data_Example_VBNET.htm)
+- [Get Offset Surface Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Offset_Surface_Data_Example_CSharp.htm)
 
 ## See Also
 
+- `ISurfaceOffsetFeatureData.ISetEntities`
 - `ISurfaceOffsetFeatureData.Entities`
 - `ISurfaceOffsetFeatureData.IGetEntities`
-- `ISurfaceOffsetFeatureData.ISetEntities`

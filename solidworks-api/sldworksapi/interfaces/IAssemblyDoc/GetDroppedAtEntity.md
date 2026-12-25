@@ -3,25 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: GetDroppedAtEntity
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - IAssemblyDoc.SetDroppedFileConfigName
-  - IAssemblyDoc.SetDroppedFileName
-keywords:
-  - getdroppedatentity
-  - iassemblydoc
-  - assembly
-  - doc
-  - dropped
-  - entity
-  - object
+since_version: 2001 SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.GetDroppedAtEntity
@@ -33,9 +18,6 @@ Gets a pointer to the entity where a file is dropped into this assembly.
 ```csharp
 System.Object GetDroppedAtEntity()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +25,11 @@ Object for the entity
 
 ## Remarks
 
-Use this method in the handler for the
-FileDropNotify
-event.
+Use this method in the handler for the FileDropNotify event.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

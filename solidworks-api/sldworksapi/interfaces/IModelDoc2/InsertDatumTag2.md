@@ -3,34 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertDatumTag2
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.IInsertDatumTag2
-keywords:
-  - datum
-  - feature
-  - symbols
-  - see
-  - idatumtag
-  - insertdatumtag2
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - tag2
-  - object
-  - annotations
-  - arrays
-  - vb
-  - net
-  - vba
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.InsertDatumTag2
@@ -42,19 +18,20 @@ Inserts a datum tag symbol at a selected location.
 ```csharp
 System.Object InsertDatumTag2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Newly created datum tag
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Annotations Arrays (C#) (Get_Annotations_Arrays_Example_CSharp.htm)
-- Get Annotations Arrays (VB.NET) (Get_Annotations_Arrays_Example_VBNET.htm)
-- Get Annotations Arrays (VBA) (Get_Annotations_Array_Example_VB.htm)
+- [Get Annotations Arrays (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Arrays_Example_CSharp.htm)
+- [Get Annotations Arrays (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Arrays_Example_VBNET.htm)
+- [Get Annotations Arrays (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Array_Example_VB.htm)
 
 ## See Also
 

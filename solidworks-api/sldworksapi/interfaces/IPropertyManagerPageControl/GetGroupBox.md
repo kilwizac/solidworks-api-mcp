@@ -3,21 +3,10 @@ type: method
 interface: IPropertyManagerPageControl
 member: GetGroupBox
 returns: PropertyManagerPageGroup
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - getgroupbox
-  - ipropertymanagerpagecontrol
-  - manager
-  - page
-  - control
-  - group
-  - box
+since_version: 2008 SP0
+categories: [ui]
 ---
 
 # IPropertyManagerPageControl.GetGroupBox
@@ -29,10 +18,11 @@ Gets the PropertyManager group box to which this control belongs.
 ```csharp
 PropertyManagerPageGroup GetGroupBox()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 PropertyManager page group box or NULL if the control is not in a PropertyManager group box
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

@@ -3,25 +3,10 @@ type: method
 interface: ILocalCircularPatternFeatureData
 member: GetModifiedInstances
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILocalCircularPatternFeatureData.GetModifiedInstance
-keywords:
-  - getmodifiedinstances
-  - ilocalcircularpatternfeaturedata
-  - local
-  - circular
-  - pattern
-  - feature
-  - data
-  - modified
-  - instances
-  - object
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # ILocalCircularPatternFeatureData.GetModifiedInstances
@@ -33,13 +18,14 @@ Gets the instance numbers of all modified instances in this circular component p
 ```csharp
 System.Object GetModifiedInstances()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of modified pattern instance numbers
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
 
 ## See Also
 

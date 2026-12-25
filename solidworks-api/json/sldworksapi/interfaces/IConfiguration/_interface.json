@@ -1,35 +1,47 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IConfiguration",
-    "inherits": null,
-    "description": "Allows you to manage different part or assembly states.",
-    "member_count": 82,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "AddExplodeStep",
-      "AddExplodeStep2",
-      "AddPartExplodeStep",
-      "AddRadialExplodeStep",
-      "AddRebuildSaveMark",
-      "AlternateName",
-      "ApplyDisplayState",
-      "BOMPartNoSource"
-    ]
-  },
-  "title": "IConfiguration",
-  "description": "Allows you to manage different part or assembly states.",
-  "common_members": [
-    "AddExplodeStep",
-    "AddExplodeStep2",
-    "AddPartExplodeStep",
-    "AddRadialExplodeStep",
-    "AddRebuildSaveMark",
-    "AlternateName",
-    "ApplyDisplayState",
-    "BOMPartNoSource"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IConfiguration",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IConfiguration",
+ "description": "Allows you to manage different part or assembly states.",
+ "remarks": "You can hide or suppress features on a part and save that state as a configuration. In an assembly, you can hide or suppress assembly-level features or assembly components and save each state as a configuration.",
+ "examples": [
+  {
+   "title": "Add Derived Configurations (VBA)",
+   "href": "Add_Derived_Configurations_Example_VB.htm"
+  },
+  {
+   "title": "Traverse Assembly at Component and Feature Levels Using Recursion (VBA)",
+   "href": "Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_VB.htm"
+  },
+  {
+   "title": "Traverse Assembly at Component and Feature Levels Using Recursion (VB.NET)",
+   "href": "Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_VBNET.htm"
+  },
+  {
+   "title": "Traverse Assembly at Component and Feature Levels Using Recursion (C#)",
+   "href": "Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IAssemblyDoc.AddComponentConfiguration",
+  "IConfiguration.GetChildren",
+  "IConfiguration.IGetChildren",
+  "IConfiguration.GetParent",
+  "IConfigurationManager.ActiveConfiguration",
+  "IConfigurationManager.AddCADFamilyConfiguration",
+  "IConfigurationManager.AddConfiguration",
+  "IModelDoc2.AddConfiguration3",
+  "IModelDoc2.IAddConfiguration3",
+  "IModelDoc2.GetConfigurationByName",
+  "IModelDoc2.IGetConfigurationByName"
+ ]
 }

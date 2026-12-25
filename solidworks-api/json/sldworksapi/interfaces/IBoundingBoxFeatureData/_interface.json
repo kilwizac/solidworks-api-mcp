@@ -1,35 +1,32 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IBoundingBoxFeatureData",
-    "inherits": null,
-    "description": "Allows access to a bounding box feature.",
-    "member_count": 8,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "IncludeEnvelopeComponents",
-      "IncludeHiddenBodies",
-      "IncludeHiddenComponents",
-      "IncludeSurfaces",
-      "PlanarEntity",
-      "ReferenceFaceOrPlane",
-      "ReleaseSelectionAccess"
-    ]
-  },
-  "title": "IBoundingBoxFeatureData",
-  "description": "Allows access to a bounding box feature.",
-  "common_members": [
-    "AccessSelections",
-    "IncludeEnvelopeComponents",
-    "IncludeHiddenBodies",
-    "IncludeHiddenComponents",
-    "IncludeSurfaces",
-    "PlanarEntity",
-    "ReferenceFaceOrPlane",
-    "ReleaseSelectionAccess"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IBoundingBoxFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IBoundingBoxFeatureData",
+ "description": "Allows access to a bounding box feature.",
+ "remarks": "Use IModelDoc2::ClearSelection2 to clear the selection made when the bounding box feature is created.\n\nTo display or hide the bounding box sketch, call IModelDoc2::SetUserPreferenceToggle to set swUserPreferenceToggle_e.swViewDispGlobalBBox to true or false, respectively.\n\nFor more information about the properties of this feature, see SOLIDWORKS web help > Parts and Features > Reference Geometry > Bounding Boxes > Bounding Box PropertyManager.",
+ "examples": [
+  {
+   "title": "Create Bounding Box (VBA)",
+   "href": "Create_Bounding_Box_Example_VB.htm"
+  },
+  {
+   "title": "Create Bounding Box (C#)",
+   "href": "Create_Bounding_Box_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDocExtension.GetSphericalBoxDiameter"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

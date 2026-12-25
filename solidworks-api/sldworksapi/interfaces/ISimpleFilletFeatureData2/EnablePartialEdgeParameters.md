@@ -3,29 +3,11 @@ type: property
 interface: ISimpleFilletFeatureData2
 member: EnablePartialEdgeParameters
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-  - parts
-related: []
-keywords:
-  - enablepartialedgeparameters
-  - isimplefilletfeaturedata2
-  - simple
-  - fillet
-  - feature
-  - data2
-  - enable
-  - partial
-  - edge
-  - parameters
-  - boolean
-  - ipartialedgefilletdata
-readonly: null
+since_version: 2020 SP0
+categories: [features, geometry, parts]
+readonly: false
 ---
 
 # ISimpleFilletFeatureData2.EnablePartialEdgeParameters
@@ -37,14 +19,15 @@ Gets or sets whether to enable partial edge properties for all edges of this fil
 ```csharp
 System.Boolean EnablePartialEdgeParameters {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to enable partial edge properties for all edges, false to not
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IPartialEdgeFilletData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartialEdgeFilletData)
+- [IPartialEdgeFilletData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartialEdgeFilletData.html)

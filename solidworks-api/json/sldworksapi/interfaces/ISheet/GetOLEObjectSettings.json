@@ -1,69 +1,38 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISheet",
-    "member": "GetOLEObjectSettings",
-    "returns": "System.Object",
-    "parameters": [
-      {
-        "name": "Index",
-        "type": "System.Int32",
-        "description": ""
-      },
-      {
-        "name": "ByteCount",
-        "type": "System.Int32",
-        "description": ""
-      },
-      {
-        "name": "Aspect",
-        "type": "System.Int32",
-        "description": ""
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "drawings"
-    ],
-    "related": [],
-    "keywords": [
-      "getoleobjectsettings",
-      "isheet",
-      "sheet",
-      "ole",
-      "object",
-      "settings",
-      "index",
-      "int32",
-      "byte",
-      "count",
-      "aspect"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISheet",
+  "member": "GetOLEObjectSettings",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "ISheet.GetOLEObjectSettings",
+ "description": "Obsolete. Superseded by ISwOLEObjectAspect, ISwOLEObject::Boundaries, ISWOLEObject::IGetBoundaries, ISwOLEObject::ISetBoundaries, ISwOLEObject::IGetBuffer, and ISwOLEObject::Buffer.",
+ "signature": "System.Object GetOLEObjectSettings(System.Int32 Index, out System.Int32 ByteCount, out System.Int32 Aspect)",
+ "parameters": [
+  {
+   "name": "Index",
+   "type": "System.Int32",
+   "description": ""
   },
-  "title": "ISheet.GetOLEObjectSettings",
-  "description": "Obsolete. Superseded by ISwOLEObjectAspect, ISwOLEObject::Boundaries, ISWOLEObject::IGetBoundaries, ISwOLEObject::ISetBoundaries, ISwOLEObject::IGetBuffer, and ISwOLEObject::Buffer.",
-  "signature": "System.Object GetOLEObjectSettings( \n   System.Int32\nIndex\n,\n   out System.Int32\nByteCount\n,\n   out System.Int32\nAspect\n)",
-  "parameters": [
-    {
-      "name": "Index",
-      "type": "System.Int32",
-      "description": ""
-    },
-    {
-      "name": "ByteCount",
-      "type": "System.Int32",
-      "description": ""
-    },
-    {
-      "name": "Aspect",
-      "type": "System.Int32",
-      "description": ""
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "ByteCount",
+   "type": "System.Int32",
+   "description": ""
+  },
+  {
+   "name": "Aspect",
+   "type": "System.Int32",
+   "description": ""
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

@@ -3,24 +3,11 @@ type: property
 interface: ICosmeticThreadFeatureData
 member: ConfigurationNames
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - configurationnames
-  - icosmeticthreadfeaturedata
-  - cosmetic
-  - thread
-  - feature
-  - data
-  - configuration
-  - names
-  - object
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICosmeticThreadFeatureData.ConfigurationNames
@@ -32,10 +19,11 @@ Gets or sets the thread configuration names.
 ```csharp
 System.Object ConfigurationNames {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of configuration names
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

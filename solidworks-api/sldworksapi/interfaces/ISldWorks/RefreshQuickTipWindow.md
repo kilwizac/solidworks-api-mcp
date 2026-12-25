@@ -3,28 +3,10 @@ type: method
 interface: ISldWorks
 member: RefreshQuickTipWindow
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.InstallQuickTipGuide
-  - ISldWorks.UnInstallQuickTipGuide
-keywords:
-  - quick
-  - tips
-  - refreshquicktipwindow
-  - isldworks
-  - sld
-  - works
-  - refresh
-  - tip
-  - window
-  - void
+since_version: 2005 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.RefreshQuickTipWindow
@@ -36,19 +18,14 @@ Tells the SOLIDWORKS Design application that your add-in's state has changed and
 ```csharp
 void RefreshQuickTipWindow()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-See
-Quick Tips and Bubble ToopTips
-for for details.
+See Quick Tips and Bubble ToopTips for for details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

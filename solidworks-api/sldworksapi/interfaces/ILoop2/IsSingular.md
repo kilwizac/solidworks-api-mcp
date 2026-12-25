@@ -3,25 +3,10 @@ type: method
 interface: ILoop2
 member: IsSingular
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - issingular
-  - iloop2
-  - loop2
-  - singular
-  - boolean
-  - find
-  - outside
-  - edges
-  - face
-  - vba
-  - loops
+since_version: 2001Plus SP1
+categories: [documents]
 ---
 
 # ILoop2.IsSingular
@@ -33,15 +18,16 @@ Gets whether this loop is singular.
 ```csharp
 System.Boolean IsSingular()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the loop is singular, false if not
 
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
+
 ## Examples
 
-- Find Outside Edges of Face (VBA) (Find_Outside_Edges_of_Face_Example_VB.htm)
-- Get Loops (VBA) (Get_Loops_Example_VB.htm)
+- [Find Outside Edges of Face (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Find_Outside_Edges_of_Face_Example_VB.htm)
+- [Get Loops (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Loops_Example_VB.htm)

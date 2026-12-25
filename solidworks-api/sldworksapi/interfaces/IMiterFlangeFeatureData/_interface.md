@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: IMiterFlangeFeatureData
-inherits: null
-description: Allows access to a miter flange feature.
-member_count: 24
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BendRadius
-  - Edges
-  - EndOffset
-  - GapDistance
-  - GetCustomBendAllowance
-  - IAccessSelections
-  - IAccessSelections2
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IMiterFlangeFeatureData
 
 Allows access to a miter flange feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `BendRadius`
-- `Edges`
-- `EndOffset`
-- `GapDistance`
-- `GetCustomBendAllowance`
-- `IAccessSelections`
-- `IAccessSelections2`
+- [Get All Sheet Metal Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VB.htm)
+- [Get All Sheet Metal Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm)
+- [Get All Sheet Metal Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertSheetMetalMiterFlange`
+- `ISheetMetalFeatureData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

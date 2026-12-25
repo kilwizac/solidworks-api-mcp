@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: SelectLoop
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - selections
-related: []
-keywords:
-  - selectloop
-  - imodeldoc
-  - model
-  - doc
-  - select
-  - loop
-  - void
+categories: [selections]
 ---
 
 # IModelDoc.SelectLoop
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::SelectLoop.
 ```csharp
 void SelectLoop()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

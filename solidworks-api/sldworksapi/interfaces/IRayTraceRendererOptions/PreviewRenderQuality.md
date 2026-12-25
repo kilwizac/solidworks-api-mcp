@@ -3,30 +3,11 @@ type: property
 interface: IRayTraceRendererOptions
 member: PreviewRenderQuality
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRayTraceRenderer.DisplayPreviewWindow
-keywords:
-  - previewrenderquality
-  - iraytracerendereroptions
-  - ray
-  - trace
-  - renderer
-  - options
-  - preview
-  - render
-  - quality
-  - int32
-  - model
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2011 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRayTraceRendererOptions.PreviewRenderQuality
@@ -38,19 +19,20 @@ Gets or sets the quality of the rendering in the preview window.
 ```csharp
 System.Int32 PreviewRenderQuality {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Quality of the rendering in the preview window as defined in swRayTraceRenderQuality_e
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Render Model (C#) (Render_Model_Example_CSharp.htm)
-- Render Model (VB.NET) (Render_Model_Example_VBNET.htm)
-- Render Model (VBA) (Render_Model_Example_VB.htm)
+- [Render Model (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_CSharp.htm)
+- [Render Model (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VBNET.htm)
+- [Render Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VB.htm)
 
 ## See Also
 

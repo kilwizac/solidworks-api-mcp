@@ -3,20 +3,11 @@ type: property
 interface: ISketchHatch
 member: Color
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - color
-  - isketchhatch
-  - sketch
-  - hatch
-  - int32
-readonly: null
+since_version: 2000 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchHatch.Color
@@ -28,14 +19,16 @@ Gets or sets the sketch hatch line color.
 ```csharp
 System.Int32 Color {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 COLORREF value
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## Examples
 
-- ISketchHatch (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchHatch)
+- [ISketchHatch](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchHatch.html)
+- [Override Layer Color for Area Hatch (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Override_Layer_Color_for_Area_Hatch_Example_VB.htm)

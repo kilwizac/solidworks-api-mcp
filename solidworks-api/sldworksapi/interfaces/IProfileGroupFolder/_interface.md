@@ -1,34 +1,29 @@
 ---
 type: interface
 interface: IProfileGroupFolder
-inherits: null
-description: Allows access to a structure system profile group folder.
-member_count: 8
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - GetFeature
-  - GetPlane
-  - GetSketch
-  - GetStructureSystemMemberCount
-  - GetStructureSystemMembers
-  - ProfileSize
-  - ProfileStandard
-  - ProfileType
+deprecated: false
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IProfileGroupFolder
 
 Allows access to a structure system profile group folder.
 
-## Common Members
+## Remarks
 
-- `GetFeature`
-- `GetPlane`
-- `GetSketch`
-- `GetStructureSystemMemberCount`
-- `GetStructureSystemMembers`
-- `ProfileSize`
-- `ProfileStandard`
-- `ProfileType`
+See the IStructureSystemFolder Remarks.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [IPrimaryMemberFacePlaneIntersectionFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData.html)
+- [IPrimaryMemberPointLengthFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData.html)
+
+## Accessors
+
+- `IStructureSystemFolder.GetProfileGroupFolders`

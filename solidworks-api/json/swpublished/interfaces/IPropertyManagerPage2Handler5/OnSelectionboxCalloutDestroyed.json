@@ -1,0 +1,28 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPropertyManagerPage2Handler5",
+  "member": "OnSelectionboxCalloutDestroyed",
+  "returns": "void",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "selections"
+  ]
+ },
+ "title": "IPropertyManagerPage2Handler5.OnSelectionboxCalloutDestroyed",
+ "description": "Obsoleted. Superseded by IPropertyManagerPage2Handler6::OnSelectionboxCalloutDestroyed.",
+ "signature": "void OnSelectionboxCalloutDestroyed(System.Int32 Id)",
+ "parameters": [
+  {
+   "name": "Id",
+   "type": "System.Int32",
+   "description": "ID of this selection box"
+  }
+ ],
+ "returns": "",
+ "remarks": "This method is:\n- only called if callouts have been enabled for the selection box as indicated by the Id argument. Use IPropertyManagerPageSelectionbox::SetCalloutLabel to enable callouts.\n- a post-notification. The callout pointed to by IPropertyManagerPageSelectionbox::Callout no longer exists, so do not make any calls to ICallout methods.",
+ "examples": [],
+ "related": []
+}

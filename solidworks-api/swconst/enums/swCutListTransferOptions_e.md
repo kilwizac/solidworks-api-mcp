@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCutListTransferOptions_e
-description: Options for transferring the cut list when saving a weldment member, surface body, or solid body to another part.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCutListTransferOptions_e

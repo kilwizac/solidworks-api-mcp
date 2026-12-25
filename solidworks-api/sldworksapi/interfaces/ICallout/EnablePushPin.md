@@ -3,27 +3,11 @@ type: property
 interface: ICallout
 member: EnablePushPin
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - enablepushpin
-  - icallout
-  - callout
-  - enable
-  - push
-  - pin
-  - boolean
-  - create
-  - multi
-  - row
-  - callouts
-  - vba
-readonly: null
+since_version: 2019 SP0
+categories: [ui]
+readonly: false
 ---
 
 # ICallout.EnablePushPin
@@ -35,14 +19,15 @@ Gets or sets whether to enable the pushpin for this callout.
 ```csharp
 System.Boolean EnablePushPin {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to enable the callout pushpin, false to disable it
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- Create Multi-row Callouts (VBA) (Create_Multi-row_Callouts_Example_VB.htm)
+- [Create Multi-row Callouts (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Multi-row_Callouts_Example_VB.htm)

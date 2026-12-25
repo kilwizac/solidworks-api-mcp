@@ -1,18 +1,32 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_CommandManagerTabActivatedPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies you that a SOLIDWORKS CommandManager tab is about to be activated.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings",
-      "ui"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_CommandManagerTabActivatedPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2014 SP0",
+  "categories": [
+   "drawings",
+   "ui"
+  ]
+ },
+ "title": "DDrawingDocEvents_CommandManagerTabActivatedPreNotifyEventHandler",
+ "description": "Pre-notifies you that a SOLIDWORKS CommandManager tab is about to be activated.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_CommandManagerTabActivatedPreNotifyEventHandler(System.Int32 CommandTabIndex, System.String CommandTabName)",
+ "parameters": [
+  {
+   "name": "CommandTabIndex",
+   "type": "System.Int32",
+   "description": "Index of the tab that is about to be activated"
   },
-  "title": "DDrawingDocEvents_CommandManagerTabActivatedPreNotifyEventHandler",
-  "description": "Pre-notifies you that a SOLIDWORKS CommandManager tab is about to be activated.",
-  "common_members": []
+  {
+   "name": "CommandTabName",
+   "type": "System.String",
+   "description": "Name of the tab"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingCommandManagerTabActivatedPreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

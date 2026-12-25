@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_FeatureEditPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when the user edits the definition of a selected feature.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_FeatureEditPreNotifyEventHandler",
-  "description": "Pre-notifies the user program when the user edits the definition of a selected feature.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_FeatureEditPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "features",
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_FeatureEditPreNotifyEventHandler",
+ "description": "Pre-notifies the user program when the user edits the definition of a selected feature.",
+ "signature": "public delegate System.Int32 DPartDocEvents_FeatureEditPreNotifyEventHandler(System.Object EditFeature)",
+ "parameters": [
+  {
+   "name": "EditFeature",
+   "type": "System.Object",
+   "description": "Edited feature"
+  }
+ ],
+ "returns": "",
+ "remarks": "The interface pointer is passed as an IDispatch. You then have to do a QueryInterface for the IFeature interface. Next, call IFeature::GetTypeName, and then call IFeature::GetSpecificFeature2.\n\nIf developing a C++ application, use swPartFeatureEditPreNotify to register for this event.",
+ "examples": [],
+ "related": []
 }

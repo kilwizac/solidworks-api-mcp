@@ -3,27 +3,10 @@ type: method
 interface: ISketchArc
 member: SetRadius
 returns: System.Boolean
-parameters:
-  -
-    name: Radius
-    type: System.Double
-    description: Radius in meters of the arc
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchArc.GetRadius
-keywords:
-  - arcs
-  - radius
-  - setradius
-  - isketcharc
-  - sketch
-  - arc
-  - double
-  - boolean
+since_version: 2000 SP0
+categories: [sketches]
 ---
 
 # ISketchArc.SetRadius
@@ -33,11 +16,9 @@ Sets the radius of the arc.
 ## Signature
 
 ```csharp
-System.Boolean SetRadius( 
-   System.Double
-Radius
-)
+System.Boolean SetRadius(System.Double Radius)
 ```
+
 ## Parameters
 
 - `Radius` (System.Double): Radius in meters of the arc
@@ -45,6 +26,10 @@ Radius
 ## Return Value
 
 True if successful, false if not
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 

@@ -1,38 +1,18 @@
 ---
 type: interface
 interface: IMidSurface2
-inherits: null
-description: Obsolete. Superseded by
-IMidSurface3
-.
-member_count: 21
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - EdgeGetFace
-  - GetFaceCount
-  - GetFacePairCount
-  - GetFirstFace
-  - GetFirstFaceArray
-  - GetFirstFacePair
-  - GetFirstNeutralSheet
-  - GetNeutralSheetCount
+deprecated: true
+since_version: unknown
+categories: [documents]
 ---
 
 # IMidSurface2
 
-Obsolete. Superseded by
-IMidSurface3
-.
+Obsolete. Superseded by IMidSurface3.
 
-## Common Members
+## Accessors
 
-- `EdgeGetFace`
-- `GetFaceCount`
-- `GetFacePairCount`
-- `GetFirstFace`
-- `GetFirstFaceArray`
-- `GetFirstFacePair`
-- `GetFirstNeutralSheet`
-- `GetNeutralSheetCount`
+- `IFeature.GetSpecificFeature2`
+- `IModelDoc2.InsertMidSurfaceExt`
+- `IModelDoc2.IInsertMidSurfaceExt`

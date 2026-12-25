@@ -1,31 +1,25 @@
 ---
 type: interface
 interface: IEnumEdges
-inherits: null
-description: Allows access to an
-edges
-enumeration.
-member_count: 4
 docset: sldworksapi
-categories:
-  - core
-  - geometry
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: false
+since_version: unknown
+categories: [core, geometry]
 ---
 
 # IEnumEdges
 
-Allows access to an
-edges
-enumeration.
+Allows access to an edges enumeration.
 
-## Common Members
+## Remarks
 
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+For use in in-process DLLs only.
+
+## Accessors
+
+- `IEnumEdges.Clone`
+- `IFace2.EnumEdges`
+- `ILoop2.EnumEdges`
+- `ISketchText.EnumEdges`
+- `IVertex.EnumEdges`
+- `IVertex.EnumEdgesOriented`

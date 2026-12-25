@@ -3,24 +3,10 @@ type: method
 interface: IModelDocExtension
 member: IsVirtualComponent2
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IComponent2.IsVirtual
-keywords:
-  - isvirtualcomponent2
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - virtual
-  - component2
-  - object
+since_version: 2008 SP3
+categories: [core, ui]
 ---
 
 # IModelDocExtension.IsVirtualComponent2
@@ -32,13 +18,14 @@ Obsolete. Superseded by IModelDocExtension::IsVirtualComponent3.
 ```csharp
 System.Object IsVirtualComponent2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Fully qualified paths to parent assembly components, up to and including the first non-virtual parent assembly component, if the model is a virtual component
+
+## Availability
+
+SOLIDWORKS 2008 SP3 and later
 
 ## See Also
 

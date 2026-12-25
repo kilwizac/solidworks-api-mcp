@@ -3,26 +3,11 @@ type: property
 interface: ISecondaryMemberUpToMembersFeatureData
 member: LengthRatioMember
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - lengthratiomember
-  - isecondarymemberuptomembersfeaturedata
-  - secondary
-  - member
-  - up
-  - members
-  - feature
-  - data
-  - length
-  - ratio
-  - double
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISecondaryMemberUpToMembersFeatureData.LengthRatioMember
@@ -34,9 +19,6 @@ Gets or sets the length ratio with which to offset this secondary structure syst
 ```csharp
 System.Double LengthRatioMember {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,8 +26,8 @@ None.
 
 ## Remarks
 
-This property is valid only if
-ISecondaryMemberUpToMembersFeatureData::SecondaryMemberOffsetType
-is set to
-swSecondaryMemberUpToMembersDistanceFromEndType_e
-.swSecondaryMemberUpToMembersDistanceFromEndType_LengthRatio.
+This property is valid only if ISecondaryMemberUpToMembersFeatureData::SecondaryMemberOffsetType is set to swSecondaryMemberUpToMembersDistanceFromEndType_e.swSecondaryMemberUpToMembersDistanceFromEndType_LengthRatio.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later

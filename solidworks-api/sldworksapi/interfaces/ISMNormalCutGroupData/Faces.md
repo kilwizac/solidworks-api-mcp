@@ -3,25 +3,11 @@ type: property
 interface: ISMNormalCutGroupData
 member: Faces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - faces
-  - ismnormalcutgroupdata
-  - ism
-  - normal
-  - cut
-  - group
-  - data
-  - object
-  - ismnormalcutfeaturedata2
-readonly: null
+since_version: 2019 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ISMNormalCutGroupData.Faces
@@ -33,14 +19,15 @@ Gets or sets the cut-extrude faces in this group.
 ```csharp
 System.Object Faces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of IFace2
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- ISMNormalCutFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMNormalCutFeatureData2)
+- [ISMNormalCutFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMNormalCutFeatureData2.html)

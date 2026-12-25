@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDisplayTangentEdges_e
-description: Tangent edge display modes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDisplayTangentEdges_e

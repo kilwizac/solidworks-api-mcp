@@ -1,38 +1,25 @@
 ---
 type: interface
 interface: IPropertyManagerPageCombobox
-inherits: null
-description: Allows you to access a
-PropertyManager page
-combo box control.
-member_count: 10
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - AddItems
-  - Clear
-  - CurrentSelection
-  - DeleteItem
-  - EditText
-  - Height
-  - IAddItems
-  - InsertItem
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IPropertyManagerPageCombobox
 
-Allows you to access a
-PropertyManager page
-combo box control.
+Allows you to access a PropertyManager page combo box control.
 
-## Common Members
+## Remarks
 
-- `AddItems`
-- `Clear`
-- `CurrentSelection`
-- `DeleteItem`
-- `EditText`
-- `Height`
-- `IAddItems`
-- `InsertItem`
+See Using PropertyManagerPage2 and the Related Objects for more information.
+
+## Examples
+
+- [IPropertyManagerPage2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPage2.html)
+
+## Accessors
+
+- `IPropertyManagerPage2.AddControl`
+- `IPropertyManagerPage2.IAddControl`

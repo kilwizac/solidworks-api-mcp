@@ -3,22 +3,10 @@ type: method
 interface: ICustomSymbol
 member: GetArrowHeadInfo
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getarrowheadinfo
-  - icustomsymbol
-  - custom
-  - symbol
-  - arrow
-  - head
-  - info
-  - object
+categories: [documents]
 ---
 
 # ICustomSymbol.GetArrowHeadInfo
@@ -30,10 +18,3 @@ Obsolete. Superseded by INote::GetArrowHeadInfo.
 ```csharp
 System.Object GetArrowHeadInfo()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

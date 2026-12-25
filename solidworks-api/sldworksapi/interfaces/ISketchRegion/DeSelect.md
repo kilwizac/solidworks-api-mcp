@@ -3,27 +3,10 @@ type: method
 interface: ISketchRegion
 member: DeSelect
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - selections
-  - sketches
-related:
-  - ISketchRegion.Select2
-keywords:
-  - selection
-  - see
-  - also
-  - iselectionmgr
-  - deselect
-  - isketchregion
-  - sketch
-  - region
-  - de
-  - select
-  - boolean
+since_version: 2003 SP0
+categories: [selections, sketches]
 ---
 
 # ISketchRegion.DeSelect
@@ -35,13 +18,14 @@ Deselects the sketch region.
 ```csharp
 System.Boolean DeSelect()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the sketch region is deselected, false if not
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

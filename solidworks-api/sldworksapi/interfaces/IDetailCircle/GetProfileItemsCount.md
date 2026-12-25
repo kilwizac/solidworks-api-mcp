@@ -3,23 +3,10 @@ type: method
 interface: IDetailCircle
 member: GetProfileItemsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IDetailCircle.GetProfileItems
-keywords:
-  - getprofileitemscount
-  - idetailcircle
-  - detail
-  - circle
-  - profile
-  - items
-  - count
-  - int32
+since_version: 2007 SP0
+categories: [drawings]
 ---
 
 # IDetailCircle.GetProfileItemsCount
@@ -31,9 +18,6 @@ Gets the number of sketch segments that make up this detail circle profile.
 ```csharp
 System.Int32 GetProfileItemsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,9 +25,11 @@ Number of sketch segments that make up this detail circle profile
 
 ## Remarks
 
-Call this method before calling
-IDetailCircle::IGetProfileItems
-to determine the size of the array.
+Call this method before calling IDetailCircle::IGetProfileItems to determine the size of the array.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

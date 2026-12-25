@@ -3,30 +3,10 @@ type: property
 interface: IAnnotationView
 member: AnnotationCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-  - ui
-related:
-  - IAnnotationView.Annotations
-keywords:
-  - annotationcount
-  - iannotationview
-  - annotation
-  - view
-  - count
-  - int32
-  - move
-  - annotations
-  - notes
-  - area
-  - vb
-  - net
-  - vba
+since_version: 2008 SP0
+categories: [dimensions, documents, ui]
 readonly: true
 ---
 
@@ -39,9 +19,6 @@ Gets the number of annotations in this annotation view.
 ```csharp
 System.Int32 AnnotationCount {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,15 +26,17 @@ Number of annotations
 
 ## Remarks
 
-Call this method before calling
-IAnnotationView::IGetAnnotations
-to get the size of the array for that method.
+Call this method before calling IAnnotationView::IGetAnnotations to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## Examples
 
-- Move Annotations to Notes Area Annotation View (C#) (Move_Annotations_to_First_Annotation_View_Example_CSharp.htm)
-- Move Annotations to Notes Area Annotation View (VB.NET) (Move_Annotations_to_First_Annotation_View_Example_VBNET.htm)
-- Move Annotations to Notes Area Annotation View (VBA) (Move_Annotations_to_First_Annotation_View_Example_VB.htm)
+- [Move Annotations to Notes Area Annotation View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_CSharp.htm)
+- [Move Annotations to Notes Area Annotation View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_VBNET.htm)
+- [Move Annotations to Notes Area Annotation View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_VB.htm)
 
 ## See Also
 

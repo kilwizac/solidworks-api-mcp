@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_RegenNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when a drawing document is about to be regenerated.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_RegenNotifyEventHandler",
-  "description": "Pre-notifies the user program when a drawing document is about to be regenerated.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_RegenNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_RegenNotifyEventHandler",
+ "description": "Pre-notifies the user program when a drawing document is about to be regenerated.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_RegenNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "You can also use IModelDoc2::GetUpdateStamp to determine when changes have taken place in this document.\n\nIf developing a C++ application, use swDrawingRegenNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

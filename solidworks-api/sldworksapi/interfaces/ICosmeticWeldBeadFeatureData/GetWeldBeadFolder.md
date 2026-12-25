@@ -3,23 +3,10 @@ type: method
 interface: ICosmeticWeldBeadFeatureData
 member: GetWeldBeadFolder
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getweldbeadfolder
-  - icosmeticweldbeadfeaturedata
-  - cosmetic
-  - weld
-  - bead
-  - feature
-  - data
-  - folder
-  - object
+since_version: 2013 SP0
+categories: [features]
 ---
 
 # ICosmeticWeldBeadFeatureData.GetWeldBeadFolder
@@ -31,14 +18,15 @@ Gets the weld bead folder.
 ```csharp
 System.Object GetWeldBeadFolder()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 ICosmeticWeldBeadFolder
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## Examples
 
-- ICosmeticWeldBeadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFeatureData)
+- [ICosmeticWeldBeadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFeatureData.html)

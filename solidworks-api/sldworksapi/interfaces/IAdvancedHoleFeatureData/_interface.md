@@ -1,34 +1,35 @@
 ---
 type: interface
 interface: IAdvancedHoleFeatureData
-inherits: null
-description: Allows access to the Advanced Hole feature data.
-member_count: 10
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - CustomizeCallout
-  - FarSideElementsCount
-  - GetFarSideElements
-  - GetNearSideElements
-  - NearSideElementsCount
-  - ReleaseSelectionAccess
-  - SetFarSideElements
+deprecated: false
+since_version: 2018 SP0
+categories: [features]
 ---
 
 # IAdvancedHoleFeatureData
 
 Allows access to the Advanced Hole feature data.
 
-## Common Members
+## Remarks
 
-- `AccessSelections`
-- `CustomizeCallout`
-- `FarSideElementsCount`
-- `GetFarSideElements`
-- `GetNearSideElements`
-- `NearSideElementsCount`
-- `ReleaseSelectionAccess`
-- `SetFarSideElements`
+To create an Advanced Hole feature, see the IFeatureManager::AdvancedHole Remarks.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
+## Examples
+
+- [Create Advanced Hole Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Advanced_Hole_Example_VB.htm)
+- [Create Advanced Hole Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Advanced_Hole_Example_VBNET.htm)
+- [Create Advanced Hole Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Advanced_Hole_Example_CSharp.htm)
+
+## See Also
+
+- `IAdvancedHoleElementData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

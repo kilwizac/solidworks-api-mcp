@@ -3,29 +3,10 @@ type: method
 interface: IModelDoc2
 member: HideDimension
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - dimensions
-  - documents
-  - ui
-related: []
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - hide
-  - show
-  - dimensions
-  - hidedimension
-  - imodeldoc2
-  - model
-  - doc2
-  - void
+since_version: 2001Plus SP0
+categories: [core, dimensions, documents, ui]
 ---
 
 # IModelDoc2.HideDimension
@@ -37,10 +18,7 @@ Hides the selected dimension in this document.
 ```csharp
 void HideDimension()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

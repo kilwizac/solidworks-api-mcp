@@ -3,32 +3,10 @@ type: method
 interface: IDrawingDoc
 member: IsolateChangedDimensions
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - dimensions
-  - drawings
-  - ui
-related: []
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - isolate
-  - isolatechangeddimensions
-  - idrawingdoc
-  - drawing
-  - doc
-  - changed
-  - dimensions
-  - void
-  - vb
-  - net
-  - vba
+since_version: 2012 SP0
+categories: [core, dimensions, drawings, ui]
 ---
 
 # IDrawingDoc.IsolateChangedDimensions
@@ -40,26 +18,21 @@ Isolates changed dimensions.
 ```csharp
 void IsolateChangedDimensions()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 This method only works with drawings saved in SOLIDWORKS 2012 and later.
+
 To isolate changed dimensions:
-Call
-ISldWorks::SetUserPreferenceToggle
-and set its UserPreferenceValue argument to
-swUserPreferenceToggle_e.swUseChangedDimensions and its OnFlag argument to true.
-Call IDrawingDoc::IsolateChangedDimensions.
+1. Call ISldWorks::SetUserPreferenceToggle and set its UserPreferenceValue argument to swUserPreferenceToggle_e.swUseChangedDimensions and its OnFlag argument to true.
+2. Call IDrawingDoc::IsolateChangedDimensions.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- Isolate Changed Dimension (C#) (Isolate_Changed_Dimension_Example_CSharp.htm)
-- Isolate Changed Dimension (VB.NET) (Isolate_Changed_Dimension_Example_VBNET.htm)
-- Isolate Changed Dimension (VBA) (Isolate_Changed_Dimension_Example_VB.htm)
+- [Isolate Changed Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Isolate_Changed_Dimension_Example_CSharp.htm)
+- [Isolate Changed Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Isolate_Changed_Dimension_Example_VBNET.htm)
+- [Isolate Changed Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Isolate_Changed_Dimension_Example_VB.htm)

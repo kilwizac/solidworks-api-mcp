@@ -3,24 +3,10 @@ type: method
 interface: IComponent2
 member: GetMaterialIdName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IComponent2.GetMaterialUserName
-  - IComponent2.SetMaterialIdName
-  - IComponent2.SetMaterialUserName
-keywords:
-  - material
-  - id
-  - name
-  - getmaterialidname
-  - icomponent2
-  - component2
-  - string
+since_version: 2001Plus SP0
+categories: [assemblies]
 ---
 
 # IComponent2.GetMaterialIdName
@@ -32,16 +18,17 @@ Gets the material name for this component.
 ```csharp
 System.String GetMaterialIdName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Material name
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
-- `IComponent2.GetMaterialUserName`
 - `IComponent2.SetMaterialIdName`
+- `IComponent2.GetMaterialUserName`
 - `IComponent2.SetMaterialUserName`

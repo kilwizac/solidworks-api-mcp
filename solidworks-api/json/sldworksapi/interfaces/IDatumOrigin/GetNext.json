@@ -1,41 +1,27 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IDatumOrigin",
-    "member": "GetNext",
-    "returns": "DatumOrigin",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [
-      "IAnnotation.GetSpecificAnnotation",
-      "IAnnotation.IGetSpecificAnnotation",
-      "IHoleTable.DatumOrigin",
-      "IView.GetFirstDatumOrigin"
-    ],
-    "keywords": [
-      "getnext",
-      "idatumorigin",
-      "datum",
-      "origin",
-      "next"
-    ]
-  },
-  "title": "IDatumOrigin.GetNext",
-  "description": "Gets the next datum origin in the view.",
-  "signature": "DatumOrigin GetNext()",
-  "parameters": [],
-  "returns": "Pointer to the datum origin in the view",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "IAnnotation.GetSpecificAnnotation",
-    "IAnnotation.IGetSpecificAnnotation",
-    "IHoleTable.DatumOrigin",
-    "IView.GetFirstDatumOrigin"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDatumOrigin",
+  "member": "GetNext",
+  "returns": "DatumOrigin",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP0",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IDatumOrigin.GetNext",
+ "description": "Gets the next datum origin in the view.",
+ "signature": "DatumOrigin GetNext()",
+ "parameters": [],
+ "returns": "Pointer to the datum origin in the view",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "IView.GetFirstDatumOrigin",
+  "IAnnotation.GetSpecificAnnotation",
+  "IAnnotation.IGetSpecificAnnotation",
+  "IHoleTable.DatumOrigin"
+ ]
 }

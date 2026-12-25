@@ -3,22 +3,11 @@ type: property
 interface: IChainPatternFeatureData
 member: Options
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - options
-  - ichainpatternfeaturedata
-  - chain
-  - pattern
-  - feature
-  - data
-  - int32
-readonly: null
+since_version: 2016 SP0
+categories: [features]
+readonly: false
 ---
 
 # IChainPatternFeatureData.Options
@@ -30,9 +19,6 @@ Gets or sets whether to calculate the mates between each pattern instance or cop
 ```csharp
 System.Int32 Options {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,6 +26,8 @@ Option as defined in swChainPatternOptions_e
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later

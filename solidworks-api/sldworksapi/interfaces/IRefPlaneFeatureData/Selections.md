@@ -3,26 +3,11 @@ type: property
 interface: IRefPlaneFeatureData
 member: Selections
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related:
-  - IRefPlaneFeatureData.GetSelectionsCount
-  - IRefPlaneFeatureData.IGetSelections
-  - IRefPlaneFeatureData.ISetSelections
-keywords:
-  - selections
-  - irefplanefeaturedata
-  - ref
-  - plane
-  - feature
-  - data
-  - object
-readonly: null
+since_version: 2003 SP0
+categories: [features, selections]
+readonly: false
 ---
 
 # IRefPlaneFeatureData.Selections
@@ -34,9 +19,6 @@ Gets or sets the selected entities used to create the reference plane feature or
 ```csharp
 System.Object Selections {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,15 +26,13 @@ Array of selected entities
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
-IMPORTANT:
-Reference planes created in SOLIDWORKS 2010 or later are constraint based; reference planes created in SOLIDWORKS 2009 or earlier are not. See the
-Remarks
-section in the
-IRefPlaneFeatureData interface
-topic for details about reference planes and this interface.
+See Accessing Selections that Define Features for additional details on using this method.
+
+IMPORTANT: Reference planes created in SOLIDWORKS 2010 or later are constraint based; reference planes created in SOLIDWORKS 2009 or earlier are not. See the Remarks section in the IRefPlaneFeatureData interface topic for details about reference planes and this interface.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

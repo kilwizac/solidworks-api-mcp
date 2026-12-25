@@ -3,26 +3,11 @@ type: property
 interface: ISecondaryMemberUpToMembersFeatureData
 member: DistanceMember
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - distancemember
-  - isecondarymemberuptomembersfeaturedata
-  - secondary
-  - member
-  - up
-  - members
-  - feature
-  - data
-  - distance
-  - double
-  - isecondarymemberbetweenpointsfeaturedata
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISecondaryMemberUpToMembersFeatureData.DistanceMember
@@ -34,9 +19,6 @@ Gets or sets the distance with which to offset this secondary structure system u
 ```csharp
 System.Double DistanceMember {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,12 +26,12 @@ Distance in meters
 
 ## Remarks
 
-This property is valid only if
-ISecondaryMemberUpToMembersFeatureData::SecondaryMemberOffsetType
-is set to
-swSecondaryMemberUpToMembersDistanceFromEndType_e
-.swSecondaryMemberUpToMembersDistanceFromEndType_Distance.
+This property is valid only if ISecondaryMemberUpToMembersFeatureData::SecondaryMemberOffsetType is set to swSecondaryMemberUpToMembersDistanceFromEndType_e.swSecondaryMemberUpToMembersDistanceFromEndType_Distance.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- ISecondaryMemberBetweenPointsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData)
+- [ISecondaryMemberBetweenPointsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html)

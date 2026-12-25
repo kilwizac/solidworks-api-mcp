@@ -1,27 +1,26 @@
 ---
 type: interface
 interface: IRevisionTableFeature
-inherits: null
-description: Allows access to the revision table feature.
-member_count: 4
 docset: sldworksapi
-categories:
-  - drawings
-  - features
-common_members:
-  - GetFeature
-  - GetTableAnnotationCount
-  - GetTableAnnotations
-  - IGetTableAnnotations
+deprecated: false
+since_version: unknown
+categories: [drawings, features]
 ---
 
 # IRevisionTableFeature
 
 Allows access to the revision table feature.
 
-## Common Members
+## Examples
 
-- `GetFeature`
-- `GetTableAnnotationCount`
-- `GetTableAnnotations`
-- `IGetTableAnnotations`
+- [Create Drawing Sheet Zones (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Drawing_Sheet_Zones_Example_VB.htm)
+- [Create Drawing Sheet Zones (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Drawing_Sheet_Zones_Example_VBNET.htm)
+- [Create Drawing Sheet Zones (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Drawing_Sheet_Zones_Example_CSharp.htm)
+
+## See Also
+
+- `IRevisionTableAnnotation`
+
+## Accessors
+
+- `IRevisionTableAnnotation.RevisionTableFeature`

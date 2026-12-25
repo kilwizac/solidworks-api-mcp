@@ -3,27 +3,10 @@ type: property
 interface: IFeature
 member: CreatedBy
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.DateCreated
-  - IFeature.DateModified
-keywords:
-  - createdby
-  - ifeature
-  - feature
-  - created
-  - string
-  - names
-  - creators
-  - features
-  - vba
-  - vb
-  - net
+since_version: 2003 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -36,20 +19,21 @@ Gets the name of the user who created the feature.
 ```csharp
 System.String CreatedBy {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of the user who created the feature
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- Get Names of Creators of Features (VBA) (Get_Names_of_Creators_of_Features_Example_VB.htm)
-- Get Names of Creators of Features (C++) (Get_Names_of_Creators_of_Features_Examples_CPlusCPlus_COM.htm)
-- Get Names of Creators of Features (C#) (Get_Names_of_Creators_of_Features_Example_CSharp.htm)
-- Get Names of Creators of Features (VB.NET) (Get_Names_of_Creators_of_Features_Example_VBNET.htm)
+- [Get Names of Creators of Features (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Names_of_Creators_of_Features_Example_VB.htm)
+- [Get Names of Creators of Features (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Names_of_Creators_of_Features_Examples_CPlusCPlus_COM.htm)
+- [Get Names of Creators of Features (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Names_of_Creators_of_Features_Example_CSharp.htm)
+- [Get Names of Creators of Features (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Names_of_Creators_of_Features_Example_VBNET.htm)
 
 ## See Also
 

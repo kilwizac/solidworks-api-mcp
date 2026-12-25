@@ -3,23 +3,10 @@ type: method
 interface: IClearanceVerificationMgr
 member: GetMinimumAcceptableClearance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IClearanceVerificationMgr.IgnoreClearanceEqualToSpecifiedValue
-keywords:
-  - getminimumacceptableclearance
-  - iclearanceverificationmgr
-  - clearance
-  - verification
-  - mgr
-  - minimum
-  - acceptable
-  - double
+since_version: 2024 SP1
+categories: [documents]
 ---
 
 # IClearanceVerificationMgr.GetMinimumAcceptableClearance
@@ -31,17 +18,18 @@ Gets the minimum acceptable clearance value.
 ```csharp
 System.Double GetMinimumAcceptableClearance()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Minimum acceptable clearance value
 
+## Availability
+
+SOLIDWORKS 2024 SP1 and later
+
 ## Examples
 
-- IClearanceVerificationMgr (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr)
+- [IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)
 
 ## See Also
 

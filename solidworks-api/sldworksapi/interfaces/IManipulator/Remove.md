@@ -3,18 +3,10 @@ type: method
 interface: IManipulator
 member: Remove
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - remove
-  - imanipulator
-  - manipulator
-  - void
+since_version: 2005 SP0
+categories: [documents]
 ---
 
 # IManipulator.Remove
@@ -26,10 +18,7 @@ Removes the manipulator from this SOLIDWORKS part or assembly document.
 ```csharp
 void Remove()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2005 SP0 and later

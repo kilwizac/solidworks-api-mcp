@@ -3,29 +3,11 @@ type: property
 interface: IShellFeatureData
 member: Thickness
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IShellFeatureData.GetMultipleThicknessAtIndex
-  - IShellFeatureData.GetMultipleThicknessFacesCount
-  - IShellFeatureData.IGetMultipleThicknessFaces
-  - IShellFeatureData.ISetMultipleThicknessFaces
-  - IShellFeatureData.MultipleThicknessFaces
-  - IShellFeatureData.SetMultipleThicknessAtIndex
-keywords:
-  - shell
-  - see
-  - also
-  - ishellfeaturedata
-  - thickness
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IShellFeatureData.Thickness
@@ -37,17 +19,18 @@ Gets and sets the overall thickness of the shell feature.
 ```csharp
 System.Double Thickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Shell thickness
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- IShellFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShellFeatureData)
+- [IShellFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShellFeatureData.html)
 
 ## See Also
 
@@ -55,5 +38,5 @@ Shell thickness
 - `IShellFeatureData.GetMultipleThicknessFacesCount`
 - `IShellFeatureData.IGetMultipleThicknessFaces`
 - `IShellFeatureData.ISetMultipleThicknessFaces`
-- `IShellFeatureData.MultipleThicknessFaces`
 - `IShellFeatureData.SetMultipleThicknessAtIndex`
+- `IShellFeatureData.MultipleThicknessFaces`

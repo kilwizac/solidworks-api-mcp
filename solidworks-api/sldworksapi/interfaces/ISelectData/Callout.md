@@ -3,20 +3,11 @@ type: property
 interface: ISelectData
 member: Callout
 returns: Callout
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - selections
-related: []
-keywords:
-  - callout
-  - iselectdata
-  - select
-  - data
-readonly: null
+since_version: 2004 SP0
+categories: [documents, selections]
+readonly: false
 ---
 
 # ISelectData.Callout
@@ -28,9 +19,6 @@ Gets or sets the callout to attach to the selected object.
 ```csharp
 Callout Callout {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,8 +26,8 @@ Callout to which to attach the selected object
 
 ## Remarks
 
-This property is not used by
-IModelDocExtension::MultiSelect
-or
-IModelDocExtension::IMultiSelect
-.
+This property is not used by IModelDocExtension::MultiSelect or IModelDocExtension::IMultiSelect.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later

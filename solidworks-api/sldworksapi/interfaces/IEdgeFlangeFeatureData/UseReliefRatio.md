@@ -3,30 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: UseReliefRatio
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.ReliefDepth
-  - IEdgeFlangeFeatureData.ReliefRatio
-  - IEdgeFlangeFeatureData.ReliefTearType
-  - IEdgeFlangeFeatureData.ReliefWidth
-keywords:
-  - usereliefratio
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - use
-  - relief
-  - ratio
-  - boolean
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.UseReliefRatio
@@ -38,9 +19,6 @@ Gets or sets whether to use the relief ratio for this edge flange.
 ```csharp
 System.Boolean UseReliefRatio {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,24 +27,29 @@ True uses the relief ratio (default), false does not
 ## Remarks
 
 This property is valid only if
-IEdgeFlangeFeatureData::UseDefaultBendRelief
-is false
+
+- IEdgeFlangeFeatureData::UseDefaultBendRelief is false
+
 - and -
-IEdgeFlangeFeatureData::AutoReliefType
-is set to
-swSheetMetalReliefTypes_e
-.:
-swSheetMetalReliefObround
+
+- IEdgeFlangeFeatureData::AutoReliefType is set to swSheetMetalReliefTypes_e.:
+  - swSheetMetalReliefObround
+
 - or -
-swSheetMetalReliefRectangle.
+
+- swSheetMetalReliefRectangle.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
 
 ## See Also
 
-- `IEdgeFlangeFeatureData.ReliefDepth`
 - `IEdgeFlangeFeatureData.ReliefRatio`
 - `IEdgeFlangeFeatureData.ReliefTearType`
 - `IEdgeFlangeFeatureData.ReliefWidth`
+- `IEdgeFlangeFeatureData.ReliefDepth`

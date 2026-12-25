@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swToolBoxPropertyName_e
-description: Toolbox properties.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swToolBoxPropertyName_e

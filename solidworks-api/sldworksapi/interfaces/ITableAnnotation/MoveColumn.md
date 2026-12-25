@@ -3,51 +3,10 @@ type: method
 interface: ITableAnnotation
 member: MoveColumn
 returns: System.Boolean
-parameters:
-  -
-    name: Source
-    type: System.Int32
-    description: Index of column to move
-  -
-    name: Where
-    type: System.Int32
-    description: Position where to move Source relative to Destination as defined by swTableItemInsertPosition_e
-  -
-    name: Destination
-    type: System.Int32
-    description: Index of column where to move Source
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ITableAnnotation.ColumnCount
-  - ITableAnnotation.ColumnHidden
-  - ITableAnnotation.DeleteColumn
-  - ITableAnnotation.GetColumnTitle
-  - ITableAnnotation.GetColumnType
-  - ITableAnnotation.GetColumnWidth
-  - ITableAnnotation.GetLockColumnWidth
-  - ITableAnnotation.InsertColumn
-  - ITableAnnotation.SetColumnTitle
-  - ITableAnnotation.SetColumnType
-  - ITableAnnotation.SetColumnWidth
-  - ITableAnnotation.SetLockColumnWidth
-  - ITableAnnotation.TotalColumnCount
-keywords:
-  - table
-  - columns
-  - movecolumn
-  - itableannotation
-  - annotation
-  - move
-  - column
-  - source
-  - int32
-  - where
-  - destination
-  - boolean
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # ITableAnnotation.MoveColumn
@@ -57,17 +16,9 @@ Moves a column in this table annotation.
 ## Signature
 
 ```csharp
-System.Boolean MoveColumn( 
-   System.Int32
-Source
-,
-   System.Int32
-Where
-,
-   System.Int32
-Destination
-)
+System.Boolean MoveColumn(System.Int32 Source, System.Int32 Where, System.Int32 Destination)
 ```
+
 ## Parameters
 
 - `Source` (System.Int32): Index of column to move
@@ -82,18 +33,22 @@ True if a column is moved, false if not
 
 The index for both rows and columns is 0-based.
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
-- `ITableAnnotation.ColumnCount`
-- `ITableAnnotation.ColumnHidden`
 - `ITableAnnotation.DeleteColumn`
 - `ITableAnnotation.GetColumnTitle`
 - `ITableAnnotation.GetColumnType`
 - `ITableAnnotation.GetColumnWidth`
-- `ITableAnnotation.GetLockColumnWidth`
 - `ITableAnnotation.InsertColumn`
 - `ITableAnnotation.SetColumnTitle`
 - `ITableAnnotation.SetColumnType`
 - `ITableAnnotation.SetColumnWidth`
-- `ITableAnnotation.SetLockColumnWidth`
+- `ITableAnnotation.ColumnCount`
+- `ITableAnnotation.ColumnHidden`
 - `ITableAnnotation.TotalColumnCount`
+- `ITableAnnotation.GetLockColumnWidth`
+- `ITableAnnotation.SetLockColumnWidth`

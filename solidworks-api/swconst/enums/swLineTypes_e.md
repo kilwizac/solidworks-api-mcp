@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLineTypes_e
-description: Line styles in drawings.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swLineTypes_e

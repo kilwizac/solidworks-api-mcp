@@ -3,25 +3,11 @@ type: property
 interface: ISheet
 member: FocusLocked
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IView.FocusLocked
-keywords:
-  - focuslocked
-  - isheet
-  - sheet
-  - focus
-  - locked
-  - boolean
-  - insert
-  - spline
-  - drawing
-readonly: null
+since_version: 2005 SP0
+categories: [drawings]
+readonly: false
 ---
 
 # ISheet.FocusLocked
@@ -33,17 +19,18 @@ Gets or sets whether focus is locked on this sheet.
 ```csharp
 System.Boolean FocusLocked {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if focus locked on sheet, false if not
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- Insert Spline in Drawing (C++) (Insert_Spline_in_Drawing_Example_CPlusPlus_COM.htm)
+- [Insert Spline in Drawing (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Spline_in_Drawing_Example_CPlusPlus_COM.htm)
 
 ## See Also
 

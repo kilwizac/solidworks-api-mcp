@@ -3,28 +3,10 @@ type: method
 interface: IPrimaryMemberFacePlaneIntersectionFeatureData
 member: GetIntersectingPlanesAndFaces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - getintersectingplanesandfaces
-  - iprimarymemberfaceplaneintersectionfeaturedata
-  - primary
-  - member
-  - face
-  - plane
-  - intersection
-  - feature
-  - data
-  - intersecting
-  - planes
-  - faces
-  - object
+since_version: 2022 SP0
+categories: [features, geometry]
 ---
 
 # IPrimaryMemberFacePlaneIntersectionFeatureData.GetIntersectingPlanesAndFaces
@@ -36,10 +18,11 @@ Gets the planes, surfaces, and faces that intersect with parameter faces of this
 ```csharp
 System.Object GetIntersectingPlanesAndFaces()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IRefPlane s, ISurface s, and/or IFace2 s
+Array of IRefPlanes, ISurfaces, and/or IFace2s
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

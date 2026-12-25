@@ -3,25 +3,10 @@ type: method
 interface: IExplodeStep
 member: GetSubAssemblyExplodeSteps
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - exploded
-  - views
-  - subassemblies
-  - getsubassemblyexplodesteps
-  - iexplodestep
-  - explode
-  - step
-  - sub
-  - assembly
-  - steps
-  - object
+since_version: 2018 SP0
+categories: [assemblies]
 ---
 
 # IExplodeStep.GetSubAssemblyExplodeSteps
@@ -33,9 +18,6 @@ Gets the explode steps of this subassembly explode step.
 ```csharp
 System.Object GetSubAssemblyExplodeSteps()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,15 +25,14 @@ Array of IExplodeSteps in the subassembly explode view
 
 ## Remarks
 
-A subassembly explode step is created when you click
-Reuse Subassembly Explode
-on the Explode PropertyManager. This method retrieves the nested explode steps of the subassembly.
-This method is valid only if
-IExplodeStep::ExplodeStepType
-returns
-swAssemblyExplodeStepType_e
-.swAssemblyExplodeStepType_SubAssembly.
+A subassembly explode step is created when you click Reuse Subassembly Explode on the Explode PropertyManager. This method retrieves the nested explode steps of the subassembly.
+
+This method is valid only if IExplodeStep::ExplodeStepType returns swAssemblyExplodeStepType_e.swAssemblyExplodeStepType_SubAssembly.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep)
+- [IExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep.html)

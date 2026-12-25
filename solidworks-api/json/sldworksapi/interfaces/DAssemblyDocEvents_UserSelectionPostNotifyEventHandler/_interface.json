@@ -1,19 +1,35 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_UserSelectionPostNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired after an entity is selected in an assembly document.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "selections",
-      "ui"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_UserSelectionPostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "assemblies",
+   "selections",
+   "ui"
+  ]
+ },
+ "title": "DAssemblyDocEvents_UserSelectionPostNotifyEventHandler",
+ "description": "Fired after an entity is selected in an assembly document.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_UserSelectionPostNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "Only selections made interactively fire this event; selections made programmatically are ignored by this event.\n\nIf developing a C++ application, use swAssemblyUserSelectionPostNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Event After Selection Made (C#)",
+   "href": "Fire_Event_After_Selection_Made_Example_CSharp.htm"
   },
-  "title": "DAssemblyDocEvents_UserSelectionPostNotifyEventHandler",
-  "description": "Fired after an entity is selected in an assembly document.",
-  "common_members": []
+  {
+   "title": "Fire Event After Selection Made (VB.NET)",
+   "href": "Fire_Event_After_Selection_Made_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Event After Selection Made (VBA)",
+   "href": "Fire_Event_After_Selection_Made_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

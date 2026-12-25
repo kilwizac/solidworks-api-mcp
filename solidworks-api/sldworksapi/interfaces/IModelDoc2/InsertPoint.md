@@ -3,24 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertPoint
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - points
-  - insert
-  - insertpoint
-  - imodeldoc2
-  - model
-  - doc2
-  - point
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.InsertPoint
@@ -32,10 +18,7 @@ Inserts a point in this model document.
 ```csharp
 void InsertPoint()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

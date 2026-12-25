@@ -3,24 +3,11 @@ type: property
 interface: IFillPatternFeatureData
 member: PatternFillBoundaryArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - patternfillboundaryarray
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - boundary
-  - array
-  - object
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFillPatternFeatureData.PatternFillBoundaryArray
@@ -32,10 +19,11 @@ Gets or sets the array of objects representing the boundary of this fill pattern
 ```csharp
 System.Object PatternFillBoundaryArray {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of objects representing the fill boundary
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

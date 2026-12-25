@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLicenseType_e
-description: SOLIDWORKS license types.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swLicenseType_e

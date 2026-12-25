@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMirrorComponentOrientation2_e
-description: Orientations for mirroring components.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swMirrorComponentOrientation2_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEdrawingsAttachmentType_e
-description: Types of STEP file to create and attach when publishing configurations to eDrawings.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swEdrawingsAttachmentType_e

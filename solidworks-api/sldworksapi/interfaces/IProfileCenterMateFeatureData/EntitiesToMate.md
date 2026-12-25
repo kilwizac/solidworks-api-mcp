@@ -3,25 +3,11 @@ type: property
 interface: IProfileCenterMateFeatureData
 member: EntitiesToMate
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - entitiestomate
-  - iprofilecentermatefeaturedata
-  - profile
-  - center
-  - mate
-  - feature
-  - data
-  - entities
-  - object
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IProfileCenterMateFeatureData.EntitiesToMate
@@ -33,14 +19,15 @@ Gets or sets the entities to mate in this profile center mate.
 ```csharp
 System.Object EntitiesToMate {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of faces or edges to center align
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IProfileCenterMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IProfileCenterMateFeatureData)
+- [IProfileCenterMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IProfileCenterMateFeatureData.html)

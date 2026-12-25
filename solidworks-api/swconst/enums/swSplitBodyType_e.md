@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSplitBodyType_e
-description: Split body types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSplitBodyType_e

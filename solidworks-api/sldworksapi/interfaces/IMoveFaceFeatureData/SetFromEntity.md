@@ -3,31 +3,10 @@ type: method
 interface: IMoveFaceFeatureData
 member: SetFromEntity
 returns: void
-parameters:
-  -
-    name: FromEntity
-    type: System.Object
-    description: Face , plane , or surface from which the face of the Move Face feature is translated
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IMoveFaceFeatureData.EndCondition
-  - IMoveFaceFeatureData.GetEndConditionEntity
-  - IMoveFaceFeatureData.SetEndConditionEntity
-keywords:
-  - setfromentity
-  - imovefacefeaturedata
-  - move
-  - face
-  - feature
-  - data
-  - entity
-  - object
-  - void
+since_version: 2015 SP0
+categories: [features, geometry]
 ---
 
 # IMoveFaceFeatureData.SetFromEntity
@@ -37,21 +16,19 @@ Sets the entity from which the face of the Move Face feature is translated.
 ## Signature
 
 ```csharp
-void SetFromEntity( 
-   System.Object
-FromEntity
-)
+void SetFromEntity(System.Object FromEntity)
 ```
+
 ## Parameters
 
-- `FromEntity` (System.Object): Face , plane , or surface from which the face of the Move Face feature is translated
+- `FromEntity` (System.Object): Face, plane, or surface from which the face of the Move Face feature is translated
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2015 SP0 and later
 
 ## See Also
 
-- `IMoveFaceFeatureData.EndCondition`
 - `IMoveFaceFeatureData.GetEndConditionEntity`
 - `IMoveFaceFeatureData.SetEndConditionEntity`
+- `IMoveFaceFeatureData.EndCondition`

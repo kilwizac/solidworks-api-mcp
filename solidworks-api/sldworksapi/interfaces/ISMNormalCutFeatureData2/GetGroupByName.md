@@ -3,29 +3,10 @@ type: method
 interface: ISMNormalCutFeatureData2
 member: GetGroupByName
 returns: System.Object
-parameters:
-  -
-    name: GroupName
-    type: System.String
-    description: Name of face group to retrieve
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getgroupbyname
-  - ismnormalcutfeaturedata2
-  - ism
-  - normal
-  - cut
-  - feature
-  - data2
-  - group
-  - name
-  - string
-  - object
+since_version: 2019 SP0
+categories: [features]
 ---
 
 # ISMNormalCutFeatureData2.GetGroupByName
@@ -35,11 +16,9 @@ Gets the specified face group.
 ## Signature
 
 ```csharp
-System.Object GetGroupByName( 
-   System.String
-GroupName
-)
+System.Object GetGroupByName(System.String GroupName)
 ```
+
 ## Parameters
 
 - `GroupName` (System.String): Name of face group to retrieve
@@ -50,10 +29,12 @@ ISMNormalCutGroupData
 
 ## Remarks
 
-Use
-ISMNormalCutFeatureData2::GetGroupNames
-to populate GroupName.
+Use ISMNormalCutFeatureData2::GetGroupNames to populate GroupName.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- ISMNormalCutFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMNormalCutFeatureData2)
+- [ISMNormalCutFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMNormalCutFeatureData2.html)

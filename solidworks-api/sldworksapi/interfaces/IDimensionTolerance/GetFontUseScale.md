@@ -3,22 +3,10 @@ type: method
 interface: IDimensionTolerance
 member: GetFontUseScale
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getfontusescale
-  - idimensiontolerance
-  - dimension
-  - tolerance
-  - font
-  - use
-  - scale
-  - boolean
+since_version: 2006 SP0
+categories: [dimensions]
 ---
 
 # IDimensionTolerance.GetFontUseScale
@@ -30,9 +18,6 @@ Gets whether the tolerance font size is scaled based on the dimension font size,
 ```csharp
 System.Boolean GetFontUseScale()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,26 +25,16 @@ True if the tolerance font size is scaled based on the dimension font size, fals
 
 ## Remarks
 
-If
-IDimensionTolerance::GetFontUseDimension
-is true, then the value returned by this
-IDimensionTolerance::GetFontUseScale is True and the value returned by
-IDimensionTolerance::GetFontScale
+If IDimensionTolerance::GetFontUseDimension is true, then the value returned by this
+IDimensionTolerance::GetFontUseScale is True and the value returned by IDimensionTolerance::GetFontScale
 is 1.0.
-To get other tolerance font information, use the
-IDimensionTolerance::GetFontHeight
-.
-To set the tolerance font information, use the
-IDimensionTolerance::SetFont
-method.
-This method deals with the tolerance font information, not the fit tolerance font information. To get or set fit tolerance information, use
-IDimensionTolerance::GetFitFontUseDimension
-,
-IDimensionTolerance::GetFitFontUseScale
-,
-IDimensionTolerance::GetFitFontScale
-,
-IDimensionTolerance::GetFitFontHeight
-, and
-IDimensionTolerance::SetFitFont
-.
+
+To get other tolerance font information, use the IDimensionTolerance::GetFontHeight.
+
+To set the tolerance font information, use the IDimensionTolerance::SetFont method.
+
+This method deals with the tolerance font information, not the fit tolerance font information. To get or set fit tolerance information, use IDimensionTolerance::GetFitFontUseDimension, IDimensionTolerance::GetFitFontUseScale, IDimensionTolerance::GetFitFontScale, IDimensionTolerance::GetFitFontHeight, and IDimensionTolerance::SetFitFont.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

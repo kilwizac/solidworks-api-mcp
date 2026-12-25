@@ -3,26 +3,11 @@ type: property
 interface: ISketchedBendFeatureData
 member: BendAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - bends
-  - angle
-  - bendangle
-  - isketchedbendfeaturedata
-  - sketched
-  - bend
-  - feature
-  - data
-  - double
-  - overridevalue
-readonly: null
+since_version: 2001 SP2
+categories: [features, sketches]
+readonly: false
 ---
 
 # ISketchedBendFeatureData.BendAngle
@@ -34,14 +19,16 @@ Gets or sets the bend angle of this sketched bend.
 ```csharp
 System.Double BendAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 0.261799 <= Bend angle in increments of 0.261799 radians (15 degrees) <= 1.5708
 
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
+
 ## Examples
 
-- ISketchedBendFeatureData::OverrideValue (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData~OverrideValue)
+- [ISketchedBendFeatureData::OverrideValue](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData~OverrideValue.html)
+- [Change Bend Radius of Sketched Bend (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm)

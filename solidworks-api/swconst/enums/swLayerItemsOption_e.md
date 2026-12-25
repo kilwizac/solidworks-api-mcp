@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLayerItemsOption_e
-description: Layer item types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swLayerItemsOption_e

@@ -3,31 +3,10 @@ type: method
 interface: IRevisionTableAnnotation
 member: AddRevision
 returns: System.Int32
-parameters:
-  -
-    name: Revision
-    type: System.String
-    description: Revision
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IRevisionTableAnnotation.CurrentRevision
-  - IRevisionTableAnnotation.DeleteRevision
-  - IRevisionTableAnnotation.GetIdForRowNumber
-  - IRevisionTableAnnotation.GetRevisionForId
-  - IRevisionTableAnnotation.GetRowNumberForId
-keywords:
-  - addrevision
-  - irevisiontableannotation
-  - revision
-  - table
-  - annotation
-  - add
-  - string
-  - int32
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # IRevisionTableAnnotation.AddRevision
@@ -37,11 +16,9 @@ Adds a revision to this revision table.
 ## Signature
 
 ```csharp
-System.Int32 AddRevision( 
-   System.String
-Revision
-)
+System.Int32 AddRevision(System.String Revision)
 ```
+
 ## Parameters
 
 - `Revision` (System.String): Revision
@@ -50,14 +27,18 @@ Revision
 
 Revision ID
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- IRevisionTableAnnotation (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRevisionTableAnnotation)
+- [IRevisionTableAnnotation](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRevisionTableAnnotation.html)
 
 ## See Also
 
-- `IRevisionTableAnnotation.CurrentRevision`
-- `IRevisionTableAnnotation.DeleteRevision`
-- `IRevisionTableAnnotation.GetIdForRowNumber`
 - `IRevisionTableAnnotation.GetRevisionForId`
+- `IRevisionTableAnnotation.CurrentRevision`
+- `IRevisionTableAnnotation.GetIdForRowNumber`
 - `IRevisionTableAnnotation.GetRowNumberForId`
+- `IRevisionTableAnnotation.DeleteRevision`

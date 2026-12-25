@@ -1,15 +1,26 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_ComponentDisplayModeChangePostNotifyEventHandler
-inherits: null
-description: Fired after a reference component's display mode is changed in an assembly.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-common_members: []
+deprecated: false
+since_version: 2012 SP0
+categories: [assemblies]
 ---
 
 # DAssemblyDocEvents_ComponentDisplayModeChangePostNotifyEventHandler
 
 Fired after a reference component's display mode is changed in an assembly.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_ComponentDisplayModeChangePostNotifyEventHandler(System.Object Component)
+```
+
+## Parameters
+
+- `Component` (System.Object): IComponent2
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later

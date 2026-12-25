@@ -3,23 +3,11 @@ type: property
 interface: ISwScene
 member: FloorRotation
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - floor
-  - properties
-  - floorrotation
-  - iswscene
-  - sw
-  - rotation
-  - double
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISwScene.FloorRotation
@@ -31,9 +19,6 @@ Gets or sets the rotation of the scene floor relative to the environment of this
 ```csharp
 System.Double FloorRotation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,10 +26,12 @@ None.
 
 ## Remarks
 
-This property is valid only if
-ISwScene::FloorAutoSize
-is false.
+This property is valid only if ISwScene::FloorAutoSize is false.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- ISwScene (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene)
+- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)

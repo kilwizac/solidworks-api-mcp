@@ -3,28 +3,10 @@ type: method
 interface: IDatumTag
 member: GetTextCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDatumTag.GetTextAngleAtIndex
-  - IDatumTag.GetTextAtIndex
-  - IDatumTag.GetTextHeightAtIndex
-  - IDatumTag.GetTextInvertAtIndex
-  - IDatumTag.GetTextPositionAtIndex
-  - IDatumTag.GetTextRefPositionAtIndex
-  - IDatumTag.IGetTextPositionAtIndex
-keywords:
-  - gettextcount
-  - idatumtag
-  - datum
-  - tag
-  - text
-  - count
-  - int32
+categories: [dimensions]
 ---
 
 # IDatumTag.GetTextCount
@@ -36,9 +18,6 @@ Gets the number of text items in the datum tag.
 ```csharp
 System.Int32 GetTextCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

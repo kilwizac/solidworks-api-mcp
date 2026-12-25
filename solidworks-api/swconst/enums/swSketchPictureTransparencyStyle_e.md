@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchPictureTransparencyStyle_e
-description: Transparency styles for sketch pictures.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSketchPictureTransparencyStyle_e

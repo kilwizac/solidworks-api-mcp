@@ -3,28 +3,10 @@ type: property
 interface: ISheet
 member: PageSetup
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - ISheet.GetProperties
-  - ISheet.IGetProperties
-  - ISheet.IPageSetup
-  - ISheet.SetProperties
-keywords:
-  - sheet
-  - see
-  - also
-  - isheet
-  - page
-  - setup
-  - ipagesetup
-  - sheets
-  - pagesetup
-  - object
+since_version: 2003 SP0
+categories: [drawings]
 readonly: true
 ---
 
@@ -37,9 +19,6 @@ Gets the page setup for this sheet.
 ```csharp
 System.Object PageSetup {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,9 +28,13 @@ Page setup
 
 Page setup values are overridden on a sheet by sheet basis.
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## See Also
 
+- `ISheet.IPageSetup`
 - `ISheet.GetProperties`
 - `ISheet.IGetProperties`
-- `ISheet.IPageSetup`
 - `ISheet.SetProperties`

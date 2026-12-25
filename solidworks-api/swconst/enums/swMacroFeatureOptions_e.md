@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMacroFeatureOptions_e
-description: Placement of the macro feature in the FeatureManager design tree options. Bitmask.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swMacroFeatureOptions_e

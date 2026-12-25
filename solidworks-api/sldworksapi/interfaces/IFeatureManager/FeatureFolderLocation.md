@@ -3,32 +3,10 @@ type: method
 interface: IFeatureManager
 member: FeatureFolderLocation
 returns: Feature
-parameters:
-  -
-    name: Feature
-    type: Feature
-    description: IFeature whose folder to get
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.CutListFolderLocation
-keywords:
-  - featurefolderlocation
-  - ifeaturemanager
-  - feature
-  - manager
-  - folder
-  - location
-  - move
-  - assembly
-  - components
-  - new
-  - vba
-  - vb
-  - net
+since_version: 2015 SP0
+categories: [features]
 ---
 
 # IFeatureManager.FeatureFolderLocation
@@ -38,11 +16,9 @@ Gets the folder feature for the specified feature.
 ## Signature
 
 ```csharp
-Feature FeatureFolderLocation( 
-   Feature
-Feature
-)
+Feature FeatureFolderLocation(Feature Feature)
 ```
+
 ## Parameters
 
 - `Feature` (Feature): IFeature whose folder to get
@@ -51,11 +27,15 @@ Feature
 
 IFeature folder
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Move Assembly Components to New Folder (VBA) (Move_Assembly_Components_to_New_Folder_Example_VB.htm)
-- Move Assembly Components to New Folder (VB.NET) (Move_Assembly_Components_to_New_Folder_Example_VBNET.htm)
-- Move Assembly Components to New Folder (C#) (Move_Assembly_Components_to_New_Folder_Example_CSharp.htm)
+- [Move Assembly Components to New Folder (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Assembly_Components_to_New_Folder_Example_VB.htm)
+- [Move Assembly Components to New Folder (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Assembly_Components_to_New_Folder_Example_VBNET.htm)
+- [Move Assembly Components to New Folder (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Assembly_Components_to_New_Folder_Example_CSharp.htm)
 
 ## See Also
 

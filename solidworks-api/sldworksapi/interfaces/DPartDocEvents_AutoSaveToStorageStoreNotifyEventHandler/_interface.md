@@ -1,16 +1,26 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_AutoSaveToStorageStoreNotifyEventHandler
-inherits: null
-description: Fired when the part document is automatically saved to third-party IStorage storage.
-member_count: 0
 docset: sldworksapi
-categories:
-  - file-io
-  - parts
-common_members: []
+deprecated: false
+since_version: 2010 SP0
+categories: [file-io, parts]
 ---
 
 # DPartDocEvents_AutoSaveToStorageStoreNotifyEventHandler
 
 Fired when the part document is automatically saved to third-party IStorage storage.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_AutoSaveToStorageStoreNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAutoSaveToStorageStoreNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later

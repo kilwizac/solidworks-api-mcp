@@ -3,23 +3,11 @@ type: property
 interface: IWizardHoleFeatureData
 member: Vertex
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - vertex
-  - iwizardholefeaturedata
-  - wizard
-  - hole
-  - feature
-  - data
-  - object
-readonly: null
+categories: [features, geometry]
+readonly: false
 ---
 
 # IWizardHoleFeatureData.Vertex
@@ -31,10 +19,3 @@ Obsolete. Superseded by IWizardHoleFeatureData2::Vertex.
 ```csharp
 System.Object Vertex {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

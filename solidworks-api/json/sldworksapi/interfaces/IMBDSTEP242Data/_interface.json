@@ -1,31 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMBDSTEP242Data",
-    "inherits": null,
-    "description": "Allows access to the details for publishing a SOLIDWORKS MBD 3D STEP242 file.",
-    "member_count": 6,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "CustomPropertiesToPublish",
-      "ExportFaceEdgeProperties",
-      "PublishFileName",
-      "PublishWithAllCustomProperties",
-      "STEP242Edition",
-      "SplitPeriodicFaces"
-    ]
-  },
-  "title": "IMBDSTEP242Data",
-  "description": "Allows access to the details for publishing a SOLIDWORKS MBD 3D STEP242 file.",
-  "common_members": [
-    "CustomPropertiesToPublish",
-    "ExportFaceEdgeProperties",
-    "PublishFileName",
-    "PublishWithAllCustomProperties",
-    "STEP242Edition",
-    "SplitPeriodicFaces"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMBDSTEP242Data",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IMBDSTEP242Data",
+ "description": "Allows access to the details for publishing a SOLIDWORKS MBD 3D STEP242 file.",
+ "remarks": "SOLIDWORKS Model Based Definition (MBD) is an integrated drawingless manufacturing solution for SOLIDWORKS.\n\nThis interface and its methods and properties require that the SOLDWORKS MBD add-in be loaded. (ISldWorks::LoadAddIn)\n\nThe MBDSTEP242Data object corresponds to the SOLIDWORKS MBD Publish to STEP242 PropertyManager page.\n\nSee the SOLIDWORKS Help for details about MBD.",
+ "examples": [
+  {
+   "title": "Export SOLIDWORKS MBD to STEP 242 (VBA)",
+   "href": "Export_SOLIDWORKS_MBD_to_STEP_242_Example_VB.htm"
+  },
+  {
+   "title": "Export SOLIDWORKS MBD to STEP 242 (VB.NET)",
+   "href": "Export_SOLIDWORKS_MBD_to_STEP_242_Example_VBNET.htm"
+  },
+  {
+   "title": "Export SOLIDWORKS MBD to STEP 242 (C#)",
+   "href": "Export_SOLIDWORKS_MBD_to_STEP_242_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IModelDocExtension.GetMBDSTEP242Data"
+ ]
 }

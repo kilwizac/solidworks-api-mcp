@@ -3,39 +3,10 @@ type: method
 interface: ISldWorks
 member: GetCurrentMacroPathFolder
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.GetCurrentMacroPathName
-  - ISldWorks.GetCurrentWorkingDirectory
-  - ISldWorks.GetMacroMethods
-  - ISldWorks.RunMacro
-keywords:
-  - macros
-  - folder
-  - folders
-  - macro
-  - solidworks
-  - getcurrentmacropathfolder
-  - isldworks
-  - sld
-  - works
-  - current
-  - path
-  - string
-  - save
-  - solid
-  - body
-  - file
-  - vb
-  - net
-  - vba
+since_version: 2006 SP1
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetCurrentMacroPathFolder
@@ -47,19 +18,20 @@ Gets the name of the folder where the macro resides.
 ```csharp
 System.String GetCurrentMacroPathFolder()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of the folder where the macro resides
 
+## Availability
+
+SOLIDWORKS 2006 SP1 and later
+
 ## Examples
 
-- Save Solid Body to File (C#) (Save_Solid_Body_to_File_Example_CSharp.htm)
-- Save Solid Body to File (VB.NET) (Save_Solid_Body_to_File_Example_VBNET.htm)
-- Save Solid Body to File (VBA) (Save_Solid_Body_to_File_Example_VB.htm)
+- [Save Solid Body to File (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Save_Solid_Body_to_File_Example_CSharp.htm)
+- [Save Solid Body to File (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Save_Solid_Body_to_File_Example_VBNET.htm)
+- [Save Solid Body to File (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Save_Solid_Body_to_File_Example_VB.htm)
 
 ## See Also
 

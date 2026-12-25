@@ -1,34 +1,28 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ILinearCouplerMateFeatureData",
-    "inherits": null,
-    "description": "Allows access to linear/linear coupler mate feature data.",
-    "member_count": 7,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": [
-      "CouplerRatioDenominator",
-      "CouplerRatioNumerator",
-      "MateEntity1",
-      "MateEntity2",
-      "ReferenceComponent1",
-      "ReferenceComponent2",
-      "Reverse"
-    ]
-  },
-  "title": "ILinearCouplerMateFeatureData",
-  "description": "Allows access to linear/linear coupler mate feature data.",
-  "common_members": [
-    "CouplerRatioDenominator",
-    "CouplerRatioNumerator",
-    "MateEntity1",
-    "MateEntity2",
-    "ReferenceComponent1",
-    "ReferenceComponent2",
-    "Reverse"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ILinearCouplerMateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "assemblies",
+   "features"
   ]
+ },
+ "title": "ILinearCouplerMateFeatureData",
+ "description": "Allows access to linear/linear coupler mate feature data.",
+ "remarks": "A linear/linear coupler mate establishes a relationship between the translation of one component and the translation of another component.\n\nIMateFeatureData is the parent of this advanced mate interface.\n\nTo create a linear/linear coupler mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify ILinearCouplerMateFeatureData::MateEntity1 and ILinearCouplerMateFeatureData::MateEntity2.\n3. Specify other properties of the LinearCouplerMateFeatureData object as required.\n\nTo edit a linear/linear coupler mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a LinearCouplerMateFeatureData object.\n3. Modify the LinearCouplerMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete a linear/linear coupler mate, use IModelDocExtension::DeleteSelection2.",
+ "examples": [
+  {
+   "title": "Create and Edit Linear-Linear Coupler Mate (VBA)",
+   "href": "Create_Linear_Coupler_Mate_Example_VB.htm"
+  },
+  {
+   "title": "Create and Edit Linear-Linear Coupler Mate (C#)",
+   "href": "Create_Linear_Coupler_Mate_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

@@ -1,39 +1,27 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IGtol",
-    "member": "ConvertFormat",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [],
-    "keywords": [
-      "convertformat",
-      "igtol",
-      "gtol",
-      "convert",
-      "format",
-      "int32",
-      "igtolframe"
-    ]
-  },
-  "title": "IGtol.ConvertFormat",
-  "description": "Converts this Gtol to the current format.",
-  "signature": "System.Int32 ConvertFormat()",
-  "parameters": [],
-  "returns": "0 if successfully converted, otherwise error code as defined by swGtolFormatConversionError_e",
-  "remarks": "Before calling this method, use\nIGtol::CanConvertFormat\nto determine whether conversion is possible.\nIf unsupported data are in this older Gtol, then this method will fail.",
-  "examples": [
-    {
-      "title": "IGtolFrame",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IGtol",
+  "member": "ConvertFormat",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2023 SP0",
+  "categories": [
+   "dimensions"
+  ]
+ },
+ "title": "IGtol.ConvertFormat",
+ "description": "Converts this Gtol to the current format.",
+ "signature": "System.Int32 ConvertFormat()",
+ "parameters": [],
+ "returns": "0 if successfully converted, otherwise error code as defined by swGtolFormatConversionError_e",
+ "remarks": "Before calling this method, use IGtol::CanConvertFormat to determine whether conversion is possible.\n\nIf unsupported data are in this older Gtol, then this method will fail.",
+ "examples": [
+  {
+   "title": "IGtolFrame",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html"
+  }
+ ],
+ "related": []
 }

@@ -3,20 +3,11 @@ type: property
 interface: ICommandTab
 member: Active
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - active
-  - icommandtab
-  - command
-  - tab
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # ICommandTab.Active
@@ -28,10 +19,11 @@ Gets or sets whether this CommandManager tab is active.
 ```csharp
 System.Boolean Active {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this CommandManager tab is active, false if not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

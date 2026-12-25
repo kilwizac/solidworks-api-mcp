@@ -3,22 +3,10 @@ type: method
 interface: ISketchParabola
 member: GetStartPoint2
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchParabola.IGetStartPoint2
-keywords:
-  - getstartpoint2
-  - isketchparabola
-  - sketch
-  - parabola
-  - start
-  - point2
-  - object
+since_version: 2000 SP0
+categories: [sketches]
 ---
 
 # ISketchParabola.GetStartPoint2
@@ -30,17 +18,18 @@ Gets the sketch point for the start point of the parabola.
 ```csharp
 System.Object GetStartPoint2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Start sketch point or null if the operation fails
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## Examples
 
-- ISketchParabola (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchParabola)
+- [ISketchParabola](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchParabola.html)
 
 ## See Also
 

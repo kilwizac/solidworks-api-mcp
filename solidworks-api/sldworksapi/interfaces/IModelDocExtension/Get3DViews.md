@@ -3,29 +3,10 @@ type: method
 interface: IModelDocExtension
 member: Get3DViews
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.Capture3DView
-  - IModelDocExtension.Get3DView
-  - IModelDocExtension.Get3DViewCount
-  - IModelDocExtension.Get3DViewNames
-  - IModelDocExtension.Refresh3DViews
-keywords:
-  - 3d
-  - views
-  - get3dviews
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - get3
-  - object
+since_version: 2015 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.Get3DViews
@@ -37,24 +18,23 @@ Gets the 3D Views for this part or assembly.
 ```csharp
 System.Object Get3DViews()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IView3D s
+Array of IView3Ds
 
 ## Remarks
 
-This method requires that the SOLDWORKS MBD add-in be loaded. (
-ISldWorks::LoadAddIn
-)
+This method requires that the SOLDWORKS MBD add-in be loaded. (ISldWorks::LoadAddIn)
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## See Also
 
+- `IModelDocExtension.Refresh3DViews`
 - `IModelDocExtension.Capture3DView`
 - `IModelDocExtension.Get3DView`
 - `IModelDocExtension.Get3DViewCount`
 - `IModelDocExtension.Get3DViewNames`
-- `IModelDocExtension.Refresh3DViews`

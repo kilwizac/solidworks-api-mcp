@@ -3,21 +3,10 @@ type: method
 interface: ISketchParabola
 member: GetEndPoint
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getendpoint
-  - isketchparabola
-  - sketch
-  - parabola
-  - end
-  - point
-  - object
+categories: [sketches]
 ---
 
 # ISketchParabola.GetEndPoint
@@ -29,10 +18,3 @@ Obsolete. Superseded by ISketchParabola::GetEndPoint2 and ISketchParabola::IGetE
 ```csharp
 System.Object GetEndPoint()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

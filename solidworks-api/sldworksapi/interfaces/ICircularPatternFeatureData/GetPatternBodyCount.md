@@ -3,27 +3,10 @@ type: method
 interface: ICircularPatternFeatureData
 member: GetPatternBodyCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ICircularPatternFeatureData.IGetPatternBodyArray
-  - ICircularPatternFeatureData.ISetPatternBodyArray
-  - ICircularPatternFeatureData.PatternBodyArray
-keywords:
-  - getpatternbodycount
-  - icircularpatternfeaturedata
-  - circular
-  - pattern
-  - feature
-  - data
-  - body
-  - count
-  - int32
+since_version: 2003 SP0
+categories: [features, geometry]
 ---
 
 # ICircularPatternFeatureData.GetPatternBodyCount
@@ -35,16 +18,17 @@ Gets the number of seed bodies in this circular pattern feature.
 ```csharp
 System.Int32 GetPatternBodyCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of seed bodies
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## See Also
 
 - `ICircularPatternFeatureData.IGetPatternBodyArray`
-- `ICircularPatternFeatureData.ISetPatternBodyArray`
 - `ICircularPatternFeatureData.PatternBodyArray`
+- `ICircularPatternFeatureData.ISetPatternBodyArray`

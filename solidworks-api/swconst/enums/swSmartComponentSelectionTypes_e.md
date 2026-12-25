@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSmartComponentSelectionTypes_e
-description: Smart component selection types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSmartComponentSelectionTypes_e

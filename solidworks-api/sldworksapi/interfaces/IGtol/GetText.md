@@ -3,32 +3,10 @@ type: method
 interface: IGtol
 member: GetText
 returns: System.String
-parameters:
-  -
-    name: WhichText
-    type: System.Int32
-    description: Text part to get as defined in swGTolTextParts_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.SetText
-keywords:
-  - frame
-  - see
-  - also
-  - iframe
-  - geometric
-  - tolerancing
-  - gettext
-  - igtol
-  - gtol
-  - text
-  - which
-  - int32
-  - string
+since_version: 2018 SP0
+categories: [dimensions]
 ---
 
 # IGtol.GetText
@@ -38,11 +16,9 @@ Gets the specified text part of this GTol.
 ## Signature
 
 ```csharp
-System.String GetText( 
-   System.Int32
-WhichText
-)
+System.String GetText(System.Int32 WhichText)
 ```
+
 ## Parameters
 
 - `WhichText` (System.Int32): Text part to get as defined in swGTolTextParts_e
@@ -51,9 +27,13 @@ WhichText
 
 Text part
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IGTol (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtol)
+- [IGTol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtol.html)
 
 ## See Also
 

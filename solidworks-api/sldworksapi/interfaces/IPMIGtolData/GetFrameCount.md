@@ -3,24 +3,10 @@ type: method
 interface: IPMIGtolData
 member: GetFrameCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getframecount
-  - ipmigtoldata
-  - ipmi
-  - gtol
-  - data
-  - frame
-  - count
-  - int32
-  - iannotation
-  - getpmidata
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIGtolData.GetFrameCount
@@ -32,14 +18,15 @@ Gets the number of frames in this PMI Gtol.
 ```csharp
 System.Int32 GetFrameCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of frames
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

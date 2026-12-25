@@ -3,36 +3,10 @@ type: method
 interface: IView
 member: GetCenterMarks
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - ICenterMark
-  - IView.AutoInsertCenterMarks
-  - IView.GetCenterMarkCount2
-  - IView.GetCenterMarkInfo
-  - IView.GetFirstCenterMark
-  - IView.IGetCenterMarkInfo
-  - IView.IGetCenterMarks
-keywords:
-  - view
-  - see
-  - also
-  - iview
-  - center
-  - marks
-  - feature
-  - ifeature
-  - drawing
-  - views
-  - getcentermarks
-  - object
-  - list
-  - vba
+since_version: 2003 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetCenterMarks
@@ -44,9 +18,6 @@ Gets all of the center marks that are features in the view.
 ```csharp
 System.Object GetCenterMarks()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -54,20 +25,22 @@ Centermarks that are features in this view
 
 ## Remarks
 
-Center marks are now annotations. Previously, center marks were features. This method returns an empty array for center marks that are annotations; thus, this method is only valid for center marks that are features. See
-ICenterMark
-for details.
+Center marks are now annotations. Previously, center marks were features. This method returns an empty array for center marks that are annotations; thus, this method is only valid for center marks that are features. See ICenterMark for details.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- List Center Marks in Drawing (VBA) (List_Center_Marks_in_Drawing_Example_VB.htm)
+- [List Center Marks in Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/List_Center_Marks_in_Drawing_Example_VB.htm)
 
 ## See Also
 
-- `ICenterMark`
-- `IView.AutoInsertCenterMarks`
 - `IView.GetCenterMarkCount2`
 - `IView.GetCenterMarkInfo`
 - `IView.GetFirstCenterMark`
 - `IView.IGetCenterMarkInfo`
 - `IView.IGetCenterMarks`
+- `ICenterMark`
+- `IView.AutoInsertCenterMarks`

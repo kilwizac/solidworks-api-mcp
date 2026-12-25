@@ -1,35 +1,105 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketch",
-    "inherits": null,
-    "description": "Allows access to sketch entities and to extract information about sketch elements, the sketch orientation, and so on.",
-    "member_count": 104,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "AutoDimension",
-      "AutoDimension2",
-      "CheckFeatureUse",
-      "ConstrainAll",
-      "GetArcCount",
-      "GetArcs",
-      "GetArcs2",
-      "GetAutomaticSolve"
-    ]
-  },
-  "title": "ISketch",
-  "description": "Allows access to sketch entities and to extract information about sketch elements, the sketch orientation, and so on.",
-  "common_members": [
-    "AutoDimension",
-    "AutoDimension2",
-    "CheckFeatureUse",
-    "ConstrainAll",
-    "GetArcCount",
-    "GetArcs",
-    "GetArcs2",
-    "GetAutomaticSolve"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketch",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketch",
+ "description": "Allows access to sketch entities and to extract information about sketch elements, the sketch orientation, and so on.",
+ "remarks": "A sketch is typically used in part or assembly documents to generate a solid body or such subsequent features as a cut or boss. A sketch is also used in drawing documents whenever the user constructs individual lines, arcs, and so on, on a drawing sheet or in a drawing view.",
+ "examples": [
+  {
+   "title": "Get Spline Points (C++)",
+   "href": "Get_Spline_Points_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Get Spline's Parameters (C#)",
+   "href": "Get_Spline's_Parameters_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Spline's Parameters (VB.NET)",
+   "href": "Get_Spline's_Parameters_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Spline's Parameters (VBA)",
+   "href": "Get_Spline's_Parameters_Example_VB.htm"
+  },
+  {
+   "title": "Create Imported Surface Body from Sketch (C#)",
+   "href": "Create_Imported_Surface_Body_from_Sketch_Example_CSharp.htm"
+  },
+  {
+   "title": "Delete All Constraints in Selected Sketch (VBA)",
+   "href": "Delete_All_Constraints_in_Selected_Sketch_Example_VB.htm"
+  },
+  {
+   "title": "Transform Sketch to Model (VBA)",
+   "href": "Transform_Sketch_to_Model_Example_VB.htm"
+  },
+  {
+   "title": "Open and Exit Sketch (VBA)",
+   "href": "Open_and_Exit_Sketch_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISketchArc",
+  "ISketchBlockDefinition",
+  "ISketchBlockInstance",
+  "ISketchContour",
+  "ISketchedBendFeatureData",
+  "ISketchEllipse",
+  "ISketchHatch",
+  "ISketchLine",
+  "ISketchManager",
+  "ISketchParabola",
+  "ISketchPatternFeatureData",
+  "ISketchPoint",
+  "ISketchRegion",
+  "ISketchRelation",
+  "ISketchRelationManager",
+  "ISketchSegment",
+  "ISketchSpline",
+  "ISketchText"
+ ],
+ "accessors": [
+  "IBoundaryBossFeatureData.D1Curves",
+  "IBoundaryBossFeatureData.D2Curves",
+  "IChainPatternFeatureData.Path",
+  "ICosmeticWeldBeadFeatureData.GetEntitiesWeldPath",
+  "ICurveDrivenPatternFeatureData.D1Direction",
+  "ICurveDrivenPatternFeatureData.D2Direction",
+  "IDomeFeatureData2.ConstraintPointOrSketch",
+  "IFeature.GetSpecificFeature2",
+  "ILocalCurvePatternFeatureData.D1Direction",
+  "ILocalCurvePatternFeatureData.D2Direction",
+  "ILocalSketchPatternFeatureData.Sketch",
+  "IModelDoc2.GetActiveSketch2",
+  "IModelDoc2.IGetActiveSketch2",
+  "INote.GetSketch",
+  "INote.IGetSketch",
+  "IProfileGroupFolder.GetSketch",
+  "ISheet.GetTemplateSketch",
+  "ISketchBlockDefinition.GetSketch",
+  "ISketchBlockInstance.GetSketch",
+  "ISketchContour.Sketch",
+  "ISketchHatch.GetSketch",
+  "ISketchPath.GetSketch",
+  "ISketchPatternFeatureData.Sketch",
+  "ISketchPoint.GetSketch",
+  "ISketchRegion.Sketch",
+  "ISketchSegment.GetSketch",
+  "ISplitLineFeatureData.Sketch",
+  "IStructureSystemMemberProfile.GetSketch",
+  "ISweptFlangeFeatureData.Path",
+  "ISweptFlangeFeatureData.Profile",
+  "IView.GetCenterLineSketch",
+  "IView.GetSketch",
+  "IView.IGetSketch",
+  "IWrapSketchFeatureData.SourceSketch"
+ ]
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSelectionReferenceTypes_e
-description: Selecton reference types.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swSelectionReferenceTypes_e

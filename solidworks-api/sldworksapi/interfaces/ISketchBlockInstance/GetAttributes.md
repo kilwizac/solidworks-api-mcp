@@ -3,32 +3,10 @@ type: method
 interface: ISketchBlockInstance
 member: GetAttributes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchBlockInstance.GetAttributeCount
-  - ISketchBlockInstance.IGetAttributes
-keywords:
-  - attribute
-  - see
-  - also
-  - iattribute
-  - blocks
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - attributes
-  - getattributes
-  - sketch
-  - block
-  - instance
-  - object
-  - information
-  - vba
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchBlockInstance.GetAttributes
@@ -40,26 +18,24 @@ Gets the attributes for this block instance.
 ```csharp
 System.Object GetAttributes()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of attributes (see Remarks )
+Array of attributes (see Remarks)
 
 ## Remarks
 
 Attributes are string notes that have tag names and are not read-only.
-Use
-ISketchBlockInstance::GetAttributeValue
-to get attribute's value, or use
-ISketchBlockInstance::SetAttributeValue
-to set an attribute's value.
+
+Use ISketchBlockInstance::GetAttributeValue to get attribute's value, or use ISketchBlockInstance::SetAttributeValue to set an attribute's value.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Get Block Information (VBA) (Get_Block_Information_Example_VB.htm)
+- [Get Block Information (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Block_Information_Example_VB.htm)
 
 ## See Also
 

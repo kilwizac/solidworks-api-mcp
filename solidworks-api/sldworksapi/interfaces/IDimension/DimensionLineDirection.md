@@ -3,27 +3,11 @@ type: property
 interface: IDimension
 member: DimensionLineDirection
 returns: MathVector
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-related:
-  - IDimension.ExtensionLineDirection
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - lines
-  - dimensionlinedirection
-  - line
-  - direction
-  - math
-  - vector
-readonly: null
+since_version: 2004 SP0
+categories: [dimensions, documents]
+readonly: false
 ---
 
 # IDimension.DimensionLineDirection
@@ -35,9 +19,6 @@ Gets or sets the direction of this dimension line.
 ```csharp
 MathVector DimensionLineDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,6 +27,10 @@ Pointer to the IMathVector object
 ## Remarks
 
 This method only supports feature dimensions.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

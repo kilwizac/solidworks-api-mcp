@@ -1,23 +1,12 @@
 ---
-type: property
+type: method
 interface: IPropertyManagerPageNumberbox
 member: Clear
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - clear
-  - ipropertymanagerpagenumberbox
-  - manager
-  - page
-  - numberbox
-  - void
-readonly: null
+since_version: 2007 SP0
+categories: [ui]
 ---
 
 # IPropertyManagerPageNumberbox.Clear
@@ -29,10 +18,7 @@ Clears all items from the attached drop-down list for this the number box.
 ```csharp
 void Clear()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2007 SP0 and later

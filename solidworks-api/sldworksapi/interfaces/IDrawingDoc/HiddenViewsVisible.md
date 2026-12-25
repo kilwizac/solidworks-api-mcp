@@ -3,33 +3,11 @@ type: property
 interface: IDrawingDoc
 member: HiddenViewsVisible
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related:
-  - IDrawingDoc.HideShowDimensions
-  - IDrawingDoc.SuppressView
-  - IDrawingDoc.UnsuppressView
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - hide
-  - show
-  - hiddenviewsvisible
-  - idrawingdoc
-  - doc
-  - hidden
-  - visible
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [core, drawings, ui]
+readonly: false
 ---
 
 # IDrawingDoc.HiddenViewsVisible
@@ -41,13 +19,14 @@ Shows or hides all of the hidden drawing views.
 ```csharp
 System.Boolean HiddenViewsVisible {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if views are visible, false if they are hidden
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

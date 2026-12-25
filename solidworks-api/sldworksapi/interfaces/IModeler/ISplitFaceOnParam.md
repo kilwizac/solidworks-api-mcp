@@ -3,21 +3,10 @@ type: method
 interface: IModeler
 member: ISplitFaceOnParam
 returns: Face
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - isplitfaceonparam
-  - imodeler
-  - modeler
-  - split
-  - face
-  - param
+categories: [documents, geometry]
 ---
 
 # IModeler.ISplitFaceOnParam
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModeler::ISplitFaceOnParam2.
 ```csharp
 Face ISplitFaceOnParam()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,24 +3,11 @@ type: property
 interface: ITessellation
 member: MaxFacetWidth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - ITessellation.MinFacetWidth
-keywords:
-  - maxfacetwidth
-  - itessellation
-  - tessellation
-  - max
-  - facet
-  - width
-  - double
-readonly: null
+since_version: 2001 SP0
+categories: [documents, geometry]
+readonly: false
 ---
 
 # ITessellation.MaxFacetWidth
@@ -32,13 +19,14 @@ Gets or sets the maximum width of any side of a facet.
 ```csharp
 System.Double MaxFacetWidth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Maximum facet width
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

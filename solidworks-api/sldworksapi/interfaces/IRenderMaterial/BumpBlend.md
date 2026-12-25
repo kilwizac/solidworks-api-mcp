@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: BumpBlend
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - bumpblend
-  - irendermaterial
-  - render
-  - material
-  - bump
-  - blend
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.BumpBlend
@@ -30,9 +19,6 @@ Gets or sets the blend, which is the extent of the boundary between each bump an
 ```csharp
 System.Double BumpBlend {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,3 +27,7 @@ Extent of the boundary between each bump and the surface
 ## Remarks
 
 This property supports dimpled, tread plate, and knurled styles of surface finishes.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

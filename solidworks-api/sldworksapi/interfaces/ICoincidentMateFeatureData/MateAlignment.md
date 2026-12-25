@@ -3,24 +3,11 @@ type: property
 interface: ICoincidentMateFeatureData
 member: MateAlignment
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - matealignment
-  - icoincidentmatefeaturedata
-  - coincident
-  - mate
-  - feature
-  - data
-  - alignment
-  - int32
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # ICoincidentMateFeatureData.MateAlignment
@@ -32,14 +19,15 @@ Gets or sets the mate alignment of this coincident mate.
 ```csharp
 System.Int32 MateAlignment {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Mate alignment as defined in swMateAlign_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- ICoincidentMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICoincidentMateFeatureData)
+- [ICoincidentMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICoincidentMateFeatureData.html)

@@ -3,28 +3,11 @@ type: property
 interface: IModelView
 member: Camera
 returns: Camera
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IModelView.SetCameraByName
-keywords:
-  - camera
-  - see
-  - also
-  - icamera
-  - model
-  - views
-  - imodelview
-  - view
-  - turn
-  - cameras
-  - off
-  - vba
-readonly: null
+since_version: 2006 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IModelView.Camera
@@ -36,9 +19,6 @@ Gets or sets the camera.
 ```csharp
 Camera Camera {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,9 +28,13 @@ Camera
 
 If the return value is Nothing or NULL, then the camera view for this model is turned off.
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Turn Cameras On and Off (VBA) (Turn_Cameras_On_and_Off_Example_VB.htm)
+- [Turn Cameras On and Off (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Turn_Cameras_On_and_Off_Example_VB.htm)
 
 ## See Also
 

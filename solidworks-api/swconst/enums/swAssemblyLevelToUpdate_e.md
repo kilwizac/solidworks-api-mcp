@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAssemblyLevelToUpdate_e
-description: Levels of assemblies to update options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swAssemblyLevelToUpdate_e

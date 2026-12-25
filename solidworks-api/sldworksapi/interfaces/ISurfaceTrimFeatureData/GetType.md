@@ -3,22 +3,10 @@ type: method
 interface: ISurfaceTrimFeatureData
 member: GetType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - gettype
-  - isurfacetrimfeaturedata
-  - surface
-  - trim
-  - feature
-  - data
-  - type
-  - int32
+since_version: 2001Plus SP2
+categories: [features]
 ---
 
 # ISurfaceTrimFeatureData.GetType
@@ -30,14 +18,15 @@ Gets the type of this surface trim feature.
 ```csharp
 System.Int32 GetType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Surface trim feature type as defined in swSurfaceTrimType_e
 
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
+
 ## Examples
 
-- ISurfaceTrimFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceTrimFeatureData)
+- [ISurfaceTrimFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceTrimFeatureData.html)

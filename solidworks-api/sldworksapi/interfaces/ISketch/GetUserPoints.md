@@ -3,21 +3,10 @@ type: method
 interface: ISketch
 member: GetUserPoints
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-  - ui
-related: []
-keywords:
-  - getuserpoints
-  - isketch
-  - sketch
-  - user
-  - points
-  - object
+categories: [sketches, ui]
 ---
 
 # ISketch.GetUserPoints
@@ -29,10 +18,3 @@ Obsolete. Superseded by ISketch::GetUserPoints2 and ISketch::IGetUserPoints2.
 ```csharp
 System.Object GetUserPoints()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

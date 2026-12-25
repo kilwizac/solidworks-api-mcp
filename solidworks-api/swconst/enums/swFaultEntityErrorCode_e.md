@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFaultEntityErrorCode_e
-description: Fault entity error codes.
-member_count: 36
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 36
+categories: [constants]
 ---
 
 # swFaultEntityErrorCode_e

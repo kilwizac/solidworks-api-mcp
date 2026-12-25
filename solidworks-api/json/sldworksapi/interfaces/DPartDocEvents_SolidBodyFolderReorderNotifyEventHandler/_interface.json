@@ -1,18 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_SolidBodyFolderReorderNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a solid body folder is reordered, e.g., using\nIModelDocExtension::ReorderFeature2\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "geometry",
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_SolidBodyFolderReorderNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP0",
+  "categories": [
+   "geometry",
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_SolidBodyFolderReorderNotifyEventHandler",
+ "description": "Fired when a solid body folder is reordered, e.g., using IModelDocExtension::ReorderFeature2.",
+ "signature": "public delegate System.Int32 DPartDocEvents_SolidBodyFolderReorderNotifyEventHandler(System.String Source, System.String Target, System.Int32 ReorderLocation)",
+ "parameters": [
+  {
+   "name": "Source",
+   "type": "System.String",
+   "description": "Item to move with respect to the Target item"
   },
-  "title": "DPartDocEvents_SolidBodyFolderReorderNotifyEventHandler",
-  "description": "Fired when a solid body folder is reordered, e.g., using\nIModelDocExtension::ReorderFeature2\n.",
-  "common_members": []
+  {
+   "name": "Target",
+   "type": "System.String",
+   "description": "Item around which to move the Source item; can be a body folder"
+  },
+  {
+   "name": "ReorderLocation",
+   "type": "System.Int32",
+   "description": "Move location as defined by swMoveLocation_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "The Source and Target items can be these types:\n- swSelectType_e.swSelBODYFOLDER\n- swSelectType_e.swSelSUBWELDFOLDER\n- swSelectType_e.swSelSUBATOMFOLDER\n- swSelectType_e.swSelSOLIDBODIES\n\nIf developing a C++ application, use swPartSolidBodyFolderReorderNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -1,32 +1,12 @@
 ---
-type: property
+type: method
 interface: IPropertyManagerPageCombobox
 member: AddItems
 returns: void
-parameters:
-  -
-    name: Texts
-    type: System.Object
-    description: Array of strings of items
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IPropertyManagerPageCombobox.IAddItems
-keywords:
-  - additems
-  - ipropertymanagerpagecombobox
-  - manager
-  - page
-  - combobox
-  - add
-  - items
-  - texts
-  - object
-  - void
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
 ---
 
 # IPropertyManagerPageCombobox.AddItems
@@ -36,22 +16,20 @@ Adds items to the attached drop-down list for this combo box.
 ## Signature
 
 ```csharp
-void AddItems( 
-   System.Object
-Texts
-)
+void AddItems(System.Object Texts)
 ```
+
 ## Parameters
 
 - `Texts` (System.Object): Array of strings of items
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- IPropertyManagerPageCombobox (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPageCombobox)
+- [IPropertyManagerPageCombobox](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPageCombobox.html)
 
 ## See Also
 

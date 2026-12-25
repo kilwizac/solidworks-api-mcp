@@ -3,47 +3,11 @@ type: property
 interface: ITableAnnotation
 member: CellTextVerticalJustification
 returns: System.Int32
-parameters:
-  -
-    name: Row
-    type: System.Int32
-    description: Index of the row in which this cell resides
-  -
-    name: Column
-    type: System.Int32
-    description: Index of the column in which this cell resides
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ITableAnnotation.CellTextHorizontalJustification
-  - ITableAnnotation.GetCellRange
-  - ITableAnnotation.GetCellTextFormat
-  - ITableAnnotation.GetCellUseDocTextFormat
-  - ITableAnnotation.IsCellMerged
-  - ITableAnnotation.IsCellTextEditable
-  - ITableAnnotation.MergeCells
-  - ITableAnnotation.SetCellRange
-  - ITableAnnotation.SetCellTextFormat
-  - ITableAnnotation.TextHorizontalJustification
-  - ITableAnnotation.TextVerticalJustification
-keywords:
-  - cells
-  - tables
-  - table
-  - celltextverticaljustification
-  - itableannotation
-  - annotation
-  - cell
-  - text
-  - vertical
-  - justification
-  - row
-  - int32
-  - column
-readonly: null
+since_version: 2004 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # ITableAnnotation.CellTextVerticalJustification
@@ -53,14 +17,9 @@ Gets or sets the vertical justification for the text in the specified cell.
 ## Signature
 
 ```csharp
-System.Int32 CellTextVerticalJustification( 
-   System.Int32
-Row
-,
-   System.Int32
-Column
-) {get; set;}
+System.Int32 CellTextVerticalJustification(System.Int32 Row, System.Int32 Column) {get; set;}
 ```
+
 ## Parameters
 
 - `Row` (System.Int32): Index of the row in which this cell resides
@@ -74,9 +33,12 @@ Justification as defined by swTextAlignmentVertical_e
 
 The index for both the rows and columns is 0-based.
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
-- `ITableAnnotation.CellTextHorizontalJustification`
 - `ITableAnnotation.GetCellRange`
 - `ITableAnnotation.GetCellTextFormat`
 - `ITableAnnotation.GetCellUseDocTextFormat`
@@ -85,5 +47,6 @@ The index for both the rows and columns is 0-based.
 - `ITableAnnotation.MergeCells`
 - `ITableAnnotation.SetCellRange`
 - `ITableAnnotation.SetCellTextFormat`
+- `ITableAnnotation.CellTextHorizontalJustification`
 - `ITableAnnotation.TextHorizontalJustification`
 - `ITableAnnotation.TextVerticalJustification`

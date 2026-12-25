@@ -3,24 +3,11 @@ type: property
 interface: IFillPatternFeatureData
 member: InnerRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - innerradius
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - inner
-  - radius
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFillPatternFeatureData.InnerRadius
@@ -32,9 +19,6 @@ Gets or sets the radius of the circle that inscribes the polygon-cut seed instan
 ```csharp
 System.Double InnerRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,15 +27,13 @@ Radius of circle inscribing the polygon-cut seed instance
 ## Remarks
 
 This property is valid only if both are true:
-IFillPatternFeatureData::FeaturesToPatternType
-=
-swFeaturesToPatternType_e
-.swFeaturesToPatternCreateSeedCut
-IFillPatternFeatureData::CreateSeedCutType
-=
-swCreateSeedCutType_e
-.swCreateSeedCutPolygon
+- IFillPatternFeatureData::FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut
+- IFillPatternFeatureData::CreateSeedCutType = swCreateSeedCutType_e.swCreateSeedCutPolygon
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- IFillPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData)
+- [IFillPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html)

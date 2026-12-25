@@ -1,30 +1,27 @@
 ---
 type: interface
 interface: ICommandTabBox
-inherits: null
-description: Allows add-in applications to create CommandManager tab boxes and add them to a CommandManager tab. The add-in application must create and clean-up its own tab boxes.
-member_count: 6
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - AddCommands
-  - GetCommands
-  - IAddCommands
-  - IGetCommands
-  - IRemoveCommands
-  - RemoveCommands
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # ICommandTabBox
 
 Allows add-in applications to create CommandManager tab boxes and add them to a CommandManager tab. The add-in application must create and clean-up its own tab boxes.
 
-## Common Members
+## Examples
 
-- `AddCommands`
-- `GetCommands`
-- `IAddCommands`
-- `IGetCommands`
-- `IRemoveCommands`
-- `RemoveCommands`
+- [Create CommandManager Tab and Tab Boxes (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_CommandManager_Tab_and_Tab_Boxes_Example_VB.NET.htm)
+- [Create CommandManager Tab and Tab Boxes (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_CommandManager_Tab_and_Tab_Boxes_Example_CSharp.htm)
+
+## See Also
+
+- `ICommandTab`
+
+## Accessors
+
+- `ICommandTab.AddCommandTabBox`
+- `ICommandTab.CommandTabBoxes`
+- `ICommandTab.IGetCommandTabBoxes`

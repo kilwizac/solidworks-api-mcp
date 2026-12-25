@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DModelViewEvents_RenderLayer0NotifyEventHandler",
-    "inherits": null,
-    "description": "Fired whenever SOLIDWORKS renders to Layer0.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": []
-  },
-  "title": "DModelViewEvents_RenderLayer0NotifyEventHandler",
-  "description": "Fired whenever SOLIDWORKS renders to Layer0.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DModelViewEvents_RenderLayer0NotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "DModelViewEvents_RenderLayer0NotifyEventHandler",
+ "description": "Fired whenever SOLIDWORKS renders to Layer0.",
+ "signature": "public delegate System.Int32 DModelViewEvents_RenderLayer0NotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "This event allows you to render the model instead of SOLIDWORKS rendering the model. If the return value from the event is S_FALSE, then SOLIDWORKS will not render to Layer0, but will render to Layer1.\n\nNOTE: When SOLIDWORKS renders to a frame, it renders two layers:\n      - Layer0: The model, usually shaded, but may be Fast HLR/LG and inactive sketch data.\n      - Layer2: Active sketch, annotations, and temporary graphic objects like the reference triad, View Orientation box, and the flyout FeatureManager design tree.\n\nThis event is not sent if swViewRepaintNotify returns S_FALSE. Also, if swViewRenderLayer0Notify returns S_FALSE, then swViewBufferSwapNotify is not sent.\n\nBufferSwapNotify is fired after rendering to Layer0, depending on optimization. GraphicsRenderPostNotify is always fired after rendering to Layer2.\n\nPrior to the event, the graphics area is cleared and the model view's xform is set.\n\nIf developing a C++ application, use swViewRenderLayer0Notify to register for this notification.",
+ "examples": [],
+ "related": []
 }

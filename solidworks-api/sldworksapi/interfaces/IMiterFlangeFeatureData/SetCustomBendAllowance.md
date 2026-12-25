@@ -3,30 +3,10 @@ type: method
 interface: IMiterFlangeFeatureData
 member: SetCustomBendAllowance
 returns: void
-parameters:
-  -
-    name: PBendData
-    type: CustomBendAllowance
-    description: Custom bend allowance
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IMiterFlangeFeatureData.GetCustomBendAllowance
-  - IMiterFlangeFeatureData.UseDefaultBendAllowance
-keywords:
-  - setcustombendallowance
-  - imiterflangefeaturedata
-  - miter
-  - flange
-  - feature
-  - data
-  - custom
-  - bend
-  - allowance
-  - void
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IMiterFlangeFeatureData.SetCustomBendAllowance
@@ -36,24 +16,20 @@ Sets the custom bend allowance for this miter flange feature.
 ## Signature
 
 ```csharp
-void SetCustomBendAllowance( 
-   CustomBendAllowance
-PBendData
-)
+void SetCustomBendAllowance(CustomBendAllowance PBendData)
 ```
+
 ## Parameters
 
 - `PBendData` (CustomBendAllowance): Custom bend allowance
 
-## Return Value
-
-Unknown.
-
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

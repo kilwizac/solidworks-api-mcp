@@ -3,26 +3,11 @@ type: property
 interface: ICoreFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reversedirection
-  - icorefeaturedata
-  - core
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2006 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICoreFeatureData.ReverseDirection
@@ -34,16 +19,17 @@ Gets or sets the direction of the extraction for this core feature.
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to reverse the direction, false to not
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Get Core Feature Data (C#) (Get_Core_Feature_Example_CSharp.htm)
-- Get Core Feature Data (VB.NET) (Get_Core_Feature_Example_VBNET.htm)
-- Get Core Feature Data (VBA) (Get_Core_Feature_Example_VB.htm)
+- [Get Core Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Core_Feature_Example_CSharp.htm)
+- [Get Core Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Core_Feature_Example_VBNET.htm)
+- [Get Core Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Core_Feature_Example_VB.htm)

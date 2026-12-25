@@ -3,33 +3,11 @@ type: property
 interface: IWizardHoleFeatureData2
 member: TapType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWizardHoleFeatureData2.TapDrillDepth
-  - IWizardHoleFeatureData2.TapDrillDiameter
-  - IWizardHoleFeatureData2.ThruTapDrillDepth
-  - IWizardHoleFeatureData2.ThruTapDrillDiameter
-keywords:
-  - holes
-  - see
-  - also
-  - isimpleholefeaturedata2
-  - iwizardholefeaturedata2
-  - interfaces
-  - tap
-  - taptype
-  - wizard
-  - hole
-  - feature
-  - data2
-  - type
-  - int32
-readonly: null
+since_version: 2005 SP3
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData2.TapType
@@ -41,9 +19,6 @@ Gets or sets the helicoil standard for this Hole Wizard feature.
 ```csharp
 System.Int32 TapType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,9 +26,11 @@ Helicoil standard as defined in swWzdHoleHcoilTapTypes_e
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP3 and later
 
 ## See Also
 

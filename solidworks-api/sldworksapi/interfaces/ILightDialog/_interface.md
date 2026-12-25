@@ -1,22 +1,21 @@
 ---
 type: interface
 interface: ILightDialog
-inherits: null
-description: Obtained from a LightingDialogCreateNotify event.
-member_count: 2
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - AddSubDialog
-  - GetLightId
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # ILightDialog
 
 Obtained from a LightingDialogCreateNotify event.
 
-## Common Members
+## Remarks
 
-- `AddSubDialog`
-- `GetLightId`
+Use this interface to add your own dialog information to the SOLIDWORKS lighting dialog.
+
+## Accessors
+
+- `DAssemblyDocEvents_LightingDialogCreateNotifyEventHandler`
+- `DPartDocEvents_LightingDialogCreateNotifyEventHandler`

@@ -31,7 +31,8 @@ const FIELD_WEIGHTS = {
   summary: 1.5,
   parameters: 1,
   categories: 1,
-  keywords: 0.8,
+  keywords: 0.4,
+  details: 0.8,
   type: 0.3,
   examples: 1,
 } as const;
@@ -58,6 +59,8 @@ const SPELLED_NAME_FACTOR = 1.35;
 const EXACT_QUALIFIED_BONUS = 25;
 /** Score multiplier (and exact-match bonus multiplier) for obsolete members. */
 const OBSOLETE_FACTOR = 0.5;
+/** Score multiplier for `IGetFaces` next to `GetFaces`: the same thing for unmanaged C++. */
+const TWIN_FACTOR = 0.7;
 /** Share of an obsolete member's score that its current replacement gets at least. */
 const REPLACEMENT_FACTOR = 0.85;
 const RESULT_CACHE_SIZE = 256;
@@ -115,6 +118,10 @@ const EVERYDAY_WORDS: ReadonlyMap<string, readonly string[]> = new Map([
   ["bom", ["bill", "materials"]],
   ["stp", ["step"]],
   ["igs", ["iges"]],
+  // Selections are entities, or just objects, whatever they are of.
+  ["face", ["entity", "object"]],
+  ["edge", ["entity", "object"]],
+  ["vertex", ["entity", "object"]],
 ]);
 
 /** Words the API abbreviates in names, by stem. */
@@ -404,6 +411,7 @@ export class SearchEngine {
       add(analyze(asStringList(doc.parameters).join(" ")), FIELD_WEIGHTS.parameters);
       add(analyze(categories.join(" ")), FIELD_WEIGHTS.categories);
       add(analyze(asStringList(doc.keywords).join(" ")), FIELD_WEIGHTS.keywords);
+      add(analyze(getString(doc.details)), FIELD_WEIGHTS.details);
       add(analyze(getString(doc.type)), FIELD_WEIGHTS.type);
 
       const isInterface = this.types[index] === "interface";
@@ -456,6 +464,7 @@ export class SearchEngine {
     });
 
     this.linkReplacements();
+    this.demoteTwins();
 
     const averageLength = count > 0 ? totalLength / count : 1;
     for (let index = 0; index < count; index += 1) {
@@ -468,6 +477,15 @@ export class SearchEngine {
     }
     this.stemVocabulary.sort();
     this.identifierVocabulary.sort();
+  }
+
+  private demoteTwins(): void {
+    for (const [index, doc] of this.docs.entries()) {
+      const twin = /^I([A-Z]\w*)$/.exec(getString(doc.title))?.[1];
+      if (twin && doc.interface !== doc.title && this.byQualifiedName.has(normalizeName(getString(doc.interface) + twin))) {
+        this.usage[index] = (this.usage[index] as number) * TWIN_FACTOR;
+      }
+    }
   }
 
   private linkReplacements(): void {
@@ -575,7 +593,11 @@ export class SearchEngine {
       finalScores.set(doc, (scores[doc] as number) * (0.5 + 0.5 * coverage) * currency * usage);
     }
 
-    const words = query.match(WORD_RE) ?? [];
+    // "hide a component" spells HideComponent2 just as "hide component" does.
+    const words = (query.match(WORD_RE) ?? []).filter((word) => {
+      const lower = word.toLowerCase();
+      return !STOPWORDS.has(lower) || NAME_STOPWORDS.has(lower);
+    });
     if (words.length > 1) {
       for (const doc of this.byUnversionedName.get(words.join("").toLowerCase()) ?? []) {
         const score = finalScores.get(doc);

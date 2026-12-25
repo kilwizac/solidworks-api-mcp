@@ -3,24 +3,10 @@ type: property
 interface: IModelWindow
 member: Title
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - title
-  - imodelwindow
-  - model
-  - window
-  - string
-  - switch
-  - documents
-  - vb
-  - net
-  - vba
+since_version: 2007 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -33,16 +19,17 @@ Gets the title of this model window.
 ```csharp
 System.String Title {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Title of this model window
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Switch Documents (C#) (Switch_Documents_Example_CSharp.htm)
-- Switch Documents (VB.NET) (Switch_Documents_Example_VBNET.htm)
-- Switch Documents (VBA) (Switch_Documents_Example_VB.htm)
+- [Switch Documents (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Switch_Documents_Example_CSharp.htm)
+- [Switch Documents (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Switch_Documents_Example_VBNET.htm)
+- [Switch Documents (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Switch_Documents_Example_VB.htm)

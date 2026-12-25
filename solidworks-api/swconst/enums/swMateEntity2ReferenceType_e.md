@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMateEntity2ReferenceType_e
-description: Mate entity reference types.
-member_count: 14
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 14
+categories: [constants]
 ---
 
 # swMateEntity2ReferenceType_e

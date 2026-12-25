@@ -1,29 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IModelWindow",
-    "inherits": null,
-    "description": "Allows access to SOLIDWORKS model windows.",
-    "member_count": 5,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Activate",
-      "HWnd",
-      "HWndx64",
-      "ModelDoc",
-      "Title"
-    ]
-  },
-  "title": "IModelWindow",
-  "description": "Allows access to SOLIDWORKS model windows.",
-  "common_members": [
-    "Activate",
-    "HWnd",
-    "HWndx64",
-    "ModelDoc",
-    "Title"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IModelWindow",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IModelWindow",
+ "description": "Allows access to SOLIDWORKS model windows.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Switch Documents (C#)",
+   "href": "Switch_Documents_Example_CSharp.htm"
+  },
+  {
+   "title": "Switch Documents (VB.NET)",
+   "href": "Switch_Documents_Example_VBNET.htm"
+  },
+  {
+   "title": "Switch Documents (VBA)",
+   "href": "Switch_Documents_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IFrame.ShowModelWindow",
+  "IFrame.GetModelWindowCount"
+ ],
+ "accessors": [
+  "IFrame.IGetModelWindows",
+  "IFrame.ModelWindows"
+ ]
 }

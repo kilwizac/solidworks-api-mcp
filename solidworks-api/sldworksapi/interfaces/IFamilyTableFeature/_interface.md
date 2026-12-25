@@ -1,35 +1,26 @@
 ---
 type: interface
 interface: IFamilyTableFeature
-inherits: null
-description: Allows access to the family table feature.
-member_count: 14
 docset: sldworksapi
-categories:
-  - drawings
-  - features
-common_members:
-  - GetConfigurations
-  - GetFeature
-  - GetFollowConfigTreeOrder
-  - GetModelName
-  - GetSequenceNumberIncrement
-  - GetSequenceStartNumber
-  - GetTableAnnotationCount
-  - GetTableAnnotations
+deprecated: false
+since_version: 2026 SP0
+categories: [drawings, features]
 ---
 
 # IFamilyTableFeature
 
 Allows access to the family table feature.
 
-## Common Members
+## Remarks
 
-- `GetConfigurations`
-- `GetFeature`
-- `GetFollowConfigTreeOrder`
-- `GetModelName`
-- `GetSequenceNumberIncrement`
-- `GetSequenceStartNumber`
-- `GetTableAnnotationCount`
-- `GetTableAnnotations`
+Family tables display the variations in part and assembly configurations or custom properties in table format.
+
+For more information about family tables, see the SOLIDWORKS Design user-interface Help > Detailing and Drawings > Tables > Family Tables topics.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later
+
+## Accessors
+
+- `IFamilyTableAnnotation.FamilyTableFeature`

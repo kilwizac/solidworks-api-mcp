@@ -3,19 +3,10 @@ type: method
 interface: INote
 member: IGetTextFormat
 returns: TextFormat
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - igettextformat
-  - inote
-  - note
-  - text
-  - format
+categories: [dimensions]
 ---
 
 # INote.IGetTextFormat
@@ -27,10 +18,3 @@ Obsolete. Superseded by IAnnotation::GetTextFormat and IAnnotation::IGetTextForm
 ```csharp
 TextFormat IGetTextFormat()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

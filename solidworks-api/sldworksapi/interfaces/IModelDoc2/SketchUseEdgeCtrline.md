@@ -3,33 +3,10 @@ type: method
 interface: IModelDoc2
 member: SketchUseEdgeCtrline
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - geometry
-  - sketches
-  - ui
-related: []
-keywords:
-  - centerlines
-  - see
-  - also
-  - icenterline
-  - sketches
-  - sketch
-  - entities
-  - sketchuseedgectrline
-  - imodeldoc2
-  - model
-  - doc2
-  - use
-  - edge
-  - ctrline
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, geometry, sketches, ui]
 ---
 
 # IModelDoc2.SketchUseEdgeCtrline
@@ -41,10 +18,7 @@ Uses this centerline in sketch.
 ```csharp
 void SketchUseEdgeCtrline()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

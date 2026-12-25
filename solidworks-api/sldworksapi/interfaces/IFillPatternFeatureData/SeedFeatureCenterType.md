@@ -3,25 +3,10 @@ type: property
 interface: IFillPatternFeatureData
 member: SeedFeatureCenterType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFillPatternFeatureData.SeedFeatureCenter
-keywords:
-  - seedfeaturecentertype
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - seed
-  - center
-  - type
-  - int32
+since_version: 2014 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -34,13 +19,14 @@ Gets or sets the type of entity where to place the center of the seed cut featur
 ```csharp
 System.Int32 SeedFeatureCenterType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of entity as defined in swSelectType_e
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## See Also
 

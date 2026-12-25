@@ -1,29 +1,40 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMateInPlace",
-    "inherits": null,
-    "description": "Allows access to an\nInplace\n(coincident) mate, which is created when you insert a component in the context of an assembly.",
-    "member_count": 5,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": [
-      "Component",
-      "GetMateEntityCount",
-      "MateComponentName",
-      "MateEntity",
-      "MateEntityType"
-    ]
-  },
-  "title": "IMateInPlace",
-  "description": "Allows access to an\nInplace\n(coincident) mate, which is created when you insert a component in the context of an assembly.",
-  "common_members": [
-    "Component",
-    "GetMateEntityCount",
-    "MateComponentName",
-    "MateEntity",
-    "MateEntityType"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMateInPlace",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "assemblies"
   ]
+ },
+ "title": "IMateInPlace",
+ "description": "Allows access to an Inplace (coincident) mate, which is created when you insert a component in the context of an assembly.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Component Names and Types for Inplace Mate (VBA)",
+   "href": "Get_Component_Names_and_Types_for_Inplace_Mate_Example_VB.htm"
+  },
+  {
+   "title": "Insert Join Feature (C#)",
+   "href": "Insert_Join_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert Join Feature (VB.NET)",
+   "href": "Insert_Join_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Join Feature (VBA)",
+   "href": "Insert_Join_Feature_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IMate2"
+ ],
+ "accessors": [
+  "IComponent2.GetMates",
+  "IFeature.GetSpecificFeature2"
+ ]
 }

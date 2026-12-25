@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCoordSysElementType_e
-description: Coordinate system element types.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swCoordSysElementType_e

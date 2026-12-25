@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRibType_e
-description: Rib types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swRibType_e

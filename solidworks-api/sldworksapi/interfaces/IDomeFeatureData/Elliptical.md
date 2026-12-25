@@ -3,21 +3,11 @@ type: property
 interface: IDomeFeatureData
 member: Elliptical
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - elliptical
-  - idomefeaturedata
-  - dome
-  - feature
-  - data
-  - boolean
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IDomeFeatureData.Elliptical
@@ -29,10 +19,3 @@ Obsolete. Superseded by IDomeFeatureData2::Elliptical.
 ```csharp
 System.Boolean Elliptical {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

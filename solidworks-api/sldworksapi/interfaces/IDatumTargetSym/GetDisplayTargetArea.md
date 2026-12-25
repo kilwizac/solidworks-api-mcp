@@ -3,28 +3,10 @@ type: method
 interface: IDatumTargetSym
 member: GetDisplayTargetArea
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDatumTargetSym.GetDisplaySizeOutside
-  - IDatumTargetSym.GetDisplaySymbol
-  - IDatumTargetSym.GetTargetAreaSize
-  - IDatumTargetSym.GetTargetShape
-  - IDatumTargetSym.SetDisplay
-  - IDatumTargetSym.SetTargetArea
-keywords:
-  - getdisplaytargetarea
-  - idatumtargetsym
-  - datum
-  - target
-  - sym
-  - display
-  - area
-  - boolean
+since_version: 2000 SP0
+categories: [dimensions]
 ---
 
 # IDatumTargetSym.GetDisplayTargetArea
@@ -36,19 +18,20 @@ Gets whether the datum target area is displayed.
 ```csharp
 System.Boolean GetDisplayTargetArea()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the datum target area is displayed, false if it is not
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## See Also
 
 - `IDatumTargetSym.GetDisplaySizeOutside`
 - `IDatumTargetSym.GetDisplaySymbol`
-- `IDatumTargetSym.GetTargetAreaSize`
-- `IDatumTargetSym.GetTargetShape`
 - `IDatumTargetSym.SetDisplay`
 - `IDatumTargetSym.SetTargetArea`
+- `IDatumTargetSym.GetTargetAreaSize`
+- `IDatumTargetSym.GetTargetShape`

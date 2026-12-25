@@ -3,26 +3,10 @@ type: method
 interface: IMathPoint
 member: Scale
 returns: System.Object
-parameters:
-  -
-    name: ValueIn
-    type: System.Double
-    description: Scale by which to multiply the magnitude of the math point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMathPoint.IScale
-keywords:
-  - scale
-  - imathpoint
-  - math
-  - point
-  - value
-  - double
-  - object
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IMathPoint.Scale
@@ -32,11 +16,9 @@ Scales a math point's magnitude.
 ## Signature
 
 ```csharp
-System.Object Scale( 
-   System.Double
-ValueIn
-)
+System.Object Scale(System.Double ValueIn)
 ```
+
 ## Parameters
 
 - `ValueIn` (System.Double): Scale by which to multiply the magnitude of the math point
@@ -44,6 +26,10 @@ ValueIn
 ## Return Value
 
 Newly created scaled math point or NULL if the operation fails
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

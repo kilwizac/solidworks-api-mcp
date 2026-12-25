@@ -3,26 +3,10 @@ type: method
 interface: ISketchContour
 member: GetSketchSegmentsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchContour.GetSketchSegments
-keywords:
-  - sketch
-  - segments
-  - see
-  - also
-  - isketchsegment
-  - contours
-  - getsketchsegmentscount
-  - isketchcontour
-  - contour
-  - count
-  - int32
+since_version: 2003 SP0
+categories: [sketches]
 ---
 
 # ISketchContour.GetSketchSegmentsCount
@@ -34,9 +18,6 @@ Gets the number of sketch segments for this sketch contour.
 ```csharp
 System.Int32 GetSketchSegmentsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,9 +25,11 @@ Number of sketch segments
 
 ## Remarks
 
-Call this method before calling
-ISketchContour::IGetSketchSegments
-to get the size of the array for that method.
+Call this method before calling ISketchContour::IGetSketchSegments to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

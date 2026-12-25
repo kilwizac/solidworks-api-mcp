@@ -3,30 +3,10 @@ type: method
 interface: IMateControllerFeatureData
 member: AddNewPosition
 returns: System.Boolean
-parameters:
-  -
-    name: PositionName
-    type: System.String
-    description: Name of mate position to add
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - addnewposition
-  - imatecontrollerfeaturedata
-  - mate
-  - controller
-  - feature
-  - data
-  - add
-  - new
-  - position
-  - name
-  - string
-  - boolean
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # IMateControllerFeatureData.AddNewPosition
@@ -36,11 +16,9 @@ Adds a mate position name to this mate controller.
 ## Signature
 
 ```csharp
-System.Boolean AddNewPosition( 
-   System.String
-PositionName
-)
+System.Boolean AddNewPosition(System.String PositionName)
 ```
+
 ## Parameters
 
 - `PositionName` (System.String): Name of mate position to add
@@ -49,6 +27,10 @@ PositionName
 
 True if mate position successfully created, false if not
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- IMateControllerFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMateControllerFeatureData)
+- [IMateControllerFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMateControllerFeatureData.html)

@@ -1,33 +1,33 @@
 ---
 type: interface
 interface: ISimulationDamperFeatureData
-inherits: null
-description: Allows access to a damper feature in SOLIDWORKS Motion studies.
-member_count: 7
 docset: sldworksapi
-categories:
-  - documents
-  - features
-common_members:
-  - BaseComponent
-  - DampingConstant
-  - ExponentOfDamperForceExpression
-  - GetEndPoints
-  - LoadReferences
-  - SetEndPoints
-  - Type
+deprecated: false
+since_version: unknown
+categories: [documents, features]
 ---
 
 # ISimulationDamperFeatureData
 
 Allows access to a damper feature in SOLIDWORKS Motion studies.
 
-## Common Members
+## Examples
 
-- `BaseComponent`
-- `DampingConstant`
-- `ExponentOfDamperForceExpression`
-- `GetEndPoints`
-- `LoadReferences`
-- `SetEndPoints`
-- `Type`
+- [Add Damper to Motion Study (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Damper_to_Motion_Study_Example_VB.htm)
+- [Add Damper to Motion Study (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Damper_to_Motion_Study_Example_VBNET.htm)
+- [Add Damper to Motion Study (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Damper_to_Motion_Study_Example_CSharp.htm)
+
+## See Also
+
+- `ISimulation3DContactFeatureData`
+- `ISimulationForceFeatureData`
+- `ISimulationGravityFeatureData`
+- `ISimulationLinearSpringFeatureData`
+- `ISimulationMotorFeatureData`
+- `ISimulationSpringFeatureData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`
+- `IMotionStudy.CreateFeature`

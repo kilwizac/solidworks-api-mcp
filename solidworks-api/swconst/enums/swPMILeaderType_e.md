@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMILeaderType_e
-description: PMI leader types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPMILeaderType_e

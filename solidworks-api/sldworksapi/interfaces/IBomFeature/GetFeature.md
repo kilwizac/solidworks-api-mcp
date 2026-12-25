@@ -3,32 +3,10 @@ type: method
 interface: IBomFeature
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - feature
-  - see
-  - also
-  - ifeature
-  - bom
-  - table
-  - getfeature
-  - ibomfeature
-  - export
-  - boms
-  - xml
-  - vb
-  - net
-  - vba
-  - components
-  - each
-  - row
+since_version: 2004 SP0
+categories: [drawings, features]
 ---
 
 # IBomFeature.GetFeature
@@ -40,19 +18,20 @@ Gets the BOM table feature.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IFeature object for this BOM table
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Export BOMs to XML (C#) (Export_BOMs_to_XML_Example_CSharp.htm)
-- Export BOMs to XML (VB.NET) (Export_BOMs_to_XML_Example_VBNET.htm)
-- Export BOMs to XML (VBA) (Export_BOMs_to_XML_Example_VB.htm)
-- Get Components in Each BOM Table Row (C#) (Get_Components_in_Each_BOM_Table_Row_Example_CSharp.htm)
-- Get Components in Each BOM Table Row (VB.NET) (Get_Components_in_Each_BOM_Table_Row_Example_VBNET.htm)
-- Get Components in Each BOM Table Row (VBA) (Get_Components_in_Each_BOM_Table_Row_VB.htm)
+- [Export BOMs to XML (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Export_BOMs_to_XML_Example_CSharp.htm)
+- [Export BOMs to XML (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Export_BOMs_to_XML_Example_VBNET.htm)
+- [Export BOMs to XML (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Export_BOMs_to_XML_Example_VB.htm)
+- [Get Components in Each BOM Table Row (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_in_Each_BOM_Table_Row_Example_CSharp.htm)
+- [Get Components in Each BOM Table Row (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_in_Each_BOM_Table_Row_Example_VBNET.htm)
+- [Get Components in Each BOM Table Row (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_in_Each_BOM_Table_Row_VB.htm)

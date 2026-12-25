@@ -3,29 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: ReverseOffset
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.OffsetDimType
-  - IEdgeFlangeFeatureData.OffsetDistance
-  - IEdgeFlangeFeatureData.OffsetReference
-  - IEdgeFlangeFeatureData.OffsetType
-keywords:
-  - reverseoffset
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - reverse
-  - offset
-  - boolean
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.ReverseOffset
@@ -37,13 +19,14 @@ Gets or sets whether to flip the flange length for this edge flange.
 ```csharp
 System.Boolean ReverseOffset {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True flips the flange length, false does not (default)
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

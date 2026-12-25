@@ -1,35 +1,25 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISlicingData",
-    "inherits": null,
-    "description": "Allows access to slicing tool data.",
-    "member_count": 14,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "AddSlicingPlanesAndSketchesToFolder",
-      "GetBoundingBoxDirection1",
-      "GetBoundingBoxDirection2",
-      "GetBoundingBoxDirection3",
-      "GetBoundingBoxDirection4",
-      "NumberOfPlanes",
-      "Offset",
-      "PlaneReferences"
-    ]
-  },
-  "title": "ISlicingData",
-  "description": "Allows access to slicing tool data.",
-  "common_members": [
-    "AddSlicingPlanesAndSketchesToFolder",
-    "GetBoundingBoxDirection1",
-    "GetBoundingBoxDirection2",
-    "GetBoundingBoxDirection3",
-    "GetBoundingBoxDirection4",
-    "NumberOfPlanes",
-    "Offset",
-    "PlaneReferences"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISlicingData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2020 SP0",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ISlicingData",
+ "description": "Allows access to slicing tool data.",
+ "remarks": "You must pre-select the first slicing plane before you can access the default bounding box directions for slicing.\n\nIFeatureManager::InsertSlicing takes this data object and invokes the Slicing tool. The Slicing tool creates a parallel or radial series of slicing planes with sketches that intersect, or slice, the model.\n\nFor more information, see the Slicing Tool topics in the SOLIDWORKS Design user-interface help.",
+ "examples": [
+  {
+   "title": "Slice a Model (C#)",
+   "href": "Slice_a_Model_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeatureManager.GetSlicingData"
+ ]
 }

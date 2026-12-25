@@ -3,21 +3,10 @@ type: method
 interface: ISketchBlockDefinition
 member: GetSplines
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getsplines
-  - isketchblockdefinition
-  - sketch
-  - block
-  - definition
-  - splines
-  - object
+categories: [sketches]
 ---
 
 # ISketchBlockDefinition.GetSplines
@@ -29,10 +18,3 @@ Obsolete. Superseded by ISketchBlockDefinition::GetSplines2 and ISketchBlockDefi
 ```csharp
 System.Object GetSplines()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

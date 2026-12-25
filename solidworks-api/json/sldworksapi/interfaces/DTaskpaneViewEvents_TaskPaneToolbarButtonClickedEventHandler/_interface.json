@@ -1,17 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DTaskpaneViewEvents_TaskPaneToolbarButtonClickedEventHandler",
-    "inherits": null,
-    "description": "Fired when a toolbar button on the Task Pane is clicked.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DTaskpaneViewEvents_TaskPaneToolbarButtonClickedEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "DTaskpaneViewEvents_TaskPaneToolbarButtonClickedEventHandler",
+ "description": "Fired when a toolbar button on the Task Pane is clicked.",
+ "signature": "public delegate System.Int32 DTaskpaneViewEvents_TaskPaneToolbarButtonClickedEventHandler(System.Int32 ButtonIndex)",
+ "parameters": [
+  {
+   "name": "ButtonIndex",
+   "type": "System.Int32",
+   "description": "Index of the toolbar button on the Task Pane that was clicked"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppTaskPaneToolbarButtonClicked to register for this notification.",
+ "examples": [
+  {
+   "title": "Add Buttons to Task Pane (VBA)",
+   "href": "Add_Buttons_to_Task_Pane_Example_VB.htm"
   },
-  "title": "DTaskpaneViewEvents_TaskPaneToolbarButtonClickedEventHandler",
-  "description": "Fired when a toolbar button on the Task Pane is clicked.",
-  "common_members": []
+  {
+   "title": "Add Buttons to Task Pane (VB.NET)",
+   "href": "Add_Buttons_to_Task_Pane_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Buttons to Task Pane (C#)",
+   "href": "Add_Buttons_to_Task_Pane_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

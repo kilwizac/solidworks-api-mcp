@@ -1,0 +1,15 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Long vs. Integer",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Long vs. Integer",
+ "body": "The programming language and the version of SOLIDWORKS (32-bit or 64-bit) determine whether longs or integers are passed to or returned by parameters that expect or return these data types.\n\n## SOLIDWORKS (32-bit)\n\n| Programming Language | 16-bit Data Type |  | 32-bit Data Type |  | 64-bit Data Type |  |\n|---|---|---|---|---|---|---|\n| C# |  |  | int | Int32 | long | Int64 |\n| Managed C++ |  |  | long | Int32 | LONGLONG (=__int64) | Int64 |\n|  |  |  | int | Int32 |  |  |\n| Unmanaged C++ |  |  | long | N/A | LONGLONG (=__int64) | N/A |\n|  |  |  | int | N/A |  |  |\n| VBA | Integer | N/A | Long | N/A |  |  |\n|  |  |  | LongPtr | N/A |  |  |\n| VB.NET |  |  | Integer | Int32 | Long | Int64 |\n\n## SOLIDWORKS x64 (64-bit)\n\n| Programming Language | 16-bit Data Type |  | 32-bit Data Type |  | 64-bit Data Type |  |\n|---|---|---|---|---|---|---|\n| C# |  |  | int | Int32 | long | Int64 |\n| Managed C++ |  |  | long | Int32 | LONGLONG (=__int64) | Int64 |\n|  |  |  | int | Int32 |  |  |\n| Unmanaged C++ |  |  | long | N/A | LONGLONG (=__int64) | N/A |\n|  |  |  | int | N/A |  |  |\n| VBA | Integer | N/A | Long | N/A | LongLong | N/A |\n|  |  |  |  |  | LongPtr | N/A |\n| VB.NET |  |  | Integer | Int32 | Long | Int64 |\n\nIn the previous tables, Int32 and Int64 indicate the .NET equivalents. Incorrectly casting a variable results in a runtime error.\n\nSee VBA and SOLIDWORKS x64 for more information about the LongPtr variable type and VBA.",
+ "members": [],
+ "related": [
+  "VBA and SOLIDWORKS x64"
+ ]
+}

@@ -1,38 +1,27 @@
 ---
 type: interface
 interface: IPropertyManagerPageBitmapButton
-inherits: null
-description: Allows you to access a
-PropertyManager page
-bitmap button control.
-member_count: 8
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - Checked
-  - IsCheckable
-  - SetBitmaps
-  - SetBitmapsByName
-  - SetBitmapsByName2
-  - SetBitmapsByName3
-  - SetBitmapsx64
-  - SetStandardBitmaps
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IPropertyManagerPageBitmapButton
 
-Allows you to access a
-PropertyManager page
-bitmap button control.
+Allows you to access a PropertyManager page bitmap button control.
 
-## Common Members
+## Remarks
 
-- `Checked`
-- `IsCheckable`
-- `SetBitmaps`
-- `SetBitmapsByName`
-- `SetBitmapsByName2`
-- `SetBitmapsByName3`
-- `SetBitmapsx64`
-- `SetStandardBitmaps`
+Bitmaps are 256 colors. The standard bitmap buttons are 23 pixels wide x 23 pixels high; however, you can make them larger.
+
+See Using PropertyManagerPage2 and the Related Objects for more information.
+
+## Examples
+
+- [IPropertyManagerPage2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPage2.html)
+
+## Accessors
+
+- `IPropertyManagerPage2.AddControl`
+- `IPropertyManagerPage2.IAddControl`

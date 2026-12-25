@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swNormalCutParameters_e
-description: Sheet metal normal cut parameters.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swNormalCutParameters_e

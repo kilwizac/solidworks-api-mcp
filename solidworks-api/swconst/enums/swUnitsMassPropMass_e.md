@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUnitsMassPropMass_e
-description: Mass property units.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swUnitsMassPropMass_e

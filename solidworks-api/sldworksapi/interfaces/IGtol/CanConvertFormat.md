@@ -3,22 +3,10 @@ type: method
 interface: IGtol
 member: CanConvertFormat
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - canconvertformat
-  - igtol
-  - gtol
-  - can
-  - convert
-  - format
-  - boolean
-  - igtolframe
+since_version: 2023 SP0
+categories: [dimensions]
 ---
 
 # IGtol.CanConvertFormat
@@ -30,9 +18,6 @@ Gets whether this Gtol can be converted to the current format.
 ```csharp
 System.Boolean CanConvertFormat()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,10 +25,12 @@ True if can be converted, false if not
 
 ## Remarks
 
-If this method returns true, call
-IGtol::ConvertFormat
-to convert the Gtol to the current format.
+If this method returns true, call IGtol::ConvertFormat to convert the Gtol to the current format.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- IGtolFrame (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame)
+- [IGtolFrame](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html)

@@ -1,35 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISurfExtrudeFeatureData",
-    "inherits": null,
-    "description": "Allows access to an extruded surface feature.",
-    "member_count": 31,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "BothDirections",
-      "D1CapEnd",
-      "D1DraftAngle",
-      "D1DraftOn",
-      "D1DraftOutward",
-      "D2CapEnd",
-      "D2DraftAngle"
-    ]
-  },
-  "title": "ISurfExtrudeFeatureData",
-  "description": "Allows access to an extruded surface feature.",
-  "common_members": [
-    "AccessSelections",
-    "BothDirections",
-    "D1CapEnd",
-    "D1DraftAngle",
-    "D1DraftOn",
-    "D1DraftOutward",
-    "D2CapEnd",
-    "D2DraftAngle"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISurfExtrudeFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ISurfExtrudeFeatureData",
+ "description": "Allows access to an extruded surface feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert Extruded Surface (VBA)",
+   "href": "Insert_Extruded_Reference_Surface_Example_VB.htm"
+  },
+  {
+   "title": "Insert Extruded Surface (VB.NET)",
+   "href": "Insert_Extruded_Reference_Surface_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Extruded Surface (C#)",
+   "href": "Insert_Extruded_Reference_Surface_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModeler.CreateExtrusionSurface",
+  "IModeler.ICreateExtrusionSurface",
+  "IFeatureManager.FeatureExtruRefSurface2"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

@@ -3,26 +3,11 @@ type: property
 interface: ILoftedBendsFeatureData
 member: FacetingOption
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ILoftedBendsFeatureData.ReferToEndPoint
-keywords:
-  - facetingoption
-  - iloftedbendsfeaturedata
-  - lofted
-  - bends
-  - feature
-  - data
-  - faceting
-  - option
-  - int32
-readonly: null
+since_version: 2014 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ILoftedBendsFeatureData.FacetingOption
@@ -34,9 +19,6 @@ Gets or sets how facets are created in this lofted bend feature.
 ```csharp
 System.Int32 FacetingOption {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,16 +26,17 @@ Faceting option as defined in swLoftedBendFacetOptions_e
 
 ## Remarks
 
-This property is valid only if
-ILoftedBendsFeatureData::FormedMethod
-is false.
-After setting this property, set
-ILoftedBendsFeatureData::FacetValue
-.
+This property is valid only if ILoftedBendsFeatureData::FormedMethod is false.
+
+After setting this property, set ILoftedBendsFeatureData::FacetValue.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ILoftedBendsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILoftedBendsFeatureData)
+- [ILoftedBendsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ILoftedBendsFeatureData.html)
 
 ## See Also
 

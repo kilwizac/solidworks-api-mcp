@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEdrawingSaveAsOption_e
-description: eDrawings Save As options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swEdrawingSaveAsOption_e

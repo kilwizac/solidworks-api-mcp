@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: EditOrdinate
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - editordinate
-  - imodeldoc
-  - model
-  - doc
-  - edit
-  - ordinate
-  - void
+categories: [documents]
 ---
 
 # IModelDoc.EditOrdinate
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::EditOrdinate.
 ```csharp
 void EditOrdinate()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

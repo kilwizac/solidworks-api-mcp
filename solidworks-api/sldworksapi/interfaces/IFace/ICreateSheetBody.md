@@ -3,20 +3,10 @@ type: method
 interface: IFace
 member: ICreateSheetBody
 returns: Body
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - icreatesheetbody
-  - iface
-  - face
-  - create
-  - sheet
-  - body
+categories: [geometry]
 ---
 
 # IFace.ICreateSheetBody
@@ -28,10 +18,3 @@ Obsolete. Superseded by IFace2::ICreateSheetBody.
 ```csharp
 Body ICreateSheetBody()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

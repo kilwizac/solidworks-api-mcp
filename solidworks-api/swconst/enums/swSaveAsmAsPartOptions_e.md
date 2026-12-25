@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSaveAsmAsPartOptions_e
-description: Save assembly as parts options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSaveAsmAsPartOptions_e

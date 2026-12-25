@@ -1,34 +1,35 @@
 ---
 type: interface
 interface: ICoreFeatureData
-inherits: null
-description: Allows access to a core feature.
-member_count: 13
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BoundingSketch
-  - CapEnds
-  - Depth
-  - DraftAngle
-  - DraftOutward
-  - EndCondition
-  - GetExtractionDirection
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ICoreFeatureData
 
 Allows access to a core feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `BoundingSketch`
-- `CapEnds`
-- `Depth`
-- `DraftAngle`
-- `DraftOutward`
-- `EndCondition`
-- `GetExtractionDirection`
+- [Get Core Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Core_Feature_Example_CSharp.htm)
+- [Get Core Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Core_Feature_Example_VBNET.htm)
+- [Get Core Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Core_Feature_Example_VB.htm)
+
+## See Also
+
+- `ICavityFeatureData`
+- `IFeatureManager.MoldUndercutDetect2`
+- `IPartingLineFeatureData`
+- `IPartingSurfaceFeatureData`
+- `IRuledSurfaceFeatureData`
+- `IShutOffSurfaceFeatureData`
+- `IToolingSplitFeatureData`
+- `IFeatureManager.InsertMoldCoreCavitySolids`
+- `IMoveFaceFeatureData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

@@ -1,32 +1,32 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swArrowPlacement_e",
-    "description": "Smart arrow placement.",
-    "member_count": 3,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swArrowPlacement_e",
-  "description": "Smart arrow placement.",
-  "values": [
-    {
-      "member": "swArrowPlacementLegacy",
-      "value": "0",
-      "description": "Vary Smart arrow placement as in SOLIDWORKS 2012 and earlier (see Remarks )"
-    },
-    {
-      "member": "swArrowPlacementSmartArrowFollowText",
-      "value": "1",
-      "description": ""
-    },
-    {
-      "member": "swArrowPlacementSmartArrowRemainAttachedToArc",
-      "value": "2",
-      "description": ""
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swArrowPlacement_e",
+  "docset": "swconst",
+  "member_count": 3,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swArrowPlacement_e",
+ "description": "Smart arrow placement.",
+ "values": [
+  {
+   "member": "swArrowPlacementLegacy",
+   "value": "0",
+   "description": "Vary Smart arrow placement as in SOLIDWORKS 2012 and earlier (see Remarks)"
+  },
+  {
+   "member": "swArrowPlacementSmartArrowFollowText",
+   "value": "1",
+   "description": ""
+  },
+  {
+   "member": "swArrowPlacementSmartArrowRemainAttachedToArc",
+   "value": "2",
+   "description": ""
+  }
+ ],
+ "remarks": "In SOLIDWORKS 2012 and earlier, Smart arrows sometimes:\n- Remained on the far side of an arc when moved to its other side.\n- Were attached to an extension line.\n- Pointed out to space.\n- Were placed on the part.",
+ "related": []
 }

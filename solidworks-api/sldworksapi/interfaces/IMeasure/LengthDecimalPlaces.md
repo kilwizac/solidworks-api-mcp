@@ -3,24 +3,11 @@ type: property
 interface: IMeasure
 member: LengthDecimalPlaces
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMeasure.Length
-  - IMeasure.TotalLength
-keywords:
-  - lengthdecimalplaces
-  - imeasure
-  - measure
-  - length
-  - decimal
-  - places
-  - int32
-readonly: null
+since_version: 2008 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IMeasure.LengthDecimalPlaces
@@ -32,13 +19,14 @@ Gets or sets the number of decimal places for length measurements.
 ```csharp
 System.Int32 LengthDecimalPlaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of decimal places for length measurements
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

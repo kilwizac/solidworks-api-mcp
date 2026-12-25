@@ -1,15 +1,26 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_ActiveConfigChangeNotifyEventHandler
-inherits: null
-description: Fired with the user switches to a different configuration.
-member_count: 0
 docset: sldworksapi
-categories:
-  - parts
-common_members: []
+deprecated: false
+since_version: 2001Plus SP1
+categories: [parts]
 ---
 
 # DPartDocEvents_ActiveConfigChangeNotifyEventHandler
 
 Fired with the user switches to a different configuration.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_ActiveConfigChangeNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swPartActiveConfigChangeNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

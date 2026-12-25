@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConcentricAlignmentType_e
-description: Concentric mate alignment types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swConcentricAlignmentType_e

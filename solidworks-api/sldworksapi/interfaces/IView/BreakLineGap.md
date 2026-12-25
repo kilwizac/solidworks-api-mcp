@@ -3,36 +3,11 @@ type: property
 interface: IView
 member: BreakLineGap
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetBreakLineCount
-  - IView.GetBreakLineInfo
-  - IView.GetBreakLines
-  - IView.IGetBreakLineInfo
-  - IView.IGetBreakLines
-  - IView.InsertBreak
-keywords:
-  - break
-  - lines
-  - see
-  - also
-  - ibreakline
-  - number
-  - drawing
-  - views
-  - iview
-  - view
-  - breaklinegap
-  - line
-  - gap
-  - double
-readonly: null
+since_version: 2007 SP0
+categories: [drawings, ui]
+readonly: false
 ---
 
 # IView.BreakLineGap
@@ -44,13 +19,14 @@ Gets or sets the width of the gap for a break line.
 ```csharp
 System.Double BreakLineGap {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Value for gap
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFileFormatType_e
-description: STEP file formats/editions.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swFileFormatType_e

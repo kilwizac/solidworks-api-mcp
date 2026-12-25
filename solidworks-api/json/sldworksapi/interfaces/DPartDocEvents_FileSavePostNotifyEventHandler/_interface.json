@@ -1,18 +1,32 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_FileSavePostNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when a part document is saved.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io",
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_FileSavePostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2003 SP0",
+  "categories": [
+   "file-io",
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_FileSavePostNotifyEventHandler",
+ "description": "Post-notifies the user program when a part document is saved.",
+ "signature": "public delegate System.Int32 DPartDocEvents_FileSavePostNotifyEventHandler(System.Int32 saveType, System.String FileName)",
+ "parameters": [
+  {
+   "name": "saveType",
+   "type": "System.Int32",
+   "description": "Type of save as defined in swFileSaveTypes_e"
   },
-  "title": "DPartDocEvents_FileSavePostNotifyEventHandler",
-  "description": "Post-notifies the user program when a part document is saved.",
-  "common_members": []
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Saved file name"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartFileSavePostNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

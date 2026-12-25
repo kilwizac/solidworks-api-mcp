@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_ViewPositionChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when a drawing view changes position.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings",
-      "ui"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_ViewPositionChangeNotifyEventHandler",
-  "description": "Post-notifies the user program when a drawing view changes position.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_ViewPositionChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP0",
+  "categories": [
+   "drawings",
+   "ui"
+  ]
+ },
+ "title": "DDrawingDocEvents_ViewPositionChangeNotifyEventHandler",
+ "description": "Post-notifies the user program when a drawing view changes position.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_ViewPositionChangeNotifyEventHandler(System.String ViewName)",
+ "parameters": [
+  {
+   "name": "ViewName",
+   "type": "System.String",
+   "description": "Name of the drawing view whose position changed"
+  }
+ ],
+ "returns": "",
+ "remarks": "The event is fired whenever a drawing view is moved. If MoveChildViews is true in IView::SetViewPostion, an event is also fired when each child view is moved.\n\nIf developing a C++ application, use swDrawingViewPositionChange to register for this notification.",
+ "examples": [],
+ "related": []
 }

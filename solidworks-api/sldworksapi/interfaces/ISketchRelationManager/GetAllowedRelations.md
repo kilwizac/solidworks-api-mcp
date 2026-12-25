@@ -3,29 +3,10 @@ type: method
 interface: ISketchRelationManager
 member: GetAllowedRelations
 returns: System.Object
-parameters:
-  -
-    name: Entities
-    type: System.Object
-    description: Array of entities
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchRelationManager.IGetAllowedRelations
-  - ISketchRelationManager.IGetAllowedRelationsCount
-keywords:
-  - relations
-  - getallowedrelations
-  - isketchrelationmanager
-  - sketch
-  - relation
-  - manager
-  - allowed
-  - entities
-  - object
+since_version: 2004 SP0
+categories: [sketches]
 ---
 
 # ISketchRelationManager.GetAllowedRelations
@@ -35,11 +16,9 @@ Gets the types of sketch relations valid for the specified entities.
 ## Signature
 
 ```csharp
-System.Object GetAllowedRelations( 
-   System.Object
-Entities
-)
+System.Object GetAllowedRelations(System.Object Entities)
 ```
+
 ## Parameters
 
 - `Entities` (System.Object): Array of entities
@@ -47,6 +26,10 @@ Entities
 ## Return Value
 
 Array of sketch relation types valid for the specified entities as defined in swConstraintType_e
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

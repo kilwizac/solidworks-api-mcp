@@ -3,24 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: IndentDepth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - indentdepth
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - indent
-  - depth
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMGussetFeatureData.IndentDepth
@@ -32,9 +19,6 @@ Gets or sets the indent depth of this gusset.
 ```csharp
 System.Double IndentDepth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ Indent depth
 
 ## Remarks
 
-This property is valid only if
-ISMGussetFeatureData::ProfileDimensionScheme
-is set to 0.
+This property is valid only if ISMGussetFeatureData::ProfileDimensionScheme is set to 0.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html)

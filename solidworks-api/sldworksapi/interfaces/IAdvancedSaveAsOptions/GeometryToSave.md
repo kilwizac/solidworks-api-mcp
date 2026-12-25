@@ -3,21 +3,10 @@ type: property
 interface: IAdvancedSaveAsOptions
 member: GeometryToSave
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-related: []
-keywords:
-  - geometrytosave
-  - iadvancedsaveasoptions
-  - advanced
-  - save
-  - options
-  - geometry
-  - int32
+since_version: 2020 SP2
+categories: [file-io]
 readonly: false
 ---
 
@@ -30,10 +19,11 @@ Sets the geometry to save only when saving an assembly as a part.
 ```csharp
 System.Int32 GeometryToSave {set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Geometry to save as defined in swGeometryToSave_e
+
+## Availability
+
+SOLIDWORKS 2020 SP2 and later

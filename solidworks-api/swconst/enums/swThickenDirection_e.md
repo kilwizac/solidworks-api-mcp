@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swThickenDirection_e
-description: Direction in which to thicken sheet bodies.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swThickenDirection_e

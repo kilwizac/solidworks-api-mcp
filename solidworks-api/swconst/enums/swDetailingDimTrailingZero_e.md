@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingDimTrailingZero_e
-description: Detailing dimension trailing zero styles.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swDetailingDimTrailingZero_e

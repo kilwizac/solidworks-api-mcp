@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTempBodySelectOptions_e
-description: Temporary body selection options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swTempBodySelectOptions_e

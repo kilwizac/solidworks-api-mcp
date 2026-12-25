@@ -3,22 +3,10 @@ type: method
 interface: ICThread
 member: GetDisplayData
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICThread.IGetDisplayData
-keywords:
-  - getdisplaydata
-  - icthread
-  - ic
-  - thread
-  - display
-  - data
-  - object
+categories: [dimensions]
 ---
 
 # ICThread.GetDisplayData
@@ -30,9 +18,6 @@ Gets the display data for this cosmetic thread.
 ```csharp
 System.Object GetDisplayData()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

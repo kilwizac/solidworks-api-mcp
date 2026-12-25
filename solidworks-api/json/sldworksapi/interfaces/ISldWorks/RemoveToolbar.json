@@ -1,61 +1,35 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISldWorks",
-    "member": "RemoveToolbar",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "Module",
-        "type": "System.String",
-        "description": ""
-      },
-      {
-        "name": "ToolbarId",
-        "type": "System.Int32",
-        "description": ""
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "documents",
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "removetoolbar",
-      "isldworks",
-      "sld",
-      "works",
-      "remove",
-      "toolbar",
-      "module",
-      "string",
-      "id",
-      "int32",
-      "boolean"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISldWorks",
+  "member": "RemoveToolbar",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "core",
+   "documents",
+   "ui"
+  ]
+ },
+ "title": "ISldWorks.RemoveToolbar",
+ "description": "Obsolete. Superseded by ISldWorks::RemoveToobar2.",
+ "signature": "System.Boolean RemoveToolbar(System.String Module, System.Int32 ToolbarId)",
+ "parameters": [
+  {
+   "name": "Module",
+   "type": "System.String",
+   "description": ""
   },
-  "title": "ISldWorks.RemoveToolbar",
-  "description": "Obsolete. Superseded by ISldWorks::RemoveToobar2.",
-  "signature": "System.Boolean RemoveToolbar( \n   System.String\nModule\n,\n   System.Int32\nToolbarId\n)",
-  "parameters": [
-    {
-      "name": "Module",
-      "type": "System.String",
-      "description": ""
-    },
-    {
-      "name": "ToolbarId",
-      "type": "System.Int32",
-      "description": ""
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "ToolbarId",
+   "type": "System.Int32",
+   "description": ""
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

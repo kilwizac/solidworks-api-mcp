@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRevisionTableSymbolShape_e
-description: Revision table symbol shapes.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swRevisionTableSymbolShape_e

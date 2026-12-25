@@ -1,15 +1,26 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_UnitsChangeNotifyEventHandler
-inherits: null
-description: Fired when the document units change.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-common_members: []
+deprecated: false
+since_version: 2008 SP0
+categories: [assemblies]
 ---
 
 # DAssemblyDocEvents_UnitsChangeNotifyEventHandler
 
 Fired when the document units change.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_UnitsChangeNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAssemblyUnitsChangeNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

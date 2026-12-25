@@ -3,27 +3,10 @@ type: method
 interface: IHealEdgesFeatureData
 member: GetFacesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - getfacescount
-  - ihealedgesfeaturedata
-  - heal
-  - edges
-  - feature
-  - data
-  - faces
-  - count
-  - int32
-  - vb
-  - net
-  - vba
+since_version: 2007 SP0
+categories: [features, geometry]
 ---
 
 # IHealEdgesFeatureData.GetFacesCount
@@ -35,9 +18,6 @@ Gets the number of faces for this heal edges feature.
 ```csharp
 System.Int32 GetFacesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,12 +25,14 @@ Number of faces
 
 ## Remarks
 
-Call this method before calling
-IHealEdgesFeatureData::IGetFaces
-.
+Call this method before calling IHealEdgesFeatureData::IGetFaces.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Get Heal Edges Feature Data (C#) (Get_Heal_Edges_Feature_Data_Example_CSharp.htm)
-- Get Heal Edges Feature Data (VB.NET) (Get_Heal_Edges_Feature_Data_Example_VBNET.htm)
-- Get Heal Edges Feature Data (VBA) (Get_Heal_Edges_Feature_Data_Example_VB.htm)
+- [Get Heal Edges Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Heal_Edges_Feature_Data_Example_CSharp.htm)
+- [Get Heal Edges Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Heal_Edges_Feature_Data_Example_VBNET.htm)
+- [Get Heal Edges Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Heal_Edges_Feature_Data_Example_VB.htm)

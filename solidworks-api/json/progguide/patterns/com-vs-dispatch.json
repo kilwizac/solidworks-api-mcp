@@ -1,0 +1,15 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "COM vs. Dispatch",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "COM vs. Dispatch",
+ "body": "SOLIDWORKS exposes its API functionality through standard COM objects. For OLE automation, the API is exposed using IDispatch.\n\nCOM implementations provide:\n- Your application direct access to the underlying objects or arrays, and, subsequently, increased performance.\n- Slightly more functionality and also return an HRESULT value for each API call.\n\nThe COM interface is recommended for all add-in DLL projects. For executable (.exe) implementations, you can use the COM interface unless the method or property passes an array. In this case, use the equivalent Dispatch method that uses a VARIANT to encapsulate the array.",
+ "members": [],
+ "related": [
+  "Return Values"
+ ]
+}

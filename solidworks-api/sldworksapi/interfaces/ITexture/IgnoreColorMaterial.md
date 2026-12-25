@@ -3,21 +3,10 @@ type: property
 interface: ITexture
 member: IgnoreColorMaterial
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - ignorecolormaterial
-  - itexture
-  - texture
-  - ignore
-  - color
-  - material
-  - boolean
+since_version: 2016 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -30,10 +19,11 @@ Gets whether to ignore the color texture-based appearance.
 ```csharp
 System.Boolean IgnoreColorMaterial {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to ignore the color of this texture-based appearance, false to not
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later

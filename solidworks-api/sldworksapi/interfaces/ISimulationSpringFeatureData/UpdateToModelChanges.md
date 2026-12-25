@@ -3,26 +3,11 @@ type: property
 interface: ISimulationSpringFeatureData
 member: UpdateToModelChanges
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - updatetomodelchanges
-  - isimulationspringfeaturedata
-  - simulation
-  - spring
-  - feature
-  - data
-  - update
-  - model
-  - changes
-  - boolean
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationSpringFeatureData.UpdateToModelChanges
@@ -34,10 +19,11 @@ Gets or sets whether to have the free length dynamically update model changes wh
 ```csharp
 System.Boolean UpdateToModelChanges {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Ture to have the free length dynamically update model changes while the PropertyManager page is open, false to not
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

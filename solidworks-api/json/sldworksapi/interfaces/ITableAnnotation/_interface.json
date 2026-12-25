@@ -1,35 +1,80 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ITableAnnotation",
-    "inherits": null,
-    "description": "Provides access to table annotations.",
-    "member_count": 85,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "AnchorType",
-      "Anchored",
-      "BorderLineWeight",
-      "BorderLineWeightCustom",
-      "CellTextHorizontalJustification",
-      "CellTextVerticalJustification",
-      "ColumnCount",
-      "ColumnHidden"
-    ]
-  },
-  "title": "ITableAnnotation",
-  "description": "Provides access to table annotations.",
-  "common_members": [
-    "AnchorType",
-    "Anchored",
-    "BorderLineWeight",
-    "BorderLineWeightCustom",
-    "CellTextHorizontalJustification",
-    "CellTextVerticalJustification",
-    "ColumnCount",
-    "ColumnHidden"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ITableAnnotation",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "ITableAnnotation",
+ "description": "Provides access to table annotations.",
+ "remarks": "See swTableAnnotationType_e for the types of tables derived from ITableAnnotation.",
+ "examples": [
+  {
+   "title": "Hide or Show First Column in Hole Table (VB.NET)",
+   "href": "Hide_or_Show_First_Column_in_Hole_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Hide or Show First Column in Hole Table (VBA)",
+   "href": "Hide_or_Show_First_Column_in_Hole_Table_Example_VB.htm"
+  },
+  {
+   "title": "Hide or Show First Column in Hole Table (C#)",
+   "href": "Hide_or_Show_First_Column_in_Hole_Table_Example_CSharp.htm"
+  },
+  {
+   "title": "Select Table Cells (C#)",
+   "href": "Select_Table_Cells_Example_CSharp.htm"
+  },
+  {
+   "title": "Select Table Cells (VB.NET)",
+   "href": "Select_Table_Cells_Example_VBNET.htm"
+  },
+  {
+   "title": "Select Table Cells (VBA)",
+   "href": "Select_Table_Cells_Example_VB.htm"
+  },
+  {
+   "title": "Get General Table Feature (C#)",
+   "href": "Get_General_Table_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Get General Table Feature (VB.NET)",
+   "href": "Get_General_Table_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Get General Table Feature (VBA)",
+   "href": "Get_General_Table_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Get Components in Each BOM Table Row (C#)",
+   "href": "Get_Components_in_Each_BOM_Table_Row_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Components in Each BOM Table Row (VB.NET)",
+   "href": "Get_Components_in_Each_BOM_Table_Row_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Components in Each BOM Table Row (VBA)",
+   "href": "Get_Components_in_Each_BOM_Table_Row_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IDrawingDoc.InsertTableAnnotation2",
+  "IGeneralTableFeature.GetTableAnnotations",
+  "IGeneralTableFeature.IGetTableAnnotations",
+  "IModelDocExtension.GetGeneralTableAnnotation",
+  "IModelDocExtension.InsertGeneralTableAnnotation",
+  "IModelDocExtension.InsertTitleBlockTable",
+  "ITableAnnotation.GetNext",
+  "ITableAnnotation.HorizontalAutoSplit",
+  "ITableAnnotation.Split",
+  "IView.GetFirstTableAnnotation",
+  "IView.GetTableAnnotations",
+  "IView.IGetTableAnnotations"
+ ]
 }

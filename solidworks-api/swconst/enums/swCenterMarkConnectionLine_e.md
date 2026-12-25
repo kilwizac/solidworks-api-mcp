@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCenterMarkConnectionLine_e
-description: Visibility options for connection lines of center marks. Bitmask.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swCenterMarkConnectionLine_e

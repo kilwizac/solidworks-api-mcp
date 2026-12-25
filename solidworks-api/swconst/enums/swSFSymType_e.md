@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSFSymType_e
-description: Values for surface finish symbol types and options.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swSFSymType_e

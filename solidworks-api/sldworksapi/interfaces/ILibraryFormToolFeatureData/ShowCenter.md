@@ -3,28 +3,10 @@ type: property
 interface: ILibraryFormToolFeatureData
 member: ShowCenter
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILibraryFormToolFeatureData.OverrideDocumentSettings
-  - ILibraryFormToolFeatureData.OverrideSettings
-  - ILibraryFormToolFeatureData.ShowProfile
-  - ILibraryFormToolFeatureData.ShowPunch
-keywords:
-  - showcenter
-  - ilibraryformtoolfeaturedata
-  - library
-  - form
-  - tool
-  - feature
-  - data
-  - show
-  - center
-  - boolean
+since_version: 2025 SP2
+categories: [features]
 readonly: true
 ---
 
@@ -37,13 +19,14 @@ Gets whether to display the center mark where this forming tool is located in th
 ```csharp
 System.Boolean ShowCenter {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to display the center mark where this forming tool is located in the flat pattern, false to not
+
+## Availability
+
+SOLIDWORKS 2025 SP2 and later
 
 ## See Also
 

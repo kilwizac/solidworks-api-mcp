@@ -3,26 +3,10 @@ type: method
 interface: IModelDoc2
 member: ViewOglShading
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - opengl
-  - display
-  - viewoglshading
-  - imodeldoc2
-  - model
-  - doc2
-  - view
-  - ogl
-  - shading
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ViewOglShading
@@ -34,10 +18,7 @@ Sets the current display subsystem to use OpenGL.
 ```csharp
 void ViewOglShading()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

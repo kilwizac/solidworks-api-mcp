@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swChamferType_e
-description: Chamfer types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swChamferType_e
@@ -21,3 +18,7 @@ Chamfer types.
 | `swChamferDistanceDistance` | 2 |  |
 | `swChamferEqualDistance` | 16 |  |
 | `swChamferVertex` | 3 |  |
+
+## Remarks
+
+These values can be bitwise OR'd to get the desired chamfer type.

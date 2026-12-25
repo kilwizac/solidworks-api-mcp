@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMateReferenceIndex_e
-description: Mate reference indexes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMateReferenceIndex_e

@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_LargeDesignReviewStateChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the Large Design Review state changes in this assembly.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_LargeDesignReviewStateChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2024 SP2",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_LargeDesignReviewStateChangeNotifyEventHandler",
+ "description": "Fired when the Large Design Review state changes in this assembly.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_LargeDesignReviewStateChangeNotifyEventHandler(System.Int16 PreviousState, System.Int16 newState)",
+ "parameters": [
+  {
+   "name": "PreviousState",
+   "type": "System.Int16",
+   "description": "Old LDR state as defined by swAssemblyMode_e"
   },
-  "title": "DAssemblyDocEvents_LargeDesignReviewStateChangeNotifyEventHandler",
-  "description": "Fired when the Large Design Review state changes in this assembly.",
-  "common_members": []
+  {
+   "name": "newState",
+   "type": "System.Int16",
+   "description": "New LDR state as defined by swAssemblyMode_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyLargeDesignReviewStateChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

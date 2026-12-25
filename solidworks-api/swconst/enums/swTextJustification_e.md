@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTextJustification_e
-description: Text justifications options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swTextJustification_e

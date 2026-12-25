@@ -3,40 +3,24 @@ type: property
 interface: IPMIGtolFrameDatum
 member: DatumLinkedModifier1
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - datumlinkedmodifier1
-  - ipmigtolframedatum
-  - ipmi
-  - gtol
-  - frame
-  - datum
-  - linked
-  - modifier1
-  - int32
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIGtolFrameDatum.DatumLinkedModifier1
 
 Gets the modifier of the first linked datum of this Gtol frame datum.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Int32 DatumLinkedModifier1 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,10 +28,12 @@ First linked datum material modifier as defined in swMaterialModifier_e
 
 ## Remarks
 
-Use
-IPMIGtolFrameDatum::DatumLinkedModifierValue1
-to get this linked datum's modifier value, if one exists.
+Use IPMIGtolFrameDatum::DatumLinkedModifierValue1 to get this linked datum's modifier value, if one exists.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_FileOpenPostNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when a file has been opened.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_FileOpenPostNotifyEventHandler",
-  "description": "Post-notifies the user program when a file has been opened.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_FileOpenPostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP4",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_FileOpenPostNotifyEventHandler",
+ "description": "Post-notifies the user program when a file has been opened.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_FileOpenPostNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Name of the opened file"
+  }
+ ],
+ "returns": "",
+ "remarks": "This is the last event fired before control returns to the user. This event indicates that methods that modify references, reload documents, or close documents can be called.\n\nIf developing a C++ application, use swAppFileOpenPostNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

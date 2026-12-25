@@ -3,23 +3,11 @@ type: property
 interface: ISimulation3DContactFeatureData
 member: Exponent
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - exponent
-  - isimulation3dcontactfeaturedata
-  - simulation3
-  - contact
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulation3DContactFeatureData.Exponent
@@ -31,9 +19,6 @@ Gets or sets the exponent used to calculate the exponential force in a 3D Contac
 ```csharp
 System.Double Exponent {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,12 +26,12 @@ Exponent
 
 ## Remarks
 
-Available only when
-ISimulation3DContactFeatureData::UseRestitutionCoefficient
-and
-ISimulation3DContactFeatureData::SpecifyMaterial
-are both false.
+Available only when ISimulation3DContactFeatureData::UseRestitutionCoefficient and ISimulation3DContactFeatureData::SpecifyMaterial are both false.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- ISimulation3DContactFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulation3DContactFeatureData)
+- [ISimulation3DContactFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulation3DContactFeatureData.html)

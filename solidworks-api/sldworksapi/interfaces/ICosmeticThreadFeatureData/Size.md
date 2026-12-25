@@ -3,22 +3,11 @@ type: property
 interface: ICosmeticThreadFeatureData
 member: Size
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - size
-  - icosmeticthreadfeaturedata
-  - cosmetic
-  - thread
-  - feature
-  - data
-  - string
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICosmeticThreadFeatureData.Size
@@ -30,14 +19,15 @@ Gets or sets the thread size.
 ```csharp
 System.String Size {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Thread size
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- ICosmeticThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticThreadFeatureData)
+- [ICosmeticThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticThreadFeatureData.html)

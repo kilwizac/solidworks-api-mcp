@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDisplayStateOpts_e
-description: Display state options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDisplayStateOpts_e

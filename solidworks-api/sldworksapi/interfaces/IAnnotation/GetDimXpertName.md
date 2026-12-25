@@ -3,32 +3,10 @@ type: method
 interface: IAnnotation
 member: GetDimXpertName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IAnnotation.GetName
-keywords:
-  - dimxpert
-  - annotations
-  - annotation
-  - see
-  - also
-  - iannotation
-  - name
-  - getdimxpertname
-  - dim
-  - xpert
-  - string
-  - display
-  - dimensions
-  - features
-  - vb
-  - net
-  - vba
+since_version: 2017 SP0
+categories: [dimensions]
 ---
 
 # IAnnotation.GetDimXpertName
@@ -40,19 +18,20 @@ Gets the DimXpert name for this annotation.
 ```csharp
 System.String GetDimXpertName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 DimXpert name
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## Examples
 
-- Get DimXpert Display Dimensions and Features (C#) (Get_DimXpert_Display_Dimensions_and_Feature_Example_CSharp.htm)
-- Get DimXpert Display Dimensions and Features (VB.NET) (Get_DimXpert_Display_Dimensions_and_Feature_Example_VBNET.htm)
-- Get DimXpert Display Dimensions and Features (VBA) (Get_DimXpert_Display_Dimensions_and_Feature_Example_VB.htm)
+- [Get DimXpert Display Dimensions and Features (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_CSharp.htm)
+- [Get DimXpert Display Dimensions and Features (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VBNET.htm)
+- [Get DimXpert Display Dimensions and Features (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VB.htm)
 
 ## See Also
 

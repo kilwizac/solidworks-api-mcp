@@ -1,25 +1,12 @@
 ---
-type: property
+type: method
 interface: IFeature
 member: ResetPropertyExtension
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.AddPropertyExtension
-  - IFeature.GetPropertyExtension
-keywords:
-  - extension
-  - resetpropertyextension
-  - ifeature
-  - feature
-  - reset
-  - void
-readonly: null
+categories: [features]
 ---
 
 # IFeature.ResetPropertyExtension
@@ -31,13 +18,6 @@ Deletes the property extension for this feature.
 ```csharp
 void ResetPropertyExtension()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## See Also
 

@@ -3,37 +3,10 @@ type: method
 interface: IGtol
 member: GetCompositeFrame2
 returns: System.Boolean
-parameters:
-  -
-    name: FrameNum
-    type: System.Int16
-    description: Index of GTol frame
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.SetCompositeFrame2
-keywords:
-  - frame
-  - see
-  - also
-  - iframe
-  - geometric
-  - tolerancing
-  - getcompositeframe2
-  - igtol
-  - gtol
-  - composite
-  - frame2
-  - num
-  - int16
-  - boolean
-  - create
-  - vba
-  - vb
-  - net
+since_version: 2014 SP0
+categories: [dimensions]
 ---
 
 # IGtol.GetCompositeFrame2
@@ -43,11 +16,9 @@ Gets whether the GTol frame with the specified index is part of a composite fram
 ## Signature
 
 ```csharp
-System.Boolean GetCompositeFrame2( 
-   System.Int16
-FrameNum
-)
+System.Boolean GetCompositeFrame2(System.Int16 FrameNum)
 ```
+
 ## Parameters
 
 - `FrameNum` (System.Int16): Index of GTol frame
@@ -56,11 +27,15 @@ FrameNum
 
 True if GTol frame is part of a composite frame, false if not
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- Create GTol Composite Frame (VBA) (Create_Gtol_Composite_Frame_Example_VB.htm)
-- Create GTol Composite Frame (VB.NET) (Create_Gtol_Composite_Frame_Example_VBNET.htm)
-- Create GTol Composite Frame (C#) (Create_Gtol_Composite_Frame_Example_CSharp.htm)
+- [Create GTol Composite Frame (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Gtol_Composite_Frame_Example_VB.htm)
+- [Create GTol Composite Frame (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Gtol_Composite_Frame_Example_VBNET.htm)
+- [Create GTol Composite Frame (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Gtol_Composite_Frame_Example_CSharp.htm)
 
 ## See Also
 

@@ -3,26 +3,10 @@ type: method
 interface: IHoleSeriesFeatureData
 member: GetSketchPointsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - IHoleSeriesFeatureData.GetSketchPoints
-keywords:
-  - getsketchpointscount
-  - iholeseriesfeaturedata
-  - hole
-  - series
-  - feature
-  - data
-  - sketch
-  - points
-  - count
-  - int32
+since_version: 2008 SP0
+categories: [features, sketches]
 ---
 
 # IHoleSeriesFeatureData.GetSketchPointsCount
@@ -34,9 +18,6 @@ Obsolete. Superseded by IHoleSeriesFeatureData2::GetSketchPointsCount.
 ```csharp
 System.Int32 GetSketchPointsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,9 +25,11 @@ Number of center-hole sketch points in this hole series
 
 ## Remarks
 
-Call this method before calling
-IHoleSeriesFeatureData::IGetSketchPoints
-to get the size of the array for that method.
+Call this method before calling IHoleSeriesFeatureData::IGetSketchPoints to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

@@ -3,32 +3,10 @@ type: method
 interface: ISelectionSetFolder
 member: GetSelectionSetByName
 returns: System.Object
-parameters:
-  -
-    name: Name
-    type: System.String
-    description: Name of the selection set
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - selections
-  - ui
-related:
-  - ISelectionSetFolder.GetSelectionSets
-keywords:
-  - selection
-  - iselectonset
-  - getselectionsetbyname
-  - iselectionsetfolder
-  - folder
-  - name
-  - string
-  - object
-  - objects
-  - vb
-  - net
-  - vba
+since_version: 2017 SP0
+categories: [selections, ui]
 ---
 
 # ISelectionSetFolder.GetSelectionSetByName
@@ -38,11 +16,9 @@ Gets the specified selection set.
 ## Signature
 
 ```csharp
-System.Object GetSelectionSetByName( 
-   System.String
-Name
-)
+System.Object GetSelectionSetByName(System.String Name)
 ```
+
 ## Parameters
 
 - `Name` (System.String): Name of the selection set
@@ -53,15 +29,17 @@ Selection set
 
 ## Remarks
 
-To get the name of a selection folder to pass to this method, you can traverse
-items in the FeatureManager design tree
-. See the examples.
+To get the name of a selection folder to pass to this method, you can traverse items in the FeatureManager design tree. See the examples.
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- Get Objects in Selection Set (C#) (Get_Objects_in_Selection_Set_Example_CSharp.htm)
-- Get Objects in Selection Set (VB.NET) (Get_Objects_in_Selection_Set_Example_VBNET.htm)
-- Get Objects in Selection Set (VBA) (Get_Objects_in_Selection_Set_Example_VB.htm)
+- [Get Objects in Selection Set (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Objects_in_Selection_Set_Example_CSharp.htm)
+- [Get Objects in Selection Set (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Objects_in_Selection_Set_Example_VBNET.htm)
+- [Get Objects in Selection Set (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Objects_in_Selection_Set_Example_VB.htm)
 
 ## See Also
 

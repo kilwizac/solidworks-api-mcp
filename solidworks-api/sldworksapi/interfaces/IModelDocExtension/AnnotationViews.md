@@ -3,38 +3,10 @@ type: property
 interface: IModelDocExtension
 member: AnnotationViews
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - dimensions
-  - ui
-related:
-  - IModelDocExtension.AnnotationViewCount
-  - IModelDocExtension.IGetAnnotationViews
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - views
-  - view
-  - iview
-  - annotations
-  - annotationviews
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - object
-  - move
-  - notes
-  - area
-  - vb
-  - net
-  - vba
+since_version: 2008 SP0
+categories: [core, dimensions, ui]
 readonly: true
 ---
 
@@ -47,21 +19,22 @@ Gets the annotation views in this part or assembly document.
 ```csharp
 System.Object AnnotationViews {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of annotation views in this part or assembly document
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Move Annotations to Notes Area Annotation View (C#) (Move_Annotations_to_First_Annotation_View_Example_CSharp.htm)
-- Move Annotations to Notes Area Annotation View (VB.NET) (Move_Annotations_to_First_Annotation_View_Example_VBNET.htm)
-- Move Annotations to Notes Area Annotation View (VBA) (Move_Annotations_to_First_Annotation_View_Example_VB.htm)
+- [Move Annotations to Notes Area Annotation View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_CSharp.htm)
+- [Move Annotations to Notes Area Annotation View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_VBNET.htm)
+- [Move Annotations to Notes Area Annotation View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_VB.htm)
 
 ## See Also
 
-- `IModelDocExtension.AnnotationViewCount`
 - `IModelDocExtension.IGetAnnotationViews`
+- `IModelDocExtension.AnnotationViewCount`

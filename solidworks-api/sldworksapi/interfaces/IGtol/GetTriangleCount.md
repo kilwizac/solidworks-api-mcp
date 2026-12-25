@@ -3,22 +3,10 @@ type: method
 interface: IGtol
 member: GetTriangleCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.GetTriangleAtIndex
-  - IGtol.IGetTriangleAtIndex
-keywords:
-  - gettrianglecount
-  - igtol
-  - gtol
-  - triangle
-  - count
-  - int32
+categories: [dimensions]
 ---
 
 # IGtol.GetTriangleCount
@@ -30,9 +18,6 @@ Gets the number of triangles in this GTol.
 ```csharp
 System.Int32 GetTriangleCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

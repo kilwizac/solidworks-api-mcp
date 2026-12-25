@@ -1,35 +1,40 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRevisionCloud",
-    "inherits": null,
-    "description": "Allows access to a revision cloud annotation.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "Angle",
-      "ArcRadius",
-      "Finalize",
-      "GetAnnotation",
-      "GetNext",
-      "GetPathPointAtIndex",
-      "GetPathPointCount",
-      "IGetAnnotation"
-    ]
-  },
-  "title": "IRevisionCloud",
-  "description": "Allows access to a revision cloud annotation.",
-  "common_members": [
-    "Angle",
-    "ArcRadius",
-    "Finalize",
-    "GetAnnotation",
-    "GetNext",
-    "GetPathPointAtIndex",
-    "GetPathPointCount",
-    "IGetAnnotation"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRevisionCloud",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2013 SP0",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IRevisionCloud",
+ "description": "Allows access to a revision cloud annotation.",
+ "remarks": "To create a revision cloud in a drawing document, call:\n1. IDrawingDoc::InsertRevisionCloud or IDrawingDoc::IInsertRevisionCloud.\n2. IRevisionCloud::GetAnnotation or IRevisionCloud::IGetAnnotation to get the annotation object for the revision cloud.\n3. IAnnotation::SetPosition to set the revision cloud position point on the drawing. If you eliminate this step, the revision cloud is rendered starting at the drawing origin of x=0, y=0, z=0. Set the revision cloud position point as follows:\n   | For revision cloud shape... | Set the revision cloud position point to... |\n   |---|---|\n   | Ellipse | The center of the revision cloud. |\n   | Rectangle | A corner of the revision cloud. |\n   | Polygon | One of the points on the revision cloud. |\n   | Freehand | One of the points on the revision cloud. |\n4. IRevisionCloud::ArcRadius to set the arc radius of the revision cloud.\n5. IRevisionCloud::SetPathPointAtIndex one or more times with Index = -1 to create points on the revision cloud as follows:\n   | For revision cloud shape... | Call IRevisionCloud::SetPathPointAtIndex... |\n   |---|---|\n   | Ellipse | Once, specifying the coordinates of a corner of the ellipse-inscribed rectangle. |\n   | Rectangle | Once, specifying the coordinates of a corner opposite the revision cloud position point. |\n   | Polygon | (Number of polygon sides + 1) times, such that the first and last points coincide with the revision cloud position point. |\n   | Freehand | Indefinite number of times, such that the first and last points coincide with the revision cloud position point. |\n6. IRevisionCloud::Finalize to close the revision cloud path. Once the revision cloud path is closed, you can no longer add points to it.\n7. IRevisionCloud::SetPathPointAtIndex to modify the position of an existing point on the revision cloud.",
+ "examples": [
+  {
+   "title": "Insert Revision Cloud into a Drawing (VBA)",
+   "href": "Insert_Revision_Cloud_into_Drawing_Example_VB.htm"
+  },
+  {
+   "title": "Insert Revision Cloud into a Drawing (VB.NET)",
+   "href": "Insert_Revision_Cloud_into_Drawing_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Revision Cloud into a Drawing (C#)",
+   "href": "Insert_Revision_Cloud_into_Drawing_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IDrawingDoc.InsertRevisionCloud",
+  "IDrawingDoc.IInsertRevisionCloud",
+  "IRevisionCloud.GetNext",
+  "IRevisionCloud.IGetNext",
+  "IView.GetFirstRevisionCloud",
+  "IView.IGetFirstRevisionCloud",
+  "IView.GetRevisionClouds",
+  "IView.IGetRevisionClouds"
+ ]
 }

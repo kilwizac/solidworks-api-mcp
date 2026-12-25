@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingViewLabelsLabel_e
-description: Formats of the auxiliary view labels.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swDetailingViewLabelsLabel_e

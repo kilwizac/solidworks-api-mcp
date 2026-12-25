@@ -3,27 +3,11 @@ type: property
 interface: IMaterialVisualPropertiesData
 member: Scale2
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - texture
-  - see
-  - also
-  - itexture
-  - scale
-  - scale2
-  - imaterialvisualpropertiesdata
-  - material
-  - visual
-  - properties
-  - data
-  - double
-readonly: null
+since_version: 2007 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IMaterialVisualPropertiesData.Scale2
@@ -35,9 +19,6 @@ Gets or sets the scale factor for the standard texture.
 ```csharp
 System.Double Scale2 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,6 +28,10 @@ Value by which to scale the texture
 
 This property only applies to SOLIDWORKS standard textures.
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- IMaterialVisualPropertiesData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMaterialVisualPropertiesData)
+- [IMaterialVisualPropertiesData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IMaterialVisualPropertiesData.html)

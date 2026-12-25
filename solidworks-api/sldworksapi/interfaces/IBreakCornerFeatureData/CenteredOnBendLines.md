@@ -3,29 +3,11 @@ type: property
 interface: IBreakCornerFeatureData
 member: CenteredOnBendLines
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - centeredonbendlines
-  - ibreakcornerfeaturedata
-  - break
-  - corner
-  - feature
-  - data
-  - centered
-  - bend
-  - lines
-  - boolean
-  - modify
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2008 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBreakCornerFeatureData.CenteredOnBendLines
@@ -37,16 +19,17 @@ Gets or sets whether to center the corner cuts relative to the bend lines of thi
 ```csharp
 System.Boolean CenteredOnBendLines {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to center the corner cuts on the bend lines, false to not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Modify Break Corner Feature (C#) (Modify_Break_Corner_Feature_Example_CSharp.htm)
-- Modify Break Corner Feature (VB.NET) (Modify_Break_Corner_Feature_Example_VBNET.htm)
-- Modify Break Corner Feature (VBA) (Modify_Break_Corner_Feature_Example_VB.htm)
+- [Modify Break Corner Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Break_Corner_Feature_Example_CSharp.htm)
+- [Modify Break Corner Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Break_Corner_Feature_Example_VBNET.htm)
+- [Modify Break Corner Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Break_Corner_Feature_Example_VB.htm)

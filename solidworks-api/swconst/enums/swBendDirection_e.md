@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBendDirection_e
-description: Bend directions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swBendDirection_e

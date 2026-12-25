@@ -1,34 +1,34 @@
 ---
 type: interface
 interface: ISweptFlangeFeatureData
-inherits: null
-description: Allows access to a sheet metal swept flange feature.
-member_count: 31
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BendRadius
-  - CylindricalOrConicalEdge
-  - EndOffset
-  - FlangePosition
-  - FlattenAlongPath
-  - GetCustomBendAllowance
-  - GetErrorCodes
+deprecated: false
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # ISweptFlangeFeatureData
 
 Allows access to a sheet metal swept flange feature.
 
-## Common Members
+## Remarks
 
-- `AccessSelections`
-- `BendRadius`
-- `CylindricalOrConicalEdge`
-- `EndOffset`
-- `FlangePosition`
-- `FlattenAlongPath`
-- `GetCustomBendAllowance`
-- `GetErrorCodes`
+For more information about swept flanges, read the SOLIDWORKS Help > Sheet Metal > Using Sheet Metal Tools > Swept Flange > Swept Flange PropertyManager topic.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
+## Examples
+
+- [Create Swept Flange (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Swept_Flange_Example_VBNET.htm)
+- [Create Swept Flange (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Swept_Flange_Example_CSharp.htm)
+
+## See Also
+
+- `ISheetMetalGaugeTableParameters`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

@@ -1,0 +1,51 @@
+{
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDimXpertDimensionTolerance",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
+  ]
+ },
+ "title": "IDimXpertDimensionTolerance",
+ "description": "Allows you to access DimXpert dimension tolerance information for annotations on the DimXpertManager tab of the Management Panel.",
+ "remarks": "This interface is the base class for several more specific interfaces (see the See Also section below). You can access more general annotation information using IDimXpertAnnotation. Use the IDimXpertAnnotation::Type property to find out which specific interface is needed to acquire more information for a given DimXpert tolerance type.",
+ "examples": [
+  {
+   "title": "Get DimXpert Tolerance Example (VBA)",
+   "href": "Get_DimXpert_Tolerance_Example_VB.htm"
+  },
+  {
+   "title": "Get DimXpert Tolerance Example (VB.NET)",
+   "href": "Get_DimXpert_Tolerance_Example_VBNET.htm"
+  },
+  {
+   "title": "Get DimXpert Features and Annotations Example (C#)",
+   "href": "Get_DimXpert_Features_and_Annotations_in_a_Model_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IDimXpertAngleBetweenDimTol",
+  "IDimXpertChamferDimTol",
+  "IDimXpertCompositeDistanceBetweenDimTol",
+  "IDimXpertCounterBoreDimTol",
+  "IDimXpertCounterSinkAngleDimTol",
+  "IDimXpertCounterSinkDiameterDimTol",
+  "IDimXpertDepthDimTol",
+  "IDimXpertDistanceBetweenDimTol",
+  "IDimXpertDiameterDimTol",
+  "IDimXpertRadiusDimTol"
+ ],
+ "accessors": [
+  "IDimXpertAnnotation.GetAppliedAnnotations",
+  "IDimXpertAnnotation.IGetAppliedAnnotations",
+  "IDimXpertPart.GetAnnotations",
+  "IDimXpertPart.IGetAnnotations",
+  "IDimXpertPart.GetAnnotation",
+  "IDimXpertFeature.GetAppliedAnnotations",
+  "IDimXpertFeature.IGetAppliedAnnotations",
+  "IFeature.GetSpecificFeature2"
+ ]
+}

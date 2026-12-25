@@ -1,31 +1,21 @@
 ---
 type: interface
 interface: IEnumModelViews
-inherits: null
-description: Allows access to a
-model views
-enumeration.
-member_count: 4
 docset: sldworksapi
-categories:
-  - core
-  - ui
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: false
+since_version: unknown
+categories: [core, ui]
 ---
 
 # IEnumModelViews
 
-Allows access to a
-model views
-enumeration.
+Allows access to a model views enumeration.
 
-## Common Members
+## Remarks
 
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+For use in in-process DLLs only.
+
+## Accessors
+
+- `IEnumModelViews.Clone`
+- `IModelDoc2.EnumModelViews`

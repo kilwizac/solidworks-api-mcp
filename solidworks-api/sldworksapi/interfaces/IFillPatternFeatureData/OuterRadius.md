@@ -3,24 +3,11 @@ type: property
 interface: IFillPatternFeatureData
 member: OuterRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - outerradius
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - outer
-  - radius
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFillPatternFeatureData.OuterRadius
@@ -32,9 +19,6 @@ Gets or sets the radius of the circle that circumscribes the polygon-cut seed in
 ```csharp
 System.Double OuterRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,15 +27,13 @@ Radius of circle circumscribing the polygon-cut seed instance
 ## Remarks
 
 This property is valid only if both are true:
-IFillPatternFeatureData::FeaturesToPatternType
-=
-swFeaturesToPatternType_e
-.swFeaturesToPatternCreateSeedCut
-IFillPatternFeatureData::CreateSeedCutType
-=
-swCreateSeedCutType_e
-.swCreateSeedCutPolygon
+- IFillPatternFeatureData::FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut
+- IFillPatternFeatureData::CreateSeedCutType = swCreateSeedCutType_e.swCreateSeedCutPolygon
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- IFillPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData)
+- [IFillPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html)

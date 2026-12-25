@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAdvWzdGeneralHoleTypes_e
-description: Advanced Hole element types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swAdvWzdGeneralHoleTypes_e

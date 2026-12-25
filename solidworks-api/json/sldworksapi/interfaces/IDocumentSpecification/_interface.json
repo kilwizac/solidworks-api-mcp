@@ -1,35 +1,59 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDocumentSpecification",
-    "inherits": null,
-    "description": "Allows you to specify how to open a model document. Use this interface's properties before calling\nISldWorks::OpenDoc7\nto specify how you want to open a model document.",
-    "member_count": 26,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "AddToRecentDocumentList",
-      "AutoRepair",
-      "ComponentList",
-      "ConfigurationName",
-      "CriticalDataRepair",
-      "DetailingMode",
-      "DisplayState",
-      "DocumentType"
-    ]
-  },
-  "title": "IDocumentSpecification",
-  "description": "Allows you to specify how to open a model document. Use this interface's properties before calling\nISldWorks::OpenDoc7\nto specify how you want to open a model document.",
-  "common_members": [
-    "AddToRecentDocumentList",
-    "AutoRepair",
-    "ComponentList",
-    "ConfigurationName",
-    "CriticalDataRepair",
-    "DetailingMode",
-    "DisplayState",
-    "DocumentType"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDocumentSpecification",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IDocumentSpecification",
+ "description": "Allows you to specify how to open a model document. Use this interface's properties before calling ISldWorks::OpenDoc7 to specify how you want to open a model document.",
+ "remarks": "The following properties are not valid when opening a 3DEXPERIENCE file using SOLIDWORKS Design connected to the 3DEXPERIENCE platform:\n- IDocumentSpecification::FileName\n- IDocumentSpecification::ConfigurationName\n- IDocumentSpecification::DocumentType\n- IDocumentSpecification::DisplayState\n- IDocumentSpecification::InteractiveAdvancedOpen\n- IDocumentSpecification::InteractiveComponentSelection\n- IDocumentSpecification::LoadExternalReferencesInMemory",
+ "examples": [
+  {
+   "title": "IPLMObjectSpecification",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPLMObjectSpecification.html"
+  },
+  {
+   "title": "Hide All Edges in Drawing View (VBA)",
+   "href": "Hide_All_Edges_in_Drawing_View_Example_VB.htm"
+  },
+  {
+   "title": "Open Drawing Document Read-only (VBA)",
+   "href": "Open_Drawing_Document_Read-only_Example_VB.htm"
+  },
+  {
+   "title": "Get Whether Components Are Loaded (C#)",
+   "href": "Get_Whether_Components_Are_Loaded_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Whether Components Are Loaded (VB.NET)",
+   "href": "Get_Whether_Components_Are_Loaded_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Whether Components Are Loaded (VBA)",
+   "href": "Get_Whether_Components_Are_Loaded_Example_VB.htm"
+  },
+  {
+   "title": "Open Assembly Document (C#)",
+   "href": "Open_Assembly_Document_Example_CSharp.htm"
+  },
+  {
+   "title": "Open Assembly Document (VB.NET)",
+   "href": "Open_Assembly_Document_Example_VBNET.htm"
+  },
+  {
+   "title": "Open Assembly Document (VBA)",
+   "href": "Open_Assembly_Document_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISldWorks.OpenDoc6"
+ ],
+ "accessors": [
+  "ISldWorks.GetOpenDocSpec"
+ ]
 }

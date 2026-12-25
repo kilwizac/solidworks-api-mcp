@@ -3,19 +3,10 @@ type: method
 interface: ISketch
 member: GetSketchPoints
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getsketchpoints
-  - isketch
-  - sketch
-  - points
-  - object
+categories: [sketches]
 ---
 
 # ISketch.GetSketchPoints
@@ -27,10 +18,3 @@ Obsolete. Superseded by ISketch::GetSketchPoints2, ISketch::IGetSketchPoints2, a
 ```csharp
 System.Object GetSketchPoints()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -1,0 +1,49 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMotionStudy",
+  "member": "SaveToAVI",
+  "returns": "System.Boolean",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "documents",
+   "file-io"
+  ]
+ },
+ "title": "IMotionStudy.SaveToAVI",
+ "description": "Saves the animation to a .avi, .bmp, or .tga file.",
+ "signature": "System.Boolean SaveToAVI(System.String FileName, AVIParameter Parameter)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Path and filename where to save a .avi, .bmp, or .tga file"
+  },
+  {
+   "name": "Parameter",
+   "type": "AVIParameter",
+   "description": "Parameters for the .avi file"
+  }
+ ],
+ "returns": "True if the animation is saved to the specified file, false if not",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (C#)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_CSharp.htm"
+  },
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (VB.NET)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_VBNET.htm"
+  },
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (VBA)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IAVIParameter.MotionBlur"
+ ]
+}

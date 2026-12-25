@@ -1,20 +1,18 @@
 ---
-type: interface
+type: event
 interface: DDrawingDocEvents_ViewNewNotifyEventHandler
-inherits: null
-description: Obsolete. Superseded by
-DDrawingDocEvents_ViewNewNotify2EventHandler
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - drawings
-  - ui
-common_members: []
+deprecated: true
+since_version: unknown
+categories: [drawings, ui]
 ---
 
 # DDrawingDocEvents_ViewNewNotifyEventHandler
 
-Obsolete. Superseded by
-DDrawingDocEvents_ViewNewNotify2EventHandler
-.
+Obsolete. Superseded by DDrawingDocEvents_ViewNewNotify2EventHandler.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DDrawingDocEvents_ViewNewNotifyEventHandler()
+```

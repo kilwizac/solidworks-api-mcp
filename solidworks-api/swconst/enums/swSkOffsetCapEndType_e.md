@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSkOffsetCapEndType_e
-description: Offset sketch cap end types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSkOffsetCapEndType_e

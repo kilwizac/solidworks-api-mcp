@@ -3,19 +3,10 @@ type: method
 interface: IModelWindow
 member: Activate
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - activate
-  - imodelwindow
-  - model
-  - window
-  - void
+since_version: 2007 SP0
+categories: [ui]
 ---
 
 # IModelWindow.Activate
@@ -27,10 +18,7 @@ Activates this model window.
 ```csharp
 void Activate()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2007 SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRebuildOnActivation_e
-description: Rebuild options during document activation.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swRebuildOnActivation_e

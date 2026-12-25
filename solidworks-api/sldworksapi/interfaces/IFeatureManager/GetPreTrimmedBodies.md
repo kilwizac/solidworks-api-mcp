@@ -3,35 +3,10 @@ type: method
 interface: IFeatureManager
 member: GetPreTrimmedBodies
 returns: System.Object
-parameters:
-  -
-    name: TargetSurface
-    type: Body2
-    description: Target sheet body
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.PostTrimSurface
-keywords:
-  - trim
-  - surfaces
-  - surface
-  - see
-  - also
-  - isurface
-  - getpretrimmedbodies
-  - ifeaturemanager
-  - feature
-  - manager
-  - pre
-  - trimmed
-  - bodies
-  - target
-  - body2
-  - object
+since_version: 2008 SP0
+categories: [features]
 ---
 
 # IFeatureManager.GetPreTrimmedBodies
@@ -41,11 +16,9 @@ Gets the temporary trimmed bodies using the specified target sheet (surface) bod
 ## Signature
 
 ```csharp
-System.Object GetPreTrimmedBodies( 
-   Body2
-TargetSurface
-)
+System.Object GetPreTrimmedBodies(Body2 TargetSurface)
 ```
+
 ## Parameters
 
 - `TargetSurface` (Body2): Target sheet body
@@ -53,6 +26,10 @@ TargetSurface
 ## Return Value
 
 Array of temporary trimmed bodies
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

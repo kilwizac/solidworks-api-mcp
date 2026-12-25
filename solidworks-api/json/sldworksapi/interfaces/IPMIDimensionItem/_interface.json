@@ -1,35 +1,25 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPMIDimensionItem",
-    "inherits": null,
-    "description": "Allows access to a Product and Manufacturing Information (PMI) dimension item.",
-    "member_count": 14,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "AdditionalSymbol",
-      "CalloutText",
-      "InstanceCount",
-      "IsReferenceOnly",
-      "MaxVariation",
-      "MinVariation",
-      "Prefix",
-      "Suffix"
-    ]
-  },
-  "title": "IPMIDimensionItem",
-  "description": "Allows access to a Product and Manufacturing Information (PMI) dimension item.",
-  "common_members": [
-    "AdditionalSymbol",
-    "CalloutText",
-    "InstanceCount",
-    "IsReferenceOnly",
-    "MaxVariation",
-    "MinVariation",
-    "Prefix",
-    "Suffix"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPMIDimensionItem",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IPMIDimensionItem",
+ "description": "Allows access to a Product and Manufacturing Information (PMI) dimension item.",
+ "remarks": "This API does not yet support the fit tolerance information typically associated with shafts in holes, such as classification, hole fit, and shaft fit.\n\nIf IPMIDimensionItem::TolType returns swTolType_e:\n- swTolFIT\n- swTolFITTOLONLY\n- swTolFITWITHTOL\n\nthen no classfication, hole fit, or shaft fit data is available through this API.",
+ "examples": [
+  {
+   "title": "IAnnotation::GetPMIData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IPMIDimensionData.GetDimensionItemAtIndex"
+ ]
 }

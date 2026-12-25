@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchRelationEntityTypes_e
-description: Sketch relation entity types.
-member_count: 15
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 15
+categories: [constants]
 ---
 
 # swSketchRelationEntityTypes_e

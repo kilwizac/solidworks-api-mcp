@@ -3,23 +3,10 @@ type: method
 interface: IDatumOrigin
 member: GetNext
 returns: DatumOrigin
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IAnnotation.GetSpecificAnnotation
-  - IAnnotation.IGetSpecificAnnotation
-  - IHoleTable.DatumOrigin
-  - IView.GetFirstDatumOrigin
-keywords:
-  - getnext
-  - idatumorigin
-  - datum
-  - origin
-  - next
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # IDatumOrigin.GetNext
@@ -31,17 +18,18 @@ Gets the next datum origin in the view.
 ```csharp
 DatumOrigin GetNext()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the datum origin in the view
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
+- `IView.GetFirstDatumOrigin`
 - `IAnnotation.GetSpecificAnnotation`
 - `IAnnotation.IGetSpecificAnnotation`
 - `IHoleTable.DatumOrigin`
-- `IView.GetFirstDatumOrigin`

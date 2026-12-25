@@ -3,21 +3,10 @@ type: method
 interface: IPrintSpecification
 member: RestoreDefaults
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - print
-  - specification
-  - restoredefaults
-  - iprintspecification
-  - restore
-  - defaults
-  - void
+since_version: 2015 SP0
+categories: [documents]
 ---
 
 # IPrintSpecification.RestoreDefaults
@@ -29,14 +18,11 @@ Restores the default printing options.
 ```csharp
 void RestoreDefaults()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- IPrintSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrintSpecification)
+- [IPrintSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IPrintSpecification.html)

@@ -1,35 +1,25 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPMIGtolBoxData",
-    "inherits": null,
-    "description": "Allows access to a Product and Manufacturing Information (PMI) Gtol tolerance box.",
-    "member_count": 10,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "GetAdditionalSymbols",
-      "GetTolTypeValues",
-      "GetTolTypes",
-      "MaterialModifier",
-      "TolValue",
-      "TolerancePerUnitType",
-      "TolerancePerUnitValue1",
-      "TolerancePerUnitValue2"
-    ]
-  },
-  "title": "IPMIGtolBoxData",
-  "description": "Allows access to a Product and Manufacturing Information (PMI) Gtol tolerance box.",
-  "common_members": [
-    "GetAdditionalSymbols",
-    "GetTolTypeValues",
-    "GetTolTypes",
-    "MaterialModifier",
-    "TolValue",
-    "TolerancePerUnitType",
-    "TolerancePerUnitValue1",
-    "TolerancePerUnitValue2"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPMIGtolBoxData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IPMIGtolBoxData",
+ "description": "Allows access to a Product and Manufacturing Information (PMI) Gtol tolerance box.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "IAnnotation::GetPMIData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IPMIFrameData.GetGtolBoxAtIndex"
+ ]
 }

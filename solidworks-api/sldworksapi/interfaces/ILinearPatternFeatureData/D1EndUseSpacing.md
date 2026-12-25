@@ -3,26 +3,11 @@ type: property
 interface: ILinearPatternFeatureData
 member: D1EndUseSpacing
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - d1endusespacing
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - d1
-  - end
-  - use
-  - spacing
-  - boolean
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILinearPatternFeatureData.D1EndUseSpacing
@@ -34,9 +19,6 @@ Gets or sets whether to use spacing or a number of pattern instances when offset
 ```csharp
 System.Boolean D1EndUseSpacing {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,8 +26,8 @@ True to use spacing, false to use number of pattern instances in Direction 1
 
 ## Remarks
 
-This property is valid only if
-ILinearPatternFeatureData::D1EndCondition
-is set to
-swPatternEndCondition_e
-.swPatternEndCondition_UpToReference.
+This property is valid only if ILinearPatternFeatureData::D1EndCondition is set to swPatternEndCondition_e.swPatternEndCondition_UpToReference.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swExternalReferenceStatus_e
-description: External reference status.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swExternalReferenceStatus_e

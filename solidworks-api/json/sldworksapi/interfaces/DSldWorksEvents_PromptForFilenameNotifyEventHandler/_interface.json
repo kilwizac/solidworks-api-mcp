@@ -1,17 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_PromptForFilenameNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a dependent document is missing from the file being opened.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_PromptForFilenameNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_PromptForFilenameNotifyEventHandler",
+ "description": "Fired when a dependent document is missing from the file being opened.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_PromptForFilenameNotifyEventHandler(System.Int32 openOrSave, System.String suggestedFileName, System.Int32 DocType, System.Int32 cause)",
+ "parameters": [
+  {
+   "name": "openOrSave",
+   "type": "System.Int32",
+   "description": "- 0 = save\n- 1 = open"
   },
-  "title": "DSldWorksEvents_PromptForFilenameNotifyEventHandler",
-  "description": "Fired when a dependent document is missing from the file being opened.",
-  "common_members": []
+  {
+   "name": "suggestedFileName",
+   "type": "System.String",
+   "description": "Name of the missing SOLIDWORKS document"
+  },
+  {
+   "name": "DocType",
+   "type": "System.Int32",
+   "description": "Type of the missing document as defined in swDocumentTypes_e"
+  },
+  {
+   "name": "cause",
+   "type": "System.Int32",
+   "description": "Cause as defined in swPrompForFilenameCause_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "Use this event with the ISldWorks::SetPromptFilename2 method, not with the ISldWorks::SetMissingReferencePathName method.\n\nAn example of a good use for this event is when you are mirroring an assembly. If you want to create new files for the mirrored components, use this notification to specify the new filename. This is useful when you want to choose filenames for the newly created components during the mirroring process.\n\nIf developing a C++ application, use swAppPromptForFileNameNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

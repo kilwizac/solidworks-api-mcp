@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImportModelItemsSource_e
-description: Sources from which to import model items.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swImportModelItemsSource_e

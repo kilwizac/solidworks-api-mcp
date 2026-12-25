@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGussetProfileType_e
-description: Gusset profile types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swGussetProfileType_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchPointType_e
-description: Sketch point types.
-member_count: 12
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 12
+categories: [constants]
 ---
 
 # swSketchPointType_e

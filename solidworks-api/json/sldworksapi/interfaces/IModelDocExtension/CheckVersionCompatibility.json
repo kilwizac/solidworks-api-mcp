@@ -1,0 +1,44 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDocExtension",
+  "member": "CheckVersionCompatibility",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP3",
+  "categories": [
+   "core",
+   "ui"
+  ]
+ },
+ "title": "IModelDocExtension.CheckVersionCompatibility",
+ "description": "Checks whether a document can be saved in the file format for an earlier version of SOLIDWORKS.",
+ "signature": "System.Int32 CheckVersionCompatibility(System.Int32 Version, System.Int32 showDialog, out System.Object Incompatibilities, out System.Object Warnings)",
+ "parameters": [
+  {
+   "name": "Version",
+   "type": "System.Int32",
+   "description": "The previous file format to check for compatibility. (See swSaveToVersion_e)"
+  },
+  {
+   "name": "showDialog",
+   "type": "System.Int32",
+   "description": "Display the compatibility results dialog. (See swCompatibilityDialogOptions_e)"
+  },
+  {
+   "name": "Incompatibilities",
+   "type": "System.Object",
+   "description": "Array of IVersionCompatibilityItem objects preventing the document from saving to the specified version."
+  },
+  {
+   "name": "Warnings",
+   "type": "System.Object",
+   "description": "Array of IVersionCompatibilityItem objects warning about saving the document to the specified version."
+  }
+ ],
+ "returns": "The outcome of the compatibility check (See swVersionCompatibilityResult_e).",
+ "remarks": "",
+ "examples": [],
+ "related": []
+}

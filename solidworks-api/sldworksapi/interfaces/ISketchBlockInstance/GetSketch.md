@@ -3,30 +3,10 @@ type: method
 interface: ISketchBlockInstance
 member: GetSketch
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchBlockInstance.BlockToSketchTransform
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - sketch
-  - isketch
-  - getsketch
-  - block
-  - instance
-  - data
-  - any
-  - document
-  - vba
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchBlockInstance.GetSketch
@@ -38,17 +18,18 @@ Gets the sketch in which this block instance is present.
 ```csharp
 Sketch GetSketch()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get and Set Blocks Data in Any Document (VBA) (Get_and_Set_Blocks_Data_in_Any_Document_Example_VB.htm)
+- [Get and Set Blocks Data in Any Document (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Blocks_Data_in_Any_Document_Example_VB.htm)
 
 ## See Also
 

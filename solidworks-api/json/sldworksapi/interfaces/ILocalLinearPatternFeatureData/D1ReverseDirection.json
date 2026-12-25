@@ -1,54 +1,33 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ILocalLinearPatternFeatureData",
-    "member": "D1ReverseDirection",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ILocalLinearPatternFeatureData.D1Axis",
-      "ILocalLinearPatternFeatureData.D1Spacing",
-      "ILocalLinearPatternFeatureData.D1TotalInstances",
-      "ILocalLinearPatternFeatureData.GetD1AxisType"
-    ],
-    "keywords": [
-      "d1reversedirection",
-      "ilocallinearpatternfeaturedata",
-      "local",
-      "linear",
-      "pattern",
-      "feature",
-      "data",
-      "d1",
-      "reverse",
-      "direction",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "ILocalLinearPatternFeatureData.D1ReverseDirection",
-  "description": "Gets or sets whether to reverse Direction 1 in this linear component pattern feature.",
-  "signature": "System.Boolean D1ReverseDirection {get; set;}",
-  "parameters": [],
-  "returns": "True to reverse Direction 1, false to not",
-  "remarks": "This property is valid only if\nILocalLinearPatternFeatureData::D1EndCondition\nis set to\nswPatternEndCondition_e\n.swPatternEndCondition_SpacingAndInstances.\nSee\nAccessing Selections that Define Features\nfor additional details on using this property.",
-  "examples": [
-    {
-      "title": "ILocalLinearPatternFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILocalLinearPatternFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ILocalLinearPatternFeatureData",
+  "member": "D1ReverseDirection",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP2",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ILocalLinearPatternFeatureData.D1Axis",
-    "ILocalLinearPatternFeatureData.D1Spacing",
-    "ILocalLinearPatternFeatureData.D1TotalInstances",
-    "ILocalLinearPatternFeatureData.GetD1AxisType"
-  ]
+  "readonly": false
+ },
+ "title": "ILocalLinearPatternFeatureData.D1ReverseDirection",
+ "description": "Gets or sets whether to reverse Direction 1 in this linear component pattern feature.",
+ "signature": "System.Boolean D1ReverseDirection {get; set;}",
+ "parameters": [],
+ "returns": "True to reverse Direction 1, false to not",
+ "remarks": "This property is valid only if ILocalLinearPatternFeatureData::D1EndCondition is set to swPatternEndCondition_e.swPatternEndCondition_SpacingAndInstances.\n\nSee Accessing Selections that Define Features for additional details on using this property.",
+ "examples": [
+  {
+   "title": "ILocalLinearPatternFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILocalLinearPatternFeatureData.html"
+  }
+ ],
+ "related": [
+  "ILocalLinearPatternFeatureData.GetD1AxisType",
+  "ILocalLinearPatternFeatureData.D1Axis",
+  "ILocalLinearPatternFeatureData.D1Spacing",
+  "ILocalLinearPatternFeatureData.D1TotalInstances"
+ ]
 }

@@ -3,23 +3,11 @@ type: property
 interface: IHemFeatureData
 member: GapDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - gapdistance
-  - ihemfeaturedata
-  - hem
-  - feature
-  - data
-  - gap
-  - distance
-  - double
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # IHemFeatureData.GapDistance
@@ -31,10 +19,11 @@ Gets or sets the hem gap distance for open hems only.
 ```csharp
 System.Double GapDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Gap distance
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

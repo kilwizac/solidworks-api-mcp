@@ -3,53 +3,36 @@ type: property
 interface: IWizardHoleFeatureData2
 member: HeadClearanceType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWizardHoleFeatureData2.HeadClearance
-keywords:
-  - holes
-  - see
-  - also
-  - isimpleholefeaturedata2
-  - iwizardholefeaturedata2
-  - interfaces
-  - head
-  - clearance
-  - headclearancetype
-  - wizard
-  - hole
-  - feature
-  - data2
-  - type
-  - int32
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData2.HeadClearanceType
 
 Gets the type of head clearance for this countersink Hole Wizard feature.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Int32 HeadClearanceType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of head clearance as defined in swWzdHoleCounterSinkHeadClearanceTypes_e
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- IWizardHoleFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWizardHoleFeatureData2)
+- [IWizardHoleFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IWizardHoleFeatureData2.html)
 
 ## See Also
 

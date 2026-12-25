@@ -1,35 +1,23 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IBodyFolder",
-    "member": "GetTopLevelFeatures",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [],
-    "keywords": [
-      "gettoplevelfeatures",
-      "ibodyfolder",
-      "body",
-      "folder",
-      "top",
-      "level",
-      "features",
-      "object"
-    ]
-  },
-  "title": "IBodyFolder.GetTopLevelFeatures",
-  "description": "Gets the top-level features in this body folder.",
-  "signature": "System.Object GetTopLevelFeatures()",
-  "parameters": [],
-  "returns": "Array of top-level IFeature s",
-  "remarks": "Use\nIBodyFolder::GetTopLevelFeatureCount\nto determine the size of this method's returned array.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IBodyFolder",
+  "member": "GetTopLevelFeatures",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP0",
+  "categories": [
+   "features",
+   "geometry"
+  ]
+ },
+ "title": "IBodyFolder.GetTopLevelFeatures",
+ "description": "Gets the top-level features in this body folder.",
+ "signature": "System.Object GetTopLevelFeatures()",
+ "parameters": [],
+ "returns": "Array of top-level IFeatures",
+ "remarks": "Use IBodyFolder::GetTopLevelFeatureCount to determine the size of this method's returned array.",
+ "examples": [],
+ "related": []
 }

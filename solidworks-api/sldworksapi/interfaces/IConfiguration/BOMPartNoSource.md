@@ -3,35 +3,11 @@ type: property
 interface: IConfiguration
 member: BOMPartNoSource
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - parts
-related:
-  - IConfiguration.Name
-  - IConfiguration.UseAlternateNameInBOM
-keywords:
-  - bill
-  - materials
-  - configurations
-  - configuration
-  - see
-  - also
-  - iconfiguration
-  - part
-  - numbers
-  - bompartnosource
-  - bom
-  - no
-  - source
-  - int32
-  - change
-  - properties
-  - vba
-readonly: null
+since_version: 2004 SP4
+categories: [documents, parts]
+readonly: false
 ---
 
 # IConfiguration.BOMPartNoSource
@@ -43,23 +19,22 @@ Gets or sets the source of the part number used in the BOM table.
 ```csharp
 System.Int32 BOMPartNoSource {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Source of part number as defined in swBOMPartNumberSource_e EndOLEPropertyRow
+Source of part number as defined in swBOMPartNumberSource_e
 
 ## Remarks
 
-If you specify this property with anything other than swBOMPartNumberSource_e.swBOMPartNumber_UserSpecified, then
-IConfiguration::AlternateName
-is set to an empty string.
+If you specify this property with anything other than swBOMPartNumberSource_e.swBOMPartNumber_UserSpecified, then IConfiguration::AlternateName is set to an empty string.
+
+## Availability
+
+SOLIDWORKS 2004 SP4 and later
 
 ## Examples
 
-- Change Configuration Properties (VBA) (Change_Configuration_Properties_Example_VB.htm)
+- [Change Configuration Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Configuration_Properties_Example_VB.htm)
 
 ## See Also
 

@@ -3,25 +3,11 @@ type: property
 interface: ISpring
 member: ProfileParameters
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISpring.BaseProfile
-  - ISpring.GetProfilePoints
-  - ISpring.SectionProfile
-  - ISpring.SectionProfileCenter
-keywords:
-  - profileparameters
-  - ispring
-  - spring
-  - profile
-  - parameters
-  - object
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.ProfileParameters
@@ -33,34 +19,26 @@ Gets or sets the section profile parameters for the spring.
 ```csharp
 System.Object ProfileParameters {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of three doubles (see Remarks )
+Array of three doubles (see Remarks)
 
 ## Remarks
 
 The values of the array depend on the type of profile.
-Type of profile
-Values
-Circular
-[
-diameter, 0, 0
-]
-Square
-[
-height, width
-]
-Trapezoid
-[
-height, bottom, top
-]
-Use
-ISpring::ProfileType
-to set the spring's type of profile.
+
+| Type of profile | Values |
+|---|---|
+| Circular | [ diameter, 0, 0 ] |
+| Square | [ height, width ] |
+| Trapezoid | [ height, bottom, top ] |
+
+Use ISpring::ProfileType to set the spring's type of profile.
+
+## Availability
+
+SOLIDWORKS 2005 SP1 and later
 
 ## See Also
 

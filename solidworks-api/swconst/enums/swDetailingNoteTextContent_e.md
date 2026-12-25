@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingNoteTextContent_e
-description: BOM balloon note text styles.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swDetailingNoteTextContent_e

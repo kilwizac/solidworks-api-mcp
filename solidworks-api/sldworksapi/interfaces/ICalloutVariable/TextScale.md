@@ -3,24 +3,11 @@ type: property
 interface: ICalloutVariable
 member: TextScale
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICalloutVariable.FitTextScale
-  - ICalloutVariable.FitUseTextScale
-keywords:
-  - textscale
-  - icalloutvariable
-  - callout
-  - variable
-  - text
-  - scale
-  - double
-readonly: null
+since_version: 2016 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # ICalloutVariable.TextScale
@@ -32,9 +19,6 @@ Gets or sets the value with which to scale the tolerance font for a hole callout
 ```csharp
 System.Double TextScale {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,9 +26,11 @@ None.
 
 ## Remarks
 
-Set
-ICalloutVariable::UseTextScale
-to true to enable setting this property.
+Set ICalloutVariable::UseTextScale to true to enable setting this property.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

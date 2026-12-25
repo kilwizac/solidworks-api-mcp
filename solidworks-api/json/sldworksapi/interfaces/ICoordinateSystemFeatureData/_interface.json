@@ -1,35 +1,45 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICoordinateSystemFeatureData",
-    "inherits": null,
-    "description": "Allows access to a coordinate system feature.",
-    "member_count": 30,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "GetOriginEntityType",
-      "GetXAxisEntitiesCount",
-      "GetXAxisEntitiesTypes",
-      "GetYAxisEntitiesCount",
-      "GetYAxisEntitiesTypes",
-      "GetZAxisEntitiesCount",
-      "GetZAxisEntitiesTypes"
-    ]
-  },
-  "title": "ICoordinateSystemFeatureData",
-  "description": "Allows access to a coordinate system feature.",
-  "common_members": [
-    "AccessSelections",
-    "GetOriginEntityType",
-    "GetXAxisEntitiesCount",
-    "GetXAxisEntitiesTypes",
-    "GetYAxisEntitiesCount",
-    "GetYAxisEntitiesTypes",
-    "GetZAxisEntitiesCount",
-    "GetZAxisEntitiesTypes"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICoordinateSystemFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ICoordinateSystemFeatureData",
+ "description": "Allows access to a coordinate system feature.",
+ "remarks": "See SOLIDWORKS Help for more information about coordinate system features.",
+ "examples": [
+  {
+   "title": "Insert Coordinate System Feature at Center of Mass (VBA)",
+   "href": "Insert_Coordinate_System_Feature_at_Center_of_Mass_Example_VB.htm"
+  },
+  {
+   "title": "Create Coordinate System Feature (VBA)",
+   "href": "Create_Coordinate_System_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Get Points of Repeating Elements in Table-driven Pattern (C#)",
+   "href": "Get_Points_of_Repeating_Elements_in_Table-driven_Pattern_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Points of Repeating Elements in Table-driven Pattern (VB.NET)",
+   "href": "Get_Points_of_Repeating_Elements_in_Table-driven_Pattern_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Points of Repeating Elements in Table-driven Pattern (VBA)",
+   "href": "Get_Points_of_Repeating_Elements_in_Table-driven_Pattern_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.CreateCoordinateSystem",
+  "IFeatureManager.InsertCoordinateSystem"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

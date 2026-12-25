@@ -3,27 +3,10 @@ type: method
 interface: IAttribute
 member: GetComponent
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IAttribute.IGetComponent2
-keywords:
-  - getcomponent
-  - iattribute
-  - attribute
-  - component
-  - object
-  - cut
-  - body
-  - half
-  - using
-  - macro
-  - feature
-  - vba
+since_version: 2001Plus SP0
+categories: [documents]
 ---
 
 # IAttribute.GetComponent
@@ -35,17 +18,18 @@ Returns the component to which this attribute is attached.
 ```csharp
 System.Object GetComponent()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Object for the component
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Cut Body in Half using Macro Feature (VBA) (Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
+- [Cut Body in Half using Macro Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
 
 ## See Also
 

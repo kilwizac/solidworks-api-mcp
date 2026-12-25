@@ -3,27 +3,10 @@ type: method
 interface: IDisplayDimension
 member: GetLinkedText
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.IsLinked
-  - IDisplayDimension.SetLinkedText
-  - IDisplayDimension.Unlink
-keywords:
-  - link
-  - dimensions
-  - getlinkedtext
-  - idisplaydimension
-  - display
-  - dimension
-  - linked
-  - text
-  - string
-  - vba
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # IDisplayDimension.GetLinkedText
@@ -35,20 +18,21 @@ Gets the text linked to this display dimension.
 ```csharp
 System.String GetLinkedText()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Text linked to this display dimension
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Linked Dimensions (VBA) (Get_Linked_Dimensions_Example_VB.htm)
+- [Get Linked Dimensions (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Linked_Dimensions_Example_VB.htm)
 
 ## See Also
 
-- `IDisplayDimension.IsLinked`
 - `IDisplayDimension.SetLinkedText`
 - `IDisplayDimension.Unlink`
+- `IDisplayDimension.IsLinked`

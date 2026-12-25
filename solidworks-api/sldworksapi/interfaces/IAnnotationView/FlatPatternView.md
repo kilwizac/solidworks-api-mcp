@@ -3,31 +3,10 @@ type: property
 interface: IAnnotationView
 member: FlatPatternView
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-  - ui
-related:
-  - IAnnotationView.UnassignedView
-keywords:
-  - flatpatternview
-  - iannotationview
-  - annotation
-  - view
-  - flat
-  - pattern
-  - boolean
-  - move
-  - annotations
-  - notes
-  - area
-  - vb
-  - net
-  - vba
+since_version: 2015 SP1
+categories: [dimensions, documents, ui]
 readonly: true
 ---
 
@@ -40,19 +19,20 @@ Gets whether this annotation view is a flat-pattern view.
 ```csharp
 System.Boolean FlatPatternView {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this annotation view is a flat-pattern view, false if not
 
+## Availability
+
+SOLIDWORKS 2015 SP1 and later
+
 ## Examples
 
-- Move Annotations to Notes Area Annotation View (C#) (Move_Annotations_to_First_Annotation_View_Example_CSharp.htm)
-- Move Annotations to Notes Area Annotation View (VB.NET) (Move_Annotations_to_First_Annotation_View_Example_VBNET.htm)
-- Move Annotations to Notes Area Annotation View (VBA) (Move_Annotations_to_First_Annotation_View_Example_VB.htm)
+- [Move Annotations to Notes Area Annotation View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_CSharp.htm)
+- [Move Annotations to Notes Area Annotation View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_VBNET.htm)
+- [Move Annotations to Notes Area Annotation View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_VB.htm)
 
 ## See Also
 

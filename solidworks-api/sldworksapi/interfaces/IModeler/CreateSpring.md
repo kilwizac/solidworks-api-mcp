@@ -3,22 +3,10 @@ type: method
 interface: IModeler
 member: CreateSpring
 returns: Spring
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - spring
-  - see
-  - also
-  - ispring
-  - create
-  - createspring
-  - imodeler
-  - modeler
+since_version: 2005 SP1
+categories: [documents]
 ---
 
 # IModeler.CreateSpring
@@ -30,10 +18,11 @@ Creates the geometry for a spring.
 ```csharp
 Spring CreateSpring()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Spring
+
+## Availability
+
+SOLIDWORKS 2005 SP1 and later

@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_DestroyNotify2EventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when a drawing document is about to be destroyed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_DestroyNotify2EventHandler",
-  "description": "Pre-notifies the user program when a drawing document is about to be destroyed.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_DestroyNotify2EventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_DestroyNotify2EventHandler",
+ "description": "Pre-notifies the user program when a drawing document is about to be destroyed.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_DestroyNotify2EventHandler(System.Int32 DestroyType)",
+ "parameters": [
+  {
+   "name": "DestroyType",
+   "type": "System.Int32",
+   "description": "Value as defined by swDestroyNotifyType_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "The DestroyType argument indicates whether the drawing is being removed from memory (swDestroyNotifyDestroy) or if it remains open due to an outside reference (swDestroyNotifyHidden).\n\nIf developing a C++ application, use swDrawingDestroyNotify2 to register for this notification.",
+ "examples": [],
+ "related": []
 }

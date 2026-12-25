@@ -1,50 +1,39 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IModelDocExtension",
-    "member": "InsertChainDimensions",
-    "returns": "System.Object",
-    "parameters": [
-      {
-        "name": "Entities",
-        "type": "System.Object",
-        "description": "Array of entities, e.g., edges, vertices, circles, and midpoints with which to chain dimensions (see Remarks )"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "dimensions",
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "chain",
-      "dimensions",
-      "insertchaindimensions",
-      "imodeldocextension",
-      "model",
-      "doc",
-      "extension",
-      "insert",
-      "entities",
-      "object"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDocExtension",
+  "member": "InsertChainDimensions",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2021 SP0",
+  "categories": [
+   "core",
+   "dimensions",
+   "ui"
+  ]
+ },
+ "title": "IModelDocExtension.InsertChainDimensions",
+ "description": "Chains dimensions for the specified entities in this drawing or sketch.",
+ "signature": "System.Object InsertChainDimensions(System.Object Entities)",
+ "parameters": [
+  {
+   "name": "Entities",
+   "type": "System.Object",
+   "description": "Array of entities, e.g., edges, vertices, circles, and midpoints with which to chain dimensions (see Remarks)"
+  }
+ ],
+ "returns": "Array of IDisplayDimensions",
+ "remarks": "The first element in Entities is the starting entity which is used to dimension the second element. The second element is used to dimension the third element, and so on. If Entities is Nothing or null, then pre-selected entities are used to create the chain dimensions.\n\nThe array of chain dimensions returned contains one fewer element than the array of Entities.\n\nFor more information, see the SOLIDWORKS help > Detailing and Drawings > Drawings > Dimensions in Drawings > Chain Dimensions topic.",
+ "examples": [
+  {
+   "title": "Insert Chain Dimensions (VB.NET)",
+   "href": "Insert_Chain_Dimensions_Example_VBNET.htm"
   },
-  "title": "IModelDocExtension.InsertChainDimensions",
-  "description": "Chains dimensions for the specified entities in this drawing or sketch.",
-  "signature": "System.Object InsertChainDimensions( \n   System.Object\nEntities\n)",
-  "parameters": [
-    {
-      "name": "Entities",
-      "type": "System.Object",
-      "description": "Array of entities, e.g., edges, vertices, circles, and midpoints with which to chain dimensions (see Remarks )"
-    }
-  ],
-  "returns": "Array of IDisplayDimension s",
-  "remarks": "The first element in Entities is the starting entity which is used to dimension the second element. The second element is used to dimension the third element, and so on. If Entities is Nothing or null, then pre-selected entities are used to create the chain dimensions.\nThe array of chain dimensions returned contains one fewer element than the array of Entities.\nFor more information, see the\nSOLIDWORKS help > Detailing and Drawings > Drawings > Dimensions in Drawings > Chain Dimensions\ntopic.",
-  "examples": [],
-  "related": []
+  {
+   "title": "Insert Chain Dimensions (C#)",
+   "href": "Insert_Chain_Dimensions_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

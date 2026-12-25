@@ -3,23 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: GetFirstMember
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related: []
-keywords:
-  - getfirstmember
-  - iassemblydoc
-  - assembly
-  - doc
-  - first
-  - member
-  - object
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.GetFirstMember
@@ -31,10 +18,3 @@ Obsolete. Superseded by IComponent2::GetChildren.
 ```csharp
 System.Object GetFirstMember()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

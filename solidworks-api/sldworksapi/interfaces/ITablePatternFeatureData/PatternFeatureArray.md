@@ -3,31 +3,11 @@ type: property
 interface: ITablePatternFeatureData
 member: PatternFeatureArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ITablePatternFeatureData.GetPatternFeatureCount
-  - ITablePatternFeatureData.IGetPatternFeatureArray
-  - ITablePatternFeatureData.ISetPatternFeatureArray
-keywords:
-  - pattern
-  - seed
-  - features
-  - patternfeaturearray
-  - itablepatternfeaturedata
-  - table
-  - feature
-  - data
-  - array
-  - object
-  - driven
-  - properties
-  - vba
-readonly: null
+since_version: 2001 SP0
+categories: [features]
+readonly: false
 ---
 
 # ITablePatternFeatureData.PatternFeatureArray
@@ -39,9 +19,6 @@ Gets or sets the seed features used to create the table-driven pattern feature.
 ```csharp
 System.Object PatternFeatureArray {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,13 +26,15 @@ Array of the features used to create this table-driven pattern feature
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- Get Table-driven Pattern Properties (VBA) (Get_Table-driven_Pattern_Properties_Example_VB.htm)
+- [Get Table-driven Pattern Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Table-driven_Pattern_Properties_Example_VB.htm)
 
 ## See Also
 

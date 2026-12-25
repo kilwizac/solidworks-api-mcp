@@ -3,28 +3,10 @@ type: method
 interface: ISketchManager
 member: GetDynamicMirror
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchManager.SetDynamicMirror
-keywords:
-  - automatic
-  - sketch
-  - mirroring
-  - mirror
-  - entities
-  - dynamic
-  - see
-  - also
-  - isketch
-  - getdynamicmirror
-  - isketchmanager
-  - manager
-  - boolean
+since_version: 2005 SP0
+categories: [sketches]
 ---
 
 # ISketchManager.GetDynamicMirror
@@ -36,13 +18,14 @@ Gets whether dynamic sketch mirroring, which is the automatic mirroring of newly
 ```csharp
 System.Boolean GetDynamicMirror()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if dynamic sketch mirroring is enabled, false if not
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

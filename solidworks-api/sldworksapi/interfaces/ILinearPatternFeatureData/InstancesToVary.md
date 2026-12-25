@@ -3,25 +3,11 @@ type: property
 interface: ILinearPatternFeatureData
 member: InstancesToVary
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - instancestovary
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - instances
-  - vary
-  - boolean
-  - iinstancetovaryoptions
-readonly: null
+since_version: 2021 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILinearPatternFeatureData.InstancesToVary
@@ -33,9 +19,6 @@ Gets or sets whether to vary the spacing of pattern instances in this linear pat
 ```csharp
 System.Boolean InstancesToVary {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,29 +27,22 @@ True to vary the spacing of pattern instances, false to not
 ## Remarks
 
 This property is valid only when editing the linear pattern feature. You cannot set this property during creation of the feature.
+
 To vary instances in a linear pattern feature:
-Call
-IFeature::GetDefinition
-.
-Call
-ILinearPatternFeatureData::AccessSelections
-.
-Set this property to true.
-Call
-IFeature::ModifyDefinition
-.
-Call ILinearPatternFeatureData::AccessSelections.
-Call
-ILinearPatternFeatureData::GetInstanceToVaryOptions
-.
-Modify
-IInstanceToVaryOptions
-properties.
-Call
-ILinearPatternFeatureData::SetInstanceToVaryOptions
-.
-Call IFeature::ModifyDefinition.
+1. Call IFeature::GetDefinition.
+2. Call ILinearPatternFeatureData::AccessSelections.
+3. Set this property to true.
+4. Call IFeature::ModifyDefinition.
+5. Call ILinearPatternFeatureData::AccessSelections.
+6. Call ILinearPatternFeatureData::GetInstanceToVaryOptions.
+7. Modify IInstanceToVaryOptions properties.
+8. Call ILinearPatternFeatureData::SetInstanceToVaryOptions.
+9. Call IFeature::ModifyDefinition.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- IInstanceToVaryOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IInstanceToVaryOptions)
+- [IInstanceToVaryOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IInstanceToVaryOptions.html)

@@ -3,30 +3,10 @@ type: method
 interface: IBodyFolder
 member: SetAutomaticCutList
 returns: System.Boolean
-parameters:
-  -
-    name: CutList
-    type: System.Boolean
-    description: True to automatically generate a cut list, false to not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IBodyFolder.GetCutListType
-  - IBodyFolder.UpdateCutList
-keywords:
-  - cut
-  - lists
-  - setautomaticcutlist
-  - ibodyfolder
-  - body
-  - folder
-  - automatic
-  - list
-  - boolean
+since_version: 2006 SP2
+categories: [features, geometry]
 ---
 
 # IBodyFolder.SetAutomaticCutList
@@ -36,37 +16,36 @@ Sets whether to automatically generate a cut list when the first weldment featur
 ## Signature
 
 ```csharp
-System.Boolean SetAutomaticCutList( 
-   System.Boolean
-CutList
-)
+System.Boolean SetAutomaticCutList(System.Boolean CutList)
 ```
+
 ## Parameters
 
 - `CutList` (System.Boolean): True to automatically generate a cut list, false to not
 
 ## Return Value
 
-True if enabled, false if not (see Remarks )
+True if enabled, false if not (see Remarks)
 
 ## Remarks
 
-Use
-IBodyFolder::GetAutomaticCutList
-to find out if automatic generation of a cut list is enabled.
+Use IBodyFolder::GetAutomaticCutList to find out if automatic generation of a cut list is enabled.
+
 This method returns false if:
-the part does not contain a weldment feature. Use
-IPartDoc::IsWeldment
-to find out
-if the part contains this feature.
-a cut list folder already exists in the part. You must delete the cut list before
-you can enable automatic generation.
+- the part does not contain a weldment feature. Use IPartDoc::IsWeldment to find out
+  if the part contains this feature.
+- a cut list folder already exists in the part. You must delete the cut list before
+  you can enable automatic generation.
+
+## Availability
+
+SOLIDWORKS 2006 SP2 and later
 
 ## Examples
 
-- IBodyFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBodyFolder)
+- [IBodyFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBodyFolder.html)
 
 ## See Also
 
-- `IBodyFolder.GetCutListType`
 - `IBodyFolder.UpdateCutList`
+- `IBodyFolder.GetCutListType`

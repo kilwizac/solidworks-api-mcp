@@ -3,23 +3,10 @@ type: method
 interface: IView
 member: IGetDimensionDisplayString3
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-  - drawings
-  - ui
-related: []
-keywords:
-  - igetdimensiondisplaystring3
-  - iview
-  - view
-  - dimension
-  - display
-  - string3
-  - string
+categories: [dimensions, drawings, ui]
 ---
 
 # IView.IGetDimensionDisplayString3
@@ -31,10 +18,3 @@ Obsolete. Superseded by IView::GetDimensionDisplayString4 and IView::IGetDimensi
 ```csharp
 System.String IGetDimensionDisplayString3()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

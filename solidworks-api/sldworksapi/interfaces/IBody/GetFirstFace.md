@@ -3,20 +3,10 @@ type: method
 interface: IBody
 member: GetFirstFace
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - getfirstface
-  - ibody
-  - body
-  - first
-  - face
-  - object
+categories: [geometry]
 ---
 
 # IBody.GetFirstFace
@@ -28,10 +18,3 @@ Obsolete. Superseded by IBody2::GetFirstFace.
 ```csharp
 System.Object GetFirstFace()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

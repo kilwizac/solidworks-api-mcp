@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUIStates_e
-description: User-interface state types.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swUIStates_e

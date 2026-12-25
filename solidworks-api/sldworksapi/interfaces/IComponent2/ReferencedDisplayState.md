@@ -3,26 +3,10 @@ type: property
 interface: IComponent2
 member: ReferencedDisplayState
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IConfiguration.GetDisplayStates
-  - IConfigurationManager.LinkDisplayStatesToConfigurations
-keywords:
-  - referenceddisplaystate
-  - icomponent2
-  - component2
-  - referenced
-  - display
-  - state
-  - string
-  - vba
-  - vb
-  - net
+since_version: 2011 SP2
+categories: [assemblies]
 readonly: true
 ---
 
@@ -35,19 +19,20 @@ Obsolete. Superseded by IComponent2::ReferencedDisplayState2.
 ```csharp
 System.String ReferencedDisplayState {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of display state
 
+## Availability
+
+SOLIDWORKS 2011 SP2 and later
+
 ## Examples
 
-- Get Referenced Display State (VBA) (Get_Referenced_Display_State_Example_VB.htm)
-- Get Referenced Display State (VB.NET) (Get_Referenced_Display_State_Example_VBNET.htm)
-- Get Referenced Display State (C#) (Get_Referenced_Display_State_Example_CSharp.htm)
+- [Get Referenced Display State (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Referenced_Display_State_Example_VB.htm)
+- [Get Referenced Display State (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Referenced_Display_State_Example_VBNET.htm)
+- [Get Referenced Display State (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Referenced_Display_State_Example_CSharp.htm)
 
 ## See Also
 

@@ -1,35 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPropertyManagerPageListbox",
-    "inherits": null,
-    "description": "Allows you to access a\nPropertyManager page\nlist box control.",
-    "member_count": 14,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "AddItems",
-      "Clear",
-      "CurrentSelection",
-      "DeleteItem",
-      "GetSelectedItems",
-      "GetSelectedItemsCount",
-      "Height",
-      "IAddItems"
-    ]
-  },
-  "title": "IPropertyManagerPageListbox",
-  "description": "Allows you to access a\nPropertyManager page\nlist box control.",
-  "common_members": [
-    "AddItems",
-    "Clear",
-    "CurrentSelection",
-    "DeleteItem",
-    "GetSelectedItems",
-    "GetSelectedItemsCount",
-    "Height",
-    "IAddItems"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPropertyManagerPageListbox",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IPropertyManagerPageListbox",
+ "description": "Allows you to access a PropertyManager page list box control.",
+ "remarks": "Implement the event handler IPropertyManagerPage2Handler8::OnListboxRMBUp to position and display a menu when the right mouse button is released.\n\nBy default, only one list item can be selected at a time. When another list item is selected, that item becomes the active item, and the previously selected item is cleared. To enable multi-selection, use swPropMgrPageListBoxStyle_MultipleItemSelect with IProperytManagerPageListbox:Style.\n\nThese methods support multi-selection:\n- IPropertyManagerPageListbox::GetSelectedItems or IPropertyManagerPageListbox::IGetSelectedItems\n- IPropertyManagerPageListbox::GetSelectedItemsCount\n- IPropertyManagerPageListbox::SetSelectedItem\n\nSee Using PropertyManagerPage2 and the Related Objects for more information.",
+ "examples": [
+  {
+   "title": "IPropertyManagerPage2",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPage2.html"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IPropertyManagerPage2.AddControl",
+  "IPropertyManagerPage2.IAddControl"
+ ]
 }

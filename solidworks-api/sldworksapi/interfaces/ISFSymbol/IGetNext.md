@@ -3,21 +3,10 @@ type: method
 interface: ISFSymbol
 member: IGetNext
 returns: SFSymbol
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - ISFSymbol.GetNext
-keywords:
-  - igetnext
-  - isfsymbol
-  - isf
-  - symbol
-  - next
-  - sf
+categories: [dimensions]
 ---
 
 # ISFSymbol.IGetNext
@@ -29,9 +18,6 @@ Gets the next surface finish symbol in the view.
 ```csharp
 SFSymbol IGetNext()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

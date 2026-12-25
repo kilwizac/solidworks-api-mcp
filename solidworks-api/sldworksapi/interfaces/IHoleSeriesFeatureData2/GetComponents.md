@@ -3,23 +3,10 @@ type: method
 interface: IHoleSeriesFeatureData2
 member: GetComponents
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData2.GetComponentsCount
-keywords:
-  - getcomponents
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - components
-  - object
+since_version: 2014 SP0
+categories: [features]
 ---
 
 # IHoleSeriesFeatureData2.GetComponents
@@ -31,17 +18,18 @@ Gets the components in this hole series.
 ```csharp
 System.Object GetComponents()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of components in this hole series
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IHoleSeriesFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleSeriesFeatureData2)
+- [IHoleSeriesFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html)
 
 ## See Also
 

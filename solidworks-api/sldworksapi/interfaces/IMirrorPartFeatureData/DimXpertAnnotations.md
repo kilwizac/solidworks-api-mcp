@@ -3,27 +3,11 @@ type: property
 interface: IMirrorPartFeatureData
 member: DimXpertAnnotations
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-  - parts
-related: []
-keywords:
-  - dimxpertannotations
-  - imirrorpartfeaturedata
-  - mirror
-  - part
-  - feature
-  - data
-  - dim
-  - xpert
-  - annotations
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [dimensions, features, parts]
+readonly: false
 ---
 
 # IMirrorPartFeatureData.DimXpertAnnotations
@@ -35,10 +19,11 @@ Gets or sets whether to import DimXpert annotations.
 ```csharp
 System.Boolean DimXpertAnnotations {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to import DimXpert annotations, false to not
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later

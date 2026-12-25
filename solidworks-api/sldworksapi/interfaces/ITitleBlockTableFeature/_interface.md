@@ -1,27 +1,22 @@
 ---
 type: interface
 interface: ITitleBlockTableFeature
-inherits: null
-description: Provides access to title block table features.
-member_count: 4
 docset: sldworksapi
-categories:
-  - drawings
-  - features
-common_members:
-  - GetFeature
-  - GetTableAnnotationCount
-  - GetTableAnnotations
-  - IGetTableAnnotations
+deprecated: false
+since_version: unknown
+categories: [drawings, features]
 ---
 
 # ITitleBlockTableFeature
 
 Provides access to title block table features.
 
-## Common Members
+## Examples
 
-- `GetFeature`
-- `GetTableAnnotationCount`
-- `GetTableAnnotations`
-- `IGetTableAnnotations`
+- [Get Title Block Tables (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Title_Block_Tables_Example_VB6.htm)
+- [Get Title Block Tables (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Title_Block_Tables_Example_VBNET.htm)
+- [Get Title Block Tables (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Title_Block_Tables_Example_CSharp.htm)
+
+## Accessors
+
+- `ITitleBlockTableAnnotation.TitleBlockTableFeature`

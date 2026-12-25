@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swVariablePitchHelixRegionParameter_e
-description: Parameters to modify in a variable-pitch helix.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swVariablePitchHelixRegionParameter_e

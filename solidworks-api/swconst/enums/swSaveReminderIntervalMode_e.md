@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSaveReminderIntervalMode_e
-description: Intervals in which to remind user to save document.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSaveReminderIntervalMode_e

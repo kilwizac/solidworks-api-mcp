@@ -3,45 +3,10 @@ type: method
 interface: IHelixFeatureData
 member: GetRegionParameterAtIndex
 returns: System.Double
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: Index of the region
-  -
-    name: RegionParameter
-    type: System.Int32
-    description: Region parameter as defined in swVariablePitchHelixRegionParameter_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IHelixFeatureData.AddLastRecord
-  - IHelixFeatureData.DeleteRecord
-  - IHelixFeatureData.InsertRecord
-  - IHelixFeatureData.PitchCount
-  - IHelixFeatureData.SetRegionParameterAtIndex
-  - IHelixFeatureData.VariablePitch
-keywords:
-  - getregionparameteratindex
-  - ihelixfeaturedata
-  - helix
-  - feature
-  - data
-  - region
-  - parameter
-  - index
-  - int32
-  - double
-  - create
-  - modify
-  - variable
-  - pitch
-  - vb
-  - net
-  - vba
+since_version: 2015 SP0
+categories: [features]
 ---
 
 # IHelixFeatureData.GetRegionParameterAtIndex
@@ -51,14 +16,9 @@ Gets the specified parameter value for the specified region in this variable-pit
 ## Signature
 
 ```csharp
-System.Double GetRegionParameterAtIndex( 
-   System.Int32
-Index
-,
-   System.Int32
-RegionParameter
-)
+System.Double GetRegionParameterAtIndex(System.Int32 Index, System.Int32 RegionParameter)
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): Index of the region
@@ -68,17 +28,21 @@ RegionParameter
 
 Region parameter value
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Create and Modify Variable-pitch Helix (C#) (Create_and_Modify_Variable-pitch_Helix_Example_CSharp.htm)
-- Create and Modify Variable-pitch Helix (VB.NET) (Create_and_Modify_Variable-pitch_Helix_Example_VBNET.htm)
-- Create and Modify Variable-pitch Helix (VBA) (Create_and_Modify_Variable-pitch_Helix_Example_VB.htm)
+- [Create and Modify Variable-pitch Helix (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Variable-pitch_Helix_Example_CSharp.htm)
+- [Create and Modify Variable-pitch Helix (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Variable-pitch_Helix_Example_VBNET.htm)
+- [Create and Modify Variable-pitch Helix (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Variable-pitch_Helix_Example_VB.htm)
 
 ## See Also
 
-- `IHelixFeatureData.AddLastRecord`
-- `IHelixFeatureData.DeleteRecord`
-- `IHelixFeatureData.InsertRecord`
+- `IHelixFeatureData.VariablePitch`
 - `IHelixFeatureData.PitchCount`
 - `IHelixFeatureData.SetRegionParameterAtIndex`
-- `IHelixFeatureData.VariablePitch`
+- `IHelixFeatureData.InsertRecord`
+- `IHelixFeatureData.DeleteRecord`
+- `IHelixFeatureData.AddLastRecord`

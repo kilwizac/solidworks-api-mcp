@@ -3,27 +3,10 @@ type: method
 interface: IParagraphs
 member: GetTextSegmentText
 returns: System.String
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: 0-based index of text segment whose text to get
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IParagraphs.GetTextSegmentFormat
-keywords:
-  - gettextsegmenttext
-  - iparagraphs
-  - paragraphs
-  - text
-  - segment
-  - index
-  - int32
-  - string
+since_version: 2016 SP0
+categories: [dimensions]
 ---
 
 # IParagraphs.GetTextSegmentText
@@ -33,11 +16,9 @@ Gets the text of the specified text segment in the current paragraph.
 ## Signature
 
 ```csharp
-System.String GetTextSegmentText( 
-   System.Int32
-Index
-)
+System.String GetTextSegmentText(System.Int32 Index)
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): 0-based index of text segment whose text to get
@@ -49,16 +30,18 @@ Text of text segment
 ## Remarks
 
 Paragraphs contain one or more text segments. Each text segment has a different format.
-Before calling this method, set the current paragraph using
-IParagraphs::CurrentParagraph
-.
-To populate Index, call
-IParagraphs::GetTextSegmentCount
-.
+
+Before calling this method, set the current paragraph using IParagraphs::CurrentParagraph.
+
+To populate Index, call IParagraphs::GetTextSegmentCount.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- IParagraphs (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IParagraphs)
+- [IParagraphs](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IParagraphs.html)
 
 ## See Also
 

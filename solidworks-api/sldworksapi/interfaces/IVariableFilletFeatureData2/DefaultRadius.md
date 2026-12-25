@@ -3,29 +3,11 @@ type: property
 interface: IVariableFilletFeatureData2
 member: DefaultRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IVariableFilletFeatureData2.DefaultConicRhoOrRadius
-  - IVariableFilletFeatureData2.DefaultDistance
-  - IVariableFilletFeatureData2.GetRadius2
-  - IVariableFilletFeatureData2.ISetRadius
-  - IVariableFilletFeatureData2.SetRadius
-keywords:
-  - defaultradius
-  - ivariablefilletfeaturedata2
-  - variable
-  - fillet
-  - feature
-  - data2
-  - default
-  - radius
-  - double
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IVariableFilletFeatureData2.DefaultRadius
@@ -37,9 +19,6 @@ Gets or sets the default radius for this symmetric fillet or the default Distanc
 ```csharp
 System.Double DefaultRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,14 +26,16 @@ Default radius if a symmetric fillet; default Distance 1 radius if an asymmetric
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IVariableFilletFeatureData2.DefaultConicRhoOrRadius`
-- `IVariableFilletFeatureData2.DefaultDistance`
 - `IVariableFilletFeatureData2.GetRadius2`
 - `IVariableFilletFeatureData2.ISetRadius`
 - `IVariableFilletFeatureData2.SetRadius`
+- `IVariableFilletFeatureData2.DefaultConicRhoOrRadius`
+- `IVariableFilletFeatureData2.DefaultDistance`

@@ -3,28 +3,10 @@ type: property
 interface: ICommandGroup
 member: HasEnabledButton
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ICommandGroup.AddCommandItem2
-keywords:
-  - hasenabledbutton
-  - icommandgroup
-  - command
-  - group
-  - has
-  - enabled
-  - button
-  - boolean
-  - create
-  - flyouts
-  - commandmanager
-  - vb
-  - net
+since_version: 2012 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -37,9 +19,6 @@ Gets whether any buttons in this CommandGroup are enabled.
 ```csharp
 System.Boolean HasEnabledButton {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,10 +28,14 @@ True if at least one CommandGroup button is enabled, false if not
 
 Add-in applications can call this method to determine whether to disable flyout buttons in the CommandManager.
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- Create Flyouts in the CommandManager (C#) (Create_Flyouts_in_the_CommandManager_Example_CSharp.htm)
-- Create Flyouts in the CommandManager (VB.NET) (Create_Flyouts_in_the_CommandManager_Example_VBNET.htm)
+- [Create Flyouts in the CommandManager (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Flyouts_in_the_CommandManager_Example_CSharp.htm)
+- [Create Flyouts in the CommandManager (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Flyouts_in_the_CommandManager_Example_VBNET.htm)
 
 ## See Also
 

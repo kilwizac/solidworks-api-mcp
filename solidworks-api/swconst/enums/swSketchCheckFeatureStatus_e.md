@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchCheckFeatureStatus_e
-description: Statuses after checking to see if this sketch is valid for use in creating the specified feature
-member_count: 25
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 25
+categories: [constants]
 ---
 
 # swSketchCheckFeatureStatus_e

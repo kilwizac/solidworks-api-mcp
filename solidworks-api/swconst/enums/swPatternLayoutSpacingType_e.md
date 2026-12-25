@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPatternLayoutSpacingType_e
-description: Pattern layout spacing types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swPatternLayoutSpacingType_e

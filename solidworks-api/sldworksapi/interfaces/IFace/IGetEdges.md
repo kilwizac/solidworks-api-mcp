@@ -2,20 +2,11 @@
 type: method
 interface: IFace
 member: IGetEdges
-returns: System.Intptr
-parameters: []
+returns: System.IntPtr
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - igetedges
-  - iface
-  - face
-  - edges
-  - intptr
+categories: [geometry]
 ---
 
 # IFace.IGetEdges
@@ -27,10 +18,3 @@ Obsolete. Superseded by IFace2::IGetEdges.
 ```csharp
 System.IntPtr IGetEdges()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

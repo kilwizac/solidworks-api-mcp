@@ -1,0 +1,17 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Standalone and Add-in Applications: Visual C#",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Standalone and Add-in Applications: Visual C#",
+ "body": "Visual C# .NET Standalone and Add-in Applications\n\n## Standalone Applications (.exe files)\n\nTo create an instance of SOLIDWORKS, your executable project should contain lines of code similar to the following:\n\nstatic void Main(string[] args)\n\n{\n\nSldWorks.SldWorks swApp;\n\nswApp = new SldWorks.SldWorks();\n\nswApp.ExitApp();\n\nswApp = null;\n\n}\n\nAdditionally, you must have added references to the SOLIDWORKS type libraries.\n\n## Add-in Applications (.dll files)\n\nYou can create a Visual C# .NET DLL add-in using the SOLIDWORKS C# Add-in Template included in the SOLIDWORKS API SDK. See SOLIDWORKS C# Add-in Template for details.",
+ "members": [],
+ "related": [
+  "Type Libraries",
+  "Getting Started: Overview",
+  "SOLIDWORKS C# Add-in Template"
+ ]
+}

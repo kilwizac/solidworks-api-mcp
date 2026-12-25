@@ -3,25 +3,11 @@ type: property
 interface: ISimulationSpringFeatureData
 member: BaseComponent
 returns: Component2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - basecomponent
-  - isimulationspringfeaturedata
-  - simulation
-  - spring
-  - feature
-  - data
-  - base
-  - component
-  - component2
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationSpringFeatureData.BaseComponent
@@ -33,10 +19,11 @@ Gets or sets the base component for this simulation spring feature.
 ```csharp
 Component2 BaseComponent {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Base component
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

@@ -3,19 +3,11 @@ type: property
 interface: ISpring
 member: Clockwise
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - clockwise
-  - ispring
-  - spring
-  - boolean
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.Clockwise
@@ -27,10 +19,11 @@ Gets or sets the direction of the coils of the spring.
 ```csharp
 System.Boolean Clockwise {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to set the direction of the coils of the spring clockwise, false to set their direction counter-clockwise
+
+## Availability
+
+SOLIDWORKS 2005 SP1 and later

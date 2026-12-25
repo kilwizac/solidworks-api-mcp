@@ -3,26 +3,11 @@ type: property
 interface: ICamera
 member: TargetPointBySelection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related:
-  - ICamera.GetTargetPointEntity
-  - ICamera.SetTargetPointEntity
-  - ICamera.TargetPointPosition
-keywords:
-  - targetpointbyselection
-  - icamera
-  - camera
-  - target
-  - point
-  - selection
-  - boolean
-readonly: null
+since_version: 2007 SP1
+categories: [features, selections]
+readonly: false
 ---
 
 # ICamera.TargetPointBySelection
@@ -34,16 +19,17 @@ Gets or sets whether you can set the target point.
 ```csharp
 System.Boolean TargetPointBySelection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if you can set the target point, false if not
 
+## Availability
+
+SOLIDWORKS 2007 SP1 and later
+
 ## See Also
 
+- `ICamera.TargetPointPosition`
 - `ICamera.GetTargetPointEntity`
 - `ICamera.SetTargetPointEntity`
-- `ICamera.TargetPointPosition`

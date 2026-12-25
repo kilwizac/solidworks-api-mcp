@@ -1,54 +1,34 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IEdgeFlangeFeatureData",
-    "member": "UseReliefRatio",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [
-      "IEdgeFlangeFeatureData.ReliefDepth",
-      "IEdgeFlangeFeatureData.ReliefRatio",
-      "IEdgeFlangeFeatureData.ReliefTearType",
-      "IEdgeFlangeFeatureData.ReliefWidth"
-    ],
-    "keywords": [
-      "usereliefratio",
-      "iedgeflangefeaturedata",
-      "edge",
-      "flange",
-      "feature",
-      "data",
-      "use",
-      "relief",
-      "ratio",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "IEdgeFlangeFeatureData.UseReliefRatio",
-  "description": "Gets or sets whether to use the relief ratio for this edge flange.",
-  "signature": "System.Boolean UseReliefRatio {get; set;}",
-  "parameters": [],
-  "returns": "True uses the relief ratio (default), false does not",
-  "remarks": "This property is valid only if\nIEdgeFlangeFeatureData::UseDefaultBendRelief\nis false\n- and -\nIEdgeFlangeFeatureData::AutoReliefType\nis set to\nswSheetMetalReliefTypes_e\n.:\nswSheetMetalReliefObround\n- or -\nswSheetMetalReliefRectangle.",
-  "examples": [
-    {
-      "title": "IEdgeFlangeFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IEdgeFlangeFeatureData",
+  "member": "UseReliefRatio",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP2",
+  "categories": [
+   "features",
+   "geometry"
   ],
-  "related": [
-    "IEdgeFlangeFeatureData.ReliefDepth",
-    "IEdgeFlangeFeatureData.ReliefRatio",
-    "IEdgeFlangeFeatureData.ReliefTearType",
-    "IEdgeFlangeFeatureData.ReliefWidth"
-  ]
+  "readonly": false
+ },
+ "title": "IEdgeFlangeFeatureData.UseReliefRatio",
+ "description": "Gets or sets whether to use the relief ratio for this edge flange.",
+ "signature": "System.Boolean UseReliefRatio {get; set;}",
+ "parameters": [],
+ "returns": "True uses the relief ratio (default), false does not",
+ "remarks": "This property is valid only if\n\n- IEdgeFlangeFeatureData::UseDefaultBendRelief is false\n\n- and -\n\n- IEdgeFlangeFeatureData::AutoReliefType is set to swSheetMetalReliefTypes_e.:\n  - swSheetMetalReliefObround\n\n- or -\n\n- swSheetMetalReliefRectangle.",
+ "examples": [
+  {
+   "title": "IEdgeFlangeFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html"
+  }
+ ],
+ "related": [
+  "IEdgeFlangeFeatureData.ReliefRatio",
+  "IEdgeFlangeFeatureData.ReliefTearType",
+  "IEdgeFlangeFeatureData.ReliefWidth",
+  "IEdgeFlangeFeatureData.ReliefDepth"
+ ]
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWzdHoleStandardFastenerTypes_e
-description: Hole Wizard standard fastener types.
-member_count: 404
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 404
+categories: [constants]
 ---
 
 # swWzdHoleStandardFastenerTypes_e
@@ -393,7 +390,7 @@ Hole Wizard standard fastener types.
 | `swStandardProgressiveTaperedPipeTap` | 221 | Progressive - Pipe tapped hole |
 | `swStandardProgressiveTappedHole` | 219 | Progressive - Tapped hole |
 | `swStandardSuperiorAllDrillSizes` | 238 | Superior - Hole |
-| `swStandardSuperiorBottomingTappedHole` |  | Obsolete ; see Remarks |
+| `swStandardSuperiorBottomingTappedHole` |  | Obsolete; see Remarks |
 | `swStandardSuperiorBottomingTappedHole2` | 249 | Superior - Tapped hole |
 | `swStandardSuperiorEjectorPinClearances` | 239 | Superior - Hole |
 | `swStandardSuperiorEjectorPins` | 223 | Superior - Counterbore hole |
@@ -419,5 +416,9 @@ Hole Wizard standard fastener types.
 | `swStandardSuperiorSupportPillarSHCS` | 225 | Superior - Counterbore hole |
 | `swStandardSuperiorTapDrills` | 245 | Superior - Hole |
 | `swStandardSuperiorTaperedPipeTap` | 248 | Superior - Piped tapped hole |
-| `swStandardSuperiorTappedHole` |  | Obsolete ; see Remarks |
+| `swStandardSuperiorTappedHole` |  | Obsolete; see Remarks |
 | `swStandardSuperiorTappedHole2` | 247 | Superior - Tapped hole |
+
+## Remarks
+
+If you used the now obsolete swStandardSuperiorTappedHole or swStandardSuperiorBottomingTappedHole enumerations with IFeatureManager::HoleWizard2 or IWizardHoleFeatureData2::FastenerType2, then switch to using swStandardSuperiorTappedHole2 or swStandardSuperiorBottomingTappedHole2. If you recorded a macro, then the correct values may already be in use.

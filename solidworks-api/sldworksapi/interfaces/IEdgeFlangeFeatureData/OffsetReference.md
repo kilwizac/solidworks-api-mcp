@@ -3,28 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: OffsetReference
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.OffsetDimType
-  - IEdgeFlangeFeatureData.OffsetDistance
-  - IEdgeFlangeFeatureData.ReverseOffset
-keywords:
-  - offsetreference
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - offset
-  - reference
-  - object
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.OffsetReference
@@ -36,9 +19,6 @@ Gets or sets the flange length reference for this edge flange.
 ```csharp
 System.Object OffsetReference {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,11 +26,11 @@ Flange length reference for this edge flange
 
 ## Remarks
 
-This property is valid for all settings of
-IEdgeFlangeFeatureData::OffsetType
-except
-swFlangeOffsetTypes_e
-.swFlangeOffsetBlind.
+This property is valid for all settings of IEdgeFlangeFeatureData::OffsetType except swFlangeOffsetTypes_e.swFlangeOffsetBlind.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

@@ -3,23 +3,10 @@ type: property
 interface: INote
 member: ReadOnly
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - note
-  - see
-  - also
-  - inote
-  - read
-  - only
-  - notes
-  - readonly
-  - boolean
+since_version: 2001Plus SP0
+categories: [dimensions]
 readonly: true
 ---
 
@@ -32,10 +19,11 @@ Gets or sets the read-only state of a note.
 ```csharp
 System.Boolean ReadOnly {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the note is read-only, false if not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

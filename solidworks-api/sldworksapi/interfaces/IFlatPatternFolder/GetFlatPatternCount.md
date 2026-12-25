@@ -3,22 +3,10 @@ type: method
 interface: IFlatPatternFolder
 member: GetFlatPatternCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFlatPatternFolder.GetFlatPatterns
-keywords:
-  - getflatpatterncount
-  - iflatpatternfolder
-  - flat
-  - pattern
-  - folder
-  - count
-  - int32
+since_version: 2014 SP0
+categories: [features]
 ---
 
 # IFlatPatternFolder.GetFlatPatternCount
@@ -30,17 +18,18 @@ Gets the number of flat patterns in this folder.
 ```csharp
 System.Int32 GetFlatPatternCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of flat patterns in this folder
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IFlatPatternFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFlatPatternFolder)
+- [IFlatPatternFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IFlatPatternFolder.html)
 
 ## See Also
 

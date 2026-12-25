@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGtolMatCondition_e
-description: GTol material condition types.
-member_count: 12
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 12
+categories: [constants]
 ---
 
 # swGtolMatCondition_e

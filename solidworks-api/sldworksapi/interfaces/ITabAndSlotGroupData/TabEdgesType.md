@@ -3,25 +3,11 @@ type: property
 interface: ITabAndSlotGroupData
 member: TabEdgesType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - tabedgestype
-  - itabandslotgroupdata
-  - tab
-  - slot
-  - group
-  - data
-  - edges
-  - type
-  - int32
-readonly: null
+since_version: 2019 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ITabAndSlotGroupData.TabEdgesType
@@ -33,10 +19,11 @@ Gets or sets the tab edge treatment.
 ```csharp
 System.Int32 TabEdgesType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Tab edge treatment as defined in swTabEdgesType_e
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

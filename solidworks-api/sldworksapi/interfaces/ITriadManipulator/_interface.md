@@ -1,38 +1,29 @@
 ---
 type: interface
 interface: ITriadManipulator
-inherits: null
-description: Allows access to triad manipulators, which are:
-Similar to the SOLIDWORKS triad.
-Used to move and rotate assembly components, move/copy bodies, and so on.
-member_count: 10
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - Cursor
-  - DoNotShow
-  - Origin
-  - PreviousDragPoint
-  - SetColorRefAtIndex
-  - UpdatePosition
-  - UpdateScale
-  - XAxis
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # ITriadManipulator
 
 Allows access to triad manipulators, which are:
-Similar to the SOLIDWORKS triad.
-Used to move and rotate assembly components, move/copy bodies, and so on.
+- Similar to the SOLIDWORKS triad.
+- Used to move and rotate assembly components, move/copy bodies, and so on.
 
-## Common Members
+## Examples
 
-- `Cursor`
-- `DoNotShow`
-- `Origin`
-- `PreviousDragPoint`
-- `SetColorRefAtIndex`
-- `UpdatePosition`
-- `UpdateScale`
-- `XAxis`
+- [Create Triad Manipulator (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Triad_Manipulator_Example_VB.htm)
+- [Create Triad Manipulator (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Triad_Manipulator_Example_VBNET.htm)
+- [Create Triad Manipulator (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Triad_Manipulator_Example_CSharp.htm)
+
+## See Also
+
+- `IManipulator`
+- `IDragArrowManipulator`
+
+## Accessors
+
+- `IManipulator.GetSpecificManipulator`

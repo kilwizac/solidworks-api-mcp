@@ -3,26 +3,10 @@ type: method
 interface: IDatumTargetSym
 member: GetDisplaySizeOutside
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDatumTargetSym.GetDisplaySymbol
-  - IDatumTargetSym.GetDisplayTargetArea
-  - IDatumTargetSym.SetDisplay
-keywords:
-  - getdisplaysizeoutside
-  - idatumtargetsym
-  - datum
-  - target
-  - sym
-  - display
-  - size
-  - outside
-  - boolean
+since_version: 2000 SP0
+categories: [dimensions]
 ---
 
 # IDatumTargetSym.GetDisplaySizeOutside
@@ -34,16 +18,17 @@ Gets whether the datum target area size is displayed inside or outside of the sy
 ```csharp
 System.Boolean GetDisplaySizeOutside()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the datum target area size is displayed outside of the symbol, false if the datum target area size is displayed inside of the symbol
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## See Also
 
+- `IDatumTargetSym.SetDisplay`
 - `IDatumTargetSym.GetDisplaySymbol`
 - `IDatumTargetSym.GetDisplayTargetArea`
-- `IDatumTargetSym.SetDisplay`

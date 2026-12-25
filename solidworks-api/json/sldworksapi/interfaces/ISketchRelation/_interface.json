@@ -1,35 +1,46 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchRelation",
-    "inherits": null,
-    "description": "Provides access to the entities for a sketch relation.",
-    "member_count": 13,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "GetDefinitionEntities",
-      "GetDefinitionEntities2",
-      "GetDisplayDimension",
-      "GetEntities",
-      "GetEntitiesCount",
-      "GetEntitiesType",
-      "GetRelationType",
-      "IGetDefinitionEntities"
-    ]
-  },
-  "title": "ISketchRelation",
-  "description": "Provides access to the entities for a sketch relation.",
-  "common_members": [
-    "GetDefinitionEntities",
-    "GetDefinitionEntities2",
-    "GetDisplayDimension",
-    "GetEntities",
-    "GetEntitiesCount",
-    "GetEntitiesType",
-    "GetRelationType",
-    "IGetDefinitionEntities"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchRelation",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchRelation",
+ "description": "Provides access to the entities for a sketch relation.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Replace Sketch Relation (VBA)",
+   "href": "Replace_Sketch_Relation_Example_VB.htm"
+  },
+  {
+   "title": "Get Sketch Relations (VBA)",
+   "href": "Get_Sketch_Relations_Example_VB.htm"
+  },
+  {
+   "title": "Get Sketch Relations (VB.NET)",
+   "href": "Get_Sketch_Relations_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Sketch Relations (C#)",
+   "href": "Get_Sketch_Relations_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ISketchRelationManager"
+ ],
+ "accessors": [
+  "ISketchPoint.GetRelations",
+  "ISketchPoint.IGetRelations",
+  "ISketchRelationManager.AddRelation",
+  "ISketchRelationManager.IAddRelation",
+  "ISketchRelationManager.GetRelations",
+  "ISketchRelationManager.IGetRelations",
+  "ISketchSegment.GetRelations",
+  "ISketchSegment.IGetRelations"
+ ]
 }

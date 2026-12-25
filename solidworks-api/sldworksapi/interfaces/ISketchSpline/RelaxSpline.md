@@ -3,24 +3,10 @@ type: method
 interface: ISketchSpline
 member: RelaxSpline
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - relaxspline
-  - isketchspline
-  - sketch
-  - spline
-  - relax
-  - void
-  - tangency
-  - curvature
-  - controls
-  - vba
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchSpline.RelaxSpline
@@ -32,14 +18,11 @@ Smoothens the shape of a spline that was changed by dragging a node on a control
 ```csharp
 void RelaxSpline()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Set Spline Tangency and Curvature Controls (VBA) (Set_Spline_Tangency_and_Curvature_Controls_Example_VB.htm)
+- [Set Spline Tangency and Curvature Controls (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Spline_Tangency_and_Curvature_Controls_Example_VB.htm)

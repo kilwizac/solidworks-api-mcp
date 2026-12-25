@@ -1,31 +1,21 @@
 ---
 type: interface
 interface: IEnumDisplayDimensions
-inherits: null
-description: Allows access to a
-display dimensions
-enumeration.
-member_count: 4
 docset: sldworksapi
-categories:
-  - core
-  - dimensions
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: false
+since_version: unknown
+categories: [core, dimensions]
 ---
 
 # IEnumDisplayDimensions
 
-Allows access to a
-display dimensions
-enumeration.
+Allows access to a display dimensions enumeration.
 
-## Common Members
+## Remarks
 
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+For use in in-process DLLs only.
+
+## Accessors
+
+- `IEnumDisplayDimensions.Clone`
+- `IFeature.EnumDisplayDimensions`

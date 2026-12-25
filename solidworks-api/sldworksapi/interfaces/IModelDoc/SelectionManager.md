@@ -3,37 +3,21 @@ type: property
 interface: IModelDoc
 member: SelectionManager
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - selections
-related: []
-keywords:
-  - selectionmanager
-  - imodeldoc
-  - model
-  - doc
-  - selection
-  - manager
-  - object
-readonly: null
+categories: [selections]
+readonly: false
 ---
 
 # IModelDoc.SelectionManager
 
 Obsolete. Superseded by IModelDoc2::SelectionManager.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Object SelectionManager {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

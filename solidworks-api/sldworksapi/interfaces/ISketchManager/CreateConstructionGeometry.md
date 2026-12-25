@@ -3,25 +3,10 @@ type: method
 interface: ISketchManager
 member: CreateConstructionGeometry
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - construction
-  - geometry
-  - sketch
-  - see
-  - also
-  - isketch
-  - createconstructiongeometry
-  - isketchmanager
-  - manager
-  - create
-  - void
+since_version: 2009 SP0
+categories: [sketches]
 ---
 
 # ISketchManager.CreateConstructionGeometry
@@ -33,16 +18,11 @@ Sets selected sketch segments to be construction geometry instead of sketch geom
 ```csharp
 void CreateConstructionGeometry()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-This method supports all document types, unlike
-IDrawingDoc::CreateConstructionGeometry
-, which only supports drawing documents. Both methods perform the same functionality.
+This method supports all document types, unlike IDrawingDoc::CreateConstructionGeometry, which only supports drawing documents. Both methods perform the same functionality.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLayerOverride_e
-description: Layer override types. Bitmask.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swLayerOverride_e

@@ -1,0 +1,28 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertPart",
+  "member": "InsertGtol",
+  "returns": "DimXpertAnnotation",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "IDimXpertPart.InsertGtol",
+ "description": "Inserts the specified Gtol annotation.",
+ "signature": "DimXpertAnnotation InsertGtol(System.Int32 Type)",
+ "parameters": [
+  {
+   "name": "Type",
+   "type": "System.Int32",
+   "description": "Type of Gtol to insert as defined in swDimXpertGtolType_e"
+  }
+ ],
+ "returns": "IDimXpertAnnotation",
+ "remarks": "Before calling this method, select the leader attachment points.\n\nThis method creates an empty Gtol symbol with a default value of 0.02 for Tolerance 1. To fill in the text and symbols, get the underlying SOLIDWORKS Gtol object and use IGtol::SetFrameSymbols2 and IGtol::SetFrameValues2 to change frame symbols and values.",
+ "examples": [],
+ "related": []
+}

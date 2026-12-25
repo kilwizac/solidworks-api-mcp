@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDrawingProjectionType_e
-description: Drawing projection types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDrawingProjectionType_e

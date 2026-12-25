@@ -3,30 +3,11 @@ type: property
 interface: IMaterialVisualPropertiesData
 member: AdvancedGraphics
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - ui
-related:
-  - IMaterialVisualPropertiesData.RealView
-keywords:
-  - texture
-  - see
-  - also
-  - itexture
-  - shaded
-  - advancedgraphics
-  - imaterialvisualpropertiesdata
-  - material
-  - visual
-  - properties
-  - data
-  - advanced
-  - graphics
-  - boolean
-readonly: null
+since_version: 2007 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IMaterialVisualPropertiesData.AdvancedGraphics
@@ -38,13 +19,14 @@ Obsolete. Not superseded.
 ```csharp
 System.Boolean AdvancedGraphics {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the part is displayed with shaded textures, false if not
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

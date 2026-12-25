@@ -3,23 +3,10 @@ type: method
 interface: IPartDoc
 member: MakeSection
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related: []
-keywords:
-  - makesection
-  - ipartdoc
-  - part
-  - doc
-  - make
-  - section
-  - void
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.MakeSection
@@ -31,10 +18,3 @@ Saves sketch profiles for use in the wizard.
 ```csharp
 void MakeSection()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

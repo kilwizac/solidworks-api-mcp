@@ -1,43 +1,30 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IThreadFeatureData",
-    "member": "Type",
-    "returns": "System.String",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IThreadFeatureData.Size"
-    ],
-    "keywords": [
-      "type",
-      "ithreadfeaturedata",
-      "thread",
-      "feature",
-      "data",
-      "string"
-    ],
-    "readonly": null
-  },
-  "title": "IThreadFeatureData.Type",
-  "description": "Gets or sets the thread profile of this thread feature.",
-  "signature": "System.String Type {get; set;}",
-  "parameters": [],
-  "returns": "Thread profile (see Remarks )",
-  "remarks": "This property corresponds to a Type in the Thread PropertyManager.\nTypes are defined in\n*.sldlfp\nfiles. You can specify this property with or without the sldlfp extension and path. If you specify this property without:\na path, SOLIDWORKS searches for the file in the folder specified by\nTools > Options > System Options > File Locations > Show folders for Thread Profiles\n.\nan extension, SOLIDWORKS assumes the extension is sldlfp.",
-  "examples": [
-    {
-      "title": "IThreadFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IThreadFeatureData",
+  "member": "Type",
+  "returns": "System.String",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "IThreadFeatureData.Size"
-  ]
+  "readonly": false
+ },
+ "title": "IThreadFeatureData.Type",
+ "description": "Gets or sets the thread profile of this thread feature.",
+ "signature": "System.String Type {get; set;}",
+ "parameters": [],
+ "returns": "Thread profile (see Remarks)",
+ "remarks": "This property corresponds to a Type in the Thread PropertyManager.\n\nTypes are defined in *.sldlfp files. You can specify this property with or without the sldlfp extension and path. If you specify this property without:\n- a path, SOLIDWORKS searches for the file in the folder specified by Tools > Options > System Options > File Locations > Show folders for Thread Profiles.\n- an extension, SOLIDWORKS assumes the extension is sldlfp.",
+ "examples": [
+  {
+   "title": "IThreadFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html"
+  }
+ ],
+ "related": [
+  "IThreadFeatureData.Size"
+ ]
 }

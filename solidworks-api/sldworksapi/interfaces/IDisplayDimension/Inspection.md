@@ -3,26 +3,11 @@ type: property
 interface: IDisplayDimension
 member: Inspection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.GetText
-  - IDisplayDimension.LowerInspection
-  - IDisplayDimension.SetText
-keywords:
-  - display
-  - dimensions
-  - see
-  - also
-  - idisplaydimension
-  - inspection
-  - dimension
-  - boolean
-readonly: null
+since_version: 1999
+categories: [dimensions]
+readonly: false
 ---
 
 # IDisplayDimension.Inspection
@@ -34,9 +19,6 @@ Gets or sets whether a display dimension above the dimension line is displayed a
 ```csharp
 System.Boolean Inspection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,8 +28,12 @@ True if the display dimension above the dimension line is displayed as an inspec
 
 An inspection dimension is contained within an oval.
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## See Also
 
 - `IDisplayDimension.GetText`
-- `IDisplayDimension.LowerInspection`
 - `IDisplayDimension.SetText`
+- `IDisplayDimension.LowerInspection`

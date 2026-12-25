@@ -3,30 +3,11 @@ type: property
 interface: ILocalLinearPatternFeatureData
 member: D1ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILocalLinearPatternFeatureData.D1Axis
-  - ILocalLinearPatternFeatureData.D1Spacing
-  - ILocalLinearPatternFeatureData.D1TotalInstances
-  - ILocalLinearPatternFeatureData.GetD1AxisType
-keywords:
-  - d1reversedirection
-  - ilocallinearpatternfeaturedata
-  - local
-  - linear
-  - pattern
-  - feature
-  - data
-  - d1
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2001 SP2
+categories: [features]
+readonly: false
 ---
 
 # ILocalLinearPatternFeatureData.D1ReverseDirection
@@ -38,9 +19,6 @@ Gets or sets whether to reverse Direction 1 in this linear component pattern fea
 ```csharp
 System.Boolean D1ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,22 +26,21 @@ True to reverse Direction 1, false to not
 
 ## Remarks
 
-This property is valid only if
-ILocalLinearPatternFeatureData::D1EndCondition
-is set to
-swPatternEndCondition_e
-.swPatternEndCondition_SpacingAndInstances.
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+This property is valid only if ILocalLinearPatternFeatureData::D1EndCondition is set to swPatternEndCondition_e.swPatternEndCondition_SpacingAndInstances.
+
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- ILocalLinearPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILocalLinearPatternFeatureData)
+- [ILocalLinearPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILocalLinearPatternFeatureData.html)
 
 ## See Also
 
+- `ILocalLinearPatternFeatureData.GetD1AxisType`
 - `ILocalLinearPatternFeatureData.D1Axis`
 - `ILocalLinearPatternFeatureData.D1Spacing`
 - `ILocalLinearPatternFeatureData.D1TotalInstances`
-- `ILocalLinearPatternFeatureData.GetD1AxisType`

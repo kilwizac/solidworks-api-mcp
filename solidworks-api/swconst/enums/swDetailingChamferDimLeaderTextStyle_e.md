@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingChamferDimLeaderTextStyle_e
-description: Detailing chamfer dimension leader text style.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swDetailingChamferDimLeaderTextStyle_e

@@ -3,23 +3,10 @@ type: method
 interface: IModelDoc
 member: InsertFamilyTableNew
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - insertfamilytablenew
-  - imodeldoc
-  - model
-  - doc
-  - insert
-  - family
-  - table
-  - new
-  - void
+categories: [documents]
 ---
 
 # IModelDoc.InsertFamilyTableNew
@@ -31,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::InsertFamilyTableNew.
 ```csharp
 void InsertFamilyTableNew()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

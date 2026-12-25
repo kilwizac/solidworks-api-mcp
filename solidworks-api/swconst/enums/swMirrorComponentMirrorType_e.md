@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMirrorComponentMirrorType_e
-description: Mirror positions for mirroring components.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMirrorComponentMirrorType_e

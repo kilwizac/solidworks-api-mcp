@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBalloonTextContent_e
-description: Style of the text contents of balloon notes.
-member_count: 13
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 13
+categories: [constants]
 ---
 
 # swBalloonTextContent_e
@@ -30,3 +27,7 @@ Style of the text contents of balloon notes.
 | `swBalloonTextViewSheetWithLabel` | 10 |  |
 | `swBalloonTextViewViewLetter` | 12 |  |
 | `swBalloonTextViewZone` | 11 |  |
+
+## Remarks
+
+Although these values are similar to those in swDetailingNoteTextContent_e, they are not the same.

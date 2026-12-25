@@ -1,34 +1,22 @@
 ---
 type: interface
 interface: ISketchParabola
-inherits: null
-description: Provides access to sketched parabolas.
-member_count: 17
 docset: sldworksapi
-categories:
-  - sketches
-common_members:
-  - GetApexPoint
-  - GetApexPoint2
-  - GetEndPoint
-  - GetEndPoint2
-  - GetFocalPoint
-  - GetFocalPoint2
-  - GetStartPoint
-  - GetStartPoint2
+deprecated: false
+since_version: unknown
+categories: [sketches]
 ---
 
 # ISketchParabola
 
 Provides access to sketched parabolas.
 
-## Common Members
+## Examples
 
-- `GetApexPoint`
-- `GetApexPoint2`
-- `GetEndPoint`
-- `GetEndPoint2`
-- `GetFocalPoint`
-- `GetFocalPoint2`
-- `GetStartPoint`
-- `GetStartPoint2`
+- [Create Parabola (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Parabola_Example_VB.htm)
+- [Create Parabola (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Parabola_Example_VBNET.htm)
+- [Create Parabola (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Parabola_Example_CSharp.htm)
+
+## Accessors
+
+- `ISketchManager.CreateParabola`

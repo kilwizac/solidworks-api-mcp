@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: AlignDimensions
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - aligndimensions
-  - imodeldoc
-  - model
-  - doc
-  - align
-  - dimensions
-  - void
+categories: [dimensions]
 ---
 
 # IModelDoc.AlignDimensions
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::AlignDimensions.
 ```csharp
 void AlignDimensions()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConstrainedStatus_e
-description: Status of sketch constraints.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swConstrainedStatus_e

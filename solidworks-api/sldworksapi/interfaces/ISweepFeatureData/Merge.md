@@ -3,21 +3,11 @@ type: property
 interface: ISweepFeatureData
 member: Merge
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - merge
-  - isweepfeaturedata
-  - sweep
-  - feature
-  - data
-  - boolean
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISweepFeatureData.Merge
@@ -29,9 +19,6 @@ Gets or sets whether to merge the results of this swept-boss feature for a multi
 ```csharp
 System.Boolean Merge {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,10 +26,12 @@ True to merge results, false to not
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- ISweepFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData)
+- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)

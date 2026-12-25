@@ -1,19 +1,26 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_AddMatePostNotifyEventHandler
-inherits: null
-description: Obsolete. Superseded by
-DAssemblyDocEvents_AddMatePostNotify2EventHandler
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-common_members: []
+deprecated: true
+since_version: 2009 SP4
+categories: [assemblies]
 ---
 
 # DAssemblyDocEvents_AddMatePostNotifyEventHandler
 
-Obsolete. Superseded by
-DAssemblyDocEvents_AddMatePostNotify2EventHandler
-.
+Obsolete. Superseded by DAssemblyDocEvents_AddMatePostNotify2EventHandler.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_AddMatePostNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAssemblyAddMatePostNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2009 SP4 and later

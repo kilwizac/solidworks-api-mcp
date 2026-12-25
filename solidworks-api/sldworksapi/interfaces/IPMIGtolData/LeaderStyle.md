@@ -3,44 +3,33 @@ type: property
 interface: IPMIGtolData
 member: LeaderStyle
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - leaderstyle
-  - ipmigtoldata
-  - ipmi
-  - gtol
-  - data
-  - leader
-  - style
-  - int32
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIGtolData.LeaderStyle
 
 Gets the leader style of this PMI Gtol.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Int32 LeaderStyle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Leader style as defined in swPMILeaderStyle_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

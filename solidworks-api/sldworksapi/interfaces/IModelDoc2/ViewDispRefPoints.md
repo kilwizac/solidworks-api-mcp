@@ -3,33 +3,10 @@ type: method
 interface: IModelDoc2
 member: ViewDispRefPoints
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ViewDispRefaxes
-  - IModelDoc2.ViewDispRefplanes
-  - IModelDoc2.ViewDispTempRefaxes
-  - IRefPoint
-keywords:
-  - display
-  - reference
-  - points
-  - hide
-  - show
-  - viewdisprefpoints
-  - imodeldoc2
-  - model
-  - doc2
-  - view
-  - disp
-  - ref
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ViewDispRefPoints
@@ -41,17 +18,14 @@ Shows and hides the reference points for the current model document.
 ```csharp
 void ViewDispRefPoints()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
+- `IRefPoint`
 - `IModelDoc2.ViewDispRefaxes`
 - `IModelDoc2.ViewDispRefplanes`
 - `IModelDoc2.ViewDispTempRefaxes`
-- `IRefPoint`

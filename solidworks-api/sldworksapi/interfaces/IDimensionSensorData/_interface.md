@@ -1,23 +1,26 @@
 ---
 type: interface
 interface: IDimensionSensorData
-inherits: null
-description: Allows access to a Measurement (dimension) sensor feature.
-member_count: 2
 docset: sldworksapi
-categories:
-  - dimensions
-  - ui
-common_members:
-  - GetDisplayDimension
-  - SensorValue
+deprecated: false
+since_version: unknown
+categories: [dimensions, ui]
 ---
 
 # IDimensionSensorData
 
 Allows access to a Measurement (dimension) sensor feature.
 
-## Common Members
+## Examples
 
-- `GetDisplayDimension`
-- `SensorValue`
+- [Get and Set Sensor (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_CSharp.htm)
+- [Get and Set Sensor (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VBNET.htm)
+- [Get and Set Sensor (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VB.htm)
+
+## See Also
+
+- `ISensor`
+
+## Accessors
+
+- `ISensor.GetSensorFeatureData`

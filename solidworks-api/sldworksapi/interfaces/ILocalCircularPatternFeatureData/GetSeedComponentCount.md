@@ -3,29 +3,10 @@ type: method
 interface: ILocalCircularPatternFeatureData
 member: GetSeedComponentCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILocalCircularPatternFeatureData.IGetSeedComponentArray
-  - ILocalCircularPatternFeatureData.ISetSeedComponentArray
-  - ILocalCircularPatternFeatureData.SeedComponentArray
-keywords:
-  - seed
-  - components
-  - pattern
-  - getseedcomponentcount
-  - ilocalcircularpatternfeaturedata
-  - local
-  - circular
-  - feature
-  - data
-  - component
-  - count
-  - int32
+since_version: 2001 SP2
+categories: [features]
 ---
 
 # ILocalCircularPatternFeatureData.GetSeedComponentCount
@@ -37,13 +18,14 @@ Gets the number of seed component features for this circular component pattern f
 ```csharp
 System.Int32 GetSeedComponentCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of seed component features
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRevolveOptions_e
-description: Revolve feature options. Bitmask.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swRevolveOptions_e

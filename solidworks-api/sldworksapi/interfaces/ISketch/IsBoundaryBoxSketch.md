@@ -3,32 +3,10 @@ type: method
 interface: ISketch
 member: IsBoundaryBoxSketch
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - sketch
-  - see
-  - also
-  - isketch
-  - boundary
-  - box
-  - sheet
-  - metal
-  - isheetmetalfeaturedata
-  - sketches
-  - isboundaryboxsketch
-  - boolean
-  - selected
-  - feature
-  - sektch
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [sketches]
 ---
 
 # ISketch.IsBoundaryBoxSketch
@@ -40,16 +18,17 @@ Determines whether the sketch is a boundary box.
 ```csharp
 System.Boolean IsBoundaryBoxSketch()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the sketch is a boundary box, false if not
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Is Selected Feature a Boundary Box Sketch (C#) (Is_Selected_Feature_a_Boundary_Box_Sketch_Example_CSharp.htm)
-- Is Selected Feature a Boundary Box Sektch (VB.NET) (Is_Selected_Feature_a_Boundary_Box_Sketch_Example_VBNET.htm)
-- Is Selected Feature a Boundary Box Sketch (VBA) (Is_Selected_Feature_a_Boundary_Box_Sketch_Example_VB.htm)
+- [Is Selected Feature a Boundary Box Sketch (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Is_Selected_Feature_a_Boundary_Box_Sketch_Example_CSharp.htm)
+- [Is Selected Feature a Boundary Box Sektch (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Is_Selected_Feature_a_Boundary_Box_Sketch_Example_VBNET.htm)
+- [Is Selected Feature a Boundary Box Sketch (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Is_Selected_Feature_a_Boundary_Box_Sketch_Example_VB.htm)

@@ -3,28 +3,10 @@ type: method
 interface: IModelDoc2
 member: ToolsGrid
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IDrawingDoc.ToggleGrid
-  - IModelDoc2.GetGridSettings
-  - IModelDoc2.GridOptions
-keywords:
-  - grid
-  - hide
-  - show
-  - toolsgrid
-  - imodeldoc2
-  - model
-  - doc2
-  - tools
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ToolsGrid
@@ -36,16 +18,13 @@ Shows and hides the grid in this model document.
 ```csharp
 void ToolsGrid()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IDrawingDoc.ToggleGrid`
 - `IModelDoc2.GetGridSettings`
 - `IModelDoc2.GridOptions`
+- `IDrawingDoc.ToggleGrid`

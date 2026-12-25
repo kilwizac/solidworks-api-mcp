@@ -1,57 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ITriadManipulator",
-    "member": "SetColorRefAtIndex",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "Index",
-        "type": "System.Int32",
-        "description": "Control whose color to set as defined in swTriadManipulatorControlPoints_e"
-      },
-      {
-        "name": "ColorRef",
-        "type": "System.Int32",
-        "description": "COLORREF value"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "color",
-      "triad",
-      "setcolorrefatindex",
-      "itriadmanipulator",
-      "manipulator",
-      "ref",
-      "index",
-      "int32",
-      "void"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "ITriadManipulator",
+  "member": "SetColorRefAtIndex",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "ITriadManipulator.SetColorRefAtIndex",
+ "description": "Sets the colors of the controls of a triad manipulator.",
+ "signature": "void SetColorRefAtIndex(System.Int32 Index, System.Int32 ColorRef)",
+ "parameters": [
+  {
+   "name": "Index",
+   "type": "System.Int32",
+   "description": "Control whose color to set as defined in swTriadManipulatorControlPoints_e"
   },
-  "title": "ITriadManipulator.SetColorRefAtIndex",
-  "description": "Sets the colors of the controls of a triad manipulator.",
-  "signature": "void SetColorRefAtIndex( \n   System.Int32\nIndex\n,\n   System.Int32\nColorRef\n)",
-  "parameters": [
-    {
-      "name": "Index",
-      "type": "System.Int32",
-      "description": "Control whose color to set as defined in swTriadManipulatorControlPoints_e"
-    },
-    {
-      "name": "ColorRef",
-      "type": "System.Int32",
-      "description": "COLORREF value"
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "ColorRef",
+   "type": "System.Int32",
+   "description": "COLORREF value"
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

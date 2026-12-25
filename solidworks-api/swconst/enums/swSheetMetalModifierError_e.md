@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSheetMetalModifierError_e
-description: Sheet metal feature data errors.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swSheetMetalModifierError_e

@@ -3,33 +3,10 @@ type: method
 interface: IModelDoc2
 member: ViewDisplayHiddengreyed
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ViewDisplayHiddenremoved
-  - IModelDoc2.ViewDisplayShaded
-  - IModelDoc2.ViewDisplayWireframe
-keywords:
-  - display
-  - hidden
-  - lines
-  - visible
-  - viewdisplayhiddengreyed
-  - imodeldoc2
-  - model
-  - doc2
-  - view
-  - hiddengreyed
-  - void
-  - vba
-  - vb
-  - net
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ViewDisplayHiddengreyed
@@ -41,23 +18,20 @@ Sets the current display mode to Hidden Lines Visible.
 ```csharp
 void ViewDisplayHiddengreyed()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 The hidden lines are shown in grey.
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Display Hidden Lines (VBA) (Display_Hidden_Lines_Example_VB.htm)
-- Display Hidden Lines (VB.NET) (Display_Hidden_Lines_Example_VBNET.htm)
-- Display Hidden Lines (C#) (Display_Hidden_Lines_Example_CSharp.htm)
+- [Display Hidden Lines (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Hidden_Lines_Example_VB.htm)
+- [Display Hidden Lines (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Hidden_Lines_Example_VBNET.htm)
+- [Display Hidden Lines (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Hidden_Lines_Example_CSharp.htm)
 
 ## See Also
 

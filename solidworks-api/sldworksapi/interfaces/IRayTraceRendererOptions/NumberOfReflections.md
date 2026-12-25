@@ -3,25 +3,11 @@ type: property
 interface: IRayTraceRendererOptions
 member: NumberOfReflections
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRayTraceRendererOptions.NumberOfRefractions
-keywords:
-  - numberofreflections
-  - iraytracerendereroptions
-  - ray
-  - trace
-  - renderer
-  - options
-  - number
-  - reflections
-  - int32
-readonly: null
+since_version: 2016 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRayTraceRendererOptions.NumberOfReflections
@@ -33,9 +19,6 @@ Gets or sets the number of reflections in the final render.
 ```csharp
 System.Int32 NumberOfReflections {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,10 +26,13 @@ None.
 
 ## Remarks
 
-This property is only available when
-IRayTraceRendererOptions::CustomRenderSettings
-is true.
+This property is only available when IRayTraceRendererOptions::CustomRenderSettings is true.
+
 The number of reflections impacts rendering performance, so only use a high number of reflections to correctly see objects in the rendering.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

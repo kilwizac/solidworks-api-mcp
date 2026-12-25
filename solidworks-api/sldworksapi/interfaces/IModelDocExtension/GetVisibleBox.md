@@ -3,46 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetVisibleBox
 returns: System.Boolean
-parameters:
-  -
-    name: UpperLeft
-    type: MathPoint
-    description: Upper-left point of the bounding box
-  -
-    name: LowerRight
-    type: MathPoint
-    description: Lower-right point of the bounding box
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.RemoveVisibleBox
-  - IModelDocExtension.SetVisibleBox
-keywords:
-  - bounding
-  - box
-  - parts
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - ipartdoc
-  - getvisiblebox
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - visible
-  - upper
-  - left
-  - math
-  - point
-  - lower
-  - right
-  - boolean
+since_version: 2007 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetVisibleBox
@@ -52,14 +16,9 @@ Gets the visible bounding box set by IModelDocExtension::SetVisibleBox for a par
 ## Signature
 
 ```csharp
-System.Boolean GetVisibleBox( 
-   out MathPoint
-UpperLeft
-,
-   out MathPoint
-LowerRight
-)
+System.Boolean GetVisibleBox(out MathPoint UpperLeft, out MathPoint LowerRight)
 ```
+
 ## Parameters
 
 - `UpperLeft` (MathPoint): Upper-left point of the bounding box
@@ -72,6 +31,10 @@ True if the bounding box was set, false if not
 ## Remarks
 
 SOLIDWORKS 2007 FCS, Revision Number 15.0
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

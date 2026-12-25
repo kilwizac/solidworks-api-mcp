@@ -3,33 +3,10 @@ type: method
 interface: ISketchPicture
 member: GetSize
 returns: void
-parameters:
-  -
-    name: Width
-    type: System.Double
-    description: Width of the picture in meters
-  -
-    name: Height
-    type: System.Double
-    description: Height of the picture in meters
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - ISketchPicture.SetSize
-keywords:
-  - getsize
-  - isketchpicture
-  - sketch
-  - picture
-  - size
-  - width
-  - double
-  - height
-  - void
+since_version: 2008 SP0
+categories: [features, sketches]
 ---
 
 # ISketchPicture.GetSize
@@ -39,26 +16,21 @@ Gets the size of the picture on the sketch.
 ## Signature
 
 ```csharp
-void GetSize( 
-   out System.Double
-Width
-,
-   out System.Double
-Height
-)
+void GetSize(out System.Double Width, out System.Double Height)
 ```
+
 ## Parameters
 
 - `Width` (System.Double): Width of the picture in meters
 - `Height` (System.Double): Height of the picture in meters
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2008 SP0 and later
 
 ## Examples
 
-- ISketchPicture (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPicture)
+- [ISketchPicture](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPicture.html)
 
 ## See Also
 

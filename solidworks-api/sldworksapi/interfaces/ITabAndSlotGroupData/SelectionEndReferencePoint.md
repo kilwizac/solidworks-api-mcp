@@ -3,28 +3,11 @@ type: property
 interface: ITabAndSlotGroupData
 member: SelectionEndReferencePoint
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related:
-  - ITabAndSlotGroupData.SelectionStartReferencePoint
-keywords:
-  - selectionendreferencepoint
-  - itabandslotgroupdata
-  - tab
-  - slot
-  - group
-  - data
-  - selection
-  - end
-  - reference
-  - point
-  - object
-readonly: null
+since_version: 2019 SP0
+categories: [features, selections]
+readonly: false
 ---
 
 # ITabAndSlotGroupData.SelectionEndReferencePoint
@@ -36,13 +19,14 @@ Gets or sets the end location of this Tab and Slot group.
 ```csharp
 System.Object SelectionEndReferencePoint {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IVertex or ISketchPoint
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## See Also
 

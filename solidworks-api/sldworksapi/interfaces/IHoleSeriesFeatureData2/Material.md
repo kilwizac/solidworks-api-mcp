@@ -3,24 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData2
 member: Material
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData2.BoltDiameter
-  - IHoleSeriesFeatureData2.BoltHeadDiameter
-  - IHoleSeriesFeatureData2.NutDiameter
-keywords:
-  - material
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - string
+since_version: 2014 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -33,9 +19,6 @@ Gets the name of the bolt material in this hole series.
 ```csharp
 System.String Material {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +28,13 @@ Bolt material name
 
 The material value is not available in the SOLIDWORKS Toolbox database.
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IHoleSeriesFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleSeriesFeatureData2)
+- [IHoleSeriesFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html)
 
 ## See Also
 

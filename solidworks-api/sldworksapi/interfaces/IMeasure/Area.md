@@ -3,24 +3,10 @@ type: property
 interface: IMeasure
 member: Area
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMeasure.TotalArea
-keywords:
-  - area
-  - imeasure
-  - measure
-  - double
-  - selected
-  - entities
-  - vb
-  - net
-  - vba
+since_version: 2008 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -33,19 +19,20 @@ Gets the area of the selected entity.
 ```csharp
 System.Double Area {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Area or -1 if this property is invalid for the selected entity
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Measure Selected Entities (C#) (Measure_Selected_Entities_Example_CSharp.htm)
-- Measure Selected Entities (VB.NET) (Measure_Selected_Entities_Example_VBNET.htm)
-- Measure Selected Entities (VBA) (Measure_Selected_Entities_Example_VB.htm)
+- [Measure Selected Entities (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Measure_Selected_Entities_Example_CSharp.htm)
+- [Measure Selected Entities (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Measure_Selected_Entities_Example_VBNET.htm)
+- [Measure Selected Entities (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Measure_Selected_Entities_Example_VB.htm)
 
 ## See Also
 

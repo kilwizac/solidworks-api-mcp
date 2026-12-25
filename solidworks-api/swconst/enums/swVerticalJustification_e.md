@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swVerticalJustification_e
-description: Dimension text vertical justifications.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swVerticalJustification_e

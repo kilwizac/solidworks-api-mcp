@@ -2,20 +2,11 @@
 type: method
 interface: IComponent
 member: IGetChildren
-returns: System.Intptr
-parameters: []
+returns: System.IntPtr
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - igetchildren
-  - icomponent
-  - component
-  - children
-  - intptr
+categories: [documents]
 ---
 
 # IComponent.IGetChildren
@@ -27,10 +18,3 @@ Obsolete. Superseded by IComponent2::iGetChildren.
 ```csharp
 System.IntPtr IGetChildren()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

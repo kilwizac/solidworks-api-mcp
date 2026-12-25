@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDraftAnalysisOptions_e
-description: Draft analysis options. Bitmask.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDraftAnalysisOptions_e

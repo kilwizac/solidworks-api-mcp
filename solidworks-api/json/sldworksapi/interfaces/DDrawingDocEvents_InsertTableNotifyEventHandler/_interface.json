@@ -1,17 +1,49 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_InsertTableNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies your program when a table has been inserted in a drawing.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_InsertTableNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_InsertTableNotifyEventHandler",
+ "description": "Notifies your program when a table has been inserted in a drawing.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_InsertTableNotifyEventHandler(TableAnnotation TableAnnotation, System.String TableType, System.String TemplatePath)",
+ "parameters": [
+  {
+   "name": "TableAnnotation",
+   "type": "TableAnnotation",
+   "description": "ITableAnnotation"
   },
-  "title": "DDrawingDocEvents_InsertTableNotifyEventHandler",
-  "description": "Notifies your program when a table has been inserted in a drawing.",
-  "common_members": []
+  {
+   "name": "TableType",
+   "type": "System.String",
+   "description": "Type of table as defined in swTableAnnotationType_e"
+  },
+  {
+   "name": "TemplatePath",
+   "type": "System.String",
+   "description": "Full path of template used to create this table"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingInsertTableNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notification When Inserting a Table in a Drawing Document (C#)",
+   "href": "Fire_Notification_When_Inserting_a_Table_in_a_Drawing_Document_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Notification When Inserting a Table in a Drawing Document (VB.NET)",
+   "href": "Fire_Notification_When_Inserting_a_Table_in_a_Drawing_Document_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notification When Inserting a Table in a Drawing Document (VBA)",
+   "href": "Fire_Notification_When_Inserting_a_Table_in_a_Drawing_Document_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

@@ -1,17 +1,14 @@
 ---
 type: enum
 name: swDetailingGtolMaterialConditionSymbolPlacement_e
-description: Tools &gt; System Options &gt; Document properties &gt; Annotations &gt; Geometric Tolerances &gt; Material Condition Symbol Placement.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDetailingGtolMaterialConditionSymbolPlacement_e
 
-Tools &gt; System Options &gt; Document properties &gt; Annotations &gt; Geometric Tolerances &gt; Material Condition Symbol Placement.
+Tools > System Options > Document properties > Annotations > Geometric Tolerances > Material Condition Symbol Placement.
 
 ## Values
 

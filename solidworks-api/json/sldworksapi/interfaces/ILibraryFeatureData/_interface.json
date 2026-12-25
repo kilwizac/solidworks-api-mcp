@@ -1,35 +1,35 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ILibraryFeatureData",
-    "inherits": null,
-    "description": "Allows access to library feature data.",
-    "member_count": 26,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "ConfigurationName",
-      "GetAllConfigurationNames",
-      "GetConfigurationCount",
-      "GetDimensions",
-      "GetDimensionsCount",
-      "GetPlacementPlane",
-      "GetPlacementPlane2"
-    ]
-  },
-  "title": "ILibraryFeatureData",
-  "description": "Allows access to library feature data.",
-  "common_members": [
-    "AccessSelections",
-    "ConfigurationName",
-    "GetAllConfigurationNames",
-    "GetConfigurationCount",
-    "GetDimensions",
-    "GetDimensionsCount",
-    "GetPlacementPlane",
-    "GetPlacementPlane2"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ILibraryFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ILibraryFeatureData",
+ "description": "Allows access to library feature data.",
+ "remarks": "See Library Features and LibraryFeatureData Objects.",
+ "examples": [
+  {
+   "title": "Get Library Feature Data (VBA)",
+   "href": "Get_Library_Feature_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get Library Feature Data (VB.NET)",
+   "href": "Get_Library_Feature_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Library Feature Data (C#)",
+   "href": "Get_Library_Feature_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

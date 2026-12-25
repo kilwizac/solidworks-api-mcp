@@ -3,24 +3,10 @@ type: method
 interface: IModelView
 member: DrawHighlightedItems
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - highlight
-  - draw
-  - redraw
-  - drawhighlighteditems
-  - imodelview
-  - model
-  - view
-  - highlighted
-  - items
-  - void
+categories: [ui]
 ---
 
 # IModelView.DrawHighlightedItems
@@ -32,13 +18,6 @@ Draws or redraws the highlighted items.
 ```csharp
 void DrawHighlightedItems()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 

@@ -1,36 +1,46 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISimulationMotorFeatureData",
-    "inherits": null,
-    "description": "Allows access to the data that defines linear or rotary motors in SOLIDWORKS Motion studies.",
-    "member_count": 20,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "features"
-    ],
-    "common_members": [
-      "ConstantSpeedMotor",
-      "DirectionReference",
-      "DistanceMotor",
-      "DriveType",
-      "Expression",
-      "ExternalState",
-      "GetInterpolatedValue",
-      "InterpolatedMotor"
-    ]
-  },
-  "title": "ISimulationMotorFeatureData",
-  "description": "Allows access to the data that defines linear or rotary motors in SOLIDWORKS Motion studies.",
-  "common_members": [
-    "ConstantSpeedMotor",
-    "DirectionReference",
-    "DistanceMotor",
-    "DriveType",
-    "Expression",
-    "ExternalState",
-    "GetInterpolatedValue",
-    "InterpolatedMotor"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISimulationMotorFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents",
+   "features"
   ]
+ },
+ "title": "ISimulationMotorFeatureData",
+ "description": "Allows access to the data that defines linear or rotary motors in SOLIDWORKS Motion studies.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Linear Motor Feature (VBA)",
+   "href": "Create_Linear_Motor_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Fire Events for External Output Time Step Changes (C#)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Events for External Output Time Step Changes (VB.NET)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Events for External Output Time Step Changes (VBA)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISimulationGravityFeatureData",
+  "ISimulation3DContactFeatureData",
+  "ISimulationDamperFeatureData",
+  "ISimulationForceFeatureData",
+  "ISimulationSpringFeatureData"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition",
+  "IMotionStudy.CreateFeature"
+ ]
 }

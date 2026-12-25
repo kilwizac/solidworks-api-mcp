@@ -3,21 +3,11 @@ type: property
 interface: ISplineHandle
 member: X
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISplineHandle.Y
-  - ISplineHandle.Z
-keywords:
-  - isplinehandle
-  - spline
-  - handle
-  - double
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISplineHandle.X
@@ -29,17 +19,18 @@ Gets or sets the x coordinate of the spline point.
 ```csharp
 System.Double X {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 x coordinate of the spline point
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- ISplineHandle (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplineHandle)
+- [ISplineHandle](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplineHandle.html)
 
 ## See Also
 

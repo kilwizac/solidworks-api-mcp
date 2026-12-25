@@ -1,36 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchPicture",
-    "inherits": null,
-    "description": "Provides access to pictures on sketches (i.e., .\nbmp\n, .\ngif\n, .\njpg\n, .\njpeg\n, .\ntif\n, and .\nwmf\n).",
-    "member_count": 14,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "sketches"
-    ],
-    "common_members": [
-      "Angle",
-      "Flip",
-      "Flipped",
-      "GetFeature",
-      "GetOrigin",
-      "GetPixelmap",
-      "GetPixelmapSize",
-      "GetPointOnSketchFromPixel"
-    ]
-  },
-  "title": "ISketchPicture",
-  "description": "Provides access to pictures on sketches (i.e., .\nbmp\n, .\ngif\n, .\njpg\n, .\njpeg\n, .\ntif\n, and .\nwmf\n).",
-  "common_members": [
-    "Angle",
-    "Flip",
-    "Flipped",
-    "GetFeature",
-    "GetOrigin",
-    "GetPixelmap",
-    "GetPixelmapSize",
-    "GetPointOnSketchFromPixel"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchPicture",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features",
+   "sketches"
   ]
+ },
+ "title": "ISketchPicture",
+ "description": "Provides access to pictures on sketches (i.e., .bmp, .gif, .jpg, .jpeg, .tif, and .wmf).",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Flip Sketch Picture (VBA)",
+   "href": "Flip_Sketch_Picture_Example_VB.htm"
+  },
+  {
+   "title": "Flip Sketch Picture (VB.NET)",
+   "href": "Flip_Sketch_Picture_Example_VBNET.htm"
+  },
+  {
+   "title": "Flip Sketch Picture (C#)",
+   "href": "Flip_Sketch_Picture_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetSpecificFeature2",
+  "ISketch.GetSketchPictures",
+  "ISketch.IGetSketchPictures",
+  "ISketchManager.InsertSketchPicture",
+  "IView.GetSketchPictures",
+  "IView.IGetSketchPictures"
+ ]
 }

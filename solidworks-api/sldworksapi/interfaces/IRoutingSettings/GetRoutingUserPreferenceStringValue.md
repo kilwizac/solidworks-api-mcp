@@ -3,36 +3,10 @@ type: method
 interface: IRoutingSettings
 member: GetRoutingUserPreferenceStringValue
 returns: System.String
-parameters:
-  -
-    name: UserPreference
-    type: System.Int32
-    description: User preference as defined in swUserPreferenceRoutingFileLocations_e
-  -
-    name: UseDefaultVal
-    type: System.Boolean
-    description: True to use the default, false to not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRoutingSettings.SetRoutingUserPreferenceStringValue
-keywords:
-  - getroutinguserpreferencestringvalue
-  - iroutingsettings
-  - routing
-  - settings
-  - user
-  - preference
-  - string
-  - value
-  - int32
-  - use
-  - default
-  - val
-  - boolean
+since_version: 2011 SP0
+categories: [ui]
 ---
 
 # IRoutingSettings.GetRoutingUserPreferenceStringValue
@@ -42,14 +16,9 @@ Gets the string value of the specified routing user preference.
 ## Signature
 
 ```csharp
-System.String GetRoutingUserPreferenceStringValue( 
-   System.Int32
-UserPreference
-,
-   System.Boolean
-UseDefaultVal
-)
+System.String GetRoutingUserPreferenceStringValue(System.Int32 UserPreference, System.Boolean UseDefaultVal)
 ```
+
 ## Parameters
 
 - `UserPreference` (System.Int32): User preference as defined in swUserPreferenceRoutingFileLocations_e
@@ -59,9 +28,13 @@ UseDefaultVal
 
 User preference
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- IRoutingSettings (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRoutingSettings)
+- [IRoutingSettings](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRoutingSettings.html)
 
 ## See Also
 

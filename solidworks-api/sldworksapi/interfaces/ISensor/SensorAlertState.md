@@ -3,27 +3,10 @@ type: property
 interface: ISensor
 member: SensorAlertState
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ISensor.SensorAlertEnabled
-  - ISensor.SensorAlertType
-  - ISensor.SensorAlertValue1
-  - ISensor.SensorAlertValue2
-keywords:
-  - sensoralertstate
-  - isensor
-  - sensor
-  - alert
-  - state
-  - boolean
-  - vb
-  - net
-  - vba
+since_version: 2009 SP2
+categories: [ui]
 readonly: true
 ---
 
@@ -36,23 +19,24 @@ Gets whether an alert is currently triggered for this sensor.
 ```csharp
 System.Boolean SensorAlertState {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if an alert is currently triggered for this sensor, false if not
 
+## Availability
+
+SOLIDWORKS 2009 SP2 and later
+
 ## Examples
 
-- Get and Set Sensor (C#) (Get_and_Set_Sensor_Example_CSharp.htm)
-- Get and Set Sensor (VB.NET) (Get_and_Set_Sensor_Example_VBNET.htm)
-- Get and Set Sensor (VBA) (Get_and_Set_Sensor_Example_VB.htm)
+- [Get and Set Sensor (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_CSharp.htm)
+- [Get and Set Sensor (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VBNET.htm)
+- [Get and Set Sensor (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VB.htm)
 
 ## See Also
 
-- `ISensor.SensorAlertEnabled`
 - `ISensor.SensorAlertType`
 - `ISensor.SensorAlertValue1`
 - `ISensor.SensorAlertValue2`
+- `ISensor.SensorAlertEnabled`

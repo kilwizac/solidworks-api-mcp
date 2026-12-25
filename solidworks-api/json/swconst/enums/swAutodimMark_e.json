@@ -1,37 +1,37 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swAutodimMark_e",
-    "description": "Selection mark values. Bitmask.",
-    "member_count": 4,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swAutodimMark_e",
-  "description": "Selection mark values. Bitmask.",
-  "values": [
-    {
-      "member": "swAutodimMarkEntities",
-      "value": "1",
-      "description": "Sketch entities to autodimension when swAutodimEntitiesSelected is passed as the entitiesToDimension argument to ISketch::AutoDimension2"
-    },
-    {
-      "member": "swAutodimMarkHorizontalDatum",
-      "value": "2",
-      "description": "Sketch entities to autodimension when swAutodimEntitiesSelected is passed as the entitiesToDimension argument to ISketch::AutoDimension2"
-    },
-    {
-      "member": "swAutodimMarkOriginDatum",
-      "value": "8",
-      "description": "Unique datum for the origin dimension scheme. Datum must be either a sketch point or a vertical sketch line."
-    },
-    {
-      "member": "swAutodimMarkVerticalDatum",
-      "value": "4",
-      "description": "Unique datum for the horizontal dimension scheme; datum must be either a sketch point or a vertical sketch line"
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swAutodimMark_e",
+  "docset": "swconst",
+  "member_count": 4,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swAutodimMark_e",
+ "description": "Selection mark values. Bitmask.",
+ "values": [
+  {
+   "member": "swAutodimMarkEntities",
+   "value": "1",
+   "description": "Sketch entities to autodimension when swAutodimEntitiesSelected is passed as the entitiesToDimension argument to ISketch::AutoDimension2"
+  },
+  {
+   "member": "swAutodimMarkHorizontalDatum",
+   "value": "2",
+   "description": "Sketch entities to autodimension when swAutodimEntitiesSelected is passed as the entitiesToDimension argument to ISketch::AutoDimension2"
+  },
+  {
+   "member": "swAutodimMarkOriginDatum",
+   "value": "8",
+   "description": "Unique datum for the origin dimension scheme. Datum must be either a sketch point or a vertical sketch line."
+  },
+  {
+   "member": "swAutodimMarkVerticalDatum",
+   "value": "4",
+   "description": "Unique datum for the horizontal dimension scheme; datum must be either a sketch point or a vertical sketch line"
+  }
+ ],
+ "remarks": "These values are passed by IModelDocExtension::SelectByID2.",
+ "related": []
 }

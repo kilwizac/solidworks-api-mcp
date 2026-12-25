@@ -3,23 +3,11 @@ type: property
 interface: ILoftFeatureData
 member: AdvancedSmoothing
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - advancedsmoothing
-  - iloftfeaturedata
-  - loft
-  - feature
-  - data
-  - advanced
-  - smoothing
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ILoftFeatureData.AdvancedSmoothing
@@ -31,10 +19,11 @@ Gets or sets whether to enable advanced smoothing for this loft feature.
 ```csharp
 System.Boolean AdvancedSmoothing {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True enables advanced smoothing, false disables it
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

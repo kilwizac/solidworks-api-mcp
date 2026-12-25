@@ -3,34 +3,10 @@ type: method
 interface: IModelDoc2
 member: BreakAllExternalReferences
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.GetExternalReferenceName
-  - IModelDoc2.IListAuxiliaryExternalFileReferences
-  - IModelDoc2.ListAuxiliaryExternalFileReferences
-  - IModelDoc2.ListAuxiliaryExternalFileReferencesCount
-  - IModelDoc2.LockAllExternalReferences
-  - IModelDocExtension.IListExternalFileReferences
-  - IModelDocExtension.ListExternalFileReferences
-  - IModelDocExtension.ListExternalFileReferencesCount
-  - IModelDocExtension.UpdateExternalFileReferences
-keywords:
-  - breakallexternalreferences
-  - imodeldoc2
-  - model
-  - doc2
-  - break
-  - all
-  - external
-  - references
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.BreakAllExternalReferences
@@ -42,13 +18,10 @@ Obsolete. Superseded by IModelDocExtension::BreakAllExternalReferences2.
 ```csharp
 void BreakAllExternalReferences()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
@@ -57,7 +30,7 @@ Unknown.
 - `IModelDoc2.ListAuxiliaryExternalFileReferences`
 - `IModelDoc2.ListAuxiliaryExternalFileReferencesCount`
 - `IModelDoc2.LockAllExternalReferences`
-- `IModelDocExtension.IListExternalFileReferences`
 - `IModelDocExtension.ListExternalFileReferences`
 - `IModelDocExtension.ListExternalFileReferencesCount`
+- `IModelDocExtension.IListExternalFileReferences`
 - `IModelDocExtension.UpdateExternalFileReferences`

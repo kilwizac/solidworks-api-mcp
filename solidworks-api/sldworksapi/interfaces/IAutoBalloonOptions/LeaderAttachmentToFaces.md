@@ -3,25 +3,11 @@ type: property
 interface: IAutoBalloonOptions
 member: LeaderAttachmentToFaces
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - geometry
-related: []
-keywords:
-  - leaderattachmenttofaces
-  - iautoballoonoptions
-  - auto
-  - balloon
-  - options
-  - leader
-  - attachment
-  - faces
-  - boolean
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions, geometry]
+readonly: false
 ---
 
 # IAutoBalloonOptions.LeaderAttachmentToFaces
@@ -33,9 +19,6 @@ Gets and sets whether to attach balloons to faces.
 ```csharp
 System.Boolean LeaderAttachmentToFaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,10 +26,12 @@ True to attach balloons to faces; false to attach balloons to edges
 
 ## Remarks
 
-See the SOLIDWORKS Help for additional details about
-autoballoons
-.
+See the SOLIDWORKS Help for additional details about autoballoons.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- IAutoBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAutoBalloonOptions)
+- [IAutoBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IAutoBalloonOptions.html)

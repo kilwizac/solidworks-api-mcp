@@ -3,27 +3,10 @@ type: method
 interface: IComponent2
 member: GetMates
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - mates
-  - see
-  - also
-  - imate2
-  - inplace
-  - imateinplace
-  - getmates
-  - icomponent2
-  - component2
-  - object
-  - vb
-  - net
-  - vba
+since_version: 2010 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.GetMates
@@ -35,9 +18,6 @@ Gets the mates for this component.
 ```csharp
 System.Object GetMates()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,8 +27,12 @@ Array of mates (either IMate2 objects or IMateInPlace objects)
 
 This method eliminates iterating through the list of mates, which can adversely affect performance when the list of mates is long.
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Get Mates (VB.NET) (Get_Mates_Example_VBNET.htm)
-- Get Mates (VBA) (Get_Mates_Example_VB.htm)
-- Get Mates (C#) (Get_Mates_Example_CSharp.htm)
+- [Get Mates (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mates_Example_VBNET.htm)
+- [Get Mates (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mates_Example_VB.htm)
+- [Get Mates (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mates_Example_CSharp.htm)

@@ -1,31 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISecondaryMemberSupportPlaneFeatureData",
-    "inherits": null,
-    "description": "Allows access to a secondary structure system member that is created on a plane between primary structure system member pairs.",
-    "member_count": 6,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "GetIntersectingObjectTypes",
-      "GetIntersectingPlanesAndFaces",
-      "GetMemberPairs",
-      "SetIntersectingPlanesAndFaces",
-      "SetMemberPairs",
-      "UnChainMemberPairs"
-    ]
-  },
-  "title": "ISecondaryMemberSupportPlaneFeatureData",
-  "description": "Allows access to a secondary structure system member that is created on a plane between primary structure system member pairs.",
-  "common_members": [
-    "GetIntersectingObjectTypes",
-    "GetIntersectingPlanesAndFaces",
-    "GetMemberPairs",
-    "SetIntersectingPlanesAndFaces",
-    "SetMemberPairs",
-    "UnChainMemberPairs"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISecondaryMemberSupportPlaneFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ISecondaryMemberSupportPlaneFeatureData",
+ "description": "Allows access to a secondary structure system member that is created on a plane between primary structure system member pairs.",
+ "remarks": "See the IStructureSystemFolder Remarks.\n\nFor more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Secondary Member PropertyManager topic.",
+ "examples": [
+  {
+   "title": "ISecondaryMemberBetweenPointsFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ISecondaryStructuralMemberFeatureData",
+  "IStructureSystemMemberFeatureData"
+ ]
 }

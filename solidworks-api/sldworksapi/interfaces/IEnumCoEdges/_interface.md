@@ -1,31 +1,26 @@
 ---
 type: interface
 interface: IEnumCoEdges
-inherits: null
-description: Allows access to a
-coedges
-enumeration.
-member_count: 4
 docset: sldworksapi
-categories:
-  - core
-  - geometry
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: false
+since_version: unknown
+categories: [core, geometry]
 ---
 
 # IEnumCoEdges
 
-Allows access to a
-coedges
-enumeration.
+Allows access to a coedges enumeration.
 
-## Common Members
+## Remarks
 
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+For use in in-process DLLs only.
+
+## Examples
+
+- [Enumerate Bodies (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Enumerate_Bodies_Example_CPlusPlus_COM.htm)
+
+## Accessors
+
+- `IEdge.EnumCoEdges`
+- `IEnumCoEdges.Clone`
+- `ILoop2.EnumCoEdges`

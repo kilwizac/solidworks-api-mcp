@@ -3,34 +3,10 @@ type: method
 interface: IModelDoc2
 member: ISetNextSelectionGroupId
 returns: void
-parameters:
-  -
-    name: ID
-    type: System.Int32
-    description: Group ID
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - selections
-  - ui
-related: []
-keywords:
-  - selection
-  - see
-  - also
-  - iselectionmgr
-  - group
-  - id
-  - isetnextselectiongroupid
-  - imodeldoc2
-  - model
-  - doc2
-  - next
-  - int32
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, selections, ui]
 ---
 
 # IModelDoc2.ISetNextSelectionGroupId
@@ -40,15 +16,13 @@ Sets the group ID for all remaining selections.
 ## Signature
 
 ```csharp
-void ISetNextSelectionGroupId( 
-   System.Int32
-ID
-)
+void ISetNextSelectionGroupId(System.Int32 ID)
 ```
+
 ## Parameters
 
 - `ID` (System.Int32): Group ID
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

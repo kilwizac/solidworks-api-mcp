@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_DimensionChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a dimension is changed through the\nDimension\ndialog.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions",
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_DimensionChangeNotifyEventHandler",
-  "description": "Fired when a dimension is changed through the\nDimension\ndialog.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_DimensionChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "dimensions",
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_DimensionChangeNotifyEventHandler",
+ "description": "Fired when a dimension is changed through the Dimension dialog.",
+ "signature": "public delegate System.Int32 DPartDocEvents_DimensionChangeNotifyEventHandler(System.Object displayDim)",
+ "parameters": [
+  {
+   "name": "displayDim",
+   "type": "System.Object",
+   "description": "Display dimension that changed"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartDimensionChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

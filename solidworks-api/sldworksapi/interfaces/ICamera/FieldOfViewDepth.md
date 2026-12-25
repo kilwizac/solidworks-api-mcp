@@ -3,44 +3,24 @@ type: property
 interface: ICamera
 member: FieldOfViewDepth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - ui
-related:
-  - ICamera.FieldOfViewAngle
-  - ICamera.FieldOfViewHeight
-  - ICamera.Perspective
-keywords:
-  - fieldofviewdepth
-  - icamera
-  - camera
-  - field
-  - view
-  - depth
-  - double
-  - insert
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2006 SP0
+categories: [features, ui]
+readonly: false
 ---
 
 # ICamera.FieldOfViewDepth
 
 Gets the camera's depth of the field of view.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Double FieldOfViewDepth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,11 +30,15 @@ Camera's depth of the field of view
 
 This property is only meaningful for a perspective camera.
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Insert Camera (C#) (Insert_Camera_Example_CSharp.htm)
-- Insert Camera (VB.NET) (Insert_Camera_Example_VBNET.htm)
-- Insert Camera (VBA) (Insert_Camera_Example_VB.htm)
+- [Insert Camera (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_CSharp.htm)
+- [Insert Camera (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_VBNET.htm)
+- [Insert Camera (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_VB.htm)
 
 ## See Also
 

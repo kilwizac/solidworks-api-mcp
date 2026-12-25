@@ -1,0 +1,13 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Old Style MFC Extension Add-ins and Resources",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Old Style MFC Extension Add-ins and Resources",
+ "body": "Old style MFC extension DLLs register resources in the SOLIDWORKS resource table. To avoid conflicts with SOLIDWORKS resources and to ensure that your add-in's resource IDs are unique, do a resource switch before loading any add-in resources.\n\n## SwitchToAddinResource.h\n\nclass CSwitchToAddinResource\n\n{\n\npublic:\n\nCSwitchToAddinResource ()\n\n{\n\nif (NULL != mAddinResourceHandle)\n\n{\n\niOldOne = AfxGetResourceHandle();\n\nAfxSetResourceHandle(mAddinResourceHandle);\n\n}\n\n}\n\n~CSwitchToAddinResource ()\n\n{\n\nif (NULL != mAddinResourceHandle)\n\n{\n\nAfxSetResourceHandle(iOldOne);\n\n}\n\n}\n\nprivate:\n\nHINSTANCE iOldOne;\n\nstatic HINSTANCE mAddinResourceHandle;\n\n};\n\n## Addin.cpp\n\nHINSTANCE CSwitchToAddinResource::mAddinResourceHandle = NULL;\n\nDllMain()\n\n{\n\nCSwitchToAddinResource::mAddinResourceHandle = hInstance; // or\n\nLoadLibrary(“AddinRes.dll”);\n\n}\n\nSomeResourceLoadingFunction()\n\n{\n\nCSwitchToAddinResource tmpAddinResources;\n\nCString s;\n\ns.LoadString(IDS_ADDIN_STRING);\n\n}",
+ "members": [],
+ "related": []
+}

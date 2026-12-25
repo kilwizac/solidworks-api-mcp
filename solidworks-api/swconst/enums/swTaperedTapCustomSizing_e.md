@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTaperedTapCustomSizing_e
-description: Custom sizing options for tapered tap elements of the Advanced Hole.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swTaperedTapCustomSizing_e

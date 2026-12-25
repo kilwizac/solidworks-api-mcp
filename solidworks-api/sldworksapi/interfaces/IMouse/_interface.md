@@ -1,24 +1,26 @@
 ---
 type: interface
 interface: IMouse
-inherits: null
-description: Allows access to the mouse in a model view.
-member_count: 3
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - MouseWheelXYZ
-  - Move
-  - MoveXYZ
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IMouse
 
 Allows access to the mouse in a model view.
 
-## Common Members
+## Remarks
 
-- `MouseWheelXYZ`
-- `Move`
-- `MoveXYZ`
+Events are implemented with delegates in the Microsoft .NET Framework. See the Overview topic for a list of delegates for this interface.
+
+## Examples
+
+- [Run SOLIDWORKS Commands and Synthesize Mouse Events (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_SOLIDWORKS_Commands_and_Synthesize_Mouse_Events_Example_VB.htm)
+- [Run SOLIDWORKS Commands and Synthesize Mouse Events (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_SolidWorks_Commands_and_Synthesize_Mouse_Events_Example_CSharp.htm)
+- [Run SOLIDWORKS Commands and Synthesize Mouse Events (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_SolidWorks_Commands_and_Synthesize_Mouse_Events_Example_VBNET.htm)
+
+## Accessors
+
+- `IModelView.GetMouse`

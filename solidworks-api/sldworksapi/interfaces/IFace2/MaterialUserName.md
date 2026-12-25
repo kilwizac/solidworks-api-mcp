@@ -3,27 +3,11 @@ type: property
 interface: IFace2
 member: MaterialUserName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-  - ui
-related:
-  - IFace2.MaterialIdName
-  - IModelDoc2.MaterialUserName
-  - IPartDoc.MaterialUserName
-keywords:
-  - material
-  - user
-  - name
-  - materialusername
-  - iface2
-  - face2
-  - string
-readonly: null
+since_version: 2001Plus SP0
+categories: [documents, geometry, ui]
+readonly: false
 ---
 
 # IFace2.MaterialUserName
@@ -35,9 +19,6 @@ Gets or sets the material name, which is visible to the user.
 ```csharp
 System.String MaterialUserName {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,6 +27,10 @@ Material user name property on the face
 ## Remarks
 
 This property is not supported for faces obtained from reference surface bodies.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

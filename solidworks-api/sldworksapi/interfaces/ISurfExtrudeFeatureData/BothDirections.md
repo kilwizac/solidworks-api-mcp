@@ -3,32 +3,11 @@ type: property
 interface: ISurfExtrudeFeatureData
 member: BothDirections
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfExtrudeFeatureData.D1CapEnd
-  - ISurfExtrudeFeatureData.D1DraftAngle
-  - ISurfExtrudeFeatureData.D1DraftOn
-  - ISurfExtrudeFeatureData.D1DraftOutward
-  - ISurfExtrudeFeatureData.D2CapEnd
-  - ISurfExtrudeFeatureData.D2DraftAngle
-  - ISurfExtrudeFeatureData.D2DraftOn
-  - ISurfExtrudeFeatureData.D2DraftOutward
-keywords:
-  - bothdirections
-  - isurfextrudefeaturedata
-  - surf
-  - extrude
-  - feature
-  - data
-  - both
-  - directions
-  - boolean
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # ISurfExtrudeFeatureData.BothDirections
@@ -40,9 +19,6 @@ Gets or sets whether this surface is extruded in both directions.
 ```csharp
 System.Boolean BothDirections {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,13 +26,15 @@ True extrudes the surface in both directions, false does not
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- ISurfExtrudeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData)
+- [ISurfExtrudeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData.html)
 
 ## See Also
 

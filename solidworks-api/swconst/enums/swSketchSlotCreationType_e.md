@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchSlotCreationType_e
-description: Sketch slot creation types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSketchSlotCreationType_e

@@ -3,42 +3,33 @@ type: property
 interface: IPMIDimensionItem
 member: Prefix
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - prefix
-  - ipmidimensionitem
-  - ipmi
-  - dimension
-  - item
-  - string
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIDimensionItem.Prefix
 
 Gets the prefix of this PMI dimension item.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.String Prefix {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Prefix
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

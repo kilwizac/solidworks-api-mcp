@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTreeControlItemType_e
-description: Tree control item types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTreeControlItemType_e

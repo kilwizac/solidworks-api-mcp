@@ -3,42 +3,10 @@ type: method
 interface: ISurface
 member: IntersectSurface
 returns: System.Boolean
-parameters:
-  -
-    name: OtherSurf
-    type: System.Object
-    description: Intersecting surface
-  -
-    name: CurveArray
-    type: System.Object
-    description: Array of curves
-  -
-    name: BoundsArray
-    type: System.Object
-    description: Array containing the curve bounds
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISurface.GetIntersectSurfaceCount
-  - ISurface.IIntersectSurface
-keywords:
-  - intersectsurface
-  - isurface
-  - surface
-  - intersect
-  - other
-  - surf
-  - object
-  - curve
-  - array
-  - bounds
-  - boolean
-  - intersecting
-  - faces
-  - vba
+since_version: 2001Plus SP0
+categories: [documents]
 ---
 
 # ISurface.IntersectSurface
@@ -48,17 +16,9 @@ Gets a surface-surface intersection.
 ## Signature
 
 ```csharp
-System.Boolean IntersectSurface( 
-   System.Object
-OtherSurf
-,
-   out System.Object
-CurveArray
-,
-   out System.Object
-BoundsArray
-)
+System.Boolean IntersectSurface(System.Object OtherSurf, out System.Object CurveArray, out System.Object BoundsArray)
 ```
+
 ## Parameters
 
 - `OtherSurf` (System.Object): Intersecting surface
@@ -69,11 +29,15 @@ BoundsArray
 
 True if successful, false if not
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Intersecting Faces (VBA) (Get_Intersecting_Faces_Example_VB.htm)
+- [Get Intersecting Faces (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Intersecting_Faces_Example_VB.htm)
 
 ## See Also
 
-- `ISurface.GetIntersectSurfaceCount`
 - `ISurface.IIntersectSurface`
+- `ISurface.GetIntersectSurfaceCount`

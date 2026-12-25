@@ -3,46 +3,10 @@ type: method
 interface: IBoundaryBossFeatureData
 member: GetTangentApplyToAll
 returns: System.Boolean
-parameters:
-  -
-    name: Direction
-    type: System.Int32
-    description: Direction as defined in swBoundaryBossDirection_e
-  -
-    name: GuideIndex
-    type: System.Int32
-    description: Index of the curve (see Remarks )
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBoundaryBossFeatureData.GetGuideTangencyType
-  - IBoundaryBossFeatureData.GetTangentDirectionReversed
-  - IBoundaryBossFeatureData.GetTangentInfluence
-  - IBoundaryBossFeatureData.GetTangentLength
-  - IBoundaryBossFeatureData.MergeTangentFaces
-  - IBoundaryBossFeatureData.SetGuideTangencyType
-  - IBoundaryBossFeatureData.SetTangentApplyToAll
-  - IBoundaryBossFeatureData.SetTangentDirectionReversed
-  - IBoundaryBossFeatureData.SetTangentInfluence
-  - IBoundaryBossFeatureData.SetTangentLength
-keywords:
-  - gettangentapplytoall
-  - iboundarybossfeaturedata
-  - boundary
-  - boss
-  - feature
-  - data
-  - tangent
-  - apply
-  - all
-  - direction
-  - int32
-  - guide
-  - index
-  - boolean
+since_version: 2016 SP0
+categories: [features]
 ---
 
 # IBoundaryBossFeatureData.GetTangentApplyToAll
@@ -52,18 +16,13 @@ Gets whether one handle that controls all constraints for the entire profile is 
 ## Signature
 
 ```csharp
-System.Boolean GetTangentApplyToAll( 
-   System.Int32
-Direction
-,
-   System.Int32
-GuideIndex
-)
+System.Boolean GetTangentApplyToAll(System.Int32 Direction, System.Int32 GuideIndex)
 ```
+
 ## Parameters
 
 - `Direction` (System.Int32): Direction as defined in swBoundaryBossDirection_e
-- `GuideIndex` (System.Int32): Index of the curve (see Remarks )
+- `GuideIndex` (System.Int32): Index of the curve (see Remarks)
 
 ## Return Value
 
@@ -72,9 +31,12 @@ True if one handle that controls all constraints for the entire profile is displ
 ## Remarks
 
 This method is only available for a single-direction boundary feature.
-Call
-IBoundaryBossFeatureData::GetCurvesCount
-to get a valid range of values for GuideIndex.
+
+Call IBoundaryBossFeatureData::GetCurvesCount to get a valid range of values for GuideIndex.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 
@@ -82,9 +44,9 @@ to get a valid range of values for GuideIndex.
 - `IBoundaryBossFeatureData.GetTangentDirectionReversed`
 - `IBoundaryBossFeatureData.GetTangentInfluence`
 - `IBoundaryBossFeatureData.GetTangentLength`
-- `IBoundaryBossFeatureData.MergeTangentFaces`
 - `IBoundaryBossFeatureData.SetGuideTangencyType`
 - `IBoundaryBossFeatureData.SetTangentApplyToAll`
 - `IBoundaryBossFeatureData.SetTangentDirectionReversed`
 - `IBoundaryBossFeatureData.SetTangentInfluence`
 - `IBoundaryBossFeatureData.SetTangentLength`
+- `IBoundaryBossFeatureData.MergeTangentFaces`

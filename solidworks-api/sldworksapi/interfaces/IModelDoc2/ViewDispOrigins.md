@@ -3,28 +3,10 @@ type: method
 interface: IModelDoc2
 member: ViewDispOrigins
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - display
-  - origins
-  - origin
-  - show
-  - hide
-  - viewdisporigins
-  - imodeldoc2
-  - model
-  - doc2
-  - view
-  - disp
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ViewDispOrigins
@@ -36,10 +18,7 @@ Toggles the display of origins off and on.
 ```csharp
 void ViewDispOrigins()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

@@ -3,25 +3,11 @@ type: property
 interface: IDistanceMateFeatureData
 member: MaximumDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related:
-  - IDistanceMateFeatureData.Distance
-keywords:
-  - maximumdistance
-  - idistancematefeaturedata
-  - distance
-  - mate
-  - feature
-  - data
-  - maximum
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IDistanceMateFeatureData.MaximumDistance
@@ -33,9 +19,6 @@ Gets or sets the maximum distance of this limit distance mate.
 ```csharp
 System.Double MaximumDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,13 +26,15 @@ Maximum distance
 
 ## Remarks
 
-This property is valid only if
-IDistanceMateFeatureData::IsAdvancedMate
-is set to true.
+This property is valid only if IDistanceMateFeatureData::IsAdvancedMate is set to true.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IDistanceMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData)
+- [IDistanceMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData.html)
 
 ## See Also
 

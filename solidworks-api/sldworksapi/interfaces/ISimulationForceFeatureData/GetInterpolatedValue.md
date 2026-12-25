@@ -3,31 +3,10 @@ type: method
 interface: ISimulationForceFeatureData
 member: GetInterpolatedValue
 returns: System.Double
-parameters:
-  -
-    name: Time
-    type: System.Double
-    description: Time at which to get the interpolated value
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationForceFeatureData.FunctionInterpolatedValues
-  - ISimulationForceFeatureData.InterpolationScheme
-keywords:
-  - getinterpolatedvalue
-  - isimulationforcefeaturedata
-  - simulation
-  - force
-  - feature
-  - data
-  - interpolated
-  - value
-  - time
-  - double
+since_version: 2009 SP0
+categories: [documents, features]
 ---
 
 # ISimulationForceFeatureData.GetInterpolatedValue
@@ -37,11 +16,9 @@ Gets the interpolated value at the specified time for this Force feature.
 ## Signature
 
 ```csharp
-System.Double GetInterpolatedValue( 
-   System.Double
-Time
-)
+System.Double GetInterpolatedValue(System.Double Time)
 ```
+
 ## Parameters
 
 - `Time` (System.Double): Time at which to get the interpolated value
@@ -50,7 +27,11 @@ Time
 
 Interpolated value
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `ISimulationForceFeatureData.FunctionInterpolatedValues`
 - `ISimulationForceFeatureData.InterpolationScheme`
+- `ISimulationForceFeatureData.FunctionInterpolatedValues`

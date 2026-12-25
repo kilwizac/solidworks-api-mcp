@@ -1,35 +1,54 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchBlockInstance",
-    "inherits": null,
-    "description": "Allows access to block instances.",
-    "member_count": 27,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "Angle",
-      "BlockToSketchTransform",
-      "Definition",
-      "DimensionDisplay",
-      "GetArrowHeadStyle",
-      "GetAttachedEntities",
-      "GetAttributeCount",
-      "GetAttributeValue"
-    ]
-  },
-  "title": "ISketchBlockInstance",
-  "description": "Allows access to block instances.",
-  "common_members": [
-    "Angle",
-    "BlockToSketchTransform",
-    "Definition",
-    "DimensionDisplay",
-    "GetArrowHeadStyle",
-    "GetAttachedEntities",
-    "GetAttributeCount",
-    "GetAttributeValue"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchBlockInstance",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchBlockInstance",
+ "description": "Allows access to block instances.",
+ "remarks": "Using this interface, you can:\n- get the block instance's block definition\n- get the sketch in which the block instance is present\n- Get or set the block instance's:\n  - Angle\n  - Attributes (notes that have tag names and that are not read-only)\n  - Layer\n  - Leader styles\n  - Name\n  - Position\n  - Scale\n  - Text display state\n- Get block instances on a drawing sheet format and edit the sheet format using IDrawingDoc::EditTempate and IModelDoc2::GetActiveSketch2 or IModelDoc2::IGetActiveSketch2, which gains access to the sketch that contains the block instances.\n\nSee Block Definitions and Block Instances for details.",
+ "examples": [
+  {
+   "title": "Get and Set Blocks Data in Any Document (VBA)",
+   "href": "Get_and_Set_Blocks_Data_in_Any_Document_Example_VB.htm"
+  },
+  {
+   "title": "Get Block Instance in Part or Assembly (VBA)",
+   "href": "Get_Block_Instance_in_Part_or_Assembly_Example_VB.htm"
+  },
+  {
+   "title": "Get Blocks in Drawing (VBA)",
+   "href": "Get_Blocks_in_Drawing_Example_VB.htm"
+  },
+  {
+   "title": "Create Block Definition and Insert Block Instance (C#)",
+   "href": "Create_Block_Definition_and_Insert_Block_Instance_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Block Definition and Insert Block Instance (VBA)",
+   "href": "Create_Block_Definition_and_Insert_Block_Instance_Example_VB.htm"
+  },
+  {
+   "title": "Create Block Definition and Insert Block Instance (VB.NET)",
+   "href": "Create_Block_Definition_and_Insert_Block_Instance_Example_VBNET.htm"
+  }
+ ],
+ "related": [
+  "ISketchBlockDefinition",
+  "ISketchManager"
+ ],
+ "accessors": [
+  "ILayer.GetItems",
+  "ISketch.GetSketchBlockInstances",
+  "ISketch.IGetSketchBlockInstances",
+  "ISketchBlockDefinition.GetInstances",
+  "ISketchBlockDefinition.IGetInstances",
+  "ISketchManager.ExplodeSketchBlockInstance",
+  "ISketchManager.InsertSketchBlockInstance"
+ ]
 }

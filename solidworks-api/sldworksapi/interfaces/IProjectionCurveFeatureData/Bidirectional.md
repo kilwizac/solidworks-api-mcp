@@ -3,22 +3,11 @@ type: property
 interface: IProjectionCurveFeatureData
 member: Bidirectional
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - bidirectional
-  - iprojectioncurvefeaturedata
-  - projection
-  - curve
-  - feature
-  - data
-  - boolean
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # IProjectionCurveFeatureData.Bidirectional
@@ -30,14 +19,15 @@ Gets or sets whether the sketch is projected bidirectionally.
 ```csharp
 System.Boolean Bidirectional {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if bidirectional, false if not
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IProjectionCurveFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IProjectionCurveFeatureData)
+- [IProjectionCurveFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IProjectionCurveFeatureData.html)

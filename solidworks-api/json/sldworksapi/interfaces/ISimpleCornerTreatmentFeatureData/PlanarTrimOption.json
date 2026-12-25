@@ -1,45 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISimpleCornerTreatmentFeatureData",
-    "member": "PlanarTrimOption",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "planartrimoption",
-      "isimplecornertreatmentfeaturedata",
-      "simple",
-      "corner",
-      "treatment",
-      "feature",
-      "data",
-      "planar",
-      "trim",
-      "option",
-      "int32",
-      "icornermanagementfolder"
-    ],
-    "readonly": null
-  },
-  "title": "ISimpleCornerTreatmentFeatureData.PlanarTrimOption",
-  "description": "Gets and sets the planar trim option for this simple corner treatment feature.",
-  "signature": "System.Int32 PlanarTrimOption {get; set;}",
-  "parameters": [],
-  "returns": "Planar trim option as defined by swCornerTreatmentPlanarTrimOptions_e",
-  "remarks": "This property is valid only if:\nISimpleCornerTreatmentFeatureData::CornerTreatmentTrimType\nis set to\nswCornerTreatmentTrimType_e\n.swCornerTreatmentTrim_PlanarTrim.\n-and -\nISimpleCornerTreatmentFeatureData::PlanarTrimToolType is set to\nswCornerTreatmentPlanarTrimToolType_e\n.swCornerTreatmentPlanarTrimTool_Automatic.",
-  "examples": [
-    {
-      "title": "ICornerManagementFolder",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISimpleCornerTreatmentFeatureData",
+  "member": "PlanarTrimOption",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2023 SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "ISimpleCornerTreatmentFeatureData.PlanarTrimOption",
+ "description": "Gets and sets the planar trim option for this simple corner treatment feature.",
+ "signature": "System.Int32 PlanarTrimOption {get; set;}",
+ "parameters": [],
+ "returns": "Planar trim option as defined by swCornerTreatmentPlanarTrimOptions_e",
+ "remarks": "This property is valid only if:\n- ISimpleCornerTreatmentFeatureData::CornerTreatmentTrimType is set to swCornerTreatmentTrimType_e.swCornerTreatmentTrim_PlanarTrim.\n\n-and -\n\n- ISimpleCornerTreatmentFeatureData::PlanarTrimToolType is set to swCornerTreatmentPlanarTrimToolType_e.swCornerTreatmentPlanarTrimTool_Automatic.",
+ "examples": [
+  {
+   "title": "ICornerManagementFolder",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html"
+  }
+ ],
+ "related": []
 }

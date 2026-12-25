@@ -3,27 +3,11 @@ type: property
 interface: IHemFeatureData
 member: Radius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - radius
-  - ihemfeaturedata
-  - hem
-  - feature
-  - data
-  - double
-  - all
-  - sheet
-  - metal
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # IHemFeatureData.Radius
@@ -35,16 +19,17 @@ Gets or sets the hem radius for tear drop and rolled hems only.
 ```csharp
 System.Double Radius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Hem radius
 
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
+
 ## Examples
 
-- Get All Sheet Metal Feature Data (VBA) (Get_All_Sheet_Metal_Feature_Data_Example_VB.htm)
-- Get All Sheet Metal Feature Data (VB.NET) (Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm)
-- Get All Sheet Metal Feature Data (C#) (Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm)
+- [Get All Sheet Metal Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VB.htm)
+- [Get All Sheet Metal Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm)
+- [Get All Sheet Metal Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm)

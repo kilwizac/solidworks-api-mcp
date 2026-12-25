@@ -3,26 +3,11 @@ type: property
 interface: IRayTraceRendererOptions
 member: CausticAmount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRayTraceRendererOptions.CausticQuality
-  - IRayTraceRendererOptions.DirectCaustics
-keywords:
-  - causticamount
-  - iraytracerendereroptions
-  - ray
-  - trace
-  - renderer
-  - options
-  - caustic
-  - amount
-  - int32
-readonly: null
+since_version: 2016 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRayTraceRendererOptions.CausticAmount
@@ -34,9 +19,6 @@ Gets or sets the maximum number of photons fired, which controls the amount of v
 ```csharp
 System.Int32 CausticAmount {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,6 +27,10 @@ Maximum number of photons fired
 ## Remarks
 
 Increasing the amount of photons fired creates sharper and clearer caustics but increases rendering time.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

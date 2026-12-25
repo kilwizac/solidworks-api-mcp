@@ -3,36 +3,11 @@ type: property
 interface: IWizardHoleFeatureData2
 member: MinorDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWizardHoleFeatureData2.MajorDiameter
-keywords:
-  - holes
-  - see
-  - also
-  - isimpleholefeaturedata2
-  - iwizardholefeaturedata2
-  - interfaces
-  - diameter
-  - tapered
-  - minordiameter
-  - wizard
-  - hole
-  - feature
-  - data2
-  - minor
-  - double
-  - create
-  - using
-  - sketch
-  - points
-  - vba
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData2.MinorDiameter
@@ -44,9 +19,6 @@ Gets or sets the Hole Wizard feature minor diameter for a tapered hole.
 ```csharp
 System.Double MinorDiameter {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -55,13 +27,16 @@ Minor diameter for a tapered hole
 ## Remarks
 
 This property is relevant only for swTapered and swTaperedDrilled holes.
-See
-Accessing Selections that Define Features
-for additional details.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Create Holes Using Hole Wizard and Sketch Points (VBA) (Create_Holes_using_Hole_Wizard_and_Sketch_Points_Example_VB.htm)
+- [Create Holes Using Hole Wizard and Sketch Points (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Holes_using_Hole_Wizard_and_Sketch_Points_Example_VB.htm)
 
 ## See Also
 

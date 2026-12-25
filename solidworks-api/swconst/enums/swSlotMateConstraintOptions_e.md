@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSlotMateConstraintOptions_e
-description: Slot mate constraint options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSlotMateConstraintOptions_e

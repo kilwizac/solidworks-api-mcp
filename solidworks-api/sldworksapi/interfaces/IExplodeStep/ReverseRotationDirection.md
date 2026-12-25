@@ -3,23 +3,11 @@ type: property
 interface: IExplodeStep
 member: ReverseRotationDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - reverserotationdirection
-  - iexplodestep
-  - explode
-  - step
-  - reverse
-  - rotation
-  - direction
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies]
+readonly: false
 ---
 
 # IExplodeStep.ReverseRotationDirection
@@ -31,9 +19,6 @@ Gets or sets whether to reverse the direction of rotation of components in this 
 ```csharp
 System.Boolean ReverseRotationDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,12 +26,12 @@ True to reverse the direction of rotation of components, false to not
 
 ## Remarks
 
-This property is valid only if
-IExplodeStep::ExplodeStepType
-is set to
-swAssemblyExplodeStepType_e
-.swAssemblyExplodeStepType_Translate.
+This property is valid only if IExplodeStep::ExplodeStepType is set to swAssemblyExplodeStepType_e.swAssemblyExplodeStepType_Translate.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep)
+- [IExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep.html)

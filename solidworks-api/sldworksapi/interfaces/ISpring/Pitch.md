@@ -3,25 +3,11 @@ type: property
 interface: ISpring
 member: Pitch
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISpring.EndingPitch
-  - ISpring.EndingRevolution
-  - ISpring.Height
-  - ISpring.Revolution
-  - ISpring.StartingPitch
-  - ISpring.StartingRevolution
-keywords:
-  - pitch
-  - ispring
-  - spring
-  - double
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.Pitch
@@ -33,19 +19,20 @@ Gets or sets the pitch of the spring.
 ```csharp
 System.Double Pitch {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pitch
 
+## Availability
+
+SOLIDWORKS 2005 SP1 and later
+
 ## See Also
 
-- `ISpring.EndingPitch`
-- `ISpring.EndingRevolution`
-- `ISpring.Height`
-- `ISpring.Revolution`
-- `ISpring.StartingPitch`
 - `ISpring.StartingRevolution`
+- `ISpring.StartingPitch`
+- `ISpring.Revolution`
+- `ISpring.Height`
+- `ISpring.EndingRevolution`
+- `ISpring.EndingPitch`

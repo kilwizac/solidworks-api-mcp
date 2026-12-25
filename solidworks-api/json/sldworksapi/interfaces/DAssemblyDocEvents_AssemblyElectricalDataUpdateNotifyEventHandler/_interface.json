@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_AssemblyElectricalDataUpdateNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the SOLIDWORKS Design software updates the electrical data.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_AssemblyElectricalDataUpdateNotifyEventHandler",
-  "description": "Fired when the SOLIDWORKS Design software updates the electrical data.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_AssemblyElectricalDataUpdateNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP4",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_AssemblyElectricalDataUpdateNotifyEventHandler",
+ "description": "Fired when the SOLIDWORKS Design software updates the electrical data.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_AssemblyElectricalDataUpdateNotifyEventHandler(System.Int32 saveType)",
+ "parameters": [
+  {
+   "name": "saveType",
+   "type": "System.Int32",
+   "description": "- 0 = All streams\n- 2 = From-To list stream\n- 3 = Segment data stream\n- 4 = Wire list stream"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyElectricalDataUpdateNotify to register for this notification.\n\nThird-party applications should handle this notification to reload the electrical data from the data streams when the SOLIDWORKS Design software writes to them. Currently, this event only occurs when a user exits a route.",
+ "examples": [],
+ "related": []
 }

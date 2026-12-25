@@ -3,36 +3,10 @@ type: property
 interface: IEquationMgr
 member: GlobalVariable
 returns: System.Boolean
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: 0-based index of the equation
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IEquationMgr.Equation
-  - IEquationMgr.GetCount
-  - IEquationMgr.Value
-keywords:
-  - equation
-  - see
-  - also
-  - iequationmgr
-  - global
-  - variable
-  - globalvariable
-  - mgr
-  - index
-  - int32
-  - boolean
-  - values
-  - vb
-  - net
-  - vba
+since_version: 2016 SP4
+categories: [documents]
 readonly: true
 ---
 
@@ -43,11 +17,9 @@ Gets whether the equation at the specified index is a global variable.
 ## Signature
 
 ```csharp
-System.Boolean GlobalVariable( 
-   System.Int32
-Index
-) {get;}
+System.Boolean GlobalVariable(System.Int32 Index) {get;}
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): 0-based index of the equation
@@ -56,14 +28,18 @@ Index
 
 True if the equation at the specified index is a global variable, false if not
 
+## Availability
+
+SOLIDWORKS 2016 SP4 and later
+
 ## Examples
 
-- Get Equation Values (C#) (Get_Equation_Values_Example_CSharp.htm)
-- Get Equation Values (VB.NET) (Get_Equation_Values_Example_VBNET.htm)
-- Get Equation Values (VBA) (Get_Equation_Values_Example_VB.htm)
+- [Get Equation Values (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Equation_Values_Example_CSharp.htm)
+- [Get Equation Values (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Equation_Values_Example_VBNET.htm)
+- [Get Equation Values (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Equation_Values_Example_VB.htm)
 
 ## See Also
 
-- `IEquationMgr.Equation`
 - `IEquationMgr.GetCount`
+- `IEquationMgr.Equation`
 - `IEquationMgr.Value`

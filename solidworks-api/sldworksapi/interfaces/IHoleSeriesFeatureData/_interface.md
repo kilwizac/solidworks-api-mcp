@@ -1,38 +1,22 @@
 ---
 type: interface
 interface: IHoleSeriesFeatureData
-inherits: null
-description: Obsolete. Superseded by
-IHoleSeriesFeatureData2
-.
-member_count: 27
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BoltDiameter
-  - BoltHeadDiameter
-  - EndFace
-  - FastenerBottomHoleType
-  - FastenerDefaultUnits
-  - FastenerHoleCount
-  - FastenerTopHoleType
+deprecated: true
+since_version: unknown
+categories: [features]
 ---
 
 # IHoleSeriesFeatureData
 
-Obsolete. Superseded by
-IHoleSeriesFeatureData2
-.
+Obsolete. Superseded by IHoleSeriesFeatureData2.
 
-## Common Members
+## See Also
 
-- `AccessSelections`
-- `BoltDiameter`
-- `BoltHeadDiameter`
-- `EndFace`
-- `FastenerBottomHoleType`
-- `FastenerDefaultUnits`
-- `FastenerHoleCount`
-- `FastenerTopHoleType`
+- `IFeature.ModifyDefinition`
+- `IFeature.IModifyDefinition2`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

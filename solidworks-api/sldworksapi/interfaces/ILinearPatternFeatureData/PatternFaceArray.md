@@ -3,28 +3,11 @@ type: property
 interface: ILinearPatternFeatureData
 member: PatternFaceArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ILinearPatternFeatureData.GetPatternFaceCount
-  - ILinearPatternFeatureData.IGetPatternFaceArray
-  - ILinearPatternFeatureData.ISetPatternFaceArray
-keywords:
-  - patternfacearray
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - face
-  - array
-  - object
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ILinearPatternFeatureData.PatternFaceArray
@@ -36,9 +19,6 @@ Gets or sets the seed faces for this linear pattern feature.
 ```csharp
 System.Object PatternFaceArray {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,12 +26,13 @@ Array of faces to pattern
 
 ## Remarks
 
-This property is valid only if
-ILinearPatternFeatureData::BodyPattern
-is false.
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+This property is valid only if ILinearPatternFeatureData::BodyPattern is false.
+
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

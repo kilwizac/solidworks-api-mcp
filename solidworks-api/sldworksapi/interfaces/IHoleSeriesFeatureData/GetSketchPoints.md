@@ -3,26 +3,10 @@ type: method
 interface: IHoleSeriesFeatureData
 member: GetSketchPoints
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - IHoleSeriesFeatureData.GetSketchPointsCount
-  - IHoleSeriesFeatureData.IGetSketchPoints
-keywords:
-  - getsketchpoints
-  - iholeseriesfeaturedata
-  - hole
-  - series
-  - feature
-  - data
-  - sketch
-  - points
-  - object
+since_version: 2008 SP0
+categories: [features, sketches]
 ---
 
 # IHoleSeriesFeatureData.GetSketchPoints
@@ -34,15 +18,16 @@ Obsolete. Superseded by IHoleSeriesFeatureData2::GetSketchPoints.
 ```csharp
 System.Object GetSketchPoints()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Center-hole sketch points
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
-- `IHoleSeriesFeatureData.GetSketchPointsCount`
 - `IHoleSeriesFeatureData.IGetSketchPoints`
+- `IHoleSeriesFeatureData.GetSketchPointsCount`

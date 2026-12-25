@@ -3,23 +3,10 @@ type: property
 interface: ICosmeticWeldBeadFolder
 member: TotalNumber
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - totalnumber
-  - icosmeticweldbeadfolder
-  - cosmetic
-  - weld
-  - bead
-  - folder
-  - total
-  - number
-  - double
+since_version: 2013 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -32,14 +19,15 @@ Gets the total number of welds.
 ```csharp
 System.Double TotalNumber {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Total number of welds
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## Examples
 
-- ICosmeticWeldBeadFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFolder)
+- [ICosmeticWeldBeadFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFolder.html)

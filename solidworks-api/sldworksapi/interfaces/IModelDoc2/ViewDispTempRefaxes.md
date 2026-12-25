@@ -3,38 +3,10 @@ type: method
 interface: IModelDoc2
 member: ViewDispTempRefaxes
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ViewDispRefPoints
-  - IModelDoc2.ViewDispRefaxes
-  - IModelDoc2.ViewDispRefplanes
-keywords:
-  - display
-  - reference
-  - axes
-  - axis
-  - see
-  - irefaxis
-  - irefaxisfeaturedata
-  - interfaces
-  - show
-  - hide
-  - viewdisptemprefaxes
-  - imodeldoc2
-  - model
-  - doc2
-  - view
-  - disp
-  - temp
-  - refaxes
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ViewDispTempRefaxes
@@ -46,16 +18,13 @@ Toggles the display of temporary reference axes on and off.
 ```csharp
 void ViewDispTempRefaxes()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IModelDoc2.ViewDispRefPoints`
 - `IModelDoc2.ViewDispRefaxes`
 - `IModelDoc2.ViewDispRefplanes`
+- `IModelDoc2.ViewDispRefPoints`

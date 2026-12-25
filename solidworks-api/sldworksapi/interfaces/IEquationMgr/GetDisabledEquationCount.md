@@ -3,30 +3,10 @@ type: method
 interface: IEquationMgr
 member: GetDisabledEquationCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IEquationMgr.Disabled
-  - IEquationMgr.Equation
-  - IEquationMgr.GetCount
-keywords:
-  - equation
-  - see
-  - also
-  - iequationmgr
-  - disabled
-  - getdisabledequationcount
-  - mgr
-  - count
-  - int32
-  - disable
-  - vb
-  - net
-  - vba
+since_version: 2017 SP0
+categories: [documents]
 ---
 
 # IEquationMgr.GetDisabledEquationCount
@@ -38,22 +18,23 @@ Gets the number of disabled equations in the model.
 ```csharp
 System.Int32 GetDisabledEquationCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of disabled equations in the model
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## Examples
 
-- Disable Equation (C#) (Disable_Equation_Example_CSharp.htm)
-- Disable Equation (VB.NET) (Disable_Equation_Example_VBNET.htm)
-- Disable Equation (VBA) (Disable_Equation_Example_VB.htm)
+- [Disable Equation (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Disable_Equation_Example_CSharp.htm)
+- [Disable Equation (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Disable_Equation_Example_VBNET.htm)
+- [Disable Equation (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Disable_Equation_Example_VB.htm)
 
 ## See Also
 
 - `IEquationMgr.Disabled`
-- `IEquationMgr.Equation`
 - `IEquationMgr.GetCount`
+- `IEquationMgr.Equation`

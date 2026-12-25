@@ -3,24 +3,11 @@ type: property
 interface: IBaseFlangeFeatureData
 member: SymmetricThickness
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - symmetricthickness
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - symmetric
-  - thickness
-  - boolean
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBaseFlangeFeatureData.SymmetricThickness
@@ -32,10 +19,11 @@ Gets or sets whether to symmetrically thicken this bi-directional base flange fe
 ```csharp
 System.Boolean SymmetricThickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to thicken symmetrically, false to not
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later

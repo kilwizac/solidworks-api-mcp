@@ -3,33 +3,10 @@ type: method
 interface: IDesignTable
 member: GetVisibleTopRowNumber
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IDesignTable.AddRow
-  - IDesignTable.GetRowCount
-  - IDesignTable.GetStartRowNumber
-  - IDesignTable.GetTotalRowCount
-  - IDesignTable.GetVisibleRowCount
-  - IDesignTable.RowHidden
-keywords:
-  - getvisibletoprownumber
-  - idesigntable
-  - design
-  - table
-  - visible
-  - top
-  - row
-  - number
-  - int32
-  - microsoft
-  - excel
-  - worksheet
-  - vba
+since_version: 2004 SP0
+categories: [documents]
 ---
 
 # IDesignTable.GetVisibleTopRowNumber
@@ -41,17 +18,18 @@ Gets the number of the topmost visible row.
 ```csharp
 System.Int32 GetVisibleTopRowNumber()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of the topmost visible row
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Microsoft Excel Design Table Worksheet (VBA) (Get_Excel_Design_Table_Worksheet_Example_VB.htm)
+- [Get Microsoft Excel Design Table Worksheet (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Excel_Design_Table_Worksheet_Example_VB.htm)
 
 ## See Also
 

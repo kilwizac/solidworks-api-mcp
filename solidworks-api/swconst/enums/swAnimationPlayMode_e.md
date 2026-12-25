@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAnimationPlayMode_e
-description: Modes to play animations.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swAnimationPlayMode_e

@@ -3,20 +3,10 @@ type: method
 interface: IRenderMaterial
 member: GetDSPBRMaterial
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - getdspbrmaterial
-  - irendermaterial
-  - render
-  - material
-  - dspbr
-  - object
+since_version: 2026 SP0
+categories: [ui]
 ---
 
 # IRenderMaterial.GetDSPBRMaterial
@@ -28,9 +18,6 @@ Gets the DSPBRMaterial object.
 ```csharp
 System.Object GetDSPBRMaterial()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,6 +25,8 @@ IDSPBRMaterial
 
 ## Remarks
 
-This method is valid only if
-IRenderMaterial::HasDSPBRProperties
-is true.
+This method is valid only if IRenderMaterial::HasDSPBRProperties is true.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

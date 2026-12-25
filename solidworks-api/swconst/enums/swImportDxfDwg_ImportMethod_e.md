@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImportDxfDwg_ImportMethod_e
-description: DXF/DWG import methods.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swImportDxfDwg_ImportMethod_e

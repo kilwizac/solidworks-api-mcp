@@ -3,21 +3,10 @@ type: method
 interface: IWeldBead
 member: GetNext
 returns: WeldBead
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IView.GetFirstWeldBead
-  - IWeldBead.GetAnnotation
-keywords:
-  - getnext
-  - iweldbead
-  - weld
-  - bead
-  - next
+since_version: 2005 SP0
+categories: [dimensions]
 ---
 
 # IWeldBead.GetNext
@@ -29,17 +18,18 @@ Gets the next weld bead annotation in the drawing view.
 ```csharp
 WeldBead GetNext()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Next weld bead
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- IWeldBead (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldBead)
+- [IWeldBead](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldBead.html)
 
 ## See Also
 

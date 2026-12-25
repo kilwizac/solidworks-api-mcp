@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMoveCopyError_e
-description: Move/copy errors.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMoveCopyError_e

@@ -3,21 +3,11 @@ type: property
 interface: ILoftFeatureData
 member: Close
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - close
-  - iloftfeaturedata
-  - loft
-  - feature
-  - data
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ILoftFeatureData.Close
@@ -29,10 +19,11 @@ Gets or sets whether to close this loft feature.
 ```csharp
 System.Boolean Close {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True for closed loft features, false for open
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

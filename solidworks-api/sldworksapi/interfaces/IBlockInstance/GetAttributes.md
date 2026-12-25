@@ -3,20 +3,10 @@ type: method
 interface: IBlockInstance
 member: GetAttributes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getattributes
-  - iblockinstance
-  - block
-  - instance
-  - attributes
-  - object
+categories: [documents]
 ---
 
 # IBlockInstance.GetAttributes
@@ -28,10 +18,3 @@ Obsolete. Superseded by ISketchBlockInstance::GetAttributes.
 ```csharp
 System.Object GetAttributes()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

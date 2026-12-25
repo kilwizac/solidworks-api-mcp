@@ -3,26 +3,11 @@ type: property
 interface: ISurfaceRadiateFeatureData
 member: PropagateToTangentFaces
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - propagatetotangentfaces
-  - isurfaceradiatefeaturedata
-  - surface
-  - radiate
-  - feature
-  - data
-  - propagate
-  - tangent
-  - faces
-  - boolean
-readonly: null
+since_version: 2001Plus SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # ISurfaceRadiateFeatureData.PropagateToTangentFaces
@@ -34,9 +19,6 @@ Gets or sets whether to propagate the tangent faces of this surface radiate feat
 ```csharp
 System.Boolean PropagateToTangentFaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,10 +26,12 @@ True continues the surface to tangent faces, false does not continue the surface
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
 
 ## Examples
 
-- ISurfaceRadiateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData)
+- [ISurfaceRadiateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData.html)

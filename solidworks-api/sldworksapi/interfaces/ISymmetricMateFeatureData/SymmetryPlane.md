@@ -3,25 +3,11 @@ type: property
 interface: ISymmetricMateFeatureData
 member: SymmetryPlane
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - symmetryplane
-  - isymmetricmatefeaturedata
-  - symmetric
-  - mate
-  - feature
-  - data
-  - symmetry
-  - plane
-  - object
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # ISymmetricMateFeatureData.SymmetryPlane
@@ -33,14 +19,15 @@ Gets or sets the symmetry plane of this symmetry mate.
 ```csharp
 System.Object SymmetryPlane {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Front, Top, or Right plane or IRefPlane
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- ISymmetricMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISymmetricMateFeatureData)
+- [ISymmetricMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISymmetricMateFeatureData.html)

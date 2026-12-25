@@ -3,23 +3,10 @@ type: property
 interface: IInterference
 member: Volume
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - volume
-  - iinterference
-  - interference
-  - double
-  - run
-  - detection
-  - vb
-  - net
-  - vba
+since_version: 2007 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -32,16 +19,17 @@ Gets the volume of the interference.
 ```csharp
 System.Double Volume {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Volume of the interference
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Run Interference Detection (C#) (Run_Interference_Detection_Example_CSharp.htm)
-- Run Interference Detection (VB.NET) (Run_Interference_Detection_Example_VBNET.htm)
-- Run Interference Detection (VBA) (Run_Interference_Detection_Example_VB.htm)
+- [Run Interference Detection (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_CSharp.htm)
+- [Run Interference Detection (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VBNET.htm)
+- [Run Interference Detection (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VB.htm)

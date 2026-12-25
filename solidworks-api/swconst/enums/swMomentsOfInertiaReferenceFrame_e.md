@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMomentsOfInertiaReferenceFrame_e
-description: Reference frames for moments of inertia mass properties.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMomentsOfInertiaReferenceFrame_e

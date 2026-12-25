@@ -3,27 +3,11 @@ type: property
 interface: IPunchTable
 member: CombineTags
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IPunchTable.CombineSameSize
-  - IPunchTable.TagStyle
-keywords:
-  - punch
-  - tables
-  - see
-  - also
-  - ipunchtable
-  - tags
-  - combinetags
-  - table
-  - combine
-  - boolean
-readonly: null
+since_version: 2012 SP0
+categories: [drawings]
+readonly: false
 ---
 
 # IPunchTable.CombineTags
@@ -35,15 +19,22 @@ Gets or sets whether to combine tags for punches having the same Punch ID.
 ```csharp
 System.Boolean CombineTags {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to combine tags, false to not (see Remarks )
+True to combine tags, false to not (see Remarks)
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
+## Examples
+
+- [Insert Punch Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Punch_Table_Example_VB.htm)
+- [Insert Punch Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Punch_Table_Example_VBNET.htm)
+- [Insert Punch Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Punch_Table_Example_CSharp.htm)
 
 ## See Also
 
-- `IPunchTable.CombineSameSize`
 - `IPunchTable.TagStyle`
+- `IPunchTable.CombineSameSize`

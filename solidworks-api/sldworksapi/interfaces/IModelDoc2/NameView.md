@@ -3,37 +3,10 @@ type: method
 interface: IModelDoc2
 member: NameView
 returns: void
-parameters:
-  -
-    name: VName
-    type: System.String
-    description: Name for the new view
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.DeleteNamedView
-  - IModelDoc2.ShowNamedView2
-  - IModelDocExtension.GetNamedViewRotation
-  - IModelDocExtension.IGetNamedViewRotation
-keywords:
-  - named
-  - views
-  - view
-  - see
-  - also
-  - iview
-  - nameview
-  - imodeldoc2
-  - model
-  - doc2
-  - name
-  - string
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.NameView
@@ -43,22 +16,20 @@ Creates a named view using the current view.
 ## Signature
 
 ```csharp
-void NameView( 
-   System.String
-VName
-)
+void NameView(System.String VName)
 ```
+
 ## Parameters
 
 - `VName` (System.String): Name for the new view
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IModelDoc2.DeleteNamedView`
 - `IModelDoc2.ShowNamedView2`
-- `IModelDocExtension.GetNamedViewRotation`
+- `IModelDoc2.DeleteNamedView`
 - `IModelDocExtension.IGetNamedViewRotation`
+- `IModelDocExtension.GetNamedViewRotation`

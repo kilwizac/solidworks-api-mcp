@@ -3,20 +3,10 @@ type: property
 interface: ITexture
 member: DecalType
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - decaltype
-  - itexture
-  - texture
-  - decal
-  - type
-  - boolean
+since_version: 2016 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -29,10 +19,11 @@ Gets whether the texture is a decal.
 ```csharp
 System.Boolean DecalType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the texture is a decal, false if not
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later

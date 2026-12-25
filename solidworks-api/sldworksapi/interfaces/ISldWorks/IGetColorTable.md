@@ -3,23 +3,10 @@ type: method
 interface: ISldWorks
 member: IGetColorTable
 returns: ColorTable
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.GetColorTable
-keywords:
-  - color
-  - table
-  - igetcolortable
-  - isldworks
-  - sld
-  - works
+since_version: 2001 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.IGetColorTable
@@ -31,13 +18,14 @@ Gets a color table from the SOLIDWORKS Design application.
 ```csharp
 ColorTable IGetColorTable()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Color table
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

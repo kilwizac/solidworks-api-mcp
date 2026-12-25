@@ -3,21 +3,10 @@ type: property
 interface: IMateEntity2
 member: ReferenceType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - referencetype
-  - imateentity2
-  - mate
-  - entity2
-  - reference
-  - type
-  - int32
+categories: [assemblies]
 readonly: true
 ---
 
@@ -30,10 +19,3 @@ Obsolete. Superseded by IMate2Entity::Reference2.
 ```csharp
 System.Int32 ReferenceType {get;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

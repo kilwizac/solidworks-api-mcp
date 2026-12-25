@@ -3,32 +3,10 @@ type: method
 interface: ISketchBlockDefinition
 member: GetNotes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchBlockDefinition.GetNoteCount
-  - ISketchBlockDefinition.IGetNotes
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - notes
-  - note
-  - inote
-  - getnotes
-  - sketch
-  - block
-  - definition
-  - object
-  - information
-  - vba
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchBlockDefinition.GetNotes
@@ -40,17 +18,18 @@ Gets the notes in this block definition.
 ```csharp
 System.Object GetNotes()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of notes
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get Block Information (VBA) (Get_Block_Information_Example_VB.htm)
+- [Get Block Information (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Block_Information_Example_VB.htm)
 
 ## See Also
 

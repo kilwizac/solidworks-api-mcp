@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRefAxisType_e
-description: Reference axis types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swRefAxisType_e

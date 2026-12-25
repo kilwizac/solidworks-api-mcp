@@ -3,45 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: ReorganizeComponents
 returns: System.Boolean
-parameters:
-  -
-    name: Source
-    type: System.Object
-    description: Array of selected components to more; all of the components must be at the same level in one parent assembly
-  -
-    name: Target
-    type: System.Object
-    description: Where to move the components, which can be a top-level assembly or sub-assembly anywhere at any level of the hierarchy
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler
-  - IAssemblyDoc.IReorganizeComponents
-  - IAssemblyDoc.ReorderComponents
-  - IAssemblyDoc.UngroupComponents
-  - IFeatureManager.GroupComponentInstances
-keywords:
-  - reorganize
-  - components
-  - see
-  - also
-  - icomponent2
-  - move
-  - assemblies
-  - iassemblydoc
-  - reorganizecomponents
-  - assembly
-  - doc
-  - source
-  - object
-  - target
-  - boolean
-  - vba
+since_version: 2009 SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.ReorganizeComponents
@@ -51,14 +16,9 @@ Reorganizes an assembly's structure by moving the selected components to the sel
 ## Signature
 
 ```csharp
-System.Boolean ReorganizeComponents( 
-   System.Object
-Source
-,
-   System.Object
-Target
-)
+System.Boolean ReorganizeComponents(System.Object Source, System.Object Target)
 ```
+
 ## Parameters
 
 - `Source` (System.Object): Array of selected components to more; all of the components must be at the same level in one parent assembly
@@ -72,14 +32,18 @@ True if the selected components were moved to the selected assembly or sub-assem
 
 See SOLIDWORKS Help for more information about reorganizing components and restructuring assemblies.
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Reorganize Components (VBA) (Reorganize_Components_Example_VB.htm)
+- [Reorganize Components (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Reorganize_Components_Example_VB.htm)
 
 ## See Also
 
-- `DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler`
 - `IAssemblyDoc.IReorganizeComponents`
 - `IAssemblyDoc.ReorderComponents`
-- `IAssemblyDoc.UngroupComponents`
+- `DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler`
 - `IFeatureManager.GroupComponentInstances`
+- `IAssemblyDoc.UngroupComponents`

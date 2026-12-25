@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGtolTolType_e
-description: Tolerance zone types in Gtol frame boxes.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swGtolTolType_e

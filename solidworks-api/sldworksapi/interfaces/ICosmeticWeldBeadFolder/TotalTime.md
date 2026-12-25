@@ -3,23 +3,10 @@ type: property
 interface: ICosmeticWeldBeadFolder
 member: TotalTime
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - totaltime
-  - icosmeticweldbeadfolder
-  - cosmetic
-  - weld
-  - bead
-  - folder
-  - total
-  - time
-  - double
+since_version: 2013 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -32,14 +19,15 @@ Gets the total welding time.
 ```csharp
 System.Double TotalTime {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Total welding time
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## Examples
 
-- ICosmeticWeldBeadFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFolder)
+- [ICosmeticWeldBeadFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFolder.html)

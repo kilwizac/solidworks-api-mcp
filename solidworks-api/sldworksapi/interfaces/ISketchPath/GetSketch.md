@@ -3,18 +3,10 @@ type: method
 interface: ISketchPath
 member: GetSketch
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getsketch
-  - isketchpath
-  - sketch
-  - path
+since_version: 2007 SP4
+categories: [sketches]
 ---
 
 # ISketchPath.GetSketch
@@ -26,10 +18,11 @@ Gets the sketch where this sketch path exists.
 ```csharp
 Sketch GetSketch()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch
+
+## Availability
+
+SOLIDWORKS 2007 SP4 and later

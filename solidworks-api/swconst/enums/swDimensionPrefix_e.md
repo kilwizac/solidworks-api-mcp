@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimensionPrefix_e
-description: Prefixes for PMI dimension annotations.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swDimensionPrefix_e

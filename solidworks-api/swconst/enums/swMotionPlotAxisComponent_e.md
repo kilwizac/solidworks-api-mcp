@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMotionPlotAxisComponent_e
-description: Types of motion study components.
-member_count: 17
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 17
+categories: [constants]
 ---
 
 # swMotionPlotAxisComponent_e

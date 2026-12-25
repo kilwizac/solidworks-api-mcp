@@ -3,20 +3,11 @@ type: property
 interface: ISketchHatch
 member: Angle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - angle
-  - isketchhatch
-  - sketch
-  - hatch
-  - double
-readonly: null
+since_version: 2000 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchHatch.Angle
@@ -28,9 +19,6 @@ Gets or sets the hatch angle.
 ```csharp
 System.Double Angle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,9 +26,12 @@ Hatch angle in radians
 
 ## Remarks
 
-If the hatch is not in the active drawing view, you must
-rebuild to see the hatch at its new angle.
+If the hatch is not in the active drawing view, you must rebuild to see the hatch at its new angle.
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## Examples
 
-- ISketchHatch (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchHatch)
+- [ISketchHatch](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchHatch.html)

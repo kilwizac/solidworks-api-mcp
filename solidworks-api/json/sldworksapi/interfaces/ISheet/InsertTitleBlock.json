@@ -1,71 +1,43 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISheet",
-    "member": "InsertTitleBlock",
-    "returns": "TitleBlock",
-    "parameters": [
-      {
-        "name": "Notes",
-        "type": "System.Object",
-        "description": "Array of notes or nothing (see Remarks )"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "drawings"
-    ],
-    "related": [
-      "ISheet.TitleBlock"
-    ],
-    "keywords": [
-      "inserttitleblock",
-      "isheet",
-      "sheet",
-      "insert",
-      "title",
-      "block",
-      "notes",
-      "object",
-      "new",
-      "existing",
-      "vb",
-      "net",
-      "vba"
-    ]
-  },
-  "title": "ISheet.InsertTitleBlock",
-  "description": "Inserts a title block into this drawing sheet.",
-  "signature": "TitleBlock InsertTitleBlock( \n   System.Object\nNotes\n)",
-  "parameters": [
-    {
-      "name": "Notes",
-      "type": "System.Object",
-      "description": "Array of notes or nothing (see Remarks )"
-    }
-  ],
-  "returns": "Title block",
-  "remarks": "The Notes parameter can contain one or more more notes or nothing. If the Notes parameter contains a note, or notes, then the note, or notes, is expected to be a Dispatch pointer, or pointers, to the\nINote\nobject, or objects, to include as part of the title block being created.\nOnly one title block can exist in a sheet.",
-  "examples": [
-    {
-      "title": "Get Notes from New or Existing Title Block (C#)",
-      "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_CSharp.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Get Notes from New or Existing Title Block (VB.NET)",
-      "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_VBNET.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Get Notes from New or Existing Title Block (VBA)",
-      "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_VB.htm",
-      "code_blocks": []
-    }
-  ],
-  "related": [
-    "ISheet.TitleBlock"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISheet",
+  "member": "InsertTitleBlock",
+  "returns": "TitleBlock",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "drawings"
   ]
+ },
+ "title": "ISheet.InsertTitleBlock",
+ "description": "Inserts a title block into this drawing sheet.",
+ "signature": "TitleBlock InsertTitleBlock(System.Object Notes)",
+ "parameters": [
+  {
+   "name": "Notes",
+   "type": "System.Object",
+   "description": "Array of notes or nothing (see Remarks)"
+  }
+ ],
+ "returns": "Title block",
+ "remarks": "The Notes parameter can contain one or more more notes or nothing. If the Notes parameter contains a note, or notes, then the note, or notes, is expected to be a Dispatch pointer, or pointers, to the INote object, or objects, to include as part of the title block being created.\n\nOnly one title block can exist in a sheet.",
+ "examples": [
+  {
+   "title": "Get Notes from New or Existing Title Block (C#)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Notes from New or Existing Title Block (VB.NET)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Notes from New or Existing Title Block (VBA)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISheet.TitleBlock"
+ ]
 }

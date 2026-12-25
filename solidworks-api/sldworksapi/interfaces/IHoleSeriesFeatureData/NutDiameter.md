@@ -3,26 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData
 member: NutDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData.BoltDiameter
-  - IHoleSeriesFeatureData.BoltHeadDiameter
-  - IHoleSeriesFeatureData.Material
-keywords:
-  - nutdiameter
-  - iholeseriesfeaturedata
-  - hole
-  - series
-  - feature
-  - data
-  - nut
-  - diameter
-  - double
+since_version: 2008 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -35,13 +19,14 @@ Obsolete. Superseded by IHoleSeriesFeatureData2::NutDiameter.
 ```csharp
 System.Double NutDiameter {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Diameter of nut
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

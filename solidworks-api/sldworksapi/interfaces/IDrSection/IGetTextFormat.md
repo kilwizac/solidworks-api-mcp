@@ -3,28 +3,10 @@ type: method
 interface: IDrSection
 member: IGetTextFormat
 returns: TextFormat
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IDrSection.GetTextFormat
-  - IDrSection.GetUseDocTextFormat
-  - IDrSection.ISetTextFormat
-  - IDrSection.SetTextFormat
-keywords:
-  - section
-  - views
-  - see
-  - also
-  - idrsection
-  - lines
-  - igettextformat
-  - dr
-  - text
-  - format
+since_version: 2000 SP0
+categories: [drawings]
 ---
 
 # IDrSection.IGetTextFormat
@@ -36,13 +18,14 @@ Gets the text format for the text for this section line.
 ```csharp
 TextFormat IGetTextFormat()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the ITextFormat object for this section line
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 

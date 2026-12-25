@@ -1,34 +1,34 @@
 ---
 type: interface
 interface: IMirrorSolidFeatureData
-inherits: null
-description: Allows access to a mirror solid feature.
-member_count: 14
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Face
-  - GetPatternBodyCount
-  - GetTransform
-  - IAccessSelections
-  - IAccessSelections2
-  - IGetPatternBodyArray
-  - ISetPatternBodyArray
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IMirrorSolidFeatureData
 
 Allows access to a mirror solid feature.
 
-## Common Members
+## Remarks
 
-- `AccessSelections`
-- `Face`
-- `GetPatternBodyCount`
-- `GetTransform`
-- `IAccessSelections`
-- `IAccessSelections2`
-- `IGetPatternBodyArray`
-- `ISetPatternBodyArray`
+After creating the mirror solid feature, use IMirrorSolidFeatureData::StructureSystemToPatternArray to change the structure system to mirror.
+
+For more information see the Mirror Feature PropertyManager topic in the SOLIDWORKS Design user-interface help.
+
+## Examples
+
+- [Get Mirror Solid Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Solid_Feature_Data_Example_CSharp.htm)
+- [Get Mirror Solid Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Solid_Feature_Data_Example_VBNET.htm)
+- [Get Mirror Solid Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Solid_Data_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.InsertMirrorFeature`
+- `IMirrorPartFeatureData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

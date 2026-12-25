@@ -3,28 +3,10 @@ type: property
 interface: IFeatureStatistics
 member: TotalRebuildTime
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureStatistics.FeatureUpdatePercentageTimes
-  - IFeatureStatistics.FeatureUpdateTimes
-keywords:
-  - totalrebuildtime
-  - ifeaturestatistics
-  - feature
-  - statistics
-  - total
-  - rebuild
-  - time
-  - double
-  - part
-  - vb
-  - net
-  - vba
+since_version: 2010 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -37,19 +19,20 @@ Gets the time, in seconds, it takes to rebuild (update) all features in a part d
 ```csharp
 System.Double TotalRebuildTime {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Time, in seconds, it takes to rebuild (update) all features
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Get Part's Feature Statistics (VB.NET) (Get_Part's_Feature_Statistics_Example_VBNET.htm)
-- Get Part's Feature Statistics (VBA) (Get_Part's_Feature_Statistics_Example_VB.htm)
-- Get Part's Feature Statistics (C#) (Get_Part's_Feature_Statistics_Example_CSharp.htm)
+- [Get Part's Feature Statistics (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Part's_Feature_Statistics_Example_VBNET.htm)
+- [Get Part's Feature Statistics (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Part's_Feature_Statistics_Example_VB.htm)
+- [Get Part's Feature Statistics (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Part's_Feature_Statistics_Example_CSharp.htm)
 
 ## See Also
 

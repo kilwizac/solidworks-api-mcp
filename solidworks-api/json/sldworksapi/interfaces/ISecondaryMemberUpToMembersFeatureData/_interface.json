@@ -1,35 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISecondaryMemberUpToMembersFeatureData",
-    "inherits": null,
-    "description": "Allows access to a secondary structure system up-to member that is created between a selected point and one or more primary structure system members or between one or more point-member pairs.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "DistanceMember",
-      "GetFromPoint",
-      "GetFromPointMembers",
-      "GetPointMemberPairs",
-      "LengthRatioMember",
-      "MemberPointParametersType",
-      "RevDirectionDistanceMember",
-      "RevDirectionLengthRatioMember"
-    ]
-  },
-  "title": "ISecondaryMemberUpToMembersFeatureData",
-  "description": "Allows access to a secondary structure system up-to member that is created between a selected point and one or more primary structure system members or between one or more point-member pairs.",
-  "common_members": [
-    "DistanceMember",
-    "GetFromPoint",
-    "GetFromPointMembers",
-    "GetPointMemberPairs",
-    "LengthRatioMember",
-    "MemberPointParametersType",
-    "RevDirectionDistanceMember",
-    "RevDirectionLengthRatioMember"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISecondaryMemberUpToMembersFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2023 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ISecondaryMemberUpToMembersFeatureData",
+ "description": "Allows access to a secondary structure system up-to member that is created between a selected point and one or more primary structure system members or between one or more point-member pairs.",
+ "remarks": "For more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Secondary Members > Creating Secondary Members with the Up to Members Method topic.",
+ "examples": [
+  {
+   "title": "ISecondaryMemberBetweenPointsFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ISecondaryStructuralMemberFeatureData",
+  "IStructureSystemMemberFeatureData"
+ ]
 }

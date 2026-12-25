@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimXpertDisplaySlotDimensionType_e
-description: Dimension types for DimXpert slots.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDimXpertDisplaySlotDimensionType_e

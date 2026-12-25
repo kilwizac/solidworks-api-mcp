@@ -3,26 +3,11 @@ type: property
 interface: IDecal
 member: MaskInvert
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IDecal.GetMaskExcludedColorsCount
-  - IDecal.IGetMaskExcludedColors
-  - IDecal.ISetMaskExcludedColors
-  - IDecal.MaskFilename
-  - IDecal.MaskType
-keywords:
-  - maskinvert
-  - idecal
-  - decal
-  - mask
-  - invert
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDecal.MaskInvert
@@ -34,13 +19,14 @@ Gets or sets whether the mask is inverted.
 ```csharp
 System.Boolean MaskInvert {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the mask is inverted, false if not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

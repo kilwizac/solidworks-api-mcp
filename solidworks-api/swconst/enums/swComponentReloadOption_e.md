@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swComponentReloadOption_e
-description: Options for reloading components in assemblies.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swComponentReloadOption_e

@@ -1,23 +1,12 @@
 ---
-type: property
+type: method
 interface: IFeature
 member: IGetMaterialPropertyValues
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - igetmaterialpropertyvalues
-  - ifeature
-  - feature
-  - material
-  - values
-  - double
-readonly: null
+categories: [features]
 ---
 
 # IFeature.IGetMaterialPropertyValues
@@ -29,10 +18,3 @@ Obsolete. Superseded by IFeature::IGetMaterialPropertyValues2.
 ```csharp
 System.Double IGetMaterialPropertyValues()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

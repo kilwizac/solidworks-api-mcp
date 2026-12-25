@@ -3,23 +3,10 @@ type: method
 interface: IPMIGtolData
 member: IsComposite
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - iscomposite
-  - ipmigtoldata
-  - ipmi
-  - gtol
-  - data
-  - composite
-  - boolean
-  - iannotation
-  - getpmidata
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIGtolData.IsComposite
@@ -31,14 +18,15 @@ Gets whether this PMI Gtol combines the symbols of two frames.
 ```csharp
 System.Boolean IsComposite()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if a composite frame, false if not
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

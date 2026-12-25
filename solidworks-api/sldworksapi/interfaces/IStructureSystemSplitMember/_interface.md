@@ -1,34 +1,30 @@
 ---
 type: interface
 interface: IStructureSystemSplitMember
-inherits: null
-description: Allows access to a structure system split member.
-member_count: 8
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - DimensionType
-  - GetSplitReferenceObjectTypes
-  - GetSplitReferences
-  - MemberType
-  - NumberofSplitInstances
-  - SetSplitReferences
-  - SplitLength
-  - SplitLengthRevDirection
+deprecated: false
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IStructureSystemSplitMember
 
 Allows access to a structure system split member.
 
-## Common Members
+## Remarks
 
-- `DimensionType`
-- `GetSplitReferenceObjectTypes`
-- `GetSplitReferences`
-- `MemberType`
-- `NumberofSplitInstances`
-- `SetSplitReferences`
-- `SplitLength`
-- `SplitLengthRevDirection`
+See the IStructureSystemFolder Remarks.
+
+For more information, see the Split Member sections of the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Primary Member PropertyManager and Secondary Member PropertyManager topics.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [IPrimaryMemberPathSegmentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData.html)
+
+## Accessors
+
+- `IStructureSystemMemberFeatureData.GetSplitMember`

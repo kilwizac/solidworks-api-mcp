@@ -3,24 +3,11 @@ type: property
 interface: IComment
 member: Text
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - text
-  - icomment
-  - comment
-  - string
-  - comments
-  - folder
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2006 SP0
+categories: [features]
+readonly: false
 ---
 
 # IComment.Text
@@ -32,16 +19,17 @@ Gets or sets the text for the comment.
 ```csharp
 System.String Text {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Text for the comment
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Get Comments in Comments Folder (C#) (Get_Comments_in_Comments_Folder_Example_CSharp.htm)
-- Get Comments in Comments Folder (VB.NET) (Get_Comments_in_Comments_Folder_Example_VBNET.htm)
-- Get Comments in Comments Folder (VBA) (Get_Comments_in_Comments_Folder_Example_VB.htm)
+- [Get Comments in Comments Folder (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Comments_in_Comments_Folder_Example_CSharp.htm)
+- [Get Comments in Comments Folder (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Comments_in_Comments_Folder_Example_VBNET.htm)
+- [Get Comments in Comments Folder (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Comments_in_Comments_Folder_Example_VB.htm)

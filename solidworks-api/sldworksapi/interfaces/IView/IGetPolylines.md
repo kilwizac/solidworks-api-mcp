@@ -3,20 +3,10 @@ type: method
 interface: IView
 member: IGetPolylines
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - igetpolylines
-  - iview
-  - view
-  - polylines
-  - double
+categories: [drawings, ui]
 ---
 
 # IView.IGetPolylines
@@ -28,10 +18,3 @@ Obsolete. Superseded by IView::GetPolyLines6 and IView::IGetPolyLines6.
 ```csharp
 System.Double IGetPolylines()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,23 +3,10 @@ type: property
 interface: IAdvancedSaveAsOptions
 member: PreserveGeometryReferences
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-related: []
-keywords:
-  - preservegeometryreferences
-  - iadvancedsaveasoptions
-  - advanced
-  - save
-  - options
-  - preserve
-  - geometry
-  - references
-  - boolean
+since_version: 2020 SP2
+categories: [file-io]
 readonly: false
 ---
 
@@ -32,10 +19,11 @@ Sets whether to preserve geometry references only when saving an assembly as a p
 ```csharp
 System.Boolean PreserveGeometryReferences {set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to preserve geometry references, false to not
+
+## Availability
+
+SOLIDWORKS 2020 SP2 and later

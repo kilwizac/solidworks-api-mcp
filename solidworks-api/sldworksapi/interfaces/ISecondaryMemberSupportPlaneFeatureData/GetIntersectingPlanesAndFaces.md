@@ -3,27 +3,10 @@ type: method
 interface: ISecondaryMemberSupportPlaneFeatureData
 member: GetIntersectingPlanesAndFaces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - getintersectingplanesandfaces
-  - isecondarymembersupportplanefeaturedata
-  - secondary
-  - member
-  - support
-  - plane
-  - feature
-  - data
-  - intersecting
-  - planes
-  - faces
-  - object
+since_version: 2022 SP0
+categories: [features, geometry]
 ---
 
 # ISecondaryMemberSupportPlaneFeatureData.GetIntersectingPlanesAndFaces
@@ -35,10 +18,11 @@ Gets the planar entities that intersect the primary structure system member pair
 ```csharp
 System.Object GetIntersectingPlanesAndFaces()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IRefPlane s, ISurface s, and/or IFace2 s
+Array of IRefPlanes, ISurfaces, and/or IFace2s
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

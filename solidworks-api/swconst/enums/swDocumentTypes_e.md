@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDocumentTypes_e
-description: Document types.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swDocumentTypes_e
@@ -25,3 +22,7 @@ Document types.
 | `swDocNONE` | 0 |  |
 | `swDocPART` | 1 |  |
 | `swDocSDM` | 4 |  |
+
+## Remarks
+
+When opening library feature parts, use swDocPART.

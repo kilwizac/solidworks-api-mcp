@@ -3,30 +3,11 @@ type: property
 interface: IStructuralMemberGroup
 member: MiterMergeCondition
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IStructuralMemberGroup.ApplyCornerTreatment
-keywords:
-  - mitermergecondition
-  - istructuralmembergroup
-  - structural
-  - member
-  - group
-  - miter
-  - merge
-  - condition
-  - boolean
-  - trimmed
-  - bodies
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2016 SP0
+categories: [features]
+readonly: false
 ---
 
 # IStructuralMemberGroup.MiterMergeCondition
@@ -38,9 +19,6 @@ Get or set whether to merge miter trimmed bodies in this structural-member group
 ```csharp
 System.Boolean MiterMergeCondition {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,17 +26,17 @@ True to merge miter trimmed bodies, false to not
 
 ## Remarks
 
-This property is only available when
-IStructuralMemberGroup::CornerTreatmentType
-is
-swSolidworksWeldmentEndCondOptions_e
-.swEndConditionMiter.
+This property is only available when IStructuralMemberGroup::CornerTreatmentType is swSolidworksWeldmentEndCondOptions_e.swEndConditionMiter.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- Merge Miter Trimmed Bodies (C#) (Merge_Miter_Trimmed_Bodies_Example_CSharp.htm)
-- Merge Miter Trimmed Bodies (VB.NET) (Merge_Miter_Trimmed_Bodies_Example_VBNET.htm)
-- Merge Miter Trimmed Bodies (VBA) (Merge_Miter_Trimmed_Bodies_Example_VB.htm)
+- [Merge Miter Trimmed Bodies (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Merge_Miter_Trimmed_Bodies_Example_CSharp.htm)
+- [Merge Miter Trimmed Bodies (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Merge_Miter_Trimmed_Bodies_Example_VBNET.htm)
+- [Merge Miter Trimmed Bodies (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Merge_Miter_Trimmed_Bodies_Example_VB.htm)
 
 ## See Also
 

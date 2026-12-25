@@ -3,24 +3,11 @@ type: property
 interface: IRuledSurfaceFeatureData
 member: TrimAndKnit
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - trimandknit
-  - iruledsurfacefeaturedata
-  - ruled
-  - surface
-  - feature
-  - data
-  - trim
-  - knit
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IRuledSurfaceFeatureData.TrimAndKnit
@@ -32,10 +19,11 @@ Gets or sets whether to trim and knit the surfaces of this ruled-surface feature
 ```csharp
 System.Boolean TrimAndKnit {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to trim and knit surfaces, false to not
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

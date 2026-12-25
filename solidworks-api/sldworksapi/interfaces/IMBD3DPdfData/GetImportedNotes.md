@@ -3,24 +3,10 @@ type: method
 interface: IMBD3DPdfData
 member: GetImportedNotes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-  - ui
-related: []
-keywords:
-  - getimportednotes
-  - imbd3dpdfdata
-  - imbd3
-  - pdf
-  - data
-  - imported
-  - notes
-  - object
-  - setimportednote
+since_version: 2018 SP0
+categories: [file-io, ui]
 ---
 
 # IMBD3DPdfData.GetImportedNotes
@@ -32,9 +18,6 @@ Gets the imported note names from the theme of this MBD3DPdfData.
 ```csharp
 System.Object GetImportedNotes()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +25,12 @@ Array of imported note names
 
 ## Remarks
 
-Before calling this method, you need to use
-IMBD3DPdfData::ThemeName
-to set the theme of this MBD3DPdfData.
+Before calling this method, you need to use IMBD3DPdfData::ThemeName to set the theme of this MBD3DPdfData.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IMBD3DPdfData::SetImportedNote (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBD3DPdfData~SetImportedNote)
+- [IMBD3DPdfData::SetImportedNote](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBD3DPdfData~SetImportedNote.html)

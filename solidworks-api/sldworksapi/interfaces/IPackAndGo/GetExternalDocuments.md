@@ -3,29 +3,10 @@ type: method
 interface: IPackAndGo
 member: GetExternalDocuments
 returns: System.Boolean
-parameters:
-  -
-    name: DocumentNames
-    type: System.Object
-    description: Array of strings of the paths and filenames of the non-SOLIDWORKS files added to Pack and Go
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IPackAndGo.AddExternalDocuments
-keywords:
-  - getexternaldocuments
-  - ipackandgo
-  - pack
-  - go
-  - external
-  - documents
-  - document
-  - names
-  - object
-  - boolean
+since_version: 2011 SP0
+categories: [ui]
 ---
 
 # IPackAndGo.GetExternalDocuments
@@ -35,11 +16,9 @@ Gets the paths and filenames of the non-SOLIDWORKS files added to Pack And Go.
 ## Signature
 
 ```csharp
-System.Boolean GetExternalDocuments( 
-   out System.Object
-DocumentNames
-)
+System.Boolean GetExternalDocuments(out System.Object DocumentNames)
 ```
+
 ## Parameters
 
 - `DocumentNames` (System.Object): Array of strings of the paths and filenames of the non-SOLIDWORKS files added to Pack and Go
@@ -47,6 +26,10 @@ DocumentNames
 ## Return Value
 
 True if the paths and filenames of the non-SOLIDWORKS files are returned, false if not
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## See Also
 

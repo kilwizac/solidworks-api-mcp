@@ -3,23 +3,11 @@ type: property
 interface: ITabAndSlotGroupData
 member: TabLength
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - tablength
-  - itabandslotgroupdata
-  - tab
-  - slot
-  - group
-  - data
-  - length
-  - double
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # ITabAndSlotGroupData.TabLength
@@ -31,10 +19,11 @@ Gets or sets the tab length.
 ```csharp
 System.Double TabLength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Tab length
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

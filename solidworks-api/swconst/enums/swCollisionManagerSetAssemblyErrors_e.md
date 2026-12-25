@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCollisionManagerSetAssemblyErrors_e
-description: Return codes when setting the assembly for the collision detection manager.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCollisionManagerSetAssemblyErrors_e

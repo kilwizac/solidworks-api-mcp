@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMIDatumType_e
-description: Datum types for PMI annotations.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swPMIDatumType_e

@@ -3,23 +3,11 @@ type: property
 interface: IRenderMaterial
 member: BumpRoughLow
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - bumproughlow
-  - irendermaterial
-  - render
-  - material
-  - bump
-  - rough
-  - low
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.BumpRoughLow
@@ -31,10 +19,11 @@ Gets or sets the low threshold of the surface finish for this appearance.
 ```csharp
 System.Double BumpRoughLow {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Low threshold of the surface finish
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

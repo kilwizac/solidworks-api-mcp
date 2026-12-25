@@ -1,35 +1,35 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDragArrowManipulator",
-    "inherits": null,
-    "description": "Allows access to drag arrows, which are called handles in the SOLIDWORKS Design user interface.",
-    "member_count": 9,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "AllowFlip",
-      "Direction",
-      "FixedLength",
-      "Length",
-      "LengthOppositeDirection",
-      "Origin",
-      "ShowOppositeDirection",
-      "ShowRuler"
-    ]
-  },
-  "title": "IDragArrowManipulator",
-  "description": "Allows access to drag arrows, which are called handles in the SOLIDWORKS Design user interface.",
-  "common_members": [
-    "AllowFlip",
-    "Direction",
-    "FixedLength",
-    "Length",
-    "LengthOppositeDirection",
-    "Origin",
-    "ShowOppositeDirection",
-    "ShowRuler"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDragArrowManipulator",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IDragArrowManipulator",
+ "description": "Allows access to drag arrows, which are called handles in the SOLIDWORKS Design user interface.",
+ "remarks": "When the user clicks and drags the arrow of a handle, the length of that handle changes.\n\nAn add-in application must create the handler for the manipulator. See ISwManipulatorHandler2 and Manipulators for details.",
+ "examples": [
+  {
+   "title": "Create Drag Arrow Manipulator (VBA)",
+   "href": "Create_Drag_Arrow_Manipulator_Example_VB.htm"
+  },
+  {
+   "title": "Create Drag Arrow Manipulator (VB.NET)",
+   "href": "Create_Drag_Arrow_Manipulator_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Drag Arrow Manipulator (C#)",
+   "href": "Create_Drag_Arrow_Manipulator_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IManipulator"
+ ],
+ "accessors": [
+  "IManipulator.GetSpecificManipulator"
+ ]
 }

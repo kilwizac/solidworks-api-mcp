@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swParabolaPts_e
-description: Parabola points.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swParabolaPts_e

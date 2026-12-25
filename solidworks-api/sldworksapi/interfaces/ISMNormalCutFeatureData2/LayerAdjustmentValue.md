@@ -3,26 +3,11 @@ type: property
 interface: ISMNormalCutFeatureData2
 member: LayerAdjustmentValue
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - layeradjustmentvalue
-  - ismnormalcutfeaturedata2
-  - ism
-  - normal
-  - cut
-  - feature
-  - data2
-  - layer
-  - adjustment
-  - value
-  - double
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMNormalCutFeatureData2.LayerAdjustmentValue
@@ -34,9 +19,6 @@ Gets or sets the offset plane adjustment value.
 ```csharp
 System.Double LayerAdjustmentValue {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,11 +26,10 @@ None.
 
 ## Remarks
 
-This property is valid only if
-ISMNormalCutFeatureData2::NormalCutParameters
-is set to
-swNormalCutParameters_e
-.swNormalCutOffsetPlane.
-If
-ISMNormalCutFeatureData2::LinkToKFactor
-is set to true, this property is automatically set to 0.5.
+This property is valid only if ISMNormalCutFeatureData2::NormalCutParameters is set to swNormalCutParameters_e.swNormalCutOffsetPlane.
+
+If ISMNormalCutFeatureData2::LinkToKFactor is set to true, this property is automatically set to 0.5.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

@@ -3,31 +3,10 @@ type: method
 interface: IView
 member: IGetFirstSFSymbol
 returns: SFSymbol
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - ISFSymbol.GetNext
-  - ISFSymbol.IGetNext
-  - IView.GetFirstSFSymbol
-keywords:
-  - view
-  - see
-  - also
-  - iview
-  - surface
-  - finish
-  - symbols
-  - drawing
-  - views
-  - igetfirstsfsymbol
-  - first
-  - sf
-  - symbol
+categories: [drawings, ui]
 ---
 
 # IView.IGetFirstSFSymbol
@@ -39,9 +18,6 @@ Gets the first surface-finish symbols in the view.
 ```csharp
 SFSymbol IGetFirstSFSymbol()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,6 +25,6 @@ First surface-finish symbol
 
 ## See Also
 
+- `IView.GetFirstSFSymbol`
 - `ISFSymbol.GetNext`
 - `ISFSymbol.IGetNext`
-- `IView.GetFirstSFSymbol`

@@ -1,35 +1,35 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IAppearanceSetting",
-    "inherits": null,
-    "description": "Allows access to visual property settings.",
-    "member_count": 11,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "BlurryReflection",
-      "Color",
-      "Diffuse",
-      "DoubleSided",
-      "Luminous",
-      "Reflection",
-      "RoundSharpEdges",
-      "Specular"
-    ]
-  },
-  "title": "IAppearanceSetting",
-  "description": "Allows access to visual property settings.",
-  "common_members": [
-    "BlurryReflection",
-    "Color",
-    "Diffuse",
-    "DoubleSided",
-    "Luminous",
-    "Reflection",
-    "RoundSharpEdges",
-    "Specular"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IAppearanceSetting",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IAppearanceSetting",
+ "description": "Allows access to visual property settings.",
+ "remarks": "After implementing this interface:\n1. Set one or more properties in the IAppearanceSetting object.\n2. Call IModelDocExtension::GetDisplayStateSetting to obtain an IDisplayStateSetting object.\n3. Call IDisplayStateSetting::Names or IDisplayStateSetting::ISetNames to specify the display states.\n4. Call IDisplayStateSetting::Entities or IDisplayStateSetting::ISetEntities to specify the components.\n5. Call IDisplayStateSetting::Option to specify the display state scope of the setting.\n6. Get or set the visual properties for the specified display states, components, and scope using IModelDocExtension::DisplayStateSpecMaterialPropertyValues.",
+ "examples": [
+  {
+   "title": "Change Color of Component in Specific Display State (C#)",
+   "href": "Change_Color_of_Component_in_Specific_Display_State_Example_CSharp.htm"
+  },
+  {
+   "title": "Change Color of Component in Specific Display State (VB.NET)",
+   "href": "Change_Color_of_Component_in_Specific_Display_State_Example_VBNET.htm"
+  },
+  {
+   "title": "Change Color of Component in Specific Display State (VBA)",
+   "href": "Change_Color_of_Component_in_Specific_Display_State_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IModelDocExtension.GetAppearanceSetting",
+  "IModelDocExtension.DisplayStateSpecMaterialPropertyValues",
+  "ISwScene.FloorSelection"
+ ]
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInsertNewAssemblyErrorCode_e
-description: Error codes when assembly inserted.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swInsertNewAssemblyErrorCode_e

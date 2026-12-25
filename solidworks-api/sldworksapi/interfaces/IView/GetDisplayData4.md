@@ -3,24 +3,10 @@ type: method
 interface: IView
 member: GetDisplayData4
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - display
-  - data
-  - see
-  - idisplaydata
-  - getdisplaydata4
-  - iview
-  - view
-  - data4
-  - object
+since_version: 2021 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetDisplayData4
@@ -32,10 +18,11 @@ Gets the the IDisplayData object for this drawing view containing only those mod
 ```csharp
 System.Object GetDisplayData4()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IDisplayData
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later

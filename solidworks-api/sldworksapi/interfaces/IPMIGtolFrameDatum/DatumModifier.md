@@ -3,39 +3,24 @@ type: property
 interface: IPMIGtolFrameDatum
 member: DatumModifier
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - datummodifier
-  - ipmigtolframedatum
-  - ipmi
-  - gtol
-  - frame
-  - datum
-  - modifier
-  - int32
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIGtolFrameDatum.DatumModifier
 
 Gets the material modifier of this Gtol frame datum.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Int32 DatumModifier {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,10 +28,12 @@ Datum material modifier as defined in swMaterialModifier_e
 
 ## Remarks
 
-Use
-IPMIGtolFrameDatum::DatumModifierValue
-to get this datum modifier's value, if one exists.
+Use IPMIGtolFrameDatum::DatumModifierValue to get this datum modifier's value, if one exists.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

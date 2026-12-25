@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEdgesShadedModeDisplay_e
-description: Shaded edges display modes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swEdgesShadedModeDisplay_e

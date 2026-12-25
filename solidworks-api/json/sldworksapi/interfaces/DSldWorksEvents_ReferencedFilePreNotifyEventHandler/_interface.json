@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_ReferencedFilePreNotifyEventHandler",
-    "inherits": null,
-    "description": "Obsolete. Superseded by\nDSldWorksEvents_ReferencedFilePreNotify2EventHandler\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_ReferencedFilePreNotifyEventHandler",
-  "description": "Obsolete. Superseded by\nDSldWorksEvents_ReferencedFilePreNotify2EventHandler\n.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_ReferencedFilePreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2005 SP1",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_ReferencedFilePreNotifyEventHandler",
+ "description": "Obsolete. Superseded by DSldWorksEvents_ReferencedFilePreNotify2EventHandler.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_ReferencedFilePreNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Path and filename of referenced file"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppReferencedFilePreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

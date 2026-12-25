@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHlrQuality_e
-description: HLR types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swHlrQuality_e

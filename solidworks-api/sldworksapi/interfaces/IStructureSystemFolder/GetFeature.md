@@ -3,19 +3,10 @@ type: method
 interface: IStructureSystemFolder
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getfeature
-  - istructuresystemfolder
-  - structure
-  - folder
-  - feature
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IStructureSystemFolder.GetFeature
@@ -27,10 +18,11 @@ Gets the feature for this structure system folder.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFeature
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

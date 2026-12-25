@@ -1,81 +1,43 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IBoundaryBossFeatureData",
-    "member": "GetTangentLength",
-    "returns": "System.Double",
-    "parameters": [
-      {
-        "name": "Direction",
-        "type": "System.Int32",
-        "description": "Direction as defined in swBoundaryBossDirection_e"
-      },
-      {
-        "name": "GuideIndex",
-        "type": "System.Int32",
-        "description": "Index of the curve (see Remarks )"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IBoundaryBossFeatureData.GetTangentApplyToAll",
-      "IBoundaryBossFeatureData.GetTangentDirectionReversed",
-      "IBoundaryBossFeatureData.GetTangentInfluence",
-      "IBoundaryBossFeatureData.MergeTangentFaces",
-      "IBoundaryBossFeatureData.SetGuideTangencyType",
-      "IBoundaryBossFeatureData.SetTangentApplyToAll",
-      "IBoundaryBossFeatureData.SetTangentDirectionReversed",
-      "IBoundaryBossFeatureData.SetTangentInfluence",
-      "IBoundaryBossFeatureData.SetTangentLength"
-    ],
-    "keywords": [
-      "gettangentlength",
-      "iboundarybossfeaturedata",
-      "boundary",
-      "boss",
-      "feature",
-      "data",
-      "tangent",
-      "length",
-      "direction",
-      "int32",
-      "guide",
-      "index",
-      "double"
-    ]
-  },
-  "title": "IBoundaryBossFeatureData.GetTangentLength",
-  "description": "Gets the tangent length, which controls the amount of influence for the specified curve in the specified direction in this boundary feature.",
-  "signature": "System.Double GetTangentLength( \n   System.Int32\nDirection\n,\n   System.Int32\nGuideIndex\n)",
-  "parameters": [
-    {
-      "name": "Direction",
-      "type": "System.Int32",
-      "description": "Direction as defined in swBoundaryBossDirection_e"
-    },
-    {
-      "name": "GuideIndex",
-      "type": "System.Int32",
-      "description": "Index of the curve (see Remarks )"
-    }
-  ],
-  "returns": "Tangent length",
-  "remarks": "This method is not available when the type of tangency is\nswBoundaryBossTangencyType_e\n.swBoundaryBossTangency_None. Call\nIBoundaryBossFeatureData::GetGuideTangencyType\nto determine the type of tangency.\nTo get a valid range of values for GuideIndex, call\nIBoundaryBossFeatureData::GetCurvesCount\n.",
-  "examples": [],
-  "related": [
-    "IBoundaryBossFeatureData.GetTangentApplyToAll",
-    "IBoundaryBossFeatureData.GetTangentDirectionReversed",
-    "IBoundaryBossFeatureData.GetTangentInfluence",
-    "IBoundaryBossFeatureData.MergeTangentFaces",
-    "IBoundaryBossFeatureData.SetGuideTangencyType",
-    "IBoundaryBossFeatureData.SetTangentApplyToAll",
-    "IBoundaryBossFeatureData.SetTangentDirectionReversed",
-    "IBoundaryBossFeatureData.SetTangentInfluence",
-    "IBoundaryBossFeatureData.SetTangentLength"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IBoundaryBossFeatureData",
+  "member": "GetTangentLength",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2016 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IBoundaryBossFeatureData.GetTangentLength",
+ "description": "Gets the tangent length, which controls the amount of influence for the specified curve in the specified direction in this boundary feature.",
+ "signature": "System.Double GetTangentLength(System.Int32 Direction, System.Int32 GuideIndex)",
+ "parameters": [
+  {
+   "name": "Direction",
+   "type": "System.Int32",
+   "description": "Direction as defined in swBoundaryBossDirection_e"
+  },
+  {
+   "name": "GuideIndex",
+   "type": "System.Int32",
+   "description": "Index of the curve (see Remarks)"
+  }
+ ],
+ "returns": "Tangent length",
+ "remarks": "This method is not available when the type of tangency is swBoundaryBossTangencyType_e.swBoundaryBossTangency_None. Call IBoundaryBossFeatureData::GetGuideTangencyType to determine the type of tangency.\n\nTo get a valid range of values for GuideIndex, call IBoundaryBossFeatureData::GetCurvesCount.",
+ "examples": [],
+ "related": [
+  "IBoundaryBossFeatureData.GetTangentApplyToAll",
+  "IBoundaryBossFeatureData.GetTangentDirectionReversed",
+  "IBoundaryBossFeatureData.GetTangentInfluence",
+  "IBoundaryBossFeatureData.SetGuideTangencyType",
+  "IBoundaryBossFeatureData.SetTangentApplyToAll",
+  "IBoundaryBossFeatureData.SetTangentDirectionReversed",
+  "IBoundaryBossFeatureData.SetTangentInfluence",
+  "IBoundaryBossFeatureData.SetTangentLength",
+  "IBoundaryBossFeatureData.MergeTangentFaces"
+ ]
 }

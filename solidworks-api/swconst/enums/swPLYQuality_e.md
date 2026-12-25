@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPLYQuality_e
-description: Polygon file format resolutions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPLYQuality_e

@@ -3,24 +3,10 @@ type: property
 interface: IProjectionArrow
 member: Visible
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - visible
-  - iprojectionarrow
-  - projection
-  - arrow
-  - boolean
-  - there
-  - it
-  - vb
-  - net
-  - vba
+since_version: 2009 SP3
+categories: [drawings]
 readonly: true
 ---
 
@@ -33,16 +19,17 @@ Gets whether the projection arrow is visible.
 ```csharp
 System.Boolean Visible {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if projection arrow is visible, false if not
 
+## Availability
+
+SOLIDWORKS 2009 SP3 and later
+
 ## Examples
 
-- Is There a Projection Arrow and Is It Visible (C#) (Is_There_a_Projection_Arrow_and_Is_It_Visible_Example_CSharp.htm)
-- Is There a Projection Arrow and Is It Visible (VB.NET) (Is_There_a_Projection_Arrow_and_Is_It_Visible_Example_VBNET.htm)
-- Is There a Projection Arrow and Is It Visible (VBA) (Is_There_a_Projection_Arrow_and_Is_It_Visible_Example_VB.htm)
+- [Is There a Projection Arrow and Is It Visible (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Is_There_a_Projection_Arrow_and_Is_It_Visible_Example_CSharp.htm)
+- [Is There a Projection Arrow and Is It Visible (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Is_There_a_Projection_Arrow_and_Is_It_Visible_Example_VBNET.htm)
+- [Is There a Projection Arrow and Is It Visible (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Is_There_a_Projection_Arrow_and_Is_It_Visible_Example_VB.htm)

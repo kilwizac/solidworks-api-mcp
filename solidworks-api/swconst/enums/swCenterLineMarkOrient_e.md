@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCenterLineMarkOrient_e
-description: Centerline mark orientation.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCenterLineMarkOrient_e

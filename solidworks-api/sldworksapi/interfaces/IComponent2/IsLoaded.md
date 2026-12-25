@@ -3,28 +3,10 @@ type: method
 interface: IComponent2
 member: IsLoaded
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - loaded
-  - load
-  - isloaded
-  - component2
-  - boolean
-  - whether
-  - are
-  - vb
-  - net
-  - vba
+since_version: 2009 SP3
+categories: [assemblies]
 ---
 
 # IComponent2.IsLoaded
@@ -36,16 +18,17 @@ Gets whether a component is loaded.
 ```csharp
 System.Boolean IsLoaded()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the component is loaded, false if not
 
+## Availability
+
+SOLIDWORKS 2009 SP3 and later
+
 ## Examples
 
-- Get Whether Components Are Loaded (C#) (Get_Whether_Components_Are_Loaded_Example_CSharp.htm)
-- Get Whether Components Are Loaded (VB.NET) (Get_Whether_Components_Are_Loaded_Example_VBNET.htm)
-- Get Whether Components Are Loaded (VBA) (Get_Whether_Components_Are_Loaded_Example_VB.htm)
+- [Get Whether Components Are Loaded (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Whether_Components_Are_Loaded_Example_CSharp.htm)
+- [Get Whether Components Are Loaded (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Whether_Components_Are_Loaded_Example_VBNET.htm)
+- [Get Whether Components Are Loaded (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Whether_Components_Are_Loaded_Example_VB.htm)

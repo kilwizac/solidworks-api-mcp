@@ -3,28 +3,11 @@ type: property
 interface: ISecondaryMemberBetweenPointsFeatureData
 member: RevDirectionDistanceMember2
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - revdirectiondistancemember2
-  - isecondarymemberbetweenpointsfeaturedata
-  - secondary
-  - member
-  - between
-  - points
-  - feature
-  - data
-  - rev
-  - direction
-  - distance
-  - member2
-  - boolean
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISecondaryMemberBetweenPointsFeatureData.RevDirectionDistanceMember2
@@ -36,9 +19,6 @@ Gets and sets whether to reverse the direction of the offset for the second memb
 ```csharp
 System.Boolean RevDirectionDistanceMember2 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,12 +26,12 @@ True to reverse the direction of the offset from the end of the second member, f
 
 ## Remarks
 
-This property is valid only if
-ISecondaryMemberBetweenPointsFeatureData::SecondaryMemberOffsetType
-is set to
-swSecondaryMemberBetweenPointsDistanceFromEndType_e
-.swSecondaryMemberBetweenPointsDistanceFromEndType_Distance.
+This property is valid only if ISecondaryMemberBetweenPointsFeatureData::SecondaryMemberOffsetType is set to swSecondaryMemberBetweenPointsDistanceFromEndType_e.swSecondaryMemberBetweenPointsDistanceFromEndType_Distance.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- ISecondaryMemberBetweenPointsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData)
+- [ISecondaryMemberBetweenPointsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html)

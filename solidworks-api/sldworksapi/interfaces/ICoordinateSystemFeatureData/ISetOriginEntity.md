@@ -3,32 +3,10 @@ type: method
 interface: ICoordinateSystemFeatureData
 member: ISetOriginEntity
 returns: void
-parameters:
-  -
-    name: Ent
-    type: System.Object
-    description: Entity for origin
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICoordinateSystemFeatureData.GetOriginEntityType
-  - ICoordinateSystemFeatureData.IGetOriginEntity
-  - ICoordinateSystemFeatureData.IGetOriginEntityType
-  - ICoordinateSystemFeatureData.OriginEntity
-keywords:
-  - coordinate
-  - origin
-  - entity
-  - isetoriginentity
-  - icoordinatesystemfeaturedata
-  - feature
-  - data
-  - ent
-  - object
-  - void
+since_version: 2009 SP0
+categories: [features]
 ---
 
 # ICoordinateSystemFeatureData.ISetOriginEntity
@@ -38,26 +16,24 @@ Sets the entity for the origin of this coordinate feature data.
 ## Signature
 
 ```csharp
-void ISetOriginEntity( 
-   System.Object
-Ent
-)
+void ISetOriginEntity(System.Object Ent)
 ```
+
 ## Parameters
 
 - `Ent` (System.Object): Entity for origin
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 See SOLIDWORKS Help for a list of valid entities.
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `ICoordinateSystemFeatureData.GetOriginEntityType`
 - `ICoordinateSystemFeatureData.IGetOriginEntity`
-- `ICoordinateSystemFeatureData.IGetOriginEntityType`
 - `ICoordinateSystemFeatureData.OriginEntity`
+- `ICoordinateSystemFeatureData.GetOriginEntityType`
+- `ICoordinateSystemFeatureData.IGetOriginEntityType`

@@ -3,23 +3,10 @@ type: method
 interface: IDisplayData
 member: GetPointCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IDisplayData.GetPointAtIndex
-  - IDisplayData.IGetPointAtIndex
-keywords:
-  - getpointcount
-  - idisplaydata
-  - display
-  - data
-  - point
-  - count
-  - int32
+since_version: 2009 SP0
+categories: [documents]
 ---
 
 # IDisplayData.GetPointCount
@@ -31,13 +18,14 @@ Gets the number of points.
 ```csharp
 System.Int32 GetPointCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of points
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

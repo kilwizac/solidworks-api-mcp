@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFileSaveWarning_e
-description: Values for File, Save warnings that can be returned from the IModelDoc2 Save methods. These warnings do not cause the File, Save operation to fail. Bitmask.
-member_count: 12
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 12
+categories: [constants]
 ---
 
 # swFileSaveWarning_e

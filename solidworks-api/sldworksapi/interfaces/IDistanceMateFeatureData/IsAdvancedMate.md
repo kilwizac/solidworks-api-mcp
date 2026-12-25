@@ -3,24 +3,11 @@ type: property
 interface: IDistanceMateFeatureData
 member: IsAdvancedMate
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - isadvancedmate
-  - idistancematefeaturedata
-  - distance
-  - mate
-  - feature
-  - data
-  - advanced
-  - boolean
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # IDistanceMateFeatureData.IsAdvancedMate
@@ -32,10 +19,11 @@ Gets or sets whether this distance mate is a limit distance mate.
 ```csharp
 System.Boolean IsAdvancedMate {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if a limit distance mate, false if a standard distance mate
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

@@ -3,18 +3,10 @@ type: method
 interface: IEnumDocuments
 member: Reset
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - reset
-  - ienumdocuments
-  - documents
-  - void
+categories: [documents]
 ---
 
 # IEnumDocuments.Reset
@@ -26,10 +18,3 @@ Obsolete. Superseded by IEnumDocuments2::Reset.
 ```csharp
 void Reset()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

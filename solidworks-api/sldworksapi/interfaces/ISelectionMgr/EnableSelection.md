@@ -3,26 +3,11 @@ type: property
 interface: ISelectionMgr
 member: EnableSelection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - selections
-related:
-  - ISelectionMgr.EnableContourSelection
-keywords:
-  - selection
-  - see
-  - also
-  - iselectionmgr
-  - enable
-  - disable
-  - enableselection
-  - mgr
-  - boolean
-readonly: null
+since_version: 2006 SP0
+categories: [documents, selections]
+readonly: false
 ---
 
 # ISelectionMgr.EnableSelection
@@ -34,13 +19,14 @@ Enables or disables selection.
 ```csharp
 System.Boolean EnableSelection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if selection is enabled, false if disabled
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

@@ -1,36 +1,46 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDimension",
-    "inherits": null,
-    "description": "Allows you to get and set dimension values and tolerances.",
-    "member_count": 52,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions",
-      "documents"
-    ],
-    "common_members": [
-      "DimensionLineDirection",
-      "DrivenState",
-      "ExtensionLineDirection",
-      "FullName",
-      "GetArcEndCondition",
-      "GetFeatureOwner",
-      "GetNameForSelection",
-      "GetReferencePointsCount"
-    ]
-  },
-  "title": "IDimension",
-  "description": "Allows you to get and set dimension values and tolerances.",
-  "common_members": [
-    "DimensionLineDirection",
-    "DrivenState",
-    "ExtensionLineDirection",
-    "FullName",
-    "GetArcEndCondition",
-    "GetFeatureOwner",
-    "GetNameForSelection",
-    "GetReferencePointsCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDimension",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions",
+   "documents"
   ]
+ },
+ "title": "IDimension",
+ "description": "Allows you to get and set dimension values and tolerances.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Set Dimensions to Mid-tolerance (VBA)",
+   "href": "Set_Dimensions_to_Mid-Tolerance_Example_VB.htm"
+  },
+  {
+   "title": "Get and Set Sensor (C#)",
+   "href": "Get_and_Set_Sensor_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Set Sensor (VB.NET)",
+   "href": "Get_and_Set_Sensor_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Sensor (VBA)",
+   "href": "Get_and_Set_Sensor_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IDisplayDimension",
+  "IDimensionTolerance"
+ ],
+ "accessors": [
+  "IDisplayDimension.GetDimension2",
+  "IDisplayDimension.GetDimension",
+  "IFeature.Parameter",
+  "IFeature.IParameter",
+  "IModelDoc2.Parameter",
+  "IModelDoc2.IParameter"
+ ]
 }

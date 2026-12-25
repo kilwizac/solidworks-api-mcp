@@ -1,45 +1,26 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ILibraryFeatureData",
-    "member": "GetConfigurationCount",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ILibraryFeatureData.ConfigurationName",
-      "ILibraryFeatureData.GetAllConfigurationNames",
-      "ILibraryFeatureData.IGetAllConfigurationNames"
-    ],
-    "keywords": [
-      "configuration",
-      "see",
-      "also",
-      "iconfiguration",
-      "library",
-      "feature",
-      "getconfigurationcount",
-      "ilibraryfeaturedata",
-      "data",
-      "count",
-      "int32"
-    ]
-  },
-  "title": "ILibraryFeatureData.GetConfigurationCount",
-  "description": "Gets the number of library feature configurations.",
-  "signature": "System.Int32 GetConfigurationCount()",
-  "parameters": [],
-  "returns": "Number of library feature configurations",
-  "remarks": "Call this method before calling\nILibraryFeatureData::IGetAllConfigurationNames\n.",
-  "examples": [],
-  "related": [
-    "ILibraryFeatureData.ConfigurationName",
-    "ILibraryFeatureData.GetAllConfigurationNames",
-    "ILibraryFeatureData.IGetAllConfigurationNames"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ILibraryFeatureData",
+  "member": "GetConfigurationCount",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ILibraryFeatureData.GetConfigurationCount",
+ "description": "Gets the number of library feature configurations.",
+ "signature": "System.Int32 GetConfigurationCount()",
+ "parameters": [],
+ "returns": "Number of library feature configurations",
+ "remarks": "Call this method before calling ILibraryFeatureData::IGetAllConfigurationNames.",
+ "examples": [],
+ "related": [
+  "ILibraryFeatureData.GetAllConfigurationNames",
+  "ILibraryFeatureData.IGetAllConfigurationNames",
+  "ILibraryFeatureData.ConfigurationName"
+ ]
 }

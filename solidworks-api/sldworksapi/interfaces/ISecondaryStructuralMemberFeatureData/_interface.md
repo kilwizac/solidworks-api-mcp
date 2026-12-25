@@ -1,20 +1,33 @@
 ---
 type: interface
 interface: ISecondaryStructuralMemberFeatureData
-inherits: null
-description: Allows access to a secondary structure system member.
-member_count: 1
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - SecondaryMemberType
+deprecated: false
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # ISecondaryStructuralMemberFeatureData
 
 Allows access to a secondary structure system member.
 
-## Common Members
+## Remarks
 
-- `SecondaryMemberType`
+This interface is a superclass of the following interfaces, i.e., you can cast this interface to either of the following:
+- ISecondaryMemberBetweenPointsFeatureData
+- ISecondaryMemberSupportPlaneFeatureData
+- ISecondaryMemberUpToMembersFeatureData
+
+See the IStructureSystemFolder Remarks.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [ISecondaryMemberBetweenPointsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html)
+
+## Accessors
+
+- `IStructureSystemMemberFeatureData`

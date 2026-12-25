@@ -3,37 +3,10 @@ type: method
 interface: IModelDocExtension
 member: ReJogRunningDimension
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - dimensions
-  - ui
-related:
-  - IModelDocExtension.AddAngularRunningDim
-  - IModelDocExtension.AlignRunningDimension
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - lines
-  - rejogrunningdimension
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - re
-  - jog
-  - running
-  - void
-  - insert
-  - angular
-  - vba
-  - vb
-  - net
+since_version: 2014 SP0
+categories: [core, dimensions, ui]
 ---
 
 # IModelDocExtension.ReJogRunningDimension
@@ -45,21 +18,18 @@ Applies jogs where extension lines overlap dimension text in an angular running 
 ```csharp
 void ReJogRunningDimension()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- Insert Angular Running Dimension (VBA) (Set_Properties_of_Angular_Running_Dimension_Example_VB.htm)
-- Insert Angular Running Dimension (VB.NET) (Set_Properties_of_Angular_Running_Dimension_Example_VBNET.htm)
-- Insert Angular Running Dimension (C#) (Set_Properties_of_Angular_Running_Dimension_Example_CSharp.htm)
+- [Insert Angular Running Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Properties_of_Angular_Running_Dimension_Example_VB.htm)
+- [Insert Angular Running Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Properties_of_Angular_Running_Dimension_Example_VBNET.htm)
+- [Insert Angular Running Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Properties_of_Angular_Running_Dimension_Example_CSharp.htm)
 
 ## See Also
 
-- `IModelDocExtension.AddAngularRunningDim`
 - `IModelDocExtension.AlignRunningDimension`
+- `IModelDocExtension.AddAngularRunningDim`

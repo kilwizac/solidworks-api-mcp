@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc
 member: GetConsiderLeadersAsLines
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getconsiderleadersaslines
-  - imodeldoc
-  - model
-  - doc
-  - consider
-  - leaders
-  - lines
-  - boolean
+categories: [documents]
 ---
 
 # IModelDoc.GetConsiderLeadersAsLines
@@ -30,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::GetConsiderLeadersAsLines.
 ```csharp
 System.Boolean GetConsiderLeadersAsLines()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

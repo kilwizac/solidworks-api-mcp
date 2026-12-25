@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAutodimStatus_e
-description: Statuses returned by ISketch::AutoDimension2 and IDrawingDoc::AutoDimension.
-member_count: 19
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 19
+categories: [constants]
 ---
 
 # swAutodimStatus_e
@@ -28,10 +25,10 @@ Statuses returned by ISketch::AutoDimension2 and IDrawingDoc::AutoDimension.
 | `swAutodimStatusDatumNotUnique` | 12 | More than one datum was selected for either the horizontal or vertical dimensioning schemes |
 | `swAutodimStatusDatumNotValidType` | 13 | One of the selected datums is not valid. Valid types are sketch points and sketch lines |
 | `swAutodimStatusDocTypeNotSupported` | 3 | Only part and assemblies documents are supported |
-| `swAutodimStatusEntitiesNotValid` | 9 | The entitiesToDimension argument has the value of swAutodimEntitiesSelected , but the marked entities are not valid |
+| `swAutodimStatusEntitiesNotValid` | 9 | The entitiesToDimension argument has the value of swAutodimEntitiesSelected, but the marked entities are not valid |
 | `swAutodimStatusNoActiveDoc` | 2 | No active document |
 | `swAutodimStatusNoActiveSketch` | 4 | Can only autodimension an active sketch |
-| `swAutodimStatusNoEntities` | 8 | The entitiesToDimension argument has the value of swAutodimEntitiesSelected , but no entities were selected and marked with the value swAutodimMarkEntities |
+| `swAutodimStatusNoEntities` | 8 | The entitiesToDimension argument has the value of swAutodimEntitiesSelected, but no entities were selected and marked with the value swAutodimMarkEntities |
 | `swAutodimStatusSketchIsEmpty` | 6 | Cannot autodimension an empty sketch |
 | `swAutodimStatusSketchIsOverDefined` | 7 | Cannot autodimension an over defined sketch |
 | `swAutodimStatusSketchNoSolutionFound` | 18 | Cannot autodimension a sketch for which there is no solution |

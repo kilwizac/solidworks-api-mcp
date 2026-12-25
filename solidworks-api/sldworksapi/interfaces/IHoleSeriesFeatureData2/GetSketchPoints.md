@@ -3,26 +3,10 @@ type: method
 interface: IHoleSeriesFeatureData2
 member: GetSketchPoints
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - IHoleSeriesFeatureData2.GetSketchPointsCount
-  - IHoleSeriesFeatureData2.IGetSketchPoints
-keywords:
-  - getsketchpoints
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - sketch
-  - points
-  - object
+since_version: 2014 SP0
+categories: [features, sketches]
 ---
 
 # IHoleSeriesFeatureData2.GetSketchPoints
@@ -34,19 +18,20 @@ Gets the center-hole sketch points in this hole series.
 ```csharp
 System.Object GetSketchPoints()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Center-hole sketch points
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IHoleSeriesFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleSeriesFeatureData2)
+- [IHoleSeriesFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html)
 
 ## See Also
 
-- `IHoleSeriesFeatureData2.GetSketchPointsCount`
 - `IHoleSeriesFeatureData2.IGetSketchPoints`
+- `IHoleSeriesFeatureData2.GetSketchPointsCount`

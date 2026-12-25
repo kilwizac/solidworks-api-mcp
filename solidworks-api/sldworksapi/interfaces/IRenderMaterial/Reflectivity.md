@@ -3,20 +3,11 @@ type: property
 interface: IRenderMaterial
 member: Reflectivity
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - reflectivity
-  - irendermaterial
-  - render
-  - material
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.Reflectivity
@@ -28,10 +19,11 @@ Gets or sets the reflectivity for illuminating the appearance.
 ```csharp
 System.Double Reflectivity {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Reflectivity
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

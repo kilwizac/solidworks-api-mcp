@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRenamedDocumentFinalAction_e
-description: Final actions for renaming document references.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swRenamedDocumentFinalAction_e

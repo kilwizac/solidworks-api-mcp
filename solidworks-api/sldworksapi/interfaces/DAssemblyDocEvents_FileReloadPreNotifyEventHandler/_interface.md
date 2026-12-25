@@ -1,16 +1,26 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_FileReloadPreNotifyEventHandler
-inherits: null
-description: Pre-notifies the user program when an assembly document is reloaded.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-  - file-io
-common_members: []
+deprecated: false
+since_version: 2001Plus SP1
+categories: [assemblies, file-io]
 ---
 
 # DAssemblyDocEvents_FileReloadPreNotifyEventHandler
 
 Pre-notifies the user program when an assembly document is reloaded.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_FileReloadPreNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAssemblyFileReloadPreNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

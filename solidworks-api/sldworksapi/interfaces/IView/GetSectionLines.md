@@ -3,35 +3,10 @@ type: method
 interface: IView
 member: GetSectionLines
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.EnumSectionLines
-  - IView.GetSection
-  - IView.GetSectionLineCount2
-  - IView.GetSectionLineInfo2
-  - IView.GetSectionLineStrings
-  - IView.IGetSection
-  - IView.IGetSectionLineInfo2
-  - IView.IGetSectionLineStrings
-  - IView.IGetSectionLines
-keywords:
-  - section
-  - lines
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - view
-  - getsectionlines
-  - object
-  - vba
+since_version: 2000 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetSectionLines
@@ -43,9 +18,6 @@ Gets the section lines in the view.
 ```csharp
 System.Object GetSectionLines()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -55,9 +27,13 @@ Array of section lines
 
 This method returns the section lines regardless if the view is visible. If the view is hidden, the section lines are still returned.
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## Examples
 
-- Get Section View (VBA) (Get_Section_View_Data_Example_VB.htm)
+- [Get Section View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Section_View_Data_Example_VB.htm)
 
 ## See Also
 
@@ -68,5 +44,5 @@ This method returns the section lines regardless if the view is visible. If the 
 - `IView.GetSectionLineStrings`
 - `IView.IGetSection`
 - `IView.IGetSectionLineInfo2`
-- `IView.IGetSectionLineStrings`
 - `IView.IGetSectionLines`
+- `IView.IGetSectionLineStrings`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSpeedpakUpdate_e
-description: Options for updating out-of-date Speedpak configurations when saving files.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSpeedpakUpdate_e

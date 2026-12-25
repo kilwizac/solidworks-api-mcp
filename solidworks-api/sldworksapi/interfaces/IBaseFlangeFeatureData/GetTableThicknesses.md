@@ -3,33 +3,10 @@ type: method
 interface: IBaseFlangeFeatureData
 member: GetTableThicknesses
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBaseFlangeFeatureData.GaugeTablePath
-  - IBaseFlangeFeatureData.GetTableThicknessesCount
-  - IBaseFlangeFeatureData.IGetTableThicknesses
-  - IBaseFlangeFeatureData.TableThickness
-  - IBaseFlangeFeatureData.ThicknessTableName
-  - IBaseFlangeFeatureData.UseGaugeTable
-keywords:
-  - gettablethicknesses
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - table
-  - thicknesses
-  - object
-  - create
-  - using
-  - gauge
-  - vba
+since_version: 2008 SP0
+categories: [features]
 ---
 
 # IBaseFlangeFeatureData.GetTableThicknesses
@@ -41,23 +18,24 @@ Gets the names of the thicknesses from the gauge table for this base flange feat
 ```csharp
 System.Object GetTableThicknesses()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Names of the thicknesses
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Create Base-Flange Feature Using Gauge Table (VBA) (Create_Base-Flange_Feature_Using_Gauge_Table_Example_VB.htm)
+- [Create Base-Flange Feature Using Gauge Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Base-Flange_Feature_Using_Gauge_Table_Example_VB.htm)
 
 ## See Also
 
-- `IBaseFlangeFeatureData.GaugeTablePath`
-- `IBaseFlangeFeatureData.GetTableThicknessesCount`
 - `IBaseFlangeFeatureData.IGetTableThicknesses`
+- `IBaseFlangeFeatureData.GetTableThicknessesCount`
+- `IBaseFlangeFeatureData.GaugeTablePath`
 - `IBaseFlangeFeatureData.TableThickness`
 - `IBaseFlangeFeatureData.ThicknessTableName`
 - `IBaseFlangeFeatureData.UseGaugeTable`

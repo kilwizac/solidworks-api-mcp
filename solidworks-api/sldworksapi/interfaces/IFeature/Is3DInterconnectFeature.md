@@ -3,24 +3,10 @@ type: property
 interface: IFeature
 member: Is3DInterconnectFeature
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.GetImportedFeatureParameters
-  - IFeature.SetImportedFeatureParameters
-  - IImport3DInterconnectData
-keywords:
-  - is3dinterconnectfeature
-  - ifeature
-  - feature
-  - is3
-  - interconnect
-  - boolean
-  - iimport3dinterconnectdata
+since_version: 2020 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -33,17 +19,18 @@ Gets whether this is a 3D Interconnect feature.
 ```csharp
 System.Boolean Is3DInterconnectFeature {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this is a 3D Interconnect feature, false if not
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IImport3DInterconnectData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IImport3DInterconnectData)
+- [IImport3DInterconnectData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IImport3DInterconnectData.html)
 
 ## See Also
 

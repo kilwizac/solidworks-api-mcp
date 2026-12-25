@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimXpertDisplayGtolLinearDimAttachmentType_e
-description: Attachment types for DimXpert geometric tolerance linear dimensions.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDimXpertDisplayGtolLinearDimAttachmentType_e

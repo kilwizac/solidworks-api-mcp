@@ -1,55 +1,32 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IAttribute",
-    "member": "GetEntity",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [
-      "IAttribute.GetName",
-      "IAttribute.GetParameter",
-      "IAttribute.IGetEntity2",
-      "IAttributeDef.CreateInstance5",
-      "IBody2.FindAttribute",
-      "IEntity.FindAttribute",
-      "IEntity.IFindAttribute",
-      "IFeature.GetSpecificFeature2",
-      "ISldWorks.DefineAttribute"
-    ],
-    "keywords": [
-      "entity",
-      "see",
-      "also",
-      "ientity",
-      "attributes",
-      "getentity",
-      "iattribute",
-      "attribute",
-      "object"
-    ]
-  },
-  "title": "IAttribute.GetEntity",
-  "description": "Gets the entity to which this attribute was originally associated.",
-  "signature": "System.Object GetEntity()",
-  "parameters": [],
-  "returns": "Object for the entity or NULL (see Remarks )",
-  "remarks": "This method returns NULL when the attribute is associated with:\nthe document\nan invalid entity\na suppressed entity\nWhen this method returns NULL, use\nIAttribute::GetEntityState\nto determine which of these situations you have encountered.\nWhen the\nIAttribute\nobject is suppressed, this method returns NULL.",
-  "examples": [],
-  "related": [
-    "IAttribute.GetName",
-    "IAttribute.GetParameter",
-    "IAttribute.IGetEntity2",
-    "IAttributeDef.CreateInstance5",
-    "IBody2.FindAttribute",
-    "IEntity.FindAttribute",
-    "IEntity.IFindAttribute",
-    "IFeature.GetSpecificFeature2",
-    "ISldWorks.DefineAttribute"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IAttribute",
+  "member": "GetEntity",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IAttribute.GetEntity",
+ "description": "Gets the entity to which this attribute was originally associated.",
+ "signature": "System.Object GetEntity()",
+ "parameters": [],
+ "returns": "Object for the entity or NULL (see Remarks)",
+ "remarks": "This method returns NULL when the attribute is associated with:\n- the document\n- an invalid entity\n- a suppressed entity\n\nWhen this method returns NULL, use IAttribute::GetEntityState to determine which of these situations you have encountered.\n\nWhen the IAttribute object is suppressed, this method returns NULL.",
+ "examples": [],
+ "related": [
+  "IAttribute.IGetEntity2",
+  "IAttribute.GetName",
+  "IAttribute.GetParameter",
+  "IAttributeDef.CreateInstance5",
+  "IBody2.FindAttribute",
+  "IEntity.FindAttribute",
+  "IEntity.IFindAttribute",
+  "IFeature.GetSpecificFeature2",
+  "ISldWorks.DefineAttribute"
+ ]
 }

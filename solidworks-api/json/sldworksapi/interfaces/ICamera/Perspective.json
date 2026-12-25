@@ -1,59 +1,40 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ICamera",
-    "member": "Perspective",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ICamera.FieldOfViewAngle",
-      "ICamera.FieldOfViewDepth",
-      "ICamera.FieldOfViewHeight"
-    ],
-    "keywords": [
-      "perspective",
-      "icamera",
-      "camera",
-      "boolean",
-      "insert",
-      "vb",
-      "net",
-      "vba"
-    ],
-    "readonly": null
-  },
-  "title": "ICamera.Perspective",
-  "description": "Gets whether the camera is in perspective mode or not.",
-  "signature": "System.Boolean Perspective {get; set;}",
-  "parameters": [],
-  "returns": "True if camera is in perspective mode, false if not",
-  "remarks": "",
-  "examples": [
-    {
-      "title": "Insert Camera (C#)",
-      "href": "Insert_Cavity_Example_CSharp.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Insert Camera (VB.NET)",
-      "href": "Insert_Camera_Example_VBNET.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Insert Camera (VBA)",
-      "href": "Insert_Camera_Example_VB.htm",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ICamera",
+  "member": "Perspective",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ICamera.FieldOfViewAngle",
-    "ICamera.FieldOfViewDepth",
-    "ICamera.FieldOfViewHeight"
-  ]
+  "readonly": false
+ },
+ "title": "ICamera.Perspective",
+ "description": "Gets whether the camera is in perspective mode or not.\n\nNOTE: This property is a get-only property. Set is not implemented.",
+ "signature": "System.Boolean Perspective {get; set;}",
+ "parameters": [],
+ "returns": "True if camera is in perspective mode, false if not",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert Camera (C#)",
+   "href": "Insert_Cavity_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert Camera (VB.NET)",
+   "href": "Insert_Camera_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Camera (VBA)",
+   "href": "Insert_Camera_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ICamera.FieldOfViewAngle",
+  "ICamera.FieldOfViewDepth",
+  "ICamera.FieldOfViewHeight"
+ ]
 }

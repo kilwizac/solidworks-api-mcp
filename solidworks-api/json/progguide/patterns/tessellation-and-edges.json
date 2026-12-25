@@ -1,0 +1,18 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Tessellation and Edges",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Tessellation and Edges",
+ "body": "A couple of approaches are available for finding tessellations for edges.\n\n- Get the range of the curve and tessellate the curve along that range.\n  1. Use IEdge::GetCurve to get the curve.\n  2. Use IEdge::GetCurveParams2 to determine the range of the curve used by the edge.\n  3. Use ICurve::GetTessPts to tessellate the curve along the range.\n\n- or -\n\n- Use IFace2::GetTessTriStripEdges to get the indices into the tessellation that represents the edges of the face.\n\nThe first approach gives you better control over the edge. The second approach gives you a tight boundary if you are rendering edges and faces at the same time.",
+ "members": [
+  "IEdge.GetCurve",
+  "IEdge.GetCurveParams2",
+  "ICurve.GetTessPts",
+  "IFace2.GetTessTriStripEdges"
+ ],
+ "related": []
+}

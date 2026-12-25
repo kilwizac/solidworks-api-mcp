@@ -1,36 +1,41 @@
 ---
 type: interface
 interface: ITextAndCustomProperty
-inherits: null
-description: Gains access to the text and custom properties in a
-theme
-of a
-SOLIDWORKS MBD 3D PDF
-.
-member_count: 5
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - CustomPropertyName
-  - Description
-  - IsCustomProperty
-  - Name
-  - Value
+deprecated: false
+since_version: 2016 SP0
+categories: [ui]
 ---
 
 # ITextAndCustomProperty
 
-Gains access to the text and custom properties in a
-theme
-of a
-SOLIDWORKS MBD 3D PDF
-.
+Gains access to the text and custom properties in a theme of a SOLIDWORKS MBD 3D PDF.
 
-## Common Members
+## Remarks
 
-- `CustomPropertyName`
-- `Description`
-- `IsCustomProperty`
-- `Name`
-- `Value`
+SOLIDWORKS Model Based Definition (MBD) is an integrated drawingless manufacturing solution for SOLIDWORKS.
+
+Typical steps for generating a SOLIDWORKS MBD 3D PDF using the SOLIDWORKS API are:
+1. Get the MBD3DPdfData object using IModelDocExtension::GetMBD3DPdfData.
+2. Set the path and file name of the SOLIDWORKS MBD 3D PDF theme using IMBD3DPdfData::ThemeName.
+3. Get standard and custom views using IMBD3DPdfData::GetStandardViews and IMBD3DPdfData::GetMoreViews.
+4. Set standard and custom views using IMBD3DPdfData::SetStandardViews and IMBD3DPdfData::SetMoreViews.
+5. Get and set text and custom properties in the theme using the array of objects returned by this interface's accessor. See the Accessors section.
+6. Set the path for the SOLIDWORKS MBD 3D PDF using IMBD3DPdfData::FilePath.
+7. Generate the SOLIDWORKS MBD 3D PDF using IModelDocExtension::PublishTo3DPDF.
+
+See the SOLIDWORKS Help for details about MBD.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
+## Examples
+
+- [Publish Text and Custom Properties from Theme to MBD 3D PDF (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Publish_Text_and_Custom_Properties_from_Theme_to_MBD_3D_PDF_Example_CSharp.htm)
+- [Publish Text and Custom Properties from Theme to MBD 3D PDF (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Publish_Text_and_Custom_Properties_from_Theme_to_MBD_3D_PDF_Example_VBNET.htm)
+- [Publish Text and Custom Properties from Theme to MBD 3D PDF (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Publish_Text_and_Custom_Properties_from_Theme_to_MBD_3D_PDF_Example_VB.htm)
+
+## Accessors
+
+- `IMBD3DPdfData.GetTextAndCustomProperties`

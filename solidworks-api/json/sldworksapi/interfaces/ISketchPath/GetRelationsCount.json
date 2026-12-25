@@ -1,43 +1,29 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISketchPath",
-    "member": "GetRelationsCount",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "sketches"
-    ],
-    "related": [
-      "ISketchPath.GetRelations"
-    ],
-    "keywords": [
-      "relations",
-      "getrelationscount",
-      "isketchpath",
-      "sketch",
-      "path",
-      "count",
-      "int32"
-    ]
-  },
-  "title": "ISketchPath.GetRelationsCount",
-  "description": "Gets the number of sketch relations in this sketch path.",
-  "signature": "System.Int32 GetRelationsCount()",
-  "parameters": [],
-  "returns": "Number of sketch relations",
-  "remarks": "Call this method before calling\nISketchPath::IGetRelations\nto get the size of the array for that method.",
-  "examples": [
-    {
-      "title": "ISketchPath",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath",
-      "code_blocks": []
-    }
-  ],
-  "related": [
-    "ISketchPath.GetRelations"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISketchPath",
+  "member": "GetRelationsCount",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP4",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchPath.GetRelationsCount",
+ "description": "Gets the number of sketch relations in this sketch path.",
+ "signature": "System.Int32 GetRelationsCount()",
+ "parameters": [],
+ "returns": "Number of sketch relations",
+ "remarks": "Call this method before calling ISketchPath::IGetRelations to get the size of the array for that method.",
+ "examples": [
+  {
+   "title": "ISketchPath",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath.html"
+  }
+ ],
+ "related": [
+  "ISketchPath.GetRelations"
+ ]
 }

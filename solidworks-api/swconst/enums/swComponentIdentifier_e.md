@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swComponentIdentifier_e
-description: Component display options for the FeatureManager design tree. Bitmask.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swComponentIdentifier_e
@@ -22,9 +19,9 @@ Component display options for the FeatureManager design tree. Bitmask.
 | `swComponentIdentifier_ConfigurationDescription` | 64 |  |
 | `swComponentIdentifier_ConfigurationName` | 32 |  |
 | `swComponentIdentifier_DisplayStateName` | 128 |  |
-| `swComponentIdentifier_EnterpriseItemNumber` | 8 | (valid only in SOLIDWORKS Design Augmented) |
-| `swComponentIdentifier_FileTitle` | 256 | (valid only in SOLIDWORKS Design Augmented) |
+| `swComponentIdentifier_EnterpriseItemNumber` | 8 | (valid only in SOLIDWORKS Design connected to the 3DEXPERIENCE platform) |
+| `swComponentIdentifier_FileTitle` | 256 | (valid only in SOLIDWORKS Design connected to the 3DEXPERIENCE platform) |
 | `swComponentIdentifier_None` | 0 |  |
-| `swComponentIdentifier_PhysicalProductDescription` | 16 | (valid only in SOLIDWORKS Design Augmented) |
-| `swComponentIdentifier_PhysicalProductTitle` | 1 | (valid only in SOLIDWORKS Design Augmented) |
-| `swComponentIdentifier_PLMRevision` | 512 | (valid only in SOLIDWORKS Design Augmented) |
+| `swComponentIdentifier_PhysicalProductDescription` | 16 | (valid only in SOLIDWORKS Design connected to the 3DEXPERIENCE platform) |
+| `swComponentIdentifier_PhysicalProductTitle` | 1 | (valid only in SOLIDWORKS Design connected to the 3DEXPERIENCE platform) |
+| `swComponentIdentifier_PLMRevision` | 512 | (valid only in SOLIDWORKS Design connected to the 3DEXPERIENCE platform) |

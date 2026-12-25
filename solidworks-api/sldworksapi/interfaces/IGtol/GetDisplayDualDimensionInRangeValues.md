@@ -3,24 +3,10 @@ type: method
 interface: IGtol
 member: GetDisplayDualDimensionInRangeValues
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.SetDisplayDualDimensionInRangeValues
-keywords:
-  - getdisplaydualdimensioninrangevalues
-  - igtol
-  - gtol
-  - display
-  - dual
-  - dimension
-  - range
-  - values
-  - boolean
+since_version: 2024 SP0
+categories: [dimensions]
 ---
 
 # IGtol.GetDisplayDualDimensionInRangeValues
@@ -32,13 +18,14 @@ Gets whether to display dual units in dimension range values.
 ```csharp
 System.Boolean GetDisplayDualDimensionInRangeValues()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to display dual units in dimension range values, false to not
+
+## Availability
+
+SOLIDWORKS 2024 SP0 and later
 
 ## See Also
 

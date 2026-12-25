@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRayTraceRenderType_e
-description: Ray trace rendering methods.
-member_count: 0
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 0
+categories: [constants]
 ---
 
 # swRayTraceRenderType_e

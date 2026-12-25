@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBendNoteStyle_e
-description: Bend note styles.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swBendNoteStyle_e

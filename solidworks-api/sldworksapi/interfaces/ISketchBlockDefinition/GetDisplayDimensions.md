@@ -3,35 +3,10 @@ type: method
 interface: ISketchBlockDefinition
 member: GetDisplayDimensions
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - sketches
-related:
-  - ISketchBlockDefinition.GetDisplayDimensionCount
-  - ISketchBlockDefinition.IGetDisplayDimensions
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - blocks
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - display
-  - dimensions
-  - idisplaydimension
-  - getdisplaydimensions
-  - sketch
-  - block
-  - definition
-  - object
-  - information
-  - vba
+since_version: 2007 SP0
+categories: [dimensions, sketches]
 ---
 
 # ISketchBlockDefinition.GetDisplayDimensions
@@ -43,17 +18,18 @@ Gets the display dimensions in this block definition.
 ```csharp
 System.Object GetDisplayDimensions()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of display dimensions
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get Block Information (VBA) (Get_Block_Information_Example_VB.htm)
+- [Get Block Information (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Block_Information_Example_VB.htm)
 
 ## See Also
 

@@ -3,60 +3,10 @@ type: method
 interface: IDragOperator
 member: AddDynamicClearance
 returns: System.Int32
-parameters:
-  -
-    name: Comp1
-    type: System.Object
-    description: First component of the clearance pair
-  -
-    name: Comp2
-    type: System.Object
-    description: Second component of the clearance pair
-  -
-    name: Value
-    type: System.Double
-    description: Minimum clearance distance
-  -
-    name: AppendFlag
-    type: System.Boolean
-    description: True appends the component to the list, false overwrites the list
-  -
-    name: ShowDim
-    type: System.Boolean
-    description: True displays a dynamic reference dimension of the minimum clearance distance
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IDragOperator.DynamicClearanceEnabled
-  - IDragOperator.IAddDynamicClearance
-keywords:
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - dynamic
-  - clearance
-  - components
-  - icomponent2
-  - adddynamicclearance
-  - idragoperator
-  - drag
-  - operator
-  - add
-  - comp1
-  - object
-  - comp2
-  - value
-  - double
-  - append
-  - flag
-  - boolean
-  - show
-  - dim
-  - int32
+since_version: 2001Plus SP0
+categories: [assemblies]
 ---
 
 # IDragOperator.AddDynamicClearance
@@ -66,23 +16,9 @@ Adds a dynamic clearance detector.
 ## Signature
 
 ```csharp
-System.Int32 AddDynamicClearance( 
-   System.Object
-Comp1
-,
-   System.Object
-Comp2
-,
-   System.Double
-Value
-,
-   System.Boolean
-AppendFlag
-,
-   System.Boolean
-ShowDim
-)
+System.Int32 AddDynamicClearance(System.Object Comp1, System.Object Comp2, System.Double Value, System.Boolean AppendFlag, System.Boolean ShowDim)
 ```
+
 ## Parameters
 
 - `Comp1` (System.Object): First component of the clearance pair
@@ -95,7 +31,11 @@ ShowDim
 
 Newly added clearance pair
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
-- `IDragOperator.DynamicClearanceEnabled`
 - `IDragOperator.IAddDynamicClearance`
+- `IDragOperator.DynamicClearanceEnabled`

@@ -1,0 +1,39 @@
+{
+ "frontmatter": {
+  "type": "property",
+  "interface": "IAVIParameter",
+  "member": "MotionBlur",
+  "returns": "System.Boolean",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2016 SP0",
+  "categories": [
+   "documents"
+  ],
+  "readonly": false
+ },
+ "title": "IAVIParameter.MotionBlur",
+ "description": "Gets or sets whether to enable motion blur when saving an animation rendered using a ray-trace rendering engine.",
+ "signature": "System.Boolean MotionBlur {get; set;}",
+ "parameters": [],
+ "returns": "True to enable motion blur when saving an animation rendered using a ray-trace rendering engine, false to not (see Remarks)",
+ "remarks": "A ray-trace rendering engine must be active to enable motion blur when saving an animation rendered using the engine.",
+ "examples": [
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (C#)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_CSharp.htm"
+  },
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (VB.NET)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_VBNET.htm"
+  },
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (VBA)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IAVIParameter.BlurLength",
+  "IAVIParameter.BlurOffset"
+ ]
+}

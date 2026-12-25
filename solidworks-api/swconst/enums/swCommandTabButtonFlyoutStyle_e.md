@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCommandTabButtonFlyoutStyle_e
-description: CommandManager tab button flyout styles. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCommandTabButtonFlyoutStyle_e

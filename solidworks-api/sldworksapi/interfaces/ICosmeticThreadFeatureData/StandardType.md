@@ -3,24 +3,11 @@ type: property
 interface: ICosmeticThreadFeatureData
 member: StandardType
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - standardtype
-  - icosmeticthreadfeaturedata
-  - cosmetic
-  - thread
-  - feature
-  - data
-  - standard
-  - type
-  - string
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICosmeticThreadFeatureData.StandardType
@@ -32,14 +19,15 @@ Gets or sets the thread standard type.
 ```csharp
 System.String StandardType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Thread standard type
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- ICosmeticThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticThreadFeatureData)
+- [ICosmeticThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticThreadFeatureData.html)

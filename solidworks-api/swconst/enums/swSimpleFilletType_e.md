@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSimpleFilletType_e
-description: Simple fillet types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSimpleFilletType_e

@@ -1,20 +1,16 @@
 ---
 type: interface
 interface: IPrint3DDialog
-inherits: null
-description: Allows access to the Print 3D dialog.
-member_count: 1
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - UpdateDialog
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IPrint3DDialog
 
 Allows access to the Print 3D dialog.
 
-## Common Members
+## Accessors
 
-- `UpdateDialog`
+- `IModelDocExtension.GetPrint3DDialog`

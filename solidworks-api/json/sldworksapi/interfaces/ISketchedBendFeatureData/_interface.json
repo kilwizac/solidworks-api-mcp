@@ -1,36 +1,45 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchedBendFeatureData",
-    "inherits": null,
-    "description": "Allows access to a sheet metal sketched bend feature.",
-    "member_count": 16,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "sketches"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "BendAngle",
-      "BendRadius",
-      "GetCustomBendAllowance",
-      "GetFixedFace",
-      "IAccessSelections",
-      "IAccessSelections2",
-      "OverrideValue"
-    ]
-  },
-  "title": "ISketchedBendFeatureData",
-  "description": "Allows access to a sheet metal sketched bend feature.",
-  "common_members": [
-    "AccessSelections",
-    "BendAngle",
-    "BendRadius",
-    "GetCustomBendAllowance",
-    "GetFixedFace",
-    "IAccessSelections",
-    "IAccessSelections2",
-    "OverrideValue"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchedBendFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features",
+   "sketches"
   ]
+ },
+ "title": "ISketchedBendFeatureData",
+ "description": "Allows access to a sheet metal sketched bend feature.",
+ "remarks": "For details about sheet metal sketched bends, see the SOLIDWORKS Design user-interface help > Sheet Metal > Using Sheet Metal Tools > Sketched Bends topic.",
+ "examples": [
+  {
+   "title": "ISketchedBendFeatureData::OverrideValue",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData~OverrideValue.html"
+  },
+  {
+   "title": "ISketchedBendFeatureData::UseGaugeTable",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData~UseGaugeTable.html"
+  },
+  {
+   "title": "Get All Sheet Metal Feature Data (VBA)",
+   "href": "Get_All_Sheet_Metal_Feature_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get All Sheet Metal Feature Data (VB.NET)",
+   "href": "Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get All Sheet Metal Feature Data (C#)",
+   "href": "Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ISheetMetalFeatureData"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

@@ -3,19 +3,10 @@ type: property
 interface: IParagraphs
 member: Count
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IParagraphs.CurrentParagraph
-keywords:
-  - count
-  - iparagraphs
-  - paragraphs
-  - int32
+since_version: 2016 SP0
+categories: [dimensions]
 readonly: true
 ---
 
@@ -28,17 +19,18 @@ Gets the number of paragraphs in the annotation.
 ```csharp
 System.Int32 Count {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of paragraphs in the annotation
 
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
 ## Examples
 
-- IParagraphs (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IParagraphs)
+- [IParagraphs](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IParagraphs.html)
 
 ## See Also
 

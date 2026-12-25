@@ -3,22 +3,11 @@ type: property
 interface: ICosmeticWeldBeadFolder
 member: Process
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - process
-  - icosmeticweldbeadfolder
-  - cosmetic
-  - weld
-  - bead
-  - folder
-  - string
-readonly: null
+since_version: 2013 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICosmeticWeldBeadFolder.Process
@@ -30,14 +19,15 @@ Gets or sets the weld process.
 ```csharp
 System.String Process {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Weld process
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## Examples
 
-- ICosmeticWeldBeadFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFolder)
+- [ICosmeticWeldBeadFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFolder.html)

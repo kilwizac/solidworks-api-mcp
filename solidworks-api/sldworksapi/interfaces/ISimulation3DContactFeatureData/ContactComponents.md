@@ -3,24 +3,11 @@ type: property
 interface: ISimulation3DContactFeatureData
 member: ContactComponents
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - contactcomponents
-  - isimulation3dcontactfeaturedata
-  - simulation3
-  - contact
-  - feature
-  - data
-  - components
-  - object
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulation3DContactFeatureData.ContactComponents
@@ -32,14 +19,15 @@ Gets or sets the components to check for contact in a 3D Contact feature.
 ```csharp
 System.Object ContactComponents {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of components
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- ISimulation3DContactFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulation3DContactFeatureData)
+- [ISimulation3DContactFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulation3DContactFeatureData.html)

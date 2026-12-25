@@ -3,26 +3,11 @@ type: property
 interface: ISplineHandle
 member: TangentPolarDirection
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISplineHandle.TangentDriving
-  - ISplineHandle.TangentMagnitude
-  - ISplineHandle.TangentRadialDirection
-keywords:
-  - tangentpolardirection
-  - isplinehandle
-  - spline
-  - handle
-  - tangent
-  - polar
-  - direction
-  - double
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISplineHandle.TangentPolarDirection
@@ -34,13 +19,14 @@ Gets or sets the tangent polar direction, which is the elevation angle of the ta
 ```csharp
 System.Double TangentPolarDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Tangent polar direction
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

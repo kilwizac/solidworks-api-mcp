@@ -3,25 +3,10 @@ type: method
 interface: ISelectionMgr
 member: ClearSelectionColors
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - selections
-related:
-  - ISelectionMgr.SelectionColor
-keywords:
-  - selection
-  - see
-  - also
-  - iselectionmgr
-  - colors
-  - clearselectioncolors
-  - mgr
-  - clear
-  - void
+since_version: 2005 SP0
+categories: [documents, selections]
 ---
 
 # ISelectionMgr.ClearSelectionColors
@@ -33,13 +18,10 @@ Clears all of selection color settings.
 ```csharp
 void ClearSelectionColors()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

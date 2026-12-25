@@ -3,26 +3,10 @@ type: method
 interface: IModelDoc2
 member: GetBlockingState
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ResetBlockingState
-keywords:
-  - blocking
-  - states
-  - getblockingstate
-  - imodeldoc2
-  - model
-  - doc2
-  - state
-  - int32
-  - vba
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.GetBlockingState
@@ -34,18 +18,19 @@ Gets the current value of the SOLIDWORKS blocking state, within the range of val
 ```csharp
 System.Int32 GetBlockingState()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 State as defined by swBlockingStates_e
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Blocking State (VBA) (Get_Blocking_State_Example_VB.htm)
-- Set Blocking State (VBA) (Set_Blocking_State_Example_VB.htm)
+- [Get Blocking State (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Blocking_State_Example_VB.htm)
+- [Set Blocking State (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Blocking_State_Example_VB.htm)
 
 ## See Also
 

@@ -3,23 +3,10 @@ type: method
 interface: ISldWorks
 member: SolidWorksExplorer
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - solidworksexplorer
-  - isldworks
-  - sld
-  - works
-  - solid
-  - explorer
-  - void
+since_version: 2000 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.SolidWorksExplorer
@@ -31,10 +18,7 @@ Starts SOLIDWORKS Explorer.
 ```csharp
 void SolidWorksExplorer()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2000 SP0 and later

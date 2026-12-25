@@ -1,51 +1,32 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISurfExtrudeFeatureData",
-    "member": "D2DraftAngle",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ISurfExtrudeFeatureData.D1DraftAngle",
-      "ISurfExtrudeFeatureData.D2CapEnd",
-      "ISurfExtrudeFeatureData.D2DraftOutward"
-    ],
-    "keywords": [
-      "d2draftangle",
-      "isurfextrudefeaturedata",
-      "surf",
-      "extrude",
-      "feature",
-      "data",
-      "d2",
-      "draft",
-      "angle",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "ISurfExtrudeFeatureData.D2DraftAngle",
-  "description": "Gets or sets the angle of the draft of this extruded surface in Direction 2.",
-  "signature": "System.Double D2DraftAngle {get; set;}",
-  "parameters": [],
-  "returns": "Draft angle in Direction 2 (see Remarks )",
-  "remarks": "This property is only available if:\nISurfExtrudeFeatureData::BothDirections\n= true.\nISurfExtrudeFeatureData::D2DraftOn\n= true.\nSee\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [
-    {
-      "title": "ISurfExtrudeFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISurfExtrudeFeatureData",
+  "member": "D2DraftAngle",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2017 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ISurfExtrudeFeatureData.D1DraftAngle",
-    "ISurfExtrudeFeatureData.D2CapEnd",
-    "ISurfExtrudeFeatureData.D2DraftOutward"
-  ]
+  "readonly": false
+ },
+ "title": "ISurfExtrudeFeatureData.D2DraftAngle",
+ "description": "Gets or sets the angle of the draft of this extruded surface in Direction 2.",
+ "signature": "System.Double D2DraftAngle {get; set;}",
+ "parameters": [],
+ "returns": "Draft angle in Direction 2 (see Remarks)",
+ "remarks": "This property is only available if:\n- ISurfExtrudeFeatureData::BothDirections = true.\n- ISurfExtrudeFeatureData::D2DraftOn = true.\n\nSee Accessing Selections that Define Features for additional details.",
+ "examples": [
+  {
+   "title": "ISurfExtrudeFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData.html"
+  }
+ ],
+ "related": [
+  "ISurfExtrudeFeatureData.D2DraftOutward",
+  "ISurfExtrudeFeatureData.D1DraftAngle",
+  "ISurfExtrudeFeatureData.D2CapEnd"
+ ]
 }

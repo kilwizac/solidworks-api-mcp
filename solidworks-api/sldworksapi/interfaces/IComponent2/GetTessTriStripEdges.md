@@ -3,29 +3,10 @@ type: method
 interface: IComponent2
 member: GetTessTriStripEdges
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - geometry
-related:
-  - IComponent2.IGetTessTriStripEdges
-keywords:
-  - tessellation
-  - see
-  - also
-  - itessellation
-  - components
-  - icomponent2
-  - gettesstristripedges
-  - component2
-  - tess
-  - tri
-  - strip
-  - edges
-  - object
+since_version: 2001Plus SP0
+categories: [assemblies, geometry]
 ---
 
 # IComponent2.GetTessTriStripEdges
@@ -37,13 +18,14 @@ Gets the edge IDs for the triangle strips.
 ```csharp
 System.Object GetTessTriStripEdges()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array containing the list of edge IDs
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

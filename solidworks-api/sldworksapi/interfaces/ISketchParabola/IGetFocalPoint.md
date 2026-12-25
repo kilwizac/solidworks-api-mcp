@@ -3,21 +3,10 @@ type: method
 interface: ISketchParabola
 member: IGetFocalPoint
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - igetfocalpoint
-  - isketchparabola
-  - sketch
-  - parabola
-  - focal
-  - point
-  - double
+categories: [sketches]
 ---
 
 # ISketchParabola.IGetFocalPoint
@@ -29,10 +18,3 @@ Obsolete. Superseded by ISketchParabola::GetFocalPoint2 and ISketchParabola::IGe
 ```csharp
 System.Double IGetFocalPoint()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

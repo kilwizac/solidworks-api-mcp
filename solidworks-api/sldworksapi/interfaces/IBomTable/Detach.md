@@ -3,19 +3,10 @@ type: method
 interface: IBomTable
 member: Detach
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - detach
-  - ibomtable
-  - bom
-  - table
-  - void
+categories: [drawings]
 ---
 
 # IBomTable.Detach
@@ -27,9 +18,6 @@ Deactivates the BOM.
 ```csharp
 void Detach()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

@@ -3,42 +3,11 @@ type: property
 interface: IModelDocExtension
 member: ActiveCommandTabIndex
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.ActiveCommandTab
-  - IModelDocExtension.CommandTabVisible
-  - IModelDocExtension.GetCommandTabs
-keywords:
-  - command
-  - manager
-  - see
-  - also
-  - icommandmanager
-  - tabs
-  - commandtab
-  - icommandtab
-  - activecommandtabindex
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - active
-  - tab
-  - index
-  - int32
-  - activate
-  - solidworks
-  - commandmanager
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2014 SP0
+categories: [core, ui]
+readonly: false
 ---
 
 # IModelDocExtension.ActiveCommandTabIndex
@@ -50,19 +19,20 @@ Gets and sets the index of the active SOLIDWORKS CommandManager tab.
 ```csharp
 System.Int32 ActiveCommandTabIndex {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Index of the active tab
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- Activate SOLIDWORKS CommandManager Tab (VBA) (Activate_SOLIDWORKS_CommandManager_Tab_Example_VB.htm)
-- Activate SOLIDWORKS CommandManager Tab (VB.NET) (Activate_SOLIDWORKS_CommandManager_Tab_Example_VBNET.htm)
-- Activate SOLIDWORKS CommandManager Tab (C#) (Activate_SOLIDWORKS_CommandManager_Tab_Example_CSharp.htm)
+- [Activate SOLIDWORKS CommandManager Tab (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Activate_SOLIDWORKS_CommandManager_Tab_Example_VB.htm)
+- [Activate SOLIDWORKS CommandManager Tab (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Activate_SOLIDWORKS_CommandManager_Tab_Example_VBNET.htm)
+- [Activate SOLIDWORKS CommandManager Tab (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Activate_SOLIDWORKS_CommandManager_Tab_Example_CSharp.htm)
 
 ## See Also
 

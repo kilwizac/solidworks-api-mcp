@@ -3,27 +3,11 @@ type: property
 interface: IBomTableSortData
 member: DoNotChangeItemNumber
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - donotchangeitemnumber
-  - ibomtablesortdata
-  - bom
-  - table
-  - sort
-  - data
-  - do
-  - not
-  - change
-  - item
-  - number
-  - boolean
-readonly: null
+since_version: 2012 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IBomTableSortData.DoNotChangeItemNumber
@@ -35,14 +19,15 @@ Gets and sets whether to change BOM item numbers after sorting.
 ```csharp
 System.Boolean DoNotChangeItemNumber {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to preserve BOM item numbers, false to re-number them
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- IBomTableSortData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBomTableSortData)
+- [IBomTableSortData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBomTableSortData.html)

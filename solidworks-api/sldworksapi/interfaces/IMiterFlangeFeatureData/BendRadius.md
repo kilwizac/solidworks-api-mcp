@@ -3,24 +3,11 @@ type: property
 interface: IMiterFlangeFeatureData
 member: BendRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - bend
-  - radius
-  - bendradius
-  - imiterflangefeaturedata
-  - miter
-  - flange
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2001 SP2
+categories: [features]
+readonly: false
 ---
 
 # IMiterFlangeFeatureData.BendRadius
@@ -32,9 +19,6 @@ Gets or sets the bend radius for this miter flange feature.
 ```csharp
 System.Double BendRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ Bend radius in meters
 
 ## Remarks
 
-This property is only used when
-IMiterFlangeFeatureData::UseDefaultBendRadius
-is True.
+This property is only used when IMiterFlangeFeatureData::UseDefaultBendRadius is True.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- IMiterFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMiterFlangeFeatureData)
+- [IMiterFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IMiterFlangeFeatureData.html)

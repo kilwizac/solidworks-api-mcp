@@ -1,15 +1,32 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_CloseDesignTableNotifyEventHandler
-inherits: null
-description: Pre-notifies your application that a design table that was being edited is about to be closed.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-common_members: []
+deprecated: false
+since_version: 2007 SP4
+categories: [assemblies]
 ---
 
 # DAssemblyDocEvents_CloseDesignTableNotifyEventHandler
 
 Pre-notifies your application that a design table that was being edited is about to be closed.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_CloseDesignTableNotifyEventHandler(System.Object DesignTable)
+```
+
+## Parameters
+
+- `DesignTable` (System.Object): Design table
+
+## Remarks
+
+The IAssemblyDoc event OpenDesignTableNotify post-notifies your application that a design table has just been opened for editing.
+
+If developing a C++ application, use swAssemblyCloseDesignTableNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2007 SP4 and later

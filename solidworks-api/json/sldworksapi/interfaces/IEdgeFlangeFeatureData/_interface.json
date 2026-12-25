@@ -1,36 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IEdgeFlangeFeatureData",
-    "inherits": null,
-    "description": "Allows access to a sheet metal edge flange feature.",
-    "member_count": 42,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AddEdges",
-      "AngleReference",
-      "AutoReliefType",
-      "BendAngle",
-      "BendRadius",
-      "Edge",
-      "Edges"
-    ]
-  },
-  "title": "IEdgeFlangeFeatureData",
-  "description": "Allows access to a sheet metal edge flange feature.",
-  "common_members": [
-    "AccessSelections",
-    "AddEdges",
-    "AngleReference",
-    "AutoReliefType",
-    "BendAngle",
-    "BendRadius",
-    "Edge",
-    "Edges"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IEdgeFlangeFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features",
+   "geometry"
   ]
+ },
+ "title": "IEdgeFlangeFeatureData",
+ "description": "Allows access to a sheet metal edge flange feature.",
+ "remarks": "For more information, see the SOLIDWORKS Design user-interface help > Sheet Metal > Using Sheet Metal Tools > Edge Flanges > Edge-Flange PropertyManager topic.",
+ "examples": [
+  {
+   "title": "Create Edge Flange (VB.NET)",
+   "href": "Create_Edge_Flange_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Edge Flange (C#)",
+   "href": "Create_Edge_Flange_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

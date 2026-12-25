@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swToolbarDockStatePosition_e
-description: Toolbar docking positions.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swToolbarDockStatePosition_e

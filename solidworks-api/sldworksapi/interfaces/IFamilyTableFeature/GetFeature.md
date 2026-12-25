@@ -3,21 +3,10 @@ type: method
 interface: IFamilyTableFeature
 member: GetFeature
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - getfeature
-  - ifamilytablefeature
-  - family
-  - table
-  - feature
-  - object
+since_version: 2026 SP0
+categories: [drawings, features]
 ---
 
 # IFamilyTableFeature.GetFeature
@@ -29,10 +18,11 @@ Gets the parent feature of this family table feature.
 ```csharp
 System.Object GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFeature
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

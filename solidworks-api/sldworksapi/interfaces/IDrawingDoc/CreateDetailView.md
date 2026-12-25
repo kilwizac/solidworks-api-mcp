@@ -3,24 +3,10 @@ type: method
 interface: IDrawingDoc
 member: CreateDetailView
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related: []
-keywords:
-  - createdetailview
-  - idrawingdoc
-  - drawing
-  - doc
-  - create
-  - detail
-  - view
-  - void
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.CreateDetailView
@@ -32,10 +18,3 @@ Obsolete. Superseded by IDrawingDoc::CreateDetailViewAt3.
 ```csharp
 void CreateDetailView()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

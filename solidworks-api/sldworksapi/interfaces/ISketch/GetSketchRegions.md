@@ -3,30 +3,10 @@ type: method
 interface: ISketch
 member: GetSketchRegions
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetSketchRegionCount
-  - ISketch.IGetSketchRegions
-keywords:
-  - sketchregion
-  - see
-  - isketchregion
-  - sketch
-  - entities
-  - regions
-  - region
-  - also
-  - isketch
-  - getsketchregions
-  - object
-  - vba
-  - vb
-  - net
+since_version: 2009 SP0
+categories: [sketches]
 ---
 
 # ISketch.GetSketchRegions
@@ -38,19 +18,20 @@ Gets the sketch regions in this sketch.
 ```csharp
 System.Object GetSketchRegions()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of sketch regions
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Get Sketch Regions (VBA) (Get_Sketch_Regions_Example_VB.htm)
-- Get Sketch Regions (VB.NET) (Get_Sketch_Regions_Example_VBNET.htm)
-- Get Sketch Regions (C#) (Get_Sketch_Regions_Example_CSharp.htm)
+- [Get Sketch Regions (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Regions_Example_VB.htm)
+- [Get Sketch Regions (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Regions_Example_VBNET.htm)
+- [Get Sketch Regions (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Regions_Example_CSharp.htm)
 
 ## See Also
 

@@ -3,24 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: ProfileType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - profiletype
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - profile
-  - type
-  - int32
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMGussetFeatureData.ProfileType
@@ -32,9 +19,6 @@ Gets or sets the type of profile of this gusset feature.
 ```csharp
 System.Int32 ProfileType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,3 +27,7 @@ Type of profile as defined in swSheetMetalGussetProfileType_e
 ## Remarks
 
 This property is valid only when editing an existing sheet metal gusset.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

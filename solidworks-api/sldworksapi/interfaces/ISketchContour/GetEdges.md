@@ -3,29 +3,10 @@ type: method
 interface: ISketchContour
 member: GetEdges
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - sketches
-related:
-  - ISketchContour.GetEdgesCount
-  - ISketchContour.IGetEdges
-keywords:
-  - edge
-  - see
-  - also
-  - iedge
-  - sketch
-  - contours
-  - getedges
-  - isketchcontour
-  - contour
-  - edges
-  - object
-  - vba
+since_version: 2003 SP0
+categories: [geometry, sketches]
 ---
 
 # ISketchContour.GetEdges
@@ -37,17 +18,18 @@ Gets the edges in this sketch contour.
 ```csharp
 System.Object GetEdges()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of the edges
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- Get Sketch Contours (VBA) (Get_Sketch_Contours_Example_VB.htm)
+- [Get Sketch Contours (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Contours_Example_VB.htm)
 
 ## See Also
 

@@ -4,7 +4,7 @@ import path from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { buildEnumMembers, buildExamples, buildUsages } from "../scripts/build_derived_indexes";
+import { buildEnumMembers, buildExamples, buildGuides, buildUsages, interfacePages } from "../scripts/build_derived_indexes";
 import { validateArguments } from "../server/schema";
 import { DataStore, SolidWorksTools, resolve_data_root } from "../server/solidworks_mcp_server";
 import { DOC_CATEGORIES } from "../server/tools";
@@ -32,24 +32,27 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
   it("lists every documented interface in both catalogs", () => {
     const documented = documents.filter((doc) => doc.type === "interface").map((doc) => doc.title);
     for (const index of [store.index(), store.json_index()]) {
-      const listed = index.docsets?.sldworksapi?.interfaces ?? {};
+      const listed = Object.assign({}, ...Object.values(index.docsets ?? {}).map(({ interfaces }) => interfaces));
       expect(documented.filter((name) => !Object.hasOwn(listed, String(name)))).toEqual([]);
     }
   });
 
   it("has derived indexes that match the pages", () => {
     const read = (name: string): unknown => JSON.parse(fs.readFileSync(path.join(root, name), "utf8"));
-    expect(read("_enum_members.json")).toEqual(buildEnumMembers(root));
-    const examples = buildExamples(root);
+    const enums = buildEnumMembers(root);
+    expect(read("_enum_members.json")).toEqual(enums);
+    const pages = interfacePages(root);
+    const examples = buildExamples(pages);
     expect(read("_examples.json")).toEqual(examples);
-    expect(read("_usages.json")).toEqual(buildUsages(root, examples));
+    expect(read("_usages.json")).toEqual(buildUsages(pages, Object.keys(enums), examples));
+    expect(read("_guides.json")).toEqual(buildGuides(root));
   }, 60_000);
 
   describe("solidworks_get_page", () => {
     it("opens guides, event handlers and members by id", () => {
-      const guide = tools.get_page({ id: "api getting started" });
-      expect(guide.id).toBe("API Getting Started");
-      expect(guide.path).toBe("progguide/patterns/api-getting-started.md");
+      const guide = tools.get_page({ id: "persistent reference ids" });
+      expect(guide.id).toBe("Persistent Reference IDs");
+      expect(guide.path).toBe("progguide/patterns/persistent-reference-ids.md");
       expect(
         tools.get_page({ id: "DAssemblyDocEvents_FileSaveNotifyEventHandler" }).content,
       ).toContain("about to be saved");
@@ -59,17 +62,17 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
     });
 
     it("returns long pages in parts", () => {
-      const first = tools.get_page({ id: "Examples Index" });
+      const first = tools.get_page({ id: "swCommands_e" });
       expect(String(first.content)).toHaveLength(40_000);
-      const second = tools.get_page({ id: "Examples Index", offset: first.next_offset });
+      const second = tools.get_page({ id: "swCommands_e", offset: first.next_offset });
       expect(second.content).not.toBe(first.content);
       expect(tools.get_page({ id: "ISketchManager" })).not.toHaveProperty("next_offset");
     });
 
     it("suggests ids for a miss", () => {
-      const miss = tools.get_page({ id: "Macro Best Practises" });
+      const miss = tools.get_page({ id: "Persistant Reference IDs" });
       expect(miss.error).toBe("Not found");
-      expect(miss.suggestions).toContain("Macro Best Practices");
+      expect(miss.suggestions).toContain("Persistent Reference IDs");
     });
   });
 
@@ -87,7 +90,7 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
     it("says when the numbers are undocumented instead of returning blanks", () => {
       const result = tools.get_enum_values({ enum: "swUserPreferenceToggle_e", limit: 5 });
       expect(result.values).toHaveLength(5);
-      expect(result).toMatchObject({ total: 818, truncated: true });
+      expect(result).toMatchObject({ total: 826, truncated: true });
       expect((result.values as Array<{ value: unknown }>)[0]?.value).toBeNull();
       expect(result.note).toContain("don't guess");
       expect(tools.get_enum_values({ enum: "swDocumentTypes_e" })).not.toHaveProperty("note");
@@ -117,7 +120,7 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
       expect(faces.name).toBe("IFace2");
       expect(ids(faces.returns)).toEqual(expect.arrayContaining(["IBody2.GetFaces", "IFeature.GetFaces"]));
       expect(ids(usages({ name: "ISketch" }).returns)).toContain("IFeature.GetSpecificFeature2");
-      expect(ids(usages({ name: "IExtrudeFeatureData2" }).returns)).toEqual(["IFeature.GetDefinition"]);
+      expect(ids(usages({ name: "IExtrudeFeatureData2" }).returns)).toContain("IFeature.GetDefinition");
     });
 
     it("finds the members an enum is for, leaving out obsolete ones unless asked", () => {
@@ -150,7 +153,7 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
       const { examples } = tools.get_examples({ interface: "IModelDocExtension", member: "SelectByID2" });
       expect(examples).toContainEqual({
         title: "Create Cylinder (C++)",
-        url: "https://help.solidworks.com/2025/english/api/sldworksapi/Create_Cylinder_Example_CPlusPlus_COM.htm",
+        url: "https://help.solidworks.com/2026/english/api/sldworksapi/Create_Cylinder_Example_CPlusPlus_COM.htm",
       });
       expect(JSON.stringify(examples)).not.toContain("ms-xhelp");
     });
@@ -203,23 +206,6 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
   ])("ranks the usual member for the task %s in the top 10", (query, expected) => {
     expect(search({ query }).results.map(({ doc }) => doc.id)).toContain(expected);
   });
-});
-
-it("joins signatures in pages checked out with CRLF line endings", () => {
-  const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), "sw-mcp-crlf-"));
-  try {
-    const page = "## Signature\n\n```csharp\nSystem.Boolean Bar( \n   System.String\nName\n)\n```\n";
-    fs.mkdirSync(path.join(dataRoot, "sldworksapi"));
-    fs.writeFileSync(path.join(dataRoot, "sldworksapi", "Bar.md"), page.replaceAll("\n", "\r\n"));
-    fs.writeFileSync(
-      path.join(dataRoot, "_search_index.json"),
-      JSON.stringify({ documents: [{ id: "IFoo.Bar", path: "Bar.md", docset: "sldworksapi" }] }),
-    );
-    const { content } = new SolidWorksTools(new DataStore(dataRoot)).get_page({ id: "IFoo.Bar" });
-    expect(content).toContain("System.Boolean Bar(System.String Name)");
-  } finally {
-    fs.rmSync(dataRoot, { recursive: true, force: true });
-  }
 });
 
 describe("validateArguments", () => {

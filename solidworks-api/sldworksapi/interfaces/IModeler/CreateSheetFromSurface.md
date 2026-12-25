@@ -3,46 +3,10 @@ type: method
 interface: IModeler
 member: CreateSheetFromSurface
 returns: System.Object
-parameters:
-  -
-    name: SurfaceIn
-    type: System.Object
-    description: Surface from which you want to create this sheet body
-  -
-    name: UvRange
-    type: System.Object
-    description: Array of UV values for this surface
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IModeler.CreateSheetFromFaces
-  - IModeler.ICreateSheetFromFaces
-  - IModeler.ICreateSheetFromSurface2
-  - ISurface.CreateTrimmedSheet
-keywords:
-  - sheet
-  - bodies
-  - see
-  - also
-  - ibody2
-  - createsheetfromsurface
-  - imodeler
-  - modeler
-  - create
-  - surface
-  - object
-  - uv
-  - range
-  - cut
-  - body
-  - half
-  - using
-  - macro
-  - feature
-  - vba
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IModeler.CreateSheetFromSurface
@@ -52,14 +16,9 @@ Creates a sheet (surface) body from a surface.
 ## Signature
 
 ```csharp
-System.Object CreateSheetFromSurface( 
-   System.Object
-SurfaceIn
-,
-   System.Object
-UvRange
-)
+System.Object CreateSheetFromSurface(System.Object SurfaceIn, System.Object UvRange)
 ```
+
 ## Parameters
 
 - `SurfaceIn` (System.Object): Surface from which you want to create this sheet body
@@ -69,9 +28,13 @@ UvRange
 
 Newly created body
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- Cut Body in Half Using Macro Feature (VBA) (Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
+- [Cut Body in Half Using Macro Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
 
 ## See Also
 

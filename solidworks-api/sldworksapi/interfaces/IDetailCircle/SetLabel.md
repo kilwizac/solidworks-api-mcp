@@ -3,29 +3,10 @@ type: method
 interface: IDetailCircle
 member: SetLabel
 returns: System.Boolean
-parameters:
-  -
-    name: Label
-    type: System.String
-    description: Label for this detail view
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IDetailCircle.GetLabel
-  - IDetailCircle.SetLabelPosition
-  - IDrawingDoc.CreateDetailViewAt3
-  - IDrawingDoc.ICreateDetailViewAt3
-keywords:
-  - setlabel
-  - idetailcircle
-  - detail
-  - circle
-  - label
-  - string
-  - boolean
+since_version: 2004 SP1
+categories: [drawings]
 ---
 
 # IDetailCircle.SetLabel
@@ -35,11 +16,9 @@ Sets the label for this detail circle.
 ## Signature
 
 ```csharp
-System.Boolean SetLabel( 
-   System.String
-Label
-)
+System.Boolean SetLabel(System.String Label)
 ```
+
 ## Parameters
 
 - `Label` (System.String): Label for this detail view
@@ -52,9 +31,13 @@ True if label is set, false if not
 
 Setting the detail circle label also updates the detail view label.
 
+## Availability
+
+SOLIDWORKS 2004 SP1 and later
+
 ## See Also
 
 - `IDetailCircle.GetLabel`
-- `IDetailCircle.SetLabelPosition`
 - `IDrawingDoc.CreateDetailViewAt3`
 - `IDrawingDoc.ICreateDetailViewAt3`
+- `IDetailCircle.SetLabelPosition`

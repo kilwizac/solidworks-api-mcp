@@ -3,25 +3,11 @@ type: property
 interface: IJogFeatureData
 member: BendRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IJogFeatureData.UseDefaultBendRadius
-keywords:
-  - bends
-  - radius
-  - bendradius
-  - ijogfeaturedata
-  - jog
-  - feature
-  - data
-  - bend
-  - double
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # IJogFeatureData.BendRadius
@@ -33,17 +19,14 @@ Gets or sets the bend radius for this jog feature.
 ```csharp
 System.Double BendRadius {get; set;}
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- IJogFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IJogFeatureData)
+- [IJogFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IJogFeatureData.html)
 
 ## See Also
 

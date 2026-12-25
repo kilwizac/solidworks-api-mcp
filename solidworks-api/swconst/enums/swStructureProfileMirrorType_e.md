@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStructureProfileMirrorType_e
-description: Structure system profile mirror types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swStructureProfileMirrorType_e

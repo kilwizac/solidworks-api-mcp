@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMassPropertyMoment_e
-description: Moment of inertia coordinate systems.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swMassPropertyMoment_e

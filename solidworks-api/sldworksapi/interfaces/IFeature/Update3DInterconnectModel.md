@@ -3,23 +3,10 @@ type: method
 interface: IFeature
 member: Update3DInterconnectModel
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IImport3DInterconnectData
-keywords:
-  - update3dinterconnectmodel
-  - ifeature
-  - feature
-  - update3
-  - interconnect
-  - model
-  - boolean
-  - iimport3dinterconnectdata
+since_version: 2020 SP0
+categories: [features]
 ---
 
 # IFeature.Update3DInterconnectModel
@@ -31,9 +18,6 @@ Updates the model for this 3D Interconnect part or assembly.
 ```csharp
 System.Boolean Update3DInterconnectModel()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,13 +25,15 @@ True if model updated successfully, false if not
 
 ## Remarks
 
-Before calling this method, use
-IFeature::Is3DInterconnectUpdateAvailable
-to determine whether an update is available.
+Before calling this method, use IFeature::Is3DInterconnectUpdateAvailable to determine whether an update is available.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- IImport3DInterconnectData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IImport3DInterconnectData)
+- [IImport3DInterconnectData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IImport3DInterconnectData.html)
 
 ## See Also
 

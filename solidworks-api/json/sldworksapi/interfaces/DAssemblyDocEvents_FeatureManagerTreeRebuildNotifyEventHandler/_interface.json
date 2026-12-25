@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_FeatureManagerTreeRebuildNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when the active document's FeatureManager design tree is being rebuilt.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_FeatureManagerTreeRebuildNotifyEventHandler",
-  "description": "Post-notifies the user program when the active document's FeatureManager design tree is being rebuilt.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_FeatureManagerTreeRebuildNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2003 SP3",
+  "categories": [
+   "assemblies",
+   "features"
+  ]
+ },
+ "title": "DAssemblyDocEvents_FeatureManagerTreeRebuildNotifyEventHandler",
+ "description": "Post-notifies the user program when the active document's FeatureManager design tree is being rebuilt.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_FeatureManagerTreeRebuildNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyFeatureManagerTreeRebuildNotify to register for this notification.\n\nThis notification is only used by SOLIDWORKS Animator.",
+ "examples": [],
+ "related": []
 }

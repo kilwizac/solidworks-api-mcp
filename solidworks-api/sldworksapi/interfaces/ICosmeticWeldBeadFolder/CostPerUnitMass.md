@@ -3,26 +3,11 @@ type: property
 interface: ICosmeticWeldBeadFolder
 member: CostPerUnitMass
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - costperunitmass
-  - icosmeticweldbeadfolder
-  - cosmetic
-  - weld
-  - bead
-  - folder
-  - cost
-  - per
-  - unit
-  - mass
-  - double
-readonly: null
+since_version: 2013 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICosmeticWeldBeadFolder.CostPerUnitMass
@@ -34,14 +19,15 @@ Gets or sets the welding cost per unit mass.
 ```csharp
 System.Double CostPerUnitMass {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Welding cost per unit mass
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## Examples
 
-- ICosmeticWeldBeadFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFolder)
+- [ICosmeticWeldBeadFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFolder.html)

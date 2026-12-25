@@ -3,23 +3,10 @@ type: method
 interface: IModelDoc2
 member: ViewZoomtofit
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - viewzoomtofit
-  - imodeldoc2
-  - model
-  - doc2
-  - view
-  - zoomtofit
-  - void
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ViewZoomtofit
@@ -31,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ViewZoomtofit2.
 ```csharp
 void ViewZoomtofit()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,31 +3,10 @@ type: method
 interface: IModelDoc2
 member: GetLineCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.GetLines
-  - IModelDoc2.IGetLines
-keywords:
-  - lines
-  - number
-  - sketch
-  - see
-  - also
-  - isketch
-  - getlinecount
-  - imodeldoc2
-  - model
-  - doc2
-  - line
-  - count
-  - int32
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.GetLineCount
@@ -39,13 +18,14 @@ Gets the number of lines in the current sketch.
 ```csharp
 System.Int32 GetLineCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of lines in the current sketch
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

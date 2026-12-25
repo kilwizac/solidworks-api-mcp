@@ -3,26 +3,11 @@ type: property
 interface: ICalloutVariable
 member: FitTextHeight
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICalloutVariable.HoleFit
-  - ICalloutVariable.ShaftFit
-  - ICalloutVariable.TextHeight
-keywords:
-  - fittextheight
-  - icalloutvariable
-  - callout
-  - variable
-  - fit
-  - text
-  - height
-  - double
-readonly: null
+since_version: 2016 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # ICalloutVariable.FitTextHeight
@@ -34,9 +19,6 @@ Gets or sets the height of the fit tolerance font in a hole callout.
 ```csharp
 System.Double FitTextHeight {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,8 +28,12 @@ Height of the fit tolerance font
 
 This property supports fit and fit-with-tolerance types only.
 
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
 ## See Also
 
+- `ICalloutVariable.TextHeight`
 - `ICalloutVariable.HoleFit`
 - `ICalloutVariable.ShaftFit`
-- `ICalloutVariable.TextHeight`

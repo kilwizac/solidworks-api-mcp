@@ -1,18 +1,32 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_FileSavePostNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when a drawing is saved in SOLIDWORKS.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings",
-      "file-io"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_FileSavePostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2003 SP0",
+  "categories": [
+   "drawings",
+   "file-io"
+  ]
+ },
+ "title": "DDrawingDocEvents_FileSavePostNotifyEventHandler",
+ "description": "Post-notifies the user program when a drawing is saved in SOLIDWORKS.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_FileSavePostNotifyEventHandler(System.Int32 saveType, System.String FileName)",
+ "parameters": [
+  {
+   "name": "saveType",
+   "type": "System.Int32",
+   "description": "Type of save as defined in swFileSaveTypes_e"
   },
-  "title": "DDrawingDocEvents_FileSavePostNotifyEventHandler",
-  "description": "Post-notifies the user program when a drawing is saved in SOLIDWORKS.",
-  "common_members": []
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Saved file name"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingFileSavePostNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -1,0 +1,767 @@
+{
+ "frontmatter": {
+  "type": "enum",
+  "name": "swMouse_e",
+  "docset": "swcommands",
+  "member_count": 150,
+  "categories": [
+   "constants"
+  ]
+ },
+ "title": "swMouse_e",
+ "description": "Mouse commands.",
+ "values": [
+  {
+   "member": "swMouse_Absolute",
+   "value": "256",
+   "description": ""
+  },
+  {
+   "member": "swMouse_Click",
+   "value": "512",
+   "description": ""
+  },
+  {
+   "member": "swMouse_DoubleClick",
+   "value": "1024",
+   "description": ""
+  },
+  {
+   "member": "swMouse_LeftDown",
+   "value": "2",
+   "description": ""
+  },
+  {
+   "member": "swMouse_LeftUp",
+   "value": "4",
+   "description": ""
+  },
+  {
+   "member": "swMouse_MiddleDoubleClick",
+   "value": "8192",
+   "description": "Zoom to fit"
+  },
+  {
+   "member": "swMouse_MiddleDown",
+   "value": "32",
+   "description": ""
+  },
+  {
+   "member": "swMouse_MiddleUp",
+   "value": "64",
+   "description": ""
+  },
+  {
+   "member": "swMouse_MouseMove",
+   "value": "1",
+   "description": ""
+  },
+  {
+   "member": "swMouse_RightClick",
+   "value": "2048",
+   "description": ""
+  },
+  {
+   "member": "swMouse_RightDoubleClick",
+   "value": "4096",
+   "description": ""
+  },
+  {
+   "member": "swMouse_RightDown",
+   "value": "8",
+   "description": ""
+  },
+  {
+   "member": "swMouse_RightUp",
+   "value": "16",
+   "description": ""
+  },
+  {
+   "member": "swMouse_SelectANNOTATIONTABLES",
+   "value": "6422528",
+   "description": "filters mouse selections to annotation tables"
+  },
+  {
+   "member": "swMouse_SelectANNOTATIONVIEW",
+   "value": "9109504",
+   "description": "filters mouse selections to annotation views"
+  },
+  {
+   "member": "swMouse_SelectARROWS",
+   "value": "3211264",
+   "description": "filters mouse selections to arrows"
+  },
+  {
+   "member": "swMouse_SelectATTRIBUTES",
+   "value": "524288",
+   "description": "filters mouse selections to attributes"
+  },
+  {
+   "member": "swMouse_SelectBLOCKDEF",
+   "value": "6488064",
+   "description": "filters mouse selections to block definitions"
+  },
+  {
+   "member": "swMouse_SelectBLOCKINST",
+   "value": "6094848",
+   "description": "filters mouse selections to block instances"
+  },
+  {
+   "member": "swMouse_SelectBODYFEATURES",
+   "value": "1441792",
+   "description": "filters mouse selections to body features"
+  },
+  {
+   "member": "swMouse_SelectBODYFOLDER",
+   "value": "7733248",
+   "description": "filters mouse selections to body folders"
+  },
+  {
+   "member": "swMouse_SelectBOMFEATURES",
+   "value": "6356992",
+   "description": "filters mouse selections to BOM features"
+  },
+  {
+   "member": "swMouse_SelectBOMS",
+   "value": "3538944",
+   "description": "filters mouse selections to BOMs"
+  },
+  {
+   "member": "swMouse_SelectBOMTEMPS",
+   "value": "4194304",
+   "description": "filters mouse selections to BOM templates"
+  },
+  {
+   "member": "swMouse_SelectBorder",
+   "value": "16646144",
+   "description": "filters mouse selections to borders"
+  },
+  {
+   "member": "swMouse_SelectBREAKLINES",
+   "value": "2031616",
+   "description": "filters mouse selections to breaklines"
+  },
+  {
+   "member": "swMouse_SelectBROWSERITEM",
+   "value": "4521984",
+   "description": "filters mouse selections to browser items"
+  },
+  {
+   "member": "swMouse_SelectCAMERAS",
+   "value": "8912896",
+   "description": "filters mouse selections to cameras"
+  },
+  {
+   "member": "swMouse_SelectCENTERLINES",
+   "value": "6750208",
+   "description": "filters mouse selections to centerlines"
+  },
+  {
+   "member": "swMouse_SelectCENTERMARKS",
+   "value": "1835008",
+   "description": "filters mouse selections to centermarks"
+  },
+  {
+   "member": "swMouse_SelectCENTERMARKSYMS",
+   "value": "6553600",
+   "description": "filters mouse selections to centermark symbols only"
+  },
+  {
+   "member": "swMouse_SelectCOMMENT",
+   "value": "8323072",
+   "description": "filters mouse selections to comments"
+  },
+  {
+   "member": "swMouse_SelectCOMMENTSFOLDER",
+   "value": "8257536",
+   "description": "filters mouse selections to comment folders"
+  },
+  {
+   "member": "swMouse_SelectCOMPONENTS",
+   "value": "1310720",
+   "description": "filters mouse selections to components"
+  },
+  {
+   "member": "swMouse_SelectCOMPPATTERN",
+   "value": "2424832",
+   "description": "filters mouse selections to component patterns"
+  },
+  {
+   "member": "swMouse_SelectCOMPSDONTOVERRIDE",
+   "value": "4718592",
+   "description": "filters mouse selections to specified selection types (e.g., edges, vertices, or faces) over the competing component selection type in an assembly"
+  },
+  {
+   "member": "swMouse_SelectCONFIGURATIONS",
+   "value": "3080192",
+   "description": "filters mouse selections to configurations"
+  },
+  {
+   "member": "swMouse_SelectCONNECTIONPOINTS",
+   "value": "4325376",
+   "description": "filters mouse selections to connection points"
+  },
+  {
+   "member": "swMouse_SelectCOORDSYS",
+   "value": "3997696",
+   "description": "filters mouse selections to coordinate systems"
+  },
+  {
+   "member": "swMouse_SelectCOSMETICWELDS",
+   "value": "14417920",
+   "description": "filters mouse selections to cosmetic welds"
+  },
+  {
+   "member": "swMouse_SelectCTHREADS",
+   "value": "2555904",
+   "description": "filters mouse selections to cosmetic threads"
+  },
+  {
+   "member": "swMouse_SelectCUSTOMSYMBOLS",
+   "value": "3932160",
+   "description": "filters mouse selections to custom symbols"
+  },
+  {
+   "member": "swMouse_SelectDATUMAXES",
+   "value": "327680",
+   "description": "filters mouse selections to datum axes"
+  },
+  {
+   "member": "swMouse_SelectDATUMLINES",
+   "value": "4063232",
+   "description": "filters mouse selections to datum lines"
+  },
+  {
+   "member": "swMouse_SelectDATUMPLANES",
+   "value": "262144",
+   "description": "filters mouse selections to datum planes"
+  },
+  {
+   "member": "swMouse_SelectDATUMPOINTS",
+   "value": "393216",
+   "description": "filters mouse selections to datum points"
+  },
+  {
+   "member": "swMouse_SelectDATUMTAGS",
+   "value": "2359296",
+   "description": "filters mouse selections to datum tags"
+  },
+  {
+   "member": "swMouse_SelectDCABINETS",
+   "value": "2752512",
+   "description": "filters mouse selections to D cabinets"
+  },
+  {
+   "member": "swMouse_SelectDETAILCIRCLES",
+   "value": "1114112",
+   "description": "filters mouse selections to detail circles"
+  },
+  {
+   "member": "swMouse_SelectDIMENSIONS",
+   "value": "917504",
+   "description": "filters mouse selections to dimensions"
+  },
+  {
+   "member": "swMouse_SelectDISPLAYSTATE",
+   "value": "9699328",
+   "description": "filters mouse selections to display states"
+  },
+  {
+   "member": "swMouse_SelectDOCSFOLDER",
+   "value": "8192000",
+   "description": "filters mouse selections to document folders"
+  },
+  {
+   "member": "swMouse_SelectDOWELSYMS",
+   "value": "5636096",
+   "description": "filters mouse selections to dowel symbols"
+  },
+  {
+   "member": "swMouse_SelectDRAWINGVIEWS",
+   "value": "786432",
+   "description": "filters mouse selections to drawing views"
+  },
+  {
+   "member": "swMouse_SelectDTMTARGS",
+   "value": "2621440",
+   "description": "filters mouse selections to datum targets"
+  },
+  {
+   "member": "swMouse_SelectEDGES",
+   "value": "65536",
+   "description": "filters mouse selections to edges"
+  },
+  {
+   "member": "swMouse_SelectEMBEDLINKDOC",
+   "value": "8060928",
+   "description": "filters mouse selections to embedded document links"
+  },
+  {
+   "member": "swMouse_SelectEMPTYSPACE",
+   "value": "4718592",
+   "description": "filters mouse selections to empty spaces"
+  },
+  {
+   "member": "swMouse_SelectEQNFOLDER",
+   "value": "3604480",
+   "description": "filters mouse selections to equations folders"
+  },
+  {
+   "member": "swMouse_SelectEXCLUDEMANIPULATORS",
+   "value": "7274496",
+   "description": "filters mouse selections to exclude manipulators"
+  },
+  {
+   "member": "swMouse_SelectEXPLLINES",
+   "value": "2949120",
+   "description": "filters mouse selections to explode lines"
+  },
+  {
+   "member": "swMouse_SelectEXPLSTEPS",
+   "value": "2883584",
+   "description": "filters mouse selections to explode steps"
+  },
+  {
+   "member": "swMouse_SelectEXPLVIEWS",
+   "value": "2818048",
+   "description": "filters mouse selections to explode views"
+  },
+  {
+   "member": "swMouse_SelectEXTSKETCHPOINTS",
+   "value": "1638400",
+   "description": "filters mouse selections to sketch points"
+  },
+  {
+   "member": "swMouse_SelectEXTSKETCHSEGS",
+   "value": "1572864",
+   "description": "filters mouse selections to sketch segments"
+  },
+  {
+   "member": "swMouse_SelectEXTSKETCHTEXT",
+   "value": "5767168",
+   "description": "filters mouse selections to sketch text"
+  },
+  {
+   "member": "swMouse_SelectFABRICATEDROUTE",
+   "value": "4587520",
+   "description": "filters mouse selections to a fabricated routes"
+  },
+  {
+   "member": "swMouse_SelectFACES",
+   "value": "131072",
+   "description": "filters mouse selections to faces"
+  },
+  {
+   "member": "swMouse_SelectFRAMEPOINT",
+   "value": "5046272",
+   "description": "filters mouse selections to frame points"
+  },
+  {
+   "member": "swMouse_SelectFTRFOLDER",
+   "value": "6160384",
+   "description": "filters mouse selections to feature folders"
+  },
+  {
+   "member": "swMouse_SelectGENERALTABLEFEAT",
+   "value": "9306112",
+   "description": "filters mouse selections to general table features"
+  },
+  {
+   "member": "swMouse_SelectGTOLS",
+   "value": "851968",
+   "description": "filters mouse selections to Gtols"
+  },
+  {
+   "member": "swMouse_SelectHELIX",
+   "value": "1703936",
+   "description": "filters mouse selections to helixes"
+  },
+  {
+   "member": "swMouse_SelectHOLESERIES",
+   "value": "5439488",
+   "description": "filters mouse selections to hole series"
+  },
+  {
+   "member": "swMouse_SelectHOLETABLEAXES",
+   "value": "6881280",
+   "description": "filters mouse selections to hole table axes"
+  },
+  {
+   "member": "swMouse_SelectHOLETABLEFEATS",
+   "value": "6815744",
+   "description": "filters mouse selections to hole table features"
+  },
+  {
+   "member": "swMouse_SelectIMPORTFOLDER",
+   "value": "3735552",
+   "description": "filters mouse selections to import folders"
+  },
+  {
+   "member": "swMouse_SelectINCONTEXTFEAT",
+   "value": "1900544",
+   "description": "filters mouse selections to in-context features"
+  },
+  {
+   "member": "swMouse_SelectINCONTEXTFEATS",
+   "value": "2097152",
+   "description": "filters mouse selections to in-context features"
+  },
+  {
+   "member": "swMouse_SelectJOURNAL",
+   "value": "8126464",
+   "description": "filters mouse selections to journals"
+  },
+  {
+   "member": "swMouse_SelectLEADERS",
+   "value": "5505024",
+   "description": "filters mouse selections to leaders"
+  },
+  {
+   "member": "swMouse_SelectLIGHTS",
+   "value": "4784128",
+   "description": "filters mouse selections to lights"
+  },
+  {
+   "member": "swMouse_SelectMAGNETICLINES",
+   "value": "14745600",
+   "description": "filters mouse selections to magnetic lines"
+  },
+  {
+   "member": "swMouse_SelectMANIPULATORS",
+   "value": "5177344",
+   "description": "filters mouse selections to manipulators"
+  },
+  {
+   "member": "swMouse_SelectMATEGROUP",
+   "value": "1966080",
+   "description": "filters mouse selections to mate groups"
+  },
+  {
+   "member": "swMouse_SelectMATEGROUPS",
+   "value": "2162688",
+   "description": "filters mouse selections to multiple mate groups"
+  },
+  {
+   "member": "swMouse_SelectMATES",
+   "value": "1376256",
+   "description": "filters mouse selections to mates"
+  },
+  {
+   "member": "swMouse_SelectMATESUPPLEMENT",
+   "value": "9043968",
+   "description": "filters mouse selections to mate supplemental faces"
+  },
+  {
+   "member": "swMouse_SelectMIDPOINTS",
+   "value": "3866624",
+   "description": "filters mouse selections to midpoints"
+  },
+  {
+   "member": "swMouse_SelectNOTES",
+   "value": "983040",
+   "description": "filters mouse selections to notes"
+  },
+  {
+   "member": "swMouse_SelectOBJGROUP",
+   "value": "13565952",
+   "description": "filters mouse selections to object groups"
+  },
+  {
+   "member": "swMouse_SelectOBJHANDLES",
+   "value": "3145728",
+   "description": "filters mouse selections to object handles"
+  },
+  {
+   "member": "swMouse_SelectOLEITEMS",
+   "value": "458752",
+   "description": "filters mouse seletions to OLE items"
+  },
+  {
+   "member": "swMouse_SelectPICTUREBODIES",
+   "value": "5242880",
+   "description": "filters mouse selections to picture bodies"
+  },
+  {
+   "member": "swMouse_SelectPLANESECTIONS",
+   "value": "14352384",
+   "description": "filters mouse selections to plane sections"
+  },
+  {
+   "member": "swMouse_SelectPOINTREFS",
+   "value": "2686976",
+   "description": "filters mouse selections to point references"
+  },
+  {
+   "member": "swMouse_SelectPOSGROUP",
+   "value": "4456448",
+   "description": "filters mouse selections to mate reference folders"
+  },
+  {
+   "member": "swMouse_SelectPUNCHTABLEFEATS",
+   "value": "15335424",
+   "description": "filters mouse selections to punch table features"
+  },
+  {
+   "member": "swMouse_SelectREFCURVES",
+   "value": "1507328",
+   "description": "filters mouse selections to reference curves"
+  },
+  {
+   "member": "swMouse_SelectREFEDGES",
+   "value": "3342336",
+   "description": "filters mouse selections to reference edges"
+  },
+  {
+   "member": "swMouse_SelectREFERENCECURVES",
+   "value": "1703936",
+   "description": "filters mouse selections to reference curves"
+  },
+  {
+   "member": "swMouse_SelectREFFACES",
+   "value": "3407872",
+   "description": "filters mouse selections to reference faces"
+  },
+  {
+   "member": "swMouse_SelectREFSILHOUETTE",
+   "value": "3473408",
+   "description": "filters mouse selections to reference silouettes"
+  },
+  {
+   "member": "swMouse_SelectREFSURFACES",
+   "value": "1769472",
+   "description": "filters mouse selections to reference surfaces"
+  },
+  {
+   "member": "swMouse_SelectREVISIONCLOUDS",
+   "value": "15728640",
+   "description": "filters mouse selections to revision clouds"
+  },
+  {
+   "member": "swMouse_SelectREVISIONTABLE",
+   "value": "7405568",
+   "description": "filters mouse selections to revision tables"
+  },
+  {
+   "member": "swMouse_SelectREVISIONTABLEFEAT",
+   "value": "7798784",
+   "description": "filters mouse selections to revision table features"
+  },
+  {
+   "member": "swMouse_SelectROUTECURVES",
+   "value": "4128768",
+   "description": "filters mouse selections to route curves"
+  },
+  {
+   "member": "swMouse_SelectROUTEPOINTS",
+   "value": "4259840",
+   "description": "filters mouse selections to route points"
+  },
+  {
+   "member": "swMouse_SelectROUTESWEEPS",
+   "value": "4390912",
+   "description": "filters mouse selections to route sweeps"
+  },
+  {
+   "member": "swMouse_SelectSECTIONLINES",
+   "value": "1048576",
+   "description": "filters mouse selections to section lines"
+  },
+  {
+   "member": "swMouse_SelectSECTIONTEXT",
+   "value": "1179648",
+   "description": "filters mouse selections to section text"
+  },
+  {
+   "member": "swMouse_SelectSELECTIONSETFOLDER",
+   "value": "16908288",
+   "description": "filters mouse selections to selection set folders"
+  },
+  {
+   "member": "swMouse_SelectSELECTIONSETNODE",
+   "value": "16973824",
+   "description": "filters mouse selections to selection set nodes"
+  },
+  {
+   "member": "swMouse_SelectSFSYMBOLS",
+   "value": "2293760",
+   "description": "filters mouse selections to SF symbols"
+  },
+  {
+   "member": "swMouse_SelectSHEETS",
+   "value": "1245184",
+   "description": "filters mouse selections to sheets"
+  },
+  {
+   "member": "swMouse_SelectSILHOUETTES",
+   "value": "3014656",
+   "description": "filters mouse selections to silhouettes"
+  },
+  {
+   "member": "swMouse_SelectSIMELEMENT",
+   "value": "6684672",
+   "description": "filters mouse selections to simulation elements"
+  },
+  {
+   "member": "swMouse_SelectSIMULATION",
+   "value": "6619136",
+   "description": "filters mouse selections to simulation studies"
+  },
+  {
+   "member": "swMouse_SelectSKETCHBITMAP",
+   "value": "5570560",
+   "description": "filters mouse selections to sketch bitmaps"
+  },
+  {
+   "member": "swMouse_SelectSKETCHCONTOUR",
+   "value": "6291456",
+   "description": "filters mouse selections to sketch contours"
+  },
+  {
+   "member": "swMouse_SelectSKETCHES",
+   "value": "589824",
+   "description": "filters mouse selections to sketches"
+  },
+  {
+   "member": "swMouse_SelectSKETCHHATCH",
+   "value": "3670016",
+   "description": "filters mouse selections to sketch hatches"
+  },
+  {
+   "member": "swMouse_SelectSKETCHPOINTFEAT",
+   "value": "4653056",
+   "description": "filters mouse selections to sketch point features"
+  },
+  {
+   "member": "swMouse_SelectSKETCHPOINTS",
+   "value": "720896",
+   "description": "filters mouse selections to sketch points"
+  },
+  {
+   "member": "swMouse_SelectSKETCHREGION",
+   "value": "6225920",
+   "description": "filters mouse selections to sketch regions"
+  },
+  {
+   "member": "swMouse_SelectSKETCHSEGS",
+   "value": "655360",
+   "description": "filters mouse selections to sketch segments"
+  },
+  {
+   "member": "swMouse_SelectSKETCHTEXT",
+   "value": "2228224",
+   "description": "filters mouse selections to sketch text"
+  },
+  {
+   "member": "swMouse_SelectSOLIDBODIES",
+   "value": "4980736",
+   "description": "filters mouse selections to solid bodies"
+  },
+  {
+   "member": "swMouse_SelectSOLIDBODIESFIRST",
+   "value": "5308416",
+   "description": "filters mouse selections to solid bodies over competing selection types (e.g., face, component)"
+  },
+  {
+   "member": "swMouse_SelectSUBATOMFOLDER",
+   "value": "7929856",
+   "description": "filters mouse selections to body folders"
+  },
+  {
+   "member": "swMouse_SelectSUBSKETCHDEF",
+   "value": "10092544",
+   "description": "filters mouse selections to sketch block definitions"
+  },
+  {
+   "member": "swMouse_SelectSUBSKETCHINST",
+   "value": "7471104",
+   "description": "filters mouse selections to sketch block instances"
+  },
+  {
+   "member": "swMouse_SelectSUBWELDFOLDER",
+   "value": "7012352",
+   "description": "filters mouse selections to sub-weldment folders"
+  },
+  {
+   "member": "swMouse_SelectSURFACEBODIES",
+   "value": "4915200",
+   "description": "filters mouse selections to surface bodies"
+  },
+  {
+   "member": "swMouse_SelectSURFBODIESFIRST",
+   "value": "5111808",
+   "description": "filters mouse selections to surface bodies over competing selection types (e.g., face, component)"
+  },
+  {
+   "member": "swMouse_SelectSWIFTANNOTATIONS",
+   "value": "8519680",
+   "description": "filters mouse selections to Swift annotations"
+  },
+  {
+   "member": "swMouse_SelectSWIFTFEATURES",
+   "value": "8650752",
+   "description": "filters mouse selections to Swift features"
+  },
+  {
+   "member": "swMouse_SelectSWIFTSCHEMA",
+   "value": "10420224",
+   "description": "filters mouse selections to Swift schemas"
+  },
+  {
+   "member": "swMouse_SelectTITLEBLOCK",
+   "value": "12582912",
+   "description": "filters mouse selections to title blocks"
+  },
+  {
+   "member": "swMouse_SelectTITLEBLOCKTABLEFEAT",
+   "value": "13500416",
+   "description": "filters mouse selections to title block table features"
+  },
+  {
+   "member": "swMouse_SelectVERTICES",
+   "value": "196608",
+   "description": "filters mouse selections to vertexes"
+  },
+  {
+   "member": "swMouse_SelectVIEWERHYPERLINK",
+   "value": "3801088",
+   "description": "filters mouse selections to viewer hyperlinks"
+  },
+  {
+   "member": "swMouse_SelectWELDBEADS",
+   "value": "7995392",
+   "description": "filters mouse selections to weld beads"
+  },
+  {
+   "member": "swMouse_SelectWELDMENT",
+   "value": "6946816",
+   "description": "filters mouse selections to weldments"
+  },
+  {
+   "member": "swMouse_SelectWELDMENTTABLEFEATS",
+   "value": "7602176",
+   "description": "filters mouse selections to weldment table features"
+  },
+  {
+   "member": "swMouse_SelectWELDS",
+   "value": "2490368",
+   "description": "filters mouse selections to welds"
+  },
+  {
+   "member": "swMouse_SelectWIREBODIES",
+   "value": "4849664",
+   "description": "filters mouse selections to wire bodies"
+  },
+  {
+   "member": "swMouse_SelectZONES",
+   "value": "3276800",
+   "description": "filters mouse selections to zones"
+  },
+  {
+   "member": "swMouse_Wheel",
+   "value": "128",
+   "description": ""
+  }
+ ],
+ "remarks": "",
+ "related": []
+}

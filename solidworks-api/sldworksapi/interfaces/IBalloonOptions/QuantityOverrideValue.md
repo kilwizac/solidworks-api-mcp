@@ -3,23 +3,11 @@ type: property
 interface: IBalloonOptions
 member: QuantityOverrideValue
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - quantityoverridevalue
-  - iballoonoptions
-  - balloon
-  - options
-  - quantity
-  - override
-  - value
-  - string
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IBalloonOptions.QuantityOverrideValue
@@ -31,9 +19,6 @@ Gets and sets the override value for the BOM item quantity.
 ```csharp
 System.String QuantityOverrideValue {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,6 +28,10 @@ BOM item quantity override value; valid only when IBalloonOptions::QuantityOverr
 
 See the SOLIDWORKS Help for additional details about balloons.
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- IBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBalloonOptions)
+- [IBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBalloonOptions.html)

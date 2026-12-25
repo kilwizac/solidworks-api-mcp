@@ -1,0 +1,18 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Standalone and Add-in Applications: Visual C++/CLI",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Standalone and Add-in Applications: Visual C++/CLI",
+ "body": "## Standalone Applications (.exe files)\n\nTo create an instance of SOLIDWORKS, your executable project should contain lines of code similar to the following:\n\n//Import the SOLIDWORKS type library\n\n#import \"sldworks.tlb\" raw_interfaces_only, raw_native_types, no_namespace, named_guids\n\n//Import the SOLIDWORKS constant type library\n\n#import \"swconst.tlb\" raw_interfaces_only, raw_native_types, no_namespace, named_guids\n\nint _tmain(int argc, _TCHAR* argv[])\n\n{\n\n//Initialize COM\n\nCoInitialize(NULL);\n\n//Use ATL smart pointers\n\nCComPtr<ISldWorks> swApp;\n\n//Create an instance of SOLIDWORKS\n\nHRESULT hres = swApp.CoCreateInstance(__uuidof(SldWorks), NULL, CLSCTX_LOCAL_SERVER);\n\n. //Your code\n\n//Shut down SOLIDWORKS\n\nswApp->ExitApp();\n\n// Release COM reference\n\nswApp = NULL;\n\n//Uninitialize COM\n\nCoUninitialize();\n\nreturn 0;\n\n}\n\n## Add-in Applications (.dll files)\n\nYou can create a Visual C++/CLI DLL add-in using the SOLIDWORKS COM Add-In Wizard included in the SOLIDWORKS API SDK. See SOLIDWORKS COM Addin Wizard for details.",
+ "members": [],
+ "related": [
+  "Type Libraries",
+  "Smart Pointers",
+  "Getting Started: Overview",
+  "SOLIDWORKS C++/CLI COM Add-in Wizards"
+ ]
+}

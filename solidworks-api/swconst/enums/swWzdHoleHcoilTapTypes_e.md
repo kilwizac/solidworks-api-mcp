@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWzdHoleHcoilTapTypes_e
-description: Hole Wizard helicoil tap types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swWzdHoleHcoilTapTypes_e

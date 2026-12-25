@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchTrimChoice_e
-description: Sketch trim options.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swSketchTrimChoice_e

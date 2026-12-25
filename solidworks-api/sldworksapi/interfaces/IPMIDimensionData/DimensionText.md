@@ -3,43 +3,33 @@ type: property
 interface: IPMIDimensionData
 member: DimensionText
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - dimensiontext
-  - ipmidimensiondata
-  - ipmi
-  - dimension
-  - data
-  - text
-  - string
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIDimensionData.DimensionText
 
 Gets the text of this PMI dimension.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.String DimensionText {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Dimension text
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

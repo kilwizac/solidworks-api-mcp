@@ -3,28 +3,11 @@ type: property
 interface: IHelixFeatureData
 member: VariablePitch
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - variablepitch
-  - ihelixfeaturedata
-  - helix
-  - feature
-  - data
-  - variable
-  - pitch
-  - boolean
-  - create
-  - modify
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # IHelixFeatureData.VariablePitch
@@ -36,16 +19,17 @@ Gets whether this helix feature has a variable or constant pitch.
 ```csharp
 System.Boolean VariablePitch {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this helix feature has a variable pitch, false if this helix feature has a constant pitch
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Create and Modify Variable-pitch Helix (C#) (Create_and_Modify_Variable-pitch_Helix_Example_CSharp.htm)
-- Create and Modify Variable-pitch Helix (VB.NET) (Create_and_Modify_Variable-pitch_Helix_Example_VBNET.htm)
-- Create and Modify Variable-pitch Helix (VBA) (Create_and_Modify_Variable-pitch_Helix_Example_VB.htm)
+- [Create and Modify Variable-pitch Helix (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Variable-pitch_Helix_Example_CSharp.htm)
+- [Create and Modify Variable-pitch Helix (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Variable-pitch_Helix_Example_VBNET.htm)
+- [Create and Modify Variable-pitch Helix (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Variable-pitch_Helix_Example_VB.htm)

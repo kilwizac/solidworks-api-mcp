@@ -3,29 +3,11 @@ type: property
 interface: ISurfExtrudeFeatureData
 member: D1DraftAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfExtrudeFeatureData.BothDirections
-  - ISurfExtrudeFeatureData.D1CapEnd
-  - ISurfExtrudeFeatureData.D1DraftOutward
-  - ISurfExtrudeFeatureData.D2DraftAngle
-keywords:
-  - d1draftangle
-  - isurfextrudefeaturedata
-  - surf
-  - extrude
-  - feature
-  - data
-  - d1
-  - draft
-  - angle
-  - double
-readonly: null
+since_version: 2017 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISurfExtrudeFeatureData.D1DraftAngle
@@ -37,30 +19,28 @@ Gets or sets the angle of the draft of this extruded surface in Direction 1.
 ```csharp
 System.Double D1DraftAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Draft angle in Direction 1 (see Remarks )
+Draft angle in Direction 1 (see Remarks)
 
 ## Remarks
 
-This property is only available if
-ISurfExtrudeFeatureData::D1DraftOn
-= true.
-See
-Accessing Selections that Define Features
-for additional details.
+This property is only available if ISurfExtrudeFeatureData::D1DraftOn = true.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- ISurfExtrudeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData)
+- [ISurfExtrudeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData.html)
 
 ## See Also
 
+- `ISurfExtrudeFeatureData.D1DraftOutward`
 - `ISurfExtrudeFeatureData.BothDirections`
 - `ISurfExtrudeFeatureData.D1CapEnd`
-- `ISurfExtrudeFeatureData.D1DraftOutward`
 - `ISurfExtrudeFeatureData.D2DraftAngle`

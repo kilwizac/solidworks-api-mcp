@@ -3,40 +3,10 @@ type: method
 interface: IDisplayData
 member: GetTextInBoxStyleAtIndex
 returns: System.Int32
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: Zero-based index of the text and table cell to examine
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IDisplayData.GetTextAngleAtIndex
-  - IDisplayData.GetTextAtIndex
-  - IDisplayData.GetTextCount
-  - IDisplayData.GetTextFontAtIndex
-  - IDisplayData.GetTextHeightAtIndex
-  - IDisplayData.GetTextInBoxHeightAtIndex
-  - IDisplayData.GetTextInBoxWidthAtIndex
-  - IDisplayData.GetTextInvertAtIndex
-  - IDisplayData.GetTextLineSpacingAtIndex
-  - IDisplayData.GetTextPlaneAtIndex
-  - IDisplayData.GetTextPositionAtIndex
-  - IDisplayData.GetTextRefPositionAtIndex
-  - IDisplayData.IGetTextPositionAtIndex
-keywords:
-  - gettextinboxstyleatindex
-  - idisplaydata
-  - display
-  - data
-  - text
-  - box
-  - style
-  - index
-  - int32
+since_version: 2004 SP0
+categories: [documents]
 ---
 
 # IDisplayData.GetTextInBoxStyleAtIndex
@@ -46,11 +16,9 @@ Gets the text-in-box style of the specified text and table cell in a table annot
 ## Signature
 
 ```csharp
-System.Int32 GetTextInBoxStyleAtIndex( 
-   System.Int32
-Index
-)
+System.Int32 GetTextInBoxStyleAtIndex(System.Int32 Index)
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): Zero-based index of the text and table cell to examine
@@ -63,6 +31,10 @@ Text-in-box style as defined by swTextInBoxStyle_e
 
 Text-in-box refers to a fixed-size area slightly smaller than the table cell.
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
 - `IDisplayData.GetTextAngleAtIndex`
@@ -74,7 +46,7 @@ Text-in-box refers to a fixed-size area slightly smaller than the table cell.
 - `IDisplayData.GetTextInBoxWidthAtIndex`
 - `IDisplayData.GetTextInvertAtIndex`
 - `IDisplayData.GetTextLineSpacingAtIndex`
-- `IDisplayData.GetTextPlaneAtIndex`
 - `IDisplayData.GetTextPositionAtIndex`
 - `IDisplayData.GetTextRefPositionAtIndex`
 - `IDisplayData.IGetTextPositionAtIndex`
+- `IDisplayData.GetTextPlaneAtIndex`

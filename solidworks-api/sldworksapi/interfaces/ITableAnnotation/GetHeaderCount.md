@@ -3,29 +3,10 @@ type: method
 interface: ITableAnnotation
 member: GetHeaderCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ITableAnnotation.GetHeaderStyle
-  - ITableAnnotation.SetHeader
-keywords:
-  - table
-  - header
-  - getheadercount
-  - itableannotation
-  - annotation
-  - count
-  - int32
-  - export
-  - boms
-  - xml
-  - vb
-  - net
-  - vba
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # ITableAnnotation.GetHeaderCount
@@ -37,19 +18,20 @@ Gets the number of rows or columns in the header of this table.
 ```csharp
 System.Int32 GetHeaderCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of rows or columns in the header of this table
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Export BOMs to XML (C#) (Export_BOMs_to_XML_Example_CSharp.htm)
-- Export BOMs to XML (VB.NET) (Export_BOMs_to_XML_Example_VBNET.htm)
-- Export BOMs to XML (VBA) (Export_BOMs_to_XML_Example_VB.htm)
+- [Export BOMs to XML (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Export_BOMs_to_XML_Example_CSharp.htm)
+- [Export BOMs to XML (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Export_BOMs_to_XML_Example_VBNET.htm)
+- [Export BOMs to XML (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Export_BOMs_to_XML_Example_VB.htm)
 
 ## See Also
 

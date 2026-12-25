@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swToolbarStates_e
-description: Toolbar states.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swToolbarStates_e

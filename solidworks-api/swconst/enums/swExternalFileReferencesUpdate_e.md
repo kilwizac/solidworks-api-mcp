@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swExternalFileReferencesUpdate_e
-description: External file references update options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swExternalFileReferencesUpdate_e

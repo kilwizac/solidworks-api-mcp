@@ -1,34 +1,26 @@
 ---
 type: interface
 interface: IParagraphs
-inherits: null
-description: Allows access to paragraphs in note annotations.
-member_count: 14
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - Count
-  - CurrentParagraph
-  - GetBulletsAndNumbering
-  - GetFormatting
-  - GetIndentation
-  - GetText
-  - GetTextSegmentCount
-  - GetTextSegmentFormat
+deprecated: false
+since_version: 2016 SP0
+categories: [dimensions]
 ---
 
 # IParagraphs
 
 Allows access to paragraphs in note annotations.
 
-## Common Members
+## Availability
 
-- `Count`
-- `CurrentParagraph`
-- `GetBulletsAndNumbering`
-- `GetFormatting`
-- `GetIndentation`
-- `GetText`
-- `GetTextSegmentCount`
-- `GetTextSegmentFormat`
+SOLIDWORKS 2016 SP0 and later
+
+## Examples
+
+- [Get and Set Paragraph Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Paragraph_Properties_Example_VB.htm)
+- [Get and Set Paragraph Properties (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Paragraph_Properties_Example_VBNET.htm)
+- [Get and Set Paragraph Properties (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Paragraph_Properties_Example_CSharp.htm)
+
+## Accessors
+
+- `IAnnotation.GetParagraphs`

@@ -3,29 +3,10 @@ type: method
 interface: IModelDoc2
 member: ShowComponent2
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.HideComponent2
-  - IModelDoc2.IsActive
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - show
-  - showcomponent2
-  - imodeldoc2
-  - model
-  - doc2
-  - component2
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ShowComponent2
@@ -37,13 +18,10 @@ Shows the selected component.
 ```csharp
 void ShowComponent2()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

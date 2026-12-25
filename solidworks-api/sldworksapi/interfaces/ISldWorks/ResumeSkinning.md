@@ -3,24 +3,10 @@ type: method
 interface: ISldWorks
 member: ResumeSkinning
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - skinning
-  - windows
-  - resumeskinning
-  - isldworks
-  - sld
-  - works
-  - resume
-  - boolean
+since_version: 2008 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.ResumeSkinning
@@ -32,10 +18,11 @@ Resumes skinning windows.
 ```csharp
 System.Boolean ResumeSkinning()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if successful, false if not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

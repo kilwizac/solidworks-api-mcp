@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: IBreakCornerFeatureData
-inherits: null
-description: Allows access to a break corner feature.
-member_count: 11
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BreakType
-  - CenteredOnBendLines
-  - Distance
-  - Entities
-  - GetEntitiesCount
-  - IAccessSelections
-  - IGetEntities
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IBreakCornerFeatureData
 
 Allows access to a break corner feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `BreakType`
-- `CenteredOnBendLines`
-- `Distance`
-- `Entities`
-- `GetEntitiesCount`
-- `IAccessSelections`
-- `IGetEntities`
+- [Modify Break Corner Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Break_Corner_Feature_Example_CSharp.htm)
+- [Modify Break Corner Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Break_Corner_Feature_Example_VBNET.htm)
+- [Modify Break Corner Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Break_Corner_Feature_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.InsertSheetMetalCornerTrim`
+- `IModelDoc2.InsertSheetMetalBreakCorner`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

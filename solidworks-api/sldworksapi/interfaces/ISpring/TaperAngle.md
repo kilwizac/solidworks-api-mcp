@@ -3,21 +3,11 @@ type: property
 interface: ISpring
 member: TaperAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - taperangle
-  - ispring
-  - spring
-  - taper
-  - angle
-  - double
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.TaperAngle
@@ -29,9 +19,6 @@ Gets or sets the angle by which to taper a compression spring.
 ```csharp
 System.Double TaperAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,6 +26,8 @@ Angle by which to taper the spring
 
 ## Remarks
 
-Use
-ISpring::TaperOutward
-to set the direction of the taper outward or inward.
+Use ISpring::TaperOutward to set the direction of the taper outward or inward.
+
+## Availability
+
+SOLIDWORKS 2005 SP1 and later

@@ -3,21 +3,10 @@ type: method
 interface: IBlockDefinition
 member: GetDimensionCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getdimensioncount
-  - iblockdefinition
-  - block
-  - definition
-  - dimension
-  - count
-  - int32
+categories: [dimensions]
 ---
 
 # IBlockDefinition.GetDimensionCount
@@ -29,10 +18,3 @@ Obsolete. Superseded by ISketchBlockDefinition::GetDisplayDimensionCount.
 ```csharp
 System.Int32 GetDimensionCount()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

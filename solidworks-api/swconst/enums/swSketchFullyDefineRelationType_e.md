@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchFullyDefineRelationType_e
-description: Fully defined sketch relations. Bitmask.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swSketchFullyDefineRelationType_e

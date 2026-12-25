@@ -1,35 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IThickenFeatureData",
-    "inherits": null,
-    "description": "Allows access to a thicken feature.",
-    "member_count": 15,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AutoSelect",
-      "FeatureScope",
-      "FeatureScopeBodies",
-      "FillVolume",
-      "GetFeatureScopeBodiesCount",
-      "IAccessSelections",
-      "IGetFeatureScopeBodies"
-    ]
-  },
-  "title": "IThickenFeatureData",
-  "description": "Allows access to a thicken feature.",
-  "common_members": [
-    "AccessSelections",
-    "AutoSelect",
-    "FeatureScope",
-    "FeatureScopeBodies",
-    "FillVolume",
-    "GetFeatureScopeBodiesCount",
-    "IAccessSelections",
-    "IGetFeatureScopeBodies"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IThickenFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IThickenFeatureData",
+ "description": "Allows access to a thicken feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Thicken Feature (VBA)",
+   "href": "Create_Thicken_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Thicken Surface and Generate Boss (VBA)",
+   "href": "Thicken_Surface_and_Generate_Boss_Example_VB.htm"
+  },
+  {
+   "title": "Thicken Surface and Generate Boss (VB.NET)",
+   "href": "Thicken_Surface_and_Generate_Boss_Example_VBNET.htm"
+  },
+  {
+   "title": "Thicken Surface and Generate Boss (C#)",
+   "href": "Thicken_Surface_and_Generate_Boss_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.FeatureBossThicken",
+  "IFeatureManager.FeatureCutThicken"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

@@ -1,17 +1,14 @@
 ---
 type: enum
 name: swFileSaveTo3DExperienceError_e
-description: Errors when saving files in SOLIDWORKS Design Augmented.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swFileSaveTo3DExperienceError_e
 
-Errors when saving files in SOLIDWORKS Design Augmented.
+Errors when saving files in SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
 
 ## Values
 

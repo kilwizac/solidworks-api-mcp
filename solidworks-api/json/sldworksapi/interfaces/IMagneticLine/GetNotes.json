@@ -1,42 +1,27 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IMagneticLine",
-    "member": "GetNotes",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [
-      "IMagneticLine.AddNote",
-      "IMagneticLine.GetNotesCount",
-      "IMagneticLine.IGetNotes",
-      "IMagneticLine.RemoveNote"
-    ],
-    "keywords": [
-      "getnotes",
-      "imagneticline",
-      "magnetic",
-      "line",
-      "notes",
-      "object"
-    ]
-  },
-  "title": "IMagneticLine.GetNotes",
-  "description": "Gets the notes attached to this magnetic line.",
-  "signature": "System.Object GetNotes()",
-  "parameters": [],
-  "returns": "Array of attached INote s",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "IMagneticLine.AddNote",
-    "IMagneticLine.GetNotesCount",
-    "IMagneticLine.IGetNotes",
-    "IMagneticLine.RemoveNote"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMagneticLine",
+  "member": "GetNotes",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2012 SP0",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IMagneticLine.GetNotes",
+ "description": "Gets the notes attached to this magnetic line.",
+ "signature": "System.Object GetNotes()",
+ "parameters": [],
+ "returns": "Array of attached INotes",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "IMagneticLine.GetNotesCount",
+  "IMagneticLine.IGetNotes",
+  "IMagneticLine.AddNote",
+  "IMagneticLine.RemoveNote"
+ ]
 }

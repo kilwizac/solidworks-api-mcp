@@ -3,24 +3,10 @@ type: property
 interface: IAnnotationView
 member: AngleMadeWithViewHorizontal
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-  - ui
-related: []
-keywords:
-  - anglemadewithviewhorizontal
-  - iannotationview
-  - annotation
-  - view
-  - angle
-  - made
-  - horizontal
-  - double
+since_version: 2008 SP0
+categories: [dimensions, documents, ui]
 readonly: true
 ---
 
@@ -33,10 +19,11 @@ Gets the angle used to make the annotation view horizontal.
 ```csharp
 System.Double AngleMadeWithViewHorizontal {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Angle
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

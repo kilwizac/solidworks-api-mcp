@@ -3,23 +3,11 @@ type: property
 interface: IWrapSketchFeatureData
 member: SourceSketch
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - sourcesketch
-  - iwrapsketchfeaturedata
-  - wrap
-  - sketch
-  - feature
-  - data
-  - source
-readonly: null
+since_version: 2005 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # IWrapSketchFeatureData.SourceSketch
@@ -31,9 +19,6 @@ Gets or sets the sketch for this wrap feature.
 ```csharp
 Sketch SourceSketch {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,8 @@ Sketch
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

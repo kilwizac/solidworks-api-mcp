@@ -1,35 +1,33 @@
 ---
 type: interface
 interface: IDimension
-inherits: null
-description: Allows you to get and set dimension values and tolerances.
-member_count: 52
 docset: sldworksapi
-categories:
-  - dimensions
-  - documents
-common_members:
-  - DimensionLineDirection
-  - DrivenState
-  - ExtensionLineDirection
-  - FullName
-  - GetArcEndCondition
-  - GetFeatureOwner
-  - GetNameForSelection
-  - GetReferencePointsCount
+deprecated: false
+since_version: unknown
+categories: [dimensions, documents]
 ---
 
 # IDimension
 
 Allows you to get and set dimension values and tolerances.
 
-## Common Members
+## Examples
 
-- `DimensionLineDirection`
-- `DrivenState`
-- `ExtensionLineDirection`
-- `FullName`
-- `GetArcEndCondition`
-- `GetFeatureOwner`
-- `GetNameForSelection`
-- `GetReferencePointsCount`
+- [Set Dimensions to Mid-tolerance (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Dimensions_to_Mid-Tolerance_Example_VB.htm)
+- [Get and Set Sensor (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_CSharp.htm)
+- [Get and Set Sensor (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VBNET.htm)
+- [Get and Set Sensor (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VB.htm)
+
+## See Also
+
+- `IDisplayDimension`
+- `IDimensionTolerance`
+
+## Accessors
+
+- `IDisplayDimension.GetDimension2`
+- `IDisplayDimension.GetDimension`
+- `IFeature.Parameter`
+- `IFeature.IParameter`
+- `IModelDoc2.Parameter`
+- `IModelDoc2.IParameter`

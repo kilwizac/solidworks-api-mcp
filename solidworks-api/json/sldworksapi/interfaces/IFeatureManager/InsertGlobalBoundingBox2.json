@@ -1,0 +1,51 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IFeatureManager",
+  "member": "InsertGlobalBoundingBox2",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP1",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IFeatureManager.InsertGlobalBoundingBox2",
+ "description": "Inserts the specified global bounding box using a custom coordinate system. See IFeatureManager::CreateDefinition and IBoundingBoxFeatureData.",
+ "signature": "System.Object InsertGlobalBoundingBox2(System.Int32 BBoxType, System.Int32 lwtaDirectionType, System.Boolean IncludeHiddenBodies, System.Boolean IncludeSurfaceBodies, out System.Int32 Status)",
+ "parameters": [
+  {
+   "name": "BBoxType",
+   "type": "System.Int32",
+   "description": "Bounding Box fit type as defined in swGlobalBoundingBoxFitOptions_e (see Remarks)"
+  },
+  {
+   "name": "lwtaDirectionType",
+   "type": "System.Int32",
+   "description": "Direction type as defined by swGlobalBBoxLWTADirectionType_e"
+  },
+  {
+   "name": "IncludeHiddenBodies",
+   "type": "System.Boolean",
+   "description": "True to include hidden bodies, false to not"
+  },
+  {
+   "name": "IncludeSurfaceBodies",
+   "type": "System.Boolean",
+   "description": "True to include surfaces, false to not"
+  },
+  {
+   "name": "Status",
+   "type": "System.Int32",
+   "description": "Status as defined by swGlobalBoundingBoxResult_e"
+  }
+ ],
+ "returns": "IFeature",
+ "remarks": "If BBoxType is set to swGlobalBoundingBoxFitOptions_e.swBoundingBoxType_CustomPlane, then select a face or plane using IModelDocExtension::SelectByRay with TypeWanted set to swSelectType_e.swSelFACES before calling this method.\n\nTo display or hide the Bounding Box sketch, call IModelDoc2::SetUserPreferenceToggle to set swUserPreferenceToggle_e.swViewDispGlobalBBox to true or false, respectively.\n\nAfter calling this method, use IModelDoc2::ClearSelection2 to clear the selection made when the Bounding Box is created.",
+ "examples": [],
+ "related": [
+  "IFeatureManager.InsertGlobalBoundingBox",
+  "IBoundingBoxFeatureData"
+ ]
+}

@@ -3,26 +3,10 @@ type: property
 interface: IImportIgesData
 member: IncludeAllLevels
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related:
-  - IImportIgesData.ProcessByLevel
-  - IImportIgesData.SetLevels
-keywords:
-  - includealllevels
-  - iimportigesdata
-  - import
-  - iges
-  - data
-  - include
-  - all
-  - levels
-  - boolean
+since_version: 2005 SP3
+categories: [documents, file-io]
 readonly: true
 ---
 
@@ -35,9 +19,6 @@ Gets whether all levels (layers) are imported.
 ```csharp
 System.Boolean IncludeAllLevels {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +26,11 @@ True to import all levels, false to not
 
 ## Remarks
 
-If this property is false, then you can use
-IImportIgesData::IncludeOnlyLevels
-to find out which levels will be processed.
+If this property is false, then you can use IImportIgesData::IncludeOnlyLevels to find out which levels will be processed.
+
+## Availability
+
+SOLIDWORKS 2005 SP3 and later
 
 ## See Also
 

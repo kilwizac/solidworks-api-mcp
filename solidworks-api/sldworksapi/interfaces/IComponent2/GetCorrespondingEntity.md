@@ -3,32 +3,10 @@ type: method
 interface: IComponent2
 member: GetCorrespondingEntity
 returns: System.Object
-parameters:
-  -
-    name: Entity
-    type: System.Object
-    description: Pointer to the Dispatch object of an entity (vertex, face, or edge)
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IComponent2.GetCorresponding
-  - IComponent2.IGetCorrespondingEntity
-  - IModelDocExtension.GetCorresponding
-  - IModelDocExtension.GetCorrespondingEntity
-keywords:
-  - corresponding
-  - entities
-  - entity
-  - see
-  - also
-  - ientity
-  - getcorrespondingentity
-  - icomponent2
-  - component2
-  - object
+since_version: 2001Plus SP0
+categories: [assemblies]
 ---
 
 # IComponent2.GetCorrespondingEntity
@@ -38,11 +16,9 @@ Gets the entity that corresponds with the Dispatch pointer in the context of the
 ## Signature
 
 ```csharp
-System.Object GetCorrespondingEntity( 
-   System.Object
-Entity
-)
+System.Object GetCorrespondingEntity(System.Object Entity)
 ```
+
 ## Parameters
 
 - `Entity` (System.Object): Pointer to the Dispatch object of an entity (vertex, face, or edge)
@@ -50,6 +26,10 @@ Entity
 ## Return Value
 
 Pointer to the corresponding object in the context of the component
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

@@ -1,21 +1,50 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRefPoint",
-    "inherits": null,
-    "description": "Allows access to reference points.",
-    "member_count": 1,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "GetRefPoint"
-    ]
-  },
-  "title": "IRefPoint",
-  "description": "Allows access to reference points.",
-  "common_members": [
-    "GetRefPoint"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRefPoint",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IRefPoint",
+ "description": "Allows access to reference points.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert Reference Points (VBA)",
+   "href": "Insert_Reference_Points_Example_VB.htm"
+  },
+  {
+   "title": "Get Reference Point Data (VBA)",
+   "href": "Get_Reference_Point_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get Reference Point Data (VB.NET)",
+   "href": "Get_Reference_Point_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Reference Point Data (C#)",
+   "href": "Get_Reference_Point_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.InsertRefPoint",
+  "IRefPointFeatureData"
+ ],
+ "accessors": [
+  "ICoincidentMateFeatureData.EntitiesToMate",
+  "IConcentricMateFeatureData.EntitiesToMate",
+  "IFeature.GetSpecificFeature2",
+  "IHingeMateFeatureData.EntitiesToMate",
+  "IPartialEdgeFilletData.ReferenceOffsetEnd",
+  "IPartialEdgeFilletData.ReferenceOffsetStart",
+  "IPrimaryMemberPointLengthFeatureData.GetPoints",
+  "ISMGussetFeatureData.ReferencePoint",
+  "IThreadFeatureData.ProfileLocation",
+  "ITwoMemberCornerTreatmentFeatureData.MiterTrimPlanePoint",
+  "IUniversalJointMateFeatureData.JointPoint"
+ ]
 }

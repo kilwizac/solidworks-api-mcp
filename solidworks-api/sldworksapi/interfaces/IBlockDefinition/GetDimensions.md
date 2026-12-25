@@ -3,20 +3,10 @@ type: method
 interface: IBlockDefinition
 member: GetDimensions
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getdimensions
-  - iblockdefinition
-  - block
-  - definition
-  - dimensions
-  - object
+categories: [dimensions]
 ---
 
 # IBlockDefinition.GetDimensions
@@ -28,10 +18,3 @@ Obsolete. Superseded by ISketchBlockDefinition::GetDisplayDimensions.
 ```csharp
 System.Object GetDimensions()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

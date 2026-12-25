@@ -3,26 +3,11 @@ type: property
 interface: ISketchedBendFeatureData
 member: UseGaugeTable
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - usegaugetable
-  - isketchedbendfeaturedata
-  - sketched
-  - bend
-  - feature
-  - data
-  - use
-  - gauge
-  - table
-  - boolean
-readonly: null
+since_version: 2023 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # ISketchedBendFeatureData.UseGaugeTable
@@ -34,9 +19,6 @@ Gets or sets whether to use available bend radius values from a gauge table for 
 ```csharp
 System.Boolean UseGaugeTable {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,11 +27,11 @@ True to use available bend radius values from a gauge table, false to not
 ## Remarks
 
 This property:
-is valid only if a gauge table is specified in a parent sheet metal feature (e.g., lofted bend, swept flange, base flange).
-is valid only if
-ISketchedBendFeatureData::UseDefaultBendRadius
-is set to false.
-is automatically set to false and cannot be changed if ISketchedBendFeatureData::UseDefaultBendRadius is set to true.
-must be set to false in order to set
-ISketchedBendFeatureData::BendRadius
-.
+- is valid only if a gauge table is specified in a parent sheet metal feature (e.g., lofted bend, swept flange, base flange).
+- is valid only if ISketchedBendFeatureData::UseDefaultBendRadius is set to false.
+- is automatically set to false and cannot be changed if ISketchedBendFeatureData::UseDefaultBendRadius is set to true.
+- must be set to false in order to set ISketchedBendFeatureData::BendRadius.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later

@@ -3,31 +3,10 @@ type: method
 interface: IDrawingDoc
 member: IInsertDowelSymbol
 returns: DowelSymbol
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related:
-  - IDrawingDoc.InsertDowelSymbol
-keywords:
-  - dowel
-  - pin
-  - symbols
-  - see
-  - idowelsymbol
-  - annotation
-  - also
-  - iannotation
-  - iinsertdowelsymbol
-  - idrawingdoc
-  - drawing
-  - doc
-  - insert
-  - symbol
+since_version: 2001Plus SP0
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.IInsertDowelSymbol
@@ -39,13 +18,14 @@ Inserts a dowel pin symbol on the currently selected edge or edges.
 ```csharp
 DowelSymbol IInsertDowelSymbol()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Dowel pin symbol
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

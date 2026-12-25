@@ -3,34 +3,11 @@ type: property
 interface: IWizardHoleFeatureData2
 member: UnderHeadCounterSink
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWizardHoleFeatureData2.UnderHeadCounterSinkAngle
-  - IWizardHoleFeatureData2.UnderHeadCounterSinkDiameter
-keywords:
-  - holes
-  - see
-  - also
-  - isimpleholefeaturedata2
-  - iwizardholefeaturedata2
-  - interfaces
-  - underhead
-  - counter
-  - sink
-  - underheadcountersink
-  - wizard
-  - hole
-  - feature
-  - data2
-  - under
-  - head
-  - boolean
-readonly: null
+since_version: 2025 SP1
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData2.UnderHeadCounterSink
@@ -42,13 +19,14 @@ Gets or sets whether the Hole Wizard feature is an underhead counter sink.
 ```csharp
 System.Boolean UnderHeadCounterSink {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if an underhead counter sink, false if not
+
+## Availability
+
+SOLIDWORKS 2025 SP1 and later
 
 ## See Also
 

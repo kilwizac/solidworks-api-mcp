@@ -1,0 +1,45 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMotionStudyManager",
+  "member": "GetMotionStudyCount",
+  "returns": "System.Int32",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IMotionStudyManager.GetMotionStudyCount",
+ "description": "Gets the number of motion studies for this model.",
+ "signature": "System.Int32 GetMotionStudyCount()",
+ "parameters": [],
+ "returns": "Number of motion studies",
+ "remarks": "This method gets the count of both SOLIDWORKS Simulation and SOLIDWORKS Motion studies. Use IMotionStudy::StudyType to ensure that a given study is a motion study before using other Motion APIs.\n\nCall this method before calling IMotionStudyManager::IGetMotionStudyNames to get the size of the array for that method.",
+ "examples": [
+  {
+   "title": "Create Motion Studies (VBA)",
+   "href": "Create_Motion_Studies_Example_VB.htm"
+  },
+  {
+   "title": "Fire Events for External Output Time Step Changes (C#)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Events for External Output Time Step Changes (VB.NET)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Events for External Output Time Step Changes (VBA)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IMotionStudyManager.ActivateMotionStudy",
+  "IMotionStudyManager.CreateMotionStudy",
+  "IMotionStudyManager.DeleteMotionStudy",
+  "IMotionStudyManager.GetMotionStudy",
+  "IMotionStudyManager.GetMotionStudyNames"
+ ]
+}

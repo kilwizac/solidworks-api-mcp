@@ -3,35 +3,10 @@ type: method
 interface: IPartDoc
 member: CreateExplodedView
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related:
-  - IConfiguration.AddPartExplodeStep
-  - IConfiguration.GetPartExplodeStep
-  - IPartDoc.GetExplodedViewConfigurationName
-  - IPartDoc.GetExplodedViewCount
-  - IPartDoc.GetExplodedViewNames
-  - IPartDoc.ShowExploded
-  - IPartExplodeStep
-keywords:
-  - exploded
-  - views
-  - multibody
-  - parts
-  - createexplodedview
-  - ipartdoc
-  - part
-  - doc
-  - create
-  - view
-  - boolean
-  - ipartexplodestep
+since_version: 2020 SP0
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.CreateExplodedView
@@ -43,24 +18,25 @@ Creates an explode view of this multibody part.
 ```csharp
 System.Boolean CreateExplodedView()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the explode view is successfully created, false if not
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IPartExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep)
+- [IPartExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep.html)
 
 ## See Also
 
 - `IConfiguration.AddPartExplodeStep`
 - `IConfiguration.GetPartExplodeStep`
-- `IPartDoc.GetExplodedViewConfigurationName`
-- `IPartDoc.GetExplodedViewCount`
 - `IPartDoc.GetExplodedViewNames`
+- `IPartDoc.GetExplodedViewConfigurationName`
 - `IPartDoc.ShowExploded`
+- `IPartDoc.GetExplodedViewCount`
 - `IPartExplodeStep`

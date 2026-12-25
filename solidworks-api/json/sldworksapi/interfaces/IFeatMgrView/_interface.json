@@ -1,33 +1,44 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IFeatMgrView",
-    "inherits": null,
-    "description": "Allows access to a view (tab) in the FeatureManager design tree.",
-    "member_count": 7,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "ActivateView",
-      "DeActivateView",
-      "DeleteView",
-      "GetControl",
-      "GetFeatMgrViewWnd",
-      "GetFeatMgrViewWndx64",
-      "IGetControl"
-    ]
-  },
-  "title": "IFeatMgrView",
-  "description": "Allows access to a view (tab) in the FeatureManager design tree.",
-  "common_members": [
-    "ActivateView",
-    "DeActivateView",
-    "DeleteView",
-    "GetControl",
-    "GetFeatMgrViewWnd",
-    "GetFeatMgrViewWndx64",
-    "IGetControl"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IFeatMgrView",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IFeatMgrView",
+ "description": "Allows access to a view (tab) in the FeatureManager design tree.",
+ "remarks": "Events are implemented with delegates in the Microsoft .NET Framework. See the Overview topic for a list of delegates for this interface.",
+ "examples": [
+  {
+   "title": "Add ActiveX Tab to FeatureManager Design Tree (C#)",
+   "href": "Add_ActiveX_Tab_to_FeatureManager_Design_Tree_Example_CSharp.htm"
+  },
+  {
+   "title": "Add ActiveX Tab to FeatureManager Design Tree (VB.NET)",
+   "href": "Add_ActiveX_Tab_to_FeatureManager_Design_Tree_Example_VBNET.htm"
+  },
+  {
+   "title": "Add ActiveX Tab to FeatureManager Design Tree (VBA)",
+   "href": "Add_ActiveX_Tab_to_FeatureManager_Design_Tree_Example_VB.htm"
+  },
+  {
+   "title": "Add .NET Controls to SOLIDWORKS using an Add-in (C#)",
+   "href": "Add_.NET_Controls_to_SOLIDWORKS_Using_an_Add-in_Example_CSharp.htm"
+  },
+  {
+   "title": "Add .NET Controls to SOLIDWORKS using an Add-in (VB.NET)",
+   "href": "Add_.NET_Controls_to_SolidWorks_Using_an_Add-in_Example_VBNET.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IModelViewManager.CreateFeatureMgrControl",
+  "IModelViewManager.CreateFeatureMgrControl2",
+  "IModelViewManager.CreateFeatureMgrControl3",
+  "IModelViewManager.CreateFeatureMgrView2"
+ ]
 }

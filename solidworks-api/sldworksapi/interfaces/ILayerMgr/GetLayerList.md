@@ -3,25 +3,10 @@ type: method
 interface: ILayerMgr
 member: GetLayerList
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - ILayerMgr.IGetLayerList
-keywords:
-  - getlayerlist
-  - ilayermgr
-  - layer
-  - mgr
-  - list
-  - object
-  - layers
-  - vb
-  - net
-  - vba
+since_version: 1999
+categories: [drawings]
 ---
 
 # ILayerMgr.GetLayerList
@@ -33,9 +18,6 @@ Gets a list of layers in this drawing document.
 ```csharp
 System.Object GetLayerList()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,11 +27,15 @@ Array of strings containing the name of each ILayer object in this ILayerMgr obj
 
 This is a 0-based array (first element is at position 0).
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Get Layers (C#) (Get_Layers_Example_CSharp.htm)
-- Get Layers (VB.NET) (Get_Layers_Example_VBNET.htm)
-- Get Layers (VBA) (Get_Layers_Example_VB.htm)
+- [Get Layers (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_CSharp.htm)
+- [Get Layers (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VBNET.htm)
+- [Get Layers (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VB.htm)
 
 ## See Also
 

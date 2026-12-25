@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_FileNewPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired before a new document is created using either the SOLIDWORKS API or the SOLIDWORKS application.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_FileNewPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP4",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_FileNewPreNotifyEventHandler",
+ "description": "Fired before a new document is created using either the SOLIDWORKS API or the SOLIDWORKS application.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_FileNewPreNotifyEventHandler(System.Int32 DocType, System.String TemplateName)",
+ "parameters": [
+  {
+   "name": "DocType",
+   "type": "System.Int32",
+   "description": "Document type as defined by swDocumentTypes_e"
   },
-  "title": "DSldWorksEvents_FileNewPreNotifyEventHandler",
-  "description": "Fired before a new document is created using either the SOLIDWORKS API or the SOLIDWORKS application.",
-  "common_members": []
+  {
+   "name": "TemplateName",
+   "type": "System.String",
+   "description": "Template path name or file extension"
+  }
+ ],
+ "returns": "",
+ "remarks": "Creating a new document using SOLIDWORKS includes:\n- Clicking a document-type button on the New SOLIDWORKS Document dialog.\n- Inserting a new component (part or assembly).\n\nNOTE: This event is not raised when creating split parts.\n\nYou can cancel the creation of a new document by returning S_FALSE(1) from the event handler.\n\nIf developing a C++ application, use swAppFileNewPreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

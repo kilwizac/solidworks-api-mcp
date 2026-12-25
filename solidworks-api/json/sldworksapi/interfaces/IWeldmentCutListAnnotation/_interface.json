@@ -1,33 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IWeldmentCutListAnnotation",
-    "inherits": null,
-    "description": "Allows access to the annotations in a\nweldment cut list\ntable.",
-    "member_count": 7,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "GetAllCustomProperties",
-      "GetAllCustomPropertiesCount",
-      "GetColumnCustomProperty",
-      "IGetAllCustomProperties",
-      "SetColumnCustomProperty",
-      "Sort",
-      "WeldmentCutListFeature"
-    ]
-  },
-  "title": "IWeldmentCutListAnnotation",
-  "description": "Allows access to the annotations in a\nweldment cut list\ntable.",
-  "common_members": [
-    "GetAllCustomProperties",
-    "GetAllCustomPropertiesCount",
-    "GetColumnCustomProperty",
-    "IGetAllCustomProperties",
-    "SetColumnCustomProperty",
-    "Sort",
-    "WeldmentCutListFeature"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IWeldmentCutListAnnotation",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IWeldmentCutListAnnotation",
+ "description": "Allows access to the annotations in a weldment cut list table.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Sort Table (C#)",
+   "href": "Sort_Table_Example_CSharp.htm"
+  },
+  {
+   "title": "Sort Table (VB.NET)",
+   "href": "Sort_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Sort Table (VBA)",
+   "href": "Sort_Table_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IWeldmentCutListFeature",
+  "ITableAnnotation"
+ ],
+ "accessors": [
+  "IView.InsertWeldmentTable",
+  "IWeldmentCutListFeature.GetTableAnnotations",
+  "IWeldmentCutListFeature.IGetTableAnnotations"
+ ]
 }

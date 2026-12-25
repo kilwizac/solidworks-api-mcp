@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swVrmlOutputVersion_e
-description: VRML output versions.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swVrmlOutputVersion_e

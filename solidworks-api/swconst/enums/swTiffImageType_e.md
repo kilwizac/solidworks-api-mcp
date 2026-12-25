@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTiffImageType_e
-description: TIFF image types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swTiffImageType_e

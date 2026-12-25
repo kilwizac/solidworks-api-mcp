@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDesignTableUpdateOptions_e
-description: Options for updating design tables.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDesignTableUpdateOptions_e

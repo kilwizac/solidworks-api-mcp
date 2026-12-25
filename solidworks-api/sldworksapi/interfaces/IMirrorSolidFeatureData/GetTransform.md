@@ -3,23 +3,10 @@ type: method
 interface: IMirrorSolidFeatureData
 member: GetTransform
 returns: MathTransform
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - transform
-  - mirror
-  - solid
-  - features
-  - gettransform
-  - imirrorsolidfeaturedata
-  - feature
-  - data
-  - math
+since_version: 2010 SP0
+categories: [features]
 ---
 
 # IMirrorSolidFeatureData.GetTransform
@@ -31,10 +18,11 @@ Gets the transform for this mirror-solid feature.
 ```csharp
 MathTransform GetTransform()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Transform
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later

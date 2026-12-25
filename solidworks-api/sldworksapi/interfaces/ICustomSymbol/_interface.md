@@ -1,42 +1,12 @@
 ---
 type: interface
 interface: ICustomSymbol
-inherits: null
-description: Obsolete. Superseded by
-ISketchBlockDefinition
-and
-ISketchBlockInstance
-.
-member_count: 46
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - Angle
-  - GetAnnotation
-  - GetArcAtIndex
-  - GetArcCount
-  - GetArrowHeadAtIndex
-  - GetArrowHeadCount
-  - GetArrowHeadInfo
-  - GetLeaderAtIndex
+deprecated: true
+since_version: unknown
+categories: [documents]
 ---
 
 # ICustomSymbol
 
-Obsolete. Superseded by
-ISketchBlockDefinition
-and
-ISketchBlockInstance
-.
-
-## Common Members
-
-- `Angle`
-- `GetAnnotation`
-- `GetArcAtIndex`
-- `GetArcCount`
-- `GetArrowHeadAtIndex`
-- `GetArrowHeadCount`
-- `GetArrowHeadInfo`
-- `GetLeaderAtIndex`
+Obsolete. Superseded by ISketchBlockDefinition and ISketchBlockInstance.

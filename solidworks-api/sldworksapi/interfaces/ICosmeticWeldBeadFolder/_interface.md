@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: ICosmeticWeldBeadFolder
-inherits: null
-description: Allows access to the properties of cosmetic weld beads.
-member_count: 11
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - CostPerUnitMass
-  - MassPerUnitLength
-  - Material
-  - NumberOfWeldPasses
-  - Process
-  - TimePerUnitLength
-  - TotalCost
-  - TotalLength
+deprecated: false
+since_version: 2013 SP0
+categories: [features]
 ---
 
 # ICosmeticWeldBeadFolder
 
 Allows access to the properties of cosmetic weld beads.
 
-## Common Members
+## Availability
 
-- `CostPerUnitMass`
-- `MassPerUnitLength`
-- `Material`
-- `NumberOfWeldPasses`
-- `Process`
-- `TimePerUnitLength`
-- `TotalCost`
-- `TotalLength`
+SOLIDWORKS 2013 SP0 and later
+
+## Examples
+
+- [Insert Cosmetic Weld Bead (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Cosmetic_Weld_Bead_Example_VB.htm)
+- [Insert Cosmetic Weld Bead (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Cosmetic_Weld_Bead_Example_VBNET.htm)
+- [Insert Cosmetic Weld Bead (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Cosmetic_Weld_Bead_Example_CSharp.htm)
+
+## Accessors
+
+- `ICosmeticWeldBeadFeatureData.GetWeldBeadFolder`
+- `IFeature.GetSpecificFeature2`

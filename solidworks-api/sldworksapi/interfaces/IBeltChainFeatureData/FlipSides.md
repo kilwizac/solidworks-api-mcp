@@ -3,24 +3,11 @@ type: property
 interface: IBeltChainFeatureData
 member: FlipSides
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - flipsides
-  - ibeltchainfeaturedata
-  - belt
-  - chain
-  - feature
-  - data
-  - flip
-  - sides
-  - object
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBeltChainFeatureData.FlipSides
@@ -32,9 +19,6 @@ Gets and sets whether to flip the belt to the other side of each pulley.
 ```csharp
 System.Object FlipSides {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,12 +26,12 @@ Array of booleans; true to flip pulley sides, false to not
 
 ## Remarks
 
-The array maps one-to-one with the arrays of
-IBeltChainFeatureData::PulleyComponents
-and
-IBeltChainFeatureData::PulleyDiameters
-.
+The array maps one-to-one with the arrays of IBeltChainFeatureData::PulleyComponents and IBeltChainFeatureData::PulleyDiameters.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IBeltChainFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData)
+- [IBeltChainFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData.html)

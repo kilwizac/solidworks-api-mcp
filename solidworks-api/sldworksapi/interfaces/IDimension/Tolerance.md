@@ -3,21 +3,10 @@ type: property
 interface: IDimension
 member: Tolerance
 returns: DimensionTolerance
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-related: []
-keywords:
-  - tolerance
-  - idimension
-  - dimension
-  - vba
-  - vb
-  - net
+since_version: 2006 SP0
+categories: [dimensions, documents]
 readonly: true
 ---
 
@@ -30,16 +19,17 @@ Gets the IDimensionTolerance object.
 ```csharp
 DimensionTolerance Tolerance {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IDimensionTolerance object
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Get Dimension Tolerance (VBA) (Get_Dimension_Tolerance_Example_VB.htm)
-- Get Dimension Tolerance (VB.NET) (Get_Dimension_Tolerance_Example_VBNET.htm)
-- Get Dimension Tolerance (C#) (Get_Dimension_Tolerance_Example_CSharp.htm)
+- [Get Dimension Tolerance (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dimension_Tolerance_Example_VB.htm)
+- [Get Dimension Tolerance (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dimension_Tolerance_Example_VBNET.htm)
+- [Get Dimension Tolerance (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dimension_Tolerance_Example_CSharp.htm)

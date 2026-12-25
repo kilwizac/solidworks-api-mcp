@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IIntersectFeatureData",
-    "inherits": null,
-    "description": "Allows access to an intersect feature.",
-    "member_count": 11,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "CapPlanar",
-      "Consume",
-      "GetIntersections",
-      "GetIntersectionsCount",
-      "GetIntersectionsTools",
-      "GetIntersectionsToolsCount",
-      "Merge"
-    ]
-  },
-  "title": "IIntersectFeatureData",
-  "description": "Allows access to an intersect feature.",
-  "common_members": [
-    "AccessSelections",
-    "CapPlanar",
-    "Consume",
-    "GetIntersections",
-    "GetIntersectionsCount",
-    "GetIntersectionsTools",
-    "GetIntersectionsToolsCount",
-    "Merge"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IIntersectFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2015 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IIntersectFeatureData",
+ "description": "Allows access to an intersect feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Intersect Feature Data (VBA)",
+   "href": "Get_Intersect_Feature_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get Intersect Feature Data (VB.NET)",
+   "href": "Get_Intersect_Feature_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Intersect Feature Data (C#)",
+   "href": "Get_Intersect_Feature_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.PostIntersect",
+  "IFeatureManager.PreIntersect"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

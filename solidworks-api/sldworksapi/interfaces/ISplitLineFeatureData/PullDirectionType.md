@@ -3,26 +3,10 @@ type: property
 interface: ISplitLineFeatureData
 member: PullDirectionType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISplitLineFeatureData.ReverseDirection
-  - ISplitLineFeatureData.SingleDirection
-keywords:
-  - pulldirectiontype
-  - isplitlinefeaturedata
-  - split
-  - line
-  - feature
-  - data
-  - pull
-  - direction
-  - type
-  - int32
+since_version: 2005 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -35,19 +19,24 @@ Gets the type of entity indicating the direction of pull for this split line fea
 ```csharp
 System.Int32 PullDirectionType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Type of entity as defined in swSelectType_e : swSelDATUMAXES swSelEDGES swSelFACES swSelDATUMPLANES swSelDATUMPOINT swSelVERTICES
+Type of entity as defined in swSelectType_e:
+- swSelDATUMAXES
+- swSelEDGES
+- swSelFACES
+- swSelDATUMPLANES
+- swSelDATUMPOINT
+- swSelVERTICES
 
 ## Remarks
 
-Before calling this property, call
-ISplitLineFeatureData::PullDirectionBase
-to get the entity that indicates the pull direction.
+Before calling this property, call ISplitLineFeatureData::PullDirectionBase to get the entity that indicates the pull direction.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

@@ -3,24 +3,11 @@ type: property
 interface: ISurfExtrudeFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reversedirection
-  - isurfextrudefeaturedata
-  - surf
-  - extrude
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # ISurfExtrudeFeatureData.ReverseDirection
@@ -32,9 +19,6 @@ Gets or sets whether the direction of this extruded surface is reversed.
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ True reverses the extrude direction, false does not
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- ISurfExtrudeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData)
+- [ISurfExtrudeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData.html)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatMgrPane_e
-description: Available panes and states.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swFeatMgrPane_e

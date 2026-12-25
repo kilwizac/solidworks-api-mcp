@@ -3,25 +3,11 @@ type: property
 interface: ISpring
 member: Height
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISpring.EndingPitch
-  - ISpring.EndingRevolution
-  - ISpring.Pitch
-  - ISpring.Revolution
-  - ISpring.StartingPitch
-  - ISpring.StartingRevolution
-keywords:
-  - height
-  - ispring
-  - spring
-  - double
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.Height
@@ -33,13 +19,14 @@ Gets or sets the height of the spring.
 ```csharp
 System.Double Height {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Height
+
+## Availability
+
+SOLIDWORKS 2005 SP1 and later
 
 ## See Also
 

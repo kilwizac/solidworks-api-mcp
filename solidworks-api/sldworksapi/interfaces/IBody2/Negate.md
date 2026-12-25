@@ -3,24 +3,10 @@ type: method
 interface: IBody2
 member: Negate
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - bodies
-  - see
-  - also
-  - ibody2
-  - reverse
-  - direction
-  - negate
-  - body2
-  - boolean
+since_version: 2006 SP2
+categories: [documents, geometry]
 ---
 
 # IBody2.Negate
@@ -32,10 +18,11 @@ Reverses the direction (i.e., orientation) of the body.
 ```csharp
 System.Boolean Negate()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the direction of the body is reversed, false if not
+
+## Availability
+
+SOLIDWORKS 2006 SP2 and later

@@ -1,15 +1,30 @@
 ---
-type: interface
+type: event
 interface: DSldWorksEvents_TaskPaneUnpinnedNotifyEventHandler
-inherits: null
-description: Fired when the Task Pane is unpinned.
-member_count: 0
 docset: sldworksapi
-categories:
-  - documents
-common_members: []
+deprecated: false
+since_version: 2024 SP2
+categories: [documents]
 ---
 
 # DSldWorksEvents_TaskPaneUnpinnedNotifyEventHandler
 
 Fired when the Task Pane is unpinned.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DSldWorksEvents_TaskPaneUnpinnedNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAppTaskPaneUnpinnedNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2024 SP2 and later
+
+## Examples
+
+- [Create Task Pane View Add-in (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_TaskPaneView_Add-in_Example_CSharp.htm)

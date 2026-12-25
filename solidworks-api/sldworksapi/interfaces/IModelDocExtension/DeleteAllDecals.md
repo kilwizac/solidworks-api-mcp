@@ -3,42 +3,10 @@ type: method
 interface: IModelDocExtension
 member: DeleteAllDecals
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IDecal
-  - IModelDocExtension.AddDecal
-  - IModelDocExtension.CreateDecal
-  - IModelDocExtension.DeleteDecal
-  - IModelDocExtension.GetDecal
-  - IModelDocExtension.GetDecals
-  - IModelDocExtension.GetDecalsCount
-  - IModelDocExtension.HideDecal
-  - IModelDocExtension.IGetDecals
-  - IModelDocExtension.MoveDecal
-  - IModelDocExtension.ReverseDecalsOrder
-keywords:
-  - decal
-  - see
-  - also
-  - idecal
-  - delete
-  - deletealldecals
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - all
-  - decals
-  - boolean
-  - vba
-  - vb
-  - net
+since_version: 2008 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.DeleteAllDecals
@@ -50,19 +18,20 @@ Deletes all decals on this model.
 ```csharp
 System.Boolean DeleteAllDecals()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if all decals on the model are deleted, false if not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Delete All Decals (VBA) (Delete_All_Decals_Example_VB.htm)
-- Delete All Decals (VB.NET) (Delete_All_Decals_Example_VBNET.htm)
-- Delete All Decals (C#) (Delete_All_Decals_Example_CSharp.htm)
+- [Delete All Decals (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Delete_All_Decals_Example_VB.htm)
+- [Delete All Decals (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Delete_All_Decals_Example_VBNET.htm)
+- [Delete All Decals (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Delete_All_Decals_Example_CSharp.htm)
 
 ## See Also
 
@@ -73,7 +42,7 @@ True if all decals on the model are deleted, false if not
 - `IModelDocExtension.GetDecal`
 - `IModelDocExtension.GetDecals`
 - `IModelDocExtension.GetDecalsCount`
-- `IModelDocExtension.HideDecal`
 - `IModelDocExtension.IGetDecals`
+- `IModelDocExtension.HideDecal`
 - `IModelDocExtension.MoveDecal`
 - `IModelDocExtension.ReverseDecalsOrder`

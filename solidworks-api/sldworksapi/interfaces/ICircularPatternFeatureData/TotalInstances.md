@@ -3,33 +3,11 @@ type: property
 interface: ICircularPatternFeatureData
 member: TotalInstances
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICircularPatternFeatureData.EqualSpacing
-  - ICircularPatternFeatureData.Spacing
-  - ICircularPatternFeatureData.TotalInstances2
-keywords:
-  - totalinstances
-  - icircularpatternfeaturedata
-  - circular
-  - pattern
-  - feature
-  - data
-  - total
-  - instances
-  - int32
-  - transform
-  - each
-  - instance
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2001 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICircularPatternFeatureData.TotalInstances
@@ -41,9 +19,6 @@ Gets or sets the total number of pattern instances in Direction 1 of this circul
 ```csharp
 System.Int32 TotalInstances {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,15 +26,17 @@ Total number of pattern instances in Direction 1
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- Get Transform for Each Circular Pattern Instance (C#) (Get_Transform_for_Each_Circular_Pattern_Instance_Example_CSharp.htm)
-- Get Transform for Each Circular Pattern Instance (VB.NET) (Get_Transform_for_Each_Circular_Pattern_Instance_Example_VBNET.htm)
-- Get Transform for Each Circular Pattern Instance (VBA) (Get_Transform_for_Each_Circular_Pattern_Instance_Example_VB.htm)
+- [Get Transform for Each Circular Pattern Instance (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Transform_for_Each_Circular_Pattern_Instance_Example_CSharp.htm)
+- [Get Transform for Each Circular Pattern Instance (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Transform_for_Each_Circular_Pattern_Instance_Example_VBNET.htm)
+- [Get Transform for Each Circular Pattern Instance (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Transform_for_Each_Circular_Pattern_Instance_Example_VB.htm)
 
 ## See Also
 

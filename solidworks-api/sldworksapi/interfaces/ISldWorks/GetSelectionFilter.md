@@ -3,43 +3,10 @@ type: method
 interface: ISldWorks
 member: GetSelectionFilter
 returns: System.Boolean
-parameters:
-  -
-    name: SelType
-    type: System.Int32
-    description: Selection type to verify as defined in swSelelectType_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - selections
-  - ui
-related:
-  - ISldWorks.GetApplySelectionFilter
-  - ISldWorks.GetSelectionFilters
-  - ISldWorks.IGetSelectionFilters
-  - ISldWorks.IGetSelectionFiltersCount
-  - ISldWorks.ISetSelectionFilters
-  - ISldWorks.SetApplySelectionFilter
-  - ISldWorks.SetSelectionFilter
-  - ISldWorks.SetSelectionFilters
-keywords:
-  - selection
-  - filters
-  - see
-  - also
-  - iselectionmgr
-  - getselectionfilter
-  - isldworks
-  - sld
-  - works
-  - filter
-  - sel
-  - type
-  - int32
-  - boolean
+since_version: 1999
+categories: [core, documents, selections, ui]
 ---
 
 # ISldWorks.GetSelectionFilter
@@ -49,11 +16,9 @@ Gets the current selection filter settings for the specified item type.
 ## Signature
 
 ```csharp
-System.Boolean GetSelectionFilter( 
-   System.Int32
-SelType
-)
+System.Boolean GetSelectionFilter(System.Int32 SelType)
 ```
+
 ## Parameters
 
 - `SelType` (System.Int32): Selection type to verify as defined in swSelelectType_e
@@ -62,6 +27,10 @@ SelType
 
 True if selection of the specified type is allowed, false if selection of the specified type is disabled
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## See Also
 
 - `ISldWorks.GetApplySelectionFilter`
@@ -69,6 +38,6 @@ True if selection of the specified type is allowed, false if selection of the sp
 - `ISldWorks.IGetSelectionFilters`
 - `ISldWorks.IGetSelectionFiltersCount`
 - `ISldWorks.ISetSelectionFilters`
-- `ISldWorks.SetApplySelectionFilter`
 - `ISldWorks.SetSelectionFilter`
 - `ISldWorks.SetSelectionFilters`
+- `ISldWorks.SetApplySelectionFilter`

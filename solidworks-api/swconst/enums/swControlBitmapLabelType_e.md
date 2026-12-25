@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swControlBitmapLabelType_e
-description: SOLIDWORKS bitmap types.
-member_count: 25
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 25
+categories: [constants]
 ---
 
 # swControlBitmapLabelType_e

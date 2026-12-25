@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSaveItemsPathError_e
-description: Error return codes for IAdvancedSaveAsOptions::ModifyItemsNameAndPath.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSaveItemsPathError_e

@@ -3,24 +3,10 @@ type: method
 interface: IDraftFeatureData2
 member: GetDraftedEntityCount
 returns: System.Int16
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IDraftFeatureData2.GetDraftedEntities
-keywords:
-  - getdraftedentitycount
-  - idraftfeaturedata2
-  - draft
-  - feature
-  - data2
-  - drafted
-  - entity
-  - count
-  - int16
+since_version: 2001Plus SP0
+categories: [features]
 ---
 
 # IDraftFeatureData2.GetDraftedEntityCount
@@ -32,9 +18,6 @@ Gets the number of drafted entities for this draft feature.
 ```csharp
 System.Int16 GetDraftedEntityCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,9 +25,11 @@ Number of drafted entities
 
 ## Remarks
 
-Call this method before calling
-IDraftFeatureData2::IGetDraftedEntities
-to determine the size of the array for that method.
+Call this method before calling IDraftFeatureData2::IGetDraftedEntities to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

@@ -3,35 +3,11 @@ type: property
 interface: IBaseFlangeFeatureData
 member: OverrideThickness
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBaseFlangeFeatureData.GaugeTablePath
-  - IBaseFlangeFeatureData.GetTableThicknesses
-  - IBaseFlangeFeatureData.GetTableThicknessesCount
-  - IBaseFlangeFeatureData.IGetTableThicknesses
-  - IBaseFlangeFeatureData.TableThickness
-  - IBaseFlangeFeatureData.UseGaugeTable
-keywords:
-  - overridethickness
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - override
-  - thickness
-  - boolean
-  - create
-  - using
-  - gauge
-  - table
-  - vba
-readonly: null
+since_version: 2008 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBaseFlangeFeatureData.OverrideThickness
@@ -43,23 +19,24 @@ Gets or sets whether to override the thickness value specified in the gauge tabl
 ```csharp
 System.Boolean OverrideThickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to override the thickness, false to not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Create Base-Flange Feature Using Gauge Table (VBA) (Create_Base-Flange_Feature_Using_Gauge_Table_Example_VB.htm)
+- [Create Base-Flange Feature Using Gauge Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Base-Flange_Feature_Using_Gauge_Table_Example_VB.htm)
 
 ## See Also
 
 - `IBaseFlangeFeatureData.GaugeTablePath`
 - `IBaseFlangeFeatureData.GetTableThicknesses`
-- `IBaseFlangeFeatureData.GetTableThicknessesCount`
 - `IBaseFlangeFeatureData.IGetTableThicknesses`
+- `IBaseFlangeFeatureData.GetTableThicknessesCount`
 - `IBaseFlangeFeatureData.TableThickness`
 - `IBaseFlangeFeatureData.UseGaugeTable`

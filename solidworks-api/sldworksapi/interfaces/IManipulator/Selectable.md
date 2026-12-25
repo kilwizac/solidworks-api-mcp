@@ -3,25 +3,11 @@ type: property
 interface: IManipulator
 member: Selectable
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - selections
-related: []
-keywords:
-  - selectable
-  - imanipulator
-  - manipulator
-  - boolean
-  - create
-  - propertymanager
-  - page
-  - triad
-  - vba
-readonly: null
+since_version: 2008 SP0
+categories: [documents, selections]
+readonly: false
 ---
 
 # IManipulator.Selectable
@@ -33,14 +19,15 @@ Gets or sets whether the manipulator can be selected in a PropertyManager page's
 ```csharp
 System.Boolean Selectable {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the manipulator can be selected, false if not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Create PropertyManager Page and Selectable Triad Manipulator (VBA) (Create_PropertyManager_Page_and_Selectable_Triad_Manipulator_Example_VB.htm)
+- [Create PropertyManager Page and Selectable Triad Manipulator (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_PropertyManager_Page_and_Selectable_Triad_Manipulator_Example_VB.htm)

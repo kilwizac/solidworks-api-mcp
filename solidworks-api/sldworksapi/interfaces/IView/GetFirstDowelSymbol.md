@@ -3,34 +3,10 @@ type: method
 interface: IView
 member: GetFirstDowelSymbol
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IDowelSymbol.GetNext
-  - IDowelSymbol.IGetNext
-  - IView.GetDowelSymbols
-  - IView.IGetDowelSymbols
-  - IView.IGetFirstDowelSymbol
-keywords:
-  - dowel
-  - pin
-  - symbols
-  - see
-  - idowelsymbol
-  - drawing
-  - views
-  - also
-  - iview
-  - view
-  - getfirstdowelsymbol
-  - first
-  - symbol
-  - object
+since_version: 2001Plus SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetFirstDowelSymbol
@@ -42,18 +18,19 @@ Gets the first dowel symbol in the view.
 ```csharp
 System.Object GetFirstDowelSymbol()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 First dowel symbol
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
 - `IDowelSymbol.GetNext`
 - `IDowelSymbol.IGetNext`
+- `IView.IGetFirstDowelSymbol`
 - `IView.GetDowelSymbols`
 - `IView.IGetDowelSymbols`
-- `IView.IGetFirstDowelSymbol`

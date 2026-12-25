@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPublishStepOpts_e
-description: Options for publishing to Step 242.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPublishStepOpts_e

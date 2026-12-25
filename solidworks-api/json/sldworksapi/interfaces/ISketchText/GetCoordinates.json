@@ -1,42 +1,29 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISketchText",
-    "member": "GetCoordinates",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "sketches"
-    ],
-    "related": [
-      "ISketchText.IGetCoordinates"
-    ],
-    "keywords": [
-      "getcoordinates",
-      "isketchtext",
-      "sketch",
-      "text",
-      "coordinates",
-      "object"
-    ]
-  },
-  "title": "ISketchText.GetCoordinates",
-  "description": "Gets the position of this sketch text.",
-  "signature": "System.Object GetCoordinates()",
-  "parameters": [],
-  "returns": "Array of 3 double values, the x,y,z coordinate of the sketch text",
-  "remarks": "To set the position of this sketch text, use\nISketchText::SetCoordinates\n.",
-  "examples": [
-    {
-      "title": "ISketchText",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchText",
-      "code_blocks": []
-    }
-  ],
-  "related": [
-    "ISketchText.IGetCoordinates"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISketchText",
+  "member": "GetCoordinates",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchText.GetCoordinates",
+ "description": "Gets the position of this sketch text.",
+ "signature": "System.Object GetCoordinates()",
+ "parameters": [],
+ "returns": "Array of 3 double values, the x,y,z coordinate of the sketch text",
+ "remarks": "To set the position of this sketch text, use ISketchText::SetCoordinates.",
+ "examples": [
+  {
+   "title": "ISketchText",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchText.html"
+  }
+ ],
+ "related": [
+  "ISketchText.IGetCoordinates"
+ ]
 }

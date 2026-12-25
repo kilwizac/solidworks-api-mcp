@@ -3,50 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetRenderMaterialsCount2
 returns: System.Int32
-parameters:
-  -
-    name: DisplayStateOption
-    type: System.Int32
-    description: Display states as defined in swDisplayStateOpts_e
-  -
-    name: DisplayStateNames
-    type: System.Object
-    description: Array of display state names
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.CreateRenderMaterial
-  - IModelDocExtension.GetRenderMaterials2
-  - IModelDocExtension.UpdateRenderMaterialsInSceneGraph
-keywords:
-  - appearances
-  - number
-  - material
-  - render
-  - getrendermaterialscount2
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - materials
-  - count2
-  - display
-  - state
-  - option
-  - int32
-  - names
-  - object
-  - add
-  - delete
-  - specific
-  - states
-  - vba
-  - vb
-  - net
+since_version: 2015 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetRenderMaterialsCount2
@@ -56,14 +16,9 @@ Gets the number of appearances applied to this model document in the specified d
 ## Signature
 
 ```csharp
-System.Int32 GetRenderMaterialsCount2( 
-   System.Int32
-DisplayStateOption
-,
-   System.Object
-DisplayStateNames
-)
+System.Int32 GetRenderMaterialsCount2(System.Int32 DisplayStateOption, System.Object DisplayStateNames)
 ```
+
 ## Parameters
 
 - `DisplayStateOption` (System.Int32): Display states as defined in swDisplayStateOpts_e
@@ -73,14 +28,18 @@ DisplayStateNames
 
 Number of appearances
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Add and Delete Appearances from Specific Display States (VBA) (Add_and_Delete_Materials_from_Specific_Display_States_Example_VB.htm)
-- Add and Delete Appearances from Specific Display States (VB.NET) (Add_and_Delete_Materials_from_Specific_Display_States_Example_VBNET.htm)
-- Add and Delete Appearances from Specific Display States (C#) (Add_and_Delete_Materials_from_Specific_Display_States_Example_CSharp.htm)
+- [Add and Delete Appearances from Specific Display States (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Delete_Materials_from_Specific_Display_States_Example_VB.htm)
+- [Add and Delete Appearances from Specific Display States (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Delete_Materials_from_Specific_Display_States_Example_VBNET.htm)
+- [Add and Delete Appearances from Specific Display States (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Delete_Materials_from_Specific_Display_States_Example_CSharp.htm)
 
 ## See Also
 
-- `IModelDocExtension.CreateRenderMaterial`
-- `IModelDocExtension.GetRenderMaterials2`
 - `IModelDocExtension.UpdateRenderMaterialsInSceneGraph`
+- `IModelDocExtension.GetRenderMaterials2`
+- `IModelDocExtension.CreateRenderMaterial`

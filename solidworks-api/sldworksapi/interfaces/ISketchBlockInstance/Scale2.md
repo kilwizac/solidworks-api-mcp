@@ -3,28 +3,11 @@ type: property
 interface: ISketchBlockInstance
 member: Scale2
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - scale
-  - iscalefeaturedata
-  - scale2
-  - sketch
-  - block
-  - instance
-  - double
-readonly: null
+since_version: 2007 SP2
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchBlockInstance.Scale2
@@ -36,16 +19,15 @@ Sets the scale for this block instance.
 ```csharp
 System.Double Scale2 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Scale: 0.0000001 to 500000 (see Remarks )
+Scale: 0.0000001 to 500000 (see Remarks)
 
 ## Remarks
 
-The getter of this property is obsolete. It has been superseded by
-ISketchBlockInstance::GetScale3
-.
+The getter of this property is obsolete. It has been superseded by ISketchBlockInstance::GetScale3.
+
+## Availability
+
+SOLIDWORKS 2007 SP2 and later

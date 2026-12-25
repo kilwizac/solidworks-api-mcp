@@ -1,42 +1,27 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ICommandManager",
-    "member": "GetGroups",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [
-      "ICommandManager.GetCommandGroup",
-      "ICommandManager.IGetGroups",
-      "ICommandManager.NumberOfGroups",
-      "ICommandManager.RemoveCommandGroup"
-    ],
-    "keywords": [
-      "getgroups",
-      "icommandmanager",
-      "command",
-      "manager",
-      "groups",
-      "object"
-    ]
-  },
-  "title": "ICommandManager.GetGroups",
-  "description": "Gets the CommandGroups in the CommandManager.",
-  "signature": "System.Object GetGroups()",
-  "parameters": [],
-  "returns": "Array of the ICommandGroup s in the CommandManager",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "ICommandManager.GetCommandGroup",
-    "ICommandManager.IGetGroups",
-    "ICommandManager.NumberOfGroups",
-    "ICommandManager.RemoveCommandGroup"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ICommandManager",
+  "member": "GetGroups",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "ICommandManager.GetGroups",
+ "description": "Gets the CommandGroups in the CommandManager.",
+ "signature": "System.Object GetGroups()",
+ "parameters": [],
+ "returns": "Array of the ICommandGroups in the CommandManager",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "ICommandManager.IGetGroups",
+  "ICommandManager.GetCommandGroup",
+  "ICommandManager.RemoveCommandGroup",
+  "ICommandManager.NumberOfGroups"
+ ]
 }

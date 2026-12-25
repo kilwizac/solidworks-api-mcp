@@ -3,28 +3,11 @@ type: property
 interface: IWeldmentCutListFeature
 member: SequenceStartNumber
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWeldmentCutListFeature.KeepCurrentItemNumbers
-  - IWeldmentCutListFeature.KeepMissingItems
-  - IWeldmentCutListFeature.StrikeoutMissingItems
-keywords:
-  - sequencestartnumber
-  - iweldmentcutlistfeature
-  - weldment
-  - cut
-  - list
-  - feature
-  - sequence
-  - start
-  - number
-  - int32
-readonly: null
+since_version: 2007 SP0
+categories: [features]
+readonly: false
 ---
 
 # IWeldmentCutListFeature.SequenceStartNumber
@@ -36,17 +19,18 @@ Gets or sets the starting sequence number for this weldment cut list table.
 ```csharp
 System.Int32 SequenceStartNumber {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Starting sequence number for this weldment cut list table
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- IWeldmentCutListFeature (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldmentCutListFeature)
+- [IWeldmentCutListFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldmentCutListFeature.html)
 
 ## See Also
 

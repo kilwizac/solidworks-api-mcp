@@ -3,28 +3,10 @@ type: method
 interface: IInterferenceDetectionMgr
 member: Done
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - done
-  - iinterferencedetectionmgr
-  - interference
-  - detection
-  - mgr
-  - void
-  - detect
-  - interferences
-  - using
-  - transform
-  - vb
-  - net
-  - vba
-  - run
+since_version: 2007 SP0
+categories: [assemblies]
 ---
 
 # IInterferenceDetectionMgr.Done
@@ -36,19 +18,16 @@ Stops the interference detection.
 ```csharp
 void Done()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Detect Interferences Using a Transform (C#) (Detect_Interferences_Using_a_Transform_Example_CSharp.htm)
-- Detect Interferences Using a Transform (VB.NET) (Detect_Interferences_Using_a_Transform_Example_VBNET.htm)
-- Detect Interferences Using a Transform (VBA) (Detect_Interferences_Using_a_Transform_Example_VB.htm)
-- Run Interference Detection (VBA) (Run_Interference_Detection_Example_VB.htm)
-- Run Interference Detection (VB.NET) (Run_Interference_Detection_Example_VBNET.htm)
-- Run Interference Detection (C#) (Run_Interference_Detection_Example_CSharp.htm)
+- [Detect Interferences Using a Transform (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Detect_Interferences_Using_a_Transform_Example_CSharp.htm)
+- [Detect Interferences Using a Transform (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Detect_Interferences_Using_a_Transform_Example_VBNET.htm)
+- [Detect Interferences Using a Transform (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Detect_Interferences_Using_a_Transform_Example_VB.htm)
+- [Run Interference Detection (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VB.htm)
+- [Run Interference Detection (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VBNET.htm)
+- [Run Interference Detection (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_CSharp.htm)

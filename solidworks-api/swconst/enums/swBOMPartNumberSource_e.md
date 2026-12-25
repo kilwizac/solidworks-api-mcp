@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBOMPartNumberSource_e
-description: Sources from numbers in BOM tables. Bitmask.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swBOMPartNumberSource_e

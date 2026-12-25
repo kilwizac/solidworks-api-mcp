@@ -3,19 +3,11 @@ type: property
 interface: IManipulator
 member: Visible
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - visible
-  - imanipulator
-  - manipulator
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IManipulator.Visible
@@ -27,10 +19,11 @@ Gets or sets whether the manipulator is visible in this SOLIDWORKS part or assem
 ```csharp
 System.Boolean Visible {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the manipulator is visible, false if not
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

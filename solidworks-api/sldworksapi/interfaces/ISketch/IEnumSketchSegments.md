@@ -3,28 +3,10 @@ type: method
 interface: ISketch
 member: IEnumSketchSegments
 returns: EnumSketchSegments
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetSketchSegments
-  - ISketch.GetSketchTextSegments
-  - ISketch.IEnumSketchTextSegments
-keywords:
-  - sketch
-  - entities
-  - segments
-  - see
-  - also
-  - isketch
-  - isketchsegment
-  - enumerations
-  - ienumsketchsegments
-  - select
-  - all
+since_version: 1999
+categories: [sketches]
 ---
 
 # ISketch.IEnumSketchSegments
@@ -36,9 +18,6 @@ Gets the sketch segments enumeration in this sketch.
 ```csharp
 EnumSketchSegments IEnumSketchSegments()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,9 +27,13 @@ Sketch segments enumeration
 
 Sketch segments include line, arc, spline, parabola, and ellipse entities.
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Select All Sketch Segments (C++) (Select_All_Sketch_Segments_Example_CPlusPlus_COM.htm)
+- [Select All Sketch Segments (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Select_All_Sketch_Segments_Example_CPlusPlus_COM.htm)
 
 ## See Also
 

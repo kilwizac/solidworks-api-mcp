@@ -3,28 +3,10 @@ type: method
 interface: IFace2
 member: GetFeatureId
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-  - geometry
-related:
-  - IFace2.GetFeature
-  - IFace2.IGetFeature
-keywords:
-  - id
-  - feature
-  - see
-  - also
-  - ifeature
-  - face
-  - getfeatureid
-  - iface2
-  - face2
-  - int32
+since_version: 2001Plus SP0
+categories: [documents, features, geometry]
 ---
 
 # IFace2.GetFeatureId
@@ -36,13 +18,14 @@ Gets the order number for the owning feature of this face.
 ```csharp
 System.Int32 GetFeatureId()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Order number of the owning feature
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

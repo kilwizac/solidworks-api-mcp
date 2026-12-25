@@ -3,28 +3,10 @@ type: method
 interface: ISketchArc
 member: IGetStartPoint2
 returns: SketchPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchArc.GetCenterPoint2
-  - ISketchArc.GetEndPoint2
-  - ISketchArc.GetStartPoint2
-  - ISketchArc.IGetCenterPoint2
-  - ISketchArc.IGetEndPoint2
-keywords:
-  - arcs
-  - start
-  - point
-  - points
-  - igetstartpoint2
-  - isketcharc
-  - sketch
-  - arc
-  - point2
+since_version: 2000 SP0
+categories: [sketches]
 ---
 
 # ISketchArc.IGetStartPoint2
@@ -36,18 +18,19 @@ Gets the sketch point for the start point of this arc.
 ```csharp
 SketchPoint IGetStartPoint2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch point
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## See Also
 
+- `ISketchArc.GetStartPoint2`
 - `ISketchArc.GetCenterPoint2`
 - `ISketchArc.GetEndPoint2`
-- `ISketchArc.GetStartPoint2`
 - `ISketchArc.IGetCenterPoint2`
 - `ISketchArc.IGetEndPoint2`

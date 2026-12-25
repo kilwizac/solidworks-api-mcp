@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRunMacroError_e
-description: VBA macro error codes.
-member_count: 28
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 28
+categories: [constants]
 ---
 
 # swRunMacroError_e
@@ -45,3 +42,7 @@ VBA macro error codes.
 | `swRunMacroError_UnknownLcid` | 16 |  |
 | `swRunMacroError_UserInterrupt` | 11 |  |
 | `swRunMacroError_Zombied` | 21 |  |
+
+## Remarks
+
+VSTA error codes not yet implementd.

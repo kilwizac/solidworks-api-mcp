@@ -3,28 +3,11 @@ type: property
 interface: ITwoMemberCornerTreatmentFeatureData
 member: PlanarTrimOption
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - planartrimoption
-  - itwomembercornertreatmentfeaturedata
-  - two
-  - member
-  - corner
-  - treatment
-  - feature
-  - data
-  - planar
-  - trim
-  - option
-  - int32
-  - icornermanagementfolder
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # ITwoMemberCornerTreatmentFeatureData.PlanarTrimOption
@@ -36,9 +19,6 @@ Gets and sets the planar trim option for this two member corner treatment featur
 ```csharp
 System.Int32 PlanarTrimOption {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,12 +26,12 @@ Planar trim option as defined by swCornerTreatmentPlanarTrimOptions_e
 
 ## Remarks
 
-This property is valid only if
-ITwoMemberCornerTreatmentFeatureData::CornerTreatmentTrimType
-is set to
-swCornerTreatmentTrimType_e
-.swCornerTreatmentTrim_PlanarTrim.
+This property is valid only if ITwoMemberCornerTreatmentFeatureData::CornerTreatmentTrimType is set to swCornerTreatmentTrimType_e.swCornerTreatmentTrim_PlanarTrim.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

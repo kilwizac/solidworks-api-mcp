@@ -3,20 +3,10 @@ type: method
 interface: IDrSection
 member: EnumExcludedComponents
 returns: EnumComponents
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - enumexcludedcomponents
-  - idrsection
-  - dr
-  - section
-  - excluded
-  - components
+categories: [drawings]
 ---
 
 # IDrSection.EnumExcludedComponents
@@ -28,10 +18,3 @@ Obsolete. Superseded by IDrSection::EnumExcludedComponent2.
 ```csharp
 EnumComponents EnumExcludedComponents()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

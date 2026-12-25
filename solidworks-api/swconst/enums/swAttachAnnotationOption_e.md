@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAttachAnnotationOption_e
-description: Annotation attachment options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swAttachAnnotationOption_e

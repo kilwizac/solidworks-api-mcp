@@ -3,26 +3,11 @@ type: property
 interface: IGearMateFeatureData
 member: GearRatioDenominator
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related:
-  - IGearMateFeatureData.GearRatioNumerator
-keywords:
-  - gearratiodenominator
-  - igearmatefeaturedata
-  - gear
-  - mate
-  - feature
-  - data
-  - ratio
-  - denominator
-  - double
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IGearMateFeatureData.GearRatioDenominator
@@ -34,17 +19,18 @@ Gets or sets the denominator of the gear ratio of this gear mate.
 ```csharp
 System.Double GearRatioDenominator {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Gear ratio denominator
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IGearMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGearMateFeatureData)
+- [IGearMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGearMateFeatureData.html)
 
 ## See Also
 

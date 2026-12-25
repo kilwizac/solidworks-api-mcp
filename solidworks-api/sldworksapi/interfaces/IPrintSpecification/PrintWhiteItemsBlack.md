@@ -3,23 +3,11 @@ type: property
 interface: IPrintSpecification
 member: PrintWhiteItemsBlack
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - print
-  - specification
-  - printwhiteitemsblack
-  - iprintspecification
-  - white
-  - items
-  - black
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IPrintSpecification.PrintWhiteItemsBlack
@@ -31,14 +19,15 @@ Gets or sets whether to print white lines and white text in black.
 ```csharp
 System.Boolean PrintWhiteItemsBlack {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to print white lines and white text in black
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IPrintSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrintSpecification)
+- [IPrintSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IPrintSpecification.html)

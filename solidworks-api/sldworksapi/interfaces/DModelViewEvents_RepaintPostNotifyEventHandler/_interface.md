@@ -1,15 +1,26 @@
 ---
-type: interface
+type: event
 interface: DModelViewEvents_RepaintPostNotifyEventHandler
-inherits: null
-description: Post-notifies the user program when a view has been repainted.
-member_count: 0
 docset: sldworksapi
-categories:
-  - ui
-common_members: []
+deprecated: false
+since_version: 2001Plus SP0
+categories: [ui]
 ---
 
 # DModelViewEvents_RepaintPostNotifyEventHandler
 
 Post-notifies the user program when a view has been repainted.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DModelViewEvents_RepaintPostNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swViewRepaintPostNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

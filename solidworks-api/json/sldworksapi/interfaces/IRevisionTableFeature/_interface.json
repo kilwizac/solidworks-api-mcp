@@ -1,28 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRevisionTableFeature",
-    "inherits": null,
-    "description": "Allows access to the revision table feature.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings",
-      "features"
-    ],
-    "common_members": [
-      "GetFeature",
-      "GetTableAnnotationCount",
-      "GetTableAnnotations",
-      "IGetTableAnnotations"
-    ]
-  },
-  "title": "IRevisionTableFeature",
-  "description": "Allows access to the revision table feature.",
-  "common_members": [
-    "GetFeature",
-    "GetTableAnnotationCount",
-    "GetTableAnnotations",
-    "IGetTableAnnotations"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRevisionTableFeature",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "drawings",
+   "features"
   ]
+ },
+ "title": "IRevisionTableFeature",
+ "description": "Allows access to the revision table feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Drawing Sheet Zones (VBA)",
+   "href": "Create_Drawing_Sheet_Zones_Example_VB.htm"
+  },
+  {
+   "title": "Create Drawing Sheet Zones (VB.NET)",
+   "href": "Create_Drawing_Sheet_Zones_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Drawing Sheet Zones (C#)",
+   "href": "Create_Drawing_Sheet_Zones_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IRevisionTableAnnotation"
+ ],
+ "accessors": [
+  "IRevisionTableAnnotation.RevisionTableFeature"
+ ]
 }

@@ -3,29 +3,11 @@ type: property
 interface: ISimpleHoleFeatureData2
 member: Vertex
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ISimpleHoleFeatureData2.Face
-  - ISimpleHoleFeatureData2.GetEndConditionReference
-  - ISimpleHoleFeatureData2.IFace
-  - ISimpleHoleFeatureData2.IVertex
-  - ISimpleHoleFeatureData2.SetEndConditionReference
-  - ISimpleHoleFeatureData2.Type
-keywords:
-  - vertex
-  - isimpleholefeaturedata2
-  - simple
-  - hole
-  - feature
-  - data2
-  - object
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ISimpleHoleFeatureData2.Vertex
@@ -37,9 +19,6 @@ Gets or sets the end-condition vertex of this simple hole feature.
 ```csharp
 System.Object Vertex {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,15 +26,17 @@ End-condition vertex or NULL if the operation fails
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `ISimpleHoleFeatureData2.Face`
-- `ISimpleHoleFeatureData2.GetEndConditionReference`
-- `ISimpleHoleFeatureData2.IFace`
 - `ISimpleHoleFeatureData2.IVertex`
+- `ISimpleHoleFeatureData2.IFace`
+- `ISimpleHoleFeatureData2.Face`
 - `ISimpleHoleFeatureData2.SetEndConditionReference`
+- `ISimpleHoleFeatureData2.GetEndConditionReference`
 - `ISimpleHoleFeatureData2.Type`

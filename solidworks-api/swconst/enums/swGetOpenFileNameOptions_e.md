@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGetOpenFileNameOptions_e
-description: Options for opening a file returned by ISldWorks::GetOpenFileName2. Bitmask.
-member_count: 16
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 16
+categories: [constants]
 ---
 
 # swGetOpenFileNameOptions_e

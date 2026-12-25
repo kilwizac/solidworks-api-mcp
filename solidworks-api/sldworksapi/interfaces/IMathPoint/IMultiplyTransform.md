@@ -3,26 +3,10 @@ type: method
 interface: IMathPoint
 member: IMultiplyTransform
 returns: MathPoint
-parameters:
-  -
-    name: TransformObjIn
-    type: MathTransform
-    description: Math transform by which to multiply this math point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMathPoint.MultiplyTransform
-keywords:
-  - imultiplytransform
-  - imathpoint
-  - math
-  - point
-  - multiply
-  - transform
-  - obj
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IMathPoint.IMultiplyTransform
@@ -32,11 +16,9 @@ Multiplies a math point with a math transform; the point is rotated, scaled, and
 ## Signature
 
 ```csharp
-MathPoint IMultiplyTransform( 
-   MathTransform
-TransformObjIn
-)
+MathPoint IMultiplyTransform(MathTransform TransformObjIn)
 ```
+
 ## Parameters
 
 - `TransformObjIn` (MathTransform): Math transform by which to multiply this math point
@@ -44,6 +26,10 @@ TransformObjIn
 ## Return Value
 
 Newly created translated math point or null if the operation fails
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

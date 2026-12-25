@@ -1,42 +1,42 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swFeatureFillSurfaceOptions_e",
-    "description": "Feature fill surface options. Bitmask.",
-    "member_count": 5,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swFeatureFillSurfaceOptions_e",
-  "description": "Feature fill surface options. Bitmask.",
-  "values": [
-    {
-      "member": "swMergeResult",
-      "value": "4",
-      "description": "Corresponds to IFillSurfaceFeatureData::Merge"
-    },
-    {
-      "member": "swOptimizeSurface",
-      "value": "1",
-      "description": "Optimize surface"
-    },
-    {
-      "member": "swReverseDirection",
-      "value": "8",
-      "description": "Corresponds to IFillSurfaceFeatureData::ReverseDirection"
-    },
-    {
-      "member": "swReverseSurface",
-      "value": "16",
-      "description": "Corresponds to IFillSurfaceFeatureData::ReverseSurface"
-    },
-    {
-      "member": "swTryToFormSolid",
-      "value": "2",
-      "description": "Corresponds to IFillSurfaceFeatureData::TryToFormSolid"
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swFeatureFillSurfaceOptions_e",
+  "docset": "swconst",
+  "member_count": 5,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swFeatureFillSurfaceOptions_e",
+ "description": "Feature fill surface options. Bitmask.",
+ "values": [
+  {
+   "member": "swMergeResult",
+   "value": "4",
+   "description": "Corresponds to IFillSurfaceFeatureData::Merge"
+  },
+  {
+   "member": "swOptimizeSurface",
+   "value": "1",
+   "description": "Optimize surface"
+  },
+  {
+   "member": "swReverseDirection",
+   "value": "8",
+   "description": "Corresponds to IFillSurfaceFeatureData::ReverseDirection"
+  },
+  {
+   "member": "swReverseSurface",
+   "value": "16",
+   "description": "Corresponds to IFillSurfaceFeatureData::ReverseSurface"
+  },
+  {
+   "member": "swTryToFormSolid",
+   "value": "2",
+   "description": "Corresponds to IFillSurfaceFeatureData::TryToFormSolid"
+  }
+ ],
+ "remarks": "Some options might not work because the topology of the surface fill to be created might not permit them. In these cases, the options are ignored.",
+ "related": []
 }

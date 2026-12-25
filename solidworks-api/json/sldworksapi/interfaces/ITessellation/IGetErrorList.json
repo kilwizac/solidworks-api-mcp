@@ -1,93 +1,48 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ITessellation",
-    "member": "IGetErrorList",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "FaceErrArray",
-        "type": "Face",
-        "description": ""
-      },
-      {
-        "name": "FacetErrArray",
-        "type": "System.Int32",
-        "description": ""
-      },
-      {
-        "name": "VertexPointErrArray",
-        "type": "System.Int32",
-        "description": ""
-      },
-      {
-        "name": "VertexNormalErrArray",
-        "type": "System.Int32",
-        "description": ""
-      },
-      {
-        "name": "VertexParamsErrArray",
-        "type": "System.Int32",
-        "description": ""
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [],
-    "keywords": [
-      "igeterrorlist",
-      "itessellation",
-      "tessellation",
-      "error",
-      "list",
-      "face",
-      "err",
-      "array",
-      "facet",
-      "int32",
-      "vertex",
-      "point",
-      "normal",
-      "params",
-      "void"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "ITessellation",
+  "member": "IGetErrorList",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ITessellation.IGetErrorList",
+ "description": "Obsolete. Superseded by ITessellation::IGetErrorList2.",
+ "signature": "void IGetErrorList(out Face FaceErrArray, out System.Int32 FacetErrArray, out System.Int32 VertexPointErrArray, out System.Int32 VertexNormalErrArray, out System.Int32 VertexParamsErrArray)",
+ "parameters": [
+  {
+   "name": "FaceErrArray",
+   "type": "Face",
+   "description": ""
   },
-  "title": "ITessellation.IGetErrorList",
-  "description": "Obsolete. Superseded by ITessellation::IGetErrorList2.",
-  "signature": "void IGetErrorList( \n   out Face\nFaceErrArray\n,\n   out System.Int32\nFacetErrArray\n,\n   out System.Int32\nVertexPointErrArray\n,\n   out System.Int32\nVertexNormalErrArray\n,\n   out System.Int32\nVertexParamsErrArray\n)",
-  "parameters": [
-    {
-      "name": "FaceErrArray",
-      "type": "Face",
-      "description": ""
-    },
-    {
-      "name": "FacetErrArray",
-      "type": "System.Int32",
-      "description": ""
-    },
-    {
-      "name": "VertexPointErrArray",
-      "type": "System.Int32",
-      "description": ""
-    },
-    {
-      "name": "VertexNormalErrArray",
-      "type": "System.Int32",
-      "description": ""
-    },
-    {
-      "name": "VertexParamsErrArray",
-      "type": "System.Int32",
-      "description": ""
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "FacetErrArray",
+   "type": "System.Int32",
+   "description": ""
+  },
+  {
+   "name": "VertexPointErrArray",
+   "type": "System.Int32",
+   "description": ""
+  },
+  {
+   "name": "VertexNormalErrArray",
+   "type": "System.Int32",
+   "description": ""
+  },
+  {
+   "name": "VertexParamsErrArray",
+   "type": "System.Int32",
+   "description": ""
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

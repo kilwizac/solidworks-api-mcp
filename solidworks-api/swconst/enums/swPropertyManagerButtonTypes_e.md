@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerButtonTypes_e
-description: PropertyManager button types. Bitmask.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swPropertyManagerButtonTypes_e

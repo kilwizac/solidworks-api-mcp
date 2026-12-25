@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConstrainedCornerAction_e
-description: Actions to take if the corner to be filleted is constrained or has a dimension.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swConstrainedCornerAction_e

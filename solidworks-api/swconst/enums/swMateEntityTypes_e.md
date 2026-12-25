@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMateEntityTypes_e
-description: Mate entity type IDs.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swMateEntityTypes_e

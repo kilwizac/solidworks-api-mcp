@@ -1,36 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISweptFlangeFeatureData",
-    "member": "ReliefRatio",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "reliefratio",
-      "isweptflangefeaturedata",
-      "swept",
-      "flange",
-      "feature",
-      "data",
-      "relief",
-      "ratio",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "ISweptFlangeFeatureData.ReliefRatio",
-  "description": "Gets or sets the bend relief ratio for this swept flange feature.",
-  "signature": "System.Double ReliefRatio {get; set;}",
-  "parameters": [],
-  "returns": "Ratio of bend relief width to bend relief depth",
-  "remarks": "This property is valid:\nFor regular swept flanges, but for cylindrical or conical swept flanges only during creation,\nWhen\nISweptFlangeFeatureData::UseReliefRatio\nis true,\n- and -\nWhen\nISweptFlangeFeatureData::ReliefType\nis\nswSheetMetalReliefTypes_e\n.swSheetMetalReliefRectangular or swSheetMetalReliefTypes_e.swSheetMetalReliefObround.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISweptFlangeFeatureData",
+  "member": "ReliefRatio",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2021 SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "ISweptFlangeFeatureData.ReliefRatio",
+ "description": "Gets or sets the bend relief ratio for this swept flange feature.",
+ "signature": "System.Double ReliefRatio {get; set;}",
+ "parameters": [],
+ "returns": "Ratio of bend relief width to bend relief depth",
+ "remarks": "This property is valid:\n- For regular swept flanges, but for cylindrical or conical swept flanges only during creation,\n- When ISweptFlangeFeatureData::UseReliefRatio is true,\n\n- and -\n\n- When ISweptFlangeFeatureData::ReliefType is swSheetMetalReliefTypes_e.swSheetMetalReliefRectangular or swSheetMetalReliefTypes_e.swSheetMetalReliefObround.",
+ "examples": [],
+ "related": []
 }

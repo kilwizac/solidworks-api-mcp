@@ -3,27 +3,11 @@ type: property
 interface: IBendTable
 member: TagStyle
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IBendTable.StartingValue
-keywords:
-  - tagstyle
-  - ibendtable
-  - bend
-  - table
-  - tag
-  - style
-  - int32
-  - insert
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2012 SP0
+categories: [drawings]
+readonly: false
 ---
 
 # IBendTable.TagStyle
@@ -35,19 +19,20 @@ Gets and sets the tag style for this bend table.
 ```csharp
 System.Int32 TagStyle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Tag style as defined in swBendTableTagStyle_e
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- Insert Bend Table (VBA) (Insert_Bend_Table_Example_VB.htm)
-- Insert Bend Table (VB.NET) (Insert_Bend_Table_Example_VBNET.htm)
-- Insert Bend Table (C#) (Insert_Bend_Table_Example_CSharp.htm)
+- [Insert Bend Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Bend_Table_Example_VB.htm)
+- [Insert Bend Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Bend_Table_Example_VBNET.htm)
+- [Insert Bend Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Bend_Table_Example_CSharp.htm)
 
 ## See Also
 

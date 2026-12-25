@@ -3,31 +3,10 @@ type: property
 interface: IPartingLineFeatureData
 member: PullDirectionType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IPartingLineFeatureData.DraftAnalysis
-  - IPartingLineFeatureData.PullDirection
-  - IPartingLineFeatureData.PullDirectionBase
-keywords:
-  - pulldirectiontype
-  - ipartinglinefeaturedata
-  - parting
-  - line
-  - feature
-  - data
-  - pull
-  - direction
-  - type
-  - int32
-  - vb
-  - net
-  - vba
+since_version: 2005 SP0
+categories: [features, parts]
 readonly: true
 ---
 
@@ -40,19 +19,24 @@ Gets the type of entity indicating the direction of pull.
 ```csharp
 System.Int32 PullDirectionType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Type of entity indicating the direction of pull as defined in swSelectType_e : swSelEDGES swSelFACES swSelDATUMAXES swSelDATUMPLANES
+Type of entity indicating the direction of pull as defined in swSelectType_e:
+- swSelEDGES
+- swSelFACES
+- swSelDATUMAXES
+- swSelDATUMPLANES
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- Get and Set Parting Line Feature Data (C#) (Get_and_Set_Parting_Line_Feature_Data_Example_CSharp.htm)
-- Get and Set Parting Line Feature Data (VB.NET) (Get_and_Set_Parting_Line_Feature_Data_Example_VBNET.htm)
-- Get and Set Parting Line Feature Data (VBA) (Get_and_Set_Parting_Line_Feature_Data_Example_VB.htm)
+- [Get and Set Parting Line Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Line_Feature_Data_Example_CSharp.htm)
+- [Get and Set Parting Line Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Line_Feature_Data_Example_VBNET.htm)
+- [Get and Set Parting Line Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Line_Feature_Data_Example_VB.htm)
 
 ## See Also
 

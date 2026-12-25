@@ -3,27 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetRenderMaterialsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.CreateRenderMaterial
-  - IModelDocExtension.GetRenderMaterials
-  - IModelDocExtension.UpdateRenderMaterialsInSceneGraph
-keywords:
-  - getrendermaterialscount
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - render
-  - materials
-  - count
-  - int32
+since_version: 2008 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetRenderMaterialsCount
@@ -35,9 +18,6 @@ Obsolete. Superseded by IModelDocExtension::GetRenderMaterialsCount2.
 ```csharp
 System.Int32 GetRenderMaterialsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +25,11 @@ Number of appearances applied to this model document
 
 ## Remarks
 
-Call this method before calling
-IModelDocExtension::IGetRenderMaterials
-to get the size of the array for that method.
+Call this method before calling IModelDocExtension::IGetRenderMaterials to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

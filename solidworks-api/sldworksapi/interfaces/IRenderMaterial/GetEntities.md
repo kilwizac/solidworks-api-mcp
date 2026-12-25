@@ -3,24 +3,10 @@ type: method
 interface: IRenderMaterial
 member: GetEntities
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRenderMaterial.AddEntity
-  - IRenderMaterial.GetEntitiesCount
-  - IRenderMaterial.IGetEntities
-  - IRenderMaterial.RemoveAllEntities
-keywords:
-  - getentities
-  - irendermaterial
-  - render
-  - material
-  - entities
-  - object
+since_version: 2008 SP0
+categories: [ui]
 ---
 
 # IRenderMaterial.GetEntities
@@ -32,17 +18,18 @@ Gets the entities on which this appearance is applied.
 ```csharp
 System.Object GetEntities()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of entities on which this appearance is applied
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
+- `IRenderMaterial.IGetEntities`
 - `IRenderMaterial.AddEntity`
 - `IRenderMaterial.GetEntitiesCount`
-- `IRenderMaterial.IGetEntities`
 - `IRenderMaterial.RemoveAllEntities`

@@ -3,22 +3,10 @@ type: property
 interface: IDatumTag
 member: ForcedShoulder
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDatumTag.Shoulder
-keywords:
-  - forcedshoulder
-  - idatumtag
-  - datum
-  - tag
-  - forced
-  - shoulder
-  - boolean
+since_version: 2006 SP4
+categories: [dimensions]
 readonly: true
 ---
 
@@ -31,9 +19,6 @@ Gets whether this datum tag has a forced shoulder on its leader.
 ```csharp
 System.Boolean ForcedShoulder {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,9 +26,11 @@ True if the datum tag has a forced shoulder on its leader, false if not
 
 ## Remarks
 
-If a square tag is attached to an edge that is not at a 0
-or 90
-angle, then the leader will always have a shoulder (bent leader). The user cannot remove the shoulder.
+If a square tag is attached to an edge that is not at a 0° or 90° angle, then the leader will always have a shoulder (bent leader). The user cannot remove the shoulder.
+
+## Availability
+
+SOLIDWORKS 2006 SP4 and later
 
 ## See Also
 

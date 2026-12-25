@@ -3,31 +3,11 @@ type: property
 interface: ILocalCurvePatternFeatureData
 member: D2PatternSeedOnly
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILocalCurvePatternFeatureData.D2Direction
-  - ILocalCurvePatternFeatureData.D2InstanceCount
-  - ILocalCurvePatternFeatureData.D2IsEqualSpaced
-  - ILocalCurvePatternFeatureData.D2ReverseDirection
-  - ILocalCurvePatternFeatureData.D2Spacing
-keywords:
-  - d2patternseedonly
-  - ilocalcurvepatternfeaturedata
-  - local
-  - curve
-  - pattern
-  - feature
-  - data
-  - d2
-  - seed
-  - only
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILocalCurvePatternFeatureData.D2PatternSeedOnly
@@ -39,9 +19,6 @@ Gets or sets whether to only pattern the seed component in Direction 2 in this b
 ```csharp
 System.Boolean D2PatternSeedOnly {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,11 +26,13 @@ True to pattern only the seed component in Direction 2, false to pattern the see
 
 ## Remarks
 
-ILocalCurvePatternFeatureData::Dir2Specified
-must be set to true for this property have an effect.
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+ILocalCurvePatternFeatureData::Dir2Specified must be set to true for this property have an effect.
+
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## See Also
 

@@ -3,26 +3,10 @@ type: method
 interface: ISketchManager
 member: IntersectCurves
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - sketch
-  - see
-  - also
-  - isketch
-  - intersection
-  - curve
-  - curves
-  - intersectcurves
-  - isketchmanager
-  - manager
-  - intersect
-  - void
+since_version: 2009 SP0
+categories: [sketches]
 ---
 
 # ISketchManager.IntersectCurves
@@ -34,10 +18,7 @@ Creates a sketched intersection curve.
 ```csharp
 void IntersectCurves()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2009 SP0 and later

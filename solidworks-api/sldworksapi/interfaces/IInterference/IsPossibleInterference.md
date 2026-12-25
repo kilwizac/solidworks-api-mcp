@@ -3,19 +3,10 @@ type: property
 interface: IInterference
 member: IsPossibleInterference
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - ispossibleinterference
-  - iinterference
-  - interference
-  - possible
-  - boolean
+since_version: 2007 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -28,10 +19,11 @@ Gets whether this interference is a possible interference.
 ```csharp
 System.Boolean IsPossibleInterference {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this is a possible interference, false if not
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

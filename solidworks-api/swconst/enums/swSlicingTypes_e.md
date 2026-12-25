@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSlicingTypes_e
-description: Types of slicing. Bitmask.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swSlicingTypes_e

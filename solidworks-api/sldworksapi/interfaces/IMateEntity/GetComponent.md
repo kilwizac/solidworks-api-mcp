@@ -3,20 +3,10 @@ type: method
 interface: IMateEntity
 member: GetComponent
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getcomponent
-  - imateentity
-  - mate
-  - entity
-  - component
-  - object
+categories: [documents]
 ---
 
 # IMateEntity.GetComponent
@@ -28,10 +18,3 @@ Obsolete. Superseded by IMateEntity2::ReferenceComponent.
 ```csharp
 System.Object GetComponent()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

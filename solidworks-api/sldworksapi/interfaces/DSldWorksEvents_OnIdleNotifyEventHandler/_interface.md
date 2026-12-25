@@ -1,19 +1,26 @@
 ---
-type: interface
+type: event
 interface: DSldWorksEvents_OnIdleNotifyEventHandler
-inherits: null
-description: Fired after all of the messages have been processed, included posted repaints; therefore, eliminating the need to call
-IModelDoc2::GraphicsRedraw2
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - documents
-common_members: []
+deprecated: false
+since_version: 2004 SP4
+categories: [documents]
 ---
 
 # DSldWorksEvents_OnIdleNotifyEventHandler
 
-Fired after all of the messages have been processed, included posted repaints; therefore, eliminating the need to call
-IModelDoc2::GraphicsRedraw2
-.
+Fired after all of the messages have been processed, included posted repaints; therefore, eliminating the need to call IModelDoc2::GraphicsRedraw2.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DSldWorksEvents_OnIdleNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAppOnIdleNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2004 SP4 and later

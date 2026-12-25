@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_DeleteItemPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when an item is about to be deleted from one of the SOLIDWORKS tree structures, such as the FeatureManager design tree and the ConfigurationManager.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_DeleteItemPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_DeleteItemPreNotifyEventHandler",
+ "description": "Notifies the user program when an item is about to be deleted from one of the SOLIDWORKS tree structures, such as the FeatureManager design tree and the ConfigurationManager.",
+ "signature": "public delegate System.Int32 DPartDocEvents_DeleteItemPreNotifyEventHandler(System.Int32 EntityType, System.String itemName)",
+ "parameters": [
+  {
+   "name": "EntityType",
+   "type": "System.Int32",
+   "description": "Type of item deleted as defined in swNotifyEntityType_e"
   },
-  "title": "DPartDocEvents_DeleteItemPreNotifyEventHandler",
-  "description": "Notifies the user program when an item is about to be deleted from one of the SOLIDWORKS tree structures, such as the FeatureManager design tree and the ConfigurationManager.",
-  "common_members": []
+  {
+   "name": "itemName",
+   "type": "System.String",
+   "description": "Name of the item to be deleted"
+  }
+ ],
+ "returns": "",
+ "remarks": "Use IPartDoc::FeatureByName or IPartDoc::IFeatureByName to get the object to be deleted.\n\nIf developing a C++ application, use swPartDeleteItemPreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

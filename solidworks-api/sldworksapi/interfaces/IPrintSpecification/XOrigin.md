@@ -3,22 +3,11 @@ type: property
 interface: IPrintSpecification
 member: XOrigin
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IPrintSpecification.YOrigin
-keywords:
-  - print
-  - specification
-  - xorigin
-  - iprintspecification
-  - origin
-  - double
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IPrintSpecification.XOrigin
@@ -30,17 +19,18 @@ Gets or sets the X-coordinate of the print window origin.
 ```csharp
 System.Double XOrigin {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 X-coordinate of the print window origin
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IPrintSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrintSpecification)
+- [IPrintSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IPrintSpecification.html)
 
 ## See Also
 

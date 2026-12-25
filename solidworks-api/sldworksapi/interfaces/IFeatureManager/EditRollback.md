@@ -3,40 +3,10 @@ type: method
 interface: IFeatureManager
 member: EditRollback
 returns: System.Boolean
-parameters:
-  -
-    name: Location
-    type: System.Int32
-    description: Location to which to move the rollback bar as defined in swMoveRollbackBarTo_e
-  -
-    name: Feature
-    type: System.String
-    description: Name of the feature
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.IsRolledBack
-keywords:
-  - rollback
-  - bar
-  - editrollback
-  - ifeaturemanager
-  - feature
-  - manager
-  - edit
-  - location
-  - int32
-  - string
-  - boolean
-  - roll
-  - back
-  - model
-  - vb
-  - net
-  - vba
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IFeatureManager.EditRollback
@@ -46,14 +16,9 @@ Rolls back or forward the rollback bar to a specific location in the FeatureMana
 ## Signature
 
 ```csharp
-System.Boolean EditRollback( 
-   System.Int32
-Location
-,
-   System.String
-Feature
-)
+System.Boolean EditRollback(System.Int32 Location, System.String Feature)
 ```
+
 ## Parameters
 
 - `Location` (System.Int32): Location to which to move the rollback bar as defined in swMoveRollbackBarTo_e
@@ -67,11 +32,15 @@ True if moving the rollback bar back or forward was successful, false if not
 
 When the model is in a rollback state, it reverts to an earlier state, suppressing recently added features. You can add new features or edit existing features while the model is in the rolled-back state.
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- Roll Back Model (C#) (Roll_Back_Model_Example_CSharp.htm)
-- Roll Back Model (VB.NET) (Roll_Back_Model_Example_VBNET.htm)
-- Roll Back Model (VBA) (Roll_Back_Model_Example_VB.htm)
+- [Roll Back Model (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Roll_Back_Model_Example_CSharp.htm)
+- [Roll Back Model (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Roll_Back_Model_Example_VBNET.htm)
+- [Roll Back Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Roll_Back_Model_Example_VB.htm)
 
 ## See Also
 

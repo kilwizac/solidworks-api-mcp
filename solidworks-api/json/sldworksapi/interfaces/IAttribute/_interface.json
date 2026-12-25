@@ -1,35 +1,51 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IAttribute",
-    "inherits": null,
-    "description": "Allows access to an attribute's values.",
-    "member_count": 15,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "Delete",
-      "GetBody",
-      "GetComponent",
-      "GetDefinition",
-      "GetEntity",
-      "GetEntityState",
-      "GetName",
-      "GetParameter"
-    ]
-  },
-  "title": "IAttribute",
-  "description": "Allows access to an attribute's values.",
-  "common_members": [
-    "Delete",
-    "GetBody",
-    "GetComponent",
-    "GetDefinition",
-    "GetEntity",
-    "GetEntityState",
-    "GetName",
-    "GetParameter"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IAttribute",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IAttribute",
+ "description": "Allows access to an attribute's values.",
+ "remarks": "An attribute is a piece of information that can be stored on a body, component, entity (face, edge, vertex, loop2, or feature), and model if null.\n\nAfter you place an attribute on an object, you can get the IAttribute object and get or set its parameter values. For example, you can place an attribute containing NC machining information on a face. You can then use that attribute in automation on the shop floor to know what feed or speed to use during the machining process.\n\nYou can also add attributes to a document object.\n\nFrom the attribute instance you can get the:\n- Attribute definition\n- Associated entity\n- Parameter values\n- Instance name",
+ "examples": [
+  {
+   "title": "Add Attribute to Feature and Include in Library Feature (C#)",
+   "href": "Add_Attribute_to_Feature_and_Include_in_Library_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Add Attribute to Feature and Include in Library Feature (VB.NET)",
+   "href": "Add_Attribute_to_Feature_and_Include_in_Library_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Attribute to Feature and Include in Library Feature (VBA)",
+   "href": "Add_Attribute_to_Feature_and_Include_In_Library_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Delete Attribute (C#)",
+   "href": "Delete_Attribute_Example_CSharp.htm"
+  },
+  {
+   "title": "Delete Attribute (VB.NET)",
+   "href": "Delete_Attribute_Example_VBNET.htm"
+  },
+  {
+   "title": "Delete Attribute (VBA)",
+   "href": "Delete_Attribute_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IAttributeDef.CreateInstance5",
+  "IBody2.FindAttribute",
+  "IComponent2.FindAttribute",
+  "IComponent2.IFindAttribute",
+  "IEntity.FindAttribute",
+  "IEntity.IFindAttribute",
+  "IFeature.GetSpecificFeature2"
+ ]
 }

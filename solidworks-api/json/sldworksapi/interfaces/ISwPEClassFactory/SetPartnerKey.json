@@ -1,62 +1,34 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISwPEClassFactory",
-    "member": "SetPartnerKey",
-    "returns": "System.Int32",
-    "parameters": [
-      {
-        "name": "StrPartnerEntitlement",
-        "type": "System.String",
-        "description": "License key string (see Remarks )"
-      },
-      {
-        "name": "TokenObject",
-        "type": "System.Object",
-        "description": "ISwPEToken ( for future use only - see Remarks )"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents",
-      "parts"
-    ],
-    "related": [],
-    "keywords": [
-      "setpartnerkey",
-      "iswpeclassfactory",
-      "sw",
-      "pe",
-      "factory",
-      "partner",
-      "key",
-      "str",
-      "entitlement",
-      "string",
-      "token",
-      "object",
-      "int32"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwPEClassFactory",
+  "member": "SetPartnerKey",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2021 SP0",
+  "categories": [
+   "documents",
+   "parts"
+  ]
+ },
+ "title": "ISwPEClassFactory.SetPartnerKey",
+ "description": "Sets the license key which SOLIDWORKS uses to verify SOLIDWORKS Partner entitlement.",
+ "signature": "System.Int32 SetPartnerKey(System.String StrPartnerEntitlement, out System.Object TokenObject)",
+ "parameters": [
+  {
+   "name": "StrPartnerEntitlement",
+   "type": "System.String",
+   "description": "License key string (see Remarks)"
   },
-  "title": "ISwPEClassFactory.SetPartnerKey",
-  "description": "Sets the license key which SOLIDWORKS uses to verify SOLIDWORKS Partner entitlement.",
-  "signature": "System.Int32 SetPartnerKey( \n   System.String\nStrPartnerEntitlement\n,\n   out System.Object\nTokenObject\n)",
-  "parameters": [
-    {
-      "name": "StrPartnerEntitlement",
-      "type": "System.String",
-      "description": "License key string (see Remarks )"
-    },
-    {
-      "name": "TokenObject",
-      "type": "System.Object",
-      "description": "ISwPEToken ( for future use only - see Remarks )"
-    }
-  ],
-  "returns": "Return code as defined by swPartnerEntitlementStatus_e",
-  "remarks": "When this method is called, SOLIDWORKS compares the registry against these values in the license key specified in StrPartnerEntitlement:\nSOLIDWORKS Partner entitlement\nSOLIDWORKS version\nAdd-in name\nAdd-in GUID\nExpiration date\nSee\nSOLIDWORKS Partner Program\n.\nTokenObject is for future use only.",
-  "examples": [],
-  "related": []
+  {
+   "name": "TokenObject",
+   "type": "System.Object",
+   "description": "ISwPEToken (for future use only - see Remarks)"
+  }
+ ],
+ "returns": "Return code as defined by swPartnerEntitlementStatus_e",
+ "remarks": "When this method is called, SOLIDWORKS compares the registry against these values in the license key specified in StrPartnerEntitlement:\n- SOLIDWORKS Partner entitlement\n- SOLIDWORKS version\n- Add-in name\n- Add-in GUID\n- Expiration date\n\nSee SOLIDWORKS Partner Program.\n\nTokenObject is for future use only.",
+ "examples": [],
+ "related": []
 }

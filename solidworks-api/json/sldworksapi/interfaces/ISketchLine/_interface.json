@@ -1,35 +1,57 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchLine",
-    "inherits": null,
-    "description": "Provides access to sketched line entities.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "Angle",
-      "GetBendLineDirection",
-      "GetEndPoint",
-      "GetEndPoint2",
-      "GetStartPoint",
-      "GetStartPoint2",
-      "IGetEndPoint",
-      "IGetEndPoint2"
-    ]
-  },
-  "title": "ISketchLine",
-  "description": "Provides access to sketched line entities.",
-  "common_members": [
-    "Angle",
-    "GetBendLineDirection",
-    "GetEndPoint",
-    "GetEndPoint2",
-    "GetStartPoint",
-    "GetStartPoint2",
-    "IGetEndPoint",
-    "IGetEndPoint2"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchLine",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchLine",
+ "description": "Provides access to sketched line entities.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Imported Surface Body From Sketch (C#)",
+   "href": "Create_Imported_Surface_Body_from_Sketch_Example_CSharp.htm"
+  },
+  {
+   "title": "Autodimension All Sketches (VBA)",
+   "href": "Autodimension_All_Sketches_Example_VB.htm"
+  },
+  {
+   "title": "Get Direction of Bendline (C#)",
+   "href": "Get_Direction_of_Bendline_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Direction of Bendline (VB.NET)",
+   "href": "Get_Direction_of_Bendline_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Direction of Bendline (VBA)",
+   "href": "Get_Direction_of_Bendline_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IAngleMateFeatureData.EntitiesToMate",
+  "ICoincidentMateFeatureData.EntitiesToMate",
+  "ICurveDrivenPatternFeatureData.D1Direction",
+  "ICurveDrivenPatternFeatureData.D2Direction",
+  "ILinearPatternFeatureData.D1Axis",
+  "ILinearPatternFeatureData.D2Axis",
+  "ILocalCurvePatternFeatureData.D1Direction",
+  "ILocalCurvePatternFeatureData.D2Direction",
+  "ILocalLinearPatternFeatureData.D1Axis",
+  "ILocalLinearPatternFeatureData.D2Axis",
+  "ILocalLinearPatternFeatureData.RotationAxis",
+  "IRackPinionMateFeatureData.EntitiesToMate",
+  "IStructureSystemMemberProfile.ProfileAlignmentObject",
+  "ISweepFeatureData.EndDirectionVector",
+  "ISweepFeatureData.GuideCurves",
+  "ISweepFeatureData.StartDirectionVector",
+  "ISymmetricMateFeatureData.EntitiesToMate"
+ ]
 }

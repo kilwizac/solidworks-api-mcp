@@ -1,30 +1,18 @@
 ---
 type: interface
 interface: ISimulationLinearSpringFeatureData
-inherits: null
-description: Obsolete. Superseded by
-ISimulationSpringFeatureData
-.
-member_count: 4
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - FreeLength
-  - GetEndPoints
-  - SetEndPoints
-  - SpringConstant
+deprecated: true
+since_version: unknown
+categories: [features]
 ---
 
 # ISimulationLinearSpringFeatureData
 
-Obsolete. Superseded by
-ISimulationSpringFeatureData
-.
+Obsolete. Superseded by ISimulationSpringFeatureData.
 
-## Common Members
+## Accessors
 
-- `FreeLength`
-- `GetEndPoints`
-- `SetEndPoints`
-- `SpringConstant`
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`
+- `IMotionStudy.CreateFeature`

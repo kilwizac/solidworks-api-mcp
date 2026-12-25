@@ -1,21 +1,18 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISwPEClassFactory",
-    "inherits": null,
-    "description": "Allows access to the callback object used by\nISwPEManager\nto send a license key back to SOLIDWORKS for SOLIDWORKS Partner entitlement verification.",
-    "member_count": 1,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "SetPartnerKey"
-    ]
-  },
-  "title": "ISwPEClassFactory",
-  "description": "Allows access to the callback object used by\nISwPEManager\nto send a license key back to SOLIDWORKS for SOLIDWORKS Partner entitlement verification.",
-  "common_members": [
-    "SetPartnerKey"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISwPEClassFactory",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2021 SP0",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ISwPEClassFactory",
+ "description": "Allows access to the callback object used by ISwPEManager to send a license key back to SOLIDWORKS for SOLIDWORKS Partner entitlement verification.",
+ "remarks": "This interface provides a callback mechanism in which:\n1. SOLIDWORKS requests the partner's key through the add-in by calling ISwPEManager::IdentifyToSW,\n2. The partner add-in sends a license key back to SOLIDWORKS in ISwPEClassFactory::SetPartnerKey, and\n3. SOLIDWORKS uses the license key to verify the entitlement of the SOLIDWORKS Partner and returns ISwPEToken.\n\nSee SOLIDWORKS Partner Program.",
+ "examples": [],
+ "related": [],
+ "accessors": []
 }

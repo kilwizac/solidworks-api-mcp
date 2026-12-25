@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swJogPositionType_e
-description: Jog position types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swJogPositionType_e

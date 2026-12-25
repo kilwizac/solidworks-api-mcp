@@ -3,33 +3,10 @@ type: method
 interface: IDrSection
 member: GetName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IView.EnumSectionLines
-  - IView.GetSectionLines
-keywords:
-  - section
-  - views
-  - see
-  - also
-  - idrsection
-  - lines
-  - getname
-  - dr
-  - name
-  - string
-  - view
-  - vba
-  - create
-  - some
-  - data
-  - vb
-  - net
+since_version: 2000 SP0
+categories: [drawings]
 ---
 
 # IDrSection.GetName
@@ -41,20 +18,21 @@ Gets the name of the section line.
 ```csharp
 System.String GetName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of the section line
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## Examples
 
-- Get Section View (VBA) (Get_Section_View_Data_Example_VB.htm)
-- Create Section View and Get Some Data (C#) (Create_Section_View_and_Get_Some_Data_Example_CSharp.htm)
-- Create Section View and Get Some Data (VB.NET) (Create_Section_View_and_Get_Some_Data_Example_VBNET.htm)
-- Create Section View and Get Some Data (VBA) (Create_Section_View_and_Get_Some_Data_Example_VB.htm)
+- [Get Section View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Section_View_Data_Example_VB.htm)
+- [Create Section View and Get Some Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Section_View_and_Get_Some_Data_Example_CSharp.htm)
+- [Create Section View and Get Some Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Section_View_and_Get_Some_Data_Example_VBNET.htm)
+- [Create Section View and Get Some Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Section_View_and_Get_Some_Data_Example_VB.htm)
 
 ## See Also
 

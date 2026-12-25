@@ -3,34 +3,10 @@ type: method
 interface: ISldWorks
 member: GetCommandManager
 returns: CommandManager
-parameters:
-  -
-    name: Cookie
-    type: System.Int32
-    description: Cookie specified in ISwAddin::ConnectToSW
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - command
-  - manager
-  - see
-  - also
-  - icommandmanager
-  - getcommandmanager
-  - isldworks
-  - sld
-  - works
-  - cookie
-  - int32
-  - create
-  - submenus
-  - commandmanager
+since_version: 2006 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetCommandManager
@@ -40,11 +16,9 @@ Gets the CommandManager for the specified add-in.
 ## Signature
 
 ```csharp
-CommandManager GetCommandManager( 
-   System.Int32
-Cookie
-)
+CommandManager GetCommandManager(System.Int32 Cookie)
 ```
+
 ## Parameters
 
 - `Cookie` (System.Int32): Cookie specified in ISwAddin::ConnectToSW
@@ -55,10 +29,12 @@ CommandManager
 
 ## Remarks
 
-See
-CommandManager and CommandGroups
-for details.
+See CommandManager and CommandGroups for details.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## Examples
 
-- Create Submenus in the CommandManager (C#) (Create_Submenus_in_the_CommandManager_Example_CSharp.htm)
+- [Create Submenus in the CommandManager (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Submenus_in_the_CommandManager_Example_CSharp.htm)

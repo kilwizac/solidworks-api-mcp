@@ -3,20 +3,10 @@ type: method
 interface: IModelDoc
 member: IFirstFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - ifirstfeature
-  - imodeldoc
-  - model
-  - doc
-  - first
-  - feature
+categories: [features]
 ---
 
 # IModelDoc.IFirstFeature
@@ -28,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::IFirstFeature.
 ```csharp
 Feature IFirstFeature()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

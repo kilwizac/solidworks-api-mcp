@@ -3,26 +3,10 @@ type: method
 interface: ISelectionSetItem
 member: RemoveFromSelectionSet
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - selections
-  - ui
-related: []
-keywords:
-  - selection
-  - removefromselectionset
-  - iselectionsetitem
-  - item
-  - remove
-  - void
-  - create
-  - delete
-  - vb
-  - net
-  - vba
+since_version: 2017 SP0
+categories: [selections, ui]
 ---
 
 # ISelectionSetItem.RemoveFromSelectionSet
@@ -34,16 +18,13 @@ Deletes this selection set item from this selection set.
 ```csharp
 void RemoveFromSelectionSet()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- Create and Delete Selection Sets (C#) (Create_and_Delete_Selection_Sets_Example_CSharp.htm)
-- Create and Delete Selection Sets (VB.NET) (Create_and_Delete_Selection_Sets_Example_VBNET.htm)
-- Create and Delete Selection Sets (VBA) (Create_and_Delete_Selection_Sets_Example_VB.htm)
+- [Create and Delete Selection Sets (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Delete_Selection_Sets_Example_CSharp.htm)
+- [Create and Delete Selection Sets (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Delete_Selection_Sets_Example_VBNET.htm)
+- [Create and Delete Selection Sets (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Delete_Selection_Sets_Example_VB.htm)

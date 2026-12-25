@@ -3,57 +3,10 @@ type: method
 interface: IModeler
 member: ICheckInterferenceCount2
 returns: System.Boolean
-parameters:
-  -
-    name: Body1
-    type: Body2
-    description: First body to check for interference
-  -
-    name: Body2
-    type: Body2
-    description: Second body to check for interference
-  -
-    name: CoincidentInterference
-    type: System.Boolean
-    description: True to check for coincident interference, false to not
-  -
-    name: Body1InterferedFaceCount
-    type: System.Int32
-    description: Number of faces that are interfering that belong to the body passed in the first parameter of this method
-  -
-    name: Body2InterferedFaceCount
-    type: System.Int32
-    description: Number of faces that are interfering that belong to the body passed in the second parameter of this method
-  -
-    name: IntersectedBodyCount
-    type: System.Int32
-    description: Number of intersection bodies produced from this intersection
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - documents
-related:
-  - IAssemblyDoc.IToolsCheckInterference3
-  - IAssemblyDoc.ToolsCheckInterference2
-  - IModeler.CheckInterference
-keywords:
-  - icheckinterferencecount2
-  - imodeler
-  - modeler
-  - check
-  - interference
-  - count2
-  - body1
-  - body2
-  - coincident
-  - boolean
-  - interfered
-  - face
-  - count
-  - int32
-  - intersected
-  - body
+since_version: 2001Plus SP0
+categories: [documents]
 ---
 
 # IModeler.ICheckInterferenceCount2
@@ -63,26 +16,9 @@ Obsolete. Superseded by IModeler::ICheckInterferenceCount3.
 ## Signature
 
 ```csharp
-System.Boolean ICheckInterferenceCount2( 
-   Body2
-Body1
-,
-   Body2
-Body2
-,
-   System.Boolean
-CoincidentInterference
-,
-   out System.Int32
-Body1InterferedFaceCount
-,
-   out System.Int32
-Body2InterferedFaceCount
-,
-   out System.Int32
-IntersectedBodyCount
-)
+System.Boolean ICheckInterferenceCount2(Body2 Body1, Body2 Body2, System.Boolean CoincidentInterference, out System.Int32 Body1InterferedFaceCount, out System.Int32 Body2InterferedFaceCount, out System.Int32 IntersectedBodyCount)
 ```
+
 ## Parameters
 
 - `Body1` (Body2): First body to check for interference
@@ -98,12 +34,14 @@ True if successful, false if not
 
 ## Remarks
 
-Call
-IModeler::ICheckInterference2
-after calling this method.
+Call IModeler::ICheckInterference2 after calling this method.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IAssemblyDoc.IToolsCheckInterference3`
-- `IAssemblyDoc.ToolsCheckInterference2`
 - `IModeler.CheckInterference`
+- `IAssemblyDoc.ToolsCheckInterference2`
+- `IAssemblyDoc.IToolsCheckInterference3`

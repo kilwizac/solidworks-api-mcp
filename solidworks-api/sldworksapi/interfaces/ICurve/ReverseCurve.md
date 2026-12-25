@@ -3,21 +3,10 @@ type: method
 interface: ICurve
 member: ReverseCurve
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-related:
-  - ICurve.IReverseCurve
-  - ICurve.IsTrimmedCurve
-keywords:
-  - reversecurve
-  - icurve
-  - curve
-  - reverse
-  - object
+categories: [documents]
 ---
 
 # ICurve.ReverseCurve
@@ -29,9 +18,6 @@ Gets the reversed copy of this curve.
 ```csharp
 System.Object ReverseCurve()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

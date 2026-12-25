@@ -3,31 +3,10 @@ type: method
 interface: IView
 member: GetHiddenComponents
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.EnumHiddenComponents2
-  - IView.GetVisibleComponentCount
-  - IView.GetVisibleComponents
-  - IView.IGetVisibleComponents
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - views
-  - drawing
-  - iview
-  - view
-  - gethiddencomponents
-  - hidden
-  - object
-  - vba
+since_version: 2000 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetHiddenComponents
@@ -39,17 +18,18 @@ Gets the hidden components in this drawing view.
 ```csharp
 System.Object GetHiddenComponents()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of hidden components
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## Examples
 
-- Get Components Hidden in Drawing View (VBA) (Get_Components_Hidden_In_Drawing_View_Example_VB.htm)
+- [Get Components Hidden in Drawing View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_Hidden_In_Drawing_View_Example_VB.htm)
 
 ## See Also
 

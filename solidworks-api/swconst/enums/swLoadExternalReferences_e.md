@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLoadExternalReferences_e
-description: External references load options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swLoadExternalReferences_e

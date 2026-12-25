@@ -3,26 +3,11 @@ type: property
 interface: ICoreFeatureData
 member: BoundingSketch
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - boundingsketch
-  - icorefeaturedata
-  - core
-  - feature
-  - data
-  - bounding
-  - sketch
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2006 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # ICoreFeatureData.BoundingSketch
@@ -34,9 +19,6 @@ Gets or sets the bounding sketch for this core feature.
 ```csharp
 Feature BoundingSketch {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,12 +26,14 @@ Pointer to the IFeature object
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## Examples
 
-- Get Core Feature Data (VBA) (Get_Core_Feature_Example_VB.htm)
-- Get Core Feature Data (C#) (Get_Core_Feature_Example_CSharp.htm)
-- Get Core Feature Data (VB.NET) (Get_Core_Feature_Example_VBNET.htm)
+- [Get Core Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Core_Feature_Example_VB.htm)
+- [Get Core Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Core_Feature_Example_CSharp.htm)
+- [Get Core Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Core_Feature_Example_VBNET.htm)

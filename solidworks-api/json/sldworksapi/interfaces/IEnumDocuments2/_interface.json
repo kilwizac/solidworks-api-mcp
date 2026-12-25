@@ -1,27 +1,30 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IEnumDocuments2",
-    "inherits": null,
-    "description": "Allows access to a\ndocuments\nenumeration.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "core"
-    ],
-    "common_members": [
-      "Clone",
-      "Next",
-      "Reset",
-      "Skip"
-    ]
-  },
-  "title": "IEnumDocuments2",
-  "description": "Allows access to a\ndocuments\nenumeration.",
-  "common_members": [
-    "Clone",
-    "Next",
-    "Reset",
-    "Skip"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IEnumDocuments2",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "core"
   ]
+ },
+ "title": "IEnumDocuments2",
+ "description": "Allows access to a documents enumeration.",
+ "remarks": "For use in in-process DLLs only.\n\nThe list of IModelDoc2 objects in the IEnumDocuments2 object contains all open IModelDoc2 pointers, including IModelDoc2 objects opened as file references (for example, from an assembly or drawing). You can use IModelDoc2::Visible to determine if a particular document has its own window and is visible to the user.",
+ "examples": [
+  {
+   "title": "Get List of Open Documents (C++)",
+   "href": "Get_List_of_Open_Documents_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Traverse All Open Documents (C++)",
+   "href": "Traverse_All_Open_Documents_Example_CPlusPlus_COM.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IEnumDocuments2.Clone",
+  "ISldWorks.EnumDocuments2"
+ ]
 }

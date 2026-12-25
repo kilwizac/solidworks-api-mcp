@@ -3,27 +3,11 @@ type: property
 interface: ISlotMateFeatureData
 member: FlipDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related:
-  - ISlotMateFeatureData.Distance
-  - ISlotMateFeatureData.Percent
-keywords:
-  - flipdirection
-  - islotmatefeaturedata
-  - slot
-  - mate
-  - feature
-  - data
-  - flip
-  - direction
-  - boolean
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # ISlotMateFeatureData.FlipDirection
@@ -35,13 +19,14 @@ Gets or sets whether to change the endpoint from where to measure distance.
 ```csharp
 System.Boolean FlipDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to change the endpoint, false to not
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## See Also
 

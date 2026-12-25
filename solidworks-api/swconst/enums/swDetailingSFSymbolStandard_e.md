@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingSFSymbolStandard_e
-description: Detailing surface finish symbol standards.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDetailingSFSymbolStandard_e

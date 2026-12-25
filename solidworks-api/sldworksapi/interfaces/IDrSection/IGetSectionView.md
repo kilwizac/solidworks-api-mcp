@@ -3,25 +3,10 @@ type: method
 interface: IDrSection
 member: IGetSectionView
 returns: View
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IDrSection.GetSectionView
-keywords:
-  - section
-  - views
-  - see
-  - also
-  - idrsection
-  - cuts
-  - igetsectionview
-  - dr
-  - view
+since_version: 2000 SP0
+categories: [drawings, ui]
 ---
 
 # IDrSection.IGetSectionView
@@ -33,13 +18,14 @@ Gets the section view of this section cut.
 ```csharp
 View IGetSectionView()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the section view of this section cut
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 

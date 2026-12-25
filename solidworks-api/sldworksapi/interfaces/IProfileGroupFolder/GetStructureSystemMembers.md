@@ -3,24 +3,10 @@ type: method
 interface: IProfileGroupFolder
 member: GetStructureSystemMembers
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getstructuresystemmembers
-  - iprofilegroupfolder
-  - profile
-  - group
-  - folder
-  - structure
-  - members
-  - object
-  - iprimarymemberfaceplaneintersectionfeaturedata
-  - iprimarymemberpointlengthfeaturedata
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IProfileGroupFolder.GetStructureSystemMembers
@@ -32,15 +18,16 @@ Gets the structure system members in this profile group folder.
 ```csharp
 System.Object GetStructureSystemMembers()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IStructureSystemMemberFeatureData s
+Array of IStructureSystemMemberFeatureDatas
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IPrimaryMemberFacePlaneIntersectionFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData)
-- IPrimaryMemberPointLengthFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData)
+- [IPrimaryMemberFacePlaneIntersectionFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData.html)
+- [IPrimaryMemberPointLengthFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData.html)

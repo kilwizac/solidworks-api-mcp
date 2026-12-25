@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: GetModelViewNames
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - getmodelviewnames
-  - imodeldoc
-  - model
-  - doc
-  - view
-  - names
-  - object
+categories: [ui]
 ---
 
 # IModelDoc.GetModelViewNames
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::GetModelViewNames.
 ```csharp
 System.Object GetModelViewNames()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

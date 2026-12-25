@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerPageButtons_e
-description: PropertyManager page buttons.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swPropertyManagerPageButtons_e
@@ -27,3 +24,7 @@ PropertyManager page buttons.
 | `swPropertyManagerPageButton_Redo` | 9 |  |
 | `swPropertyManagerPageButton_Undo` | 6 |  |
 | `swPropertyManagerPageButton_WhatsNew` | 10 |  |
+
+## Remarks
+
+Enable or disable a button on a PropertyManager page using IPropertyManagerPage2::EnableButton.

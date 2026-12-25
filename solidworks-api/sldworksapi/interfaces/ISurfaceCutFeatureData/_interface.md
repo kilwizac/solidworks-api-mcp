@@ -1,34 +1,34 @@
 ---
 type: interface
 interface: ISurfaceCutFeatureData
-inherits: null
-description: Allows access to a surface-cut feature.
-member_count: 12
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - AutoSelect
-  - FeatureScope
-  - FeatureScopeBodies
-  - Flip
-  - GetBodyIndexKept
-  - GetFeatureScopeBodiesCount
-  - IAccessSelections
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ISurfaceCutFeatureData
 
 Allows access to a surface-cut feature.
 
-## Common Members
+## Remarks
 
-- `AccessSelections`
-- `AutoSelect`
-- `FeatureScope`
-- `FeatureScopeBodies`
-- `Flip`
-- `GetBodyIndexKept`
-- `GetFeatureScopeBodiesCount`
-- `IAccessSelections`
+To access this interface, you must declare it as SurfCutFeatureData or ISurfCutFeatureData. See the examples for details.
+
+## Examples
+
+- [Insert Surface-cut Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Surface-cut_Feature_Example_CSharp.htm)
+- [Insert Surface-cut Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Surface-cut_Feature_Example_VBNET.htm)
+- [Insert Surface-cut Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Surface-cut_Feature_Example_VB.htm)
+- [Modify Surface-cut Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Surface_Cut_Feature_Example_CSharp.htm)
+- [Modify Surface-cut Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Surface_Cut_Feature_Example_VBNET.htm)
+- [Modify Surface-cut Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Surface_Cut_Feature_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.InsertCutSurface`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

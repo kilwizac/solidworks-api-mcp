@@ -3,27 +3,10 @@ type: method
 interface: IMeasure
 member: SetProjectionEntity
 returns: System.Boolean
-parameters:
-  -
-    name: Entity
-    type: System.Object
-    description: Face or plane
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMeasure.Projection
-  - IMeasure.ProjectionOption
-keywords:
-  - setprojectionentity
-  - imeasure
-  - measure
-  - projection
-  - entity
-  - object
-  - boolean
+since_version: 2008 SP0
+categories: [documents]
 ---
 
 # IMeasure.SetProjectionEntity
@@ -33,11 +16,9 @@ Sets the face or plane to which to project the measured distance.
 ## Signature
 
 ```csharp
-System.Boolean SetProjectionEntity( 
-   System.Object
-Entity
-)
+System.Boolean SetProjectionEntity(System.Object Entity)
 ```
+
 ## Parameters
 
 - `Entity` (System.Object): Face or plane
@@ -45,6 +26,10 @@ Entity
 ## Return Value
 
 True if Entity is set, false if not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

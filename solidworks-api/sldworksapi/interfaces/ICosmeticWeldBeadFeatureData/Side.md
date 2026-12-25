@@ -3,23 +3,11 @@ type: property
 interface: ICosmeticWeldBeadFeatureData
 member: Side
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - side
-  - icosmeticweldbeadfeaturedata
-  - cosmetic
-  - weld
-  - bead
-  - feature
-  - data
-  - int32
-readonly: null
+since_version: 2013 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICosmeticWeldBeadFeatureData.Side
@@ -31,9 +19,6 @@ Gets or sets how the weld bead is applied to selected faces or edges.
 ```csharp
 System.Int32 Side {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,10 +26,12 @@ Weld bead configuration as defined in swCosmeticWeldBeadSide_e
 
 ## Remarks
 
-This property is valid only if
-ICosmeticWeldBeadFeatureData::TangentPropagation
-is false.
+This property is valid only if ICosmeticWeldBeadFeatureData::TangentPropagation is false.
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
 
 ## Examples
 
-- ICosmeticWeldBeadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFeatureData)
+- [ICosmeticWeldBeadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFeatureData.html)

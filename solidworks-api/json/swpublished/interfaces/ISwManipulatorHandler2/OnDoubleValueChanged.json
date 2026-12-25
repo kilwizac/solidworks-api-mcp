@@ -1,0 +1,43 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwManipulatorHandler2",
+  "member": "OnDoubleValueChanged",
+  "returns": "System.Boolean",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwManipulatorHandler2.OnDoubleValueChanged",
+ "description": "Indicates if the new value for the specified item is accepted or not.",
+ "signature": "System.Boolean OnDoubleValueChanged(System.Object pManipulator, System.Int32 handleIndex, ref System.Double Value)",
+ "parameters": [
+  {
+   "name": "pManipulator",
+   "type": "System.Object",
+   "description": "IManipulator object"
+  },
+  {
+   "name": "handleIndex",
+   "type": "System.Int32",
+   "description": "ID of the value to change"
+  },
+  {
+   "name": "Value",
+   "type": "System.Double",
+   "description": "New value"
+  }
+ ],
+ "returns": "True if successful, false if not",
+ "remarks": "If the manipulator is a drag arrow manipulator, then the value is the length of the manipulator.",
+ "examples": [
+  {
+   "title": "ISwManipulatorHandler2",
+   "href": "SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.ISwManipulatorHandler2.html"
+  }
+ ],
+ "related": []
+}

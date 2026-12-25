@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swArcEndCondition_e
-description: Arc endpoint conditions for linear dimensions.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swArcEndCondition_e

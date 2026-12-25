@@ -3,25 +3,10 @@ type: method
 interface: IConvertSolidFeatureData
 member: GetFixedFace
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IConvertSolidFeatureData.SetFixedFace
-keywords:
-  - getfixedface
-  - iconvertsolidfeaturedata
-  - convert
-  - solid
-  - feature
-  - data
-  - fixed
-  - face
-  - object
+since_version: 2025 SP2
+categories: [features, geometry]
 ---
 
 # IConvertSolidFeatureData.GetFixedFace
@@ -33,17 +18,18 @@ Gets the face that remains in place when the part is flattened in this convert s
 ```csharp
 System.Object GetFixedFace()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFace2
 
+## Availability
+
+SOLIDWORKS 2025 SP2 and later
+
 ## Examples
 
-- IConvertSolidFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData)
+- [IConvertSolidFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData.html)
 
 ## See Also
 

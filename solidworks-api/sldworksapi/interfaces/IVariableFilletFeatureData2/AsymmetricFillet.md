@@ -3,23 +3,11 @@ type: property
 interface: IVariableFilletFeatureData2
 member: AsymmetricFillet
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - asymmetricfillet
-  - ivariablefilletfeaturedata2
-  - variable
-  - fillet
-  - feature
-  - data2
-  - asymmetric
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # IVariableFilletFeatureData2.AsymmetricFillet
@@ -31,9 +19,6 @@ Gets or sets whether this variable radius fillet is asymmetric.
 ```csharp
 System.Boolean AsymmetricFillet {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,10 +26,12 @@ True if an asymmetric fillet, false if a symmetric fillet
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- IVariableFilletFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IVariableFilletFeatureData2)
+- [IVariableFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IVariableFilletFeatureData2.html)

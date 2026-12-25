@@ -3,40 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetModelViews
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDoc2.GetFirstModelView
-  - IModelDoc2.IGetFirstModelView
-  - IModelDocExtension.GetModelViewCount
-  - IModelDocExtension.IGetModelViews
-  - IModelView.GetNext
-  - IModelView.IGetNext
-keywords:
-  - model
-  - views
-  - see
-  - also
-  - imodelview
-  - imodelviewmanager
-  - interfaces
-  - getmodelviews
-  - imodeldocextension
-  - doc
-  - extension
-  - object
-  - scale
-  - factor
-  - each
-  - view
-  - vb
-  - net
-  - vba
+since_version: 2009 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetModelViews
@@ -48,26 +18,31 @@ Gets the model views in this document.
 ```csharp
 System.Object GetModelViews()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of model views
+Array of model views (see Remarks)
+
+## Remarks
+
+The model views are set using either SOLIDWORKS menu > Window > Viewport or IModelViewManager::ViewportDisplay.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- Get Scale Factor of Each Model View (C++) (Get_Scale_of_Each_Model_View_Example_CPlusPlus_COM.htm)
-- Get Scale Factor of Each Model View (C#) (Get_Scale_of_Each_Model_View_Example_CSharp.htm)
-- Get Scale Factor of Each Model View (VB.NET) (Get_Scale_of_Each_Model_View_Example_VBNET.htm)
-- Get Scale Factor of Each Model View (VBA) (Get_Scale_of_Each_Model_View_Example_VB.htm)
+- [Get Scale Factor of Each Model View (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Scale_of_Each_Model_View_Example_CPlusPlus_COM.htm)
+- [Get Scale Factor of Each Model View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Scale_of_Each_Model_View_Example_CSharp.htm)
+- [Get Scale Factor of Each Model View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Scale_of_Each_Model_View_Example_VBNET.htm)
+- [Get Scale Factor of Each Model View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Scale_of_Each_Model_View_Example_VB.htm)
 
 ## See Also
 
+- `IModelDocExtension.IGetModelViews`
+- `IModelDocExtension.GetModelViewCount`
 - `IModelDoc2.GetFirstModelView`
 - `IModelDoc2.IGetFirstModelView`
-- `IModelDocExtension.GetModelViewCount`
-- `IModelDocExtension.IGetModelViews`
 - `IModelView.GetNext`
 - `IModelView.IGetNext`

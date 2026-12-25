@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHorizontalAutoSplitApply_e
-description: Options for when to automatically split a table horizontally.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swHorizontalAutoSplitApply_e

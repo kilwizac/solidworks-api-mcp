@@ -3,29 +3,11 @@ type: property
 interface: IRayTraceRendererOptions
 member: UseSceneBackgroundImageAspectRatio
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRayTraceRendererOptions.UseSolidWorksViewAspectRatio
-keywords:
-  - usescenebackgroundimageaspectratio
-  - iraytracerendereroptions
-  - ray
-  - trace
-  - renderer
-  - options
-  - use
-  - scene
-  - background
-  - image
-  - aspect
-  - ratio
-  - boolean
-readonly: null
+since_version: 2011 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRayTraceRendererOptions.UseSceneBackgroundImageAspectRatio
@@ -37,13 +19,14 @@ Gets or sets whether to use the aspect ratio of the scene's background image for
 ```csharp
 System.Boolean UseSceneBackgroundImageAspectRatio {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to use the aspect ratio of the scene's background image for ray-trace rendering engine preview and final renders, false to not
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## See Also
 

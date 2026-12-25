@@ -3,23 +3,11 @@ type: property
 interface: IPropertyManagerPageCombobox
 member: CurrentSelection
 returns: System.Int16
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - selections
-related: []
-keywords:
-  - currentselection
-  - ipropertymanagerpagecombobox
-  - manager
-  - page
-  - combobox
-  - current
-  - selection
-  - int16
-readonly: null
+since_version: 2001Plus SP0
+categories: [selections, ui]
+readonly: false
 ---
 
 # IPropertyManagerPageCombobox.CurrentSelection
@@ -31,14 +19,15 @@ Gets and sets the item that is currently selected for this combo box.
 ```csharp
 System.Int16 CurrentSelection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Index number of the currently selected item in the 0-based list of items
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- IPropertyManagerPageCombobox (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPageCombobox)
+- [IPropertyManagerPageCombobox](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPageCombobox.html)

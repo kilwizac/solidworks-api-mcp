@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRenameDocumentError_e
-description: Rename components errors.
-member_count: 20
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 20
+categories: [constants]
 ---
 
 # swRenameDocumentError_e

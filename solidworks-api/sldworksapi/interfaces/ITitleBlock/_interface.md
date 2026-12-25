@@ -1,30 +1,27 @@
 ---
 type: interface
 interface: ITitleBlock
-inherits: null
-description: Allows access to the title block in this sheet.
-member_count: 6
 docset: sldworksapi
-categories:
-  - drawings
-common_members:
-  - GetExtents
-  - GetFeature
-  - GetNoteCount
-  - GetNotes
-  - IGetNotes
-  - SetExtents
+deprecated: false
+since_version: unknown
+categories: [drawings]
 ---
 
 # ITitleBlock
 
 Allows access to the title block in this sheet.
 
-## Common Members
+## Remarks
 
-- `GetExtents`
-- `GetFeature`
-- `GetNoteCount`
-- `GetNotes`
-- `IGetNotes`
-- `SetExtents`
+Only one title block feature can exist in a sheet.
+
+## Examples
+
+- [Get Notes from New or Existing Title Block (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Notes_from_New_or_Existing_Title_Block_Example_CSharp.htm)
+- [Get Notes from New or Existing Title Block (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Notes_from_New_or_Existing_Title_Block_Example_VBNET.htm)
+- [Get Notes from New or Existing Title Block (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Notes_from_New_or_Existing_Title_Block_Example_VB.htm)
+
+## Accessors
+
+- `ISheet.InsertTitleBlock`
+- `ISheet.TitleBlock`

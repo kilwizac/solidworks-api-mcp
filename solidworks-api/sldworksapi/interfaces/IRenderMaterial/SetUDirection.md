@@ -3,28 +3,10 @@ type: method
 interface: IRenderMaterial
 member: SetUDirection
 returns: void
-parameters:
-  -
-    name: UDir
-    type: System.Double
-    description: Array of doubles representing the U direction for the texture-based appearance (see Remarks )
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRenderMaterial.GetUDirection
-  - IRenderMaterial.GetVDirection
-keywords:
-  - setudirection
-  - irendermaterial
-  - render
-  - material
-  - direction
-  - dir
-  - double
-  - void
+since_version: 2008 SP0
+categories: [ui]
 ---
 
 # IRenderMaterial.SetUDirection
@@ -34,25 +16,22 @@ Obsolete. Superseded by IRenderMaterial::SetUDirection2.
 ## Signature
 
 ```csharp
-void SetUDirection( 
-   ref System.Double
-UDir
-)
+void SetUDirection(ref System.Double UDir)
 ```
+
 ## Parameters
 
-- `UDir` (System.Double): Array of doubles representing the U direction for the texture-based appearance (see Remarks )
-
-## Return Value
-
-Unknown.
+- `UDir` (System.Double): Array of doubles representing the U direction for the texture-based appearance (see Remarks)
 
 ## Remarks
 
 To specify the U direction in the X direction, set UDir to {1, 0, 0}.
-Call
-IRenderMaterial::SetVDirection
-to set the V direction of the appearance.
+
+Call IRenderMaterial::SetVDirection to set the V direction of the appearance.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

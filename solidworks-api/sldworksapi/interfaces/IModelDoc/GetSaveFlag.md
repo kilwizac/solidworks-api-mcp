@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: GetSaveFlag
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - file-io
-related: []
-keywords:
-  - getsaveflag
-  - imodeldoc
-  - model
-  - doc
-  - save
-  - flag
-  - boolean
+categories: [file-io]
 ---
 
 # IModelDoc.GetSaveFlag
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::GetSaveFlag.
 ```csharp
 System.Boolean GetSaveFlag()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

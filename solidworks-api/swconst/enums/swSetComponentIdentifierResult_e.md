@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSetComponentIdentifierResult_e
-description: Set component identifier status. Bitmask.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swSetComponentIdentifierResult_e

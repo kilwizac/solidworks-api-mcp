@@ -3,21 +3,10 @@ type: property
 interface: ISnapShot
 member: ViewId
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - viewid
-  - isnapshot
-  - snap
-  - shot
-  - view
-  - id
-  - int32
+since_version: 2012 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -30,10 +19,11 @@ Gets the ID of this snapshot.
 ```csharp
 System.Int32 ViewId {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Snapshot ID
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later

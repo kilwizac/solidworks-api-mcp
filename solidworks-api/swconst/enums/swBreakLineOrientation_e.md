@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBreakLineOrientation_e
-description: Break lines orientation.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swBreakLineOrientation_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swColumnTypeStatus_e
-description: Table column error codes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swColumnTypeStatus_e

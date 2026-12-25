@@ -1,34 +1,29 @@
 ---
 type: interface
 interface: ISplitLineFeatureData
-inherits: null
-description: Allows access to a split line feature.
-member_count: 27
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Angle
-  - Contours
-  - Faces
-  - GetContoursCount
-  - GetFacesCount
-  - GetSplitTargetsCount
-  - GetSplitToolsCount
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ISplitLineFeatureData
 
 Allows access to a split line feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Angle`
-- `Contours`
-- `Faces`
-- `GetContoursCount`
-- `GetFacesCount`
-- `GetSplitTargetsCount`
-- `GetSplitToolsCount`
+- [Create Projection Split Line Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Projection_Split_Line_Example_VB.htm)
+- [Create Projection Split Line Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Projection_Split_Line_Example_VBNET.htm)
+- [Create Projection Split Line Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Projection_Split_Line_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertSplitLineIntersect`
+- `IModelDoc2.InsertSplitLineProject`
+- `IModelDoc2.InsertSplitLineSil`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

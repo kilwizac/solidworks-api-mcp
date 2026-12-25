@@ -3,33 +3,10 @@ type: method
 interface: IModeler
 member: GetManifoldBodiesCount
 returns: System.Int32
-parameters:
-  -
-    name: NonManifoldIn
-    type: Body2
-    description: Non-manifold body
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IModeler.GeneralTopology
-  - IModeler.MakeManifoldBodies
-keywords:
-  - bodies
-  - see
-  - also
-  - ibody2
-  - general
-  - non
-  - manifold
-  - getmanifoldbodiescount
-  - imodeler
-  - modeler
-  - count
-  - body2
-  - int32
+since_version: 2006 SP0
+categories: [documents]
 ---
 
 # IModeler.GetManifoldBodiesCount
@@ -39,11 +16,9 @@ Gets the number of manifold bodies created from the specified non-manifold body.
 ## Signature
 
 ```csharp
-System.Int32 GetManifoldBodiesCount( 
-   Body2
-NonManifoldIn
-)
+System.Int32 GetManifoldBodiesCount(Body2 NonManifoldIn)
 ```
+
 ## Parameters
 
 - `NonManifoldIn` (Body2): Non-manifold body
@@ -54,9 +29,11 @@ Number of manifold bodies
 
 ## Remarks
 
-Call this method before calling
-IModeler::IMakeManifoldBodies
-.
+Call this method before calling IModeler::IMakeManifoldBodies.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

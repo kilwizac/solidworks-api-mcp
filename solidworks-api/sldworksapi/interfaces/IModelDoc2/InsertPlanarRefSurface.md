@@ -3,36 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertPlanarRefSurface
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISurfacePlanarFeatureData
-keywords:
-  - surface
-  - see
-  - also
-  - isurface
-  - planar
-  - feature
-  - isurfaceplanarfeaturedata
-  - ifeature
-  - insertplanarrefsurface
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - ref
-  - boolean
-  - create
-  - vba
-  - vb
-  - net
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.InsertPlanarRefSurface
@@ -44,9 +18,6 @@ Inserts a planar reference surface.
 ```csharp
 System.Boolean InsertPlanarRefSurface()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -54,15 +25,17 @@ True if the reference surface is created, false if not
 
 ## Remarks
 
-Before calling this method, select the surface's boundary entities using
-IModelDocExtension::SelectByID2
-with Marks of 1. See the SOLIDWORKS Help for more information about what entities are valid for selection.
+Before calling this method, select the surface's boundary entities using IModelDocExtension::SelectByID2 with Marks of 1. See the SOLIDWORKS Help for more information about what entities are valid for selection.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Create Planar Surface Feature (VBA) (Create_Planar_Surface_Feature_Example_VB.htm)
-- Create Planar Surface Feature (VB.NET) (Create_Planar_Surface_Feature_Example_VBNET.htm)
-- Create Planar Surface Feature (C#) (Create_Planar_Surface_Feature_Example_CSharp.htm)
+- [Create Planar Surface Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Planar_Surface_Feature_Example_VB.htm)
+- [Create Planar Surface Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Planar_Surface_Feature_Example_VBNET.htm)
+- [Create Planar Surface Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Planar_Surface_Feature_Example_CSharp.htm)
 
 ## See Also
 

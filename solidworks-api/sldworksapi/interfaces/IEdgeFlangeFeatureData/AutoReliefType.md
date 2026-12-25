@@ -3,33 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: AutoReliefType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.ReliefDepth
-  - IEdgeFlangeFeatureData.ReliefRatio
-  - IEdgeFlangeFeatureData.ReliefTearType
-  - IEdgeFlangeFeatureData.ReliefWidth
-  - IEdgeFlangeFeatureData.UseReliefRatio
-keywords:
-  - auto
-  - reliefs
-  - bends
-  - autorelieftype
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - relief
-  - type
-  - int32
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.AutoReliefType
@@ -41,9 +19,6 @@ Gets or sets the auto-relief type for this edge flange.
 ```csharp
 System.Int32 AutoReliefType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -52,18 +27,22 @@ Auto-relief type as defined in swSheetMetalReliefTypes_e
 ## Remarks
 
 This property supports swSheetMetalReliefTypes_e.:
-swSheetMetalReliefRectangular (default)
-swSheetMetalReliefObround
-swSheetMetalReliefTear
+- swSheetMetalReliefRectangular (default)
+- swSheetMetalReliefObround
+- swSheetMetalReliefTear
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
 
 ## See Also
 
+- `IEdgeFlangeFeatureData.UseReliefRatio`
 - `IEdgeFlangeFeatureData.ReliefDepth`
 - `IEdgeFlangeFeatureData.ReliefRatio`
 - `IEdgeFlangeFeatureData.ReliefTearType`
 - `IEdgeFlangeFeatureData.ReliefWidth`
-- `IEdgeFlangeFeatureData.UseReliefRatio`

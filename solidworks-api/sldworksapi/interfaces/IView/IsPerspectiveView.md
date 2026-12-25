@@ -3,24 +3,10 @@ type: method
 interface: IView
 member: IsPerspectiveView
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - perspective
-  - view
-  - isperspectiveview
-  - boolean
+since_version: 2005 SP0
+categories: [drawings, ui]
 ---
 
 # IView.IsPerspectiveView
@@ -32,10 +18,11 @@ Gets whether this drawing view is showing a perspective view of the model.
 ```csharp
 System.Boolean IsPerspectiveView()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if perspective view is shown, false if not
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

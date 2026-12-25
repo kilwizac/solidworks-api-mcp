@@ -3,26 +3,11 @@ type: property
 interface: ILinearPatternFeatureData
 member: D2EndRefOffset
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - d2endrefoffset
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - d2
-  - end
-  - ref
-  - offset
-  - double
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILinearPatternFeatureData.D2EndRefOffset
@@ -34,9 +19,6 @@ Gets or sets the distance of the last pattern instance from up-to reference geom
 ```csharp
 System.Double D2EndRefOffset {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,11 +26,10 @@ Offset of the last pattern instance from ILinearPatternFeatureData::D2EndReferen
 
 ## Remarks
 
-This property is valid only if
-ILinearPatternFeatureData::D2EndCondition
-is set to
-swPatternEndCondition_e
-.swPatternEndCondition_UpToReference.
-Whether to offset instance geometry or a centroid is governed by
-ILinearPatternFeatureData::D2EndUseSeedReference
-.
+This property is valid only if ILinearPatternFeatureData::D2EndCondition is set to swPatternEndCondition_e.swPatternEndCondition_UpToReference.
+
+Whether to offset instance geometry or a centroid is governed by ILinearPatternFeatureData::D2EndUseSeedReference.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

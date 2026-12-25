@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStopContinuePrompt_e
-description: Continue repsonses.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swStopContinuePrompt_e

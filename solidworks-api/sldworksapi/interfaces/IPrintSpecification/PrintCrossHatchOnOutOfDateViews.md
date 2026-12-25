@@ -3,26 +3,11 @@ type: property
 interface: IPrintSpecification
 member: PrintCrossHatchOnOutOfDateViews
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related: []
-keywords:
-  - print
-  - specification
-  - printcrosshatchonoutofdateviews
-  - iprintspecification
-  - cross
-  - hatch
-  - out
-  - date
-  - views
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [documents, ui]
+readonly: false
 ---
 
 # IPrintSpecification.PrintCrossHatchOnOutOfDateViews
@@ -34,14 +19,15 @@ Gets or sets whether to print a cross hatch on out-of-date views.
 ```csharp
 System.Boolean PrintCrossHatchOnOutOfDateViews {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to print a cross hatch on out-of-date views, false to not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IPrintSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrintSpecification)
+- [IPrintSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IPrintSpecification.html)

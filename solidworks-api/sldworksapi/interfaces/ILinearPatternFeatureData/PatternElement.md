@@ -3,24 +3,11 @@ type: property
 interface: ILinearPatternFeatureData
 member: PatternElement
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILinearPatternFeatureData.BodyPattern
-keywords:
-  - patternelement
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - element
-  - int32
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILinearPatternFeatureData.PatternElement
@@ -32,13 +19,14 @@ Gets or sets the type of entities on which to base this linear pattern feature.
 ```csharp
 System.Int32 PatternElement {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of entities on which to base this linear pattern as defined in swPatternElementSelection_e
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## See Also
 

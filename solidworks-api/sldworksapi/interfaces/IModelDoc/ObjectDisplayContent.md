@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc
 member: ObjectDisplayContent
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - objectdisplaycontent
-  - imodeldoc
-  - model
-  - doc
-  - object
-  - display
-  - content
-  - void
+categories: [documents]
 ---
 
 # IModelDoc.ObjectDisplayContent
@@ -30,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ObjectDisplayContent.
 ```csharp
 void ObjectDisplayContent()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

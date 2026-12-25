@@ -3,22 +3,10 @@ type: method
 interface: ISketchEllipse
 member: IGetCenterPoint2
 returns: SketchPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchEllipse.GetCenterPoint2
-keywords:
-  - igetcenterpoint2
-  - isketchellipse
-  - sketch
-  - ellipse
-  - center
-  - point2
-  - point
+since_version: 2000 SP0
+categories: [sketches]
 ---
 
 # ISketchEllipse.IGetCenterPoint2
@@ -30,13 +18,14 @@ Gets the sketch point for the center point of the ellipse.
 ```csharp
 SketchPoint IGetCenterPoint2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Center sketch point or null if the operation fails
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 

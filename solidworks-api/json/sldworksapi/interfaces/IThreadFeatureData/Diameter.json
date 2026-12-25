@@ -1,39 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IThreadFeatureData",
-    "member": "Diameter",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "diameter",
-      "ithreadfeaturedata",
-      "thread",
-      "feature",
-      "data",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IThreadFeatureData.Diameter",
-  "description": "Gets or sets the diameter of the cylindrical face or helix of this thread feature.",
-  "signature": "System.Double Diameter {get; set;}",
-  "parameters": [],
-  "returns": "0.0 < Diameter of the helix; default is the diameter of the circular edge specified by IThreadFeatureData::Edge",
-  "remarks": "Specify either a value or an equation that starts with an equal sign (=).\nThis property is valid only if\nIThreadFeatureData::DiameterOverride\nis set to true.",
-  "examples": [
-    {
-      "title": "IThreadFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IThreadFeatureData",
+  "member": "Diameter",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "IThreadFeatureData.Diameter",
+ "description": "Gets or sets the diameter of the cylindrical face or helix of this thread feature.",
+ "signature": "System.Double Diameter {get; set;}",
+ "parameters": [],
+ "returns": "0.0 < Diameter of the helix; default is the diameter of the circular edge specified by IThreadFeatureData::Edge",
+ "remarks": "Specify either a value or an equation that starts with an equal sign (=).\n\nThis property is valid only if IThreadFeatureData::DiameterOverride is set to true.",
+ "examples": [
+  {
+   "title": "IThreadFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html"
+  }
+ ],
+ "related": []
 }

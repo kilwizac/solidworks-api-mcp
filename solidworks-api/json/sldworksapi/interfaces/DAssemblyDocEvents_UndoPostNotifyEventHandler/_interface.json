@@ -1,17 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_UndoPostNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired after an Undo operation occurs in an assembly document.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_UndoPostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_UndoPostNotifyEventHandler",
+ "description": "Fired after an Undo operation occurs in an assembly document.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_UndoPostNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyUndoPostNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Undo Hidden Component and Fire Post-Notify Event (VBA)",
+   "href": "Undo_Hidden_Component_and_Fire_Undo_Post-Notify_Event_Example_VB.htm"
   },
-  "title": "DAssemblyDocEvents_UndoPostNotifyEventHandler",
-  "description": "Fired after an Undo operation occurs in an assembly document.",
-  "common_members": []
+  {
+   "title": "Undo Hidden Component and Fire Post-Notify Event (VB.NET)",
+   "href": "Undo_Hidden_Component_and_Fire_Undo_Post-Notify_Event_Example_VBNET.htm"
+  },
+  {
+   "title": "Undo Hidden Component and Fire Post-Notify Event (C#)",
+   "href": "Undo_Hidden_Component_and_Fire_Undo_Post-Notify_Event_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

@@ -1,34 +1,274 @@
 ---
 type: interface
 interface: IFeature
-inherits: null
-description: Allows access to the feature type, name, parameter data, and the next feature in the FeatureManager design tree.
-member_count: 125
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AddComment
-  - AddPropertyExtension
-  - BreakLink
-  - CreatedBy
-  - CustomPropertyManager
-  - DateCreated
-  - DateModified
-  - DeSelect
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IFeature
 
 Allows access to the feature type, name, parameter data, and the next feature in the FeatureManager design tree.
 
-## Common Members
+## Examples
 
-- `AddComment`
-- `AddPropertyExtension`
-- `BreakLink`
-- `CreatedBy`
-- `CustomPropertyManager`
-- `DateCreated`
-- `DateModified`
-- `DeSelect`
+- [Access Assembly (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Access_Assembly_Example_CPlusPlus_COM.htm)
+- [Get Names of Creators of Features (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Names_of_Creators_of_Features_Examples_CPlusCPlus_COM.htm)
+- [Get Spline Points (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Spline_Points_Example_CPlusPlus_COM.htm)
+- [Traverse Assembly At Component and Feature Levels (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Assembly_at_Component_and_Feature_Level_Example_VB.htm)
+- [Get Areas of MidSurface Faces (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Areas_of_MidSurface_Faces_Example_CSharp.htm)
+- [Get Areas of MidSurface Faces (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Areas_of_MidSurface_FAces_Example_VBNET.htm)
+- [Get Areas of MidSurface Faces (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Areas_of_MidSurface_Faces_Example_VB.htm)
+- [Traverse Assembly at Component and Feature Levels Using Recursion (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_VB.htm)
+- [Traverse Assembly at Component and Feature Levels Using Recursion (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_CSharp.htm)
+- [Traverse Assembly at Component and Feature Levels Using Recursion (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_VBNET.htm)
+
+## Accessors
+
+- `IAssemblyDoc.GetActiveGroundPlane`
+- `IAssemblyDoc.CreateMate`
+- `IAssemblyDoc.FeatureByName`
+- `IAssemblyDoc.IFeatureByName`
+- `IBody2.GetFeatures`
+- `IBody2.IGetFeatures`
+- `IBodyFolder.GetFeature`
+- `IBodyFolder.GetTopLevelFeatures`
+- `IBomFeature.GetFeature`
+- `ICoincidentMateFeatureData.EntitiesToMate`
+- `IComment.FeatureOwner`
+- `ICommentFolder.GetFeature`
+- `IComplexCornerTreatmentFeatureData.GetTrimToolMember`
+- `IComponent2.FeatureByName`
+- `IComponent2.FirstFeature`
+- `IConfiguration.GetDisplayStateFeatureProperties`
+- `ICoreFeatureData.BoundingSketch`
+- `ICornerManagementFolder.GetFeature`
+- `ICornerManagementFolder.GetStructureSystemFolder`
+- `ICornerMember.GetUnderlyingMemberFeature`
+- `ICornerTreatmentFeatureData.GetFeature`
+- `ICornerTreatmentGroupFolder.GetCornerTreatments`
+- `ICornerTreatmentGroupFolder.GetFeature`
+- `ICosmosMotionStudyResults.GetPlotFeatures`
+- `ICosmosMotionStudyResults.IGetPlotFeatures`
+- `ICosmosMotionStudyResults.InsertPlotFeature`
+- `ICurveDrivenPatternFeatureData.PatternFeatureArray`
+- `ICutListSortOptions.GetFacesOrFeaturesToExclude`
+- `IDerivedPatternFeatureData.IGetSeedComponentArray`
+- `IDerivedPatternFeatureData.PatternFeature`
+- `IDerivedPatternFeatureData.SeedComponentArray`
+- `IDimension.GetFeatureOwner`
+- `IDimXpertAnnotation.GetModelFeature`
+- `IDimXpertFeature.GetModelFeature`
+- `IDrawingDoc.FeatureByName`
+- `IDrawingDoc.IFeatureByName`
+- `IFace2.GetFeature`
+- `IFace2.IGetFeature`
+- `IFace2.GetPatternSeedFeature`
+- `IFace2.IGetPatternSeedFeature`
+- `IFamilyTableFeature.GetFeature`
+- `IFeature.GetChildren`
+- `IFeature.IGetChildren`
+- `IFeature.GetFirstSubFeature`
+- `IFeature.IGetFirstSubFeature`
+- `IFeature.GetNextFeature`
+- `IFeature.IGetNextFeature`
+- `IFeature.GetNextSubFeature`
+- `IFeature.IGetNextSubFeature`
+- `IFeature.GetOwnerFeature`
+- `IFeature.GetParents`
+- `IFeature.IGetParents`
+- `IFeatureFolder.GetFeatures`
+- `IFeatureFolder.IGetFeatures`
+- `IFeatureManager.AdvancedHole`
+- `IFeatureManager.CreateFeature`
+- `IFeatureManager.CreateFormTool2`
+- `IFeatureManager.CreateCoordinateSystem`
+- `IFeatureManager.CreateCoordinateSystemUsingNumericalValues`
+- `IFeatureManager.CreateSaveBodyFeature`
+- `IFeatureManager.DraftXpertChange`
+- `IFeatureManager.DraftXpertRemove`
+- `IFeatureManager.EndVariablePitchHelix`
+- `IFeatureManager.FeatureAdvancedTableDrivenPattern`
+- `IFeatureManager.FeatureBossThicken`
+- `IFeatureManager.FeatureChainPattern`
+- `IFeatureManager.FeatureCircularPattern2`
+- `IFeatureManager.FeatureCut`
+- `IFeatureManager.FeatureCutThicken`
+- `IFeatureManager.FeatureCutThin`
+- `IFeatureManager.FeatureExtrusion2`
+- `IFeatureManager.FeatureExtrusionThin2`
+- `IFeatureManager.FeatureFillet`
+- `IFeatureManager.IFeatureFillet`
+- `IFeatureManager.FeatureFillPattern`
+- `IFeatureManager.FeatureFolderLocation`
+- `IFeatureManager.FeatureLinearPattern2`
+- `IFeatureManager.FeatureLocalCurveDrivenPattern`
+- `IFeatureManager.FeatureLocalSketchDrivenPattern`
+- `IFeatureManager.FeatureRevolve`
+- `IFeatureManager.FeatureRevolveCut`
+- `IFeatureManager.FeatureRevolveThin`
+- `IFeatureManager.FeatureRevolveThinCut`
+- `IFeatureManager.FeatureSketchDrivenPattern`
+- `IFeatureManager.FilletXpertChange`
+- `IFeatureManager.FilletXpertRemove`
+- `IFeatureManager.FinishCornerRelief`
+- `IFeatureManager.FinishSMNormalCut`
+- `IFeatureManager.GetCornerManagementFolders`
+- `IFeatureManager.GetFeatures`
+- `IFeatureManager.IGetFeatures`
+- `IFeatureManager.GetStructureSystemFolders`
+- `IFeatureManager.HoleWizard5`
+- `IFeatureManager.InsertCenterOfMass`
+- `IFeatureManager.InsertCenterOfMassReferencePoint`
+- `IFeatureManager.InsertCombineFeature`
+- `IFeatureManager.IInsertCombineFeature`
+- `IFeatureManager.InsertCosmeticThread2`
+- `IFeatureManager.InsertCosmeticWeldBead2`
+- `IFeatureManager.InsertCrossBreak`
+- `IFeatureManager.InsertCutBlend`
+- `IFeatureManager.InsertCutSwept3`
+- `IFeatureManager.InsertCutSurface`
+- `IFeatureManager.InsertDeleteBody`
+- `IFeatureManager.InsertDeleteHoleForSurface`
+- `IFeatureManager.InsertDerivedPattern`
+- `IFeatureManager.InsertDwgOrDxfFile`
+- `IFeatureManager.InsertEdgeMerge`
+- `IFeatureManager.InsertEndCapFeature`
+- `IFeatureManager.InsertEndCapFeature2`
+- `IFeatureManager.InsertFeatureChamfer`
+- `IFeatureManager.InsertFeatureLock`
+- `IFeatureManager.InsertFeatureTreeFolder2`
+- `IFeatureManager.InsertFilletBeadFeature2`
+- `IFeatureManager.InsertFilletBeadFeature3`
+- `IFeatureManager.InsertFillSurface2`
+- `IFeatureManager.InsertFlattenSurface`
+- `IFeatureManager.InsertFlexFeature`
+- `IFeatureManager.InsertFormToolFeature`
+- `IFeatureManager.InsertFreeform`
+- `IFeatureManager.InsertGlobalBoundingBox`
+- `IFeatureManager.InsertGroundPlane`
+- `IFeatureManager.InsertGussetFeature`
+- `IFeatureManager.InsertGussetFeature2`
+- `IFeatureManager.InsertIndent`
+- `IFeatureManager.InsertMacroFeature3`
+- `IFeatureManager.IInsertMacroFeature3`
+- `IFeatureManager.InsertMateReference2`
+- `IFeatureManager.InsertMirrorFeature`
+- `IFeatureManager.InsertMoldCoreCavitySolids`
+- `IFeatureManager.InsertMoldPartingLine`
+- `IFeatureManager.InsertMoldPartingSurface`
+- `IFeatureManager.InsertMoldShutOffSurface`
+- `IFeatureManager.InsertMoveCopyBody2`
+- `IFeatureManager.InsertMoveFace`
+- `IFeatureManager.InsertMultiFaceDraft`
+- `IFeatureManager.InsertNetBlend`
+- `IFeatureManager.InsertProtrusionBlend`
+- `IFeatureManager.InsertProtrusionSwept3`
+- `IFeatureManager.InsertReferencePoint`
+- `IFeatureManager.IInsertReferencePoint`
+- `IFeatureManager.InsertRevolvedRefSurface`
+- `IFeatureManager.InsertRuledSurfaceFromEdge2`
+- `IFeatureManager.InsertScale`
+- `IFeatureManager.InsertSheetMetal3dBend`
+- `IFeatureManager.InsertSheetMetalBaseFlange2`
+- `IFeatureManager.InsertSheetMetalCornerTrim`
+- `IFeatureManager.InsertSheetMetalEdgeFlange2`
+- `IFeatureManager.IInsertSheetMetalEdgeFlange2`
+- `IFeatureManager.InsertSheetMetalGussetFeature3`
+- `IFeatureManager.InsertSheetMetalHem2`
+- `IFeatureManager.InsertSheetMetalLoftedBend`
+- `IFeatureManager.InsertSheetMetalMiterFlange`
+- `IFeatureManager.InsertSplitLineIntersect`
+- `IFeatureManager.InsertStructuralWeldment2`
+- `IFeatureManager.InsertStructuralWeldment3`
+- `IFeatureManager.InsertSubFolder`
+- `IFeatureManager.InsertSubWeldFolder`
+- `IFeatureManager.InsertSubWeldFolder2`
+- `IFeatureManager.InsertSweepSurface2`
+- `IFeatureManager.InsertTableDrivenPattern`
+- `IFeatureManager.IInsertTableDrivenPattern`
+- `IFeatureManager.InsertUntrimSurface`
+- `IFeatureManager.InsertWeldmentCutList`
+- `IFeatureManager.InsertWeldmentCutList2`
+- `IFeatureManager.InsertWeldmentFeature`
+- `IFeatureManager.InsertWeldmentTrimFeature`
+- `IFeatureManager.InsertWeldmentTrimFeature2`
+- `IFeatureManager.InsertWrapFeature`
+- `IFeatureManager.PostIntersect`
+- `IFeatureManager.PostSplitBody`
+- `IFeatureManager.PostTrimSurface`
+- `IFeatureManager.SetNetBlendCurveData`
+- `IFeatureManager.SetNetBlendDirectionData`
+- `IFeatureManager.SimpleHole`
+- `IFeatureStatistics.Features`
+- `IFillPatternFeatureData.PatternFeatureArray`
+- `IFlatPatternFeatureData.GetAddCornerTrim`
+- `IFlatPatternFeatureData.GetBreakCorners`
+- `IFlatPatternFolder.GetFeature`
+- `IFlatPatternFolder.GetFlatPatterns`
+- `IFoldsFeatureData.Bends`
+- `IFoldsFeatureData.IGetBends`
+- `IGeneralTableFeature.GetFeature`
+- `IGeneralToleranceTableFeature.GetFeature`
+- `IHoleTable.GetFeature`
+- `ILinearPatternFeatureData.PatternFeatureArray`
+- `ILocalCircularPatternFeatureData.IGetSeedComponentArray`
+- `ILocalCircularPatternFeatureData.SeedComponentArray`
+- `ILocalLinearPatternFeatureData.IGetSeedComponentArray`
+- `ILocalLinearPatternFeatureData.SeedComponentArray`
+- `ILoftFeatureData.GuideCurves`
+- `ILoftFeatureData.IGetGuideCurves`
+- `IMacroFeatureData.IGetParents`
+- `IMacroFeatureData.Parents`
+- `IModelDoc2.FeatureByPositionReverse`
+- `IModelDoc2.FirstFeature`
+- `IModelDoc2.InsertProjectedSketch2`
+- `IModelDoc2.IInsertProjectedSketch2`
+- `IModelDoc2.InsertSketchForEdgeFlange`
+- `IModelDoc2.IInsertSketchForEdgeFlange`
+- `IVersionCompatibilityItem.IncompatibleObject`
+- `IModelDocExtension.CreateStructureSystem`
+- `IModelDocExtension.GetLastFeatureAdded`
+- `IModelDocExtension.GetTemplateSheetMetal`
+- `IMotionPlotFeatureData.GetXAxis`
+- `IMotionPlotFeatureData.GetYAxis`
+- `IMotionPlotFeatureData.IGetYAxis`
+- `IPartDoc.CreateFeatureFromBody3`
+- `IPartDoc.CreateSurfaceFeatureFromBody`
+- `IPartDoc.ICreateSurfaceFeatureFromBody`
+- `IPartDoc.FeatureById`
+- `IPartDoc.IFeatureById`
+- `IPartDoc.FeatureByName`
+- `IPartDoc.IFeatureByName`
+- `IPartDoc.FirstFeature`
+- `IPartDoc.IFirstFeature`
+- `IPartDoc.ICreateFeatureFromBody4`
+- `IPartDoc.InsertPart`
+- `IPartDoc.MirrorPart2`
+- `IProfileGroupFolder.GetFeature`
+- `IProfileGroupFolder.GetStructureSystemMembers`
+- `IPunchTable.GetFeature`
+- `IReplaceFaceFeatureData.IGetReplacementSurfaces`
+- `IReplaceFaceFeatureData.ReplacementSurfaces`
+- `IRevisionTableFeature.GetFeature`
+- `ISelectionMgr.GetSelectedObject6`
+- `ISheetMetalFolder.GetFeature`
+- `ISheetMetalFolder.GetSheetMetals`
+- `ISimpleFilletFeatureData2.IGetFeatures`
+- `ISimpleFilletFeatureData2.Features`
+- `ISimulation.GetFeature`
+- `ISketchBlockDefinition.GetFeature`
+- `ISketchPatternFeatureData.PatternFeatureArray`
+- `ISketchPicture.GetFeature`
+- `IStructureSystemFolder.GetCornerManagementFolder`
+- `IStructureSystemFolder.GetFeature`
+- `IStructureSystemMemberFeatureData.GetFeature`
+- `ISweepFeatureData.IGetGuideCurves`
+- `ISweepFeatureData.GuideCurves`
+- `ISweepFeatureData.Path`
+- `ISweepFeatureData.Profile`
+- `ITableAnchor.GetFeature`
+- `ITablePatternFeatureData.PatternFeatureArray`
+- `ITitleBlockTableFeature.GetFeature`
+- `IWeldmentCutListFeature.GetFeature`

@@ -3,26 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData2
 member: NutDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData2.BoltDiameter
-  - IHoleSeriesFeatureData2.BoltHeadDiameter
-  - IHoleSeriesFeatureData2.Material
-keywords:
-  - nutdiameter
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - nut
-  - diameter
-  - double
+since_version: 2014 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -35,17 +19,18 @@ Gets the diameter of the nut in this hole series.
 ```csharp
 System.Double NutDiameter {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Diameter of nut
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IHoleSeriesFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleSeriesFeatureData2)
+- [IHoleSeriesFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html)
 
 ## See Also
 

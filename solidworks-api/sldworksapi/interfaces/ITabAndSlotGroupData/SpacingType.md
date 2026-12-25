@@ -3,25 +3,11 @@ type: property
 interface: ITabAndSlotGroupData
 member: SpacingType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - spacingtype
-  - itabandslotgroupdata
-  - tab
-  - slot
-  - group
-  - data
-  - spacing
-  - type
-  - int32
-  - itabandslotfeaturedata
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # ITabAndSlotGroupData.SpacingType
@@ -33,14 +19,15 @@ Gets or sets the type of spacing of tabs/slots in this group.
 ```csharp
 System.Int32 SpacingType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Spacing type as defined in swTabSlotFeatureSpacingType_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- ITabAndSlotFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITabAndSlotFeatureData)
+- [ITabAndSlotFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITabAndSlotFeatureData.html)

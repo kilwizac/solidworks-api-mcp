@@ -1,17 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_ComponentStateChangeNotify2EventHandler",
-    "inherits": null,
-    "description": "Obsolete. Superseded by\nDAssemblyDocEvents_ComponentStateChangeNotify3EventHandler\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_ComponentStateChangeNotify2EventHandler",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_ComponentStateChangeNotify2EventHandler",
+ "description": "Obsolete. Superseded by DAssemblyDocEvents_ComponentStateChangeNotify3EventHandler.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_ComponentStateChangeNotify2EventHandler(System.Object componentModel, System.String CompName, System.Int16 oldCompState, System.Int16 newCompState)",
+ "parameters": [
+  {
+   "name": "componentModel",
+   "type": "System.Object",
+   "description": "IComponent2"
   },
-  "title": "DAssemblyDocEvents_ComponentStateChangeNotify2EventHandler",
-  "description": "Obsolete. Superseded by\nDAssemblyDocEvents_ComponentStateChangeNotify3EventHandler\n.",
-  "common_members": []
+  {
+   "name": "CompName",
+   "type": "System.String",
+   "description": "Name of the component"
+  },
+  {
+   "name": "oldCompState",
+   "type": "System.Int16",
+   "description": "Previous state of the component as defined in swComponentSuppressionState_e"
+  },
+  {
+   "name": "newCompState",
+   "type": "System.Int16",
+   "description": "New state of the component as defined in swComponentSuppressionState_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyComponentStateChangeNotify2 to register for this notification.\n\nSOLIDWORKS sends this notification:\n- even if the assembly is not the active document.\n- when a component gets suppressed due to an internal ID mismatch.\n- not at all if a part is explicitly opened by the user or opened programmatically. In that case, SOLIDWORKS resolves the component part in any open assembly that references it. Your application must watch for the SOLIDWORKS event FileOpenNotify2.\n\nWhen a component is resolved or unsuppressed, its model document becomes available to your application. Within this notification, you can get this object and register for other events. This might be useful for project data management (PDM) applications that want to ask the user to check out the assembly component if the user tries to make changes.",
+ "examples": [],
+ "related": []
 }

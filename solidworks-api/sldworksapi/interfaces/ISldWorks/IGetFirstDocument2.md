@@ -3,34 +3,10 @@ type: method
 interface: ISldWorks
 member: IGetFirstDocument2
 returns: ModelDoc2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.ActiveDoc
-  - ISldWorks.CloseAllDocuments
-  - ISldWorks.CloseDoc
-  - ISldWorks.EnumDocuments2
-  - ISldWorks.GetFirstDocument
-  - ISldWorks.GetOpenDocument
-  - ISldWorks.GetOpenDocumentByName
-  - ISldWorks.IActiveDoc2
-keywords:
-  - document
-  - open
-  - igetfirstdocument2
-  - isldworks
-  - sld
-  - works
-  - first
-  - document2
-  - model
-  - doc2
+since_version: 1998Plus
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.IGetFirstDocument2
@@ -42,9 +18,6 @@ Gets the document opened first in this SOLIDWORKS Design session.
 ```csharp
 ModelDoc2 IGetFirstDocument2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -54,13 +27,17 @@ Document first opened
 
 If the document first opened is an assembly, then this method returns the name of the first component document opened in that assembly.
 
+## Availability
+
+SOLIDWORKS 1998Plus and later
+
 ## See Also
 
-- `ISldWorks.ActiveDoc`
-- `ISldWorks.CloseAllDocuments`
-- `ISldWorks.CloseDoc`
-- `ISldWorks.EnumDocuments2`
 - `ISldWorks.GetFirstDocument`
+- `ISldWorks.ActiveDoc`
+- `ISldWorks.IActiveDoc2`
+- `ISldWorks.EnumDocuments2`
 - `ISldWorks.GetOpenDocument`
 - `ISldWorks.GetOpenDocumentByName`
-- `ISldWorks.IActiveDoc2`
+- `ISldWorks.CloseAllDocuments`
+- `ISldWorks.CloseDoc`

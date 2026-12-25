@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swVariableRadiusFilletOptions_e
-description: Variable radius fillet transition options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swVariableRadiusFilletOptions_e

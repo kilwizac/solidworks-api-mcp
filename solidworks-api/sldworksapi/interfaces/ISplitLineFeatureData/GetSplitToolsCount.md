@@ -3,25 +3,10 @@ type: method
 interface: ISplitLineFeatureData
 member: GetSplitToolsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISplitLineFeatureData.ISetSplitTools
-  - ISplitLineFeatureData.SplitTools
-keywords:
-  - getsplittoolscount
-  - isplitlinefeaturedata
-  - split
-  - line
-  - feature
-  - data
-  - tools
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [features]
 ---
 
 # ISplitLineFeatureData.GetSplitToolsCount
@@ -33,9 +18,6 @@ Gets the number of tools used to make the split.
 ```csharp
 System.Int32 GetSplitToolsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +25,11 @@ Number of tools used to make the split
 
 ## Remarks
 
-Call this method before calling
-ISplitLineFeatureData::IGetSplitTools
-to determine the size of the array for that method.
+Call this method before calling ISplitLineFeatureData::IGetSplitTools to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

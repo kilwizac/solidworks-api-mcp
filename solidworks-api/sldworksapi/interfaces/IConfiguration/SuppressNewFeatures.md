@@ -3,29 +3,11 @@ type: property
 interface: IConfiguration
 member: SuppressNewFeatures
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - suppress
-  - features
-  - suppressnewfeatures
-  - iconfiguration
-  - configuration
-  - new
-  - boolean
-  - change
-  - properties
-  - vba
-  - traverse
-  - hierarchy
-  - configurations
-readonly: null
+categories: [documents, features]
+readonly: false
 ---
 
 # IConfiguration.SuppressNewFeatures
@@ -37,9 +19,6 @@ Gets or sets whether to suppress new features in this configuration.
 ```csharp
 System.Boolean SuppressNewFeatures {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,5 +30,5 @@ This setting applies only to inactive configurations. This property applies to n
 
 ## Examples
 
-- Change Configuration Properties (VBA) (Change_Configuration_Properties_Example_VB.htm)
-- Traverse Hierarchy of Configurations (VBA) (Traverse_Hierarchy_of_Configurations_Example_VB.htm)
+- [Change Configuration Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Configuration_Properties_Example_VB.htm)
+- [Traverse Hierarchy of Configurations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Hierarchy_of_Configurations_Example_VB.htm)

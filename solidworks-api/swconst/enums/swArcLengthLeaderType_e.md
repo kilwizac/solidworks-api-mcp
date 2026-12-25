@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swArcLengthLeaderType_e
-description: Arc length dimension leader styles.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swArcLengthLeaderType_e

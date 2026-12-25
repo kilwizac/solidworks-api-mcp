@@ -3,49 +3,10 @@ type: method
 interface: IFeature
 member: GetFirstSubFeature
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - features
-related:
-  - IComponent2.FirstFeature
-  - IFeature.GetNextSubFeature
-  - IFeature.IGetNextFeature
-  - IFeature.IGetNextSubFeature
-  - IFeature.MakeSubFeature
-  - IFeatureManager.GetFeatures
-  - IFeatureManager.IGetFeatures
-  - IModelDoc2.FirstFeature
-  - IModelDoc2.IFirstFeature
-  - IPartDoc.FirstFeature
-  - IPartDoc.IFirstFeature
-keywords:
-  - traverse
-  - features
-  - subfeatures
-  - getfirstsubfeature
-  - ifeature
-  - feature
-  - first
-  - sub
-  - object
-  - iterate
-  - through
-  - dimensions
-  - model
-  - vba
-  - all
-  - cosmetic
-  - threads
-  - assembly
-  - component
-  - levels
-  - using
-  - recursion
-  - vb
-  - net
+categories: [features]
 ---
 
 # IFeature.GetFirstSubFeature
@@ -57,9 +18,6 @@ Gets the first sub-feature that belongs to this feature.
 ```csharp
 System.Object GetFirstSubFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -71,23 +29,23 @@ If no sub-features exist for this feature, then this method returns NULL.
 
 ## Examples
 
-- Iterate Through Dimensions in Model (VBA) (Iterate_Through_Dimensions_in_Model_Example_VB.htm)
-- Traverse All Cosmetic Threads (VBA) (Traverse_All_Cosmetic_Threads_Example_VB.htm)
-- Traverse Subfeatures (VBA) (Traverse_SubFeatures_Example_VB.htm)
-- Traverse Assembly at Component and Feature Levels Using Recursion (C#) (Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_CSharp.htm)
-- Traverse Assembly at Component and Feature Levels Using Recursion (VB.NET) (Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_VBNET.htm)
-- Traverse Assembly at Component and Feature Levels Using Recursion (VBA) (Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_VB.htm)
+- [Iterate Through Dimensions in Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Iterate_Through_Dimensions_in_Model_Example_VB.htm)
+- [Traverse All Cosmetic Threads (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_All_Cosmetic_Threads_Example_VB.htm)
+- [Traverse Subfeatures (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_SubFeatures_Example_VB.htm)
+- [Traverse Assembly at Component and Feature Levels Using Recursion (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_CSharp.htm)
+- [Traverse Assembly at Component and Feature Levels Using Recursion (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_VBNET.htm)
+- [Traverse Assembly at Component and Feature Levels Using Recursion (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Assembly_at_Component_and_Feature_Levels_Using_Recursion_Example_VB.htm)
 
 ## See Also
 
-- `IComponent2.FirstFeature`
 - `IFeature.GetNextSubFeature`
 - `IFeature.IGetNextFeature`
 - `IFeature.IGetNextSubFeature`
-- `IFeature.MakeSubFeature`
 - `IFeatureManager.GetFeatures`
 - `IFeatureManager.IGetFeatures`
 - `IModelDoc2.FirstFeature`
 - `IModelDoc2.IFirstFeature`
 - `IPartDoc.FirstFeature`
 - `IPartDoc.IFirstFeature`
+- `IComponent2.FirstFeature`
+- `IFeature.MakeSubFeature`

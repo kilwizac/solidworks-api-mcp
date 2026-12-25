@@ -3,24 +3,11 @@ type: property
 interface: IRibFeatureData2
 member: ReverseThicknessDir
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reversethicknessdir
-  - iribfeaturedata2
-  - rib
-  - feature
-  - data2
-  - reverse
-  - thickness
-  - dir
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IRibFeatureData2.ReverseThicknessDir
@@ -32,9 +19,6 @@ Gets or sets whether the extrusion is on the reverse side of this single-sided r
 ```csharp
 System.Boolean ReverseThicknessDir {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ True if this single-sided rib is extruded on the reverse side, false if not
 
 ## Remarks
 
-This property is valid only when
-IRibFeatureData2::IsTwoSided
-is set to false.
+This property is valid only when IRibFeatureData2::IsTwoSided is set to false.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- IRibFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2)
+- [IRibFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2.html)

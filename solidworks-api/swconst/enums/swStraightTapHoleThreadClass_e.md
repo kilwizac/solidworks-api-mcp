@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStraightTapHoleThreadClass_e
-description: Thread classes for straight tap hole elements of the Advanced Hole.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swStraightTapHoleThreadClass_e

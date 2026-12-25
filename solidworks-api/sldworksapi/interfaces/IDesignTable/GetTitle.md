@@ -3,23 +3,10 @@ type: method
 interface: IDesignTable
 member: GetTitle
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - gettitle
-  - idesigntable
-  - design
-  - table
-  - title
-  - string
-  - vba
-  - vb
-  - net
+since_version: 1999
+categories: [documents]
 ---
 
 # IDesignTable.GetTitle
@@ -31,9 +18,6 @@ Gets the design table title.
 ```csharp
 System.String GetTitle()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,8 +27,12 @@ Design table title
 
 This method returns the title of the design table. If the title row is absent, then this method returns an empty string. If the title row exists but there is no title, then this method returns a single space.
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Get Design Table (VBA) (Get_Design_Table_Example_VB.htm)
-- Get Design Table (VB.NET) (Get_Design_Table_Example_VBNET.htm)
-- Get Design Table (C#) (Get_Design_Table_Example_CSharp.htm)
+- [Get Design Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Design_Table_Example_VB.htm)
+- [Get Design Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Design_Table_Example_VBNET.htm)
+- [Get Design Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Design_Table_Example_CSharp.htm)

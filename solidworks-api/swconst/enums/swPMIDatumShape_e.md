@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMIDatumShape_e
-description: PMI datum shapes.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swPMIDatumShape_e

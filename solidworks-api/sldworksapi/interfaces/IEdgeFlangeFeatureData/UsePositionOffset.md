@@ -3,30 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: UsePositionOffset
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.PositionOffsetDistance
-  - IEdgeFlangeFeatureData.PositionOffsetReference
-  - IEdgeFlangeFeatureData.PositionOffsetType
-  - IEdgeFlangeFeatureData.ReversePositionOffset
-keywords:
-  - usepositionoffset
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - use
-  - position
-  - offset
-  - boolean
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.UsePositionOffset
@@ -38,17 +19,18 @@ Gets or sets whether to offset this edge flange from the sheet metal body.
 ```csharp
 System.Boolean UsePositionOffset {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True offsets the flange position, false does not (default)
 
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
+
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
 
 ## See Also
 

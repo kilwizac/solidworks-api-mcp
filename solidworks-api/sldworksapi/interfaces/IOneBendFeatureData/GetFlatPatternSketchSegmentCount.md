@@ -3,28 +3,10 @@ type: method
 interface: IOneBendFeatureData
 member: GetFlatPatternSketchSegmentCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - IOneBendFeatureData.FlatPatternSketchSegments
-keywords:
-  - getflatpatternsketchsegmentcount
-  - ionebendfeaturedata
-  - one
-  - bend
-  - feature
-  - data
-  - flat
-  - pattern
-  - sketch
-  - segment
-  - count
-  - int32
+since_version: 2011 SP2
+categories: [features, sketches]
 ---
 
 # IOneBendFeatureData.GetFlatPatternSketchSegmentCount
@@ -36,9 +18,6 @@ Obsolete. Superseded by IOneBendFeatureData::GetFlatPatternSketchSegmentCount2.
 ```csharp
 System.Int32 GetFlatPatternSketchSegmentCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,9 +25,11 @@ Number of sketch segments
 
 ## Remarks
 
-Call this method to populate SegmentsCount in
-IOneBendFeatureData::IFlatPatternSketchSegments
-.
+Call this method to populate SegmentsCount in IOneBendFeatureData::IFlatPatternSketchSegments.
+
+## Availability
+
+SOLIDWORKS 2011 SP2 and later
 
 ## See Also
 

@@ -3,23 +3,11 @@ type: property
 interface: IExtrudeFeatureData
 member: BothDirections
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - bothdirections
-  - iextrudefeaturedata
-  - extrude
-  - feature
-  - data
-  - both
-  - directions
-  - boolean
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IExtrudeFeatureData.BothDirections
@@ -31,10 +19,3 @@ Obsolete. Superseded by IExtrudeFeatureData2::BothDirections.
 ```csharp
 System.Boolean BothDirections {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

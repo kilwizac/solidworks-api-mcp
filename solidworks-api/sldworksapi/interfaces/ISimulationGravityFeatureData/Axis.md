@@ -3,23 +3,11 @@ type: property
 interface: ISimulationGravityFeatureData
 member: Axis
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - axis
-  - isimulationgravityfeaturedata
-  - simulation
-  - gravity
-  - feature
-  - data
-  - int32
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationGravityFeatureData.Axis
@@ -31,14 +19,15 @@ Gets or sets the axis for this Gravity feature.
 ```csharp
 System.Int32 Axis {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Axis as defined in swSimulationGravityAxisName_e
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- ISimulationGravityFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulationGravityFeatureData)
+- [ISimulationGravityFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulationGravityFeatureData.html)

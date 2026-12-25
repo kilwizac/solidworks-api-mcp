@@ -3,26 +3,11 @@ type: property
 interface: ISimpleFilletFeatureData2
 member: PropagateToTangentFaces
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - propagatetotangentfaces
-  - isimplefilletfeaturedata2
-  - simple
-  - fillet
-  - feature
-  - data2
-  - propagate
-  - tangent
-  - faces
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ISimpleFilletFeatureData2.PropagateToTangentFaces
@@ -34,14 +19,15 @@ Gets or sets whether to extend fillet to all faces tangent to the selected face 
 ```csharp
 System.Boolean PropagateToTangentFaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if simple fillet feature should extend fillet to all faces tangent to the selected face or edge, false if not
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- ISimpleFilletFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimpleHoleFeatureData2)
+- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)

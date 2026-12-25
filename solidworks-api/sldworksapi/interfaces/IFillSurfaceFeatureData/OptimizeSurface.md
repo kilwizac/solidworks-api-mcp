@@ -3,27 +3,11 @@ type: property
 interface: IFillSurfaceFeatureData
 member: OptimizeSurface
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - optimizesurface
-  - ifillsurfacefeaturedata
-  - fill
-  - surface
-  - feature
-  - data
-  - optimize
-  - boolean
-  - insert
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFillSurfaceFeatureData.OptimizeSurface
@@ -35,9 +19,6 @@ Gets or sets whether or not to optimize the patch.
 ```csharp
 System.Boolean OptimizeSurface {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,12 +26,14 @@ True for optimized patch, false for non-optimized patch
 
 ## Remarks
 
-You can only adjust the quality of the resolution of a patch when the patch is not optimized. See
-IFillSurfaceFeatureData::ResolutionControl
-for details.
+You can only adjust the quality of the resolution of a patch when the patch is not optimized. See IFillSurfaceFeatureData::ResolutionControl for details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- Insert Fill-surface Feature (C#) (Insert_Fill-surface_Feature_Example_CSharp.htm)
-- Insert Fill-surface Feature (VB.NET) (Insert_Fill-surface_Feature_Example_VBNET.htm)
-- Insert Fill-surface Feature (VBA) (Insert_Fill-surface_Feature_Example_VB.htm)
+- [Insert Fill-surface Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Fill-surface_Feature_Example_CSharp.htm)
+- [Insert Fill-surface Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Fill-surface_Feature_Example_VBNET.htm)
+- [Insert Fill-surface Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Fill-surface_Feature_Example_VB.htm)

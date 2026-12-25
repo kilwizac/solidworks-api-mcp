@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBendType_e
-description: Bend types.
-member_count: 13
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 13
+categories: [constants]
 ---
 
 # swBendType_e

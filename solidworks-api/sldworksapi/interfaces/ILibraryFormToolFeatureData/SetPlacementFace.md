@@ -3,37 +3,10 @@ type: method
 interface: ILibraryFormToolFeatureData
 member: SetPlacementFace
 returns: void
-parameters:
-  -
-    name: Face
-    type: System.Object
-    description: IFace2
-  -
-    name: PickPoint
-    type: System.Object
-    description: IMathPoint
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ILibraryFormToolFeatureData.PlacementFace
-keywords:
-  - setplacementface
-  - ilibraryformtoolfeaturedata
-  - library
-  - form
-  - tool
-  - feature
-  - data
-  - placement
-  - face
-  - object
-  - pick
-  - point
-  - void
+since_version: 2025 SP2
+categories: [features, geometry]
 ---
 
 # ILibraryFormToolFeatureData.SetPlacementFace
@@ -43,26 +16,21 @@ Specifies the face and pickpoint where the forming tool is inserted.
 ## Signature
 
 ```csharp
-void SetPlacementFace( 
-   System.Object
-Face
-,
-   System.Object
-PickPoint
-)
+void SetPlacementFace(System.Object Face, System.Object PickPoint)
 ```
+
 ## Parameters
 
 - `Face` (System.Object): IFace2
 - `PickPoint` (System.Object): IMathPoint
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2025 SP2 and later
 
 ## Examples
 
-- ILibraryFormToolFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILibraryFormToolFeatureData)
+- [ILibraryFormToolFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILibraryFormToolFeatureData.html)
 
 ## See Also
 

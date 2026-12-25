@@ -1,35 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICommandTab",
-    "inherits": null,
-    "description": "Allows add-in applications to create tabs and add them to the\nCommandManager\n. The add-in application must create and clean up its own tabs.",
-    "member_count": 9,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Active",
-      "AddCommandTabBox",
-      "AddSeparator",
-      "CommandTabBoxes",
-      "GetCommandTabBoxCount",
-      "IGetCommandTabBoxes",
-      "Name",
-      "RemoveCommandTabBox"
-    ]
-  },
-  "title": "ICommandTab",
-  "description": "Allows add-in applications to create tabs and add them to the\nCommandManager\n. The add-in application must create and clean up its own tabs.",
-  "common_members": [
-    "Active",
-    "AddCommandTabBox",
-    "AddSeparator",
-    "CommandTabBoxes",
-    "GetCommandTabBoxCount",
-    "IGetCommandTabBoxes",
-    "Name",
-    "RemoveCommandTabBox"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICommandTab",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "ICommandTab",
+ "description": "Allows add-in applications to create tabs and add them to the CommandManager. The add-in application must create and clean up its own tabs.",
+ "remarks": "Your add-in must check to see if the tab already exists. If the tab already exists, then you should use that tab instead of creating a new tab. If your add-in does not check for an existing tab, then SOLIDWORKS will create a new tab each time it starts up.\n\nUsers can add buttons to and remove buttons from your CommandManager tab. However, if your add-in removes the CommandManager tab upon exiting SOLIDWORKS, then any customizations made by users will be lost.",
+ "examples": [
+  {
+   "title": "Create CommandManager Tab and Tab Boxes (VB.NET)",
+   "href": "Create_CommandManager_Tab_and_Tab_Boxes_Example_VB.NET.htm"
+  }
+ ],
+ "related": [
+  "ICommandTabBox"
+ ],
+ "accessors": [
+  "ICommandManager.AddCommandTab",
+  "ICommandManager.CommandTabs",
+  "ICommandManager.GetCommandTab",
+  "ICommandManager.IGetCommandTabs",
+  "IModelDocExtension.GetCommandTabs"
+ ]
 }

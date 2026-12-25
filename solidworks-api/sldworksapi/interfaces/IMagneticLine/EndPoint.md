@@ -3,26 +3,11 @@ type: property
 interface: IMagneticLine
 member: EndPoint
 returns: MathPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IMagneticLine.Angle
-  - IMagneticLine.EqualSpacing
-  - IMagneticLine.Length
-  - IMagneticLine.StartPoint
-keywords:
-  - endpoint
-  - imagneticline
-  - magnetic
-  - line
-  - end
-  - point
-  - math
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IMagneticLine.EndPoint
@@ -34,17 +19,18 @@ Gets and sets the end point of this magnetic line.
 ```csharp
 MathPoint EndPoint {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IMathPoint
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## See Also
 
+- `IMagneticLine.StartPoint`
 - `IMagneticLine.Angle`
 - `IMagneticLine.EqualSpacing`
 - `IMagneticLine.Length`
-- `IMagneticLine.StartPoint`

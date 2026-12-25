@@ -3,23 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: HideComponent
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related: []
-keywords:
-  - hidecomponent
-  - iassemblydoc
-  - assembly
-  - doc
-  - hide
-  - component
-  - void
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.HideComponent
@@ -31,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::HideComponent2.
 ```csharp
 void HideComponent()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

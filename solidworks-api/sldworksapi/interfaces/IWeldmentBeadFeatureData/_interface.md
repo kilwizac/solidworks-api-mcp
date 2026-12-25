@@ -1,34 +1,35 @@
 ---
 type: interface
 interface: IWeldmentBeadFeatureData
-inherits: null
-description: Allows access to a weldment bead feature.
-member_count: 18
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BeadLength
-  - BeadPitch
-  - BeadSize
-  - BeadType
-  - GetFaces
-  - GetFacesCount
-  - GetVirtualEdges
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IWeldmentBeadFeatureData
 
 Allows access to a weldment bead feature.
 
-## Common Members
+## Remarks
 
-- `AccessSelections`
-- `BeadLength`
-- `BeadPitch`
-- `BeadSize`
-- `BeadType`
-- `GetFaces`
-- `GetFacesCount`
-- `GetVirtualEdges`
+A bead can be applied to two sides: arrow or other. All of these methods and properties use one of these sides as input. A staggered type of weld bead requires applying the weld bead to both sides.
+
+## Examples
+
+- [Modify Fillet Weld Bead (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Fillet_Weld_Bead_Example_VB.htm)
+- [Modify Fillet Weld Bead (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Fillet_Weld_Bead_Example_VBNET.htm)
+- [Modify Fillet Weld Bead (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Fillet_Weld_Bead_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertFilletBeadFeature`
+- `IWeldBead`
+- `IFeatureManager.InsertFilletBeadFeature3`
+- `IAssemblyDoc.InsertWeld`
+- `IAssemblyDoc.InsertWeld2`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

@@ -3,30 +3,10 @@ type: method
 interface: IFeatMgrView
 member: IGetControl
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IFeatMgrView.GetControl
-keywords:
-  - featuremanager
-  - design
-  - tree
-  - see
-  - also
-  - ifeaturemanager
-  - ifeatmgrview
-  - interfaces
-  - controls
-  - igetcontrol
-  - feat
-  - mgr
-  - view
-  - control
-  - object
+since_version: 2003 SP0
+categories: [ui]
 ---
 
 # IFeatMgrView.IGetControl
@@ -38,13 +18,14 @@ Gets the control associated with this FeatureManager design tree view.
 ```csharp
 System.Object IGetControl()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the associated control
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

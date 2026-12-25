@@ -3,33 +3,10 @@ type: method
 interface: ISketchContour
 member: GetSketchSegments
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchContour.GetSketchSegmentsCount
-  - ISketchContour.IGetSketchSegments
-keywords:
-  - sketch
-  - segments
-  - see
-  - also
-  - isketchsegment
-  - contours
-  - getsketchsegments
-  - isketchcontour
-  - contour
-  - object
-  - vba
-  - corresponding
-  - objects
-  - assembly
-  - component
-  - vb
-  - net
+since_version: 2003 SP0
+categories: [sketches]
 ---
 
 # ISketchContour.GetSketchSegments
@@ -41,20 +18,21 @@ Gets the sketch segments for this sketch contour.
 ```csharp
 System.Object GetSketchSegments()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of sketch segments
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- Get Sketch Contours (VBA) (Get_Sketch_Contours_Example_VB.htm)
-- Get Corresponding Objects in Assembly Component (C#) (Get_Corresponding_Objects_in_Assembly_Component_Example_CSharp.htm)
-- Get Corresponding Objects in Assembly Component (VB.NET) (Get_Corresponding_Objects_in_Assembly_Component_Example_VBNET.htm)
-- Get Corresponding Objects in Assembly Component (VBA) (Get_Corresponding_Objects_in_Assembly_Component_Example_VB.htm)
+- [Get Sketch Contours (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Contours_Example_VB.htm)
+- [Get Corresponding Objects in Assembly Component (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Corresponding_Objects_in_Assembly_Component_Example_CSharp.htm)
+- [Get Corresponding Objects in Assembly Component (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Corresponding_Objects_in_Assembly_Component_Example_VBNET.htm)
+- [Get Corresponding Objects in Assembly Component (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Corresponding_Objects_in_Assembly_Component_Example_VB.htm)
 
 ## See Also
 

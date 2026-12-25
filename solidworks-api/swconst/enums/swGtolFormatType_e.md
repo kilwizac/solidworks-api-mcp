@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGtolFormatType_e
-description: Gtol format types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swGtolFormatType_e

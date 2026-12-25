@@ -3,23 +3,10 @@ type: method
 interface: IGraphicsBody
 member: GetFacets
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IGraphicsBody.GetFacetCount
-keywords:
-  - getfacets
-  - igraphicsbody
-  - graphics
-  - body
-  - facets
-  - object
-  - ifacet
+since_version: 2022 SP0
+categories: [documents, geometry]
 ---
 
 # IGraphicsBody.GetFacets
@@ -31,17 +18,18 @@ Gets the facets on this graphics body.
 ```csharp
 System.Object GetFacets()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IFacet s
+Array of IFacets
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IFacet (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet)
+- [IFacet](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet.html)
 
 ## See Also
 

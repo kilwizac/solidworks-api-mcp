@@ -3,29 +3,10 @@ type: method
 interface: IMotionPlotFeatureData
 member: GetYAxis
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - IMotionPlotFeatureData.GetXAxis
-  - IMotionPlotFeatureData.IGetYAxis
-keywords:
-  - feature
-  - see
-  - also
-  - ifeature
-  - motion
-  - study
-  - plot
-  - axis
-  - getyaxis
-  - imotionplotfeaturedata
-  - data
-  - object
+since_version: 2011 SP0
+categories: [documents, features]
 ---
 
 # IMotionPlotFeatureData.GetYAxis
@@ -37,15 +18,16 @@ Gets y-axis features of a plot.
 ```csharp
 System.Object GetYAxis()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of y-axis features
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## See Also
 
-- `IMotionPlotFeatureData.GetXAxis`
 - `IMotionPlotFeatureData.IGetYAxis`
+- `IMotionPlotFeatureData.GetXAxis`

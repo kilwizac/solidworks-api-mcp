@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: IFillSurfaceFeatureData
-inherits: null
-description: Allows access to a fill-surface feature.
-member_count: 23
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - GetAlternateFace
-  - GetConstraintCurves
-  - GetConstraintCurvesCount
-  - GetCurvatureControl
-  - GetPatchBoundary
-  - GetPatchBoundaryCount
-  - IAccessSelections
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IFillSurfaceFeatureData
 
 Allows access to a fill-surface feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `GetAlternateFace`
-- `GetConstraintCurves`
-- `GetConstraintCurvesCount`
-- `GetCurvatureControl`
-- `GetPatchBoundary`
-- `GetPatchBoundaryCount`
-- `IAccessSelections`
+- [Insert Fill-surface Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Fill-surface_Feature_Example_CSharp.htm)
+- [Insert Fill-surface Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Fill-surface_Feature_Example_VBNET.htm)
+- [Insert Fill-surface Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Fill-surface_Feature_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.InsertFillSurface2`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

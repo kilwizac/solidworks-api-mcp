@@ -1,38 +1,32 @@
 ---
 type: interface
 interface: IBreakLine
-inherits: null
-description: Allows access to information about a break line in a
-drawing view
-.
-member_count: 9
 docset: sldworksapi
-categories:
-  - drawings
-common_members:
-  - BreakSketchBlocks
-  - GetPosition
-  - GetView
-  - Layer
-  - Orientation
-  - Select
-  - SetPosition
-  - ShapeIntensity
+deprecated: false
+since_version: unknown
+categories: [drawings]
 ---
 
 # IBreakLine
 
-Allows access to information about a break line in a
-drawing view
-.
+Allows access to information about a break line in a drawing view.
 
-## Common Members
+## Remarks
 
-- `BreakSketchBlocks`
-- `GetPosition`
-- `GetView`
-- `Layer`
-- `Orientation`
-- `Select`
-- `SetPosition`
-- `ShapeIntensity`
+A break line is represented graphically in a SOLIDWORKS drawing by a pair of lines in the drawing view.
+
+## Examples
+
+- [Create Break View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Broken_View_Example_CSharp.htm)
+- [Create Break View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Broken_View_Example_VBNET.htm)
+- [Create Break View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Broken_View_Example_VB.htm)
+
+## See Also
+
+- `IDrawingDoc.BreakView`
+
+## Accessors
+
+- `IView.GetBreakLines`
+- `IView.IGetBreakLines`
+- `IView.InsertBreak`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFileLoadWarning_e
-description: File load warnings for ISldWorks::OpenDoc6. Bitmask.
-member_count: 21
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 21
+categories: [constants]
 ---
 
 # swFileLoadWarning_e

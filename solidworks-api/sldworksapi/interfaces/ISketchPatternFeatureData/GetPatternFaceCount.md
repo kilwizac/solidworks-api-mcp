@@ -3,28 +3,10 @@ type: method
 interface: ISketchPatternFeatureData
 member: GetPatternFaceCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-  - sketches
-related:
-  - ISketchPatternFeatureData.IGetPatternFaceArray
-  - ISketchPatternFeatureData.ISetPatternFaceArray
-  - ISketchPatternFeatureData.PatternFaceArray
-keywords:
-  - getpatternfacecount
-  - isketchpatternfeaturedata
-  - sketch
-  - pattern
-  - feature
-  - data
-  - face
-  - count
-  - int32
+since_version: 2001Plus SP0
+categories: [features, geometry, sketches]
 ---
 
 # ISketchPatternFeatureData.GetPatternFaceCount
@@ -36,17 +18,18 @@ Gets the number of patterned faces.
 ```csharp
 System.Int32 GetPatternFaceCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of patterned faces
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- ISketchPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData)
+- [ISketchPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData.html)
 
 ## See Also
 

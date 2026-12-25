@@ -3,23 +3,10 @@ type: property
 interface: ISketchManager
 member: Document
 returns: ModelDoc2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - sketch
-  - see
-  - also
-  - isketch
-  - document
-  - isketchmanager
-  - manager
-  - model
-  - doc2
+since_version: 2005 SP0
+categories: [sketches]
 readonly: true
 ---
 
@@ -32,10 +19,11 @@ Gets the document for this ISketchManager object.
 ```csharp
 ModelDoc2 Document {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Document
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSweepDirection_e
-description: Sweep directions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSweepDirection_e

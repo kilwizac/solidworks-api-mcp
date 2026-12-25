@@ -3,18 +3,10 @@ type: property
 interface: IBlockInstance
 member: Definition
 returns: BlockDefinition
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - definition
-  - iblockinstance
-  - block
-  - instance
+categories: [documents]
 readonly: true
 ---
 
@@ -27,10 +19,3 @@ Obsolete. Superseded by ISketchBlockInstance::Definition.
 ```csharp
 BlockDefinition Definition {get;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

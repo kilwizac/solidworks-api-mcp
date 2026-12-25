@@ -3,26 +3,10 @@ type: method
 interface: IWeldmentCutListFeature
 member: GetTableAnnotations
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-related:
-  - IWeldmentCutListFeature.GetTableAnnotationCount
-  - IWeldmentCutListFeature.IGetTableAnnotations
-keywords:
-  - gettableannotations
-  - iweldmentcutlistfeature
-  - weldment
-  - cut
-  - list
-  - feature
-  - table
-  - annotations
-  - object
+since_version: 2007 SP0
+categories: [dimensions, features]
 ---
 
 # IWeldmentCutListFeature.GetTableAnnotations
@@ -34,19 +18,20 @@ Gets the weldment cut list annotations for this weldment cut list table.
 ```csharp
 System.Object GetTableAnnotations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of weldment cut-list annotations for this weldment cut list table
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- IWeldmentCutListFeature (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldmentCutListFeature)
+- [IWeldmentCutListFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldmentCutListFeature.html)
 
 ## See Also
 
-- `IWeldmentCutListFeature.GetTableAnnotationCount`
 - `IWeldmentCutListFeature.IGetTableAnnotations`
+- `IWeldmentCutListFeature.GetTableAnnotationCount`

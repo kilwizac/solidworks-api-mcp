@@ -3,25 +3,11 @@ type: property
 interface: IAngleMateFeatureData
 member: ReferenceEntity
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - referenceentity
-  - ianglematefeaturedata
-  - angle
-  - mate
-  - feature
-  - data
-  - reference
-  - entity
-  - object
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IAngleMateFeatureData.ReferenceEntity
@@ -33,10 +19,11 @@ Gets or sets the direction reference entity for this angle mate.
 ```csharp
 System.Object ReferenceEntity {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Plane , planar face , linear edge , or reference axis
+Plane, planar face, linear edge, or reference axis
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later

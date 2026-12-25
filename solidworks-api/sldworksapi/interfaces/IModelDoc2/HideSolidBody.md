@@ -3,34 +3,10 @@ type: method
 interface: IModelDoc2
 member: HideSolidBody
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - geometry
-  - ui
-related:
-  - IBody2.DisableDisplay
-  - IBody2.HideBody
-  - IFeatureManager.HideBodies
-  - IModelDoc2.HideShowBodies
-  - IModelDoc2.ShowSolidBody
-keywords:
-  - bodies
-  - see
-  - also
-  - ibody2
-  - hide
-  - hidesolidbody
-  - imodeldoc2
-  - model
-  - doc2
-  - solid
-  - body
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, geometry, ui]
 ---
 
 # IModelDoc2.HideSolidBody
@@ -42,18 +18,15 @@ Hides the currently selected solid body.
 ```csharp
 void HideSolidBody()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IBody2.DisableDisplay`
-- `IBody2.HideBody`
-- `IFeatureManager.HideBodies`
 - `IModelDoc2.HideShowBodies`
 - `IModelDoc2.ShowSolidBody`
+- `IFeatureManager.HideBodies`
+- `IBody2.HideBody`
+- `IBody2.DisableDisplay`

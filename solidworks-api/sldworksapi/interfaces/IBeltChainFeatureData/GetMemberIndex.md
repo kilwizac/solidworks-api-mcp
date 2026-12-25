@@ -3,30 +3,10 @@ type: method
 interface: IBeltChainFeatureData
 member: GetMemberIndex
 returns: System.Int32
-parameters:
-  -
-    name: PulleyCompObject
-    type: System.Object
-    description: Pulley component
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getmemberindex
-  - ibeltchainfeaturedata
-  - belt
-  - chain
-  - feature
-  - data
-  - member
-  - index
-  - pulley
-  - comp
-  - object
-  - int32
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IBeltChainFeatureData.GetMemberIndex
@@ -36,11 +16,9 @@ Gets the index of the specified pulley member.
 ## Signature
 
 ```csharp
-System.Int32 GetMemberIndex( 
-   System.Object
-PulleyCompObject
-)
+System.Int32 GetMemberIndex(System.Object PulleyCompObject)
 ```
+
 ## Parameters
 
 - `PulleyCompObject` (System.Object): Pulley component
@@ -51,6 +29,8 @@ Zero-based index value
 
 ## Remarks
 
-To specify PulleyCompObject, use
-IBeltChainFeatureData::PulleyComponents
-.
+To specify PulleyCompObject, use IBeltChainFeatureData::PulleyComponents.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

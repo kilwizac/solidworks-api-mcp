@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTableColumnTypes_e
-description: Table column types.
-member_count: 40
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 40
+categories: [constants]
 ---
 
 # swTableColumnTypes_e

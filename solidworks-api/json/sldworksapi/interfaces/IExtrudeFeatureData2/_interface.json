@@ -1,35 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IExtrudeFeatureData2",
-    "inherits": null,
-    "description": "Allows access to an extrusion feature.",
-    "member_count": 67,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AssemblyFeatureScope",
-      "AutoSelect",
-      "AutoSelectComponents",
-      "BothDirections",
-      "CapEnds",
-      "CapThickness",
-      "Contours"
-    ]
-  },
-  "title": "IExtrudeFeatureData2",
-  "description": "Allows access to an extrusion feature.",
-  "common_members": [
-    "AccessSelections",
-    "AssemblyFeatureScope",
-    "AutoSelect",
-    "AutoSelectComponents",
-    "BothDirections",
-    "CapEnds",
-    "CapThickness",
-    "Contours"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IExtrudeFeatureData2",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IExtrudeFeatureData2",
+ "description": "Allows access to an extrusion feature.",
+ "remarks": "For extrusion features, IFeature::GetTypeName returns cut, boss, boss thin, or cut thin, depending upon the type of extrusion feature.",
+ "examples": [
+  {
+   "title": "Create Extrude Feature Using Sketch Contours (C#)",
+   "href": "Create_Extrude_Feature_Using_Sketch_Contours_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Extrude Feature Using Sketch Contours (VB.NET)",
+   "href": "Create_Extrude_Feature_Using_Sketch_Contours_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Extrude Feature Using Sketch Contours (VBA)",
+   "href": "Create_Extrude_Feature_Using_Sketch_Contours_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.FeatureCut2",
+  "IFeatureManager.FeatureCutThin",
+  "IFeatureManager.FeatureExtrusion2",
+  "IFeatureManager.FeatureExtrusionThin2"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

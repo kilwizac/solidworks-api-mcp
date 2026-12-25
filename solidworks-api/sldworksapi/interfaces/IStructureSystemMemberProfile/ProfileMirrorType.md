@@ -3,23 +3,11 @@ type: property
 interface: IStructureSystemMemberProfile
 member: ProfileMirrorType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - profilemirrortype
-  - istructuresystemmemberprofile
-  - structure
-  - member
-  - profile
-  - mirror
-  - type
-  - int32
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # IStructureSystemMemberProfile.ProfileMirrorType
@@ -31,9 +19,6 @@ Gets and sets the axis about which to flip this member profile.
 ```csharp
 System.Int32 ProfileMirrorType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,8 @@ Axis about which to flip this member profile as defined by swStructureProfileMir
 
 ## Remarks
 
-This property is valid only if
-IStructureSystemMemberProfile::MirrorProfile
-is true.
+This property is valid only if IStructureSystemMemberProfile::MirrorProfile is true.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

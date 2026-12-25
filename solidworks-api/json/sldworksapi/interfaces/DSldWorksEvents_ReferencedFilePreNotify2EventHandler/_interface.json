@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_ReferencedFilePreNotify2EventHandler",
-    "inherits": null,
-    "description": "Notifies the user program before SOLIDWORKS opens the specified file with the specified status.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_ReferencedFilePreNotify2EventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_ReferencedFilePreNotify2EventHandler",
+ "description": "Notifies the user program before SOLIDWORKS opens the specified file with the specified status.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_ReferencedFilePreNotify2EventHandler(System.String FileName, System.Int32 FileStatus)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Path and filename of file to open"
   },
-  "title": "DSldWorksEvents_ReferencedFilePreNotify2EventHandler",
-  "description": "Notifies the user program before SOLIDWORKS opens the specified file with the specified status.",
-  "common_members": []
+  {
+   "name": "FileStatus",
+   "type": "System.Int32",
+   "description": "Open status as defined in swReferencedFileStatus_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppReferencedFilePreNotify2 to register for this notification.",
+ "examples": [],
+ "related": []
 }

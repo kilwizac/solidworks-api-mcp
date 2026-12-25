@@ -3,35 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: SetDroppedFileFeatureName
 returns: System.Boolean
-parameters:
-  -
-    name: FeatureName
-    type: System.String
-    description: Feature name
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - features
-  - file-io
-  - ui
-related:
-  - IAssemblyDoc.GetDroppedAtEntity
-  - IAssemblyDoc.SetDroppedFileConfigName
-  - IAssemblyDoc.SetDroppedFileName
-keywords:
-  - setdroppedfilefeaturename
-  - iassemblydoc
-  - assembly
-  - doc
-  - dropped
-  - file
-  - feature
-  - name
-  - string
-  - boolean
+since_version: 2008 SP0
+categories: [assemblies, core, features, file-io, ui]
 ---
 
 # IAssemblyDoc.SetDroppedFileFeatureName
@@ -41,11 +16,9 @@ Sets the name of the feature for the recently dropped file.
 ## Signature
 
 ```csharp
-System.Boolean SetDroppedFileFeatureName( 
-   System.String
-FeatureName
-)
+System.Boolean SetDroppedFileFeatureName(System.String FeatureName)
 ```
+
 ## Parameters
 
 - `FeatureName` (System.String): Feature name
@@ -53,6 +26,10 @@ FeatureName
 ## Return Value
 
 True if the feature name is set, false if not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

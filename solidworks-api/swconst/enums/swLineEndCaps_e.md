@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLineEndCaps_e
-description: Line end caps types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swLineEndCaps_e

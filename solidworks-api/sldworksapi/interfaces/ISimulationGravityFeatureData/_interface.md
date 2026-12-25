@@ -1,27 +1,32 @@
 ---
 type: interface
 interface: ISimulationGravityFeatureData
-inherits: null
-description: Allows access to a gravity feature in SOLIDWORKS Motion studies.
-member_count: 4
 docset: sldworksapi
-categories:
-  - documents
-  - features
-common_members:
-  - Axis
-  - DirectionReference
-  - ReverseDirection
-  - Strength
+deprecated: false
+since_version: unknown
+categories: [documents, features]
 ---
 
 # ISimulationGravityFeatureData
 
 Allows access to a gravity feature in SOLIDWORKS Motion studies.
 
-## Common Members
+## Examples
 
-- `Axis`
-- `DirectionReference`
-- `ReverseDirection`
-- `Strength`
+- [Create Simulation Gravity Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Simulation_Gravity_Feature_Example_VB.htm)
+- [Create Simulation Gravity Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Simulation_Gravity_Feature_Example_VBNET.htm)
+- [Create Simulation Gravity Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Simulation_Gravity_Feature_Example_CSharp.htm)
+
+## See Also
+
+- `ISimulationMotorFeatureData`
+- `ISimulation3DContactFeatureData`
+- `ISimulationDamperFeatureData`
+- `ISimulationForceFeatureData`
+- `ISimulationSpringFeatureData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`
+- `IMotionStudy.CreateDefinition`

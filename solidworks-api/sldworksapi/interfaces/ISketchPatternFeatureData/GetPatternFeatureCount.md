@@ -3,26 +3,10 @@ type: method
 interface: ISketchPatternFeatureData
 member: GetPatternFeatureCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - ISketchPatternFeatureData.IGetPatternFeatureArray
-  - ISketchPatternFeatureData.ISetPatternFeatureArray
-  - ISketchPatternFeatureData.PatternFeatureArray
-keywords:
-  - getpatternfeaturecount
-  - isketchpatternfeaturedata
-  - sketch
-  - pattern
-  - feature
-  - data
-  - count
-  - int32
+since_version: 2001 SP0
+categories: [features, sketches]
 ---
 
 # ISketchPatternFeatureData.GetPatternFeatureCount
@@ -34,17 +18,18 @@ Gets the number of seed features for this sketch pattern feature.
 ```csharp
 System.Int32 GetPatternFeatureCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of features used to create this pattern
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- ISketchPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData)
+- [ISketchPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData.html)
 
 ## See Also
 

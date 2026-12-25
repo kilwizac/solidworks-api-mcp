@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_AutoSaveNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the part document is automatically saved.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io",
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_AutoSaveNotifyEventHandler",
-  "description": "Fired when the part document is automatically saved.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_AutoSaveNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "file-io",
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_AutoSaveNotifyEventHandler",
+ "description": "Fired when the part document is automatically saved.",
+ "signature": "public delegate System.Int32 DPartDocEvents_AutoSaveNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "File name to which to save the part document"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartAutoSaveNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

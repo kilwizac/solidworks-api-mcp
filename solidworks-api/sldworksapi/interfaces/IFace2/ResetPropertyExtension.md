@@ -1,26 +1,12 @@
 ---
-type: property
+type: method
 interface: IFace2
 member: ResetPropertyExtension
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IFace2.AddPropertyExtension
-  - IFace2.GetPropertyExtension
-keywords:
-  - extension
-  - resetpropertyextension
-  - iface2
-  - face2
-  - reset
-  - void
-readonly: null
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IFace2.ResetPropertyExtension
@@ -32,17 +18,14 @@ Clears all values stored in the property extension.
 ```csharp
 void ResetPropertyExtension()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 This method is unsupported for faces obtained from reference surface bodies.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

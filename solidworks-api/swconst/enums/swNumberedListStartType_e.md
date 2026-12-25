@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swNumberedListStartType_e
-description: Numbered list start types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swNumberedListStartType_e

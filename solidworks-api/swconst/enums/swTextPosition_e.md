@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTextPosition_e
-description: Values for text reference point position types.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swTextPosition_e

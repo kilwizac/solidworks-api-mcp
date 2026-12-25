@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMILeaderModifier_e
-description: PMI leader modifiers.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swPMILeaderModifier_e

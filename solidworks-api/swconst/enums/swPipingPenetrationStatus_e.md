@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPipingPenetrationStatus_e
-description: Piping pentration status.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swPipingPenetrationStatus_e

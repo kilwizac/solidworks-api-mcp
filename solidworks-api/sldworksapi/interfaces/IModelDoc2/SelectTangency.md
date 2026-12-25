@@ -3,35 +3,10 @@ type: method
 interface: IModelDoc2
 member: SelectTangency
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - selections
-  - ui
-related:
-  - IEdge
-  - IEdge.GetTangentEdges
-  - IEdge.GetTangentEdgesCount
-  - IEdge.IGetTangentEdges
-keywords:
-  - face
-  - see
-  - also
-  - iface2
-  - tangent
-  - faces
-  - selecttangency
-  - imodeldoc2
-  - model
-  - doc2
-  - select
-  - tangency
-  - void
-  - vba
+since_version: 2001Plus SP0
+categories: [core, documents, selections, ui]
 ---
 
 # IModelDoc2.SelectTangency
@@ -43,21 +18,18 @@ Selects all faces tangent to the selected face.
 ```csharp
 void SelectTangency()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Get Tangent Faces (VBA) (Get_Tangent_Edges_Example_VB.htm)
+- [Get Tangent Faces (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Tangent_Edges_Example_VB.htm)
 
 ## See Also
 
-- `IEdge`
 - `IEdge.GetTangentEdges`
 - `IEdge.GetTangentEdgesCount`
 - `IEdge.IGetTangentEdges`
+- `IEdge`

@@ -3,33 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetDraftingStandardNames
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.CopyDraftingStandard
-  - IModelDocExtension.DeleteDraftingStandard
-  - IModelDocExtension.LoadDraftingStandard
-  - IModelDocExtension.RenameDraftingStandard
-  - IModelDocExtension.SaveDraftingStandard
-keywords:
-  - drafting
-  - standards
-  - getdraftingstandardnames
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - standard
-  - names
-  - object
-  - change
-  - custom
-  - vba
+since_version: 2009 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetDraftingStandardNames
@@ -41,17 +18,18 @@ Get the names of all currently available drafting standards.
 ```csharp
 System.Object GetDraftingStandardNames()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of strings of the names of all currently available drafting standard names
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Change Drafting Standard to Custom (VBA) (Change_Drafting_Standard_to_Custom_Example_VB.htm)
+- [Change Drafting Standard to Custom (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Drafting_Standard_to_Custom_Example_VB.htm)
 
 ## See Also
 

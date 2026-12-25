@@ -1,56 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISensor",
-    "member": "GetSensorValue",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "Value",
-        "type": "System.Double",
-        "description": "Value of the sensor"
-      },
-      {
-        "name": "Units",
-        "type": "System.String",
-        "description": "Units of the sensor"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "getsensorvalue",
-      "isensor",
-      "sensor",
-      "value",
-      "double",
-      "units",
-      "string",
-      "boolean"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISensor",
+  "member": "GetSensorValue",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2012 SP0",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "ISensor.GetSensorValue",
+ "description": "Gets the value and units of this sensor.",
+ "signature": "System.Boolean GetSensorValue(out System.Double Value, out System.String Units)",
+ "parameters": [
+  {
+   "name": "Value",
+   "type": "System.Double",
+   "description": "Value of the sensor"
   },
-  "title": "ISensor.GetSensorValue",
-  "description": "Gets the value and units of this sensor.",
-  "signature": "System.Boolean GetSensorValue( \n   out System.Double\nValue\n,\n   out System.String\nUnits\n)",
-  "parameters": [
-    {
-      "name": "Value",
-      "type": "System.Double",
-      "description": "Value of the sensor"
-    },
-    {
-      "name": "Units",
-      "type": "System.String",
-      "description": "Units of the sensor"
-    }
-  ],
-  "returns": "True if successful, false if not",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "Units",
+   "type": "System.String",
+   "description": "Units of the sensor"
+  }
+ ],
+ "returns": "True if successful, false if not",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUnitsTimeUnit_e
-description: Types of time units.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swUnitsTimeUnit_e

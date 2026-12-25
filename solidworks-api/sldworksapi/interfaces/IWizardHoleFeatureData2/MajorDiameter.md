@@ -3,31 +3,11 @@ type: property
 interface: IWizardHoleFeatureData2
 member: MajorDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWizardHoleFeatureData2.MinorDiameter
-keywords:
-  - holes
-  - see
-  - also
-  - isimpleholefeaturedata2
-  - iwizardholefeaturedata2
-  - interfaces
-  - diameter
-  - tapered
-  - majordiameter
-  - wizard
-  - hole
-  - feature
-  - data2
-  - major
-  - double
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData2.MajorDiameter
@@ -39,9 +19,6 @@ Gets or sets the Hole Wizard feature major diameter for a tapered hole.
 ```csharp
 System.Double MajorDiameter {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,13 +27,16 @@ Major diameter for a tapered hole
 ## Remarks
 
 This property is relevant only for swTapered and swTaperedDrilled holes.
-See
-Accessing Selections that Define Features
-for additional details.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- IWizardHoleFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWizardHoleFeatureData2)
+- [IWizardHoleFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IWizardHoleFeatureData2.html)
 
 ## See Also
 

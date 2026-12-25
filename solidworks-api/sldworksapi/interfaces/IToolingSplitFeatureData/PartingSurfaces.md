@@ -3,28 +3,11 @@ type: property
 interface: IToolingSplitFeatureData
 member: PartingSurfaces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IToolingSplitFeatureData.GetPartingSurfacesCount
-  - IToolingSplitFeatureData.IGetPartingSurfaces
-  - IToolingSplitFeatureData.ISetPartingSurfaces
-keywords:
-  - partingsurfaces
-  - itoolingsplitfeaturedata
-  - tooling
-  - split
-  - feature
-  - data
-  - parting
-  - surfaces
-  - object
-readonly: null
+since_version: 2005 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IToolingSplitFeatureData.PartingSurfaces
@@ -36,9 +19,6 @@ Gets or sets the parting surface bodies for this tooling split feature.
 ```csharp
 System.Object PartingSurfaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,13 +26,15 @@ Array of parting surface bodies
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- IToolingSplitFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IToolingSplitFeatureData)
+- [IToolingSplitFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IToolingSplitFeatureData.html)
 
 ## See Also
 

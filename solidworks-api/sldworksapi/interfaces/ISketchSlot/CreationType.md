@@ -3,21 +3,10 @@ type: property
 interface: ISketchSlot
 member: CreationType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - creationtype
-  - isketchslot
-  - sketch
-  - slot
-  - creation
-  - type
-  - int32
+since_version: 2009 SP0
+categories: [sketches]
 readonly: true
 ---
 
@@ -30,10 +19,13 @@ Gets the type of slot.
 ```csharp
 System.Int32 CreationType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Type of slot as defined in swSketchSlotCreationType_e NOTE: Only swSketchSlotCreateType_line or swSketchSlotCreateType_arc are valid return values.
+Type of slot as defined in swSketchSlotCreationType_e
+
+NOTE: Only swSketchSlotCreateType_line or swSketchSlotCreateType_arc are valid return values.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

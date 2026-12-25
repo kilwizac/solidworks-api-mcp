@@ -1,28 +1,28 @@
 ---
 type: interface
 interface: IModelWindow
-inherits: null
-description: Allows access to SOLIDWORKS model windows.
-member_count: 5
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - Activate
-  - HWnd
-  - HWndx64
-  - ModelDoc
-  - Title
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IModelWindow
 
 Allows access to SOLIDWORKS model windows.
 
-## Common Members
+## Examples
 
-- `Activate`
-- `HWnd`
-- `HWndx64`
-- `ModelDoc`
-- `Title`
+- [Switch Documents (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Switch_Documents_Example_CSharp.htm)
+- [Switch Documents (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Switch_Documents_Example_VBNET.htm)
+- [Switch Documents (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Switch_Documents_Example_VB.htm)
+
+## See Also
+
+- `IFrame.ShowModelWindow`
+- `IFrame.GetModelWindowCount`
+
+## Accessors
+
+- `IFrame.IGetModelWindows`
+- `IFrame.ModelWindows`

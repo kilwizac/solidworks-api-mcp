@@ -3,32 +3,10 @@ type: method
 interface: ISldWorks
 member: GetColorTable
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.IGetColorTable
-keywords:
-  - color
-  - table
-  - getcolortable
-  - isldworks
-  - sld
-  - works
-  - object
-  - colorref
-  - values
-  - standard
-  - user
-  - elements
-  - vb
-  - net
-  - vba
+since_version: 2001 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetColorTable
@@ -40,19 +18,20 @@ Gets a color table from the SOLIDWORKS Design application.
 ```csharp
 System.Object GetColorTable()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Color table
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- Get COLORREF Values of Standard User-interface Elements (C#) (Get_COLORREF_Values_of_Standard_User-interface_Elements_Example_CSharp.htm)
-- Get COLORREF Values of Standard User-interface Elements (VB.NET) (Get_COLORREF_Values_of_Standard_User-interface_Elements_Example_VBNET.htm)
-- Get COLORREF Values of Standard User-interface Elements (VBA) (Get_COLORREF_Values_of_Standard_User-interface_Elements_Example_VB.htm)
+- [Get COLORREF Values of Standard User-interface Elements (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_COLORREF_Values_of_Standard_User-interface_Elements_Example_CSharp.htm)
+- [Get COLORREF Values of Standard User-interface Elements (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_COLORREF_Values_of_Standard_User-interface_Elements_Example_VBNET.htm)
+- [Get COLORREF Values of Standard User-interface Elements (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_COLORREF_Values_of_Standard_User-interface_Elements_Example_VB.htm)
 
 ## See Also
 

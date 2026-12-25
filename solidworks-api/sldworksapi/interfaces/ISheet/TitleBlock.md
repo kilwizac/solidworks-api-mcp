@@ -3,25 +3,10 @@ type: property
 interface: ISheet
 member: TitleBlock
 returns: TitleBlock
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - titleblock
-  - isheet
-  - sheet
-  - title
-  - block
-  - notes
-  - new
-  - existing
-  - vba
-  - vb
-  - net
+since_version: 2009 SP0
+categories: [drawings]
 readonly: true
 ---
 
@@ -34,9 +19,6 @@ Gets the title block in this sheet.
 ```csharp
 TitleBlock TitleBlock {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,8 +28,12 @@ Title block in this sheet
 
 Only one title block can exist in a sheet. This property gets that title block, if it exists.
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Get Notes from New or Existing Title Block (VBA) (Get_Notes_from_New_or_Existing_Title_Block_Example_VB.htm)
-- Get Notes from New or Existing Title Block (VB.NET) (Get_Notes_from_New_or_Existing_Title_Block_Example_VBNET.htm)
-- Get Notes from New or Existing Title Block (C#) (Get_Notes_from_New_or_Existing_Title_Block_Example_CSharp.htm)
+- [Get Notes from New or Existing Title Block (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Notes_from_New_or_Existing_Title_Block_Example_VB.htm)
+- [Get Notes from New or Existing Title Block (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Notes_from_New_or_Existing_Title_Block_Example_VBNET.htm)
+- [Get Notes from New or Existing Title Block (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Notes_from_New_or_Existing_Title_Block_Example_CSharp.htm)

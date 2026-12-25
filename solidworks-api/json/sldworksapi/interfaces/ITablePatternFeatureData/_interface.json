@@ -1,35 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ITablePatternFeatureData",
-    "inherits": null,
-    "description": "Allows access to a table-driven pattern feature.",
-    "member_count": 35,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "CoordinateSystem",
-      "GeometryPattern",
-      "GetBasePoint",
-      "GetPatternBodyCount",
-      "GetPatternFaceCount",
-      "GetPatternFeatureCount",
-      "GetPointCount"
-    ]
-  },
-  "title": "ITablePatternFeatureData",
-  "description": "Allows access to a table-driven pattern feature.",
-  "common_members": [
-    "AccessSelections",
-    "CoordinateSystem",
-    "GeometryPattern",
-    "GetBasePoint",
-    "GetPatternBodyCount",
-    "GetPatternFaceCount",
-    "GetPatternFeatureCount",
-    "GetPointCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ITablePatternFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ITablePatternFeatureData",
+ "description": "Allows access to a table-driven pattern feature.",
+ "remarks": "Read Pattern Features and their Feature Data Objects.\n\nBefore calling IFeatureManager::CreateDefinition, you must pre-select the entities needed to create the table-driven pattern feature.\n\n| To select... | Use mark... |\n|---|---|\n| Seed feature | 4 |\n| Coordinate system | 16 |\n| Reference point | 32 |\n| Seed face | 128 |\n| Seed body | 256 |\n\nYou must call IFeatureManager::CreateFeature after initializing this feature data object in order to successfully create the table-driven pattern.\n\nSee the Table Driven Patterns topic in the SOLIDWORKS Design user-interface help for more information about table-driven patterns.",
+ "examples": [
+  {
+   "title": "Get Points of Repeating Elements in Table-driven Pattern (C#)",
+   "href": "Get_Points_of_Repeating_Elements_in_Table-driven_Pattern_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Points of Repeating Elements in Table-driven Pattern (VB.NET)",
+   "href": "Get_Points_of_Repeating_Elements_in_Table-driven_Pattern_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Points of Repeating Elements in Table-driven Pattern (VBA)",
+   "href": "Get_Points_of_Repeating_Elements_in_Table-driven_Pattern_Example_VB.htm"
+  },
+  {
+   "title": "Create Table Pattern (C#)",
+   "href": "Create_Table_Pattern_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

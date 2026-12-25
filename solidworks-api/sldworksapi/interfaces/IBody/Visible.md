@@ -3,18 +3,10 @@ type: property
 interface: IBody
 member: Visible
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - visible
-  - ibody
-  - body
-  - boolean
+categories: [geometry]
 readonly: true
 ---
 
@@ -27,10 +19,3 @@ Obsolete. Superseded by IBody2::Visible.
 ```csharp
 System.Boolean Visible {get;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,21 +3,11 @@ type: property
 interface: IPropertyManagerPageOption
 member: Caption
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - caption
-  - ipropertymanagerpageoption
-  - manager
-  - page
-  - option
-  - string
-readonly: null
+since_version: 2001Plus SP2
+categories: [ui]
+readonly: false
 ---
 
 # IPropertyManagerPageOption.Caption
@@ -29,10 +19,7 @@ Gets or sets the caption for this option.
 ```csharp
 System.String Caption {get; set;}
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP2 and later

@@ -3,28 +3,11 @@ type: property
 interface: IMaterialVisualPropertiesData
 member: BlendColor
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - texture
-  - see
-  - also
-  - itexture
-  - color
-  - blendcolor
-  - imaterialvisualpropertiesdata
-  - material
-  - visual
-  - properties
-  - data
-  - blend
-  - boolean
-readonly: null
+since_version: 2007 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IMaterialVisualPropertiesData.BlendColor
@@ -36,9 +19,6 @@ Gets or sets whether to blend the part color with the texture.
 ```csharp
 System.Boolean BlendColor {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,6 +28,10 @@ True to blend the color with the texture, false to not
 
 This property on applies to SOLIDWORKS standard textures.
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- IMaterialVisualPropertiesData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMaterialVisualPropertiesData)
+- [IMaterialVisualPropertiesData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IMaterialVisualPropertiesData.html)

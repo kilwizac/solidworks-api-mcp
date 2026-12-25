@@ -3,28 +3,10 @@ type: method
 interface: ILoftedBendsFeatureData
 member: CanCreateBendLines
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILoftedBendsFeatureData.BendLineControlOption
-  - ILoftedBendsFeatureData.MaximumDeviation
-  - ILoftedBendsFeatureData.NumberOfBendLines
-keywords:
-  - bends
-  - lines
-  - cancreatebendlines
-  - iloftedbendsfeaturedata
-  - lofted
-  - feature
-  - data
-  - can
-  - create
-  - bend
-  - boolean
+since_version: 2008 SP0
+categories: [features]
 ---
 
 # ILoftedBendsFeatureData.CanCreateBendLines
@@ -36,13 +18,14 @@ Gets whether the bend lines parameters affect this lofted bend feature.
 ```csharp
 System.Boolean CanCreateBendLines()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if bend lines parameters affect this lofted bend feature, false if not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLocalCurvePatternReferencePoint_e
-description: Reference points for local curve-driven patterns.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swLocalCurvePatternReferencePoint_e

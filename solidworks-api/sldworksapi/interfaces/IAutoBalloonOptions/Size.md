@@ -3,21 +3,11 @@ type: property
 interface: IAutoBalloonOptions
 member: Size
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - size
-  - iautoballoonoptions
-  - auto
-  - balloon
-  - options
-  - int32
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IAutoBalloonOptions.Size
@@ -29,28 +19,24 @@ Gets and sets the size of the balloons.
 ```csharp
 System.Int32 Size {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Size of the balloons as defined in swBalloonFit_e ; specify -1 to use the document default balloon size (see Remarks )
+Size of the balloons as defined in swBalloonFit_e; specify -1 to use the document default balloon size (see Remarks)
 
 ## Remarks
 
-To get or set document default values for Size...
-Use...
-Get
-IModelDocExtension::GetUserPreferenceInteger
-((swUserPreferenceIntegerValue_e.swDetailingBOMBalloonFit, swUserPreferenceOption_e.swDetailingNoOptionSpecified)
-Set
-IModelDocExtension::SetUserPreferenceInteger
-(swUserPreferenceIntegerValue_e.swDetailingBOMBalloonFit, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swBalloonFit_e.<
-Value
->)
+| To get or set document default values for Size... | Use... |
+|---|---|
+| Get | IModelDocExtension::GetUserPreferenceInteger((swUserPreferenceIntegerValue_e.swDetailingBOMBalloonFit, swUserPreferenceOption_e.swDetailingNoOptionSpecified) |
+| Set | IModelDocExtension::SetUserPreferenceInteger; (swUserPreferenceIntegerValue_e.swDetailingBOMBalloonFit, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swBalloonFit_e.<Value>) |
+
 See the SOLIDWORKS Help for additional details about autoballoons.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- IAutoBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAutoBalloonOptions)
+- [IAutoBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IAutoBalloonOptions.html)

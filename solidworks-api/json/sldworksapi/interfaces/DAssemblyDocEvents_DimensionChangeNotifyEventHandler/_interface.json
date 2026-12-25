@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_DimensionChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a dimension is changed through the\nDimension\ndialog.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "dimensions"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_DimensionChangeNotifyEventHandler",
-  "description": "Fired when a dimension is changed through the\nDimension\ndialog.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_DimensionChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "assemblies",
+   "dimensions"
+  ]
+ },
+ "title": "DAssemblyDocEvents_DimensionChangeNotifyEventHandler",
+ "description": "Fired when a dimension is changed through the Dimension dialog.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_DimensionChangeNotifyEventHandler(System.Object displayDim)",
+ "parameters": [
+  {
+   "name": "displayDim",
+   "type": "System.Object",
+   "description": "Display dimension that has changed"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyDimensionChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

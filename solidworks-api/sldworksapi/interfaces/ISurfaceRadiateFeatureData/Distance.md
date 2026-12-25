@@ -3,22 +3,11 @@ type: property
 interface: ISurfaceRadiateFeatureData
 member: Distance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - distance
-  - isurfaceradiatefeaturedata
-  - surface
-  - radiate
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2001Plus SP2
+categories: [features]
+readonly: false
 ---
 
 # ISurfaceRadiateFeatureData.Distance
@@ -30,9 +19,6 @@ Gets or sets the radiate distance for this surface radiate feature.
 ```csharp
 System.Double Distance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,10 +26,12 @@ Width of the surface
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
 
 ## Examples
 
-- ISurfaceRadiateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData)
+- [ISurfaceRadiateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData.html)

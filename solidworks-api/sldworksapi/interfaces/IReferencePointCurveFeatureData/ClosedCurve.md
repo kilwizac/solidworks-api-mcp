@@ -3,24 +3,11 @@ type: property
 interface: IReferencePointCurveFeatureData
 member: ClosedCurve
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - closedcurve
-  - ireferencepointcurvefeaturedata
-  - reference
-  - point
-  - curve
-  - feature
-  - data
-  - closed
-  - boolean
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IReferencePointCurveFeatureData.ClosedCurve
@@ -32,14 +19,15 @@ Gets or sets whether the curve is closed or not.
 ```csharp
 System.Boolean ClosedCurve {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if curve is closed, false if not
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- IReferencePointCurveFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IReferencePointCurveFeatureData)
+- [IReferencePointCurveFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IReferencePointCurveFeatureData.html)

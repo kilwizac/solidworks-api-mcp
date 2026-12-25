@@ -3,23 +3,10 @@ type: method
 interface: IPMIGtolData
 member: GetFirstPoint
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IPMIGtolData.GetSecondPoint
-keywords:
-  - getfirstpoint
-  - ipmigtoldata
-  - ipmi
-  - gtol
-  - data
-  - first
-  - point
-  - string
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIGtolData.GetFirstPoint
@@ -31,13 +18,14 @@ Gets the label of the first point for tolerances applied between two points or e
 ```csharp
 System.String GetFirstPoint()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Label of the first point
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## See Also
 

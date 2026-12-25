@@ -1,0 +1,48 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertPart",
+  "member": "AutoDimensionScheme",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "dimensions",
+   "parts"
+  ]
+ },
+ "title": "IDimXpertPart.AutoDimensionScheme",
+ "description": "Creates an Auto Dimension Scheme.",
+ "signature": "System.Boolean AutoDimensionScheme(DimXpertAutoDimSchemeOption Option)",
+ "parameters": [
+  {
+   "name": "Option",
+   "type": "DimXpertAutoDimSchemeOption",
+   "description": "IDimXpertAutoDimSchemeOption"
+  }
+ ],
+ "returns": "True if Auto Dimension Scheme is created, false if not",
+ "remarks": "Before calling this method, call IDimXpertPart::GetAutoDimSchemeOption to populate the Option parameter.",
+ "examples": [
+  {
+   "title": "Auto Dimension Scheme (C#)",
+   "href": "Auto_Dimension_Scheme_Example_CSharp.htm"
+  },
+  {
+   "title": "Auto Dimension Scheme (VB.NET)",
+   "href": "Auto_Dimension_Scheme_Example_VBNET.htm"
+  },
+  {
+   "title": "Auto Dimension Scheme (VBA)",
+   "href": "Auto_Dimension_Scheme_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IDimXpertPart.InsertBasicDimension",
+  "IDimXpertPart.InsertDatum",
+  "IDimXpertPart.InsertLocationDimension",
+  "IDimXpertPart.InsertPattern",
+  "IDimXpertPart.InsertSizeDimension"
+ ]
+}

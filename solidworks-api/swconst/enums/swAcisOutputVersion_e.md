@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAcisOutputVersion_e
-description: ACIS output versions.
-member_count: 25
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 25
+categories: [constants]
 ---
 
 # swAcisOutputVersion_e

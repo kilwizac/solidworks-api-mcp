@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGeometricCharacteristic_e
-description: Geometric characteristics for Gtol frames.
-member_count: 16
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 16
+categories: [constants]
 ---
 
 # swGeometricCharacteristic_e

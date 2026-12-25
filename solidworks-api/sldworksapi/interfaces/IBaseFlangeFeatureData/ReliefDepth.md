@@ -3,23 +3,10 @@ type: property
 interface: IBaseFlangeFeatureData
 member: ReliefDepth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reliefdepth
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - relief
-  - depth
-  - double
+since_version: 2022 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -32,9 +19,6 @@ Gets the bend relief depth for this base flange feature.
 ```csharp
 System.Double ReliefDepth {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,17 +27,18 @@ Bend relief depth
 ## Remarks
 
 This property is valid when:
-IBaseFlangeFeatureData::UseReliefRatio
-returns false,
+- IBaseFlangeFeatureData::UseReliefRatio returns false,
+
 - and -
-IBaseFlangeFeatureData::ReliefType
-is
-swSheetMetalReliefTypes_e
-.swSheetMetalReliefRectangular or swSheetMetalReliefTypes_e.swSheetMetalReliefObround.
-The relief depth is set during the
-initialization
-of this base flange and cannot be changed.
+
+- IBaseFlangeFeatureData::ReliefType is swSheetMetalReliefTypes_e.swSheetMetalReliefRectangular or swSheetMetalReliefTypes_e.swSheetMetalReliefObround.
+
+The relief depth is set during the initialization of this base flange and cannot be changed.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IBaseFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData)
+- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBodyMaterialApplicationError_e
-description: Body material application errors.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swBodyMaterialApplicationError_e

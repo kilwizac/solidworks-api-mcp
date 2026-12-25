@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCurveTypes_e
-description: Curve types.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swCurveTypes_e

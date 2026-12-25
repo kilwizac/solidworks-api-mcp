@@ -1,43 +1,28 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISurfaceRadiateFeatureData",
-    "member": "ReleaseSelectionAccess",
-    "returns": "void",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "selections"
-    ],
-    "related": [],
-    "keywords": [
-      "releaseselectionaccess",
-      "isurfaceradiatefeaturedata",
-      "surface",
-      "radiate",
-      "feature",
-      "data",
-      "release",
-      "selection",
-      "access",
-      "void"
-    ]
-  },
-  "title": "ISurfaceRadiateFeatureData.ReleaseSelectionAccess",
-  "description": "Releases access to the selections that define this surface radiate feature.",
-  "signature": "void ReleaseSelectionAccess()",
-  "parameters": [],
-  "returns": "",
-  "remarks": "ISurfaceRadiateFeatureData::AccessSelections\nand\nISurfaceRadiateFeatureData::IAccessSelections\nput the model in a rollback state to allow access to the selections that define the feature.\nUse this method to restore the rollback state if you did not modify the feature, or use\nIFeature::ModifyDefinition\nor\nIFeature::IModifyDefinition2\nif you did modify the feature.",
-  "examples": [
-    {
-      "title": "ISurfaceRadiateFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISurfaceRadiateFeatureData",
+  "member": "ReleaseSelectionAccess",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP2",
+  "categories": [
+   "features",
+   "selections"
+  ]
+ },
+ "title": "ISurfaceRadiateFeatureData.ReleaseSelectionAccess",
+ "description": "Releases access to the selections that define this surface radiate feature.",
+ "signature": "void ReleaseSelectionAccess()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "ISurfaceRadiateFeatureData::AccessSelections and ISurfaceRadiateFeatureData::IAccessSelections put the model in a rollback state to allow access to the selections that define the feature.\n\nUse this method to restore the rollback state if you did not modify the feature, or use IFeature::ModifyDefinition or IFeature::IModifyDefinition2 if you did modify the feature.",
+ "examples": [
+  {
+   "title": "ISurfaceRadiateFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData.html"
+  }
+ ],
+ "related": []
 }

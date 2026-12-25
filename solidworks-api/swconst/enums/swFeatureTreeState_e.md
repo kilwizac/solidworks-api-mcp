@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureTreeState_e
-description: Flyout FeatureManager design tree states.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swFeatureTreeState_e

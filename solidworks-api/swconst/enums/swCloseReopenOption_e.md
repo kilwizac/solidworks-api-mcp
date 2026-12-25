@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCloseReopenOption_e
-description: File close and reopen options. Bitmask.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swCloseReopenOption_e

@@ -3,30 +3,11 @@ type: property
 interface: ICommandGroup
 member: HasMenu
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ICommandGroup.MenuPosition
-  - ICommandManager.AddContextMenu
-keywords:
-  - hasmenu
-  - icommandgroup
-  - command
-  - group
-  - has
-  - menu
-  - boolean
-  - create
-  - flyouts
-  - commandmanager
-  - vb
-  - net
-  - submenus
-readonly: null
+since_version: 2006 SP0
+categories: [ui]
+readonly: false
 ---
 
 # ICommandGroup.HasMenu
@@ -38,25 +19,26 @@ Gets or sets whether this CommandGroup has a menu.
 ```csharp
 System.Boolean HasMenu {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True if this CommandGroup has a menu, false if not (see Remarks )
+True if this CommandGroup has a menu, false if not (see Remarks)
 
 ## Remarks
 
 By default, this CommandGroup has a menu.
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Create Flyouts in the CommandManager (C#) (Create_Flyouts_in_the_CommandManager_Example_CSharp.htm)
-- Create Flyouts in the CommandManager (VB.NET) (Create_Flyouts_in_the_CommandManager_Example_VBNET.htm)
-- Create Submenus in the CommandManager (C#) (Create_Submenus_in_the_CommandManager_Example_CSharp.htm)
+- [Create Flyouts in the CommandManager (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Flyouts_in_the_CommandManager_Example_CSharp.htm)
+- [Create Flyouts in the CommandManager (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Flyouts_in_the_CommandManager_Example_VBNET.htm)
+- [Create Submenus in the CommandManager (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Submenus_in_the_CommandManager_Example_CSharp.htm)
 
 ## See Also
 
-- `ICommandGroup.MenuPosition`
 - `ICommandManager.AddContextMenu`
+- `ICommandGroup.MenuPosition`

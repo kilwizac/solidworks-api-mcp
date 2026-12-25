@@ -3,30 +3,11 @@ type: property
 interface: IExtrudeFeatureData2
 member: NormalCut
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - normalcut
-  - iextrudefeaturedata2
-  - extrude
-  - feature
-  - data2
-  - normal
-  - cut
-  - boolean
-  - create
-  - sheet
-  - metal
-  - part
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2017 SP0
+categories: [features]
+readonly: false
 ---
 
 # IExtrudeFeatureData2.NormalCut
@@ -38,9 +19,6 @@ Gets or sets whether the cut is created normal to the thickness of the sheet met
 ```csharp
 System.Boolean NormalCut {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,12 +26,14 @@ True if the cut is created normal to the thickness of the sheet metal part, fals
 
 ## Remarks
 
-To optimize the geometry of the normal cut in the sheet metal part, set
-IExtrudeFeatureData2::OptimizeGeometry
-to true.
+To optimize the geometry of the normal cut in the sheet metal part, set IExtrudeFeatureData2::OptimizeGeometry to true.
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- Create Cut Extrude in Sheet Metal Part (C#) (Create_Cut_Extrude_in_Sheet_Metal_Part_Example_CSharp.htm)
-- Create Cut Extrude in Sheet Metal Part (VB.NET) (Create_Cut_Extrude_in_Sheet_Metal_Part_Example_VBNET.htm)
-- Create Cut Extrude in Sheet Metal Part (VBA) (Create_Cut_Extrude_in_Sheet_Metal_Part_Example_VB.htm)
+- [Create Cut Extrude in Sheet Metal Part (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Cut_Extrude_in_Sheet_Metal_Part_Example_CSharp.htm)
+- [Create Cut Extrude in Sheet Metal Part (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Cut_Extrude_in_Sheet_Metal_Part_Example_VBNET.htm)
+- [Create Cut Extrude in Sheet Metal Part (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Cut_Extrude_in_Sheet_Metal_Part_Example_VB.htm)

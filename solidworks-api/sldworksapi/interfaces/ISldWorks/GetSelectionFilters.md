@@ -3,36 +3,10 @@ type: method
 interface: ISldWorks
 member: GetSelectionFilters
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - selections
-  - ui
-related:
-  - ISldWorks.GetSelectionFilter
-  - ISldWorks.IGetSelectionFilters
-  - ISldWorks.IGetSelectionFiltersCount
-  - ISldWorks.ISetSelectionFilters
-  - ISldWorks.SetApplySelectionFilter
-  - ISldWorks.SetSelectionFilter
-  - ISldWorks.SetSelectionFilters
-keywords:
-  - selection
-  - filters
-  - see
-  - also
-  - iselectionmgr
-  - getselectionfilters
-  - isldworks
-  - sld
-  - works
-  - object
-  - toggle
-  - vba
+since_version: 2000 SP0
+categories: [core, documents, selections, ui]
 ---
 
 # ISldWorks.GetSelectionFilters
@@ -44,9 +18,6 @@ Gets all active selection filters.
 ```csharp
 System.Object GetSelectionFilters()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -54,13 +25,15 @@ Array of long values representing the swSelectType_e enumeration
 
 ## Remarks
 
-To determine if the selection filter is active, call
-ISldWorks::GetApplySelectionFilter
-.
+To determine if the selection filter is active, call ISldWorks::GetApplySelectionFilter.
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## Examples
 
-- Set and Toggle Selection Filters (VBA) (Clear,_Set,_and_Toggle_Selection_Filters_Example_VB.htm)
+- [Set and Toggle Selection Filters (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Clear,_Set,_and_Toggle_Selection_Filters_Example_VB.htm)
 
 ## See Also
 
@@ -68,6 +41,6 @@ ISldWorks::GetApplySelectionFilter
 - `ISldWorks.IGetSelectionFilters`
 - `ISldWorks.IGetSelectionFiltersCount`
 - `ISldWorks.ISetSelectionFilters`
-- `ISldWorks.SetApplySelectionFilter`
 - `ISldWorks.SetSelectionFilter`
 - `ISldWorks.SetSelectionFilters`
+- `ISldWorks.SetApplySelectionFilter`

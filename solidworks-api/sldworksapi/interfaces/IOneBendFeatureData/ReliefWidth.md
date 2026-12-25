@@ -3,31 +3,11 @@ type: property
 interface: IOneBendFeatureData
 member: ReliefWidth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IOneBendFeatureData.AutoReliefType
-  - IOneBendFeatureData.ReliefDepth
-  - IOneBendFeatureData.ReliefRatio
-  - IOneBendFeatureData.UseDefaultBendRelief
-  - IOneBendFeatureData.UseReliefRatio
-keywords:
-  - bends
-  - reliefs
-  - reliefwidth
-  - ionebendfeaturedata
-  - one
-  - bend
-  - feature
-  - data
-  - relief
-  - width
-  - double
-readonly: null
+since_version: 2001 SP1
+categories: [features]
+readonly: false
 ---
 
 # IOneBendFeatureData.ReliefWidth
@@ -39,18 +19,15 @@ Gets or sets the relief width of this bend.
 ```csharp
 System.Double ReliefWidth {get; set;}
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001 SP1 and later
 
 ## See Also
 
-- `IOneBendFeatureData.AutoReliefType`
 - `IOneBendFeatureData.ReliefDepth`
 - `IOneBendFeatureData.ReliefRatio`
 - `IOneBendFeatureData.UseDefaultBendRelief`
 - `IOneBendFeatureData.UseReliefRatio`
+- `IOneBendFeatureData.AutoReliefType`

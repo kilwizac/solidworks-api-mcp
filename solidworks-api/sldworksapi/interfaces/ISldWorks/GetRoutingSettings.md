@@ -3,26 +3,10 @@ type: method
 interface: ISldWorks
 member: GetRoutingSettings
 returns: RoutingSettings
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - getroutingsettings
-  - isldworks
-  - sld
-  - works
-  - routing
-  - settings
-  - save
-  - vba
-  - vb
-  - net
+since_version: 2011 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetRoutingSettings
@@ -34,16 +18,17 @@ Gets routing settings.
 ```csharp
 RoutingSettings GetRoutingSettings()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IRoutingSettings
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Get and Save Routing Settings (VBA) (Get_and_Save_Routing_Settings_Example_VB.htm)
-- Get and Save Routing Settings (VB.NET) (Get_and_Save_Routing_Settings_Example_VBNET.htm)
-- Get and Save Routing Settings (C#) (Get_and_Save_Routing_Settings_Example_CSharp.htm)
+- [Get and Save Routing Settings (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Save_Routing_Settings_Example_VB.htm)
+- [Get and Save Routing Settings (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Save_Routing_Settings_Example_VBNET.htm)
+- [Get and Save Routing Settings (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Save_Routing_Settings_Example_CSharp.htm)

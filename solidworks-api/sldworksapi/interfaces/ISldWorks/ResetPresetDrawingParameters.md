@@ -3,37 +3,10 @@ type: method
 interface: ISldWorks
 member: ResetPresetDrawingParameters
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - drawings
-  - ui
-related: []
-keywords:
-  - drawings
-  - see
-  - also
-  - idrawingdoc
-  - sheets
-  - templates
-  - resetpresetdrawingparameters
-  - isldworks
-  - sld
-  - works
-  - reset
-  - preset
-  - drawing
-  - parameters
-  - void
-  - template
-  - sheet
-  - new
-  - documents
-  - vba
+since_version: 2008 SP0
+categories: [core, documents, drawings, ui]
 ---
 
 # ISldWorks.ResetPresetDrawingParameters
@@ -45,14 +18,11 @@ Resets SOLIDWORKS back to its default behavior after calling ISldWorks::PresetNe
 ```csharp
 void ResetPresetDrawingParameters()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2008 SP0 and later
 
 ## Examples
 
-- Preset and Reset Template and Sheet Parameters for New Drawing Documents (VBA) (Preset_and_Reset_Template_and_Sheet_Parameters_for_New_Drawing_Documents_Example_VB.htm)
+- [Preset and Reset Template and Sheet Parameters for New Drawing Documents (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Preset_and_Reset_Template_and_Sheet_Parameters_for_New_Drawing_Documents_Example_VB.htm)

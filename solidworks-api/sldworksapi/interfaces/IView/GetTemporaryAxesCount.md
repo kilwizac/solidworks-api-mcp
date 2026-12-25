@@ -3,28 +3,10 @@ type: method
 interface: IView
 member: GetTemporaryAxesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - axes
-  - view
-  - gettemporaryaxescount
-  - temporary
-  - count
-  - int32
-  - each
-  - vba
+since_version: 2007 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetTemporaryAxesCount
@@ -36,9 +18,6 @@ Gets the number of temporary axes in this view.
 ```csharp
 System.Int32 GetTemporaryAxesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,10 +25,12 @@ Number of temporary axes in this view
 
 ## Remarks
 
-Call this method before calling
-IView::IGetTemporaryAxes
-to get the size of the array for that method.
+Call this method before calling IView::IGetTemporaryAxes to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Get Temporary Axes in Each Drawing View (VBA) (Get_Temporary_Axes_in_Each_Drawing_View_Example_VB.htm)
+- [Get Temporary Axes in Each Drawing View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Temporary_Axes_in_Each_Drawing_View_Example_VB.htm)

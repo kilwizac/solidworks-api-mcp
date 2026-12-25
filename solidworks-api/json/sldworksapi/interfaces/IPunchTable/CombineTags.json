@@ -1,43 +1,39 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IPunchTable",
-    "member": "CombineTags",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "drawings"
-    ],
-    "related": [
-      "IPunchTable.CombineSameSize",
-      "IPunchTable.TagStyle"
-    ],
-    "keywords": [
-      "punch",
-      "tables",
-      "see",
-      "also",
-      "ipunchtable",
-      "tags",
-      "combinetags",
-      "table",
-      "combine",
-      "boolean"
-    ],
-    "readonly": null
+ "frontmatter": {
+  "type": "property",
+  "interface": "IPunchTable",
+  "member": "CombineTags",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2012 SP0",
+  "categories": [
+   "drawings"
+  ],
+  "readonly": false
+ },
+ "title": "IPunchTable.CombineTags",
+ "description": "Gets or sets whether to combine tags for punches having the same Punch ID.",
+ "signature": "System.Boolean CombineTags {get; set;}",
+ "parameters": [],
+ "returns": "True to combine tags, false to not (see Remarks)",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert Punch Table (VBA)",
+   "href": "Insert_Punch_Table_Example_VB.htm"
   },
-  "title": "IPunchTable.CombineTags",
-  "description": "Gets or sets whether to combine tags for punches having the same Punch ID.",
-  "signature": "System.Boolean CombineTags {get; set;}",
-  "parameters": [],
-  "returns": "True to combine tags, false to not (see Remarks )",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "IPunchTable.CombineSameSize",
-    "IPunchTable.TagStyle"
-  ]
+  {
+   "title": "Insert Punch Table (VB.NET)",
+   "href": "Insert_Punch_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Punch Table (C#)",
+   "href": "Insert_Punch_Table_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IPunchTable.TagStyle",
+  "IPunchTable.CombineSameSize"
+ ]
 }

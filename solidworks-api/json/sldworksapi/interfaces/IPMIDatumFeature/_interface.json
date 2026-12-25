@@ -1,30 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPMIDatumFeature",
-    "inherits": null,
-    "description": "Allows access to a Product and Manufacturing Information (PMI) datum feature.",
-    "member_count": 5,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions",
-      "features"
-    ],
-    "common_members": [
-      "Label",
-      "LeaderAnchorStyle",
-      "LeaderBendLength",
-      "Shape",
-      "Text"
-    ]
-  },
-  "title": "IPMIDatumFeature",
-  "description": "Allows access to a Product and Manufacturing Information (PMI) datum feature.",
-  "common_members": [
-    "Label",
-    "LeaderAnchorStyle",
-    "LeaderBendLength",
-    "Shape",
-    "Text"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPMIDatumFeature",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions",
+   "features"
   ]
+ },
+ "title": "IPMIDatumFeature",
+ "description": "Allows access to a Product and Manufacturing Information (PMI) datum feature.",
+ "remarks": "A PMI datum consists of a label in a square or round symbol. Leader and text are optional.",
+ "examples": [
+  {
+   "title": "IAnnotation::GetPMIData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IPMIDatumData.GetDatumFeature"
+ ]
 }

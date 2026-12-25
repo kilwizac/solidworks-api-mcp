@@ -3,26 +3,10 @@ type: method
 interface: ISurfacePlanarFeatureData
 member: GetBoundingEntitiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfacePlanarFeatureData.BoundingEntities
-  - ISurfacePlanarFeatureData.ISetBoundingEntities
-keywords:
-  - getboundingentitiescount
-  - isurfaceplanarfeaturedata
-  - surface
-  - planar
-  - feature
-  - data
-  - bounding
-  - entities
-  - count
-  - int32
+since_version: 2001Plus SP1
+categories: [features]
 ---
 
 # ISurfacePlanarFeatureData.GetBoundingEntitiesCount
@@ -34,9 +18,6 @@ Gets the number of bounding entities for this planar surface feature.
 ```csharp
 System.Int32 GetBoundingEntitiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,15 +25,17 @@ Number of bounding entities
 
 ## Remarks
 
-Call this method before calling
-ISurfacePlanarFeatureData::IGetBoundingEntities
-to get the size of the array for that method.
+Call this method before calling ISurfacePlanarFeatureData::IGetBoundingEntities to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- ISurfacePlanarFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfacePlanarFeatureData)
+- [ISurfacePlanarFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfacePlanarFeatureData.html)
 
 ## See Also
 
-- `ISurfacePlanarFeatureData.BoundingEntities`
 - `ISurfacePlanarFeatureData.ISetBoundingEntities`
+- `ISurfacePlanarFeatureData.BoundingEntities`

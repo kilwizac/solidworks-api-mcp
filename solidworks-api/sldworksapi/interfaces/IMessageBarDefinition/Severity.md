@@ -3,22 +3,11 @@ type: property
 interface: IMessageBarDefinition
 member: Severity
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - severity
-  - imessagebardefinition
-  - message
-  - bar
-  - definition
-  - int32
-  - imessagebarhandler
-readonly: null
+since_version: 2022 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IMessageBarDefinition.Severity
@@ -30,9 +19,6 @@ Gets or sets the severity level of this message bar.
 ```csharp
 System.Int32 Severity {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,6 +28,6 @@ Severity level as defined by swUserMessageBarSeverity_e
 
 The default value of this property is swUserMessageBarSeverity_e.swUserMessageBarSeverity_Information.
 
-## Examples
+## Availability
 
-- IMessageBarHandler (ms-its:swpublishedapi.chm::/SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.IMessageBarHandler.html)
+SOLIDWORKS 2022 SP0 and later

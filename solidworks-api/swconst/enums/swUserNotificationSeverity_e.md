@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserNotificationSeverity_e
-description: User notification severities.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swUserNotificationSeverity_e

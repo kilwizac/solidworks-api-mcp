@@ -3,22 +3,10 @@ type: method
 interface: IVertex
 member: GetEdgesOriented
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IVertex.EnumEdgesOriented
-keywords:
-  - getedgesoriented
-  - ivertex
-  - vertex
-  - edges
-  - oriented
-  - object
+since_version: 2004 SP2
+categories: [documents, geometry]
 ---
 
 # IVertex.GetEdgesOriented
@@ -30,9 +18,6 @@ Gets the enumerated edges and orients them per coedge in the direction correspon
 ```csharp
 System.Object GetEdgesOriented()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,10 @@ Array of edges for this vertex
 ## Remarks
 
 The order of the edges is counter-clockwise.
+
+## Availability
+
+SOLIDWORKS 2004 SP2 and later
 
 ## See Also
 

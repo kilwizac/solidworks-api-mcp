@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTransparencyState_e
-description: Transparency states.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTransparencyState_e

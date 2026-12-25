@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLineStyles_e
-description: Line styles used in drawings.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swLineStyles_e
@@ -25,3 +22,7 @@ Line styles used in drawings.
 | `swLineHIDDEN` | 1 | Dashed |
 | `swLinePHANTOM` | 2 |  |
 | `swLineSTITCH` | 5 |  |
+
+## Remarks
+
+Open a drawing and view line style appearances in Tools > Options > Document Properties > Line Style.

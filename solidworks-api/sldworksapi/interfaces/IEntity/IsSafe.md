@@ -3,19 +3,10 @@ type: property
 interface: IEntity
 member: IsSafe
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - issafe
-  - ientity
-  - entity
-  - safe
-  - boolean
+since_version: 2003 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -28,9 +19,6 @@ Gets whether this IEntity object survived a rebuild.
 ```csharp
 System.Boolean IsSafe {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,6 +26,8 @@ True if the IEntity object survived the rebuild, false if not
 
 ## Remarks
 
-The IEntity::IsSafe property is read-only and does not persist from session to session. To make an entity safe, use
-IEntity::GetSafeEntity
-.
+The IEntity::IsSafe property is read-only and does not persist from session to session. To make an entity safe, use IEntity::GetSafeEntity.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

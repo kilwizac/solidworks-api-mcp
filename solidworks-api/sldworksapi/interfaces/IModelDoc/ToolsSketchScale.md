@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc
 member: ToolsSketchScale
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - toolssketchscale
-  - imodeldoc
-  - model
-  - doc
-  - tools
-  - sketch
-  - scale
-  - void
+categories: [sketches]
 ---
 
 # IModelDoc.ToolsSketchScale
@@ -30,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ToolsSketchScale.
 ```csharp
 void ToolsSketchScale()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -1,0 +1,20 @@
+{
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDimXpertGtol",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IDimXpertGtol",
+ "description": "Allows you to access a DimXpert Gtol annotation.",
+ "remarks": "IDimXpertAnnotation is the parent class of IDimXpertGtol. To access an existing Gtol, call:\n1. IDimXpertAnnotation::GetDisplayEntity to get the SOLIDWORKS annotation object.\n2. IAnnotation::GetSpecificAnnotation to get the Gtol object.",
+ "examples": [],
+ "related": [],
+ "accessors": [
+  "IDimXpertPart.InsertGtol"
+ ]
+}

@@ -3,32 +3,11 @@ type: property
 interface: IExtrudeFeatureData2
 member: PropagateFeatureToParts
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IExtrudeFeatureData2.AssemblyFeatureScope
-  - IExtrudeFeatureData2.AutoSelect
-  - IExtrudeFeatureData2.AutoSelectComponents
-keywords:
-  - feature
-  - scope
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - propagatefeaturetoparts
-  - iextrudefeaturedata2
-  - extrude
-  - data2
-  - propagate
-  - parts
-  - boolean
-readonly: null
+since_version: 2009 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IExtrudeFeatureData2.PropagateFeatureToParts
@@ -40,16 +19,17 @@ Gets whether to propagate this assembly extrude feature to the parts that it aff
 ```csharp
 System.Boolean PropagateFeatureToParts {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to propagate this assembly extrude feature to the parts that it affects in the model, false to not
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `IExtrudeFeatureData2.AssemblyFeatureScope`
 - `IExtrudeFeatureData2.AutoSelect`
 - `IExtrudeFeatureData2.AutoSelectComponents`
+- `IExtrudeFeatureData2.AssemblyFeatureScope`

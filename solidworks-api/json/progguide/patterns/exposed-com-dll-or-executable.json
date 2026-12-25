@@ -1,0 +1,22 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Exposed COM DLL or Executable and Macro Features",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Exposed COM DLL or Executable and Macro Features",
+ "body": "For macro features that define their behavior using COM, a COM server needs to implement the ISwComFeature interface. This interface has three methods that must be implemented in the appropriate macro feature function:\n- ISwComFeature::Edit in the edit definition function\n- ISwComFeature::Regenerate in the rebuild function\n- ISwComFeature::Security in the security function\n\nTo associate the COM server with the macro feature, supply the program ID of the COM server as an argument to IFeatureManager::InsertMacroFeature3 or IFeatureManager::IInsertMacroFeature3.",
+ "members": [
+  "ISwComFeature",
+  "ISwComFeature.Edit",
+  "ISwComFeature.Regenerate",
+  "ISwComFeature.Security",
+  "IFeatureManager.InsertMacroFeature3",
+  "IFeatureManager.IInsertMacroFeature3"
+ ],
+ "related": [
+  "Macro Features: Overview"
+ ]
+}

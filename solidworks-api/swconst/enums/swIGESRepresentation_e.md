@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swIGESRepresentation_e
-description: IGES representation types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swIGESRepresentation_e

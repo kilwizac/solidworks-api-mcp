@@ -3,22 +3,10 @@ type: method
 interface: ISketchParabola
 member: IGetEndPoint2
 returns: SketchPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchParabola.GetEndPoint2
-keywords:
-  - igetendpoint2
-  - isketchparabola
-  - sketch
-  - parabola
-  - end
-  - point2
-  - point
+since_version: 2000 SP0
+categories: [sketches]
 ---
 
 # ISketchParabola.IGetEndPoint2
@@ -30,13 +18,14 @@ Gets the sketch point for the end point of the parabola.
 ```csharp
 SketchPoint IGetEndPoint2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 End sketch point or null if the operation fails
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 

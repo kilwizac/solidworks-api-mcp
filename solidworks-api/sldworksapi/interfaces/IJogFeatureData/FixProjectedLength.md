@@ -3,24 +3,11 @@ type: property
 interface: IJogFeatureData
 member: FixProjectedLength
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - fixprojectedlength
-  - ijogfeaturedata
-  - jog
-  - feature
-  - data
-  - fix
-  - projected
-  - length
-  - boolean
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # IJogFeatureData.FixProjectedLength
@@ -32,10 +19,11 @@ Gets or sets whether to fix the projected length for this jog feature.
 ```csharp
 System.Boolean FixProjectedLength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True fixes the projected length, false does not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

@@ -1,40 +1,26 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IDisplayDimension",
-    "member": "CenterText",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [
-      "IDisplayDimension.GetText",
-      "IDisplayDimension.SetText"
-    ],
-    "keywords": [
-      "centertext",
-      "idisplaydimension",
-      "display",
-      "dimension",
-      "center",
-      "text",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "IDisplayDimension.CenterText",
-  "description": "Gets or sets whether the text of this display dimension should be automatically centered.",
-  "signature": "System.Boolean CenterText {get; set;}",
-  "parameters": [],
-  "returns": "True centers the text, false does not center the text",
-  "remarks": "Dimension text must be positioned somewhere between the two dimensioned points in order to be centered.\nIn a...\nThe two points are the...\nlinear dimension\nthe end points of the dimension\ndiameter dimension\nthe end points of the dimension line lying on the arc.\nradius dimension\nthe center point and the dimension line end point lying on the arc",
-  "examples": [],
-  "related": [
-    "IDisplayDimension.GetText",
-    "IDisplayDimension.SetText"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "IDisplayDimension",
+  "member": "CenterText",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "1999",
+  "categories": [
+   "dimensions"
+  ],
+  "readonly": false
+ },
+ "title": "IDisplayDimension.CenterText",
+ "description": "Gets or sets whether the text of this display dimension should be automatically centered.",
+ "signature": "System.Boolean CenterText {get; set;}",
+ "parameters": [],
+ "returns": "True centers the text, false does not center the text",
+ "remarks": "Dimension text must be positioned somewhere between the two dimensioned points in order to be centered.\n\n| In a... | The two points are the... |\n|---|---|\n| linear dimension | the end points of the dimension |\n| diameter dimension | the end points of the dimension line lying on the arc. |\n| radius dimension | the center point and the dimension line end point lying on the arc |",
+ "examples": [],
+ "related": [
+  "IDisplayDimension.SetText",
+  "IDisplayDimension.GetText"
+ ]
 }

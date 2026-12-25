@@ -3,28 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: OffsetDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.OffsetDimType
-  - IEdgeFlangeFeatureData.OffsetReference
-  - IEdgeFlangeFeatureData.ReverseOffset
-keywords:
-  - offsetdistance
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - offset
-  - distance
-  - double
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.OffsetDistance
@@ -36,9 +19,6 @@ Gets or sets the flange length for this edge flange.
 ```csharp
 System.Double OffsetDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,15 +26,15 @@ Value of the flange length; default is 0.0022098 m
 
 ## Remarks
 
-This property is valid for all settings of
-IEdgeFlangeFeatureData::OffsetType
-except
-swFlangeOffsetTypes_e
-.swFlangeOffsetUpToVertex.
+This property is valid for all settings of IEdgeFlangeFeatureData::OffsetType except swFlangeOffsetTypes_e.swFlangeOffsetUpToVertex.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
 
 ## See Also
 

@@ -3,31 +3,11 @@ type: property
 interface: ILinearPatternFeatureData
 member: D2PatternSeedOnly
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILinearPatternFeatureData.D2Axis
-  - ILinearPatternFeatureData.D2ReverseDirection
-  - ILinearPatternFeatureData.D2Spacing
-  - ILinearPatternFeatureData.D2TotalInstances
-  - ILinearPatternFeatureData.GetD2AxisType
-  - ILinearPatternFeatureData.IsDirection2Specified
-keywords:
-  - d2patternseedonly
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - d2
-  - seed
-  - only
-  - boolean
-readonly: null
+since_version: 2001Plus SP2
+categories: [features]
+readonly: false
 ---
 
 # ILinearPatternFeatureData.D2PatternSeedOnly
@@ -39,23 +19,24 @@ Gets or sets whether to create a pattern in Direction 2 using the seed feature o
 ```csharp
 System.Boolean D2PatternSeedOnly {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to create a pattern in Direction 2 using the seed feature only, false to create a pattern in Direction 2 using the seed feature and all of the instances generated in Direction 1
 
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
+
 ## Examples
 
-- ILinearPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearPatternFeatureData)
+- [ILinearPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearPatternFeatureData.html)
 
 ## See Also
 
+- `ILinearPatternFeatureData.GetD2AxisType`
+- `ILinearPatternFeatureData.IsDirection2Specified`
 - `ILinearPatternFeatureData.D2Axis`
 - `ILinearPatternFeatureData.D2ReverseDirection`
 - `ILinearPatternFeatureData.D2Spacing`
 - `ILinearPatternFeatureData.D2TotalInstances`
-- `ILinearPatternFeatureData.GetD2AxisType`
-- `ILinearPatternFeatureData.IsDirection2Specified`

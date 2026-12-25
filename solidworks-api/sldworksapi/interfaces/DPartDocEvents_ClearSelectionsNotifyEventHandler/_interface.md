@@ -1,20 +1,26 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_ClearSelectionsNotifyEventHandler
-inherits: null
-description: Notifies the user program when selections are cleared using
-Clear Selections
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - parts
-  - selections
-common_members: []
+deprecated: false
+since_version: 2007 SP0
+categories: [parts, selections]
 ---
 
 # DPartDocEvents_ClearSelectionsNotifyEventHandler
 
-Notifies the user program when selections are cleared using
-Clear Selections
-.
+Notifies the user program when selections are cleared using Clear Selections.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_ClearSelectionsNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swPartClearSelectionsNotify to register for this event.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

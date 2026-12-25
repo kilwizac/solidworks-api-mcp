@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDxfMultisheet_e
-description: DXF/DWG multisheets.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDxfMultisheet_e

@@ -3,25 +3,10 @@ type: method
 interface: IHemFeatureData
 member: GetEdgesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IHemFeatureData.Edges
-  - IHemFeatureData.ISetEdges
-keywords:
-  - getedgescount
-  - ihemfeaturedata
-  - hem
-  - feature
-  - data
-  - edges
-  - count
-  - int32
+since_version: 2001Plus SP1
+categories: [features, geometry]
 ---
 
 # IHemFeatureData.GetEdgesCount
@@ -33,9 +18,6 @@ Gets the number of edges for this hem.
 ```csharp
 System.Int32 GetEdgesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,11 +25,13 @@ Number of edges
 
 ## Remarks
 
-Call this method before calling
-IHemFeatureData::IGetEdges
-.
+Call this method before calling IHemFeatureData::IGetEdges.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## See Also
 
-- `IHemFeatureData.Edges`
 - `IHemFeatureData.ISetEdges`
+- `IHemFeatureData.Edges`

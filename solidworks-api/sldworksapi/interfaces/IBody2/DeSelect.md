@@ -3,22 +3,10 @@ type: method
 interface: IBody2
 member: DeSelect
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-  - selections
-related: []
-keywords:
-  - deselect
-  - ibody2
-  - body2
-  - de
-  - select
-  - boolean
+since_version: 2003 SP0
+categories: [documents, geometry, selections]
 ---
 
 # IBody2.DeSelect
@@ -30,10 +18,11 @@ Deselects this body.
 ```csharp
 System.Boolean DeSelect()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the body was deselected, false if it was not
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

@@ -3,38 +3,11 @@ type: property
 interface: IDesignTable
 member: AutoAddNewConfigs
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IDesignTable.AddRow
-  - IDesignTable.AutoAddNewParams
-  - IDesignTable.ColumnHidden
-  - IDesignTable.GetColumnCount
-  - IDesignTable.GetRowCount
-  - IDesignTable.GetStartColumnNumber
-  - IDesignTable.GetStartRowNumber
-  - IDesignTable.GetTotalColumnCount
-  - IDesignTable.GetTotalRowCount
-  - IDesignTable.GetVisibleColumnCount
-  - IDesignTable.GetVisibleLeftColumnNumber
-  - IDesignTable.GetVisibleRowCount
-  - IDesignTable.GetVisibleTopRowNumber
-  - IDesignTable.RowHidden
-keywords:
-  - autoaddnewconfigs
-  - idesigntable
-  - design
-  - table
-  - auto
-  - add
-  - new
-  - configs
-  - boolean
-readonly: null
+since_version: 2004 SP3
+categories: [documents]
+readonly: false
 ---
 
 # IDesignTable.AutoAddNewConfigs
@@ -46,9 +19,6 @@ Gets or sets whether to automatically add rows or columns to the design table wh
 ```csharp
 System.Boolean AutoAddNewConfigs {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -57,16 +27,17 @@ True to automatically add rows or columns, false to not
 ## Remarks
 
 You must call:
-IDesignTable::EditFeature
-before setting this property.
-IDesignTable::UpdateFeature
-after setting this property.
+- IDesignTable::EditFeature before setting this property.
+- IDesignTable::UpdateFeature after setting this property.
+
+## Availability
+
+SOLIDWORKS 2004 SP3 and later
 
 ## See Also
 
 - `IDesignTable.AddRow`
 - `IDesignTable.AutoAddNewParams`
-- `IDesignTable.ColumnHidden`
 - `IDesignTable.GetColumnCount`
 - `IDesignTable.GetRowCount`
 - `IDesignTable.GetStartColumnNumber`
@@ -77,4 +48,5 @@ after setting this property.
 - `IDesignTable.GetVisibleLeftColumnNumber`
 - `IDesignTable.GetVisibleRowCount`
 - `IDesignTable.GetVisibleTopRowNumber`
+- `IDesignTable.ColumnHidden`
 - `IDesignTable.RowHidden`

@@ -3,25 +3,11 @@ type: property
 interface: IFlatPatternFeatureData
 member: FixedFace
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - fixedface
-  - iflatpatternfeaturedata
-  - flat
-  - pattern
-  - feature
-  - data
-  - fixed
-  - face
-  - object
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IFlatPatternFeatureData.FixedFace
@@ -33,9 +19,6 @@ Obsolete. Superseded by IFlatPatternFeatureData::FixedFace2.
 ```csharp
 System.Object FixedFace {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,6 +26,8 @@ Fixed face
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later

@@ -3,29 +3,10 @@ type: method
 interface: ISurfExtrudeFeatureData
 member: GetTranslateSurface
 returns: System.Boolean
-parameters:
-  -
-    name: Fwd
-    type: System.Boolean
-    description: True gets the translate surface setting in the forward direction, false gets it in the reverse direction
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfExtrudeFeatureData.SetTranslateSurface
-keywords:
-  - gettranslatesurface
-  - isurfextrudefeaturedata
-  - surf
-  - extrude
-  - feature
-  - data
-  - translate
-  - surface
-  - fwd
-  - boolean
+since_version: 2001Plus SP1
+categories: [features]
 ---
 
 # ISurfExtrudeFeatureData.GetTranslateSurface
@@ -35,11 +16,9 @@ Gets the translate surface setting for this extruded surface.
 ## Signature
 
 ```csharp
-System.Boolean GetTranslateSurface( 
-   System.Boolean
-Fwd
-)
+System.Boolean GetTranslateSurface(System.Boolean Fwd)
 ```
+
 ## Parameters
 
 - `Fwd` (System.Boolean): True gets the translate surface setting in the forward direction, false gets it in the reverse direction
@@ -50,13 +29,15 @@ True if the translate surface setting is enabled, false if it is disabled
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- ISurfExtrudeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData)
+- [ISurfExtrudeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData.html)
 
 ## See Also
 

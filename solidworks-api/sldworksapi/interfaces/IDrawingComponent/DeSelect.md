@@ -3,23 +3,10 @@ type: method
 interface: IDrawingComponent
 member: DeSelect
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - selections
-related:
-  - IDrawingComponent.Select
-keywords:
-  - deselect
-  - idrawingcomponent
-  - drawing
-  - component
-  - de
-  - select
-  - boolean
+since_version: 2004 SP0
+categories: [drawings, selections]
 ---
 
 # IDrawingComponent.DeSelect
@@ -31,13 +18,14 @@ Deselects this drawing component.
 ```csharp
 System.Boolean DeSelect()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to remove the component from the selection list if it is selected, false if not
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

@@ -3,32 +3,10 @@ type: method
 interface: IGtol
 member: GetBelowFrameTextLineCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.DeleteBelowFrameTextAt
-  - IGtol.GetBelowFrameTextAt
-  - IGtol.InsertBelowFrameTextAt
-  - IGtol.SetBelowFrameTextAt
-keywords:
-  - frame
-  - see
-  - also
-  - iframe
-  - geometric
-  - tolerancing
-  - getbelowframetextlinecount
-  - igtol
-  - gtol
-  - below
-  - text
-  - line
-  - count
-  - int32
+since_version: 2018 SP0
+categories: [dimensions]
 ---
 
 # IGtol.GetBelowFrameTextLineCount
@@ -40,17 +18,18 @@ Gets the number of text lines in the below frame of this GTol.
 ```csharp
 System.Int32 GetBelowFrameTextLineCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of text lines in the below frame
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IGTol (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtol)
+- [IGTol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtol.html)
 
 ## See Also
 

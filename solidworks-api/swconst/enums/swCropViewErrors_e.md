@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCropViewErrors_e
-description: Errors when cropping views.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swCropViewErrors_e

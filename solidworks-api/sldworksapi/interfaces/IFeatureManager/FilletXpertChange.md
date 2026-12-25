@@ -3,48 +3,10 @@ type: method
 interface: IFeatureManager
 member: FilletXpertChange
 returns: Feature
-parameters:
-  -
-    name: Options
-    type: System.Int32
-    description: Feature fillet option as defined in swFeatureFilletOptions_e
-  -
-    name: R1
-    type: System.Double
-    description: Radius for uniform radius edge fillet
-  -
-    name: Ftyp
-    type: System.Int32
-    description: Type of fillet as defined in swFeatureFilletType_e
-  -
-    name: OverflowType
-    type: System.Int32
-    description: Control of fillet overflowing onto adjacent surfaces as defined in swFilletOverFlowType_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.FeatureFillet
-  - IFeatureManager.FilletXpertRemove
-keywords:
-  - fillets
-  - filletxpert
-  - filletxpertchange
-  - ifeaturemanager
-  - feature
-  - manager
-  - fillet
-  - xpert
-  - change
-  - options
-  - int32
-  - r1
-  - double
-  - ftyp
-  - overflow
-  - type
+since_version: 2007 SP0
+categories: [features]
 ---
 
 # IFeatureManager.FilletXpertChange
@@ -54,20 +16,9 @@ Changes the parameters on the selected filleted faces, regardless of whether the
 ## Signature
 
 ```csharp
-Feature FilletXpertChange( 
-   System.Int32
-Options
-,
-   System.Double
-R1
-,
-   System.Int32
-Ftyp
-,
-   System.Int32
-OverflowType
-)
+Feature FilletXpertChange(System.Int32 Options, System.Double R1, System.Int32 Ftyp, System.Int32 OverflowType)
 ```
+
 ## Parameters
 
 - `Options` (System.Int32): Feature fillet option as defined in swFeatureFilletOptions_e
@@ -78,6 +29,10 @@ OverflowType
 ## Return Value
 
 IFeature
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

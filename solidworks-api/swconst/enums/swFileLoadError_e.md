@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFileLoadError_e
-description: File load errors. Bitmask.
-member_count: 25
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 25
+categories: [constants]
 ---
 
 # swFileLoadError_e

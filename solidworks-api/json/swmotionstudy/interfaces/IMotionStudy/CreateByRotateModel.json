@@ -1,0 +1,69 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMotionStudy",
+  "member": "CreateByRotateModel",
+  "returns": "System.Boolean",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IMotionStudy.CreateByRotateModel",
+ "description": "Creates an animation that rotates the model.",
+ "signature": "System.Boolean CreateByRotateModel(System.Boolean DeleteExistingPath, System.Int32 Axis, System.Int32 RotationCount, System.Int32 Direction, System.Double Duration, System.Double StartTime)",
+ "parameters": [
+  {
+   "name": "DeleteExistingPath",
+   "type": "System.Boolean",
+   "description": "True to delete any existing animation sequences, false to not"
+  },
+  {
+   "name": "Axis",
+   "type": "System.Int32",
+   "description": "Axis about which to rotate the model as defined by swAnimatorAxisOfRotation_e"
+  },
+  {
+   "name": "RotationCount",
+   "type": "System.Int32",
+   "description": "Number of rotations"
+  },
+  {
+   "name": "Direction",
+   "type": "System.Int32",
+   "description": "Direction of rotation as defined by swAnimatorDirectionOfRotation_e"
+  },
+  {
+   "name": "Duration",
+   "type": "System.Double",
+   "description": "Length of time of the animation in seconds"
+  },
+  {
+   "name": "StartTime",
+   "type": "System.Double",
+   "description": "Time to start this animation (see Remarks)"
+  }
+ ],
+ "returns": "True if the animation is created, false if not",
+ "remarks": "If you have existing animation sequences, then the start time of this animation should account for the total time of all previous sequences. If this is a new animation sequence, set StartTime to 0 to start the animation immediately, or type a value to delay the start of the sequence.\n\nExample:\n\n' Precondition: Active document contains a part or an assembly.\n\nOption Explicit\n\nDim swApp As SldWorks.SldWorks\n\nDim swModel As SldWorks.ModelDoc2\n\nDim swModelDocExt As SldWorks.ModelDocExtension\n\nDim swMotionMgr As SwMotionStudy.MotionStudyManager\n\nDim swMotion As SwMotionStudy.MotionStudy\n\nDim boolstatus As Boolean\n\nSub main()\n\nSet swApp = Application.SldWorks\n\n'\n\nSet swModel = swApp.ActiveDoc\n\nSet swModelDocExt = swModel.Extension\n\nSet swMotionMgr = swModelDocExt.GetMotionStudyManager\n\n' Create a new motion study\n\nSet swMotion = swMotionMgr.CreateMotionStudy\n\n' Delete any existing animation sequences,\n\n' set the animation duration to 5 seconds, and play\n\n' the animation immediately when IMotionStudy::Play is called\n\nboolstatus = swMotion.CreateByRotateModel(True, swRotationAboutXAxis, 1, swRotationClockwise, 10, 0)\n\n' Play the animation\n\nswMotion.Play\n\nEnd Sub",
+ "examples": [
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (C#)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_CSharp.htm"
+  },
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (VB.NET)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_VBNET.htm"
+  },
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (VBA)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IMotionStudy.CreateByCollapse",
+  "IMotionStudy.CreateByExplode"
+ ]
+}

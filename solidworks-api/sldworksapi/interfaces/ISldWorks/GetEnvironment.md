@@ -3,31 +3,10 @@ type: method
 interface: ISldWorks
 member: GetEnvironment
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.IGetEnvironment
-keywords:
-  - getenvironment
-  - isldworks
-  - sld
-  - works
-  - environment
-  - object
-  - analyze
-  - text
-  - geometry
-  - gtol
-  - symbol
-  - vb
-  - net
-  - vba
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetEnvironment
@@ -39,9 +18,6 @@ Gets the IEnvironment object.
 ```csharp
 System.Object GetEnvironment()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -53,9 +29,9 @@ All numeric values returned from the IEnvironment object are relative to a unit 
 
 ## Examples
 
-- Analyze Text and Geometry in GTol Symbol (C#) (Analyze_Text_and_Geometry_in_GTol_Flat_Symbol_Example_CSharp.htm)
-- Analyze Text and Geometry in GTol Symbol (VB.NET) (Analyze_Text_and_Geometry_in_GTol_Flat_Symbol_Example_VBNET.htm)
-- Analyze Text and Geometry in GTol Symbol (VBA) (Analyze_Text_and_Geometry_in_GTol_Flat_Symbol_Example_VB.htm)
+- [Analyze Text and Geometry in GTol Symbol (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Analyze_Text_and_Geometry_in_GTol_Flat_Symbol_Example_CSharp.htm)
+- [Analyze Text and Geometry in GTol Symbol (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Analyze_Text_and_Geometry_in_GTol_Flat_Symbol_Example_VBNET.htm)
+- [Analyze Text and Geometry in GTol Symbol (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Analyze_Text_and_Geometry_in_GTol_Flat_Symbol_Example_VB.htm)
 
 ## See Also
 

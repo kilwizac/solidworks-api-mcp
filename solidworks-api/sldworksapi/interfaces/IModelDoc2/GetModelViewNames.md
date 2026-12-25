@@ -3,40 +3,10 @@ type: method
 interface: IModelDoc2
 member: GetModelViewNames
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ActiveView
-  - IModelDoc2.EnumModelViews
-  - IModelDoc2.GetFirstModelView
-  - IModelDoc2.GetModelViewCount
-  - IModelDoc2.IActiveView
-  - IModelDoc2.IGetFirstModelView
-  - IModelDoc2.IGetModelViewNames
-  - IModelDoc2.ModelViewManager
-  - IModelView
-keywords:
-  - model
-  - views
-  - see
-  - also
-  - imodelview
-  - imodelviewmanager
-  - interfaces
-  - names
-  - getmodelviewnames
-  - imodeldoc2
-  - doc2
-  - view
-  - object
-  - mode
-  - vba
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.GetModelViewNames
@@ -48,26 +18,27 @@ Gets a list containing the names of each model view in this document.
 ```csharp
 System.Object GetModelViewNames()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array containing the names of each model view in this document
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get View Mode Names for Model (VBA) (Get_View_Mode_Names_for_Model_Example_VB.htm)
+- [Get View Mode Names for Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_View_Mode_Names_for_Model_Example_VB.htm)
 
 ## See Also
 
-- `IModelDoc2.ActiveView`
-- `IModelDoc2.EnumModelViews`
-- `IModelDoc2.GetFirstModelView`
-- `IModelDoc2.GetModelViewCount`
-- `IModelDoc2.IActiveView`
-- `IModelDoc2.IGetFirstModelView`
-- `IModelDoc2.IGetModelViewNames`
 - `IModelDoc2.ModelViewManager`
+- `IModelDoc2.IActiveView`
+- `IModelDoc2.ActiveView`
+- `IModelDoc2.IGetModelViewNames`
+- `IModelDoc2.GetModelViewCount`
+- `IModelDoc2.IGetFirstModelView`
+- `IModelDoc2.GetFirstModelView`
+- `IModelDoc2.EnumModelViews`
 - `IModelView`

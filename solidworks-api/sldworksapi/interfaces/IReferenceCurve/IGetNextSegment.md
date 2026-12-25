@@ -3,27 +3,10 @@ type: method
 interface: IReferenceCurve
 member: IGetNextSegment
 returns: Edge
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - features
-related:
-  - IReferenceCurve.GetFirstSegment
-  - IReferenceCurve.GetNextSegment
-  - IReferenceCurve.GetSegmentCount
-  - IReferenceCurve.GetSegments
-  - IReferenceCurve.IGetFirstSegment
-  - IReferenceCurve.IGetSegments
-keywords:
-  - igetnextsegment
-  - ireferencecurve
-  - reference
-  - curve
-  - next
-  - segment
-  - edge
+categories: [features]
 ---
 
 # IReferenceCurve.IGetNextSegment
@@ -35,9 +18,6 @@ Gets the next curve segment in the reference curve feature.
 ```csharp
 Edge IGetNextSegment()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,9 +29,9 @@ Because edges returned by this method are not selectable; you should not call an
 
 ## See Also
 
-- `IReferenceCurve.GetFirstSegment`
 - `IReferenceCurve.GetNextSegment`
-- `IReferenceCurve.GetSegmentCount`
-- `IReferenceCurve.GetSegments`
+- `IReferenceCurve.GetFirstSegment`
 - `IReferenceCurve.IGetFirstSegment`
+- `IReferenceCurve.GetSegmentCount`
 - `IReferenceCurve.IGetSegments`
+- `IReferenceCurve.GetSegments`

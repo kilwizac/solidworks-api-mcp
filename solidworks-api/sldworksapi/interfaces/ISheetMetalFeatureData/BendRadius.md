@@ -3,26 +3,11 @@ type: property
 interface: ISheetMetalFeatureData
 member: BendRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - bend
-  - radius
-  - sheet
-  - metal
-  - see
-  - also
-  - isheetmetalfeaturedata
-  - bendradius
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2001 SP1
+categories: [features]
+readonly: false
 ---
 
 # ISheetMetalFeatureData.BendRadius
@@ -34,14 +19,16 @@ Gets or sets the sheet metal bend radius.
 ```csharp
 System.Double BendRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Value for the bend radius
 
+## Availability
+
+SOLIDWORKS 2001 SP1 and later
+
 ## Examples
 
-- ISheetMetalFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalFeatureData)
+- [ISheetMetalFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISheetMetalFeatureData.html)
+- [Change Bend Radius of Sheet Metal Part (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Bend_Radius_of_Sheet_Metal_Part_Example_VB.htm)

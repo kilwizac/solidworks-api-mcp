@@ -3,25 +3,11 @@ type: property
 interface: ILoftedBendsFeatureData
 member: Profiles
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILoftedBendsFeatureData.GetProfileCount
-  - ILoftedBendsFeatureData.IGetProfiles
-  - ILoftedBendsFeatureData.ISetProfiles
-keywords:
-  - profiles
-  - iloftedbendsfeaturedata
-  - lofted
-  - bends
-  - feature
-  - data
-  - object
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILoftedBendsFeatureData.Profiles
@@ -33,13 +19,14 @@ Gets or sets the profiles for this lofted bends feature.
 ```csharp
 System.Object Profiles {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of profiles for this lofted bends feature
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

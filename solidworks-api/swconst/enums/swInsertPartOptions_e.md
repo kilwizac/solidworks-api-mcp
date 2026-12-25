@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInsertPartOptions_e
-description: Part insertion options. Bitmask.
-member_count: 24
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 24
+categories: [constants]
 ---
 
 # swInsertPartOptions_e

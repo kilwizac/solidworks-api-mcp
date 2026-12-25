@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_DeleteSelectionPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user when the selection is deleted.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts",
-      "selections"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_DeleteSelectionPreNotifyEventHandler",
-  "description": "Pre-notifies the user when the selection is deleted.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_DeleteSelectionPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "parts",
+   "selections"
+  ]
+ },
+ "title": "DPartDocEvents_DeleteSelectionPreNotifyEventHandler",
+ "description": "Pre-notifies the user when the selection is deleted.",
+ "signature": "public delegate System.Int32 DPartDocEvents_DeleteSelectionPreNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "Returning S_false from your notification handler prevents deletion of the selected item.\n\nIf developing a COM application, use swPartDeleteSelectionPreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

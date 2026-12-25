@@ -3,25 +3,11 @@ type: property
 interface: IShutOffSurfaceFeatureData
 member: Knit
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IShutOffSurfaceFeatureData.LoopPatchType
-  - IShutOffSurfaceFeatureData.SetAllPatchTypes
-keywords:
-  - knit
-  - ishutoffsurfacefeaturedata
-  - shut
-  - off
-  - surface
-  - feature
-  - data
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IShutOffSurfaceFeatureData.Knit
@@ -33,19 +19,20 @@ Gets or sets whether to knit the patches in this shut-off surface feature.
 ```csharp
 System.Boolean Knit {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to knit the patches, false to not
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- IShutOffSurfaceFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShutOffSurfaceFeatureData)
+- [IShutOffSurfaceFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IShutOffSurfaceFeatureData.html)
 
 ## See Also
 
-- `IShutOffSurfaceFeatureData.LoopPatchType`
 - `IShutOffSurfaceFeatureData.SetAllPatchTypes`
+- `IShutOffSurfaceFeatureData.LoopPatchType`

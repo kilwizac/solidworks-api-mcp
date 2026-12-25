@@ -3,26 +3,10 @@ type: property
 interface: IMacroFeatureData
 member: CurrentConfiguration
 returns: Configuration
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - currentconfiguration
-  - imacrofeaturedata
-  - macro
-  - feature
-  - data
-  - current
-  - configuration
-  - cut
-  - body
-  - half
-  - using
-  - vba
+since_version: 2006 SP2
+categories: [features]
 readonly: true
 ---
 
@@ -35,14 +19,15 @@ Gets the macro feature configuration being rebuilt.
 ```csharp
 Configuration CurrentConfiguration {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Configuration being rebuilt
 
+## Availability
+
+SOLIDWORKS 2006 SP2 and later
+
 ## Examples
 
-- Cut Body in Half Using Macro Feature (VBA) (Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
+- [Cut Body in Half Using Macro Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)

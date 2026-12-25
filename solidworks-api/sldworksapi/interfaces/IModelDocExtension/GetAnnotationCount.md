@@ -3,32 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetAnnotationCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - dimensions
-  - ui
-related:
-  - IAnnotation
-  - IModelDocExtension.GetAnnotations
-  - IModelDocExtension.GetAnnotationsByType
-  - IView.GetAnnotationCount
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - number
-  - getannotationcount
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [core, dimensions, ui]
 ---
 
 # IModelDocExtension.GetAnnotationCount
@@ -40,9 +18,6 @@ Gets the number of annotations on this part.
 ```csharp
 System.Int32 GetAnnotationCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,13 +25,15 @@ Number of annotations
 
 ## Remarks
 
-Call this method before calling
-IModelDocExtension::IGetAnnotations
-.
+Call this method before calling IModelDocExtension::IGetAnnotations.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 
-- `IAnnotation`
 - `IModelDocExtension.GetAnnotations`
-- `IModelDocExtension.GetAnnotationsByType`
+- `IAnnotation`
 - `IView.GetAnnotationCount`
+- `IModelDocExtension.GetAnnotationsByType`

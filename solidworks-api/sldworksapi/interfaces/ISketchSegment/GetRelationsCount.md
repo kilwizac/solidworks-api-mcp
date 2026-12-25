@@ -3,22 +3,10 @@ type: method
 interface: ISketchSegment
 member: GetRelationsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchSegment.GetRelations
-keywords:
-  - relations
-  - getrelationscount
-  - isketchsegment
-  - sketch
-  - segment
-  - count
-  - int32
+since_version: 2004 SP0
+categories: [sketches]
 ---
 
 # ISketchSegment.GetRelationsCount
@@ -30,9 +18,6 @@ Gets the number of sketch relations for this sketch segment.
 ```csharp
 System.Int32 GetRelationsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,9 +25,11 @@ Number of sketch relations for this sketch segment
 
 ## Remarks
 
-Call this method before calling
-ISketchSegment::IGetRelations
-to get the size of the array for that method.
+Call this method before calling ISketchSegment::IGetRelations to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserPreferenceDoubleValue_e
-description: User-preference enumerators for system options and document properties.
-member_count: 220
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 220
+categories: [constants]
 ---
 
 # swUserPreferenceDoubleValue_e
@@ -67,7 +64,7 @@ User-preference enumerators for system options and document properties.
 | `swDetailingGtolFrameLineThicknessCustom` |  | See System Options and Document Properties. |
 | `swDetailingGtolLeaderLineThicknessCustom` |  | See System Options and Document Properties. |
 | `swDetailingHatchDensityLimit` |  | See System Options and Document Properties. |
-| `swDetailingLocationLabelFrameLineThicknessCustom` |  | See System Options and Document Properties . |
+| `swDetailingLocationLabelFrameLineThicknessCustom` |  | See System Options and Document Properties. |
 | `swDetailingLocationLabelPadding` |  | See System Options and Document Properties. |
 | `swDetailingLocationLabelStyleCustomSize` |  | See System Options and Document Properties. |
 | `swDetailingMaxAngularToleranceValue` |  | See System Options and Document Properties. |
@@ -237,3 +234,10 @@ User-preference enumerators for system options and document properties.
 | `swViewSelectorSpeed` |  | See System Options and Document Properties. |
 | `swViewTransitionHideShowComponent` |  | See System Options and Document Properties. |
 | `swViewTransitionIsolate` |  | See System Options and Document Properties. |
+
+## See Also
+
+- `swUserPreferenceStringListValue_e`
+- `swUserPreferenceStringValue_e`
+- `swUserPreferenceTextFormat_e`
+- `swUserPreferenceToggle_e`

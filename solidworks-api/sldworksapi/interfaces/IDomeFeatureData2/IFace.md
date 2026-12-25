@@ -3,23 +3,11 @@ type: property
 interface: IDomeFeatureData2
 member: IFace
 returns: Face2
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - iface
-  - idomefeaturedata2
-  - dome
-  - feature
-  - data2
-  - face
-  - face2
-readonly: null
+categories: [features, geometry]
+readonly: false
 ---
 
 # IDomeFeatureData2.IFace
@@ -31,10 +19,3 @@ Obsolete. Superseded by IDomeFeatureData2::Faces.
 ```csharp
 Face2 IFace {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

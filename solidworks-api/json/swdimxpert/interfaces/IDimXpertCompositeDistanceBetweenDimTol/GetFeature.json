@@ -1,0 +1,42 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertCompositeDistanceBetweenDimTol",
+  "member": "GetFeature",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IDimXpertCompositeDistanceBetweenDimTol.GetFeature",
+ "description": "Gets the feature to which this DimXpert composite distance-between dimension tolerance is applied.",
+ "signature": "System.Boolean GetFeature(out DimXpertFeature Feature, out swDimXpertDistanceFosUsage_e FosUsage)",
+ "parameters": [
+  {
+   "name": "Feature",
+   "type": "DimXpertFeature",
+   "description": "IDimXpertFeature"
+  },
+  {
+   "name": "FosUsage",
+   "type": "swDimXpertDistanceFosUsage_e",
+   "description": "Feature of size usage as defined in swDimXpertDistanceFosUsage_e"
+  }
+ ],
+ "returns": "True if the method call is successful; false otherwise",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get DimXpert Tolerance2 Example (VBA)",
+   "href": "Get_DimXpert_Tolerance2_Example_VB.htm"
+  },
+  {
+   "title": "Get DimXpert Tolerance2 Example (VB.NET)",
+   "href": "Get_DimXpert_Tolerance2_Example_VBNET.htm"
+  }
+ ],
+ "related": []
+}

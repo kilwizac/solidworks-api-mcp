@@ -3,25 +3,11 @@ type: property
 interface: ISimulationForceFeatureData
 member: LoadReferences
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - loadreferences
-  - isimulationforcefeaturedata
-  - simulation
-  - force
-  - feature
-  - data
-  - load
-  - references
-  - object
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationForceFeatureData.LoadReferences
@@ -33,10 +19,11 @@ Gets or sets the load references for this Force feature.
 ```csharp
 System.Object LoadReferences {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Load-bearing faces or edges
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

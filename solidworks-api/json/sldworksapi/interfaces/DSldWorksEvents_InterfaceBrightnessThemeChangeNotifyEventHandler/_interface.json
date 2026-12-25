@@ -1,17 +1,40 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_InterfaceBrightnessThemeChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies an add-in when the SOLIDWORKS background changes.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_InterfaceBrightnessThemeChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2016 SP1",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_InterfaceBrightnessThemeChangeNotifyEventHandler",
+ "description": "Notifies an add-in when the SOLIDWORKS background changes.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_InterfaceBrightnessThemeChangeNotifyEventHandler(System.Int32 ThemeType, ref System.Object Colors)",
+ "parameters": [
+  {
+   "name": "ThemeType",
+   "type": "System.Int32",
+   "description": "SOLIDWORKS background as defined in swInterfaceBrightnessTheme_e"
   },
-  "title": "DSldWorksEvents_InterfaceBrightnessThemeChangeNotifyEventHandler",
-  "description": "Notifies an add-in when the SOLIDWORKS background changes.",
-  "common_members": []
+  {
+   "name": "Colors",
+   "type": "System.Object",
+   "description": "Array of RGB (Red, Green, Blue) decimal values (see Remarks)"
+  }
+ ],
+ "returns": "",
+ "remarks": "The Colors array is indexed by swInterfaceBrightnessColor_e.\n\nTo get the SOLIDWORKS background:\n- theme, use ISwHtmlInterface::GetInterfaceBrightnessTheme.\n- theme and colors, ISldWorks::GetInterfaceBrightnessThemeColors.\n\nIf developing a C++ application, use swAppInterfaceBrightnessThemeChangeNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Add Shortcut Menus to Add-ins (VB.NET)",
+   "href": "Add_Shortcut_Menus_to_Add-ins_VBNET.htm"
+  },
+  {
+   "title": "Add Shortcut Menus to Add-ins (C#)",
+   "href": "Add_Shortcut_Menus_to_Add-ins_CSharp.htm"
+  }
+ ],
+ "related": []
 }

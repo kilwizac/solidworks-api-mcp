@@ -3,33 +3,10 @@ type: method
 interface: IFeatureManager
 member: InsertMoldShutOffSurface
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.InsertMoldCoreCavitySolids
-  - IFeatureManager.InsertMoldPartingLine
-  - IFeatureManager.InsertMoldPartingSurface
-  - IShutOffSurfaceFeatureData
-keywords:
-  - feature
-  - see
-  - also
-  - ifeature
-  - shut
-  - off
-  - surface
-  - mold
-  - tools
-  - surfaces
-  - ishutoffsurfacefeaturedata
-  - insertmoldshutoffsurface
-  - ifeaturemanager
-  - manager
-  - insert
+since_version: 2004 SP0
+categories: [features]
 ---
 
 # IFeatureManager.InsertMoldShutOffSurface
@@ -41,17 +18,18 @@ Inserts the mold shut-off surface feature.
 ```csharp
 Feature InsertMoldShutOffSurface()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IFeature object
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
+- `IShutOffSurfaceFeatureData`
 - `IFeatureManager.InsertMoldCoreCavitySolids`
 - `IFeatureManager.InsertMoldPartingLine`
 - `IFeatureManager.InsertMoldPartingSurface`
-- `IShutOffSurfaceFeatureData`

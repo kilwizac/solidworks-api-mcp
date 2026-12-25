@@ -3,30 +3,10 @@ type: method
 interface: IModelDocExtension
 member: StartFormatPainter
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.ApplyFormatPainterToAll
-  - IModelDocExtension.StopFormatPainter
-keywords:
-  - format
-  - painter
-  - annotation
-  - see
-  - also
-  - iannotation
-  - startformatpainter
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - start
-  - void
+since_version: 2009 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.StartFormatPainter
@@ -38,13 +18,10 @@ Starts the Format Painter.
 ```csharp
 void StartFormatPainter()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

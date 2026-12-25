@@ -3,26 +3,10 @@ type: property
 interface: IVariableFilletFeatureData2
 member: FilletEdgeCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IVariableFilletFeatureData2.GetFilletEdgeAtIndex
-  - IVariableFilletFeatureData2.IGetFilletEdgeAtIndex
-keywords:
-  - filletedgecount
-  - ivariablefilletfeaturedata2
-  - variable
-  - fillet
-  - feature
-  - data2
-  - edge
-  - count
-  - int32
+since_version: 2001Plus SP0
+categories: [features, geometry]
 readonly: true
 ---
 
@@ -35,9 +19,6 @@ Gets the number of edges to fillet.
 ```csharp
 System.Int32 FilletEdgeCount {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +26,11 @@ Number of edges to fillet
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

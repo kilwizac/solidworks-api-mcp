@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBoundingBoxOptions_e
-description: Bounding box options. Bitmask.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swBoundingBoxOptions_e

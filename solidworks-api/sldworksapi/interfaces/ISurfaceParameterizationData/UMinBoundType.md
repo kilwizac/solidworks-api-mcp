@@ -3,28 +3,10 @@ type: property
 interface: ISurfaceParameterizationData
 member: UMinBoundType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISurfaceParameterizationData.UMin
-keywords:
-  - uminboundtype
-  - isurfaceparameterizationdata
-  - surface
-  - parameterization
-  - data
-  - min
-  - bound
-  - type
-  - int32
-  - spline
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -37,19 +19,20 @@ Gets the behavior at the start of the U range.
 ```csharp
 System.Int32 UMinBoundType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of behavior as defined in swBoundType_e
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Get B-Spline Surface Parameterization Data (C#) (Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm)
-- Get B-Spline Surface Parameterization Data (VB.NET) (Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm)
-- Get B-Spline Surface Parameterization Data (VBA) (Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm)
+- [Get B-Spline Surface Parameterization Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm)
+- [Get B-Spline Surface Parameterization Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm)
+- [Get B-Spline Surface Parameterization Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm)
 
 ## See Also
 

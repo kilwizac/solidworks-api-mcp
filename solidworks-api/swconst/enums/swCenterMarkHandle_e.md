@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCenterMarkHandle_e
-description: Direction of center mark handle.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swCenterMarkHandle_e

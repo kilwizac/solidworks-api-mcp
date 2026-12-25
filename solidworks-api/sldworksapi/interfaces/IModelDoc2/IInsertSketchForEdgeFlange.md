@@ -3,53 +3,10 @@ type: method
 interface: IModelDoc2
 member: IInsertSketchForEdgeFlange
 returns: Feature
-parameters:
-  -
-    name: FlangeEdge
-    type: Edge
-    description: Edge to which to apply flange
-  -
-    name: DAngle
-    type: System.Double
-    description: Angle of flange
-  -
-    name: FlipDir
-    type: System.Boolean
-    description: True reverses the offset direction of the flange, false does not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - geometry
-  - sketches
-  - ui
-related:
-  - IModelDoc2.InsertSheetMetalMiterFlange
-keywords:
-  - edge
-  - flanges
-  - see
-  - iedgeflangefeaturedata
-  - sheet
-  - metal
-  - also
-  - isheetmetalfeaturedata
-  - feature
-  - ifeature
-  - flange
-  - iinsertsketchforedgeflange
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - sketch
-  - angle
-  - double
-  - flip
-  - dir
-  - boolean
+since_version: 2001Plus SP0
+categories: [core, documents, geometry, sketches, ui]
 ---
 
 # IModelDoc2.IInsertSketchForEdgeFlange
@@ -59,17 +16,9 @@ Inserts a sketch for IFeatureManager::InsertSheetMetalEdgeFlange2 in this sheet 
 ## Signature
 
 ```csharp
-Feature IInsertSketchForEdgeFlange( 
-   Edge
-FlangeEdge
-,
-   System.Double
-DAngle
-,
-   System.Boolean
-FlipDir
-)
+Feature IInsertSketchForEdgeFlange(Edge FlangeEdge, System.Double DAngle, System.Boolean FlipDir)
 ```
+
 ## Parameters
 
 - `FlangeEdge` (Edge): Edge to which to apply flange
@@ -82,9 +31,11 @@ Sketch for the edge flagne, returned as a feature
 
 ## Remarks
 
-After calling this method, you must create the profile for the flange on the appropriate plane. After creating the profile, call
-IFeatureManager::InsertSheetMetalEdgeFlange2
-to create the flange.
+After calling this method, you must create the profile for the flange on the appropriate plane. After creating the profile, call IFeatureManager::InsertSheetMetalEdgeFlange2 to create the flange.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

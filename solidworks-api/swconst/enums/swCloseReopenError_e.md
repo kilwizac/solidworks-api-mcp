@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCloseReopenError_e
-description: Close and reopen errors.
-member_count: 15
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 15
+categories: [constants]
 ---
 
 # swCloseReopenError_e

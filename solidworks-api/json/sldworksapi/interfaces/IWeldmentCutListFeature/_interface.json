@@ -1,35 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IWeldmentCutListFeature",
-    "inherits": null,
-    "description": "Allows access to a weldment cut list feature.",
-    "member_count": 10,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "Configuration",
-      "GetFeature",
-      "GetReferencedModelName",
-      "GetTableAnnotationCount",
-      "GetTableAnnotations",
-      "IGetTableAnnotations",
-      "KeepCurrentItemNumbers",
-      "KeepMissingItems"
-    ]
-  },
-  "title": "IWeldmentCutListFeature",
-  "description": "Allows access to a weldment cut list feature.",
-  "common_members": [
-    "Configuration",
-    "GetFeature",
-    "GetReferencedModelName",
-    "GetTableAnnotationCount",
-    "GetTableAnnotations",
-    "IGetTableAnnotations",
-    "KeepCurrentItemNumbers",
-    "KeepMissingItems"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IWeldmentCutListFeature",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IWeldmentCutListFeature",
+ "description": "Allows access to a weldment cut list feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Weldment Cut List Feature and Annotations (VBA)",
+   "href": "Get_Weldment_Cut-list_Feature_and_Annotations_Example_VB.htm"
+  },
+  {
+   "title": "Get Weldment Cut List Feature and Annotations (VB.NET)",
+   "href": "Get_Weldment_Cut-list_Feature_and_Annotations_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Weldment Cut List Feature and Annotations (C#)",
+   "href": "Get_Weldment_Cut-list_Feature_and_Annotations_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertWeldmentCutList",
+  "IWeldmentCutListAnnotation",
+  "IFeatureManager.InsertWeldmentCutList2"
+ ],
+ "accessors": [
+  "IFeature.GetSpecificFeature2",
+  "IWeldmentCutListAnnotation.WeldmentCutListFeature"
+ ]
 }

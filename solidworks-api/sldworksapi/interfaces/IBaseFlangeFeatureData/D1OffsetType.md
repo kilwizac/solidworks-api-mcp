@@ -3,26 +3,11 @@ type: property
 interface: IBaseFlangeFeatureData
 member: D1OffsetType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related:
-  - IBaseFlangeFeatureData.D2OffsetType
-keywords:
-  - d1offsettype
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - d1
-  - offset
-  - type
-  - int32
-readonly: null
+since_version: 2001 SP2
+categories: [features]
+readonly: false
 ---
 
 # IBaseFlangeFeatureData.D1OffsetType
@@ -34,13 +19,14 @@ Obsolete. Superseded by IBaseFlangeFeatureData::D1EndConditionType.
 ```csharp
 System.Int32 D1OffsetType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Offset type as defined in swFlangeOffsetTypes_e
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

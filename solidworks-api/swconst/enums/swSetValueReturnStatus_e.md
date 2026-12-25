@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSetValueReturnStatus_e
-description: Return values for attempting to set the value of a parameter.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swSetValueReturnStatus_e

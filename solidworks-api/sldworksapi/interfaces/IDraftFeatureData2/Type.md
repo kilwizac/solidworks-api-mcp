@@ -3,21 +3,11 @@ type: property
 interface: IDraftFeatureData2
 member: Type
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - type
-  - idraftfeaturedata2
-  - draft
-  - feature
-  - data2
-  - int32
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IDraftFeatureData2.Type
@@ -29,14 +19,15 @@ Gets the type of draft feature.
 ```csharp
 System.Int32 Type {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of draft feature as defined in swDraftType_e
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- IDraftFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDraftFeatureData2)
+- [IDraftFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDraftFeatureData2.html)

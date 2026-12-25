@@ -3,28 +3,10 @@ type: method
 interface: IDimension
 member: IsDesignTableDimension
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-related:
-  - IDesignTable
-  - IDimension.DrivenState
-keywords:
-  - design
-  - tables
-  - see
-  - also
-  - idesigntable
-  - dimensions
-  - dimension
-  - idimension
-  - isdesigntabledimension
-  - table
-  - boolean
+since_version: 2008 SP2
+categories: [dimensions, documents]
 ---
 
 # IDimension.IsDesignTableDimension
@@ -36,15 +18,16 @@ Gets whether this dimension is driven by a design table.
 ```csharp
 System.Boolean IsDesignTableDimension()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the dimension is driven by a design table, false if not
 
+## Availability
+
+SOLIDWORKS 2008 SP2 and later
+
 ## See Also
 
-- `IDesignTable`
 - `IDimension.DrivenState`
+- `IDesignTable`

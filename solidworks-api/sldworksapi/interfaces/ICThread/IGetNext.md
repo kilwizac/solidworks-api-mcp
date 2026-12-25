@@ -3,22 +3,10 @@ type: method
 interface: ICThread
 member: IGetNext
 returns: CThread
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICThread.GetNext
-  - IView.GetFirstCThread
-  - IView.IGetFirstCThread
-keywords:
-  - igetnext
-  - icthread
-  - ic
-  - thread
-  - next
+categories: [dimensions]
 ---
 
 # ICThread.IGetNext
@@ -30,9 +18,6 @@ Gets the next cosmetic thread.
 ```csharp
 CThread IGetNext()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

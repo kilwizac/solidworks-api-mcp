@@ -3,26 +3,11 @@ type: property
 interface: IGussetFeatureData
 member: ProfileType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - profiletype
-  - igussetfeaturedata
-  - gusset
-  - feature
-  - data
-  - profile
-  - type
-  - int32
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IGussetFeatureData.ProfileType
@@ -34,16 +19,17 @@ Gets or sets the type of profile for this gusset feature.
 ```csharp
 System.Int32 ProfileType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of profile as defined in swGussetProfileType_e
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- Get Gusset Feature Data (C#) (Get_Gusset_Feature_Data_Example_CSharp.htm)
-- Get Gusset Feature Data (VB.NET) (Get_Gusset_Feature_Data_Example_VBNET.htm)
-- Get Gusset Feature Data (VBA) (Get_Gusset_Feature_Data_Example_VB.htm)
+- [Get Gusset Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Gusset_Feature_Data_Example_CSharp.htm)
+- [Get Gusset Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Gusset_Feature_Data_Example_VBNET.htm)
+- [Get Gusset Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Gusset_Feature_Data_Example_VB.htm)

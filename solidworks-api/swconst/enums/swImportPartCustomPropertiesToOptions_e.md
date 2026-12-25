@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImportPartCustomPropertiesToOptions_e
-description: Derived part custom properties import options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swImportPartCustomPropertiesToOptions_e

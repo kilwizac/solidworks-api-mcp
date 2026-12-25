@@ -1,27 +1,34 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICornerManagementFolder",
-    "inherits": null,
-    "description": "Allows access to a corner management folder in a structure system.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "GetFeature",
-      "GetStructureSystemFolder",
-      "GetTreatmentGroupFolderCount",
-      "GetTreatmentGroupFolders"
-    ]
-  },
-  "title": "ICornerManagementFolder",
-  "description": "Allows access to a corner management folder in a structure system.",
-  "common_members": [
-    "GetFeature",
-    "GetStructureSystemFolder",
-    "GetTreatmentGroupFolderCount",
-    "GetTreatmentGroupFolders"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICornerManagementFolder",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2023 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ICornerManagementFolder",
+ "description": "Allows access to a corner management folder in a structure system.",
+ "remarks": "A Corner Management folder is automatically created in the FeatureManager design tree when a structure system is created.\n\nFor more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Corner Management topic.",
+ "examples": [
+  {
+   "title": "Access Structure System Corner Treatments (VBA)",
+   "href": "Access_Structure_System_Corner_Treatments_Example_VB.htm"
+  },
+  {
+   "title": "Access Structure System Corner Treatments (VB.NET)",
+   "href": "Access_Structure_System_Corner_Treatments_Example_VB.htm"
+  },
+  {
+   "title": "Access Structure System Corner Treatments (C#)",
+   "href": "Access_Structure_System_Corner_Treatments__Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeatureManager.GetCornerManagementFolders",
+  "IFeature.GetSpecificFeature2"
+ ]
 }

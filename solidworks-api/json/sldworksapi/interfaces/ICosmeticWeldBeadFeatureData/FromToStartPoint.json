@@ -1,49 +1,31 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ICosmeticWeldBeadFeatureData",
-    "member": "FromToStartPoint",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ICosmeticWeldBeadFeatureData.FromToReverse",
-      "ICosmeticWeldBeadFeatureData.FromToWeldLength"
-    ],
-    "keywords": [
-      "fromtostartpoint",
-      "icosmeticweldbeadfeaturedata",
-      "cosmetic",
-      "weld",
-      "bead",
-      "feature",
-      "data",
-      "start",
-      "point",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "ICosmeticWeldBeadFeatureData.FromToStartPoint",
-  "description": "Gets or sets the position of the first weld bead with respect to the end of the selected face or edge.",
-  "signature": "System.Double FromToStartPoint {get; set;}",
-  "parameters": [],
-  "returns": "Position of the first weld bead (see Remarks )",
-  "remarks": "This property is valid only if\nICosmeticWeldBeadFeatureData::FromToLength\nis true.",
-  "examples": [
-    {
-      "title": "ICosmeticWeldBeadFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ICosmeticWeldBeadFeatureData",
+  "member": "FromToStartPoint",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2013 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ICosmeticWeldBeadFeatureData.FromToReverse",
-    "ICosmeticWeldBeadFeatureData.FromToWeldLength"
-  ]
+  "readonly": false
+ },
+ "title": "ICosmeticWeldBeadFeatureData.FromToStartPoint",
+ "description": "Gets or sets the position of the first weld bead with respect to the end of the selected face or edge.",
+ "signature": "System.Double FromToStartPoint {get; set;}",
+ "parameters": [],
+ "returns": "Position of the first weld bead (see Remarks)",
+ "remarks": "This property is valid only if ICosmeticWeldBeadFeatureData::FromToLength is true.",
+ "examples": [
+  {
+   "title": "ICosmeticWeldBeadFeatureData",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFeatureData.html"
+  }
+ ],
+ "related": [
+  "ICosmeticWeldBeadFeatureData.FromToReverse",
+  "ICosmeticWeldBeadFeatureData.FromToWeldLength"
+ ]
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFlangePositionTypes_e
-description: Position types for sheet metal edge flanges.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swFlangePositionTypes_e

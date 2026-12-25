@@ -3,20 +3,10 @@ type: method
 interface: IDesignTable
 member: EditTable
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - edittable
-  - idesigntable
-  - design
-  - table
-  - edit
-  - void
+categories: [documents]
 ---
 
 # IDesignTable.EditTable
@@ -28,10 +18,3 @@ Obsolete. Superseded by IDesignTable::EditTable2.
 ```csharp
 void EditTable()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

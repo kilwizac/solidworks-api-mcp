@@ -3,21 +3,10 @@ type: method
 interface: ITaskpaneView
 member: HideView
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ITaskpaneView.ShowView
-keywords:
-  - hideview
-  - itaskpaneview
-  - taskpane
-  - view
-  - hide
-  - boolean
+since_version: 2006 SP0
+categories: [ui]
 ---
 
 # ITaskpaneView.HideView
@@ -29,13 +18,14 @@ Hides the application-level tab on the Task Pane.
 ```csharp
 System.Boolean HideView()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the application-level tab is hidden, false if not
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

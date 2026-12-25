@@ -3,24 +3,11 @@ type: property
 interface: IAppearanceSetting
 member: RoundSharpEdges
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - ui
-related: []
-keywords:
-  - roundsharpedges
-  - iappearancesetting
-  - appearance
-  - setting
-  - round
-  - sharp
-  - edges
-  - double
-readonly: null
+since_version: 2016 SP0
+categories: [geometry, ui]
+readonly: false
 ---
 
 # IAppearanceSetting.RoundSharpEdges
@@ -32,9 +19,6 @@ Gets or sets the value by which to round sharp edges when rendering a model usin
 ```csharp
 System.Double RoundSharpEdges {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,5 +27,9 @@ Value by which to round sharp edges
 ## Remarks
 
 This method:
-is only available when a ray-trace rendering engine is loaded.
-does not change model geometry.
+- is only available when a ray-trace rendering engine is loaded.
+- does not change model geometry.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later

@@ -3,26 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: RightHanded
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IThreadFeatureData.MultipleStart
-  - IThreadFeatureData.TrimEndFace
-  - IThreadFeatureData.TrimStartFace
-keywords:
-  - righthanded
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - right
-  - handed
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.RightHanded
@@ -34,17 +19,18 @@ Gets or sets how the thread is wound in this thread feature.
 ```csharp
 System.Boolean RightHanded {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the thread is wound clockwise (default), false if counter clockwise
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)
 
 ## See Also
 

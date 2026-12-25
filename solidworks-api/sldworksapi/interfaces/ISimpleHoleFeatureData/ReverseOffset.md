@@ -3,24 +3,11 @@ type: property
 interface: ISimpleHoleFeatureData
 member: ReverseOffset
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reverseoffset
-  - isimpleholefeaturedata
-  - simple
-  - hole
-  - feature
-  - data
-  - reverse
-  - offset
-  - boolean
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # ISimpleHoleFeatureData.ReverseOffset
@@ -32,10 +19,3 @@ Obsolete. Superseded by ISimpleHoleFeatureData2::ReverseOffset.
 ```csharp
 System.Boolean ReverseOffset {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

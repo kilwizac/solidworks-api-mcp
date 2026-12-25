@@ -3,28 +3,11 @@ type: property
 interface: IDimXpertManager
 member: TreeDisplay
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - treedisplay
-  - idimxpertmanager
-  - dim
-  - xpert
-  - manager
-  - tree
-  - display
-  - int32
-  - dimxpertmanager
-  - info
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2010 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IDimXpertManager.TreeDisplay
@@ -36,9 +19,6 @@ Gets the organization of the DimXpertManager tab information: by annotation, by 
 ```csharp
 System.Int32 TreeDisplay {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,7 +28,11 @@ Type of tree display as defined in swDimXpertTreeDisplay_e
 
 This property corresponds to a Tree Display menu item when the right-mouse-button is clicked on a schema in the DimXpertManager tab.
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Get DimXpertManager Info (VBA) (Get_DimXpertManager_Info_Example_VB.htm)
-- Get DimXpertManager Info (VB.NET) (Get_DimXpertManager_Info_Example_VBNET.htm)
+- [Get DimXpertManager Info (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpertManager_Info_Example_VB.htm)
+- [Get DimXpertManager Info (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpertManager_Info_Example_VBNET.htm)

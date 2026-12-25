@@ -3,20 +3,10 @@ type: method
 interface: ISwOLEObject
 member: Refresh
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - refresh
-  - iswoleobject
-  - sw
-  - ole
-  - object
-  - void
+since_version: 2006 SP0
+categories: [documents]
 ---
 
 # ISwOLEObject.Refresh
@@ -28,10 +18,7 @@ Refreshes the data (i.e., reloads the data from the external file in case it was
 ```csharp
 void Refresh()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2006 SP0 and later

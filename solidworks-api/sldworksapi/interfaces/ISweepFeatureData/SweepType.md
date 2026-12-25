@@ -3,21 +3,10 @@ type: property
 interface: ISweepFeatureData
 member: SweepType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - sweeptype
-  - isweepfeaturedata
-  - sweep
-  - feature
-  - data
-  - type
-  - int32
+since_version: 2018 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -30,10 +19,14 @@ Gets the type of this sweep feature.
 ```csharp
 System.Int32 SweepType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Sweep type as defined in swFeatureNameID_e : swFmSweep (swept boss) swFmSweepCut (swept cut) swRefSurface (swept surface)
+Sweep type as defined in swFeatureNameID_e:
+- swFmSweep (swept boss)
+- swFmSweepCut (swept cut)
+- swRefSurface (swept surface)
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later

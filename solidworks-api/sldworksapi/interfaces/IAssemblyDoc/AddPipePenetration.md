@@ -3,26 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: AddPipePenetration
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - IAssemblyDoc.AddPipingFitting
-keywords:
-  - piping
-  - penetration
-  - addpipepenetration
-  - iassemblydoc
-  - assembly
-  - doc
-  - add
-  - pipe
-  - int32
+since_version: 1999
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.AddPipePenetration
@@ -34,9 +18,6 @@ Penetrates the adjacent fitting or pipe with the pipe that ends at the selected 
 ```csharp
 System.Int32 AddPipePenetration()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,6 +26,10 @@ Indicates the success or failure of the operation as defined in swPipingPenetrat
 ## Remarks
 
 If the routing DLL is not available, then COM returns ITF_E_ROUTINGNOTLOADED.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 

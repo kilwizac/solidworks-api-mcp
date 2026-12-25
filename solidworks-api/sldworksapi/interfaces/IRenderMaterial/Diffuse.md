@@ -3,20 +3,11 @@ type: property
 interface: IRenderMaterial
 member: Diffuse
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - diffuse
-  - irendermaterial
-  - render
-  - material
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.Diffuse
@@ -28,9 +19,6 @@ Gets or sets the intensity of a light source illuminating a surface from all dir
 ```csharp
 System.Double Diffuse {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,3 +27,7 @@ Intensity of a light source illuminating a surface from all directions without a
 ## Remarks
 
 The appearance should contain an ambient light.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

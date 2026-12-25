@@ -3,22 +3,11 @@ type: property
 interface: IDragOperator
 member: IsRelaxationEval
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - isrelaxationeval
-  - idragoperator
-  - drag
-  - operator
-  - relaxation
-  - eval
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [assemblies]
+readonly: false
 ---
 
 # IDragOperator.IsRelaxationEval
@@ -30,10 +19,11 @@ Gets or sets the relaxation evaluation.
 ```csharp
 System.Boolean IsRelaxationEval {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True for relaxation evaluation, false for standard evaluation
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

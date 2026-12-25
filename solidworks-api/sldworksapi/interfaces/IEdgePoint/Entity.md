@@ -3,21 +3,11 @@ type: property
 interface: IEdgePoint
 member: Entity
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - entity
-  - iedgepoint
-  - edge
-  - point
-  - object
-readonly: null
+since_version: 2004 SP0
+categories: [documents, geometry]
+readonly: false
 ---
 
 # IEdgePoint.Entity
@@ -29,10 +19,11 @@ Gets or sets edge or reference curve on which the point is located.
 ```csharp
 System.Object Entity {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Edge or reference curve
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later

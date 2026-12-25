@@ -3,27 +3,10 @@ type: property
 interface: IDrawingComponent
 member: Name
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - name
-  - idrawingcomponent
-  - drawing
-  - component
-  - string
-  - hide
-  - components
-  - vba
-  - put
-  - assembly
-  - view
-  - different
-  - layers
+since_version: 2004 SP0
+categories: [drawings]
 readonly: true
 ---
 
@@ -36,15 +19,16 @@ Gets the name of the drawing component.
 ```csharp
 System.String Name {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of the drawing component
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Hide Drawing Components (VBA) (Hide_Drawing_Components_Example_VB.htm)
-- Put Assembly Components in Drawing View on Different Layers (VBA) (Put_Assembly_Components_in_Drawing_View_on_Different_Layers_Example_VB.htm)
+- [Hide Drawing Components (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Hide_Drawing_Components_Example_VB.htm)
+- [Put Assembly Components in Drawing View on Different Layers (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Put_Assembly_Components_in_Drawing_View_on_Different_Layers_Example_VB.htm)

@@ -1,0 +1,33 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwAddin",
+  "member": "ConnectToSW",
+  "returns": "System.Boolean",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwAddin.ConnectToSW",
+ "description": "Calls this method when the add-in is loaded.",
+ "signature": "System.Boolean ConnectToSW(System.Object ThisSW, System.Int32 Cookie)",
+ "parameters": [
+  {
+   "name": "ThisSW",
+   "type": "System.Object",
+   "description": "Pointer to the SldWorks Dispatch object"
+  },
+  {
+   "name": "Cookie",
+   "type": "System.Int32",
+   "description": "Add-in ID"
+  }
+ ],
+ "returns": "True if the add-in connected successfully, false if not",
+ "remarks": "When this method is called, add all required items for this add-in to the SOLIDWORKS user interface (for example, menus and toolbars) and set the event handler.\n\nISldWorks::ExitApp does not work if called from within this method.",
+ "examples": [],
+ "related": []
+}

@@ -1,0 +1,26 @@
+{
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_AddDependencyNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP3",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_AddDependencyNotifyEventHandler",
+ "description": "Fired when the part references the specified document for the first time.",
+ "signature": "public delegate System.Int32 DPartDocEvents_AddDependencyNotifyEventHandler(System.String PathName)",
+ "parameters": [
+  {
+   "name": "PathName",
+   "type": "System.String",
+   "description": "The full name and path of the newly referenced document."
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartAddDependencyNotify to register for this notification.",
+ "examples": [],
+ "related": []
+}

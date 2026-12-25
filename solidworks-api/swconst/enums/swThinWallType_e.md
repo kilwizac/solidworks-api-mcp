@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swThinWallType_e
-description: Thin wall types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swThinWallType_e

@@ -3,25 +3,11 @@ type: property
 interface: IRibFeatureData
 member: RefSketchIndex
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - refsketchindex
-  - iribfeaturedata
-  - rib
-  - feature
-  - data
-  - ref
-  - sketch
-  - index
-  - int32
-readonly: null
+categories: [features, sketches]
+readonly: false
 ---
 
 # IRibFeatureData.RefSketchIndex
@@ -33,10 +19,3 @@ Obsolete. Superseded by IRibFeatureData2::RefSketchIndex.
 ```csharp
 System.Int32 RefSketchIndex {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

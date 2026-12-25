@@ -3,32 +3,10 @@ type: method
 interface: IParagraphs
 member: SetFormatting
 returns: System.Boolean
-parameters:
-  -
-    name: Paragraphspacing
-    type: System.Double
-    description: Paragraph spacing
-  -
-    name: LineSpacing
-    type: System.Double
-    description: Line spacing
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IParagraphs.GetFormatting
-keywords:
-  - setformatting
-  - iparagraphs
-  - paragraphs
-  - formatting
-  - paragraphspacing
-  - double
-  - line
-  - spacing
-  - boolean
+since_version: 2016 SP0
+categories: [dimensions]
 ---
 
 # IParagraphs.SetFormatting
@@ -38,14 +16,9 @@ Sets the formatting of the current paragraph.
 ## Signature
 
 ```csharp
-System.Boolean SetFormatting( 
-   System.Double
-Paragraphspacing
-,
-   System.Double
-LineSpacing
-)
+System.Boolean SetFormatting(System.Double Paragraphspacing, System.Double LineSpacing)
 ```
+
 ## Parameters
 
 - `Paragraphspacing` (System.Double): Paragraph spacing
@@ -57,16 +30,17 @@ True if successful, false if not
 
 ## Remarks
 
-Before calling this method, set the current paragraph using
-IParagraphs::CurrentParagraph
-.
-After calling this method, call
-IParagraphs::UpdateParagraph
-to update the model.
+Before calling this method, set the current paragraph using IParagraphs::CurrentParagraph.
+
+After calling this method, call IParagraphs::UpdateParagraph to update the model.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- IParagraphs (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IParagraphs)
+- [IParagraphs](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IParagraphs.html)
 
 ## See Also
 

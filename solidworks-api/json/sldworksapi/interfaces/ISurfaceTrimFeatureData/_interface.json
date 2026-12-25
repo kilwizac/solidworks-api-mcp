@@ -1,35 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISurfaceTrimFeatureData",
-    "inherits": null,
-    "description": "Allows access to a surface trim feature.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "GetPiecesToKeepCount",
-      "GetTrimToolsCount",
-      "GetType",
-      "IAccessSelections",
-      "IGetPiecesToKeep",
-      "IGetTrimTools",
-      "ISetPiecesToKeep"
-    ]
-  },
-  "title": "ISurfaceTrimFeatureData",
-  "description": "Allows access to a surface trim feature.",
-  "common_members": [
-    "AccessSelections",
-    "GetPiecesToKeepCount",
-    "GetTrimToolsCount",
-    "GetType",
-    "IAccessSelections",
-    "IGetPiecesToKeep",
-    "IGetTrimTools",
-    "ISetPiecesToKeep"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISurfaceTrimFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ISurfaceTrimFeatureData",
+ "description": "Allows access to a surface trim feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Trimmed Surface Feature (VBA)",
+   "href": "Create_Trimmed_Surface_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Create Trimmed Surface Feature (VB.NET)",
+   "href": "Create_Trimmed_Surface_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Trimmed Surface Feature (C#)",
+   "href": "Create_Trimmed_Surface_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.PostTrimSurface",
+  "IFeatureManager.PreTrimSurface",
+  "IFeatureManager.SolidForTrim"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

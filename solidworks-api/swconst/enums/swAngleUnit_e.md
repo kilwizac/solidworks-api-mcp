@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAngleUnit_e
-description: Angle unit types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swAngleUnit_e

@@ -3,37 +3,10 @@ type: method
 interface: IView
 member: GetFaceHatches
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - geometry
-  - ui
-related:
-  - IModelDoc2.InsertHatchedFace
-  - IView.GetFaceHatchCount
-  - IView.IGetFaceHatches
-  - IView.ScaleHatchPattern
-keywords:
-  - face
-  - hatch
-  - see
-  - ifacehatch
-  - drawing
-  - views
-  - also
-  - iview
-  - hatches
-  - view
-  - hatching
-  - getfacehatches
-  - object
-  - data
-  - vb
-  - net
-  - vba
+since_version: 2003 SP0
+categories: [drawings, geometry, ui]
 ---
 
 # IView.GetFaceHatches
@@ -45,9 +18,6 @@ Gets the face hatches in the view.
 ```csharp
 System.Object GetFaceHatches()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -55,23 +25,21 @@ Face hatches in the view
 
 ## Remarks
 
-To get the number of solid hatches in a detail, broken, or crop view, use
-IView::GetSolidHatchCount
-. To get solid hatches in detail, broken, or crop views, use
-IView::GetSolidHatchInfo
-or
-IView::IGetSolidHatchInfo
-.
+To get the number of solid hatches in a detail, broken, or crop view, use IView::GetSolidHatchCount. To get solid hatches in detail, broken, or crop views, use IView::GetSolidHatchInfo or IView::IGetSolidHatchInfo.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- Get Face Hatch Data (C#) (Get_Face_Hatch_Data_Example_CSharp.htm)
-- Get Face Hatch Data (VB.NET) (Get_Face_Hatch_Data_Example_VBNET.htm)
-- Get Face Hatch Data (VBA) (Get_Face_Hatch_Data_Example_VB.htm)
+- [Get Face Hatch Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Face_Hatch_Data_Example_CSharp.htm)
+- [Get Face Hatch Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Face_Hatch_Data_Example_VBNET.htm)
+- [Get Face Hatch Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Face_Hatch_Data_Example_VB.htm)
 
 ## See Also
 
-- `IModelDoc2.InsertHatchedFace`
 - `IView.GetFaceHatchCount`
 - `IView.IGetFaceHatches`
 - `IView.ScaleHatchPattern`
+- `IModelDoc2.InsertHatchedFace`

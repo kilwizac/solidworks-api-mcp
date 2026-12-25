@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInsertAnnotation_e
-description: Annotation types. Bitmask.
-member_count: 26
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 26
+categories: [constants]
 ---
 
 # swInsertAnnotation_e

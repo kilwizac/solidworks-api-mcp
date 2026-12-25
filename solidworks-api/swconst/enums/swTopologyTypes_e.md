@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTopologyTypes_e
-description: Types of topology.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTopologyTypes_e

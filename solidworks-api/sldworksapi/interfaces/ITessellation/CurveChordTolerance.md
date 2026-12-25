@@ -3,22 +3,11 @@ type: property
 interface: ITessellation
 member: CurveChordTolerance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - curvechordtolerance
-  - itessellation
-  - tessellation
-  - curve
-  - chord
-  - tolerance
-  - double
-readonly: null
+since_version: 2001 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ITessellation.CurveChordTolerance
@@ -30,10 +19,11 @@ Gets or sets the maximum permitted distance from a chord (facet fin) to the curv
 ```csharp
 System.Double CurveChordTolerance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Value for the curve chord tolerance
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later

@@ -1,25 +1,34 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IFlatPatternFolder",
-    "inherits": null,
-    "description": "Allows access to the flat-pattern folder in the FeatureManager design tree.",
-    "member_count": 3,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "GetFeature",
-      "GetFlatPatternCount",
-      "GetFlatPatterns"
-    ]
-  },
-  "title": "IFlatPatternFolder",
-  "description": "Allows access to the flat-pattern folder in the FeatureManager design tree.",
-  "common_members": [
-    "GetFeature",
-    "GetFlatPatternCount",
-    "GetFlatPatterns"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IFlatPatternFolder",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2014 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IFlatPatternFolder",
+ "description": "Allows access to the flat-pattern folder in the FeatureManager design tree.",
+ "remarks": "The FeatureManager design tree of a multi-body sheet metal part created in SOLIDWORKS 2013 and later contains a flat-pattern folder with multiple flat-pattern features. This interface allows access to the flat-pattern folder.",
+ "examples": [
+  {
+   "title": "Get Flat-Pattern Folder Feature (VBA)",
+   "href": "Get_Flat_Pattern_Folder_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Get Flat-Pattern Folder Feature (VB.NET)",
+   "href": "Get_Flat_Pattern_Folder_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Flat-Pattern Folder Feature (C#)",
+   "href": "Get_Flat_Pattern_Folder_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetSpecificFeature2",
+  "IFeatureManager.GetFlatPatternFolder"
+ ]
 }

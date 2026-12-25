@@ -3,25 +3,11 @@ type: property
 interface: IRuledSurfaceFeatureData
 member: UseVector
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IRuledSurfaceFeatureData.DirectionVector
-keywords:
-  - usevector
-  - iruledsurfacefeaturedata
-  - ruled
-  - surface
-  - feature
-  - data
-  - use
-  - vector
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IRuledSurfaceFeatureData.UseVector
@@ -33,9 +19,6 @@ Gets or sets whether or not use a reference vector for this ruled-surface featur
 ```csharp
 System.Boolean UseVector {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,10 +26,11 @@ True to use a reference vector, false to not
 
 ## Remarks
 
-This property is only available when
-IRuledSurfaceFeatureData::Type
-is set to
-swRuledSurfaceType_Sweep.
+This property is only available when IRuledSurfaceFeatureData::Type is set to swRuledSurfaceType_Sweep.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

@@ -3,30 +3,10 @@ type: method
 interface: ITablePatternFeatureData
 member: GetPatternFaceCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ITablePatternFeatureData.IGetPatternFaceArray
-  - ITablePatternFeatureData.ISetPatternFaceArray
-  - ITablePatternFeatureData.PatternFaceArray
-keywords:
-  - getpatternfacecount
-  - itablepatternfeaturedata
-  - table
-  - pattern
-  - feature
-  - data
-  - face
-  - count
-  - int32
-  - driven
-  - properties
-  - vba
+since_version: 2001Plus SP0
+categories: [features, geometry]
 ---
 
 # ITablePatternFeatureData.GetPatternFaceCount
@@ -38,17 +18,18 @@ Gets the number of patterned faces in this table-driven feature.
 ```csharp
 System.Int32 GetPatternFaceCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of patterned faces in this table-driven feature
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Table-driven Pattern Properties (VBA) (Get_Table-driven_Pattern_Properties_Example_VB.htm)
+- [Get Table-driven Pattern Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Table-driven_Pattern_Properties_Example_VB.htm)
 
 ## See Also
 

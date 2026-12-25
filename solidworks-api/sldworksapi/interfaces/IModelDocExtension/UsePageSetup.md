@@ -3,35 +3,11 @@ type: property
 interface: IModelDocExtension
 member: UsePageSetup
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IPageSetup
-keywords:
-  - page
-  - setup
-  - see
-  - also
-  - ipagesetup
-  - documents
-  - usepagesetup
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - use
-  - int32
-  - print
-  - drawing
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2003 SP0
+categories: [core, ui]
+readonly: false
 ---
 
 # IModelDocExtension.UsePageSetup
@@ -43,9 +19,6 @@ Gets or sets whether this document uses its own page setup values, SOLIDWORKS De
 ```csharp
 System.Int32 UsePageSetup {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -53,24 +26,21 @@ Page setup to use as defined in swPageSetupInUse_e
 
 ## Remarks
 
-To retrieve this page setup...
-Use...
-Application
-IModelDocExtension::AppPageSetup
-Document
-IModelDoc2::PageSetup
-or
-IModelDoc2::IPageSetup
-Sheet
-ISheet::PageSetup
-or
-ISheet::IPageSetup
+| To retrieve this page setup... | Use... |
+|---|---|
+| Application | IModelDocExtension::AppPageSetup |
+| Document | IModelDoc2::PageSetup or IModelDoc2::IPageSetup |
+| Sheet | ISheet::PageSetup or ISheet::IPageSetup |
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- Print Drawing (C#) (Print_Drawing_as_High_Quality_Example_CSharp.htm)
-- Print Drawing (VB.NET) (Print_Drawing_as_High_Quality_Example_VBNET.htm)
-- Print Drawing (VBA) (Print_Drawing_as_High_Quality_Example_VB.htm)
+- [Print Drawing (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Print_Drawing_as_High_Quality_Example_CSharp.htm)
+- [Print Drawing (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Print_Drawing_as_High_Quality_Example_VBNET.htm)
+- [Print Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Print_Drawing_as_High_Quality_Example_VB.htm)
 
 ## See Also
 

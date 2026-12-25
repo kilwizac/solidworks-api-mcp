@@ -3,34 +3,11 @@ type: property
 interface: IModelViewManager
 member: FeatureManagerTabsVisible
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - ui
-related:
-  - IModelDocExtension.HideFeatureManager
-  - IModelViewManager.ActiveFeatureManagerTabIndex
-  - IModelViewManager.GetConfigurationManagerTabIndex
-  - IModelViewManager.GetDimXpertManagerTabIndex
-  - IModelViewManager.GetDisplayManagerTabIndex
-  - IModelViewManager.GetFeatureManagerTabs
-  - IModelViewManager.GetFeatureManagerTreeTabIndex
-  - IModelViewManager.GetPropertyManagerTabIndex
-keywords:
-  - manager
-  - pane
-  - featuremanagertabsvisible
-  - imodelviewmanager
-  - model
-  - view
-  - feature
-  - tabs
-  - visible
-  - boolean
-readonly: null
+since_version: 2017 SP0
+categories: [features, ui]
+readonly: false
 ---
 
 # IModelViewManager.FeatureManagerTabsVisible
@@ -42,21 +19,22 @@ Gets or sets whether all of the tabs in the Manager Pane are visible.
 ```csharp
 System.Boolean FeatureManagerTabsVisible {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if all of the tabs in the Manager Pane are visible, false if none of the tabs in the Manager Pane are visible
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## See Also
 
 - `IModelDocExtension.HideFeatureManager`
-- `IModelViewManager.ActiveFeatureManagerTabIndex`
 - `IModelViewManager.GetConfigurationManagerTabIndex`
 - `IModelViewManager.GetDimXpertManagerTabIndex`
 - `IModelViewManager.GetDisplayManagerTabIndex`
 - `IModelViewManager.GetFeatureManagerTabs`
 - `IModelViewManager.GetFeatureManagerTreeTabIndex`
 - `IModelViewManager.GetPropertyManagerTabIndex`
+- `IModelViewManager.ActiveFeatureManagerTabIndex`

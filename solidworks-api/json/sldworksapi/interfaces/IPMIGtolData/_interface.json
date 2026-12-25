@@ -1,35 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPMIGtolData",
-    "inherits": null,
-    "description": "Allows access to the Product and Manufacturing Information (PMI) for a Gtol annotation in a STEP 242 model.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "GetFirstPoint",
-      "GetFrameAtIndex",
-      "GetFrameCount",
-      "GetSecondPoint",
-      "GetText",
-      "GetTextBelowFrames",
-      "InstanceCount",
-      "IsComposite"
-    ]
-  },
-  "title": "IPMIGtolData",
-  "description": "Allows access to the Product and Manufacturing Information (PMI) for a Gtol annotation in a STEP 242 model.",
-  "common_members": [
-    "GetFirstPoint",
-    "GetFrameAtIndex",
-    "GetFrameCount",
-    "GetSecondPoint",
-    "GetText",
-    "GetTextBelowFrames",
-    "InstanceCount",
-    "IsComposite"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPMIGtolData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IPMIGtolData",
+ "description": "Allows access to the Product and Manufacturing Information (PMI) for a Gtol annotation in a STEP 242 model.",
+ "remarks": "This interface is valid only if IAnnotation::GetPMIType returns swPMIType_e.swPMIType_GTol.",
+ "examples": [
+  {
+   "title": "IAnnotation::GetPMIData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html"
+  }
+ ],
+ "related": [
+  "IPMIDatumData",
+  "IPMIDimensionData"
+ ],
+ "accessors": []
 }

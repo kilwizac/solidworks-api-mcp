@@ -3,24 +3,10 @@ type: method
 interface: IModelView
 member: HideMagnifyingGlass
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IModelView.MoveMagnifyingGlass
-  - IModelView.ShowMagnifyingGlass
-keywords:
-  - magnifying
-  - glass
-  - hidemagnifyingglass
-  - imodelview
-  - model
-  - view
-  - hide
-  - void
+since_version: 2009 SP0
+categories: [ui]
 ---
 
 # IModelView.HideMagnifyingGlass
@@ -32,13 +18,10 @@ Hides the Magnifying Glass tool.
 ```csharp
 void HideMagnifyingGlass()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

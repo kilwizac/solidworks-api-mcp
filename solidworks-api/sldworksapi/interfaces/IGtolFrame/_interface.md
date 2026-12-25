@@ -1,34 +1,37 @@
 ---
 type: interface
 interface: IGtolFrame
-inherits: null
-description: Allows access to indicators and XML strings for symbols in a Gtol feature control frame.
-member_count: 9
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - AddIndicator
-  - DeleteIndicator
-  - GetFrameToleranceType
-  - GetIndicator
-  - GetIndicatorCount
-  - GetSymbolXml
-  - SetFrameToleranceType
-  - SetIndicator
+deprecated: false
+since_version: 2023 SP0
+categories: [dimensions]
 ---
 
 # IGtolFrame
 
 Allows access to indicators and XML strings for symbols in a Gtol feature control frame.
 
-## Common Members
+## Remarks
 
-- `AddIndicator`
-- `DeleteIndicator`
-- `GetFrameToleranceType`
-- `GetIndicator`
-- `GetIndicatorCount`
-- `GetSymbolXml`
-- `SetFrameToleranceType`
-- `SetIndicator`
+A geometric tolerance symbol adds geometric tolerances to parts and drawings using feature control frames.
+
+This interface extends IGtol by supporting the new SOLIDWORKS 2022 Gtol architecture and providing the ability to specify Gtol frames using XML:
+- Left of Gtol you can add a single line of text and symbol (first frame only).
+- Above Gtol you can add multi-line text and symbol (top frame only).
+- Right of Gtol there can be indicator, datum, or text box. Multiple indicators are supported, but any text box must be at the end of the list of indicators. Text box can have only one line and symbol.
+- Below Gtol there can be additional frames, text, between instruction, from-to instruction, separate requirement label (bottom frame only).
+
+For more information, see the SOLIDWORKS Design user-interface help > Detailing and Drawings > Annotations > Symbols > Geometric Tolerance Symbols topic.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
+## Examples
+
+- [Get Gtol Frame Information (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Gtol_Frame_Information_Example_VBNET.htm)
+- [Get Gtol Frame Information (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Gtol_Frame_Information_Example_CSharp.htm)
+
+## Accessors
+
+- `IGtol.GetFrame`

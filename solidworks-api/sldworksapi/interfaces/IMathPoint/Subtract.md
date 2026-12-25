@@ -3,25 +3,10 @@ type: method
 interface: IMathPoint
 member: Subtract
 returns: System.Object
-parameters:
-  -
-    name: PointObjIn
-    type: System.Object
-    description: Math point by which to subtract this math point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMathPoint.ISubtract
-keywords:
-  - subtract
-  - imathpoint
-  - math
-  - point
-  - obj
-  - object
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IMathPoint.Subtract
@@ -31,11 +16,9 @@ Gets a math vector that describes the difference between the math point magnitud
 ## Signature
 
 ```csharp
-System.Object Subtract( 
-   System.Object
-PointObjIn
-)
+System.Object Subtract(System.Object PointObjIn)
 ```
+
 ## Parameters
 
 - `PointObjIn` (System.Object): Math point by which to subtract this math point
@@ -43,6 +26,10 @@ PointObjIn
 ## Return Value
 
 Newly created math vector or NULL if the operation fails
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

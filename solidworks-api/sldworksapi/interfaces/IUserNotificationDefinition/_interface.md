@@ -1,34 +1,33 @@
 ---
 type: interface
 interface: IUserNotificationDefinition
-inherits: null
-description: Allows access to a user notification of an add-in.
-member_count: 10
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - IncludeDoNotShowAgain
-  - Message
-  - Position
-  - ResponseAText
-  - ResponseAType
-  - ResponseBText
-  - ResponseBType
-  - Severity
+deprecated: false
+since_version: 2022 SP0
+categories: [ui]
 ---
 
 # IUserNotificationDefinition
 
 Allows access to a user notification of an add-in.
 
-## Common Members
+## Remarks
 
-- `IncludeDoNotShowAgain`
-- `Message`
-- `Position`
-- `ResponseAText`
-- `ResponseAType`
-- `ResponseBText`
-- `ResponseBType`
-- `Severity`
+A user notification is an add-in dialog that:
+- Allows an add-in to display a unique message to SOLIDWORKS Design users.
+- Is modeless.
+- May appear within the context of a document open in its own frame or within SOLIDWORKS itself.
+- Replaces any previously displayed user notification.
+- Requires an IUserNotificationHandler to handle user notification events.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## See Also
+
+- `IMessageBarDefinition`
+
+## Accessors
+
+- `ISldWorks.DefineUserNotification`

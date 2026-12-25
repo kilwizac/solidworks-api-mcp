@@ -3,22 +3,10 @@ type: method
 interface: IFrame
 member: GetMenux64
 returns: System.Int64
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IFrame.GetHWnd
-  - IFrame.GetHWndx64
-  - IFrame.GetMenu
-keywords:
-  - getmenux64
-  - iframe
-  - frame
-  - menux64
-  - int64
+since_version: 2008 SP2
+categories: [ui]
 ---
 
 # IFrame.GetMenux64
@@ -30,9 +18,6 @@ Gets the menu handle for the main frame in 64-bit applications.
 ```csharp
 System.Int64 GetMenux64()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,8 +27,12 @@ Menu handle for the main frame
 
 This method is only available through early binding and with 64-bit versions of the SOLIDWORKS Design software.
 
+## Availability
+
+SOLIDWORKS 2008 SP2 and later
+
 ## See Also
 
-- `IFrame.GetHWnd`
-- `IFrame.GetHWndx64`
 - `IFrame.GetMenu`
+- `IFrame.GetHWndx64`
+- `IFrame.GetHWnd`

@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: SpecularColor
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - specularcolor
-  - irendermaterial
-  - render
-  - material
-  - specular
-  - color
-  - int32
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.SpecularColor
@@ -30,10 +19,11 @@ Gets or sets the specular color for illuminating this appearance.
 ```csharp
 System.Int32 SpecularColor {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 RGB value
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

@@ -1,36 +1,35 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchPatternFeatureData",
-    "inherits": null,
-    "description": "Allows access to a sketch-driven pattern feature in a part.",
-    "member_count": 31,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "sketches"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AutoSelect",
-      "BodyPattern",
-      "FeatureScope",
-      "FeatureScopeBodies",
-      "GeometryPattern",
-      "GetBasePoint",
-      "GetPatternBodyCount"
-    ]
-  },
-  "title": "ISketchPatternFeatureData",
-  "description": "Allows access to a sketch-driven pattern feature in a part.",
-  "common_members": [
-    "AccessSelections",
-    "AutoSelect",
-    "BodyPattern",
-    "FeatureScope",
-    "FeatureScopeBodies",
-    "GeometryPattern",
-    "GetBasePoint",
-    "GetPatternBodyCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchPatternFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features",
+   "sketches"
   ]
+ },
+ "title": "ISketchPatternFeatureData",
+ "description": "Allows access to a sketch-driven pattern feature in a part.",
+ "remarks": "Read Pattern Features and their Feature Data Objects.\n\nBefore calling IFeatureManager::CreateDefinition, you must use IModelDocExtension::SelectByID2 to pre-select the entities needed to create the circular pattern feature.\n\nTo select the required entities, use these selection Marks:\n- features = 4\n- points = 32\n- sketches = 64\n- faces = 128\n- bodies = 256\n\nYou must call IFeatureManager::CreateFeature after initializing this feature data object in order to successfully create a sketch-driven pattern.\n\nFor more information, see the Sketch Driven Patterns topic in the SOLIDWORKS Help.",
+ "examples": [
+  {
+   "title": "Get Properties of Sketch Pattern Feature (VBA)",
+   "href": "Get_Properties_of_Sketch-Pattern_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Get Properties of Sketch Pattern Feature (VB.NET)",
+   "href": "Get_Properties_of_Sketch-Pattern_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Properties of Sketch Pattern Feature (C#)",
+   "href": "Get_Properties_of_Sketch-Pattern_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

@@ -3,33 +3,10 @@ type: method
 interface: IModeler
 member: SetInitKnitGapWidth
 returns: System.Boolean
-parameters:
-  -
-    name: InitGapWidth
-    type: System.Double
-    description: Desired knitting gap width for body knitting; valid range is from 1e-8 to 0.1 meters
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-related:
-  - IModeler.GetInitKnitGapWidth
-keywords:
-  - knit
-  - bodies
-  - sew
-  - see
-  - also
-  - ibody2
-  - setinitknitgapwidth
-  - imodeler
-  - modeler
-  - init
-  - gap
-  - width
-  - double
-  - boolean
+categories: [documents]
 ---
 
 # IModeler.SetInitKnitGapWidth
@@ -39,11 +16,9 @@ Sets the initial gap bound width for sewing a body. Call this method before call
 ## Signature
 
 ```csharp
-System.Boolean SetInitKnitGapWidth( 
-   System.Double
-InitGapWidth
-)
+System.Boolean SetInitKnitGapWidth(System.Double InitGapWidth)
 ```
+
 ## Parameters
 
 - `InitGapWidth` (System.Double): Desired knitting gap width for body knitting; valid range is from 1e-8 to 0.1 meters

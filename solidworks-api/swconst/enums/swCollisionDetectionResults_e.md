@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCollisionDetectionResults_e
-description: Collision detection results.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCollisionDetectionResults_e

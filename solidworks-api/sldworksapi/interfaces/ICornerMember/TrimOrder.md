@@ -3,23 +3,11 @@ type: property
 interface: ICornerMember
 member: TrimOrder
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - trimorder
-  - icornermember
-  - corner
-  - member
-  - trim
-  - order
-  - int32
-  - icornermanagementfolder
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICornerMember.TrimOrder
@@ -31,14 +19,15 @@ Gets and sets the trim order of this corner member.
 ```csharp
 System.Int32 TrimOrder {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Trim order
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

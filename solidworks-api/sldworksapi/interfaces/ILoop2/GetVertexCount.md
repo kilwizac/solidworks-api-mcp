@@ -3,23 +3,10 @@ type: method
 interface: ILoop2
 member: GetVertexCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - ILoop2.GetVertices
-  - ILoop2.IGetVertices
-keywords:
-  - getvertexcount
-  - iloop2
-  - loop2
-  - vertex
-  - count
-  - int32
+since_version: 2001Plus SP1
+categories: [documents, geometry]
 ---
 
 # ILoop2.GetVertexCount
@@ -31,17 +18,18 @@ Gets the number of vertices in the loop.
 ```csharp
 System.Int32 GetVertexCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of vertices
 
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
+
 ## Examples
 
-- ILoop2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILoop2)
+- [ILoop2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILoop2.html)
 
 ## See Also
 

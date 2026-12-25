@@ -3,29 +3,11 @@ type: property
 interface: IDrSection
 member: Layer
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - drawings
-related:
-  - ILayer
-keywords:
-  - section
-  - views
-  - see
-  - also
-  - idrsection
-  - lines
-  - layers
-  - layer
-  - ilayer
-  - ilayermgr
-  - interfaces
-  - dr
-  - string
-readonly: null
+categories: [drawings]
+readonly: false
 ---
 
 # IDrSection.Layer
@@ -37,9 +19,6 @@ Gets or sets the name of the layer on which the section line lies.
 ```csharp
 System.String Layer {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

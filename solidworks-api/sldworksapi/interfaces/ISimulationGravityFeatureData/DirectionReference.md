@@ -3,26 +3,11 @@ type: property
 interface: ISimulationGravityFeatureData
 member: DirectionReference
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationGravityFeatureData.ReverseDirection
-keywords:
-  - directionreference
-  - isimulationgravityfeaturedata
-  - simulation
-  - gravity
-  - feature
-  - data
-  - direction
-  - reference
-  - object
-readonly: null
+since_version: 2006 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationGravityFeatureData.DirectionReference
@@ -34,13 +19,14 @@ Gets or sets the direction of in which gravity moves.
 ```csharp
 System.Object DirectionReference {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Linear edge, planar face, axis, or plane indicating the direction of gravity
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

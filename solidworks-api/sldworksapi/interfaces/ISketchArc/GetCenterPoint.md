@@ -3,21 +3,10 @@ type: method
 interface: ISketchArc
 member: GetCenterPoint
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getcenterpoint
-  - isketcharc
-  - sketch
-  - arc
-  - center
-  - point
-  - object
+categories: [sketches]
 ---
 
 # ISketchArc.GetCenterPoint
@@ -29,10 +18,3 @@ Obsolete. Superseded by ISketchArc::GetCenterPoint2 and ISketchArc::IGetCenterPo
 ```csharp
 System.Object GetCenterPoint()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

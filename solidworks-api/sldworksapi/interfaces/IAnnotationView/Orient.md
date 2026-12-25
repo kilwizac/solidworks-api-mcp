@@ -3,23 +3,10 @@ type: method
 interface: IAnnotationView
 member: Orient
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-  - ui
-related:
-  - IAnnotationView.Activate
-  - IAnnotationView.ActivateAndReorient
-keywords:
-  - orient
-  - iannotationview
-  - annotation
-  - view
-  - boolean
+since_version: 2008 SP0
+categories: [dimensions, documents, ui]
 ---
 
 # IAnnotationView.Orient
@@ -31,9 +18,6 @@ Orients this annotation view.
 ```csharp
 System.Boolean Orient()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,7 +27,11 @@ True if the annotation view is oriented, false if not
 
 The annotation view is oriented normal to its plane.
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
-- `IAnnotationView.Activate`
 - `IAnnotationView.ActivateAndReorient`
+- `IAnnotationView.Activate`

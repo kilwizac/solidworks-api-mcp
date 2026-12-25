@@ -3,28 +3,11 @@ type: property
 interface: IWeldmentTrimExtendFeatureData
 member: BodiesToBeTrimmed
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWeldmentTrimExtendFeatureData.GetBodiesToBeTrimmedCount
-  - IWeldmentTrimExtendFeatureData.IGetBodiesToBeTrimmed
-  - IWeldmentTrimExtendFeatureData.ISetBodiesToBeTrimmed
-keywords:
-  - bodiestobetrimmed
-  - iweldmenttrimextendfeaturedata
-  - weldment
-  - trim
-  - extend
-  - feature
-  - data
-  - bodies
-  - trimmed
-  - object
-readonly: null
+since_version: 2006 SP0
+categories: [features]
+readonly: false
 ---
 
 # IWeldmentTrimExtendFeatureData.BodiesToBeTrimmed
@@ -36,25 +19,22 @@ Gets or sets the bodies to trim.
 ```csharp
 System.Object BodiesToBeTrimmed {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Bodies to trim (see Remarks )
+Bodies to trim (see Remarks)
 
 ## Remarks
 
-Only end-trim corner types (swEndConditionTrim) can have multiple bodies to trim. Use
-IWeldmentTrimExtendFeatureData::CornerType
-to determine the type of corner.
-You must set the bodies to trim and set the
-trimming boundary
-if changing a corner type.
-See
-Accessing Selections that Define Features
-for additional details.
+Only end-trim corner types (swEndConditionTrim) can have multiple bodies to trim. Use IWeldmentTrimExtendFeatureData::CornerType to determine the type of corner.
+
+You must set the bodies to trim and set the trimming boundary if changing a corner type.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

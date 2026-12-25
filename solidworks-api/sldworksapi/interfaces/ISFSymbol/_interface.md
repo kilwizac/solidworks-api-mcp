@@ -1,34 +1,34 @@
 ---
 type: interface
 interface: ISFSymbol
-inherits: null
-description: Allows access to display information for surface finish symbols.
-member_count: 51
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - GOSTDefaultSymbol
-  - GOSTNotation
-  - GetAngle
-  - GetAnnotation
-  - GetArcAtIndex
-  - GetArcCount
-  - GetArrowHeadAtIndex
-  - GetArrowHeadCount
+deprecated: false
+since_version: unknown
+categories: [dimensions]
 ---
 
 # ISFSymbol
 
 Allows access to display information for surface finish symbols.
 
-## Common Members
+## Examples
 
-- `GOSTDefaultSymbol`
-- `GOSTNotation`
-- `GetAngle`
-- `GetAnnotation`
-- `GetArcAtIndex`
-- `GetArcCount`
-- `GetArrowHeadAtIndex`
-- `GetArrowHeadCount`
+- [Get Annotation Object (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotation_Object_Example_VB.htm)
+- [Get Annotation Object (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotation_Object_Example_VBNET.htm)
+- [Get Annotation Object (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotation_Object_Example_CSharp.htm)
+
+## See Also
+
+- `IAnnotation`
+
+## Accessors
+
+- `IAnnotation.GetSpecificAnnotation`
+- `IAnnotation.IGetSpecificAnnotation`
+- `IModelDocExtension.InsertSurfaceFinishSymbol3`
+- `ISFSymbol.GetNext`
+- `ISFSymbol.IGetNext`
+- `IView.GetFirstSFSymbol`
+- `IView.IGetFirstSFSymbol`
+- `IView.GetSFSymbols`
+- `IView.IGetSFSymbols`

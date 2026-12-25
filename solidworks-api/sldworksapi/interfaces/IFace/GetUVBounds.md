@@ -3,20 +3,10 @@ type: method
 interface: IFace
 member: GetUVBounds
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - getuvbounds
-  - iface
-  - face
-  - uv
-  - bounds
-  - object
+categories: [geometry]
 ---
 
 # IFace.GetUVBounds
@@ -28,10 +18,3 @@ Obsolete. Superseded by IFace2::GetUVBounds.
 ```csharp
 System.Object GetUVBounds()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

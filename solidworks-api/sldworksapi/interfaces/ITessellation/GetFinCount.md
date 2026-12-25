@@ -3,20 +3,10 @@ type: method
 interface: ITessellation
 member: GetFinCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getfincount
-  - itessellation
-  - tessellation
-  - fin
-  - count
-  - int32
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # ITessellation.GetFinCount
@@ -28,10 +18,11 @@ Gets the number of fins for this tessellation.
 ```csharp
 System.Int32 GetFinCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of fins for this tessellation
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later

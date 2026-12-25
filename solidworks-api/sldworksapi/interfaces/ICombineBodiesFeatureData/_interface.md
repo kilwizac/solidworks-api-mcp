@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: ICombineBodiesFeatureData
-inherits: null
-description: Allows access to a combine feature.
-member_count: 8
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BodiesToCombine
-  - GetBodiesToCombineCount
-  - IGetBodiesToCombine
-  - ISetBodiesToCombine
-  - MainBody
-  - OperationType
-  - ReleaseSelectionAccess
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ICombineBodiesFeatureData
 
 Allows access to a combine feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `BodiesToCombine`
-- `GetBodiesToCombineCount`
-- `IGetBodiesToCombine`
-- `ISetBodiesToCombine`
-- `MainBody`
-- `OperationType`
-- `ReleaseSelectionAccess`
+- [Combine Bodies (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Combine_Bodies_Example_CSharp.htm)
+- [Combine Bodies (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Combine_Bodies_Example_VBNET.htm)
+- [Combine Bodies (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Combine_Bodies_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.IInsertCombineFeature`
+- `IFeatureManager.InsertCombineFeature`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

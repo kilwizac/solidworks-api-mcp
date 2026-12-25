@@ -3,28 +3,10 @@ type: method
 interface: IDrSection
 member: GetExcludedComponents
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IDrSection.EnumExcludedComponents2
-  - IDrSection.ISetExcludedComponents
-  - IDrSection.SetExcludedComponents
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - section
-  - views
-  - idrsection
-  - getexcludedcomponents
-  - dr
-  - excluded
-  - object
+since_version: 2000 SP0
+categories: [drawings]
 ---
 
 # IDrSection.GetExcludedComponents
@@ -36,13 +18,14 @@ Gets all of the assembly components that are excluded from this section view.
 ```csharp
 System.Object GetExcludedComponents()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of excluded components
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 

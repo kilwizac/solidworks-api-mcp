@@ -3,30 +3,10 @@ type: method
 interface: ICThread
 member: IGetAnnotation
 returns: Annotation
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IAnnotation.GetNext3
-  - ICThread.GetAnnotation
-  - IModelDocExtension.GetAnnotations
-  - IView.GetAnnotations
-  - IView.GetFirstAnnotation3
-  - IView.IGetAnnotations
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - cosmetic
-  - threads
-  - igetannotation
-  - icthread
-  - ic
-  - thread
+since_version: 1999
+categories: [dimensions]
 ---
 
 # ICThread.IGetAnnotation
@@ -38,9 +18,6 @@ Gets the annotation for this cosmetic thread.
 ```csharp
 Annotation IGetAnnotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,10 +27,14 @@ Pointer to the IAnnotation object
 
 This method gets the owning IAnnotation object for this cosmetic thread. The IAnnotation object is a higher-level object that contains methods and properties that apply to all types of annotations.
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## See Also
 
-- `IAnnotation.GetNext3`
 - `ICThread.GetAnnotation`
+- `IAnnotation.GetNext3`
 - `IModelDocExtension.GetAnnotations`
 - `IView.GetAnnotations`
 - `IView.GetFirstAnnotation3`

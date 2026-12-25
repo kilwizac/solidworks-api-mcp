@@ -1,0 +1,39 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwColorContour1",
+  "member": "Color",
+  "returns": "System.Int32",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2010 SP5",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwColorContour1.Color",
+ "description": "Gets the color for the specified location on the model.",
+ "signature": "System.Int32 Color(System.Double Value)",
+ "parameters": [
+  {
+   "name": "Value",
+   "type": "System.Double",
+   "description": "Value that is associated with a location on the model (see Remarks)"
+  }
+ ],
+ "returns": "COLORREF value corresponding to the specified Value",
+ "remarks": "When you implement this method, you can return different colors for different locations of the model.",
+ "examples": [
+  {
+   "title": "Custom Colorize a Model Example (C#)",
+   "href": "Custom_Colorize_a_Model_Example_CSharp.htm"
+  },
+  {
+   "title": "Custom Colorize a Model Example (VB.NET)",
+   "href": "Custom_Colorize_a_Model_Example_VBNET.htm"
+  }
+ ],
+ "related": [
+  "ISwColorContour1.Value"
+ ]
+}

@@ -3,34 +3,11 @@ type: property
 interface: IPageSetup
 member: CenterHeader
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IPageSetup.CenterFooter
-  - IPageSetup.FooterTextFormat
-  - IPageSetup.GetHeaderFooterString
-  - IPageSetup.HeaderTextFormat
-  - IPageSetup.LeftFooter
-  - IPageSetup.LeftHeader
-  - IPageSetup.RightFooter
-  - IPageSetup.RightHeader
-  - IPageSetup.SetFooter
-  - IPageSetup.SetHeader
-keywords:
-  - headers
-  - footers
-  - centerheader
-  - ipagesetup
-  - page
-  - setup
-  - center
-  - header
-  - string
-readonly: null
+since_version: 2001Plus SP0
+categories: [documents]
+readonly: false
 ---
 
 # IPageSetup.CenterHeader
@@ -42,23 +19,24 @@ Gets or sets the page header in the center of the page.
 ```csharp
 System.String CenterHeader {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Text for header
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
-- `IPageSetup.CenterFooter`
-- `IPageSetup.FooterTextFormat`
 - `IPageSetup.GetHeaderFooterString`
-- `IPageSetup.HeaderTextFormat`
+- `IPageSetup.SetFooter`
+- `IPageSetup.SetHeader`
+- `IPageSetup.CenterFooter`
 - `IPageSetup.LeftFooter`
 - `IPageSetup.LeftHeader`
 - `IPageSetup.RightFooter`
 - `IPageSetup.RightHeader`
-- `IPageSetup.SetFooter`
-- `IPageSetup.SetHeader`
+- `IPageSetup.FooterTextFormat`
+- `IPageSetup.HeaderTextFormat`

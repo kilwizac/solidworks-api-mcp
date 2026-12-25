@@ -1,16 +1,32 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_OpenDesignTableNotifyEventHandler
-inherits: null
-description: Post-notifies your application that a design table has been opened for editing.
-member_count: 0
 docset: sldworksapi
-categories:
-  - file-io
-  - parts
-common_members: []
+deprecated: false
+since_version: 2007 SP4
+categories: [file-io, parts]
 ---
 
 # DPartDocEvents_OpenDesignTableNotifyEventHandler
 
 Post-notifies your application that a design table has been opened for editing.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_OpenDesignTableNotifyEventHandler(System.Object DesignTable)
+```
+
+## Parameters
+
+- `DesignTable` (System.Object): Design table
+
+## Remarks
+
+The IPartDoc event CloseDesignTableNotify pre-notifies your application that a design table that was opened for editing is about to be closed.
+
+If developing a C++ application, use swPartOpenDesignTableNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2007 SP4 and later

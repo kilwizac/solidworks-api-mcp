@@ -3,21 +3,11 @@ type: property
 interface: IStatusBarPane
 member: Text
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - text
-  - istatusbarpane
-  - status
-  - bar
-  - pane
-  - string
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
+readonly: false
 ---
 
 # IStatusBarPane.Text
@@ -29,10 +19,11 @@ Gets or sets the text for this pane.
 ```csharp
 System.String Text {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Status bar pane text
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

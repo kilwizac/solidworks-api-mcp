@@ -3,29 +3,11 @@ type: property
 interface: ITessellation
 member: NeedFaceFacetMap
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - needfacefacetmap
-  - itessellation
-  - tessellation
-  - need
-  - face
-  - facet
-  - map
-  - boolean
-  - tessellate
-  - body
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2001 SP0
+categories: [documents, geometry]
+readonly: false
 ---
 
 # ITessellation.NeedFaceFacetMap
@@ -37,16 +19,17 @@ Gets or sets the need face facet map option.
 ```csharp
 System.Boolean NeedFaceFacetMap {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True generates this information, false does not
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- Tessellate a Body (C#) (Tessellate_a_Body_Example_CSharp.htm)
-- Tessellate a Body (VB.NET) (Tessellate_a_Body_Example_VBNET.htm)
-- Tessellate a Body (VBA) (Tessellate_a_Body_Example_VB.htm)
+- [Tessellate a Body (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Tessellate_a_Body_Example_CSharp.htm)
+- [Tessellate a Body (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Tessellate_a_Body_Example_VBNET.htm)
+- [Tessellate a Body (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Tessellate_a_Body_Example_VB.htm)

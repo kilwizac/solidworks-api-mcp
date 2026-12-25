@@ -1,0 +1,16 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Components, Configurations, and Suppression States",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Components, Configurations, and Suppression States",
+ "body": "To query the suppression states of a component across multiple configurations, use:\n- IModelDoc2::ConfigurationManager\n- IConfigurationManager::GetConfigurationParams\n\nIConfigurationManager::GetConfigurationParams outputs an array of the configured elements in the document, which is the same information shown in a design table. If a component is suppressed in a specific configuration, that component is included in the array. If a component's suppression state is not output, then the component's suppression state applies to all configurations.\n\nTo query the suppression states of subassembly components across multiple configurations, you must query each of the subassembly documents and perform the same operation.",
+ "members": [
+  "IModelDoc2.ConfigurationManager",
+  "IConfigurationManager.GetConfigurationParams"
+ ],
+ "related": []
+}

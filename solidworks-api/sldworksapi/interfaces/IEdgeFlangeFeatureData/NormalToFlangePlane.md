@@ -3,25 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: NormalToFlangePlane
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - normaltoflangeplane
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - normal
-  - plane
-  - boolean
-readonly: null
+since_version: 2021 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.NormalToFlangePlane
@@ -33,9 +19,6 @@ Gets or sets whether the Up To Vertex is on a plane that is normal to the end fa
 ```csharp
 System.Boolean NormalToFlangePlane {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,8 +26,8 @@ True if the Up To Vertex is on a plane that is normal to the end face of the edg
 
 ## Remarks
 
-This property is valid only if
-IEdgeFlangeFeatureData::OffsetType
-is set to
-swFlangeOffsetTypes_e
-.swFlangeOffsetUpToVertex.
+This property is valid only if IEdgeFlangeFeatureData::OffsetType is set to swFlangeOffsetTypes_e.swFlangeOffsetUpToVertex.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later

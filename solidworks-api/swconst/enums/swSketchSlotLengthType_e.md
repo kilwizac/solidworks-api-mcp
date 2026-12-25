@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchSlotLengthType_e
-description: Sketch slot length types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSketchSlotLengthType_e

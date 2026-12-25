@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc
 member: ViewDisplayHiddenremoved
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - viewdisplayhiddenremoved
-  - imodeldoc
-  - model
-  - doc
-  - view
-  - display
-  - hiddenremoved
-  - void
+categories: [ui]
 ---
 
 # IModelDoc.ViewDisplayHiddenremoved
@@ -30,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ViewDisplayHaddenremoved.
 ```csharp
 void ViewDisplayHiddenremoved()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

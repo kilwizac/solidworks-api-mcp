@@ -1,61 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IModelDoc",
-    "member": "ICreateSpline",
-    "returns": "SketchSegment",
-    "parameters": [
-      {
-        "name": "PointCount",
-        "type": "System.Int32",
-        "description": ""
-      },
-      {
-        "name": "PointData",
-        "type": "System.Double",
-        "description": ""
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [],
-    "keywords": [
-      "icreatespline",
-      "imodeldoc",
-      "model",
-      "doc",
-      "create",
-      "spline",
-      "point",
-      "count",
-      "int32",
-      "data",
-      "double",
-      "sketch",
-      "segment"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDoc",
+  "member": "ICreateSpline",
+  "returns": "SketchSegment",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IModelDoc.ICreateSpline",
+ "description": "Obsolete. Superseded by IModelDoc2::ICreateSpline.",
+ "signature": "SketchSegment ICreateSpline(System.Int32 PointCount, ref System.Double PointData)",
+ "parameters": [
+  {
+   "name": "PointCount",
+   "type": "System.Int32",
+   "description": ""
   },
-  "title": "IModelDoc.ICreateSpline",
-  "description": "Obsolete. Superseded by IModelDoc2::ICreateSpline.",
-  "signature": "SketchSegment ICreateSpline( \n   System.Int32\nPointCount\n,\n   ref System.Double\nPointData\n)",
-  "parameters": [
-    {
-      "name": "PointCount",
-      "type": "System.Int32",
-      "description": ""
-    },
-    {
-      "name": "PointData",
-      "type": "System.Double",
-      "description": ""
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "PointData",
+   "type": "System.Double",
+   "description": ""
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

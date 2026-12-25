@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPunchTableTagStyle_e
-description: Punch table datum tag styles
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swPunchTableTagStyle_e

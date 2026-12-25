@@ -3,43 +3,33 @@ type: property
 interface: IPMIDatumFeature
 member: Shape
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-related: []
-keywords:
-  - shape
-  - ipmidatumfeature
-  - ipmi
-  - datum
-  - feature
-  - int32
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions, features]
+readonly: false
 ---
 
 # IPMIDatumFeature.Shape
 
 Gets the PMI datum shape.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Int32 Shape {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 PMI datum shape as defined in swPMIDatumShape_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

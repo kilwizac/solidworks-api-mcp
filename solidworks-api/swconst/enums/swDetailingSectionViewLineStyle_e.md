@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingSectionViewLineStyle_e
-description: Display section view line styles.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDetailingSectionViewLineStyle_e

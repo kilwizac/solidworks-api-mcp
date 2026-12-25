@@ -1,36 +1,68 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISelectionMgr",
-    "inherits": null,
-    "description": "Allows you to get information about selected objects, obtain API objects representing the selected item, and  get your selection coordinates interpreted in model or sketch space.",
-    "member_count": 62,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "selections"
-    ],
-    "common_members": [
-      "AddSelectionListObject",
-      "AddSelectionListObjects",
-      "ClearSelectionColors",
-      "CreateCallout",
-      "CreateCallout2",
-      "CreateSelectData",
-      "DeSelect",
-      "DeSelect2"
-    ]
-  },
-  "title": "ISelectionMgr",
-  "description": "Allows you to get information about selected objects, obtain API objects representing the selected item, and  get your selection coordinates interpreted in model or sketch space.",
-  "common_members": [
-    "AddSelectionListObject",
-    "AddSelectionListObjects",
-    "ClearSelectionColors",
-    "CreateCallout",
-    "CreateCallout2",
-    "CreateSelectData",
-    "DeSelect",
-    "DeSelect2"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISelectionMgr",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents",
+   "selections"
   ]
+ },
+ "title": "ISelectionMgr",
+ "description": "Allows you to get information about selected objects, obtain API objects representing the selected item, and get your selection coordinates interpreted in model or sketch space.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Imported Surface Body From Sketch (C#)",
+   "href": "Create_Imported_Surface_Body_from_Sketch_Example_CSharp.htm"
+  },
+  {
+   "title": "Access Assembly (C++)",
+   "href": "Access_Assembly_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Get Object's Persistent Reference ID (C++)",
+   "href": "Get_Object_s_Persistent_Reference_ID_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Get Spline Points (C++)",
+   "href": "Get_Spline_Points_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Insert BOM Table (VBA)",
+   "href": "Insert_BOM_Table_Example_VB.htm"
+  },
+  {
+   "title": "Create Equation-driven Curve (VB.NET)",
+   "href": "Create_Equation-driven_Curve_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Equation-driven Curve (C#)",
+   "href": "Create_Equation-driven_Curve_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Equation-driven Curve (VBA)",
+   "href": "Create_Equation-driven_Curve_Example_VB.htm"
+  },
+  {
+   "title": "Add Objects to Selection List (VBA)",
+   "href": "Add_Objects_to_Selection_List_Example_VB.htm"
+  },
+  {
+   "title": "Add Objects to Selection List (VB.NET)",
+   "href": "Add_Objects_to_Selection_List_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Objects to Selection List (C#)",
+   "href": "Add_Objects_to_Selection_List_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ISelectData"
+ ],
+ "accessors": [
+  "IModelDoc2.SelectionManager"
+ ]
 }

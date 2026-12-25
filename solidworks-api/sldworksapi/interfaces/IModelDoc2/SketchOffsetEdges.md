@@ -3,39 +3,10 @@ type: method
 interface: IModelDoc2
 member: SketchOffsetEdges
 returns: void
-parameters:
-  -
-    name: Val
-    type: System.Double
-    description: Offset value in meters
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - geometry
-  - sketches
-  - ui
-related:
-  - IModelDoc2.SketchOffset2
-  - IModelDoc2.SketchOffsetEntities2
-  - IModelDocExtension.SketchOffsetOnSurface
-keywords:
-  - offset
-  - edges
-  - sketch
-  - tools
-  - see
-  - also
-  - isketch
-  - sketchoffsetedges
-  - imodeldoc2
-  - model
-  - doc2
-  - val
-  - double
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, geometry, sketches, ui]
 ---
 
 # IModelDoc2.SketchOffsetEdges
@@ -45,18 +16,16 @@ Offsets the edges of the selected entities.
 ## Signature
 
 ```csharp
-void SketchOffsetEdges( 
-   System.Double
-Val
-)
+void SketchOffsetEdges(System.Double Val)
 ```
+
 ## Parameters
 
 - `Val` (System.Double): Offset value in meters
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

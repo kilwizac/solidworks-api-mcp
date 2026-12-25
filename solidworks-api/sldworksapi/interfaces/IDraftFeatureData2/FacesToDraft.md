@@ -3,26 +3,11 @@ type: property
 interface: IDraftFeatureData2
 member: FacesToDraft
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IDraftFeatureData2.GetFacesToDraftCount
-  - IDraftFeatureData2.IGetFacesToDraft
-  - IDraftFeatureData2.ISetFacesToDraft
-keywords:
-  - facestodraft
-  - idraftfeaturedata2
-  - draft
-  - feature
-  - data2
-  - faces
-  - object
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IDraftFeatureData2.FacesToDraft
@@ -34,9 +19,6 @@ Gets or sets the faces that define this draft feature.
 ```csharp
 System.Object FacesToDraft {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,9 +26,11 @@ Array of faces
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

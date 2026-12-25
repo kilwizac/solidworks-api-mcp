@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBalloonLayoutType_e
-description: Arrangements for automatic BOM balloons in relation to the drawing views with which they are associated.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swBalloonLayoutType_e

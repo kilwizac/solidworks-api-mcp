@@ -1,44 +1,29 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IMirrorComponentFeatureData",
-    "member": "CreateDerivedConfigurations",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "createderivedconfigurations",
-      "imirrorcomponentfeaturedata",
-      "mirror",
-      "component",
-      "feature",
-      "data",
-      "create",
-      "derived",
-      "configurations",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "IMirrorComponentFeatureData.CreateDerivedConfigurations",
-  "description": "Gets or sets whether to create a derived configuration of the opposite-hand components in the original assembly.",
-  "signature": "System.Boolean CreateDerivedConfigurations {get; set;}",
-  "parameters": [],
-  "returns": "True to create a derived configuration of the opposite-hand components in the original assembly, false (default) to create new part files",
-  "remarks": "This property is valid only:\nIf\nIMirrorComponentFeatureData::OppositeHandComponents\nis not Nothing or null.\nAt creation time. You cannot edit this property after it is set.\nIf this property is...\nAnd\nIMirrorComponentFeatureData::NameModifierType\nis...\nThen use...\nTrue\nswMirrorComponentName_Prefix\n- or -\nswMirrorComponentName_Suffix\nIMirrorComponentFeatureData::NameModifier\nto prepend a prefix or append a suffix to the configuration name of the original component to create a derived configuration name for the new opposite-hand versions.\nTrue\nswMirrorComponentName_Custom\nIMirrorComponentFeatureData::MirroredComponentFilenames\nto specify the derived configuration name.\nFalse\nswMirrorComponentName_Prefix\n- or -\nswMirrorComponentName_Suffix\nIMirrorComponentFeatureData::NameModifier to prepend a prefix or append a suffix to the orginal component file name to create a new opposite-hand version file name.\nFalse\nswMirrorComponentName_Custom\nIMirrorComponentFeatureData::MirroredComponentFilenames to specify the opposite-hand version file names.\nIf you set this property to false, you can also specify the following import features:\nIMirrorComponentFeatureData::BreakLinksToOriginalPart\n(if set to false, you can also set\nIMirrorComponentFeatureData::DimXpertScheme\nand/or\nIMirrorComponentFeatureData::MirrorTransferOptions\n)\nIMirrorComponentFeatureData::PreserveZAxis\nIMirrorComponentFeatureData::PropagateFromOriginalPart",
-  "examples": [
-    {
-      "title": "IMirrorComponentFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IMirrorComponentFeatureData",
+  "member": "CreateDerivedConfigurations",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2020 SP0",
+  "categories": [
+   "assemblies",
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "IMirrorComponentFeatureData.CreateDerivedConfigurations",
+ "description": "Gets or sets whether to create a derived configuration of the opposite-hand components in the original assembly.",
+ "signature": "System.Boolean CreateDerivedConfigurations {get; set;}",
+ "parameters": [],
+ "returns": "True to create a derived configuration of the opposite-hand components in the original assembly, false (default) to create new part files",
+ "remarks": "This property is valid only:\n- If IMirrorComponentFeatureData::OppositeHandComponents is not Nothing or null.\n- At creation time. You cannot edit this property after it is set.\n\n| If this property is... | And IMirrorComponentFeatureData::NameModifierType is... | Then use... |\n|---|---|---|\n| True | swMirrorComponentName_Prefix; or -; swMirrorComponentName_Suffix | IMirrorComponentFeatureData::NameModifier to prepend a prefix or append a suffix to the configuration name of the original component to create a derived configuration name for the new opposite-hand versions. |\n| True | swMirrorComponentName_Custom | IMirrorComponentFeatureData::MirroredComponentFilenames to specify the derived configuration name. |\n| False | swMirrorComponentName_Prefix; or -; swMirrorComponentName_Suffix | IMirrorComponentFeatureData::NameModifier to prepend a prefix or append a suffix to the orginal component file name to create a new opposite-hand version file name. |\n| False | swMirrorComponentName_Custom | IMirrorComponentFeatureData::MirroredComponentFilenames to specify the opposite-hand version file names. |\n\nIf you set this property to false, you can also specify the following import features:\n- IMirrorComponentFeatureData::BreakLinksToOriginalPart (if set to false, you can also set IMirrorComponentFeatureData::DimXpertScheme and/or IMirrorComponentFeatureData::MirrorTransferOptions)\n- IMirrorComponentFeatureData::PreserveZAxis\n- IMirrorComponentFeatureData::PropagateFromOriginalPart",
+ "examples": [
+  {
+   "title": "IMirrorComponentFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData.html"
+  }
+ ],
+ "related": []
 }

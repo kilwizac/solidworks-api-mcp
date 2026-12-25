@@ -3,25 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: GetLargeDesignReviewState
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related: []
-keywords:
-  - getlargedesignreviewstate
-  - iassemblydoc
-  - assembly
-  - doc
-  - large
-  - design
-  - review
-  - state
-  - int32
+since_version: 2024 SP2
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.GetLargeDesignReviewState
@@ -33,10 +18,11 @@ Gets the Large Design Review state of this assembly.
 ```csharp
 System.Int32 GetLargeDesignReviewState()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Large Design Review state as defined by swLargeDesignReviewState_e
+
+## Availability
+
+SOLIDWORKS 2024 SP2 and later

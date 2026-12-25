@@ -3,25 +3,11 @@ type: property
 interface: IDesignTable
 member: SourceType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IDesignTable.FileName
-  - IDesignTable.LinkToFile
-  - IDesignTable.SaveAsExcelFile
-keywords:
-  - sourcetype
-  - idesigntable
-  - design
-  - table
-  - source
-  - type
-  - int32
-readonly: null
+since_version: 2004 SP3
+categories: [documents]
+readonly: false
 ---
 
 # IDesignTable.SourceType
@@ -33,21 +19,20 @@ Gets or sets the type of source file for this design table.
 ```csharp
 System.Int32 SourceType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Type of source file as defined in swDesignTableSourceTypes_e EndOLEPropertyRow
+Type of source file as defined in swDesignTableSourceTypes_e
 
 ## Remarks
 
 You must call:
-IDesignTable::EditFeature
-before setting this property.
-IDesignTable::UpdateFeature
-after setting this property.
+- IDesignTable::EditFeature before setting this property.
+- IDesignTable::UpdateFeature after setting this property.
+
+## Availability
+
+SOLIDWORKS 2004 SP3 and later
 
 ## See Also
 

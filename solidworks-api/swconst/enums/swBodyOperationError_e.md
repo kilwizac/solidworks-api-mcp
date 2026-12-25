@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBodyOperationError_e
-description: Body operation errors.
-member_count: 19
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 19
+categories: [constants]
 ---
 
 # swBodyOperationError_e

@@ -1,0 +1,48 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPropertyManagerPage2Handler9",
+  "member": "OnKeystroke",
+  "returns": "System.Boolean",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2012 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IPropertyManagerPage2Handler9.OnKeystroke",
+ "description": "Processes a keystroke that occurred on this PropertyManager page.",
+ "signature": "System.Boolean OnKeystroke(System.Int32 Wparam, System.Int32 Message, System.Int32 Lparam, System.Int32 Id)",
+ "parameters": [
+  {
+   "name": "Wparam",
+   "type": "System.Int32",
+   "description": "wparam argument from Windows processing; indicates the keystroke that occurred\n\nNOTE: From the standard set of virtual keys from Windows. Refer to the Virtual Key Code information from Microsoft documentation; for example, the Alt key is VK_MENU."
+  },
+  {
+   "name": "Message",
+   "type": "System.Int32",
+   "description": "Message being processed by Windows; one of these values:\n- WM_KEYDOWN 256 or 0x100\n- WM_KEYUP 257 or 0x101\n- WM_CHAR 258 or 0x102\n- WM_DEADCHAR 259 or 0x103\n- WM_SYSKEYDOWN 260 or 0x104\n- WM_SYSKEYUP 261 or 0x105\n- WM_SYSCHAR 262 or 0x106\n- WM_SYSDEADCHAR 263 or 0x107"
+  },
+  {
+   "name": "Lparam",
+   "type": "System.Int32",
+   "description": "lparam argument from Windows processing; bitmask containing various pieces of information; dependent on specific message"
+  },
+  {
+   "name": "Id",
+   "type": "System.Int32",
+   "description": "ID of the control that has focus when the keystroke was made; this is the ID specified when the control was created in IPropertyManagerPage2::AddControl or IPropertyManagerPage2::IAddControl or IPropertyManagerPage2::AddGroupBox or IPropertyManagerPage2::IAddGroupBox."
+  }
+ ],
+ "returns": "True indicates that the keystroke has been handled by the add-in and SOLIDWORKS should not continue to try to process it, false indicates that the keystroke has not been handled by the add-in and SOLIDWORKS will continue to try to process it",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "IPropertyManagerPage2Handler9",
+   "href": "SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.IPropertyManagerPage2Handler9.html"
+  }
+ ],
+ "related": []
+}

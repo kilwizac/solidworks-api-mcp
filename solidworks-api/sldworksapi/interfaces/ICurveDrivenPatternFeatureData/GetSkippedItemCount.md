@@ -3,28 +3,10 @@ type: method
 interface: ICurveDrivenPatternFeatureData
 member: GetSkippedItemCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICurveDrivenPatternFeatureData.IGetSkippedItemArray
-  - ICurveDrivenPatternFeatureData.ISetSkippedItemArray
-  - ICurveDrivenPatternFeatureData.SkippedItemArray
-keywords:
-  - getskippeditemcount
-  - icurvedrivenpatternfeaturedata
-  - curve
-  - driven
-  - pattern
-  - feature
-  - data
-  - skipped
-  - item
-  - count
-  - int32
+since_version: 2001Plus SP0
+categories: [features]
 ---
 
 # ICurveDrivenPatternFeatureData.GetSkippedItemCount
@@ -36,13 +18,14 @@ Gets the number of skipped items for this curve-driven pattern feature.
 ```csharp
 System.Int32 GetSkippedItemCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of skipped items
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

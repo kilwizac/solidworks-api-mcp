@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DModelViewEvents_PrintNotifyEventHandler",
-    "inherits": null,
-    "description": "Obsolete. Superseded by\nDModelViewEvents_PrintNotify2EventHandler\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": []
-  },
-  "title": "DModelViewEvents_PrintNotifyEventHandler",
-  "description": "Obsolete. Superseded by\nDModelViewEvents_PrintNotify2EventHandler\n.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DModelViewEvents_PrintNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2007 SP2",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "DModelViewEvents_PrintNotifyEventHandler",
+ "description": "Obsolete. Superseded by DModelViewEvents_PrintNotify2EventHandler.",
+ "signature": "public delegate System.Int32 DModelViewEvents_PrintNotifyEventHandler(System.Int64 pDC)",
+ "parameters": [
+  {
+   "name": "pDC",
+   "type": "System.Int64",
+   "description": "HDC of the printer device context used to print the document"
+  }
+ ],
+ "returns": "",
+ "remarks": "Always return S_OK in the swViewPrintNotify event handler.\n\nIf developing a C++ application, use swViewPrintNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

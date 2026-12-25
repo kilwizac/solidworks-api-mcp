@@ -1,46 +1,12 @@
 ---
-type: property
+type: method
 interface: IMacroFeatureData
 member: GetPropertyManagerHandleModuleCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IMacroFeatureData.GetModuleCount
-  - IMacroFeatureData.GetModuleNames
-  - IMacroFeatureData.GetProcedureCount
-  - IMacroFeatureData.GetProcedureNames
-  - IMacroFeatureData.GetPropertyManagerHandleModuleNames
-  - IMacroFeatureData.GetPropertyManagerHandleProcedureCount
-  - IMacroFeatureData.GetPropertyManagerHandleProcedureNames
-  - IMacroFeatureData.IGetModuleNames
-  - IMacroFeatureData.IGetProcedureNames
-  - IMacroFeatureData.IGetPropertyManagerHandleProcedureNames
-  - IMacroFeatureData.MacroFileName
-  - IMacroFeatureData.ModuleName
-  - IMacroFeatureData.ProcedureName
-  - IMacroFeatureData.PropertyManagerHandleMacroFileName
-  - IMacroFeatureData.PropertyManagerHandleModuleName
-  - IMacroFeatureData.PropertyManagerHandleProcedureName
-  - IMacroFeatureData.SecurityHandleMacroFileName
-  - IMacroFeatureData.SecurityHandleModuleName
-  - IMacroFeatureData.SecurityHandleProcedureName
-keywords:
-  - getpropertymanagerhandlemodulecount
-  - imacrofeaturedata
-  - macro
-  - feature
-  - data
-  - manager
-  - handle
-  - module
-  - count
-  - int32
-readonly: null
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IMacroFeatureData.GetPropertyManagerHandleModuleCount
@@ -52,9 +18,6 @@ Gets the number of modules in the macro from the PropertyManager handle for the 
 ```csharp
 System.Int32 GetPropertyManagerHandleModuleCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -62,9 +25,11 @@ Number of modules
 
 ## Remarks
 
-Call this method before calling
-IMacroFeatureData::IGetPropertyManagerHandleModuleNames
-to determine the size of the array for that method.
+Call this method before calling IMacroFeatureData::IGetPropertyManagerHandleModuleNames to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 
@@ -78,7 +43,6 @@ to determine the size of the array for that method.
 - `IMacroFeatureData.IGetModuleNames`
 - `IMacroFeatureData.IGetProcedureNames`
 - `IMacroFeatureData.IGetPropertyManagerHandleProcedureNames`
-- `IMacroFeatureData.MacroFileName`
 - `IMacroFeatureData.ModuleName`
 - `IMacroFeatureData.ProcedureName`
 - `IMacroFeatureData.PropertyManagerHandleMacroFileName`
@@ -87,3 +51,4 @@ to determine the size of the array for that method.
 - `IMacroFeatureData.SecurityHandleMacroFileName`
 - `IMacroFeatureData.SecurityHandleModuleName`
 - `IMacroFeatureData.SecurityHandleProcedureName`
+- `IMacroFeatureData.MacroFileName`

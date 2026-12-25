@@ -1,27 +1,30 @@
 ---
 type: interface
 interface: IFacet
-inherits: null
-description: Allows access to a triangular facet of a mesh or graphics body.
-member_count: 4
 docset: sldworksapi
-categories:
-  - documents
-  - geometry
-common_members:
-  - GetBody
-  - GetFacetEdges
-  - GetFacetVertices
-  - Select
+deprecated: false
+since_version: 2022 SP0
+categories: [documents, geometry]
 ---
 
 # IFacet
 
 Allows access to a triangular facet of a mesh or graphics body.
 
-## Common Members
+## Remarks
 
-- `GetBody`
-- `GetFacetEdges`
-- `GetFacetVertices`
-- `Select`
+For more information about graphics bodies, read the Graphics Mesh and Mesh BREP Bodies topic in SOLIDWORKS Design user-interface help > Parts and Features.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [Inspect Facets of Graphics and Mesh Bodies (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Inspect_Facets_Example_VBNET.htm)
+- [Inspect Facets of Graphics and Mesh Bodies (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Inspect_Facets_Example_CSharp.htm)
+
+## Accessors
+
+- `IGraphicsBody.GetFacets`
+- `IMeshBody.GetFacets`

@@ -1,18 +1,32 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_FileSavePostNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when a file is saved in SOLIDWORKS Design.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "file-io"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_FileSavePostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "assemblies",
+   "file-io"
+  ]
+ },
+ "title": "DAssemblyDocEvents_FileSavePostNotifyEventHandler",
+ "description": "Post-notifies the user program when a file is saved in SOLIDWORKS Design.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_FileSavePostNotifyEventHandler(System.Int32 saveType, System.String FileName)",
+ "parameters": [
+  {
+   "name": "saveType",
+   "type": "System.Int32",
+   "description": "Type of save as defined in swFileSaveTypes_e"
   },
-  "title": "DAssemblyDocEvents_FileSavePostNotifyEventHandler",
-  "description": "Post-notifies the user program when a file is saved in SOLIDWORKS Design.",
-  "common_members": []
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Saved file name"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyFileSavePostNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

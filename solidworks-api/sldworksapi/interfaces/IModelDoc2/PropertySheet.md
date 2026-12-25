@@ -1,29 +1,12 @@
 ---
-type: property
+type: method
 interface: IModelDoc2
 member: PropertySheet
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISWPropertySheet
-keywords:
-  - sheets
-  - see
-  - iswpropertysheet
-  - propertysheet
-  - imodeldoc2
-  - model
-  - doc2
-  - sheet
-  - void
-readonly: null
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.PropertySheet
@@ -35,13 +18,10 @@ Displays the the selected object's property sheet.
 ```csharp
 void PropertySheet()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

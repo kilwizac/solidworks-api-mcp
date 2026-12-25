@@ -3,23 +3,10 @@ type: method
 interface: IPartExplodeStep
 member: GetBodies
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - parts
-related:
-  - IPartExplodeStep.SetBodies
-keywords:
-  - getbodies
-  - ipartexplodestep
-  - part
-  - explode
-  - step
-  - bodies
-  - object
+since_version: 2020 SP0
+categories: [documents, parts]
 ---
 
 # IPartExplodeStep.GetBodies
@@ -31,17 +18,18 @@ Gets the bodies of this explode step.
 ```csharp
 System.Object GetBodies()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of solid bodies
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IPartExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep)
+- [IPartExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep.html)
 
 ## See Also
 

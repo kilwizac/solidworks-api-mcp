@@ -3,41 +3,10 @@ type: method
 interface: IBody2
 member: CreateBodyFromFaces
 returns: System.Object
-parameters:
-  -
-    name: NumOfFaces
-    type: System.Int32
-    description: Number of faces to use to create the body
-  -
-    name: FaceList
-    type: System.Object
-    description: Array containing the faces to use to create the body
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.ICreateBodyFromFaces
-keywords:
-  - temporary
-  - bodies
-  - createbodyfromfaces
-  - ibody2
-  - body2
-  - create
-  - body
-  - faces
-  - num
-  - int32
-  - face
-  - list
-  - object
-  - selected
-  - vb
-  - net
-  - vba
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.CreateBodyFromFaces
@@ -47,14 +16,9 @@ Creates a temporary body from the faces.
 ## Signature
 
 ```csharp
-System.Object CreateBodyFromFaces( 
-   System.Int32
-NumOfFaces
-,
-   System.Object
-FaceList
-)
+System.Object CreateBodyFromFaces(System.Int32 NumOfFaces, System.Object FaceList)
 ```
+
 ## Parameters
 
 - `NumOfFaces` (System.Int32): Number of faces to use to create the body
@@ -64,11 +28,15 @@ FaceList
 
 Object for the body
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Create Body from Selected Faces (C#) (Create_Body_From_Selected_Faces_Example_CSharp.htm)
-- Create Body from Selected Faces (VB.NET) (Create_Body_From_Selected_Faces_Example_VBNET.htm)
-- Create Body from Selected Faces (VBA) (Create_Body_From_Selected_Faces_Example_VB.htm)
+- [Create Body from Selected Faces (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Body_From_Selected_Faces_Example_CSharp.htm)
+- [Create Body from Selected Faces (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Body_From_Selected_Faces_Example_VBNET.htm)
+- [Create Body from Selected Faces (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Body_From_Selected_Faces_Example_VB.htm)
 
 ## See Also
 

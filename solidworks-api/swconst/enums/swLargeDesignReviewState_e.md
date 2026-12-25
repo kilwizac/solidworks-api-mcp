@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLargeDesignReviewState_e
-description: Large Design Review states.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swLargeDesignReviewState_e

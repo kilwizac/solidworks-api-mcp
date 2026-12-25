@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: GraphicsRedraw
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - graphicsredraw
-  - imodeldoc
-  - model
-  - doc
-  - graphics
-  - redraw
-  - void
+categories: [documents]
 ---
 
 # IModelDoc.GraphicsRedraw
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::GraphicsRedraw.
 ```csharp
 void GraphicsRedraw()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

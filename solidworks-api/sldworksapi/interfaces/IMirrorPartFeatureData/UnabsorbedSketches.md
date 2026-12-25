@@ -3,27 +3,11 @@ type: property
 interface: IMirrorPartFeatureData
 member: UnabsorbedSketches
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-  - sketches
-related:
-  - IMirrorPartFeatureData.AbsorbedSketches
-keywords:
-  - unabsorbedsketches
-  - imirrorpartfeaturedata
-  - mirror
-  - part
-  - feature
-  - data
-  - unabsorbed
-  - sketches
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [features, parts, sketches]
+readonly: false
 ---
 
 # IMirrorPartFeatureData.UnabsorbedSketches
@@ -35,13 +19,14 @@ Gets or sets whether to import unabsorbed sketches.
 ```csharp
 System.Boolean UnabsorbedSketches {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to import unabsorbed sketches, false to not
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## See Also
 

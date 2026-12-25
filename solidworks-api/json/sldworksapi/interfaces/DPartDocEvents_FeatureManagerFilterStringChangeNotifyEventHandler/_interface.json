@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_FeatureManagerFilterStringChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when text is typed in the FeatureManager design tree filter or\nIModelDocExtension::FeatureManagerFilterString\nis called.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_FeatureManagerFilterStringChangeNotifyEventHandler",
-  "description": "Fired when text is typed in the FeatureManager design tree filter or\nIModelDocExtension::FeatureManagerFilterString\nis called.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_FeatureManagerFilterStringChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "features",
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_FeatureManagerFilterStringChangeNotifyEventHandler",
+ "description": "Fired when text is typed in the FeatureManager design tree filter or IModelDocExtension::FeatureManagerFilterString is called.",
+ "signature": "public delegate System.Int32 DPartDocEvents_FeatureManagerFilterStringChangeNotifyEventHandler(System.String FilterString)",
+ "parameters": [
+  {
+   "name": "FilterString",
+   "type": "System.String",
+   "description": "String"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartFeatureManagerFilterStringChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -3,27 +3,11 @@ type: property
 interface: IToolingSplitFeatureData
 member: CoreSurfaces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IToolingSplitFeatureData.GetCoreSurfacesCount
-  - IToolingSplitFeatureData.IGetCoreSurfaces
-  - IToolingSplitFeatureData.ISetCoreSurfaces
-keywords:
-  - coresurfaces
-  - itoolingsplitfeaturedata
-  - tooling
-  - split
-  - feature
-  - data
-  - core
-  - surfaces
-  - object
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IToolingSplitFeatureData.CoreSurfaces
@@ -35,9 +19,6 @@ Gets or sets the core surface bodies for this tooling split feature.
 ```csharp
 System.Object CoreSurfaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,13 +26,15 @@ Array of core surface bodies
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- IToolingSplitFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IToolingSplitFeatureData)
+- [IToolingSplitFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IToolingSplitFeatureData.html)
 
 ## See Also
 

@@ -1,34 +1,39 @@
 ---
 type: interface
 interface: ICalloutVariable
-inherits: null
-description: Allows access to a hole callout.
-member_count: 18
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - FitDisplayStyle
-  - FitTextHeight
-  - FitTextScale
-  - FitType
-  - FitUseTextScale
-  - HoleFit
-  - ShaftFit
-  - ShowParenthesis
+deprecated: false
+since_version: 2016 SP0
+categories: [dimensions]
 ---
 
 # ICalloutVariable
 
 Allows access to a hole callout.
 
-## Common Members
+## Remarks
 
-- `FitDisplayStyle`
-- `FitTextHeight`
-- `FitTextScale`
-- `FitType`
-- `FitUseTextScale`
-- `HoleFit`
-- `ShaftFit`
-- `ShowParenthesis`
+These interfaces inherit from the ICalloutVariable interface:
+- ICalloutAngleVariable
+- ICalloutLengthVariable
+- ICalloutStringVariable
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
+## Examples
+
+- [Get and Set Hole Callout Variables (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_CSharp.htm)
+- [Get and Set Hole Callout Variables (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_VBNET.htm)
+- [Get and Set Hole Callout Variables (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_VB.htm)
+
+## See Also
+
+- `IDisplayDimension.IsHoleCallout`
+- `IDrawingDoc.AddHoleCallout2`
+- `IDrawingDoc.IAddHoleCallout2`
+
+## Accessors
+
+- `IDisplayDimension.GetHoleCalloutVariables`

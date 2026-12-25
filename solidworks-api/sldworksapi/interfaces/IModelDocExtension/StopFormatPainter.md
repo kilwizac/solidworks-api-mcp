@@ -3,30 +3,10 @@ type: method
 interface: IModelDocExtension
 member: StopFormatPainter
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.ApplyFormatPainterToAll
-  - IModelDocExtension.StartFormatPainter
-keywords:
-  - format
-  - painter
-  - annotation
-  - see
-  - also
-  - iannotation
-  - stopformatpainter
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - stop
-  - void
+since_version: 2009 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.StopFormatPainter
@@ -38,15 +18,12 @@ Stops the Format Painter.
 ```csharp
 void StopFormatPainter()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 
-- `IModelDocExtension.ApplyFormatPainterToAll`
 - `IModelDocExtension.StartFormatPainter`
+- `IModelDocExtension.ApplyFormatPainterToAll`

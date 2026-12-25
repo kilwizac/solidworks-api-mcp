@@ -1,28 +1,42 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISimulationGravityFeatureData",
-    "inherits": null,
-    "description": "Allows access to a gravity feature in SOLIDWORKS Motion studies.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "features"
-    ],
-    "common_members": [
-      "Axis",
-      "DirectionReference",
-      "ReverseDirection",
-      "Strength"
-    ]
-  },
-  "title": "ISimulationGravityFeatureData",
-  "description": "Allows access to a gravity feature in SOLIDWORKS Motion studies.",
-  "common_members": [
-    "Axis",
-    "DirectionReference",
-    "ReverseDirection",
-    "Strength"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISimulationGravityFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents",
+   "features"
   ]
+ },
+ "title": "ISimulationGravityFeatureData",
+ "description": "Allows access to a gravity feature in SOLIDWORKS Motion studies.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Simulation Gravity Feature (VBA)",
+   "href": "Create_Simulation_Gravity_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Create Simulation Gravity Feature (VB.NET)",
+   "href": "Create_Simulation_Gravity_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Simulation Gravity Feature (C#)",
+   "href": "Create_Simulation_Gravity_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ISimulationMotorFeatureData",
+  "ISimulation3DContactFeatureData",
+  "ISimulationDamperFeatureData",
+  "ISimulationForceFeatureData",
+  "ISimulationSpringFeatureData"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition",
+  "IMotionStudy.CreateDefinition"
+ ]
 }

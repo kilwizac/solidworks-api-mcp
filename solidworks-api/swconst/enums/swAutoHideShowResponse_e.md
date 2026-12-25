@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAutoHideShowResponse_e
-description: Visibility of FeatureManager design tree folders and tools.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swAutoHideShowResponse_e

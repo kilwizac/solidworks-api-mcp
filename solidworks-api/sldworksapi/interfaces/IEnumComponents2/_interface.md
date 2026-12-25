@@ -1,30 +1,22 @@
 ---
 type: interface
 interface: IEnumComponents2
-inherits: null
-description: Allows access to a
-components
-enumeration.
-member_count: 4
 docset: sldworksapi
-categories:
-  - core
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: false
+since_version: unknown
+categories: [core]
 ---
 
 # IEnumComponents2
 
-Allows access to a
-components
-enumeration.
+Allows access to a components enumeration.
 
-## Common Members
+## Remarks
 
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+For use in in-process DLLs only.
+
+## Accessors
+
+- `IDrSection.EnumExcludedComponents2`
+- `IEnumComponents2.Clone`
+- `IView.EnumHiddenComponents2`

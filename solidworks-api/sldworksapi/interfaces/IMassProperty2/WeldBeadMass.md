@@ -3,21 +3,10 @@ type: property
 interface: IMassProperty2
 member: WeldBeadMass
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - weldbeadmass
-  - imassproperty2
-  - mass
-  - property2
-  - weld
-  - bead
-  - double
+since_version: 2020 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -30,9 +19,6 @@ Gets the weld bead mass.
 ```csharp
 System.Double WeldBeadMass {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,6 +26,8 @@ Weld bead mass
 
 ## Remarks
 
-This property is valid only if
-IMassProperty2::ShowWeldBeadMass
-is set to true.
+This property is valid only if IMassProperty2::ShowWeldBeadMass is set to true.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later

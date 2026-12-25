@@ -1,23 +1,50 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IHoleTableAnnotation",
-    "inherits": null,
-    "description": "Accesses the hole table annotation.",
-    "member_count": 2,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "HoleTable",
-      "Sort"
-    ]
-  },
-  "title": "IHoleTableAnnotation",
-  "description": "Accesses the hole table annotation.",
-  "common_members": [
-    "HoleTable",
-    "Sort"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IHoleTableAnnotation",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IHoleTableAnnotation",
+ "description": "Accesses the hole table annotation.",
+ "remarks": "The IHoleTableAnnotation object is derived from the ITableAnnotation object.",
+ "examples": [
+  {
+   "title": "Hide or Show First Column in Hole Table (VB.NET)",
+   "href": "Hide_or_Show_First_Column_in_Hole_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Hide or Show First Column in Hole Table (VBA)",
+   "href": "Hide_or_Show_First_Column_in_Hole_Table_Example_VB.htm"
+  },
+  {
+   "title": "Hide or Show First Column in Hole Table (C#)",
+   "href": "Hide_or_Show_First_Column_in_Hole_Table_Example_CSharp.htm"
+  },
+  {
+   "title": "Sort Table (C#)",
+   "href": "Sort_Table_Example_CSharp.htm"
+  },
+  {
+   "title": "Sort Table (VB.NET)",
+   "href": "Sort_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Sort Table (VBA)",
+   "href": "Sort_Table_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IDrawingDoc.InsertTableAnnotation2",
+  "IHoleTable"
+ ],
+ "accessors": [
+  "IHoleTable.GetTableAnnotations",
+  "IHoleTable.IGetTableAnnotations",
+  "IView.InsertHoleTable2"
+ ]
 }

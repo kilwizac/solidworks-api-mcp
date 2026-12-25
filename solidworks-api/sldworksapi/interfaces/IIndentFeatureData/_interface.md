@@ -1,34 +1,30 @@
 ---
 type: interface
 interface: IIndentFeatureData
-inherits: null
-description: Allows access to an indent feature.
-member_count: 11
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Clearance
-  - ClearanceDirection
-  - CutDirection
-  - GetBodiesCount
-  - IsCut
-  - ReleaseSelectionAccess
-  - SelectionState
+deprecated: false
+since_version: 2016 SP0
+categories: [features]
 ---
 
 # IIndentFeatureData
 
 Allows access to an indent feature.
 
-## Common Members
+## Availability
 
-- `AccessSelections`
-- `Clearance`
-- `ClearanceDirection`
-- `CutDirection`
-- `GetBodiesCount`
-- `IsCut`
-- `ReleaseSelectionAccess`
-- `SelectionState`
+SOLIDWORKS 2016 SP0 and later
+
+## Examples
+
+- [Insert Indent Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Indent_Feature_Example_CSharp.htm)
+- [Insert Indent Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Indent_Feature_Example_VBNET.htm)
+- [Insert Indent Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Indent_Feature_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.InsertIndent`
+
+## Accessors
+
+- `IFeature.GetDefinition`

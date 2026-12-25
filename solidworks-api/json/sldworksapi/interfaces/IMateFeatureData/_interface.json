@@ -1,24 +1,23 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMateFeatureData",
-    "inherits": null,
-    "description": "Allows access to mate feature data.",
-    "member_count": 2,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": [
-      "ErrorStatus",
-      "TypeName"
-    ]
-  },
-  "title": "IMateFeatureData",
-  "description": "Allows access to mate feature data.",
-  "common_members": [
-    "ErrorStatus",
-    "TypeName"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "assemblies",
+   "features"
   ]
+ },
+ "title": "IMateFeatureData",
+ "description": "Allows access to mate feature data.",
+ "remarks": "This interface is the base interface for the following mate-specific interfaces:\n- IAngleMateFeatureData\n- ICamFollowerMateFeatureData\n- ICoincidentMateFeatureData\n- IConcentricMateFeatureData\n- IDistanceMateFeatureData\n- IGearMateFeatureData\n- IHingeMateFeatureData\n- ILinearCouplerMateFeatureData\n- ILockMateFeatureData\n- IParallelMateFeatureData\n- IPerpendicularMateFeatureData\n- IProfileCenterMateFeatureData\n- IRackPinionMateFeatureData\n- IScrewMateFeatureData\n- ISlotMateFeatureData\n- ISymmetricMateFeatureData\n- ITangentMateFeatureData\n- IUniversalJointMateFeatureData\n- IWidthMateFeatureData\n\nTo create a mate, see the IAssemblyDoc::CreateMate remarks.",
+ "examples": [],
+ "related": [],
+ "accessors": [
+  "IAssemblyDoc.CreateMateData",
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

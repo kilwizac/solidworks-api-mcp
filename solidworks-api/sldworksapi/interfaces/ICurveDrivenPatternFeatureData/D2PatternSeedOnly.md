@@ -3,27 +3,11 @@ type: property
 interface: ICurveDrivenPatternFeatureData
 member: D2PatternSeedOnly
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICurveDrivenPatternFeatureData.Dir2Specified
-keywords:
-  - d2patternseedonly
-  - icurvedrivenpatternfeaturedata
-  - curve
-  - driven
-  - pattern
-  - feature
-  - data
-  - d2
-  - seed
-  - only
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ICurveDrivenPatternFeatureData.D2PatternSeedOnly
@@ -35,13 +19,14 @@ Gets or sets whether to replicate the seed pattern only in Direction 2, without 
 ```csharp
 System.Boolean D2PatternSeedOnly {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True patterns the seed feature only in Direction 2
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

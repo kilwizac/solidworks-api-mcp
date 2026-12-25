@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBodyOperationType_e
-description: Body operation types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swBodyOperationType_e

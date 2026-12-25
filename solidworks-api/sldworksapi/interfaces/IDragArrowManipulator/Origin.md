@@ -3,22 +3,11 @@ type: property
 interface: IDragArrowManipulator
 member: Origin
 returns: MathPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - origin
-  - idragarrowmanipulator
-  - drag
-  - arrow
-  - manipulator
-  - math
-  - point
-readonly: null
+since_version: 2007 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDragArrowManipulator.Origin
@@ -30,9 +19,6 @@ Gets or sets the origin of the handle.
 ```csharp
 MathPoint Origin {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,10 +26,12 @@ Pointer to IMathPoint object
 
 ## Remarks
 
-Before calling this property to change the origin setting, set
-IDragArrowManipulator::FixedLength
-to true.
+Before calling this property to change the origin setting, set IDragArrowManipulator::FixedLength to true.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- IDragArrowManipulator (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDragArrowManipulator)
+- [IDragArrowManipulator](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDragArrowManipulator.html)

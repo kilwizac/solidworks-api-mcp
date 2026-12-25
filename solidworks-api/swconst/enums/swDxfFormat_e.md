@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDxfFormat_e
-description: DXF/DWG output formats.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swDxfFormat_e

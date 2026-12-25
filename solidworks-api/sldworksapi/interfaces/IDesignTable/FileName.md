@@ -3,26 +3,11 @@ type: property
 interface: IDesignTable
 member: FileName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related:
-  - IDesignTable.LinkToFile
-  - IDesignTable.SaveAsExcelFile
-  - IDesignTable.SourceType
-keywords:
-  - filename
-  - idesigntable
-  - design
-  - table
-  - file
-  - name
-  - string
-readonly: null
+since_version: 2004 SP3
+categories: [documents, file-io]
+readonly: false
 ---
 
 # IDesignTable.FileName
@@ -34,16 +19,17 @@ Gets or sets the Microsoft Excel file for this design table.
 ```csharp
 System.String FileName {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Full path and filename for the Microsoft Excel file
 
+## Availability
+
+SOLIDWORKS 2004 SP3 and later
+
 ## See Also
 
-- `IDesignTable.LinkToFile`
 - `IDesignTable.SaveAsExcelFile`
+- `IDesignTable.LinkToFile`
 - `IDesignTable.SourceType`

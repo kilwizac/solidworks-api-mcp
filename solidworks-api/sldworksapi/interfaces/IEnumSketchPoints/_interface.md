@@ -1,31 +1,22 @@
 ---
 type: interface
 interface: IEnumSketchPoints
-inherits: null
-description: Allows access to a
-sketch points
-enumeration.
-member_count: 4
 docset: sldworksapi
-categories:
-  - core
-  - sketches
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: false
+since_version: unknown
+categories: [core, sketches]
 ---
 
 # IEnumSketchPoints
 
-Allows access to a
-sketch points
-enumeration.
+Allows access to a sketch points enumeration.
 
-## Common Members
+## Remarks
 
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+For use in in-process DLLs only.
+
+## Accessors
+
+- `IEnumSketchPoints.Clone`
+- `ISketch.IEnumSketchPoints`
+- `ISketchSpline.IEnumPoints`

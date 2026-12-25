@@ -3,38 +3,27 @@ type: property
 interface: IModelView
 member: UpAxisFlyout
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - upaxisflyout
-  - imodelview
-  - model
-  - view
-  - up
-  - axis
-  - flyout
-  - int32
-readonly: null
+since_version: 2026 SP1
+categories: [ui]
+readonly: false
 ---
 
 # IModelView.UpAxisFlyout
 
-
+Gets or sets the up axis flyout flag.
 
 ## Signature
 
 ```csharp
 System.Int32 UpAxisFlyout {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Unknown.
+Up axis flyout option as defined by swViewOrientationUpAxisFlyout_e
+
+## Availability
+
+SOLIDWORKS 2026 SP1 and later

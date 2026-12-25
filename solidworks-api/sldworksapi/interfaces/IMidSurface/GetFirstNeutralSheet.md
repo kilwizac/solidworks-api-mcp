@@ -3,22 +3,10 @@ type: method
 interface: IMidSurface
 member: GetFirstNeutralSheet
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getfirstneutralsheet
-  - imidsurface
-  - mid
-  - surface
-  - first
-  - neutral
-  - sheet
-  - object
+categories: [documents]
 ---
 
 # IMidSurface.GetFirstNeutralSheet
@@ -30,10 +18,3 @@ Obsolete. Superseded by IMidSurface2::GetFirstNeutralSheet.
 ```csharp
 System.Object GetFirstNeutralSheet()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

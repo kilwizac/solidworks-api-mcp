@@ -3,24 +3,11 @@ type: property
 interface: IIndentFeatureData
 member: Clearance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IIndentFeatureData.ClearanceDirection
-  - IIndentFeatureData.TargetBody
-  - IIndentFeatureData.ToolBodyRegion
-keywords:
-  - clearance
-  - iindentfeaturedata
-  - indent
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2016 SP0
+categories: [features]
+readonly: false
 ---
 
 # IIndentFeatureData.Clearance
@@ -32,13 +19,14 @@ Gets or sets the clearance between the target and tool bodies in this indent fea
 ```csharp
 System.Double Clearance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Clearance between the target and tool bodies
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

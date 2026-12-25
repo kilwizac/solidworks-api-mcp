@@ -3,27 +3,10 @@ type: method
 interface: IInterferenceDetectionMgr
 member: GetInterferences
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IInterferenceDetectionMgr.GetInterferenceCount
-  - IInterferenceDetectionMgr.IGetInterferences
-keywords:
-  - getinterferences
-  - iinterferencedetectionmgr
-  - interference
-  - detection
-  - mgr
-  - interferences
-  - object
-  - run
-  - vb
-  - net
-  - vba
+since_version: 2007 SP0
+categories: [assemblies]
 ---
 
 # IInterferenceDetectionMgr.GetInterferences
@@ -35,19 +18,20 @@ Calculates and gets the interferences.
 ```csharp
 System.Object GetInterferences()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of the interferences
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Run Interference Detection (C#) (Run_Interference_Detection_Example_CSharp.htm)
-- Run Interference Detection (VB.NET) (Run_Interference_Detection_Example_VBNET.htm)
-- Run Interference Detection (VBA) (Run_Interference_Detection_Example_VB.htm)
+- [Run Interference Detection (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_CSharp.htm)
+- [Run Interference Detection (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VBNET.htm)
+- [Run Interference Detection (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VB.htm)
 
 ## See Also
 

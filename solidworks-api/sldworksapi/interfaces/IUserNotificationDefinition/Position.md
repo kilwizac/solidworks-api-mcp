@@ -3,21 +3,11 @@ type: property
 interface: IUserNotificationDefinition
 member: Position
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - position
-  - iusernotificationdefinition
-  - user
-  - notification
-  - definition
-  - int32
-readonly: null
+since_version: 2022 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IUserNotificationDefinition.Position
@@ -29,9 +19,6 @@ Gets or sets the relative position of this user notification within the parent w
 ```csharp
 System.Int32 Position {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,3 +27,7 @@ Position as defined by swUserNotificationPosition_e
 ## Remarks
 
 Default value of this property is swUserNotificationPosition_e.swUserNotificationPosition_Default.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

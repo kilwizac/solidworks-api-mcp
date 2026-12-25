@@ -3,24 +3,11 @@ type: property
 interface: IEndCapFeatureData
 member: OffsetDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - offsetdistance
-  - iendcapfeaturedata
-  - end
-  - cap
-  - feature
-  - data
-  - offset
-  - distance
-  - double
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IEndCapFeatureData.OffsetDistance
@@ -32,9 +19,6 @@ Gets or sets the offset distance for this end-cap feature.
 ```csharp
 System.Double OffsetDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,9 +26,12 @@ Offset distance
 
 ## Remarks
 
-IEndCapFeatureData::UseThicknessRatioForOffset
-must be set to false for this property to have an effect.
+IEndCapFeatureData::UseThicknessRatioForOffset must be set to false for this property to have an effect.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- IEndCapFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEndCapFeatureData)
+- [IEndCapFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IEndCapFeatureData.html)

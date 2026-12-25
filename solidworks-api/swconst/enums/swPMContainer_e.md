@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMContainer_e
-description: Docking states of PropertyManager page.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swPMContainer_e

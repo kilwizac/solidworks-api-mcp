@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swKeepReplacedCompOption_e
-description: Options for replacing components in BOM features.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swKeepReplacedCompOption_e

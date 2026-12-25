@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRoutingFlattenTypes_e
-description: Route flattening types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swRoutingFlattenTypes_e

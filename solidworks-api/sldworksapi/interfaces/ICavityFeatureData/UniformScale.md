@@ -3,31 +3,11 @@ type: property
 interface: ICavityFeatureData
 member: UniformScale
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICavityFeatureData.GetScale
-  - ICavityFeatureData.ScaleType
-  - ICavityFeatureData.SetScale
-keywords:
-  - uniformscale
-  - icavityfeaturedata
-  - cavity
-  - feature
-  - data
-  - uniform
-  - scale
-  - double
-  - create
-  - modify
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICavityFeatureData.UniformScale
@@ -39,9 +19,6 @@ Gets or sets the value by which to scale this cavity feature in all directions.
 ```csharp
 System.Double UniformScale {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,18 +26,20 @@ Scaling value for all directions
 
 ## Remarks
 
-Use
-ICavityFeatureData::UseUniformScale
-to enable uniform scaling of this cavity feature.
+Use ICavityFeatureData::UseUniformScale to enable uniform scaling of this cavity feature.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- Create and Modify Cavity Feature (C#) (Create_and_Modify_Cavity_Feature_Example_CSharp.htm)
-- Create and Modify Cavity Feature (VB.NET) (Create_and_Modify_Cavity_Feature_Example_VBNET.htm)
-- Create and Modify Cavity Feature (VBA) (Create_and_Modify_Cavity_Feature_Example_VB.htm)
+- [Create and Modify Cavity Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Cavity_Feature_Example_CSharp.htm)
+- [Create and Modify Cavity Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Cavity_Feature_Example_VBNET.htm)
+- [Create and Modify Cavity Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Cavity_Feature_Example_VB.htm)
 
 ## See Also
 
 - `ICavityFeatureData.GetScale`
-- `ICavityFeatureData.ScaleType`
 - `ICavityFeatureData.SetScale`
+- `ICavityFeatureData.ScaleType`

@@ -1,42 +1,26 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISurface",
-    "member": "IPlaneParams",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [
-      "ISurface.IsPlane",
-      "ISurface.PlaneParams"
-    ],
-    "keywords": [
-      "surface",
-      "see",
-      "also",
-      "isurface",
-      "planar",
-      "iplaneparams",
-      "plane",
-      "params",
-      "double"
-    ],
-    "readonly": true
-  },
-  "title": "ISurface.IPlaneParams",
-  "description": "Gets the parameters of a planar surface.",
-  "signature": "System.Double IPlaneParams {get;}",
-  "parameters": [],
-  "returns": "Array of doubles describing the parameters of a planar surface",
-  "remarks": "Returns an array of 6 double values:\nnormal.x\nnormal.y\nnormal.z\nrootPoint.x\nrootPoint.y\nrootPoint.z\nThe\nrootPoint\nvalues are in meters.",
-  "examples": [],
-  "related": [
-    "ISurface.IsPlane",
-    "ISurface.PlaneParams"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISurface",
+  "member": "IPlaneParams",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
+  ],
+  "readonly": true
+ },
+ "title": "ISurface.IPlaneParams",
+ "description": "Gets the parameters of a planar surface.",
+ "signature": "System.Double IPlaneParams {get;}",
+ "parameters": [],
+ "returns": "Array of doubles describing the parameters of a planar surface",
+ "remarks": "Returns an array of 6 double values:\n\nnormal.x\n\nnormal.y\n\nnormal.z\n\nrootPoint.x\n\nrootPoint.y\n\nrootPoint.z\n\nThe rootPoint values are in meters.",
+ "examples": [],
+ "related": [
+  "ISurface.PlaneParams",
+  "ISurface.IsPlane"
+ ]
 }

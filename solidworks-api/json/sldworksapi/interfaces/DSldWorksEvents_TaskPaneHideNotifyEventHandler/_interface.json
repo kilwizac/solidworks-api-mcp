@@ -1,17 +1,25 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_TaskPaneHideNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the Task Pane hides.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_TaskPaneHideNotifyEventHandler",
-  "description": "Fired when the Task Pane hides.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_TaskPaneHideNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2024 SP2",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_TaskPaneHideNotifyEventHandler",
+ "description": "Fired when the Task Pane hides.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_TaskPaneHideNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppTaskPaneHideNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Create Task Pane View Add-in (C#)",
+   "href": "Create_TaskPaneView_Add-in_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

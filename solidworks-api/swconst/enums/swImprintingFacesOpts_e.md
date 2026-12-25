@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImprintingFacesOpts_e
-description: Imprinting faces options. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swImprintingFacesOpts_e

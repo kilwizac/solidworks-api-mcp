@@ -3,21 +3,10 @@ type: method
 interface: IGtol
 member: ConvertFormat
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - convertformat
-  - igtol
-  - gtol
-  - convert
-  - format
-  - int32
-  - igtolframe
+since_version: 2023 SP0
+categories: [dimensions]
 ---
 
 # IGtol.ConvertFormat
@@ -29,9 +18,6 @@ Converts this Gtol to the current format.
 ```csharp
 System.Int32 ConvertFormat()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,11 +25,14 @@ None.
 
 ## Remarks
 
-Before calling this method, use
-IGtol::CanConvertFormat
-to determine whether conversion is possible.
+Before calling this method, use IGtol::CanConvertFormat to determine whether conversion is possible.
+
 If unsupported data are in this older Gtol, then this method will fail.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- IGtolFrame (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame)
+- [IGtolFrame](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html)

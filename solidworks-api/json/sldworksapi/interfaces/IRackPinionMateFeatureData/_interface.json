@@ -1,28 +1,24 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRackPinionMateFeatureData",
-    "inherits": null,
-    "description": "Allows access to a rack and pinion mate feature.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": [
-      "DiameterType",
-      "DiameterVal",
-      "EntitiesToMate",
-      "Reverse"
-    ]
-  },
-  "title": "IRackPinionMateFeatureData",
-  "description": "Allows access to a rack and pinion mate feature.",
-  "common_members": [
-    "DiameterType",
-    "DiameterVal",
-    "EntitiesToMate",
-    "Reverse"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRackPinionMateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "assemblies",
+   "features"
   ]
+ },
+ "title": "IRackPinionMateFeatureData",
+ "description": "Allows access to a rack and pinion mate feature.",
+ "remarks": "A rack and pinion mate consists of two components where:\n- One component (the rack) causes circular rotation in another component (the pinion) and vice versa.\n- Neither component is required to have gear teeth.\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create a rack and pinion mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Use IModelDocExtension::SelectByID2 to pre-select the entities using Mark = 64 for the rack edge and Mark = 128 for the pinion face.\n3. Specify other properties of the RackPinionMateFeatureData object as required.\n\nTo edit a rack and pinion mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a RackPinionMateFeatureData object.\n3. Modify the RackPinionMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete this rack and pinion mate, use IModelDocExtension::DeleteSelection2.",
+ "examples": [
+  {
+   "title": "Create Rack and Pinion Mate (C#)",
+   "href": "Rack_and_Pinion_Mate_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingChamferDimXStyle_e
-description: Detailing chamfer DimXpert style.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDetailingChamferDimXStyle_e

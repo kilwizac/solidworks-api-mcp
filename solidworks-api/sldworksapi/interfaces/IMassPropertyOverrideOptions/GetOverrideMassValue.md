@@ -3,24 +3,10 @@ type: method
 interface: IMassPropertyOverrideOptions
 member: GetOverrideMassValue
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMassProperty2.Mass
-  - IMassPropertyOverrideOptions.OverrideMass
-  - IMassPropertyOverrideOptions.SetOverrideMassValue
-keywords:
-  - getoverridemassvalue
-  - imasspropertyoverrideoptions
-  - mass
-  - override
-  - options
-  - value
-  - double
+since_version: 2020 SP0
+categories: [documents]
 ---
 
 # IMassPropertyOverrideOptions.GetOverrideMassValue
@@ -32,16 +18,17 @@ Gets the override mass.
 ```csharp
 System.Double GetOverrideMassValue()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Override mass value
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## See Also
 
-- `IMassProperty2.Mass`
-- `IMassPropertyOverrideOptions.OverrideMass`
 - `IMassPropertyOverrideOptions.SetOverrideMassValue`
+- `IMassPropertyOverrideOptions.OverrideMass`
+- `IMassProperty2.Mass`

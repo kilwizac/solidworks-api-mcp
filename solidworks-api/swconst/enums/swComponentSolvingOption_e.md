@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swComponentSolvingOption_e
-description: Options for resolving components.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swComponentSolvingOption_e

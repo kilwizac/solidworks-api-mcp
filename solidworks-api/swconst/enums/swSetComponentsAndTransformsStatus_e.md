@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSetComponentsAndTransformsStatus_e
-description: Results for setting interfering components and their transforms.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSetComponentsAndTransformsStatus_e

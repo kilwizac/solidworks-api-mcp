@@ -3,23 +3,10 @@ type: property
 interface: ISimulationForceFeatureData
 member: ForceType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - forcetype
-  - isimulationforcefeaturedata
-  - simulation
-  - force
-  - feature
-  - data
-  - type
-  - int32
+since_version: 2009 SP0
+categories: [documents, features]
 readonly: true
 ---
 
@@ -27,15 +14,18 @@ readonly: true
 
 Gets the type of force.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Int32 ForceType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of force as defined in swSimulationForceType_e
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

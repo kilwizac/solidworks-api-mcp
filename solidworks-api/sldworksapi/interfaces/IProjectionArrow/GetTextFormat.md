@@ -3,28 +3,10 @@ type: method
 interface: IProjectionArrow
 member: GetTextFormat
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IProjectionArrow.GetUseDocTextFormat
-  - IProjectionArrow.IGetTextFormat
-keywords:
-  - gettextformat
-  - iprojectionarrow
-  - projection
-  - arrow
-  - text
-  - format
-  - object
-  - projected
-  - view
-  - vb
-  - net
-  - vba
+since_version: 2001 SP0
+categories: [drawings]
 ---
 
 # IProjectionArrow.GetTextFormat
@@ -36,21 +18,22 @@ Gets the format of the text for this projection arrow.
 ```csharp
 System.Object GetTextFormat()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Text format
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- Get Arrow in Projected View (C#) (Get_Arrow_in_Projected_View_Example_CSharp.htm)
-- Get Arrow in Projected View (VB.NET) (Get_Arrow_in_Projected_View_Example_VBNET.htm)
-- Get Arrow in Projected View (VBA) (Get_Arrow_in_Projected_View_Example_VB.htm)
+- [Get Arrow in Projected View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Arrow_in_Projected_View_Example_CSharp.htm)
+- [Get Arrow in Projected View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Arrow_in_Projected_View_Example_VBNET.htm)
+- [Get Arrow in Projected View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Arrow_in_Projected_View_Example_VB.htm)
 
 ## See Also
 
-- `IProjectionArrow.GetUseDocTextFormat`
 - `IProjectionArrow.IGetTextFormat`
+- `IProjectionArrow.GetUseDocTextFormat`

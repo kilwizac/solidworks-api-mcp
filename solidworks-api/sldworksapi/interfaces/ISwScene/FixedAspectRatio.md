@@ -3,24 +3,11 @@ type: property
 interface: ISwScene
 member: FixedAspectRatio
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - properties
-  - fixedaspectratio
-  - iswscene
-  - sw
-  - fixed
-  - aspect
-  - ratio
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISwScene.FixedAspectRatio
@@ -32,9 +19,6 @@ Gets or sets whether to fix the aspect ratio of the scene floor.
 ```csharp
 System.Boolean FixedAspectRatio {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,14 +27,17 @@ True to fix the aspect ratio of the scene floor, false to allow the scene floor 
 ## Remarks
 
 If this property is set to true, then you need only specify one of the following:
-ISwScene::FloorDepth
-ISwScene::FloorWidth
-To change the
-aspect ratio
-, set this property to false and set both of the following:
-ISwScene::FloorDepth
-ISwScene::FloorWidth
+- ISwScene::FloorDepth
+- ISwScene::FloorWidth
+
+To change the aspect ratio, set this property to false and set both of the following:
+- ISwScene::FloorDepth
+- ISwScene::FloorWidth
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- ISwScene (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene)
+- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)

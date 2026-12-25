@@ -3,27 +3,11 @@ type: property
 interface: ICurveDrivenPatternFeatureData
 member: D2Direction
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICurveDrivenPatternFeatureData.D1Direction
-  - ICurveDrivenPatternFeatureData.Dir2Specified
-keywords:
-  - d2direction
-  - icurvedrivenpatternfeaturedata
-  - curve
-  - driven
-  - pattern
-  - feature
-  - data
-  - d2
-  - direction
-  - object
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ICurveDrivenPatternFeatureData.D2Direction
@@ -35,9 +19,6 @@ Gets or sets Direction 2 of this bidirectional curve-driven pattern feature.
 ```csharp
 System.Object D2Direction {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,9 +27,12 @@ Pattern direction entity
 ## Remarks
 
 The pattern direction can be a curve, edge, sketch entity, or a sketch. You must pre-select the Direction 2 entity using selection Mark = 2 before creating the feature definition. Use this property only when editing the pattern feature.
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

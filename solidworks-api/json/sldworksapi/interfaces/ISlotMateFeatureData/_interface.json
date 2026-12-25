@@ -1,32 +1,24 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISlotMateFeatureData",
-    "inherits": null,
-    "description": "Allows access to a slot mate feature.",
-    "member_count": 6,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": [
-      "Constraint",
-      "Distance",
-      "EntitiesToMate",
-      "FlipDirection",
-      "MateAlignment",
-      "Percent"
-    ]
-  },
-  "title": "ISlotMateFeatureData",
-  "description": "Allows access to a slot mate feature.",
-  "common_members": [
-    "Constraint",
-    "Distance",
-    "EntitiesToMate",
-    "FlipDirection",
-    "MateAlignment",
-    "Percent"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISlotMateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "assemblies",
+   "features"
   ]
+ },
+ "title": "ISlotMateFeatureData",
+ "description": "Allows access to a slot mate feature.",
+ "remarks": "A slot mate is a mate between:\n- A bolt and either a straight slot or an arced slot.\n- Two slots, straight or arced\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create a slot mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify ISlotMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities using Mark = 1.\n3. Specify other properties of the SlotMateFeatureData object. as required.\n\nTo edit a slot mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a SlotMateFeatureData object.\n3. Modify the SlotMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete this slot mate, use IModelDocExtension::DeleteSelection2.",
+ "examples": [
+  {
+   "title": "Create Slot Mate (C#)",
+   "href": "Create_Slot_Mate_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

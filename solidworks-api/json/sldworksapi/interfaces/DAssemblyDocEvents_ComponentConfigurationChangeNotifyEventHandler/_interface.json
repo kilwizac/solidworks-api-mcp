@@ -1,17 +1,49 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_ComponentConfigurationChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a reference component's configuration is being changed in an assembly.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_ComponentConfigurationChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP4",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_ComponentConfigurationChangeNotifyEventHandler",
+ "description": "Fired when a reference component's configuration is being changed in an assembly.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_ComponentConfigurationChangeNotifyEventHandler(System.String componentName, System.String oldConfigurationName, System.String newConfigurationName)",
+ "parameters": [
+  {
+   "name": "componentName",
+   "type": "System.String",
+   "description": "Name of reference component whose configuration is changing"
   },
-  "title": "DAssemblyDocEvents_ComponentConfigurationChangeNotifyEventHandler",
-  "description": "Fired when a reference component's configuration is being changed in an assembly.",
-  "common_members": []
+  {
+   "name": "oldConfigurationName",
+   "type": "System.String",
+   "description": "Old name of reference component's configuration"
+  },
+  {
+   "name": "newConfigurationName",
+   "type": "System.String",
+   "description": "New name of reference component's configuration"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyComponentConfigurationChangeNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notification When Changing Configuration of Reference Component (C#)",
+   "href": "Fire_Notification_When_Changing_Configuration_of_Reference_Component_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Notification When Changing Configuration of Reference Component (VB.NET)",
+   "href": "Fire_Notification_When_Changing_Configuration_of_Reference_Component__Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notification When Changing Configuration of Reference Component (VBA)",
+   "href": "Fire_Notification_When_Changing_Configuration_of_Reference_Component_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

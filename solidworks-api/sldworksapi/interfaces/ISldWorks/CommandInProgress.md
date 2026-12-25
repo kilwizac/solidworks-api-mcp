@@ -3,25 +3,11 @@ type: property
 interface: ISldWorks
 member: CommandInProgress
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - performance
-  - commandinprogress
-  - isldworks
-  - sld
-  - works
-  - command
-  - progress
-  - boolean
-readonly: null
+since_version: 2006 SP2
+categories: [core, documents, ui]
+readonly: false
 ---
 
 # ISldWorks.CommandInProgress
@@ -33,9 +19,6 @@ Improves performance of out-of-process applications by informing SOLIDWORKS that
 ```csharp
 System.Boolean CommandInProgress {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,5 +26,8 @@ Set to True before calling the sequence of API calls, then set to false after ca
 
 ## Remarks
 
-SOLIDWORKS then reduces the number of updates it makes during these calls.
-Use of this property only effects out-of-process applications.
+SOLIDWORKS then reduces the number of updates it makes during these calls. Use of this property only effects out-of-process applications.
+
+## Availability
+
+SOLIDWORKS 2006 SP2 and later

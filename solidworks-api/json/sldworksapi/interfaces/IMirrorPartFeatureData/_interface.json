@@ -1,36 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMirrorPartFeatureData",
-    "inherits": null,
-    "description": "Allows access to a mirror part feature.",
-    "member_count": 22,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "parts"
-    ],
-    "common_members": [
-      "AbsorbedSketches",
-      "AccessSelections",
-      "Axes",
-      "CoordinateSystems",
-      "CosmeticThreads",
-      "CustomProperties",
-      "CutListProperties",
-      "DimXpertAnnotations"
-    ]
-  },
-  "title": "IMirrorPartFeatureData",
-  "description": "Allows access to a mirror part feature.",
-  "common_members": [
-    "AbsorbedSketches",
-    "AccessSelections",
-    "Axes",
-    "CoordinateSystems",
-    "CosmeticThreads",
-    "CustomProperties",
-    "CutListProperties",
-    "DimXpertAnnotations"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMirrorPartFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2014 SP0",
+  "categories": [
+   "features",
+   "parts"
   ]
+ },
+ "title": "IMirrorPartFeatureData",
+ "description": "Allows access to a mirror part feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Mirror Part Information (VBA)",
+   "href": "Get_Mirror_Part_Information_Example_VB.htm"
+  },
+  {
+   "title": "Get Mirror Part Information (VB.NET)",
+   "href": "Get_Mirror_Part_Information_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Mirror Part Information (C#)",
+   "href": "Get_Mirror_Part_Information_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IPartDoc.MirrorPart2",
+  "IMirrorSolidFeatureData"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

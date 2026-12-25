@@ -3,26 +3,10 @@ type: property
 interface: IMeasure
 member: TotalArea
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMeasure.Area
-keywords:
-  - totalarea
-  - imeasure
-  - measure
-  - total
-  - area
-  - double
-  - selected
-  - entities
-  - vb
-  - net
-  - vba
+since_version: 2008 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -35,19 +19,20 @@ Gets the total area of the two selected entities.
 ```csharp
 System.Double TotalArea {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Total area of the two selected entities or -1 if this property is invalid for the selected entities
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Measure Selected Entities (C#) (Measure_Selected_Entities_Example_CSharp.htm)
-- Measure Selected Entities (VB.NET) (Measure_Selected_Entities_Example_VBNET.htm)
-- Measure Selected Entities (VBA) (Measure_Selected_Entities_Example_VB.htm)
+- [Measure Selected Entities (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Measure_Selected_Entities_Example_CSharp.htm)
+- [Measure Selected Entities (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Measure_Selected_Entities_Example_VBNET.htm)
+- [Measure Selected Entities (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Measure_Selected_Entities_Example_VB.htm)
 
 ## See Also
 

@@ -1,0 +1,28 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Sorting Tables",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Sorting Tables",
+ "body": "## To sort and re-sort a Bill of Materials (BOM) table:\n1. Select a BOM table annotation in the graphics area.\n2. Call ISelectionMgr::GetSelectedObject6 to get the selected ITableAnnotation.\n3. Cast the selected ITableAnnotation object to an IBomTableAnnotation.\n4. Call IBomTableAnnotation::GetBomTableSortData to create an IBomTableSortData object.\n5. Set the properties of IBomTableSortData to define the sort.\n6. (Optional) Set IBomTableSortData::SaveCurrentSortParameters to true to save the sort settings to the BOM table in the document during the sort. This allows you to re-sort the table at a later date. See step 8.\n7. Sort the table by calling IBomTableAnnotation::Sort, passing the IBomTableSortData object in SortData.\n8. To re-sort the table at a later date, you can perform steps 1-7. But if you previously performed steps 6 and 7 to save the sort settings to the BOM table, you can quickly re-sort the table by only performing steps 1-4 and calling IBomTableAnnotation::ApplySavedSortScheme, which applies the sort settings saved in the BOM table.\n\n## To sort a hole table:\n1. Select a hole table annotation in the graphics area.\n2. Call ISelectionMgr::GetSelectedObject6 to get the selected ITableAnnotation.\n3. Cast the selected ITableAnnotation object to an IHoleTableAnnotation.\n4. Because hole tables must be sorted on the Tag column, call IHoleTableAnnotation::Sort(ColumnIndex, SortAscending), where ColumnIndex = 0 and SortAscending = true for an ascending sort.\n\n## To sort a general table:\n1. Select a general table annotation in the graphics area.\n2. Call ISelectionMgr::GetSelectedObject6 to get the selected ITableAnnotation.\n3. Cast the selected ITableAnnotation object to an IGeneralTableAnnotation.\n4. Call IGeneralTableAnnotation::Sort.\n\n## To sort a weldment cut list table:\n1. Select a weldment cut list table annotation in the graphics area.\n2. Call ISelectionMgr::GetSelectedObject6 to get the selected ITableAnnotation.\n3. Cast the selected ITableAnnotation object to an IWeldmentCutListAnnotation.\n4. Because weldment cut list tables must be sorted on any column except Item Number, call IWeldmentCutListAnnotation::Sort(ColumnIndex, SortAscending), where ColumnIndex > 0 and SortAscending = true for an ascending sort.",
+ "members": [
+  "ISelectionMgr.GetSelectedObject6",
+  "ITableAnnotation",
+  "IBomTableAnnotation",
+  "IBomTableAnnotation.GetBomTableSortData",
+  "IBomTableSortData",
+  "IBomTableSortData.SaveCurrentSortParameters",
+  "IBomTableAnnotation.Sort",
+  "IBomTableAnnotation.ApplySavedSortScheme",
+  "IHoleTableAnnotation",
+  "IHoleTableAnnotation.Sort",
+  "IGeneralTableAnnotation",
+  "IGeneralTableAnnotation.Sort",
+  "IWeldmentCutListAnnotation",
+  "IWeldmentCutListAnnotation.Sort"
+ ],
+ "related": []
+}

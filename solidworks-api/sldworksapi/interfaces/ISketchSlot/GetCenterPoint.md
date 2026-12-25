@@ -3,24 +3,10 @@ type: method
 interface: ISketchSlot
 member: GetCenterPoint
 returns: MathPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchSlot.GetCenterPointHandle
-keywords:
-  - getcenterpoint
-  - isketchslot
-  - sketch
-  - slot
-  - center
-  - point
-  - math
-  - data
-  - vba
+since_version: 2009 SP0
+categories: [sketches]
 ---
 
 # ISketchSlot.GetCenterPoint
@@ -32,17 +18,18 @@ Gets the centerpoint in this sketch slot.
 ```csharp
 MathPoint GetCenterPoint()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Centerpoint
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Get Sketch Slot Data (VBA) (Get_Sketch_Slot_Data_Example_vb.htm)
+- [Get Sketch Slot Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Slot_Data_Example_vb.htm)
 
 ## See Also
 

@@ -3,24 +3,11 @@ type: property
 interface: IAngleMateFeatureData
 member: EntitiesToMate
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - entitiestomate
-  - ianglematefeaturedata
-  - angle
-  - mate
-  - feature
-  - data
-  - entities
-  - object
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IAngleMateFeatureData.EntitiesToMate
@@ -32,51 +19,26 @@ Gets or sets the entities to mate in this angle mate.
 ```csharp
 System.Object EntitiesToMate {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of entities to mate (see Remarks )
+Array of entities to mate (see Remarks)
 
 ## Remarks
 
 You can create angle mates with the following mate entity combinations:
-Mate entity/Mate entity
-IRefAxis
-(cone, cylinder)
-IFace2
-(extrusion face,
-draft is not allowed)
-IEdge
-,
-IRefAxis,
-ICenterLine
-,
-ISketchLine
-(line)
-IRefPlane
-IRefAxis (cone, cylinder)
-●
-●
-●
-IFace2 (extrusion face,
-draft is not allowed)
-●
-●
-●
-IEdge,
-IRefAxis,
-ICenterLine,
-ISketchLine
-(line)
-●
-●
-●
-IRefPlane
-●
+
+| Mate entity/Mate entity | IRefAxis; (cone, cylinder) | IFace2; (extrusion face, draft is not allowed) | IEdge, IRefAxis, ICenterLine, ISketchLine; (line) | IRefPlane |
+|---|---|---|---|---|
+| IRefAxis (cone, cylinder) | ● | ● | ● |  |
+| IFace2 (extrusion face, draft is not allowed) | ● | ● | ● |  |
+| IEdge, IRefAxis, ICenterLine, ISketchLine; (line) | ● | ● | ● |  |
+| IRefPlane |  |  |  | ● |
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IAngleMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAngleMateFeatureData)
+- [IAngleMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAngleMateFeatureData.html)

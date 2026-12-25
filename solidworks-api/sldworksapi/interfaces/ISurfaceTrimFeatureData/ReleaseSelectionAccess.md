@@ -3,25 +3,10 @@ type: method
 interface: ISurfaceTrimFeatureData
 member: ReleaseSelectionAccess
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related: []
-keywords:
-  - releaseselectionaccess
-  - isurfacetrimfeaturedata
-  - surface
-  - trim
-  - feature
-  - data
-  - release
-  - selection
-  - access
-  - void
+since_version: 2001Plus SP2
+categories: [features, selections]
 ---
 
 # ISurfaceTrimFeatureData.ReleaseSelectionAccess
@@ -33,26 +18,17 @@ Releases access to the selections that created this surface trim feature.
 ```csharp
 void ReleaseSelectionAccess()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-ISurfaceTrimFeatureData::AccessSelections
-and
-ISurfaceTrimFeatureData::IAccessSelections
-put the model in a rollback state to allow access to the selections that define the feature.
-Use this method to restore the rollback state if you did not modify the feature, or use
-IFeature::ModifyDefinition
-or
-IFeature::IModifyDefinition2
-if you did modify the feature.
+ISurfaceTrimFeatureData::AccessSelections and ISurfaceTrimFeatureData::IAccessSelections put the model in a rollback state to allow access to the selections that define the feature.
+
+Use this method to restore the rollback state if you did not modify the feature, or use IFeature::ModifyDefinition or IFeature::IModifyDefinition2 if you did modify the feature.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
 
 ## Examples
 
-- ISurfaceTrimFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceTrimFeatureData)
+- [ISurfaceTrimFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceTrimFeatureData.html)

@@ -3,22 +3,11 @@ type: property
 interface: IExplodeStep
 member: DivergeFromAxis
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - divergefromaxis
-  - iexplodestep
-  - explode
-  - step
-  - diverge
-  - axis
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies]
+readonly: false
 ---
 
 # IExplodeStep.DivergeFromAxis
@@ -30,26 +19,23 @@ Gets or sets whether to move components at an angle from the explode direction o
 ```csharp
 System.Boolean DivergeFromAxis {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to move components at an angle from the explode direction, false to not (see Remarks )
+True to move components at an angle from the explode direction, false to not (see Remarks)
 
 ## Remarks
 
-This property is valid only if
-IExplodeStep::ExplodeStepType
-is set to
-swAssemblyExplodeStepType_e
-.swAssemblyExplodeStepType_Radial.
-If you set this property to false, then
-IExplodeStep::DivergeDirection
-is automatically set to nothing or null.
+This property is valid only if IExplodeStep::ExplodeStepType is set to swAssemblyExplodeStepType_e.swAssemblyExplodeStepType_Radial.
+
+If you set this property to false, then IExplodeStep::DivergeDirection is automatically set to nothing or null.
+
 If you want to set this property to true, then you must first set IExplodeStep::DivergeDirection to a valid diverge direction entity.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep)
+- [IExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep.html)

@@ -3,27 +3,10 @@ type: method
 interface: IConfiguration
 member: IsDerived
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IConfiguration.IsDefeature
-keywords:
-  - configuration
-  - see
-  - also
-  - iconfiguration
-  - derived
-  - configurations
-  - isderived
-  - boolean
-  - traverse
-  - hierarchy
-  - vba
-  - work
+since_version: 2003 SP1
+categories: [documents]
 ---
 
 # IConfiguration.IsDerived
@@ -35,18 +18,19 @@ Gets whether this configuration is a derived configuration.
 ```csharp
 System.Boolean IsDerived()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this configuration is a derived configuration, false if not
 
+## Availability
+
+SOLIDWORKS 2003 SP1 and later
+
 ## Examples
 
-- Traverse Hierarchy of Configurations (VBA) (Traverse_Hierarchy_of_Configurations_Example_VB.htm)
-- Work with Configurations (VBA) (Work_with_Configurations_Example_VB.htm)
+- [Traverse Hierarchy of Configurations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Hierarchy_of_Configurations_Example_VB.htm)
+- [Work with Configurations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Work_with_Configurations_Example_VB.htm)
 
 ## See Also
 

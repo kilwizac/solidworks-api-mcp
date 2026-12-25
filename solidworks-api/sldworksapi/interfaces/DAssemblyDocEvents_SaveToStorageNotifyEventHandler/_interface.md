@@ -1,16 +1,28 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_SaveToStorageNotifyEventHandler
-inherits: null
-description: Fired when it is safe to save data to third-party IStream storage.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-  - file-io
-common_members: []
+deprecated: false
+since_version: 2001Plus SP1
+categories: [assemblies, file-io]
 ---
 
 # DAssemblyDocEvents_SaveToStorageNotifyEventHandler
 
 Fired when it is safe to save data to third-party IStream storage.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_SaveToStorageNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAssemblySaveToStorageNotify to register for this notification.
+
+Call IModelDoc2::IGet3rdPartyStorage after receiving this notification.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

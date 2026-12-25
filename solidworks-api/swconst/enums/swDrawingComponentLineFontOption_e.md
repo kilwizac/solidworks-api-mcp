@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDrawingComponentLineFontOption_e
-description: Types of edges of components in assembly drawings whose line font styles you can change.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swDrawingComponentLineFontOption_e

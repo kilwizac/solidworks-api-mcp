@@ -3,30 +3,10 @@ type: method
 interface: ICosmeticWeldBeadFeatureData
 member: SetEntitiesWeldPath
 returns: void
-parameters:
-  -
-    name: Entities
-    type: System.Object
-    description: Array of entities of edges , sketches , or a combination of edges and sketches (see Remarks )
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICosmeticWeldBeadFeatureData.GetEntitiesWeldPath
-keywords:
-  - setentitiesweldpath
-  - icosmeticweldbeadfeaturedata
-  - cosmetic
-  - weld
-  - bead
-  - feature
-  - data
-  - entities
-  - path
-  - object
-  - void
+since_version: 2015 SP0
+categories: [features]
 ---
 
 # ICosmeticWeldBeadFeatureData.SetEntitiesWeldPath
@@ -36,18 +16,16 @@ Sets the entities for this cosmetic weld bead, which was created using a weld pa
 ## Signature
 
 ```csharp
-void SetEntitiesWeldPath( 
-   System.Object
-Entities
-)
+void SetEntitiesWeldPath(System.Object Entities)
 ```
+
 ## Parameters
 
-- `Entities` (System.Object): Array of entities of edges , sketches , or a combination of edges and sketches (see Remarks )
+- `Entities` (System.Object): Array of entities of edges, sketches, or a combination of edges and sketches (see Remarks)
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2015 SP0 and later
 
 ## See Also
 

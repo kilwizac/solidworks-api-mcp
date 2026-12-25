@@ -3,30 +3,10 @@ type: method
 interface: ISketchArc
 member: IGetCenterPoint2
 returns: SketchPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchArc.GetCenterPoint2
-  - ISketchArc.GetEndPoint2
-  - ISketchArc.GetStartPoint2
-  - ISketchArc.IGetEndPoint2
-  - ISketchArc.IGetStartPoint2
-keywords:
-  - arcs
-  - centerpoint
-  - points
-  - end
-  - igetcenterpoint2
-  - isketcharc
-  - sketch
-  - arc
-  - center
-  - point2
-  - point
+since_version: 2000 SP0
+categories: [sketches]
 ---
 
 # ISketchArc.IGetCenterPoint2
@@ -38,13 +18,14 @@ Gets the sketch point for the center point of the arc.
 ```csharp
 SketchPoint IGetCenterPoint2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch point
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 

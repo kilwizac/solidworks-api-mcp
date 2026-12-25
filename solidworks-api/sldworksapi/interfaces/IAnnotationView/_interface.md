@@ -1,36 +1,31 @@
 ---
 type: interface
 interface: IAnnotationView
-inherits: null
-description: Allows access to annotation views in parts and assemblies.
-member_count: 17
 docset: sldworksapi
-categories:
-  - dimensions
-  - documents
-  - ui
-common_members:
-  - Activate
-  - ActivateAndReorient
-  - Always2D
-  - AngleMadeWithViewHorizontal
-  - AnnotationCount
-  - Annotations
-  - FlatPatternView
-  - GetAnnotations2
+deprecated: false
+since_version: unknown
+categories: [dimensions, documents, ui]
 ---
 
 # IAnnotationView
 
 Allows access to annotation views in parts and assemblies.
 
-## Common Members
+## Examples
 
-- `Activate`
-- `ActivateAndReorient`
-- `Always2D`
-- `AngleMadeWithViewHorizontal`
-- `AnnotationCount`
-- `Annotations`
-- `FlatPatternView`
-- `GetAnnotations2`
+- [Move Annotations to Notes Area Annotation View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_CSharp.htm)
+- [Move Annotations to Notes Area Annotation View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_VBNET.htm)
+- [Move Annotations to Notes Area Annotation View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Annotations_to_First_Annotation_View_Example_VB.htm)
+
+## See Also
+
+- `IAnnotation`
+
+## Accessors
+
+- `IAnnotation.AnnotationView`
+- `IModelDocExtension.AnnotationViews`
+- `IModelDocExtension.GetActiveAnnotationView`
+- `IModelDocExtension.IGetAnnotationViews`
+- `IModelDocExtension.InsertAnnotationView`
+- `IView3D.AnnotationViews`

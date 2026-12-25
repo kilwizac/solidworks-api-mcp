@@ -3,26 +3,11 @@ type: property
 interface: ISweptFlangeFeatureData
 member: Path
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISweptFlangeFeatureData.CylindricalOrConicalEdge
-  - ISweptFlangeFeatureData.FlattenAlongPath
-  - ISweptFlangeFeatureData.GetPathType
-keywords:
-  - path
-  - isweptflangefeaturedata
-  - swept
-  - flange
-  - feature
-  - data
-  - object
-  - isheetmetalgaugetableparameters
-readonly: null
+since_version: 2021 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISweptFlangeFeatureData.Path
@@ -34,29 +19,26 @@ Gets or sets the sweep path of this swept flange feature.
 ```csharp
 System.Object Path {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of edge s or a sketch of lines and arcs
+Array of edges or a sketch of lines and arcs
 
 ## Remarks
 
-If the sweep path is a closed loop, then
-ISweptFlangeFeatureData::StartOffset
-and
-ISweptFlangeFeatureData::EndOffset
-are not valid.
+If the sweep path is a closed loop, then ISweptFlangeFeatureData::StartOffset and ISweptFlangeFeatureData::EndOffset are not valid.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- ISweptFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweptFlangeFeatureData)
-- ISheetMetalGaugeTableParameters (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters)
+- [ISweptFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweptFlangeFeatureData.html)
+- [ISheetMetalGaugeTableParameters](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html)
 
 ## See Also
 
+- `ISweptFlangeFeatureData.GetPathType`
 - `ISweptFlangeFeatureData.CylindricalOrConicalEdge`
 - `ISweptFlangeFeatureData.FlattenAlongPath`
-- `ISweptFlangeFeatureData.GetPathType`

@@ -1,34 +1,42 @@
 ---
 type: interface
 interface: IThreadFeatureData
-inherits: null
-description: Allows access to a thread feature.
-member_count: 35
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BlindDepth
-  - Diameter
-  - DiameterOverride
-  - Edge
-  - EndCondition
-  - EndConditionOffset
-  - EndConditionOffsetDistance
+deprecated: false
+since_version: 2018 SP0
+categories: [features]
 ---
 
 # IThreadFeatureData
 
 Allows access to a thread feature.
 
-## Common Members
+## Remarks
 
-- `AccessSelections`
-- `BlindDepth`
-- `Diameter`
-- `DiameterOverride`
-- `Edge`
-- `EndCondition`
-- `EndConditionOffset`
-- `EndConditionOffsetDistance`
+This interface:
+- Accesses the feature data for a thread created either inside a cylindrical hole or around a cylindrical rod.
+- Is functionally similar to the Thread PropertyManager in the SOLIDWORKS Design user interface.
+
+To create a Thread feature, see Thread Features and ThreadFeatureData Objects.
+
+For more information, see the Thread PropertyManager topic in the SOLIDWORKS Design user-interface help.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
+## Examples
+
+- [Create a Thread Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_a_Thread_Feature_Example_VB.htm)
+- [Create a Thread Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_a_Thread_Feature_Example_VBNET.htm)
+- [Create a Thread Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_a_Thread_Feature_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.CreateFeature`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`
+- `IFeatureManager.CreateDefinition`

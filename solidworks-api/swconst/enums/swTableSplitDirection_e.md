@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTableSplitDirection_e
-description: Table split directions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTableSplitDirection_e

@@ -3,24 +3,10 @@ type: property
 interface: ICenterMark
 member: IsGrouped
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICenterMark.GroupCount
-keywords:
-  - isgrouped
-  - icentermark
-  - center
-  - mark
-  - grouped
-  - boolean
-  - vb
-  - net
-  - vba
+since_version: 2008 SP0
+categories: [dimensions]
 readonly: true
 ---
 
@@ -33,19 +19,20 @@ Gets whether a center mark is in a center mark set.
 ```csharp
 System.Boolean IsGrouped {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the center mark is in a center mark set, false if not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Get and Set Center Mark Set (C#) (Get_and_Set_Center_Marks_Set_Example_CSharp.htm)
-- Get and Set Center Mark Set (VB.NET) (Get_and_Set_Center_Marks_Set_Example_VBNET.htm)
-- Get and Set Center Mark Set (VBA) (Get_and_Set_Center_Marks_Set_Example_VBA.htm)
+- [Get and Set Center Mark Set (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Center_Marks_Set_Example_CSharp.htm)
+- [Get and Set Center Mark Set (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Center_Marks_Set_Example_VBNET.htm)
+- [Get and Set Center Mark Set (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Center_Marks_Set_Example_VBA.htm)
 
 ## See Also
 

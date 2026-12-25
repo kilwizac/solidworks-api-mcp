@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWeldSymbolField_e
-description: Field weld characteristics of weld symbols.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swWeldSymbolField_e

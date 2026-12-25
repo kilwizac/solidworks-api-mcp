@@ -1,35 +1,27 @@
 ---
 type: interface
 interface: IMoveCopyBodyFeatureData
-inherits: null
-description: Allows access to a move/copy body feature.
-member_count: 20
 docset: sldworksapi
-categories:
-  - features
-  - geometry
-common_members:
-  - AccessSelections
-  - AddMate
-  - Bodies
-  - Copy
-  - GetBodiesCount
-  - IAddMate
-  - IGetBodies
-  - ISetBodies
+deprecated: false
+since_version: unknown
+categories: [features, geometry]
 ---
 
 # IMoveCopyBodyFeatureData
 
 Allows access to a move/copy body feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `AddMate`
-- `Bodies`
-- `Copy`
-- `GetBodiesCount`
-- `IAddMate`
-- `IGetBodies`
-- `ISetBodies`
+- [Modify Move/Copy Body Using Vertex (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_and_Copy_Body_Using_Vertex_Example_CSharp.htm)
+- [Modify Move/Copy Body Using Vertex (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_and_Copy_Body_Using_Vertex_Example_VBNET.htm)
+- [Modify Move/Copy Body Using Vertex (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_and_Copy_Body_using_Vertex_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.InsertMoveCopyBody2`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

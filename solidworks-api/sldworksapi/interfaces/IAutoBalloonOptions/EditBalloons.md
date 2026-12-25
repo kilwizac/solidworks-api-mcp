@@ -3,23 +3,11 @@ type: property
 interface: IAutoBalloonOptions
 member: EditBalloons
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - editballoons
-  - iautoballoonoptions
-  - auto
-  - balloon
-  - options
-  - edit
-  - balloons
-  - boolean
-readonly: null
+since_version: 2013 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IAutoBalloonOptions.EditBalloons
@@ -31,14 +19,15 @@ Gets and sets whether to use edit balloon options when creating the auto balloon
 ```csharp
 System.Boolean EditBalloons {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to use edit balloon option as specified in IAutoBalloonOption::EditBalloonOption , false to not
+True to use edit balloon option as specified in IAutoBalloonOption::EditBalloonOption, false to not
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
 
 ## Examples
 
-- IAutoBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAutoBalloonOptions)
+- [IAutoBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IAutoBalloonOptions.html)

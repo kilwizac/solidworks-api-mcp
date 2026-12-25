@@ -124,7 +124,7 @@ describe.skipIf(!fs.existsSync(root))("browsing the documentation", () => {
 
     it("list the guides, each of which can be read", () => {
       const { resources } = request("resources/list").result;
-      expect(resources.map((resource: { name: string }) => resource.name)).toContain("API Getting Started");
+      expect(resources.map((resource: { name: string }) => resource.name)).toContain("Persistent Reference IDs");
       for (const { uri } of resources) {
         const { contents } = request("resources/read", { uri }).result;
         expect(contents).toEqual([{ uri, mimeType: "text/markdown", text: expect.stringContaining("# ") }]);

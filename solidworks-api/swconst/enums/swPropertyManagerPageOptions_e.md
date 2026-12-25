@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerPageOptions_e
-description: Options for PropertyManager pages. Bitmask.
-member_count: 19
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 19
+categories: [constants]
 ---
 
 # swPropertyManagerPageOptions_e
@@ -18,7 +15,7 @@ Options for PropertyManager pages. Bitmask.
 | Member | Value | Description |
 |---|---|---|
 | `swPropertyManagerOptions_AbortCommands` | 1024 | Abort active command when PropertyManager page is displayed |
-| `swPropertyManagerOptions_AllowHorizontalResize` |  | Obsolete; a s of SOLIDWORKS 2006 and later, all PropertyManager pages can be resized horizontally |
+| `swPropertyManagerOptions_AllowHorizontalResize` |  | Obsolete; as of SOLIDWORKS 2006 and later, all PropertyManager pages can be resized horizontally |
 | `swPropertyManagerOptions_CancelButton` | 2 |  |
 | `swPropertyManagerOptions_CanEscapeCancel` | 4096 | When a user presses the Esc key, the PropertyManager page will close the page; this enumerator only applies to pages that do not contain selection boxes |
 | `swPropertyManagerOptions_CloseDialogButton` | 8 |  |
@@ -32,7 +29,7 @@ Options for PropertyManager pages. Bitmask.
 | `swPropertyManagerOptions_PreviewButton` | 128 |  |
 | `swPropertyManagerOptions_PushpinButton` | 32 |  |
 | `swPropertyManagerOptions_RedoButton` | 16384 |  |
-| `swPropertyManagerOptions_SupportsChainSelection` | 131072 | If set, then show Select Chain : on the shortcut menu if a sketch entity is currently selected. - or - if nothing is selected, but the cursor is over a sketch entity when the right-mouse button was clicked. |
+| `swPropertyManagerOptions_SupportsChainSelection` | 131072 | If set, then show Select Chain: - on the shortcut menu if a sketch entity is currently selected. - or - - if nothing is selected, but the cursor is over a sketch entity when the right-mouse button was clicked. |
 | `swPropertyManagerOptions_SupportsIsolate` | 262144 | If set, then show Isolate item in right-mouse button menu of assembly components. This option must be used with swPropertyManagerOptions_LockedPage. |
 | `swPropertyManagerOptions_UndoButton` | 2048 |  |
 | `swPropertyManagerOptions_WhatsNew` | 512 | Indicates that you want a What's New button to appear on your PropertyManager page |

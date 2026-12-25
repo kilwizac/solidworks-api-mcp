@@ -1,33 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IThreadFeatureData",
-    "member": "Revolutions",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "revolutions",
-      "ithreadfeaturedata",
-      "thread",
-      "feature",
-      "data",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IThreadFeatureData.Revolutions",
-  "description": "Gets or sets the number of revolutions in the helix of this thread feature, taking into account any offset.",
-  "signature": "System.Double Revolutions {get; set;}",
-  "parameters": [],
-  "returns": "0.0 < Number of revolutions in the thread helix; default is 10.0 (see Remarks )",
-  "remarks": "This property is valid only if\nIThreadFeatureData::EndCondition\nis set to\nswThreadEndCondition_e\n.swThreadEndCondition_Revolutions.\nSpecify either a value or an equation that starts with an equal sign (=).",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "IThreadFeatureData",
+  "member": "Revolutions",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "IThreadFeatureData.Revolutions",
+ "description": "Gets or sets the number of revolutions in the helix of this thread feature, taking into account any offset.",
+ "signature": "System.Double Revolutions {get; set;}",
+ "parameters": [],
+ "returns": "0.0 < Number of revolutions in the thread helix; default is 10.0 (see Remarks)",
+ "remarks": "This property is valid only if IThreadFeatureData::EndCondition is set to swThreadEndCondition_e.swThreadEndCondition_Revolutions.\n\nSpecify either a value or an equation that starts with an equal sign (=).",
+ "examples": [],
+ "related": []
 }

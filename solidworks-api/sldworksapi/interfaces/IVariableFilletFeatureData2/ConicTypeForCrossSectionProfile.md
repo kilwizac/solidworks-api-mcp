@@ -3,28 +3,11 @@ type: property
 interface: IVariableFilletFeatureData2
 member: ConicTypeForCrossSectionProfile
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - fillets
-  - conic
-  - conictypeforcrosssectionprofile
-  - ivariablefilletfeaturedata2
-  - variable
-  - fillet
-  - feature
-  - data2
-  - type
-  - cross
-  - section
-  - profile
-  - int32
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # IVariableFilletFeatureData2.ConicTypeForCrossSectionProfile
@@ -36,9 +19,6 @@ Gets or sets the type of profile for this fillet.
 ```csharp
 System.Int32 ConicTypeForCrossSectionProfile {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,10 +26,12 @@ Type of fillet profile as defined in swFeatureFilletProfileType_e
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- IVariableFilletFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IVariableFilletFeatureData2)
+- [IVariableFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IVariableFilletFeatureData2.html)

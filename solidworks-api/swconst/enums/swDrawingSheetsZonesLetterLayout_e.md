@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDrawingSheetsZonesLetterLayout_e
-description: Options for letter layouts in drawing sheet zones.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDrawingSheetsZonesLetterLayout_e

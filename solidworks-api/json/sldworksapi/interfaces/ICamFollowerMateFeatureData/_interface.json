@@ -1,24 +1,24 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICamFollowerMateFeatureData",
-    "inherits": null,
-    "description": "Allows access to a cam-follower mate feature.",
-    "member_count": 2,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": [
-      "EntitiesToMate",
-      "MateAlignment"
-    ]
-  },
-  "title": "ICamFollowerMateFeatureData",
-  "description": "Allows access to a cam-follower mate feature.",
-  "common_members": [
-    "EntitiesToMate",
-    "MateAlignment"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICamFollowerMateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "assemblies",
+   "features"
   ]
+ },
+ "title": "ICamFollowerMateFeatureData",
+ "description": "Allows access to a cam-follower mate feature.",
+ "remarks": "A cam-follower mate:\n- Allows you to mate a cylinder, plane, or point on a cam-follower part to the tangent faces of a cam part.\n- Appears in the FeatureManager design tree as either CamMateCoincident or CamMateTangent.\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create a cam-follower mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify ICamFollowerMateFeatureData::EntitiesToMate for each EntityType or use IModelDocExtension::SelectByID2 to pre-select the entities using Mark = 1 for the cam face and Mark = 8 for the cam-follower face or vertex.\n3. Specify other properties of the CamFollowerMateFeatureData object.\n\nTo edit a cam-follower mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a CamFollowerMateFeatureData object.\n3. Modify the CamFollowerMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete this cam-follower mate, use IModelDocExtension::DeleteSelection2.",
+ "examples": [
+  {
+   "title": "Create a Cam-Follower Mate (C#)",
+   "href": "Create_Cam_Follower_Mate_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

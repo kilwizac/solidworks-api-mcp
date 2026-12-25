@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAdvSelectType_e
-description: Conditions of criteria for advanced component selection list. Bitmask.
-member_count: 16
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 16
+categories: [constants]
 ---
 
 # swAdvSelectType_e

@@ -3,28 +3,10 @@ type: method
 interface: IModelDoc2
 member: EditRoute
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IAssemblyDoc.GetRouteManager
-  - IAssemblyDoc.IsRouteAssembly
-  - IModelDoc2.InsertRoutePoint
-keywords:
-  - edit
-  - routes
-  - routing
-  - editroute
-  - imodeldoc2
-  - model
-  - doc2
-  - route
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.EditRoute
@@ -36,16 +18,13 @@ Makes the last selected route the active route.
 ```csharp
 void EditRoute()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
+- `IModelDoc2.InsertRoutePoint`
 - `IAssemblyDoc.GetRouteManager`
 - `IAssemblyDoc.IsRouteAssembly`
-- `IModelDoc2.InsertRoutePoint`

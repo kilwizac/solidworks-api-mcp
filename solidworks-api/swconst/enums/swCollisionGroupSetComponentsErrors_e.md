@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCollisionGroupSetComponentsErrors_e
-description: Errors when setting components in collision groups.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swCollisionGroupSetComponentsErrors_e

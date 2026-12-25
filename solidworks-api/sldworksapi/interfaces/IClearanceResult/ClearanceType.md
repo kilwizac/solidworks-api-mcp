@@ -3,21 +3,10 @@ type: property
 interface: IClearanceResult
 member: ClearanceType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - clearancetype
-  - iclearanceresult
-  - clearance
-  - result
-  - type
-  - int32
-  - iclearanceverificationmgr
+since_version: 2024 SP1
+categories: [documents]
 readonly: true
 ---
 
@@ -30,14 +19,15 @@ Gets the clearance type.
 ```csharp
 System.Int32 ClearanceType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Clearance type as defined by swClearanceType_e
 
+## Availability
+
+SOLIDWORKS 2024 SP1 and later
+
 ## Examples
 
-- IClearanceVerificationMgr (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr)
+- [IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)

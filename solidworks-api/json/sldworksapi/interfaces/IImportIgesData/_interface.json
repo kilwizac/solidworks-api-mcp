@@ -1,34 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IImportIgesData",
-    "inherits": null,
-    "description": "Allows you to specify levels and values when importing IGES data.",
-    "member_count": 7,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "file-io"
-    ],
-    "common_members": [
-      "CurvesAsSketches",
-      "IncludeAllLevels",
-      "IncludeCurves",
-      "IncludeOnlyLevels",
-      "IncludeSurfaces",
-      "ProcessByLevel",
-      "SetLevels"
-    ]
-  },
-  "title": "IImportIgesData",
-  "description": "Allows you to specify levels and values when importing IGES data.",
-  "common_members": [
-    "CurvesAsSketches",
-    "IncludeAllLevels",
-    "IncludeCurves",
-    "IncludeOnlyLevels",
-    "IncludeSurfaces",
-    "ProcessByLevel",
-    "SetLevels"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IImportIgesData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents",
+   "file-io"
   ]
+ },
+ "title": "IImportIgesData",
+ "description": "Allows you to specify levels and values when importing IGES data.",
+ "remarks": "| If user preference swIGESImportShowLevel is... | Then the IGES translator... |\n|---|---|\n| True | Displays the IGES-In Surfaces, Curves, and Levels dialog to the user where the user can specify levels and values. |\n| false and you retrieved IImportIgesData | Does not display the IGES-In Surfaces, Curves, and Levels dialog to the user and allows you to specify the levels and values. |\n| false and you did not retrieve IImportIgesData | Does not display the IGES-In Surfaces, Curves, and Levels dialog to the user and uses the default values. |\n\nTo specify levels and values when importing IGES data:\n\n1. Set the user preference swIGESImportShowLevel to false.\n\n2. Use ISldWorks::GetImportFileData to get IImportIgesData.\n\n3. Use the IImportIgesData functions to specify the levels and values.\n\n4. Use ISldworks::LoadFile4 to load the file.",
+ "examples": [
+  {
+   "title": "Specify IGES Levels and Values, Then Import IGES File (C#)",
+   "href": "Specify_IGES_Levels_and_Values_Then_Import_IGES_File_Example_CSharp.htm"
+  },
+  {
+   "title": "Specify IGES Levels and Values, Then Import IGES File (VB.NET)",
+   "href": "Specify_IGES_Levels_and_Values_Then_Import_IGES_File_Example_VBNET.htm"
+  },
+  {
+   "title": "Specify IGES Levels and Values, Then Import IGES File (VBA)",
+   "href": "Specify_IGES_Levels_and_Values,_Then_Import_IGES_File_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IImportDxfDwgData"
+ ],
+ "accessors": [
+  "ISldWorks.GetImportFileData"
+ ]
 }

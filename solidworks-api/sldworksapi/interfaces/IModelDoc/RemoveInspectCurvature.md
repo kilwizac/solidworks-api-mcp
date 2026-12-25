@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc
 member: RemoveInspectCurvature
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - removeinspectcurvature
-  - imodeldoc
-  - model
-  - doc
-  - remove
-  - inspect
-  - curvature
-  - void
+categories: [documents]
 ---
 
 # IModelDoc.RemoveInspectCurvature
@@ -30,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::RemoveInspectCurvature.
 ```csharp
 void RemoveInspectCurvature()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

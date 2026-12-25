@@ -1,37 +1,23 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IHoleSeriesFeatureData",
-    "member": "ReleaseSelectionAccess",
-    "returns": "void",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "selections"
-    ],
-    "related": [],
-    "keywords": [
-      "releaseselectionaccess",
-      "iholeseriesfeaturedata",
-      "hole",
-      "series",
-      "feature",
-      "data",
-      "release",
-      "selection",
-      "access",
-      "void"
-    ]
-  },
-  "title": "IHoleSeriesFeatureData.ReleaseSelectionAccess",
-  "description": "Obsolete. Superseded by IHoleSeriesFeatureData2::ReleaseSelectionAccess.",
-  "signature": "void ReleaseSelectionAccess()",
-  "parameters": [],
-  "returns": "",
-  "remarks": "IHoleSeriesFeatureData::AccessSelections\nand\nIHoleSeriesFeatureData::IAccessSelections\nput the model into a rollback state to allow access to the selections that define this feature.\nUse this method to restore the rollback state if you did not modify the feature or use\nIFeature::ModifyDefinition\nor\nIFeature::IModifyDefintion2\nif you did.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IHoleSeriesFeatureData",
+  "member": "ReleaseSelectionAccess",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2008 SP0",
+  "categories": [
+   "features",
+   "selections"
+  ]
+ },
+ "title": "IHoleSeriesFeatureData.ReleaseSelectionAccess",
+ "description": "Obsolete. Superseded by IHoleSeriesFeatureData2::ReleaseSelectionAccess.",
+ "signature": "void ReleaseSelectionAccess()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "IHoleSeriesFeatureData::AccessSelections and IHoleSeriesFeatureData::IAccessSelections put the model into a rollback state to allow access to the selections that define this feature.\n\nUse this method to restore the rollback state if you did not modify the feature or use IFeature::ModifyDefinition or IFeature::IModifyDefintion2 if you did.",
+ "examples": [],
+ "related": []
 }

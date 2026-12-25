@@ -3,31 +3,10 @@ type: method
 interface: ICosmeticWeldBeadFeatureData
 member: GetEntities
 returns: System.Object
-parameters:
-  -
-    name: EntType
-    type: System.Int32
-    description: Entity type as defined in swSelectType_e
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related:
-  - ICosmeticWeldBeadFeatureData.SetEntities
-keywords:
-  - getentities
-  - icosmeticweldbeadfeaturedata
-  - cosmetic
-  - weld
-  - bead
-  - feature
-  - data
-  - entities
-  - ent
-  - type
-  - int32
-  - object
+since_version: 2013 SP0
+categories: [features]
 ---
 
 # ICosmeticWeldBeadFeatureData.GetEntities
@@ -37,11 +16,9 @@ Obsolete. Superseded by ICosmeticWeldBeadFeatureData::GetEntitiesWeldFrom and IC
 ## Signature
 
 ```csharp
-System.Object GetEntities( 
-   out System.Int32
-EntType
-)
+System.Object GetEntities(out System.Int32 EntType)
 ```
+
 ## Parameters
 
 - `EntType` (System.Int32): Entity type as defined in swSelectType_e
@@ -49,6 +26,10 @@ EntType
 ## Return Value
 
 Array of faces and edges
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
 
 ## See Also
 

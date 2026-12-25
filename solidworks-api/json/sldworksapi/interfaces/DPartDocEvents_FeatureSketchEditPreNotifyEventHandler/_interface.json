@@ -1,19 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_FeatureSketchEditPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when the user edits the definition of a sketch.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "parts",
-      "sketches"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_FeatureSketchEditPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "features",
+   "parts",
+   "sketches"
+  ]
+ },
+ "title": "DPartDocEvents_FeatureSketchEditPreNotifyEventHandler",
+ "description": "Pre-notifies the user program when the user edits the definition of a sketch.",
+ "signature": "public delegate System.Int32 DPartDocEvents_FeatureSketchEditPreNotifyEventHandler(System.Object EditFeature, System.Object featureSketch)",
+ "parameters": [
+  {
+   "name": "EditFeature",
+   "type": "System.Object",
+   "description": "Feature that contains the sketch"
   },
-  "title": "DPartDocEvents_FeatureSketchEditPreNotifyEventHandler",
-  "description": "Pre-notifies the user program when the user edits the definition of a sketch.",
-  "common_members": []
+  {
+   "name": "featureSketch",
+   "type": "System.Object",
+   "description": "Edited sketch"
+  }
+ ],
+ "returns": "",
+ "remarks": "The interface pointer is passed as an IDispatch. You then have to do a QueryInterface for the ISketch interface. If the sketch is not part of a feature, then EditFeature is NULL.\n\nIf developing a C++ application, use swPartFeatureSketchEditPreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

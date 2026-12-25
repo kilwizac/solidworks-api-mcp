@@ -3,26 +3,10 @@ type: method
 interface: ITwoMemberCornerTreatmentFeatureData
 member: GetCornerGroupMembers
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getcornergroupmembers
-  - itwomembercornertreatmentfeaturedata
-  - two
-  - member
-  - corner
-  - treatment
-  - feature
-  - data
-  - group
-  - members
-  - object
-  - icornermanagementfolder
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ITwoMemberCornerTreatmentFeatureData.GetCornerGroupMembers
@@ -34,14 +18,15 @@ Gets the corner group members of this two member corner treatment feature.
 ```csharp
 System.Object GetCornerGroupMembers()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IStructureSystemMemberFeatureData s
+Array of IStructureSystemMemberFeatureDatas
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

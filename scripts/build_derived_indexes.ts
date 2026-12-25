@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-import type { EnumMemberIndex, ExampleEntry, UsageIndex } from "../server/types";
+import type { EnumMemberIndex, ExampleEntry, GuideIndex, UsageIndex } from "../server/types";
 import { asRecord, asStringList, getString, isExamplePage, resolve_data_root } from "../server/util";
 
 /**
@@ -11,6 +11,7 @@ import { asRecord, asStringList, getString, isExamplePage, resolve_data_root } f
  * - `_enum_members.json`: enum -> member -> numeric value ("" when the docs omit it)
  * - `_examples.json`: every published example with its help page and the members it uses
  * - `_usages.json`: interface or enum -> the members that return it, take it or refer to it
+ * - `_guides.json`: member, interface or enum -> the programming guides that refer to it
  *
  * Run `bun run build:indexes` after changing the corpus.
  */
@@ -19,7 +20,12 @@ function readJson(file: string): Record<string, unknown> {
   return asRecord(JSON.parse(fs.readFileSync(file, "utf8")));
 }
 
+const REFERENCE_DOCSETS = ["sldworksapi", "swconst", "swpublished", "swcommands", "swdimxpert", "swmotionstudy"];
+
 function jsonFiles(directory: string): string[] {
+  if (!fs.existsSync(directory)) {
+    return [];
+  }
   return fs
     .readdirSync(directory)
     .filter((name) => name.endsWith(".json"))
@@ -29,7 +35,7 @@ function jsonFiles(directory: string): string[] {
 
 export function buildEnumMembers(root: string): EnumMemberIndex {
   const index: EnumMemberIndex = {};
-  for (const file of jsonFiles(path.join(root, "json", "swconst", "enums"))) {
+  for (const file of REFERENCE_DOCSETS.flatMap((docset) => jsonFiles(path.join(root, "json", docset, "enums")))) {
     const page = readJson(file);
     const members: Record<string, string> = {};
     for (const entry of Array.isArray(page.values) ? page.values : []) {
@@ -43,44 +49,57 @@ export function buildEnumMembers(root: string): EnumMemberIndex {
   return index;
 }
 
-export function buildExamples(root: string): ExampleEntry[] {
-  const pages = new Map<string, string>();
-  const interfaces = path.join(root, "json", "sldworksapi", "interfaces");
-  for (const name of fs.readdirSync(interfaces).sort()) {
-    for (const file of jsonFiles(path.join(interfaces, name))) {
-      const { examples } = readJson(file);
-      for (const entry of Array.isArray(examples) ? examples : []) {
-        const { title, href } = asRecord(entry);
-        if (typeof title === "string" && isExamplePage(href) && !pages.has(title)) {
-          pages.set(title, href);
-        }
+interface MemberPage {
+  id: string;
+  page: Record<string, unknown>;
+}
+
+/** Every page below `interfaces`, by id: `IFoo` for the interface or event itself, `IFoo.Bar` for its members. */
+export function interfacePages(root: string): MemberPage[] {
+  return REFERENCE_DOCSETS.flatMap((docset) => {
+    const directory = path.join(root, "json", docset, "interfaces");
+    const owners = fs.existsSync(directory) ? fs.readdirSync(directory).sort() : [];
+    return owners.flatMap((owner) =>
+      jsonFiles(path.join(directory, owner)).map((file) => {
+        const member = path.basename(file, ".json");
+        return { id: member === "_interface" ? owner : `${owner}.${member}`, page: readJson(file) };
+      }),
+    );
+  });
+}
+
+/** The examples each page links to, turned around: which members each example uses. */
+export function buildExamples(pages: readonly MemberPage[]): ExampleEntry[] {
+  const examples = new Map<string, ExampleEntry>();
+  for (const { id, page } of pages) {
+    for (const entry of Array.isArray(page.examples) ? page.examples : []) {
+      const { title, href } = asRecord(entry);
+      if (typeof title !== "string" || !isExamplePage(href)) {
+        continue;
+      }
+      // The same page is linked under slightly different titles and capitalizations.
+      const key = href.toLowerCase();
+      const example = examples.get(key) ?? { title, page: href, members: [] };
+      examples.set(key, example);
+      if (id.includes(".") && !example.members.includes(id)) {
+        example.members.push(id);
       }
     }
   }
+  const byTitle = ({ title: left }: ExampleEntry, { title: right }: ExampleEntry): number =>
+    left < right ? -1 : left > right ? 1 : 0;
+  return [...examples.values()].sort(byTitle);
+}
 
-  const members = new Map<string, string[]>();
-  let current: string[] | undefined;
-  const index = readJson(path.join(root, "json", "sldworksapi", "patterns", "examples-index.json"));
-  for (const line of asStringList(index.body)) {
-    if (line.startsWith("## ")) {
-      current = [];
-      members.set(line.slice(3).trim(), current);
-      continue;
-    }
-    const member = /^- `([^`]+)`/.exec(line)?.[1];
-    if (member) {
-      current?.push(member);
+export function buildGuides(root: string): GuideIndex {
+  const guides = new Map<string, string[]>();
+  for (const file of jsonFiles(path.join(root, "json", "progguide", "patterns"))) {
+    const page = readJson(file);
+    for (const id of asStringList(page.members)) {
+      guides.set(id, [...(guides.get(id) ?? []), getString(page.title)]);
     }
   }
-
-  const examples: ExampleEntry[] = [];
-  for (const [title, used] of members) {
-    const page = pages.get(title);
-    if (page) {
-      examples.push({ title, page, members: used });
-    }
-  }
-  return examples;
+  return Object.fromEntries([...guides].sort(([left], [right]) => (left < right ? -1 : 1)));
 }
 
 /** `Face2`, `Face2[]` and `IFace2` all name IFace2. */
@@ -89,12 +108,11 @@ function interfaceNamed(type: string, interfaces: ReadonlyMap<string, string>): 
   return interfaces.get(`i${bare}`) ?? interfaces.get(bare);
 }
 
-/** Members returning an object whose type only their prose tells, and which types those are. */
+/** Members returning an object whose type the pages tell only as a rule, and which types those are. */
 function describedReturns(pages: ReadonlyMap<string, Record<string, unknown>>, name: string): string[] {
   const sources: string[] = [];
-  // "This method gets these interfaces to a corresponding selected feature:", then one per line.
-  const specific = getString(pages.get("IFeature.GetSpecificFeature2")?.remarks).split("\n");
-  if (specific.some((line) => line.trim() === name)) {
+  const specific = getString(pages.get("IFeature.GetSpecificFeature2")?.remarks);
+  if (new RegExp(`^\\s*(?:- |\\| )?${name}\\b(?!::)`, "m").test(specific)) {
     sources.push("IFeature.GetSpecificFeature2");
   }
   if (/FeatureData\d*$/.test(name)) {
@@ -116,27 +134,14 @@ function describedReturns(pages: ReadonlyMap<string, Record<string, unknown>>, n
  * Finds how the pages refer to each interface and enum. Signatures often say no
  * more than System.Object; the type is then taken from the description
  * ("Array of IParagraphs") or from the latest version of the member's typed twin
- * (`GetFaces` has `IGetFaces`, which returns Face2).
+ * (`GetFaces` has `IGetFaces`, which returns Face2). Most interface pages also list
+ * their "Accessors": the members that give you one, or a collection of them.
  */
-export function buildUsages(root: string, examples: readonly ExampleEntry[]): UsageIndex {
-  const directory = path.join(root, "json", "sldworksapi", "interfaces");
-  const interfaceNames = fs.readdirSync(directory).filter((name) => /^I[A-Z]/.test(name));
+export function buildUsages(all: readonly MemberPage[], enumNames: readonly string[], examples: readonly ExampleEntry[]): UsageIndex {
+  const interfaceNames = all.map(({ id }) => id).filter((id) => /^I[A-Z]\w*$/.test(id));
   const interfaces = new Map(interfaceNames.map((name) => [name.toLowerCase(), name] as const));
-  const enums = new Map(
-    jsonFiles(path.join(root, "json", "swconst", "enums"))
-      .map((file) => path.basename(file, ".json"))
-      .map((name) => [name.toLowerCase(), name] as const),
-  );
-
-  const pages = new Map<string, Record<string, unknown>>();
-  for (const owner of interfaceNames) {
-    for (const file of jsonFiles(path.join(directory, owner))) {
-      const member = path.basename(file, ".json");
-      if (member !== "_interface") {
-        pages.set(`${owner}.${member}`, readJson(file));
-      }
-    }
-  }
+  const enums = new Map(enumNames.map((name) => [name.toLowerCase(), name] as const));
+  const pages = new Map(all.flatMap(({ id, page }) => (id.includes(".") ? [[id, page] as const] : [])));
   const returnType = (page: Record<string, unknown> | undefined): string =>
     getString(asRecord(page?.frontmatter).returns);
   // `IFoo::Bar` refers to a member, not to an IFoo object.
@@ -187,8 +192,20 @@ export function buildUsages(root: string, examples: readonly ExampleEntry[]): Us
       .forEach((name) => record(name, "mentions", id));
   }
 
-  for (const name of interfaceNames) {
-    describedReturns(pages, name).forEach((id) => record(name, "returns", id));
+  for (const { id: name, page } of all) {
+    if (/^I[A-Z]\w*$/.test(name)) {
+      asStringList(page.accessors)
+        .filter((id) => pages.has(id))
+        .forEach((id) => record(name, "returns", id));
+      describedReturns(pages, name).forEach((id) => record(name, "returns", id));
+    } else if (!name.includes(".")) {
+      // An event handler receives what its signature names.
+      for (const { description } of (Array.isArray(page.parameters) ? page.parameters : []).map(asRecord)) {
+        (getString(description).match(/\bsw\w+/g) ?? [])
+          .flatMap((word) => enums.get(word.toLowerCase()) ?? [])
+          .forEach((enumName) => record(enumName, "accepts", name));
+      }
+    }
   }
 
   // The members people use most come first.
@@ -223,7 +240,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const write = (name: string, data: unknown): void =>
     fs.writeFileSync(path.join(root, name), `${JSON.stringify(data, null, 1)}\n`);
   write("_enum_members.json", buildEnumMembers(root));
-  const examples = buildExamples(root);
+  const pages = interfacePages(root);
+  const examples = buildExamples(pages);
   write("_examples.json", examples);
-  write("_usages.json", buildUsages(root, examples));
+  write("_usages.json", buildUsages(pages, Object.keys(buildEnumMembers(root)), examples));
+  write("_guides.json", buildGuides(root));
 }

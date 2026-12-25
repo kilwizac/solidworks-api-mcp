@@ -1,35 +1,42 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ITreeControlItem",
-    "inherits": null,
-    "description": "Allows you to traverse items in the FeatureManager design tree exactly as they appear in the FeatureManager design tree.",
-    "member_count": 10,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Expanded",
-      "GetFirstChild",
-      "GetNext",
-      "GetParent",
-      "GetPrevious",
-      "GetRoot",
-      "IsRoot",
-      "Object"
-    ]
-  },
-  "title": "ITreeControlItem",
-  "description": "Allows you to traverse items in the FeatureManager design tree exactly as they appear in the FeatureManager design tree.",
-  "common_members": [
-    "Expanded",
-    "GetFirstChild",
-    "GetNext",
-    "GetParent",
-    "GetPrevious",
-    "GetRoot",
-    "IsRoot",
-    "Object"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ITreeControlItem",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "ITreeControlItem",
+ "description": "Allows you to traverse items in the FeatureManager design tree exactly as they appear in the FeatureManager design tree.",
+ "remarks": "ITreeControlItem objects are released whenever the FeatureManager design tree is rebuilt (e.g., add or remove features, rebuild the model, etc.).",
+ "examples": [
+  {
+   "title": "Traverse FeatureManager Design Tree (VBA)",
+   "href": "Traverse_FeatureManager_Design_Tree_VB.htm"
+  },
+  {
+   "title": "Expand or Collapse FeatureManager Design Tree Nodes (VBA)",
+   "href": "Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_VB.htm"
+  },
+  {
+   "title": "Expand or Collapse FeatureManager Design Tree Nodes (VB.NET)",
+   "href": "Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_Example_VBNET.htm"
+  },
+  {
+   "title": "Expand or Collapse FeatureManager Design Tree Nodes (C#)",
+   "href": "Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeatureManager.GetFeatureTreeRootItem",
+  "ITreeControlItem.GetFirstChild",
+  "ITreeControlItem.GetNext",
+  "ITreeControlItem.GetParent",
+  "ITreeControlItem.GetPrevious",
+  "ITreeControlItem.GetRoot"
+ ]
 }

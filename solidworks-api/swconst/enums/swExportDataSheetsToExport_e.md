@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swExportDataSheetsToExport_e
-description: Export data sheets to export options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swExportDataSheetsToExport_e

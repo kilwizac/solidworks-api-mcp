@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBitMaps
-description: Types of bitmaps for error and trouble-shooting tips bubbles.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swBitMaps

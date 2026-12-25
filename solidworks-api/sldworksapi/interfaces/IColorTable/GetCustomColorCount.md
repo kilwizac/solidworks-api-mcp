@@ -3,25 +3,10 @@ type: method
 interface: IColorTable
 member: GetCustomColorCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IColorTable.GetBasicColorCount
-  - IColorTable.GetCount
-  - IColorTable.GetCustomColors
-  - IColorTable.GetStandardCount
-keywords:
-  - getcustomcolorcount
-  - icolortable
-  - color
-  - table
-  - custom
-  - count
-  - int32
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IColorTable.GetCustomColorCount
@@ -33,9 +18,6 @@ Gets the number of custom colors in the color table.
 ```csharp
 System.Int32 GetCustomColorCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +25,11 @@ Number of custom colors
 
 ## Remarks
 
-Call this method before calling
-IColorTable::IGetCustomColors
-to determine the size of the array for that method.
+Call this method before calling IColorTable::IGetCustomColors to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

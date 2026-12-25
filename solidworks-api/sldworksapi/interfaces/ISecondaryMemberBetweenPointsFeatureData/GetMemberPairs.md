@@ -3,24 +3,10 @@ type: method
 interface: ISecondaryMemberBetweenPointsFeatureData
 member: GetMemberPairs
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getmemberpairs
-  - isecondarymemberbetweenpointsfeaturedata
-  - secondary
-  - member
-  - between
-  - points
-  - feature
-  - data
-  - pairs
-  - object
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # ISecondaryMemberBetweenPointsFeatureData.GetMemberPairs
@@ -32,10 +18,11 @@ Gets the primary structure system members that pair together to create this seco
 ```csharp
 System.Object GetMemberPairs()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IStructureSystemMemberFeatureData s
+Array of IStructureSystemMemberFeatureDatas
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

@@ -3,20 +3,10 @@ type: method
 interface: IEnumCoEdges
 member: Reset
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - geometry
-related: []
-keywords:
-  - reset
-  - ienumcoedges
-  - co
-  - edges
-  - void
+categories: [core, geometry]
 ---
 
 # IEnumCoEdges.Reset
@@ -28,13 +18,6 @@ Resets the sequence to the beginning of the coedges enumeration.
 ```csharp
 void Reset()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 

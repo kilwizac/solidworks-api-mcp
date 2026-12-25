@@ -3,33 +3,11 @@ type: property
 interface: ISimulationSpringFeatureData
 member: WireDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationSpringFeatureData.CoilDiameter
-  - ISimulationSpringFeatureData.NumberOfCoils
-keywords:
-  - wirediameter
-  - isimulationspringfeaturedata
-  - simulation
-  - spring
-  - feature
-  - data
-  - wire
-  - diameter
-  - double
-  - add
-  - motion
-  - study
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationSpringFeatureData.WireDiameter
@@ -41,19 +19,20 @@ Gets or sets the diameter of the wire for this simulation spring feature.
 ```csharp
 System.Double WireDiameter {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Wire diameter
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Add Spring to Motion Study (C#) (Add_Spring_to_Motion_Study_Example_CSharp.htm)
-- Add Spring to Motion Study (VB.NET) (Add_Spring_to_Motion_Study_Example_VBNET.htm)
-- Add Spring to Motion Study (VBA) (Add_Spring_to_Motion_Study_Example_VB.htm)
+- [Add Spring to Motion Study (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Spring_to_Motion_Study_Example_CSharp.htm)
+- [Add Spring to Motion Study (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Spring_to_Motion_Study_Example_VBNET.htm)
+- [Add Spring to Motion Study (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Spring_to_Motion_Study_Example_VB.htm)
 
 ## See Also
 

@@ -3,30 +3,10 @@ type: method
 interface: IPrimaryMemberPathSegmentFeatureData
 member: SetPathSegments
 returns: System.Boolean
-parameters:
-  -
-    name: PathSegments
-    type: System.Object
-    description: Array of ISketchSegment s, IReferenceCurve s, and/or IEdge s
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - setpathsegments
-  - iprimarymemberpathsegmentfeaturedata
-  - primary
-  - member
-  - path
-  - segment
-  - feature
-  - data
-  - segments
-  - object
-  - boolean
-  - icornermanagementfolder
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IPrimaryMemberPathSegmentFeatureData.SetPathSegments
@@ -36,14 +16,12 @@ Gets the path segments, curves, and edges to create the structure system member.
 ## Signature
 
 ```csharp
-System.Boolean SetPathSegments( 
-   System.Object
-PathSegments
-)
+System.Boolean SetPathSegments(System.Object PathSegments)
 ```
+
 ## Parameters
 
-- `PathSegments` (System.Object): Array of ISketchSegment s, IReferenceCurve s, and/or IEdge s
+- `PathSegments` (System.Object): Array of ISketchSegments, IReferenceCurves, and/or IEdges
 
 ## Return Value
 
@@ -51,11 +29,13 @@ True if path segments successfully set, false if not
 
 ## Remarks
 
-For .NET applications, you must marshal the PathSegments array to IDispatch object arrays before calling this method. See
-IDispatch Object Arrays as Input in .NET
-.
+For .NET applications, you must marshal the PathSegments array to IDispatch object arrays before calling this method. See IDispatch Object Arrays as Input in .NET.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
-- IPrimaryMemberPathSegmentFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)
+- [IPrimaryMemberPathSegmentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData.html)

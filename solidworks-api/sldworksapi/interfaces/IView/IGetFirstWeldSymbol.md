@@ -3,30 +3,10 @@ type: method
 interface: IView
 member: IGetFirstWeldSymbol
 returns: WeldSymbol
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetFirstWeldSymbol
-  - IWeldSymbol.GetNext
-  - IWeldSymbol.IGetNext
-keywords:
-  - weld
-  - symbols
-  - see
-  - iweldsymbol
-  - drawing
-  - views
-  - also
-  - iview
-  - view
-  - igetfirstweldsymbol
-  - first
-  - symbol
+categories: [drawings, ui]
 ---
 
 # IView.IGetFirstWeldSymbol
@@ -38,9 +18,6 @@ Gets the first weld symbol in the view.
 ```csharp
 WeldSymbol IGetFirstWeldSymbol()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

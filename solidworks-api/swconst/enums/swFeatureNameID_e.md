@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureNameID_e
-description: Feature name IDs.
-member_count: 129
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 130
+categories: [constants]
 ---
 
 # swFeatureNameID_e
@@ -61,6 +58,7 @@ Feature name IDs.
 | `swFmDrSheet` |  | Drawing sheet |
 | `swFmEdgeFlange` |  | Edge flange |
 | `swFmExtrusion` |  | Extrusion |
+| `swFmFamilyTableFeature` |  | Family table feature |
 | `swFmFeatureFolder` |  | Feature folder |
 | `swFmFillet` |  | Fillet |
 | `swFmFillPattern` |  | APattern |

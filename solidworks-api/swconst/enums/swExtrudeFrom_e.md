@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swExtrudeFrom_e
-description: Extrude from options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swExtrudeFrom_e

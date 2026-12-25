@@ -3,18 +3,10 @@ type: method
 interface: ISimulation
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getfeature
-  - isimulation
-  - simulation
-  - feature
+since_version: 2006 SP0
+categories: [features]
 ---
 
 # ISimulation.GetFeature
@@ -26,9 +18,6 @@ Obsolete. Not superseded.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -36,8 +25,10 @@ Feature
 
 ## Remarks
 
-After using this method to get the feature, use either of the following methods to get the
-ISimulation
-interface:
-IFeature::GetSpecificFeature2
-IAssemblyDoc::GetSimulation
+After using this method to get the feature, use either of the following methods to get the ISimulation interface:
+- IFeature::GetSpecificFeature2
+- IAssemblyDoc::GetSimulation
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

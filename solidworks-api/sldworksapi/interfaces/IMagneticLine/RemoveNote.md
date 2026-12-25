@@ -3,39 +3,10 @@ type: method
 interface: IMagneticLine
 member: RemoveNote
 returns: System.Boolean
-parameters:
-  -
-    name: Note
-    type: Note
-    description: INote to detach from this magnetic line
-  -
-    name: Location
-    type: MathPoint
-    description: IMathPoint where to move the note specified by Note
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IMagneticLine.AddNote
-  - IMagneticLine.GetNotes
-  - IMagneticLine.IGetNotes
-keywords:
-  - removenote
-  - imagneticline
-  - magnetic
-  - line
-  - remove
-  - note
-  - location
-  - math
-  - point
-  - boolean
-  - insert
-  - vb
-  - net
-  - vba
+since_version: 2012 SP0
+categories: [dimensions]
 ---
 
 # IMagneticLine.RemoveNote
@@ -45,14 +16,9 @@ Detaches the specified note from this magnetic line and moves it to the specifie
 ## Signature
 
 ```csharp
-System.Boolean RemoveNote( 
-   Note
-Note
-,
-   MathPoint
-Location
-)
+System.Boolean RemoveNote(Note Note, MathPoint Location)
 ```
+
 ## Parameters
 
 - `Note` (Note): INote to detach from this magnetic line
@@ -62,11 +28,15 @@ Location
 
 True if successful, false if not
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- Insert Magnetic Line (C#) (Insert_Magnetic_Line_Example_CSharp.htm)
-- Insert Magnetic Line (VB.NET) (Insert_Magnetic_Line_Example_VBNET.htm)
-- Insert Magnetic Line (VBA) (Insert_Magnetic_Line_Example_VB.htm)
+- [Insert Magnetic Line (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Magnetic_Line_Example_CSharp.htm)
+- [Insert Magnetic Line (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Magnetic_Line_Example_VBNET.htm)
+- [Insert Magnetic Line (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Magnetic_Line_Example_VB.htm)
 
 ## See Also
 

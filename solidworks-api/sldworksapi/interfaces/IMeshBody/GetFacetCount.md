@@ -3,24 +3,10 @@ type: method
 interface: IMeshBody
 member: GetFacetCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IMeshBody.GetFacets
-keywords:
-  - getfacetcount
-  - imeshbody
-  - mesh
-  - body
-  - facet
-  - count
-  - int32
-  - ifacet
+since_version: 2022 SP0
+categories: [documents, geometry]
 ---
 
 # IMeshBody.GetFacetCount
@@ -32,17 +18,18 @@ Gets the number of facets on this mesh body.
 ```csharp
 System.Int32 GetFacetCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of facets
 
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
 ## Examples
 
-- IFacet (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet)
+- [IFacet](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet.html)
 
 ## See Also
 

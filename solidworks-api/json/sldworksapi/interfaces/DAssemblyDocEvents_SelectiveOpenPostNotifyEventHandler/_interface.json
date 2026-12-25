@@ -1,19 +1,46 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_SelectiveOpenPostNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when assembly components are selected for Quick View/Selective Open.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "file-io",
-      "selections"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_SelectiveOpenPostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "assemblies",
+   "file-io",
+   "selections"
+  ]
+ },
+ "title": "DAssemblyDocEvents_SelectiveOpenPostNotifyEventHandler",
+ "description": "Post-notifies the user program when assembly components are selected for Quick View/Selective Open.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_SelectiveOpenPostNotifyEventHandler(System.String NewAddedDisplayStateName, ref System.Object SelectedComponentNames)",
+ "parameters": [
+  {
+   "name": "NewAddedDisplayStateName",
+   "type": "System.String",
+   "description": "Name of the new display state"
   },
-  "title": "DAssemblyDocEvents_SelectiveOpenPostNotifyEventHandler",
-  "description": "Post-notifies the user program when assembly components are selected for Quick View/Selective Open.",
-  "common_members": []
+  {
+   "name": "SelectedComponentNames",
+   "type": "System.Object",
+   "description": "Array of selected component names"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblySelectiveOpenPostNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Selective Open Post-Notify Event (VBA)",
+   "href": "Selective_Open_Post_Notify_Event_Example_VB.htm"
+  },
+  {
+   "title": "Selective Open Post-Notify Event (VB.NET)",
+   "href": "Selective_Open_Post_Notify_Event_Example_VBNET.htm"
+  },
+  {
+   "title": "Selective Open Post-Notify Event (C#)",
+   "href": "Selective_Open_Post_Notify_Event_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

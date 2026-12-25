@@ -1,63 +1,40 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ICircularPatternFeatureData",
-    "member": "Symmetric",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ICircularPatternFeatureData.EqualSpacing2",
-      "ICircularPatternFeatureData.Spacing2",
-      "ICircularPatternFeatureData.TotalInstances2"
-    ],
-    "keywords": [
-      "symmetric",
-      "icircularpatternfeaturedata",
-      "circular",
-      "pattern",
-      "feature",
-      "data",
-      "boolean",
-      "create",
-      "bidirectional",
-      "vb",
-      "net",
-      "vba"
-    ],
-    "readonly": null
-  },
-  "title": "ICircularPatternFeatureData.Symmetric",
-  "description": "Gets or sets whether to create a symmetric or asymmetric circular pattern feature in Direction 2.",
-  "signature": "System.Boolean Symmetric {get; set;}",
-  "parameters": [],
-  "returns": "True to create a symmetric circular pattern feature in Direction 2, false to create an asymmetrical circular pattern feature in Direction 2",
-  "remarks": "This property is only available when\nICircularPatternFeatureData::Direction2\nis true.\nSee\nAccessing Selections that Define Features\nfor additional details on using this property.",
-  "examples": [
-    {
-      "title": "Create Bidirectional Circular Pattern Feature (C#)",
-      "href": "Create_Bidirectional_Circular_Pattern_Feature_Example_CSharp.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Create Bidirectional Circular Pattern Feature (VB.NET)",
-      "href": "Create_Bidirectional_Circular_Pattern_Feature_Example_VBNET.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Create Bidirectional Circular Pattern Feature (VBA)",
-      "href": "Create_Bidirectional_Circular_Pattern_Feature_Example_VB.htm",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ICircularPatternFeatureData",
+  "member": "Symmetric",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2017 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ICircularPatternFeatureData.EqualSpacing2",
-    "ICircularPatternFeatureData.Spacing2",
-    "ICircularPatternFeatureData.TotalInstances2"
-  ]
+  "readonly": false
+ },
+ "title": "ICircularPatternFeatureData.Symmetric",
+ "description": "Gets or sets whether to create a symmetric or asymmetric circular pattern feature in Direction 2.",
+ "signature": "System.Boolean Symmetric {get; set;}",
+ "parameters": [],
+ "returns": "True to create a symmetric circular pattern feature in Direction 2, false to create an asymmetrical circular pattern feature in Direction 2",
+ "remarks": "This property is only available when ICircularPatternFeatureData::Direction2 is true.\n\nSee Accessing Selections that Define Features for additional details on using this property.",
+ "examples": [
+  {
+   "title": "Create Bidirectional Circular Pattern Feature (C#)",
+   "href": "Create_Bidirectional_Circular_Pattern_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Bidirectional Circular Pattern Feature (VB.NET)",
+   "href": "Create_Bidirectional_Circular_Pattern_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Bidirectional Circular Pattern Feature (VBA)",
+   "href": "Create_Bidirectional_Circular_Pattern_Feature_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ICircularPatternFeatureData.EqualSpacing2",
+  "ICircularPatternFeatureData.Spacing2",
+  "ICircularPatternFeatureData.TotalInstances2"
+ ]
 }

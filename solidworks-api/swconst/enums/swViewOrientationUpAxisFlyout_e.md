@@ -1,17 +1,14 @@
 ---
 type: enum
 name: swViewOrientationUpAxisFlyout_e
-description: View orientation
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swViewOrientationUpAxisFlyout_e
 
-View orientation
+View orientation up axis flyout options.
 
 ## Values
 

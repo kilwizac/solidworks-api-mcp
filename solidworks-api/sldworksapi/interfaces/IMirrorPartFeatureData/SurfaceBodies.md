@@ -3,25 +3,11 @@ type: property
 interface: IMirrorPartFeatureData
 member: SurfaceBodies
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - surfacebodies
-  - imirrorpartfeaturedata
-  - mirror
-  - part
-  - feature
-  - data
-  - surface
-  - bodies
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IMirrorPartFeatureData.SurfaceBodies
@@ -33,14 +19,15 @@ Gets or sets whether to import surface bodies.
 ```csharp
 System.Boolean SurfaceBodies {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to import surface bodies, false to not
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IMirrorPartFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorPartFeatureData)
+- [IMirrorPartFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IMirrorPartFeatureData.html)

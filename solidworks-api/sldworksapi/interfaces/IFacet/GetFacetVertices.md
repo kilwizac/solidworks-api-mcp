@@ -3,20 +3,10 @@ type: method
 interface: IFacet
 member: GetFacetVertices
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - getfacetvertices
-  - ifacet
-  - facet
-  - vertices
-  - object
+since_version: 2022 SP0
+categories: [documents, geometry]
 ---
 
 # IFacet.GetFacetVertices
@@ -28,14 +18,15 @@ Gets the three vertices of this facet.
 ```csharp
 System.Object GetFacetVertices()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of three IVertex
 
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
 ## Examples
 
-- IFacet (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet)
+- [IFacet](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet.html)

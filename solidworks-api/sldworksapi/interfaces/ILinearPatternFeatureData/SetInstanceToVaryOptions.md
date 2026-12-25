@@ -3,33 +3,10 @@ type: method
 interface: ILinearPatternFeatureData
 member: SetInstanceToVaryOptions
 returns: System.Boolean
-parameters:
-  -
-    name: InstancesToVaryObj
-    type: System.Object
-    description: IInstanceToVaryOptions
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILinearPatternFeatureData.GetInstanceToVaryOptions
-keywords:
-  - setinstancetovaryoptions
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - instance
-  - vary
-  - options
-  - instances
-  - obj
-  - object
-  - boolean
-  - iinstancetovaryoptions
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # ILinearPatternFeatureData.SetInstanceToVaryOptions
@@ -39,11 +16,9 @@ Sets the options for varying the spacing of pattern instances in this circular p
 ## Signature
 
 ```csharp
-System.Boolean SetInstanceToVaryOptions( 
-   System.Object
-InstancesToVaryObj
-)
+System.Boolean SetInstanceToVaryOptions(System.Object InstancesToVaryObj)
 ```
+
 ## Parameters
 
 - `InstancesToVaryObj` (System.Object): IInstanceToVaryOptions
@@ -54,13 +29,15 @@ True if options successfully set, false if not
 
 ## Remarks
 
-This method is valid only if
-ILinearPatternFeatureData::InstancesToVary
-is true.
+This method is valid only if ILinearPatternFeatureData::InstancesToVary is true.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- IInstanceToVaryOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IInstanceToVaryOptions)
+- [IInstanceToVaryOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IInstanceToVaryOptions.html)
 
 ## See Also
 

@@ -3,22 +3,11 @@ type: property
 interface: ISurfaceExtendFeatureData
 member: Type
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - type
-  - isurfaceextendfeaturedata
-  - surface
-  - extend
-  - feature
-  - data
-  - int32
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # ISurfaceExtendFeatureData.Type
@@ -30,20 +19,20 @@ Gets or sets the extension type for this surface-extend feature.
 ```csharp
 System.Int32 Type {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-0 = linear 1 = same surface
+- 0 = linear
+- 1 = same surface
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- ISurfaceExtendFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceExtendFeatureData)
+- [ISurfaceExtendFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISurfaceExtendFeatureData.html)

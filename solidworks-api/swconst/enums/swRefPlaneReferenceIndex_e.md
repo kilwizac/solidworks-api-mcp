@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRefPlaneReferenceIndex_e
-description: Reference plane entities.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swRefPlaneReferenceIndex_e

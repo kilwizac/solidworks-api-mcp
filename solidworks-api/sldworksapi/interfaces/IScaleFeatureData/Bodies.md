@@ -3,27 +3,11 @@ type: property
 interface: IScaleFeatureData
 member: Bodies
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IScaleFeatureData.GetBodiesCount
-  - IScaleFeatureData.IGetBodies
-  - IScaleFeatureData.ISetBodies
-keywords:
-  - bodies
-  - iscalefeaturedata
-  - scale
-  - feature
-  - data
-  - object
-  - faces
-  - affected
-  - vba
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IScaleFeatureData.Bodies
@@ -35,9 +19,6 @@ Gets or sets whether the bodies are scaled in a multibody part.
 ```csharp
 System.Object Bodies {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,13 +26,15 @@ Array of bodies that are scaled
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- Get Faces Affected By Scale Feature (VBA) (Get_Faces_Affected_by_Scale_Feature_Example_VB.htm)
+- [Get Faces Affected By Scale Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Faces_Affected_by_Scale_Feature_Example_VB.htm)
 
 ## See Also
 

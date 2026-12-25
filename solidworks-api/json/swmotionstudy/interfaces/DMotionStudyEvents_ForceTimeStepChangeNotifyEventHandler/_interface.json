@@ -1,0 +1,36 @@
+{
+ "frontmatter": {
+  "type": "event",
+  "interface": "DMotionStudyEvents_ForceTimeStepChangeNotifyEventHandler",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP1",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DMotionStudyEvents_ForceTimeStepChangeNotifyEventHandler",
+ "description": "Fired when a motion study is calculated and there are external forces.",
+ "signature": "public delegate System.Int32 DMotionStudyEvents_ForceTimeStepChangeNotifyEventHandler(System.String Force, System.Double Time, ref System.Double ForceMagnitude)",
+ "parameters": [
+  {
+   "name": "Force",
+   "type": "System.String",
+   "description": "Force name"
+  },
+  {
+   "name": "Time",
+   "type": "System.Double",
+   "description": "Time"
+  },
+  {
+   "name": "ForceMagnitude",
+   "type": "System.Double",
+   "description": "New force or torque magnitude"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, then use swMotionStudyForceTimeStepChangeNotify to register for this notification.\n\nYou can implement any force law after catching this event. The return value is a double that specifies the new force or torque magnitude. This event is called at every major time step from ADAMS.",
+ "examples": [],
+ "related": []
+}

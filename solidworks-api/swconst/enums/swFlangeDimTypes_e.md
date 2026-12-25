@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFlangeDimTypes_e
-description: Origins for dimensioning Blind or Up To Edge And Merge flange length end conditions in edge flanges.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swFlangeDimTypes_e

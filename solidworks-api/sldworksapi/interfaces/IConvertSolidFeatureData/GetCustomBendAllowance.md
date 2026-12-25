@@ -3,24 +3,10 @@ type: method
 interface: IConvertSolidFeatureData
 member: GetCustomBendAllowance
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getcustombendallowance
-  - iconvertsolidfeaturedata
-  - convert
-  - solid
-  - feature
-  - data
-  - custom
-  - bend
-  - allowance
-  - object
+since_version: 2025 SP2
+categories: [features]
 ---
 
 # IConvertSolidFeatureData.GetCustomBendAllowance
@@ -32,14 +18,15 @@ Gets custom bend allowance for this convert solid feature.
 ```csharp
 System.Object GetCustomBendAllowance()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Custom bend allowance
 
+## Availability
+
+SOLIDWORKS 2025 SP2 and later
+
 ## Examples
 
-- IConvertSolidFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData)
+- [IConvertSolidFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData.html)

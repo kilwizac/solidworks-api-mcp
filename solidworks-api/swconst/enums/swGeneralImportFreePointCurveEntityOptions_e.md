@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGeneralImportFreePointCurveEntityOptions_e
-description: Import free curve entity options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swGeneralImportFreePointCurveEntityOptions_e

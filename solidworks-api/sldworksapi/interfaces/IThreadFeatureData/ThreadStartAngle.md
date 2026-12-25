@@ -3,23 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: ThreadStartAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - threadstartangle
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - start
-  - angle
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.ThreadStartAngle
@@ -31,9 +19,6 @@ Gets or sets the start angle of the thread of this thread feature
 ```csharp
 System.Double ThreadStartAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,6 +28,10 @@ None.
 
 Specify either a value or an equation that starts with an equal sign (=).
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)

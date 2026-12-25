@@ -3,22 +3,11 @@ type: property
 interface: IDocumentSpecification
 member: DetailingMode
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - detailingmode
-  - idocumentspecification
-  - document
-  - specification
-  - detailing
-  - mode
-  - boolean
-readonly: null
+since_version: 2020 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IDocumentSpecification.DetailingMode
@@ -30,10 +19,11 @@ Gets or sets whether this drawing document is in detailing mode.
 ```csharp
 System.Boolean DetailingMode {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if in detailing mode, false if not
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerPageControlType_e
-description: Controls for PropertyManager pages.
-member_count: 15
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 15
+categories: [constants]
 ---
 
 # swPropertyManagerPageControlType_e

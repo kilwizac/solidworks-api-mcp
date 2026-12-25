@@ -3,28 +3,11 @@ type: property
 interface: IMirrorComponentFeatureData
 member: BreakLinksToOriginalPart
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-  - parts
-related: []
-keywords:
-  - breaklinkstooriginalpart
-  - imirrorcomponentfeaturedata
-  - mirror
-  - component
-  - feature
-  - data
-  - break
-  - links
-  - original
-  - part
-  - boolean
-readonly: null
+since_version: 2020 SP0
+categories: [assemblies, features, parts]
+readonly: false
 ---
 
 # IMirrorComponentFeatureData.BreakLinksToOriginalPart
@@ -36,9 +19,6 @@ Gets or sets whether to break links between opposite-hand components and origina
 ```csharp
 System.Boolean BreakLinksToOriginalPart {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,11 +26,14 @@ True to break links, false (default) to not
 
 ## Remarks
 
-This property is valid only if
-IMirrorComponentFeatureData::CreateDerivedConfigurations
-is false.
+This property is valid only if IMirrorComponentFeatureData::CreateDerivedConfigurations is false.
+
 If you set this property to true, then changes made to the original component do not propagate to the opposite-hand version.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- IMirrorComponentFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData)
+- [IMirrorComponentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData.html)

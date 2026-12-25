@@ -3,28 +3,10 @@ type: method
 interface: IPartDoc
 member: IsWeldment
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related: []
-keywords:
-  - weldments
-  - parts
-  - isweldment
-  - ipartdoc
-  - part
-  - doc
-  - weldment
-  - boolean
-  - does
-  - contain
-  - feature
-  - vba
+since_version: 2006 SP2
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.IsWeldment
@@ -36,14 +18,15 @@ Gets whether this part contains a weldment feature.
 ```csharp
 System.Boolean IsWeldment()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if part contains a weldment feature, false if not
 
+## Availability
+
+SOLIDWORKS 2006 SP2 and later
+
 ## Examples
 
-- Does Part Contain a Weldment Feature (VBA) (Does_Part_Contain_a_Weldment_Feature_Example_VB.htm)
+- [Does Part Contain a Weldment Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Does_Part_Contain_a_Weldment_Feature_Example_VB.htm)

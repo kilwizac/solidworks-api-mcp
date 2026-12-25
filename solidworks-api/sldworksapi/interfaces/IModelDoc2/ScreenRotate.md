@@ -3,27 +3,10 @@ type: method
 interface: IModelDoc2
 member: ScreenRotate
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelView.RotateAboutAxis
-  - IModelView.RotateAboutCenter
-  - IModelView.RotateAboutPoint
-keywords:
-  - screen
-  - rotation
-  - rotate
-  - screenrotate
-  - imodeldoc2
-  - model
-  - doc2
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ScreenRotate
@@ -35,16 +18,13 @@ Switches between model and screen center rotation.
 ```csharp
 void ScreenRotate()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IModelView.RotateAboutAxis`
 - `IModelView.RotateAboutCenter`
 - `IModelView.RotateAboutPoint`
+- `IModelView.RotateAboutAxis`

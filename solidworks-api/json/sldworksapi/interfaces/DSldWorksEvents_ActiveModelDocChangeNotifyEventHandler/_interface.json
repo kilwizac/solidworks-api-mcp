@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_ActiveModelDocChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when the active\nIModelDoc2\nobject has changed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_ActiveModelDocChangeNotifyEventHandler",
-  "description": "Post-notifies the user program when the active\nIModelDoc2\nobject has changed.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_ActiveModelDocChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_ActiveModelDocChangeNotifyEventHandler",
+ "description": "Post-notifies the user program when the active IModelDoc2 object has changed.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_ActiveModelDocChangeNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "The active IModelDoc2 object represents the document that is currently being edited by the end-user. This notification is not sent when a part or subassembly is being edited in the context of an assembly. On receiving this event, you can call ISldWorks::ActiveDoc or ISldWorks:IActiveDoc2 to get the actual IModelDoc2 pointer.\n\nThis event is only sent when the active window in the SOLIDWORKS session actually changes to a new active model document. Window changes are not guaranteed during, for example, the shutdown of the SOLIDWORKS application. For example, if the SOLIDWORKS application closes a non-active document, there is no need to activate a new document window.\n\nIf developing a C++ application, use swAppModelDocChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

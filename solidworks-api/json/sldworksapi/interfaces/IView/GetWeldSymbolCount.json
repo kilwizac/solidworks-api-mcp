@@ -1,38 +1,25 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IView",
-    "member": "GetWeldSymbolCount",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "drawings",
-      "ui"
-    ],
-    "related": [
-      "IView.GetWeldSymbols"
-    ],
-    "keywords": [
-      "getweldsymbolcount",
-      "iview",
-      "view",
-      "weld",
-      "symbol",
-      "count",
-      "int32"
-    ]
-  },
-  "title": "IView.GetWeldSymbolCount",
-  "description": "Gets the number of weld symbols on this drawing view.",
-  "signature": "System.Int32 GetWeldSymbolCount()",
-  "parameters": [],
-  "returns": "Total number of weld symbols on this drawing view",
-  "remarks": "Call this method before calling\nIView::IGetWeldSymbols\nto determine the size of the array for that method.",
-  "examples": [],
-  "related": [
-    "IView.GetWeldSymbols"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IView",
+  "member": "GetWeldSymbolCount",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP1",
+  "categories": [
+   "drawings",
+   "ui"
   ]
+ },
+ "title": "IView.GetWeldSymbolCount",
+ "description": "Gets the number of weld symbols on this drawing view.",
+ "signature": "System.Int32 GetWeldSymbolCount()",
+ "parameters": [],
+ "returns": "Total number of weld symbols on this drawing view",
+ "remarks": "Call this method before calling IView::IGetWeldSymbols to determine the size of the array for that method.",
+ "examples": [],
+ "related": [
+  "IView.GetWeldSymbols"
+ ]
 }

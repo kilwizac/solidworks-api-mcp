@@ -3,29 +3,11 @@ type: property
 interface: IHoleTable
 member: HoleTagsVisible
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IHoleTable.CombineTags
-  - IHoleTable.EnableUpdate
-  - IHoleTable.HoleTag
-  - IHoleTable.TagStyle
-keywords:
-  - hole
-  - tables
-  - see
-  - also
-  - iholetable
-  - tags
-  - holetagsvisible
-  - table
-  - visible
-  - boolean
-readonly: null
+since_version: 2004 SP1
+categories: [drawings]
+readonly: false
 ---
 
 # IHoleTable.HoleTagsVisible
@@ -37,17 +19,18 @@ Gets whether the hole tags are visible for this hole table.
 ```csharp
 System.Boolean HoleTagsVisible {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if hole tags are visible, false if not
 
+## Availability
+
+SOLIDWORKS 2004 SP1 and later
+
 ## See Also
 
 - `IHoleTable.CombineTags`
-- `IHoleTable.EnableUpdate`
 - `IHoleTable.HoleTag`
 - `IHoleTable.TagStyle`
+- `IHoleTable.EnableUpdate`

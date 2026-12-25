@@ -3,26 +3,10 @@ type: method
 interface: IModelDoc2
 member: DeleteAllRelations
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ViewConstraint
-keywords:
-  - relations
-  - constraints
-  - deleteallrelations
-  - imodeldoc2
-  - model
-  - doc2
-  - delete
-  - all
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.DeleteAllRelations
@@ -34,13 +18,10 @@ Deletes all existing relations.
 ```csharp
 void DeleteAllRelations()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

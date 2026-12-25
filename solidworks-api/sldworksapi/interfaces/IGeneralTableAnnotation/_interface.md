@@ -1,22 +1,23 @@
 ---
 type: interface
 interface: IGeneralTableAnnotation
-inherits: null
-description: Allows access to the general table annotation.
-member_count: 2
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - GeneralTable
-  - Sort
+deprecated: false
+since_version: unknown
+categories: [dimensions]
 ---
 
 # IGeneralTableAnnotation
 
 Allows access to the general table annotation.
 
-## Common Members
+## Examples
 
-- `GeneralTable`
-- `Sort`
+- [Sort Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_CSharp.htm)
+- [Sort Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_VBNET.htm)
+- [Sort Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_VB.htm)
+
+## Accessors
+
+- `IGeneralTableFeature.GetTableAnnotations`
+- `IGeneralTableFeature.IGetTableAnnotations`

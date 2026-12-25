@@ -3,25 +3,10 @@ type: property
 interface: ILibraryFormToolFeatureData
 member: PickPoint
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILibraryFormToolFeatureData.SetPlacementFace
-keywords:
-  - pickpoint
-  - ilibraryformtoolfeaturedata
-  - library
-  - form
-  - tool
-  - feature
-  - data
-  - pick
-  - point
-  - object
+since_version: 2025 SP2
+categories: [features]
 readonly: true
 ---
 
@@ -34,13 +19,14 @@ Gets the pickpoint where this forming tool is inserted.
 ```csharp
 System.Object PickPoint {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IMathPoint
+
+## Availability
+
+SOLIDWORKS 2025 SP2 and later
 
 ## See Also
 

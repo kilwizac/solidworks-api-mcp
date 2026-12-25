@@ -3,23 +3,11 @@ type: property
 interface: ISwScene
 member: BackgroundType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - background
-  - properties
-  - backgroundtype
-  - iswscene
-  - sw
-  - type
-  - int32
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISwScene.BackgroundType
@@ -31,14 +19,15 @@ Gets or sets the type of background for this scene.
 ```csharp
 System.Int32 BackgroundType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of background as defined in swSceneBackgroundType_e
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- ISwScene (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene)
+- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)

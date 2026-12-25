@@ -3,20 +3,10 @@ type: property
 interface: IComponent2
 member: DisplayTitle
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - displaytitle
-  - icomponent2
-  - component2
-  - display
-  - title
-  - string
+since_version: 2021 SP3
+categories: [assemblies]
 readonly: true
 ---
 
@@ -29,9 +19,6 @@ Gets this component's title as displayed in the FeatureManager design tree.
 ```csharp
 System.String DisplayTitle {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,6 +26,8 @@ Display title
 
 ## Remarks
 
-To get or set the display title of an assembly, drawing or part, use
-IModelDocExtension::DisplayTitle
-.
+To get or set the display title of an assembly, drawing or part, use IModelDocExtension::DisplayTitle.
+
+## Availability
+
+SOLIDWORKS 2021 SP3 and later

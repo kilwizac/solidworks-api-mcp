@@ -3,24 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: DraftAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - draftangle
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - draft
-  - angle
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMGussetFeatureData.DraftAngle
@@ -32,9 +19,6 @@ Gets or sets the angle by which to draft the side faces of this gusset.
 ```csharp
 System.Double DraftAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ Draft angle in radians
 
 ## Remarks
 
-This property is valid only if
-ISMGussetFeatureData::DraftSideFaces
-is true.
+This property is valid only if ISMGussetFeatureData::DraftSideFaces is true.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html)

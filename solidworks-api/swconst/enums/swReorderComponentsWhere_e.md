@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swReorderComponentsWhere_e
-description: Where to move the components.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swReorderComponentsWhere_e

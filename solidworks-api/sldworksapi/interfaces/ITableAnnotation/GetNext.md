@@ -3,25 +3,10 @@ type: method
 interface: ITableAnnotation
 member: GetNext
 returns: TableAnnotation
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IView.GetFirstTableAnnotation
-keywords:
-  - table
-  - annotation
-  - see
-  - also
-  - iannotation
-  - getnext
-  - itableannotation
-  - next
-  - contents
-  - vba
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # ITableAnnotation.GetNext
@@ -33,17 +18,18 @@ Gets the next table annotation in this drawing view.
 ```csharp
 TableAnnotation GetNext()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Next ITableAnnotation object
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Table Annotation and Contents (VBA) (Get_Table_Annotation_and_Contents_Example_VB.htm)
+- [Get Table Annotation and Contents (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Table_Annotation_and_Contents_Example_VB.htm)
 
 ## See Also
 

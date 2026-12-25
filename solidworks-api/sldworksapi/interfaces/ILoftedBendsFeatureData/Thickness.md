@@ -3,22 +3,11 @@ type: property
 interface: ILoftedBendsFeatureData
 member: Thickness
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - thickness
-  - iloftedbendsfeaturedata
-  - lofted
-  - bends
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILoftedBendsFeatureData.Thickness
@@ -30,14 +19,15 @@ Gets or sets the thickness for this lofted bends feature.
 ```csharp
 System.Double Thickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Thickness of this lofted bends feature
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- ILoftedBendsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILoftedBendsFeatureData)
+- [ILoftedBendsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ILoftedBendsFeatureData.html)

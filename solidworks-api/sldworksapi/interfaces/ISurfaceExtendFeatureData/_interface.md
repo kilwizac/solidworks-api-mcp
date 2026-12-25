@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: ISurfaceExtendFeatureData
-inherits: null
-description: Allows access to a surface-extend feature.
-member_count: 18
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Distance
-  - EndCondition
-  - Face
-  - GetItemsCount
-  - GetPropagatingEdgesCount
-  - IAccessSelections
-  - IFace
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ISurfaceExtendFeatureData
 
 Allows access to a surface-extend feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Distance`
-- `EndCondition`
-- `Face`
-- `GetItemsCount`
-- `GetPropagatingEdgesCount`
-- `IAccessSelections`
-- `IFace`
+- [Get Data for Surface-extend Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Surface_Extend_Feature_Example_VB.htm)
+- [Get Data for Surface-extend Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Surface_Extend_Feature_Example_VBNET.htm)
+- [Get Data for Surface-extend Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Surface_Extend_Feature_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertUntrimSurface`
+- `IModelDoc2.InsertExtendSurface`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

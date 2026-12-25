@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImportNeutralAssemblyStructureMapping_e
-description: Neutral import assembly structure mappings.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swImportNeutralAssemblyStructureMapping_e

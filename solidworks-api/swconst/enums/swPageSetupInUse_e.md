@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPageSetupInUse_e
-description: Page set-up values.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPageSetupInUse_e

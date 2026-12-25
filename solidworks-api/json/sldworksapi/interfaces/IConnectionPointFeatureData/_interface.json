@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IConnectionPointFeatureData",
-    "inherits": null,
-    "description": "Allows access to a connection point feature.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "Direction",
-      "ElectricalPinID",
-      "IAccessSelections",
-      "Location",
-      "Name2",
-      "PortID",
-      "ReleaseSelectionAccess"
-    ]
-  },
-  "title": "IConnectionPointFeatureData",
-  "description": "Allows access to a connection point feature.",
-  "common_members": [
-    "AccessSelections",
-    "Direction",
-    "ElectricalPinID",
-    "IAccessSelections",
-    "Location",
-    "Name2",
-    "PortID",
-    "ReleaseSelectionAccess"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IConnectionPointFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IConnectionPointFeatureData",
+ "description": "Allows access to a connection point feature.",
+ "remarks": "See SOLIDWORKS Help for more information about connection point features.",
+ "examples": [
+  {
+   "title": "Get and Set Connection Point Feature Data (VBA)",
+   "href": "Get_and_Set_Connection_Point_Feature_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get and Set Connection Point Feature Data (VB.NET)",
+   "href": "Get_and_Set_Connection_Point_Feature_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Connection Point Feature Data (C#)",
+   "href": "Get_and_Set_Connection_Point_Feature_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertConnectionPoint"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

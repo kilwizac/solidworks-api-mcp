@@ -3,27 +3,11 @@ type: property
 interface: IEdgePoint
 member: Position
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - position
-  - iedgepoint
-  - edge
-  - point
-  - double
-  - create
-  - reference
-  - curve
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2004 SP0
+categories: [documents, geometry]
+readonly: false
 ---
 
 # IEdgePoint.Position
@@ -35,16 +19,17 @@ Gets or sets the position of the midpoint on an edge or an endpoint or midpoint 
 ```csharp
 System.Double Position {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 0 (start) to 100 (end)
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Create Reference Curve (C#) (Create_Reference_Curve_Example_CSharp.htm)
-- Create Reference Curve (VB.NET) (Create_Reference_Curve_Example_VBNET.htm)
-- Create Reference Curve (VBA) (Create_Reference_Curve_Example_VB.htm)
+- [Create Reference Curve (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Reference_Curve_Example_CSharp.htm)
+- [Create Reference Curve (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Reference_Curve_Example_VBNET.htm)
+- [Create Reference Curve (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Reference_Curve_Example_VB.htm)

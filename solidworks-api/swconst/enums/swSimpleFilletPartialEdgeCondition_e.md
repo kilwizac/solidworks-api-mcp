@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSimpleFilletPartialEdgeCondition_e
-description: Partial fillet edge condition options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSimpleFilletPartialEdgeCondition_e

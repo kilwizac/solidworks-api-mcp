@@ -3,23 +3,10 @@ type: method
 interface: IThickenFeatureData
 member: IsBossFeature
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - boss
-  - thicken
-  - isbossfeature
-  - ithickenfeaturedata
-  - feature
-  - data
-  - boolean
-  - create
-  - vba
+since_version: 2003 SP2
+categories: [features]
 ---
 
 # IThickenFeatureData.IsBossFeature
@@ -31,14 +18,15 @@ Gets whether this feature is a boss or a cut.
 ```csharp
 System.Boolean IsBossFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the feature is a boss, false if a cut
 
+## Availability
+
+SOLIDWORKS 2003 SP2 and later
+
 ## Examples
 
-- Create Thicken Feature (VBA) (Create_Thicken_Feature_Example_VB.htm)
+- [Create Thicken Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Thicken_Feature_Example_VB.htm)

@@ -1,35 +1,40 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDatumTargetSym",
-    "inherits": null,
-    "description": "Allows access to display information for datum target symbol annotations.",
-    "member_count": 36,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "GetAnnotation",
-      "GetArcAtIndex",
-      "GetArcCount",
-      "GetArrowHeadAtIndex",
-      "GetArrowHeadCount",
-      "GetDatumReferenceLabel",
-      "GetDisplaySizeOutside",
-      "GetDisplaySymbol"
-    ]
-  },
-  "title": "IDatumTargetSym",
-  "description": "Allows access to display information for datum target symbol annotations.",
-  "common_members": [
-    "GetAnnotation",
-    "GetArcAtIndex",
-    "GetArcCount",
-    "GetArrowHeadAtIndex",
-    "GetArrowHeadCount",
-    "GetDatumReferenceLabel",
-    "GetDisplaySizeOutside",
-    "GetDisplaySymbol"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDatumTargetSym",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IDatumTargetSym",
+ "description": "Allows access to display information for datum target symbol annotations.",
+ "remarks": "Datum target annotations are created interactively using Insert, Annotations, Datum Target.",
+ "examples": [
+  {
+   "title": "Insert and Modify Datum Target Symbol (C#)",
+   "href": "Insert_and_Modify_Datum_Target_Symbol_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert and Modify Datum Target Symbol (VB.NET)",
+   "href": "Insert_and_Modify_Datum_Target_Symbol_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert and Modify Datum Target Symbol (VBA)",
+   "href": "Insert_and_Modify_Datum_Target_Symbol_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IAnnotation.GetSpecificAnnotation",
+  "IAnnotation.IGetSpecificAnnotation",
+  "IDatumTargetSym.GetNext",
+  "IDatumTargetSym.IGetNext",
+  "IModelDocExtension.InsertDatumTargetSymbol2",
+  "IView.IGetFirstDatumTargetSym",
+  "IView.GetDatumTargetSyms",
+  "IView.IGetDatumTargetSyms"
+ ]
 }

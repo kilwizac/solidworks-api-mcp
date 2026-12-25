@@ -3,30 +3,10 @@ type: property
 interface: IMate2
 member: CanBeFlipped
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IMate2.Flipped
-keywords:
-  - flip
-  - mates
-  - canbeflipped
-  - imate2
-  - mate2
-  - can
-  - flipped
-  - boolean
-  - edit
-  - mate
-  - vba
-  - definition
-  - entities
-  - vb
-  - net
+since_version: 2004 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -39,9 +19,6 @@ Gets whether this distance or angle mate can be flipped.
 ```csharp
 System.Boolean CanBeFlipped {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,17 +26,19 @@ True if mate can be flipped, false if not
 
 ## Remarks
 
-Use
-IMate2::Type
-to determine the type of mate.
+Use IMate2::Type to determine the type of mate.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- Edit Mate (VBA) (Edit_Mate_Example_VB.htm)
-- Get Mate Definition (VBA) (Get_Mate_Definition_Example_VB.htm)
-- Get Mates and Mate Entities (C#) (Get_Mates_and_Mate_Entities_Example_CSharp.htm)
-- Get Mates and Mate Entities (VB.NET) (Get_Mates_and_Mate_Entities_Example_VBNET.htm)
-- Get Mates and Mate Entities (VBA) (Get_Mates_and_Mate_Entities_Example_VB.htm)
+- [Edit Mate (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Edit_Mate_Example_VB.htm)
+- [Get Mate Definition (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mate_Definition_Example_VB.htm)
+- [Get Mates and Mate Entities (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mates_and_Mate_Entities_Example_CSharp.htm)
+- [Get Mates and Mate Entities (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mates_and_Mate_Entities_Example_VBNET.htm)
+- [Get Mates and Mate Entities (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mates_and_Mate_Entities_Example_VB.htm)
 
 ## See Also
 

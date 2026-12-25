@@ -1,0 +1,62 @@
+{
+ "frontmatter": {
+  "type": "enum",
+  "name": "swMotionStudyNotify_e",
+  "docset": "swmotionstudy",
+  "member_count": 9,
+  "categories": [
+   "constants"
+  ]
+ },
+ "title": "swMotionStudyNotify_e",
+ "description": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.",
+ "values": [
+  {
+   "member": "swMotionStudyForceOutputTimeStepChangeNotify",
+   "value": "7",
+   "description": "ForceOutputTimeStepChangeNotify"
+  },
+  {
+   "member": "swMotionStudyForceTimeStepChangeNotify",
+   "value": "2",
+   "description": "ForceTimeStepChangeNotify"
+  },
+  {
+   "member": "swMotionStudyMotorOutputTimeStepChangeNotify",
+   "value": "4",
+   "description": "MotorOutputTimeStepChangeNotify"
+  },
+  {
+   "member": "swMotionStudyMotorTimeStepChangeNotify",
+   "value": "1",
+   "description": "MotorTimeStepChangeNotify"
+  },
+  {
+   "member": "swMotionStudyOutputTimeStepChangeNotify",
+   "value": "9",
+   "description": "OutputTimeStepChangeNotify"
+  },
+  {
+   "member": "swMotionStudyPartCollideNotify",
+   "value": "3",
+   "description": "PartCollideNotify"
+  },
+  {
+   "member": "swMotionStudySpecialEventNotify",
+   "value": "8",
+   "description": "SpecialMotionEventNotify"
+  },
+  {
+   "member": "swMotionStudyStartCalculateNotify",
+   "value": "5",
+   "description": "StartCalculateNotify"
+  },
+  {
+   "member": "swMotionStudyStopCalculateNotify",
+   "value": "6",
+   "description": "StopCalculateNotify"
+  }
+ ],
+ "remarks": "If developing a C++ application, use the previously listed enumerators to register for notifications for these IMotionStudy events.",
+ "related": []
+}

@@ -3,22 +3,11 @@ type: property
 interface: ISelectData
 member: Z
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - selections
-related:
-  - ISelectData.X
-  - ISelectData.Y
-keywords:
-  - iselectdata
-  - select
-  - data
-  - double
-readonly: null
+since_version: 2004 SP0
+categories: [documents, selections]
+readonly: false
 ---
 
 # ISelectData.Z
@@ -30,13 +19,14 @@ Gets or sets the Z coordinate for the selection point.
 ```csharp
 System.Double Z {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Z coordinate for the selection point
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

@@ -3,34 +3,10 @@ type: method
 interface: IExplodeStep
 member: SetExplodeDirection
 returns: void
-parameters:
-  -
-    name: ExplodeDirection
-    type: System.Object
-    description: Explode direction entity
-  -
-    name: ExplDirIndex
-    type: System.Int32
-    description: Explode direction manipulator index as defined in swExplodeDirectionIndex_e ; valid only for regular explode steps
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IExplodeStep.GetExplodeDirection
-keywords:
-  - setexplodedirection
-  - iexplodestep
-  - explode
-  - step
-  - direction
-  - object
-  - expl
-  - dir
-  - index
-  - int32
-  - void
+since_version: 2018 SP0
+categories: [assemblies]
 ---
 
 # IExplodeStep.SetExplodeDirection
@@ -40,26 +16,21 @@ Sets the explode direction (manipulator index and entity) for this explode step.
 ## Signature
 
 ```csharp
-void SetExplodeDirection( 
-   System.Object
-ExplodeDirection
-,
-   System.Int32
-ExplDirIndex
-)
+void SetExplodeDirection(System.Object ExplodeDirection, System.Int32 ExplDirIndex)
 ```
+
 ## Parameters
 
 - `ExplodeDirection` (System.Object): Explode direction entity
-- `ExplDirIndex` (System.Int32): Explode direction manipulator index as defined in swExplodeDirectionIndex_e ; valid only for regular explode steps
+- `ExplDirIndex` (System.Int32): Explode direction manipulator index as defined in swExplodeDirectionIndex_e; valid only for regular explode steps
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep)
+- [IExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep.html)
 
 ## See Also
 

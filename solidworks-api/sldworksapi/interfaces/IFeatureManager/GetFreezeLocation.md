@@ -3,32 +3,10 @@ type: method
 interface: IFeatureManager
 member: GetFreezeLocation
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.HasFrozenUpdatePending
-  - IFeature.IsFrozen
-  - IFeature.IsHiddenLock
-  - IFeature.MoveFreezeBarTo
-  - IFeatureManager.EditFreeze
-  - IModelDocExtension.NeedsRebuild2
-  - IModelDocExtension.UpdateFrozenFeatures
-keywords:
-  - freeze
-  - bar
-  - getfreezelocation
-  - ifeaturemanager
-  - feature
-  - manager
-  - location
-  - move
-  - vba
-  - vb
-  - net
+since_version: 2012 SP0
+categories: [features]
 ---
 
 # IFeatureManager.GetFreezeLocation
@@ -40,26 +18,27 @@ Gets the location of the freeze bar in the FeatureManager design tree.
 ```csharp
 Feature GetFreezeLocation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-IFeature ; Null, if the freeze bar is at the top of the FeatureManager design tree
+IFeature; Null, if the freeze bar is at the top of the FeatureManager design tree
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- Move Freeze Bar (VBA) (Move_Freeze_Bar_Example_VB.htm)
-- Move Freeze Bar (VB.NET) (Move_Freeze_Bar_Example_VBNET.htm)
-- Move Freeze Bar (C#) (Move_Freeze_Bar_Example_CSharp.htm)
+- [Move Freeze Bar (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Freeze_Bar_Example_VB.htm)
+- [Move Freeze Bar (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Freeze_Bar_Example_VBNET.htm)
+- [Move Freeze Bar (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Freeze_Bar_Example_CSharp.htm)
 
 ## See Also
 
-- `IFeature.HasFrozenUpdatePending`
-- `IFeature.IsFrozen`
-- `IFeature.IsHiddenLock`
-- `IFeature.MoveFreezeBarTo`
 - `IFeatureManager.EditFreeze`
 - `IModelDocExtension.NeedsRebuild2`
 - `IModelDocExtension.UpdateFrozenFeatures`
+- `IFeature.HasFrozenUpdatePending`
+- `IFeature.IsFrozen`
+- `IFeature.MoveFreezeBarTo`
+- `IFeature.IsHiddenLock`

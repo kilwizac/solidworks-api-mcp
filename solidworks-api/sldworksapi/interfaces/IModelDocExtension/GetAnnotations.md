@@ -3,34 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetAnnotations
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - dimensions
-  - ui
-related:
-  - IModelDocExtension.GetAnnotationCount
-  - IModelDocExtension.GetAnnotationsByType
-  - IModelDocExtension.IGetAnnotations
-  - IView.GetAnnotations
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - getannotations
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - annotations
-  - object
-  - vba
-  - vb
-  - net
+since_version: 2005 SP0
+categories: [core, dimensions, ui]
 ---
 
 # IModelDocExtension.GetAnnotations
@@ -42,23 +18,24 @@ Gets the annotations on this part.
 ```csharp
 System.Object GetAnnotations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of annotations
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- Get Annotations (VBA) (Get_Annotations_Example_VB.htm)
-- Get Annotations (VB.NET) (Get_Annotations_Example_VBNET.htm)
-- Get Annotations (C#) (Get_Annotations_Example_CSharp.htm)
+- [Get Annotations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Example_VB.htm)
+- [Get Annotations (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Example_VBNET.htm)
+- [Get Annotations (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Example_CSharp.htm)
 
 ## See Also
 
 - `IModelDocExtension.GetAnnotationCount`
-- `IModelDocExtension.GetAnnotationsByType`
 - `IModelDocExtension.IGetAnnotations`
 - `IView.GetAnnotations`
+- `IModelDocExtension.GetAnnotationsByType`

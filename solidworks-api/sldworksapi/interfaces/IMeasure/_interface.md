@@ -1,34 +1,22 @@
 ---
 type: interface
 interface: IMeasure
-inherits: null
-description: Allows access to the measure tool.
-member_count: 32
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - Angle
-  - AngleDecimalPlaces
-  - ArcLength
-  - ArcOption
-  - Area
-  - Calculate
-  - CenterDistance
-  - ChordLength
+deprecated: false
+since_version: unknown
+categories: [documents]
 ---
 
 # IMeasure
 
 Allows access to the measure tool.
 
-## Common Members
+## Examples
 
-- `Angle`
-- `AngleDecimalPlaces`
-- `ArcLength`
-- `ArcOption`
-- `Area`
-- `Calculate`
-- `CenterDistance`
-- `ChordLength`
+- [Measure Selected Entities (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Measure_Selected_Entities_Example_CSharp.htm)
+- [Measure Selected Entities (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Measure_Selected_Entities_Example_VBNET.htm)
+- [Measure Selected Entities (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Measure_Selected_Entities_Example_VB.htm)
+
+## Accessors
+
+- `IModelDocExtension.CreateMeasure`

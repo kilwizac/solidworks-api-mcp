@@ -1,17 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_EndRecordNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when a macro recording has ended, including if the user cancels the recording (i.e., the user cancels out of the\nSave As\ndialog and says\nNo\nto the\nContinue recording?\ndialog).",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_EndRecordNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_EndRecordNotifyEventHandler",
+ "description": "Notifies the user program when a macro recording has ended, including if the user cancels the recording (i.e., the user cancels out of the Save As dialog and says No to the Continue recording? dialog).",
+ "signature": "public delegate System.Int32 DSldWorksEvents_EndRecordNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "This event informs the user program when a macro recording has stopped so that the add-in can add its own cleanup code to a macro using ISldWorks::RecordLine, ISldWorks::RecordLineCSharp, or ISldWorks::RecordLineVBnet. This is useful if the add-in has been recording its own lines of code to the macro and needs to clean up variables that have been used.\n\nThe SOLIDWORKS event BeginRecordNotify is sent when the macro recording is starting.\n\nThese events are not sent when the macro is paused and restarted. SldWorks::RecordLine, ISldWorks::RecordLineCSharp, or ISldWorks::RecordLineVBnet can be used at any time, regardless of whether a macro is currently recording or not. Even if no macro is running, writing to the journal file occurs.\n\nIf developing a C++ application, use swAppEndRecordNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Record Macros (C#)",
+   "href": "Record_Macros_Example_CSharp.htm"
   },
-  "title": "DSldWorksEvents_EndRecordNotifyEventHandler",
-  "description": "Notifies the user program when a macro recording has ended, including if the user cancels the recording (i.e., the user cancels out of the\nSave As\ndialog and says\nNo\nto the\nContinue recording?\ndialog).",
-  "common_members": []
+  {
+   "title": "Record Macros (VB.NET)",
+   "href": "Record_Macros_Example_VBNET.htm"
+  },
+  {
+   "title": "Record Macros (VBA)",
+   "href": "Record_Macros_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

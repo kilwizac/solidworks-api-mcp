@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLeaderStyle_e
-description: Leader styles.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swLeaderStyle_e
@@ -17,11 +14,11 @@ Leader styles.
 
 | Member | Value | Description |
 |---|---|---|
-| `swAlwaysAttachToBalloon` | 4100 | Bitmask ; applies only to balloon annotations; specifies that the balloon's Always Attach to Balloon leader option is enabled and the leader is always attached to the balloon when quantity is specified, and the balloon's Break Around leader option is disabled; if not specified, then the balloon's Always Attach to Balloon leader option is disabled, and the balloon's Break Around leader option is enabled and the balloon's leader is set to break around quantity; AND with one of the following options: swBENT swSTRAIGHT swUNDERLINED (parts only) swSPLINE (drawings only) swVDA |
-| `swAttachLeaderBottom` | 1024 | Bitmask; in part's multiline note, attaches leader to bottom of note; AND with one of the following options: swBENT swSTRAIGHT swUNDERLINED |
-| `swAttachLeaderCenter` | 512 | Bitmask; in a part's multiline note, attaches leader to center of note; AND with one of the following options: swBENT swSTRAIGHT swUNDERLINED |
-| `swAttachLeaderNearest` | 2048 | Bitmask; in a part's multiline note, left leader attaches to the top of note and right leader attaches to the bottom of note; AND with one of the following options: swBENT swSTRAIGHT swUNDERLINED |
-| `swAttachLeaderTop` | 256 | Bitmask; in a part's multiline note, attaches leader to top of note; AND with one of the following options: swBENT swSTRAIGHT swUNDERLINED |
+| `swAlwaysAttachToBalloon` | 4100 | Bitmask; applies only to balloon annotations; specifies that the balloon's Always Attach to Balloon leader option is enabled and the leader is always attached to the balloon when quantity is specified, and the balloon's Break Around leader option is disabled; if not specified, then the balloon's Always Attach to Balloon leader option is disabled, and the balloon's Break Around leader option is enabled and the balloon's leader is set to break around quantity; AND with one of the following options: - swBENT - swSTRAIGHT - swUNDERLINED (parts only) - swSPLINE (drawings only) - swVDA |
+| `swAttachLeaderBottom` | 1024 | Bitmask; in part's multiline note, attaches leader to bottom of note; AND with one of the following options: - swBENT - swSTRAIGHT - swUNDERLINED |
+| `swAttachLeaderCenter` | 512 | Bitmask; in a part's multiline note, attaches leader to center of note; AND with one of the following options: - swBENT - swSTRAIGHT - swUNDERLINED |
+| `swAttachLeaderNearest` | 2048 | Bitmask; in a part's multiline note, left leader attaches to the top of note and right leader attaches to the bottom of note; AND with one of the following options: - swBENT - swSTRAIGHT - swUNDERLINED |
+| `swAttachLeaderTop` | 256 | Bitmask; in a part's multiline note, attaches leader to top of note; AND with one of the following options: - swBENT - swSTRAIGHT - swUNDERLINED |
 | `swBENT` | 2 | Creates a bent leader |
 | `swNO_LEADER` | 0 | No leader |
 | `swSPLINE` | 4 | Creates a spline leader from a note; for drawings only |

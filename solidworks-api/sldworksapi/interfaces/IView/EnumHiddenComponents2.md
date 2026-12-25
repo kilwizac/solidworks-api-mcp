@@ -3,30 +3,10 @@ type: method
 interface: IView
 member: EnumHiddenComponents2
 returns: EnumComponents2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetHiddenComponents
-  - IView.GetVisibleComponentCount
-  - IView.GetVisibleComponents
-  - IView.IGetVisibleComponents
-keywords:
-  - view
-  - see
-  - also
-  - iview
-  - components
-  - icomponent2
-  - views
-  - drawing
-  - enumhiddencomponents2
-  - hidden
-  - components2
+since_version: 2001Plus SP0
+categories: [drawings, ui]
 ---
 
 # IView.EnumHiddenComponents2
@@ -38,13 +18,14 @@ Gets the hidden components enumeration in this drawing view.
 ```csharp
 EnumComponents2 EnumHiddenComponents2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Hidden component enumeration
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_BodyVisibleChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the application that the visible state of a body within this assembly has changed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "geometry"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_BodyVisibleChangeNotifyEventHandler",
-  "description": "Notifies the application that the visible state of a body within this assembly has changed.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_BodyVisibleChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "assemblies",
+   "geometry"
+  ]
+ },
+ "title": "DAssemblyDocEvents_BodyVisibleChangeNotifyEventHandler",
+ "description": "Notifies the application that the visible state of a body within this assembly has changed.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_BodyVisibleChangeNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyBeginInContextEditNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

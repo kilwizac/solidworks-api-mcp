@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDrawingNotify_e
-description: Drawing notifications.
-member_count: 61
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 63
+categories: [constants]
 ---
 
 # swDrawingNotify_e
@@ -20,6 +17,7 @@ Drawing notifications.
 | `swDrawingActivateSheetPostNotify` | 53 | ActivateSheetPostNotify |
 | `swDrawingActivateSheetPreNotify` | 52 | ActivateSheetPreNotify |
 | `swDrawingAddCustomPropertyNotify` | 20 | AddCustomPropertyNotify |
+| `swDrawingAddDependencyNotify` | 62 | AddDependencyNotify |
 | `swDrawingAddDvePagePreNotify` | 40 | Not used. |
 | `swDrawingAddItemNotify` | 15 | AddItemNotify |
 | `swDrawingAutoSaveNotify` | 10 | AutoSaveNotify |
@@ -31,6 +29,7 @@ Drawing notifications.
 | `swDrawingConfigChangeNotify` | 12 | ActiveConfigChangeNotify |
 | `swDrawingConfigChangePostNotify` | 13 | ActiveConfigChangePostNotify |
 | `swDrawingDeleteCustomPropertyNotify` | 22 | DeleteCustomPropertyNotify |
+| `swDrawingDeleteDependencyNotify` | 63 | DeleteDependencyNotify |
 | `swDrawingDeleteItemNotify` | 17 | DeleteItemNotify |
 | `swDrawingDeleteItemPreNotify` | 36 | DeleteItemPreNotify |
 | `swDrawingDeleteSelectionPreNotify` | 24 | DeleteSelectonPreNotify |
@@ -78,3 +77,19 @@ Drawing notifications.
 | `swDrawingViewNewNotify` | 4 | Obsolete |
 | `swDrawingViewNewNotify2` | 14 | ViewNewNotify2 |
 | `swViewPositionChangeNotify` | 61 | ViewPositionChangeNotify |
+
+## Remarks
+
+To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.
+
+For example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports drawing events (e.g., Drawing.h), include:
+
+BEGIN_SINK_MAP(CSwDrawing)
+
+SINK_ENTRY_EX(ID_DRAWINGDOC_EVENTS, DIID_DDrawingDocEvents, swDrawingDestroyNotify, DestroyNotify)
+
+SINK_ENTRY_EX(ID_DRAWINGDOC_EVENTS, DIID_DDrawingDocEvents, swDrawingNewSelectionNotify, NewSelectionNotify)
+
+END_SINK_MAP()
+
+If developing a C++ application, use the enumerators to register for notifications for IDrawingDoc events.

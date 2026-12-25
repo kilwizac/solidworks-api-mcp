@@ -1,0 +1,29 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertFeature",
+  "member": "IGetFaces",
+  "returns": "System.Object",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "features",
+   "geometry"
+  ]
+ },
+ "title": "IDimXpertFeature.IGetFaces",
+ "description": "Gets the SOLIDWORKS faces in this DimXpert feature.",
+ "signature": "System.Object IGetFaces(System.Int32 Count)",
+ "parameters": [
+  {
+   "name": "Count",
+   "type": "System.Int32",
+   "description": "Number of faces on this DimXpert feature"
+  }
+ ],
+ "returns": "in-process, unmanaged C++: Pointer to an array of faces VBA, VB.NET, C#, and C++/CLI: Not supported",
+ "remarks": "See In-process Methods for details about this type of method.\n\nBefore calling this method, call IDimXpertFeature::GetFaceCount to get the value for the Count parameter.",
+ "examples": [],
+ "related": []
+}

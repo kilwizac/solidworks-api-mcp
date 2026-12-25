@@ -3,25 +3,11 @@ type: property
 interface: ISlicingData
 member: AddSlicingPlanesAndSketchesToFolder
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - sketches
-related: []
-keywords:
-  - addslicingplanesandsketchestofolder
-  - islicingdata
-  - slicing
-  - data
-  - add
-  - planes
-  - sketches
-  - folder
-  - boolean
-readonly: null
+since_version: 2020 SP0
+categories: [documents, sketches]
+readonly: false
 ---
 
 # ISlicingData.AddSlicingPlanesAndSketchesToFolder
@@ -33,9 +19,6 @@ Gets or sets whether to add slicing planes and sketches to a folder in the Featu
 ```csharp
 System.Boolean AddSlicingPlanesAndSketchesToFolder {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,10 +26,12 @@ True to add slicing planes and sketches to a folder in the FeatureManager design
 
 ## Remarks
 
-If this property is set to true, then after slicing, a
-Slice1
-folder is created in the FeatureManager design tree from which you can explicitly select and edit the slicing sketches and reference planes.
+If this property is set to true, then after slicing, a Slice1 folder is created in the FeatureManager design tree from which you can explicitly select and edit the slicing sketches and reference planes.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- ISlicingData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISlicingData)
+- [ISlicingData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISlicingData.html)

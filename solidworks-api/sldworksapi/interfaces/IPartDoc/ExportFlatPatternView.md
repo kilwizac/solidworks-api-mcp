@@ -3,58 +3,22 @@ type: method
 interface: IPartDoc
 member: ExportFlatPatternView
 returns: System.Boolean
-parameters:
-  -
-    name: FilePath
-    type: System.String
-    description: Path and filename to which to save the sheet metal part in its flattened state to a DXF/DWG file
-  -
-    name: Options
-    type: System.Int32
-    description: Option as described in swExportFlatPatternViewOptions_e
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - file-io
-  - parts
-  - ui
-related:
-  - IPartDoc.ExportToDWG2
-  - IPartDoc.IExportToDWG2
-keywords:
-  - exportflatpatternview
-  - ipartdoc
-  - part
-  - doc
-  - export
-  - flat
-  - pattern
-  - view
-  - file
-  - path
-  - string
-  - options
-  - int32
-  - boolean
+since_version: 2008 SP0
+categories: [core, file-io, parts, ui]
 ---
 
 # IPartDoc.ExportFlatPatternView
 
-Obsolete. Superseded by IPartDoc::ExportToDWG2.}}-->
+Obsolete. Superseded by IPartDoc::ExportToDWG2.
 
 ## Signature
 
 ```csharp
-System.Boolean ExportFlatPatternView( 
-   System.String
-FilePath
-,
-   System.Int32
-Options
-)
+System.Boolean ExportFlatPatternView(System.String FilePath, System.Int32 Options)
 ```
+
 ## Parameters
 
 - `FilePath` (System.String): Path and filename to which to save the sheet metal part in its flattened state to a DXF/DWG file
@@ -66,9 +30,11 @@ True if the sheet metal part is enabled to be saved in its flattened state to a 
 
 ## Remarks
 
-Call this method before calling
-IModelDocExtension::SaveAs
-.
+Call this method before calling IModelDocExtension::SaveAs.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

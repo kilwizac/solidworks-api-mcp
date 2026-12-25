@@ -1,30 +1,31 @@
 ---
 type: interface
 interface: ICornerTreatmentFeatureData
-inherits: null
-description: Allows access to a corner treatment feature of a structure system.
-member_count: 6
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - AllowExtension
-  - CornerType
-  - GetFeature
-  - IgnoreCornerTreatment
-  - ReleaseSelectionAccess
+deprecated: false
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ICornerTreatmentFeatureData
 
 Allows access to a corner treatment feature of a structure system.
 
-## Common Members
+## Remarks
 
-- `AccessSelections`
-- `AllowExtension`
-- `CornerType`
-- `GetFeature`
-- `IgnoreCornerTreatment`
-- `ReleaseSelectionAccess`
+This interface is the base class for the following interfaces:
+- IComplexCornerTreatmentFeatureData
+- ISimpleCornerTreatmentFeatureData
+- ITwoMemberCornerTreatmentFeatureData
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
+## Examples
+
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)
+
+## Accessors
+
+- `ICornerTreatmentGroupFolder.GetCornerTreatments`

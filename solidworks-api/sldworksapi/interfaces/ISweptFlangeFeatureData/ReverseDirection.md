@@ -3,24 +3,11 @@ type: property
 interface: ISweptFlangeFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reversedirection
-  - isweptflangefeaturedata
-  - swept
-  - flange
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2021 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISweptFlangeFeatureData.ReverseDirection
@@ -32,9 +19,6 @@ Gets or sets whether to reverse the direction of sheet metal thickness of this s
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,6 +28,10 @@ True to reverse direction of thickness, false to not
 
 This property is valid only when creating the swept flange in a non-sheet-metal part.
 
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
 ## Examples
 
-- ISweptFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweptFlangeFeatureData)
+- [ISweptFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweptFlangeFeatureData.html)

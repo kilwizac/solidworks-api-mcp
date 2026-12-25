@@ -3,24 +3,10 @@ type: property
 interface: ISwOLEObject
 member: FileName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related:
-  - ISwOLEObject.IsLinked
-keywords:
-  - filename
-  - iswoleobject
-  - sw
-  - ole
-  - object
-  - file
-  - name
-  - string
+since_version: 2006 SP0
+categories: [documents, file-io]
 readonly: true
 ---
 
@@ -33,17 +19,18 @@ Gets the path and name of the external file to which this OLE object is linked.
 ```csharp
 System.String FileName {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Path and name of external file to which this OLE object is linked
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- ISwOLEObject (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwOLEObject)
+- [ISwOLEObject](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwOLEObject.html)
 
 ## See Also
 

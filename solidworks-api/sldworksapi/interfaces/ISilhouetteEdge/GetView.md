@@ -3,21 +3,10 @@ type: method
 interface: ISilhouetteEdge
 member: GetView
 returns: View
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - geometry
-  - ui
-related: []
-keywords:
-  - getview
-  - isilhouetteedge
-  - silhouette
-  - edge
-  - view
+since_version: 2008 SP0
+categories: [drawings, geometry, ui]
 ---
 
 # ISilhouetteEdge.GetView
@@ -29,10 +18,11 @@ Gets the drawing view for this silhouette edge.
 ```csharp
 View GetView()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Drawing view
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

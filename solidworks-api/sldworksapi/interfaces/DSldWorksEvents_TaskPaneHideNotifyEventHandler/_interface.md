@@ -1,15 +1,30 @@
 ---
-type: interface
+type: event
 interface: DSldWorksEvents_TaskPaneHideNotifyEventHandler
-inherits: null
-description: Fired when the Task Pane hides.
-member_count: 0
 docset: sldworksapi
-categories:
-  - documents
-common_members: []
+deprecated: false
+since_version: 2024 SP2
+categories: [documents]
 ---
 
 # DSldWorksEvents_TaskPaneHideNotifyEventHandler
 
 Fired when the Task Pane hides.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DSldWorksEvents_TaskPaneHideNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAppTaskPaneHideNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2024 SP2 and later
+
+## Examples
+
+- [Create Task Pane View Add-in (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_TaskPaneView_Add-in_Example_CSharp.htm)

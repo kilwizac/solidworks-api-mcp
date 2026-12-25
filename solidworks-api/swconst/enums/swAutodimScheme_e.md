@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAutodimScheme_e
-description: Dimensioning schemes for ISketch::AutoDimension2 and IDrawingDoc::AutoDimension.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swAutodimScheme_e
@@ -21,3 +18,7 @@ Dimensioning schemes for ISketch::AutoDimension2 and IDrawingDoc::AutoDimension.
 | `swAutodimSchemeCenterline` | 4 | Not supported in sketches or drawings; do not use |
 | `swAutodimSchemeChain` | 3 | Use a chain dimensioning scheme |
 | `swAutodimSchemeOrdinate` | 2 | Use an ordinate dimensioning scheme |
+
+## Remarks
+
+The horizontal and vertical dimension placements are specified independently using the HorizontalPlacement and VerticalPlacement parameters in the methods.

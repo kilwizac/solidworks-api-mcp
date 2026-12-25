@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: BumpRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - bumpradius
-  - irendermaterial
-  - render
-  - material
-  - bump
-  - radius
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.BumpRadius
@@ -30,10 +19,11 @@ Gets or sets the radius, which controls the relative size and spacing of bumps f
 ```csharp
 System.Double BumpRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Radius
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

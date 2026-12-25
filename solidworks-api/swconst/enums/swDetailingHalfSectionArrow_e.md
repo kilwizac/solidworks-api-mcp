@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingHalfSectionArrow_e
-description: Half section arrow displays.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDetailingHalfSectionArrow_e

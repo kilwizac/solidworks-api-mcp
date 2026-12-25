@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSheetMetalRibGussetType_e
-description: Sheet metal gusset rib types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSheetMetalRibGussetType_e

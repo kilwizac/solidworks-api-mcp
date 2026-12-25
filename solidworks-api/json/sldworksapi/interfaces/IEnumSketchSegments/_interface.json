@@ -1,28 +1,30 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IEnumSketchSegments",
-    "inherits": null,
-    "description": "Allows access to the\nsketch segments\nenumeration.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "core",
-      "sketches"
-    ],
-    "common_members": [
-      "Clone",
-      "Next",
-      "Reset",
-      "Skip"
-    ]
-  },
-  "title": "IEnumSketchSegments",
-  "description": "Allows access to the\nsketch segments\nenumeration.",
-  "common_members": [
-    "Clone",
-    "Next",
-    "Reset",
-    "Skip"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IEnumSketchSegments",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "core",
+   "sketches"
   ]
+ },
+ "title": "IEnumSketchSegments",
+ "description": "Allows access to the sketch segments enumeration.",
+ "remarks": "For use in in-process DLLs only.",
+ "examples": [
+  {
+   "title": "Select All Sketch Segments (C++)",
+   "href": "Select_All_Sketch_Segments_Example_CPlusPlus_COM.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IEnumSketchSegments.Clone",
+  "IModelDoc2.ICreateClippedSplines",
+  "IModelDoc2.ICreateSplinesByEqnParams",
+  "ISketch.IEnumSketchSegments",
+  "ISketch.IEnumSketchTextSegments"
+ ]
 }

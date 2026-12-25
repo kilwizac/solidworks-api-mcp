@@ -3,41 +3,24 @@ type: property
 interface: IPMIDimensionItem
 member: MinVariation
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IPMIDimensionItem.TolerancePrecision
-  - IPMIDimensionItem.Unit
-keywords:
-  - minvariation
-  - ipmidimensionitem
-  - ipmi
-  - dimension
-  - item
-  - min
-  - variation
-  - double
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIDimensionItem.MinVariation
 
 Gets the minimum variation of tolerance for this PMI dimension item.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Double MinVariation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,21 +28,21 @@ Minimum variation of tolerance
 
 ## Remarks
 
-This property is valid only if
-IPMIDimensionItem::TolType
-returns
-swTolType_e
-:
-swTolBILAT
-swTolLIMIT
-swTolFITWITHTOL
-swTolFITTOLONLY
+This property is valid only if IPMIDimensionItem::TolType returns swTolType_e:
+- swTolBILAT
+- swTolLIMIT
+- swTolFITWITHTOL
+- swTolFITTOLONLY
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
 
 ## See Also
 
-- `IPMIDimensionItem.TolerancePrecision`
 - `IPMIDimensionItem.Unit`
+- `IPMIDimensionItem.TolerancePrecision`

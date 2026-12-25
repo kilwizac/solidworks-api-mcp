@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingDimXpertSlotStyle_e
-description: DimXpert slot options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDetailingDimXpertSlotStyle_e

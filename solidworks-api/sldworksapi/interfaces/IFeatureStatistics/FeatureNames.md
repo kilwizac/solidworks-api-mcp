@@ -3,24 +3,10 @@ type: property
 interface: IFeatureStatistics
 member: FeatureNames
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - featurenames
-  - ifeaturestatistics
-  - feature
-  - statistics
-  - names
-  - object
-  - part
-  - vb
-  - net
-  - vba
+since_version: 2010 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -33,16 +19,17 @@ Gets the names of the features in a part document.
 ```csharp
 System.Object FeatureNames {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of the names of the features
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Get Part's Feature Statistics (VB.NET) (Get_Part's_Feature_Statistics_Example_VBNET.htm)
-- Get Part's Feature Statistics (VBA) (Get_Part's_Feature_Statistics_Example_VB.htm)
-- Get Part's Feature Statistics (C#) (Get_Part's_Feature_Statistics_Example_CSharp.htm)
+- [Get Part's Feature Statistics (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Part's_Feature_Statistics_Example_VBNET.htm)
+- [Get Part's Feature Statistics (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Part's_Feature_Statistics_Example_VB.htm)
+- [Get Part's Feature Statistics (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Part's_Feature_Statistics_Example_CSharp.htm)

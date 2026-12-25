@@ -3,28 +3,11 @@ type: property
 interface: IMoveFaceFeatureData
 member: Faces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IMoveFaceFeatureData.GetFacesCount
-  - IMoveFaceFeatureData.IGetFaces
-  - IMoveFaceFeatureData.ISetFaces
-keywords:
-  - faces
-  - imovefacefeaturedata
-  - move
-  - face
-  - feature
-  - data
-  - object
-  - change
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IMoveFaceFeatureData.Faces
@@ -36,9 +19,6 @@ Gets or sets the faces for the Move Face feature.
 ```csharp
 System.Object Faces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,13 +26,15 @@ Array of faces to move
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Change Faces of Move Face Feature (VBA) (Change_Faces_of_Move_Face_Feature_Example_VB.htm)
+- [Change Faces of Move Face Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Faces_of_Move_Face_Feature_Example_VB.htm)
 
 ## See Also
 

@@ -1,34 +1,23 @@
 ---
 type: interface
 interface: IToolingSplitFeatureData
-inherits: null
-description: Allows access to a tooling-split feature.
-member_count: 17
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Angle
-  - CavitySurfaces
-  - CoreSurfaces
-  - Depth
-  - GetCavitySurfacesCount
-  - GetCoreSurfacesCount
-  - GetPartingSurfacesCount
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IToolingSplitFeatureData
 
 Allows access to a tooling-split feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Angle`
-- `CavitySurfaces`
-- `CoreSurfaces`
-- `Depth`
-- `GetCavitySurfacesCount`
-- `GetCoreSurfacesCount`
-- `GetPartingSurfacesCount`
+- [Get Tooling Split Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Tooling_Split_Feature_Data_Example_VB.htm)
+- [Get Tooling Split Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Tooling_Split_Feature_Data_Example_VBNET.htm)
+- [Get Tooling Split Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Tooling_Split_Feature_Data_Example_CSharp.htm)
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

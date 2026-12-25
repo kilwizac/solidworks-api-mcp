@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTabSlotFeatureSpacingType_e
-description: Types of spacing between tabs/slots in Tab and Slot groups.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swTabSlotFeatureSpacingType_e

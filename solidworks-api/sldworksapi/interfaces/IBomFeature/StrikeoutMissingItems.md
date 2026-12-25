@@ -3,39 +3,22 @@ type: property
 interface: IBomFeature
 member: StrikeoutMissingItems
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related:
-  - IBomFeature.KeepReplacedCompOption
-keywords:
-  - strikeoutmissingitems
-  - ibomfeature
-  - bom
-  - feature
-  - strikeout
-  - missing
-  - items
-  - boolean
-readonly: null
+since_version: 2004 SP0
+categories: [drawings, features]
+readonly: false
 ---
 
 # IBomFeature.StrikeoutMissingItems
 
-Inserts a horizontal line through }}-->missing items in this BOM table (also called strike outs).
+Inserts a horizontal line through missing items in this BOM table (also called strike outs).
 
 ## Signature
 
 ```csharp
 System.Boolean StrikeoutMissingItems {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,13 +27,16 @@ True to strike out suppressed components, false to not
 ## Remarks
 
 Missing items are suppressed components.
-This property is valid only if
-IBomFeature::KeepMissingItems
-is set to true.
+
+This property is valid only if IBomFeature::KeepMissingItems is set to true.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- IBomFeature (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBomFeature)
+- [IBomFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBomFeature.html)
 
 ## See Also
 

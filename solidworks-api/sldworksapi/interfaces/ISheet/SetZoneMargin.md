@@ -3,32 +3,10 @@ type: method
 interface: ISheet
 member: SetZoneMargin
 returns: System.Boolean
-parameters:
-  -
-    name: ZoneMarginType
-    type: System.Int32
-    description: Margin type as defined in swZoneMargin_e
-  -
-    name: MarginValue
-    type: System.Double
-    description: Margin
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - setzonemargin
-  - isheet
-  - sheet
-  - zone
-  - margin
-  - type
-  - int32
-  - value
-  - double
-  - boolean
+since_version: 2022 SP0
+categories: [drawings]
 ---
 
 # ISheet.SetZoneMargin
@@ -38,14 +16,9 @@ Sets the specified zone margin.
 ## Signature
 
 ```csharp
-System.Boolean SetZoneMargin( 
-   System.Int32
-ZoneMarginType
-,
-   System.Double
-MarginValue
-)
+System.Boolean SetZoneMargin(System.Int32 ZoneMarginType, System.Double MarginValue)
 ```
+
 ## Parameters
 
 - `ZoneMarginType` (System.Int32): Margin type as defined in swZoneMargin_e
@@ -54,3 +27,7 @@ MarginValue
 ## Return Value
 
 True if zone margin successfully set, false if not
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

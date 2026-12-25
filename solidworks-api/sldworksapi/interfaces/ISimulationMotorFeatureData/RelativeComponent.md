@@ -3,30 +3,11 @@ type: property
 interface: ISimulationMotorFeatureData
 member: RelativeComponent
 returns: Component2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationMotorFeatureData.LoadReferences
-  - ISimulationMotorFeatureData.Location
-keywords:
-  - relativecomponent
-  - isimulationmotorfeaturedata
-  - simulation
-  - motor
-  - feature
-  - data
-  - relative
-  - component
-  - component2
-  - create
-  - linear
-  - vba
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationMotorFeatureData.RelativeComponent
@@ -38,19 +19,20 @@ Gets or sets a part in the assembly to which to reference motion when setting mo
 ```csharp
 Component2 RelativeComponent {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Relative component
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Create Linear Motor Feature (VBA) (Create_Linear_Motor_Feature_Example_VB.htm)
+- [Create Linear Motor Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Linear_Motor_Feature_Example_VB.htm)
 
 ## See Also
 
-- `ISimulationMotorFeatureData.LoadReferences`
 - `ISimulationMotorFeatureData.Location`
+- `ISimulationMotorFeatureData.LoadReferences`

@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_EndInContextEditNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the application that the user is done editing an assembly component within the context of the assembly (inside the assembly document window).",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_EndInContextEditNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_EndInContextEditNotifyEventHandler",
+ "description": "Notifies the application that the user is done editing an assembly component within the context of the assembly (inside the assembly document window).",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_EndInContextEditNotifyEventHandler(System.Object docBeingEdited, System.Int32 DocType)",
+ "parameters": [
+  {
+   "name": "docBeingEdited",
+   "type": "System.Object",
+   "description": "File name of the component document being edited"
   },
-  "title": "DAssemblyDocEvents_EndInContextEditNotifyEventHandler",
-  "description": "Notifies the application that the user is done editing an assembly component within the context of the assembly (inside the assembly document window).",
-  "common_members": []
+  {
+   "name": "DocType",
+   "type": "System.Int32",
+   "description": "Type of component document as defined in swDocumentTypes_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyEndInContextEditNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

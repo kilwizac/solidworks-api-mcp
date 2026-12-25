@@ -3,24 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData
 member: EndFace
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - endface
-  - iholeseriesfeaturedata
-  - hole
-  - series
-  - feature
-  - data
-  - end
-  - face
-  - object
+since_version: 2008 SP0
+categories: [features, geometry]
 readonly: true
 ---
 
@@ -33,10 +19,11 @@ Obsolete. Superseded by IHoleSeriesFeatureData2::EndFace.
 ```csharp
 System.Object EndFace {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 End face
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

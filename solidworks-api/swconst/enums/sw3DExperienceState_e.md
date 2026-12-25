@@ -1,17 +1,14 @@
 ---
 type: enum
 name: sw3DExperienceState_e
-description: SOLIDWORKS Design Augmented states. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # sw3DExperienceState_e
 
-SOLIDWORKS Design Augmented states. Bitmask.
+SOLIDWORKS Design connected to the 3DEXPERIENCE platform states. Bitmask.
 
 ## Values
 

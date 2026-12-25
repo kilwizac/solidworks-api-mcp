@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureChamferOption_e
-description: Chamfer feature options. Bitmask.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swFeatureChamferOption_e

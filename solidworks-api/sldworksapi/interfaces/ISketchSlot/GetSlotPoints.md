@@ -3,21 +3,10 @@ type: method
 interface: ISketchSlot
 member: GetSlotPoints
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchSlot.CreationType
-keywords:
-  - getslotpoints
-  - isketchslot
-  - sketch
-  - slot
-  - points
-  - object
+since_version: 2009 SP0
+categories: [sketches]
 ---
 
 # ISketchSlot.GetSlotPoints
@@ -29,13 +18,14 @@ Gets the points for this slot.
 ```csharp
 System.Object GetSlotPoints()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of sketch points
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

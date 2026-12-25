@@ -3,23 +3,10 @@ type: property
 interface: IGeneralTableAnnotation
 member: GeneralTable
 returns: GeneralTableFeature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - feature
-  - see
-  - also
-  - ifeature
-  - general
-  - table
-  - generaltable
-  - igeneraltableannotation
-  - annotation
+since_version: 2012 SP0
+categories: [dimensions]
 readonly: true
 ---
 
@@ -32,10 +19,11 @@ Gets the general table feature for this annotation.
 ```csharp
 GeneralTableFeature GeneralTable {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IGeneralTableFeature
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later

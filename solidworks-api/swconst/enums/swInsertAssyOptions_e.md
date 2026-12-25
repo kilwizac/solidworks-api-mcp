@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInsertAssyOptions_e
-description: Insert assembly into part options. Bitmask.
-member_count: 12
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 12
+categories: [constants]
 ---
 
 # swInsertAssyOptions_e

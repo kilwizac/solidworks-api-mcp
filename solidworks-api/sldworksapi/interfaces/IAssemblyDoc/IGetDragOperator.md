@@ -3,23 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: IGetDragOperator
 returns: DragOperator
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - IAssemblyDoc.GetDragOperator
-keywords:
-  - igetdragoperator
-  - iassemblydoc
-  - assembly
-  - doc
-  - drag
-  - operator
+since_version: 2001Plus SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.IGetDragOperator
@@ -31,13 +18,14 @@ Gets the drag operator for dynamic drag operations in this assembly.
 ```csharp
 DragOperator IGetDragOperator()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IDragOperator
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

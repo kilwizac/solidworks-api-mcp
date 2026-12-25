@@ -1,0 +1,30 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Sweep Features and SweepFeatureData Objects",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Sweep Features and SweepFeatureData Objects",
+ "body": "## To create a Sweep feature:\n- See the ISweepFeatureData examples.\n- Open a part in SOLIDWORKS and create a profile and a path along which to sweep the profile. Create guide curves, if using a sketch profile.\n- In a macro:\n  - Access the part.\n  - Call IModelDocExtension::SelectByRay to select the:\n    1. Profile:\n       - If a sketch profile, use Mark = 1 to select a face, edge, or curve. For a swept-boss feature, the sketch profile must be closed. For a swept-surface feature, the sketch profile is open or closed.\n       - If a circular profile, use Mark = 4 to select a sketch line, edge or curve. The circular profile is open or closed.\n       - If a solid profile, use Mark = 1 to select the tool body to use to make the cut and use Mark = 2048 to select the solid body to cut. Solid profiles are used only in swept-cut features.\n    2. Sweep path using Mark = 4:\n       - Select a set of sketched curves contained in one sketch, a curve, or a set of model edges.\n       - The sweep path is open or closed.\n       - The starting point of the sweep path must lie on the plane of the profile for a 1-directional sweep. If the sweep path extends to both sides of the profile, you can create a bidirectional sweep.\n       - Sweep paths are not used with circular profiles.\n    3. Guide curves using Mark = 2:\n       - Guide curves are used only with sketch profiles.\n       - A guide curve must be coincident with the sketch profile or with a point on the profile sketch.\n       - Guide curves are not used in bidirectional sweeps.\n    4. Direction vector using Mark = 128:\n       - Select a plane, face, line, axis, edge, cylinder, or a pair of vertices that define the direction.\n  - To create a SweepFeatureData object and initialize it with default properties for a:\n    - Swept-boss feature, call IFeatureManager::CreateDefinition(swFmSweep).\n    - Swept-cut feature, call IFeatureManager::CreateDefinition(swFmSweepCut).\n    - Swept-surface feature, call IFeatureManager::CreateDefinition(swFmRefSurface).\n  - If you specified a direction vector in step 3.2.4 above, then before creating the sweep feature you must:\n    - Set ISweepFeatureData::PathAlignmentType to swTangencyType_e.swTangencyDirectionVector.\n    - Set ISweepFeatureData::TwistControlType to swTwistControlType_e.swTwistControlFollowPath.\n  - Before creating a thin-walled swept-cut or swept-boss feature, you must:\n    - Set ISweepFeatureData::ThinFeature to true.\n    - Set ISweepFeatureData::ThinWallType.\n    - Call ISweepFeatureData::SetWallThickness.\n  - Modify other ISweepFeatureData properties that apply to the selected profile. For example for a sketch profile, if the sweep path extends to both sides of the profile, you can make the sweep bidirectional by setting ISweepFeatureData::Direction. See the SOLIDWORKS help and ISweepFeatureData for more information about sweep feature properties.\n  - Create the sweep feature by calling IFeatureManager::CreateFeature(SweepFeatureData object).\n\n## To edit the Sweep feature:\n1. Call IFeature::GetDefinition to access the SweepFeatureData object.\n2. Call ISweepFeatureData::AccessSelections.\n3. Modify ISweepFeatureData object properties. Note that you cannot create a thin-walled sweep feature at this point.\n4. Call IFeature::ModifyDefinition, if you modified the feature, or ISweepFeatureData::ReleaseSelectionAccess, if you did not modify the feature.",
+ "members": [
+  "ISweepFeatureData",
+  "IModelDocExtension.SelectByRay",
+  "IFeatureManager.CreateDefinition",
+  "ISweepFeatureData.PathAlignmentType",
+  "swTangencyType_e",
+  "ISweepFeatureData.TwistControlType",
+  "swTwistControlType_e",
+  "ISweepFeatureData.ThinFeature",
+  "ISweepFeatureData.ThinWallType",
+  "ISweepFeatureData.SetWallThickness",
+  "ISweepFeatureData.Direction",
+  "IFeatureManager.CreateFeature",
+  "IFeature.GetDefinition",
+  "ISweepFeatureData.AccessSelections",
+  "IFeature.ModifyDefinition",
+  "ISweepFeatureData.ReleaseSelectionAccess"
+ ],
+ "related": []
+}

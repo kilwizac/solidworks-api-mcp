@@ -1,17 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_ConvertToBodiesPostNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired after the Convert to Bodies dialog closes.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_ConvertToBodiesPostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_ConvertToBodiesPostNotifyEventHandler",
+ "description": "Fired after the Convert to Bodies dialog closes.",
+ "signature": "public delegate System.Int32 DPartDocEvents_ConvertToBodiesPostNotifyEventHandler(System.String FileName, System.Int32 SaveOption, System.Boolean PreserveGeometryAndSketches)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "File name of the part to convert to a body"
   },
-  "title": "DPartDocEvents_ConvertToBodiesPostNotifyEventHandler",
-  "description": "Fired after the Convert to Bodies dialog closes.",
-  "common_members": []
+  {
+   "name": "SaveOption",
+   "type": "System.Int32",
+   "description": "Save option as defined in swFileSaveTypes_e:\n- swFileSaveAs\n- swFileSaveAsCopy\n- swFileSaveAsCopyAndOpen"
+  },
+  {
+   "name": "PreserveGeometryAndSketches",
+   "type": "System.Boolean",
+   "description": "True to preserve geometry and sketches, false to not"
+  }
+ ],
+ "returns": "",
+ "remarks": "This event is triggered after the user clicks OK or Cancel in the Convert to Bodies dialog and before user interface validation. FileName, SaveOption and PreserveGeometryAndSketches contain the values selected in the dialog.\n\nIf developing a C++ application, use swPartConvertToBodiesPostNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -3,25 +3,10 @@ type: method
 interface: IModelDoc2
 member: ClosePrintPreview
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - close
-  - print
-  - preview
-  - previews
-  - closeprintpreview
-  - imodeldoc2
-  - model
-  - doc2
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ClosePrintPreview
@@ -33,16 +18,11 @@ Closes the currently displayed Print Preview page for this document.
 ```csharp
 void ClosePrintPreview()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-Use this method after using
-IModelDoc2::PrintPreview
-to close a Print Preview page.
+Use this method after using IModelDoc2::PrintPreview to close a Print Preview page.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

@@ -3,28 +3,11 @@ type: property
 interface: ILoftedBendsFeatureData
 member: ReferToEndPoint
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILoftedBendsFeatureData.FacetValue
-  - ILoftedBendsFeatureData.FacetingOption
-  - ILoftedBendsFeatureData.FormedMethod
-keywords:
-  - refertoendpoint
-  - iloftedbendsfeaturedata
-  - lofted
-  - bends
-  - feature
-  - data
-  - refer
-  - end
-  - point
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILoftedBendsFeatureData.ReferToEndPoint
@@ -36,9 +19,6 @@ Gets or sets whether to calculate facet transitions using theoretical vertexes.
 ```csharp
 System.Boolean ReferToEndPoint {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,16 +26,18 @@ True to calculate facet transitions using theoretical vertexes, false to calcula
 
 ## Remarks
 
-This property is valid only if
-ILoftedBendsFeatureData::FormedMethod
-is false.
+This property is valid only if ILoftedBendsFeatureData::FormedMethod is false.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ILoftedBendsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILoftedBendsFeatureData)
+- [ILoftedBendsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ILoftedBendsFeatureData.html)
 
 ## See Also
 
-- `ILoftedBendsFeatureData.FacetValue`
 - `ILoftedBendsFeatureData.FacetingOption`
+- `ILoftedBendsFeatureData.FacetValue`
 - `ILoftedBendsFeatureData.FormedMethod`

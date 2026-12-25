@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swJogOffsetTypes_e
-description: Jog offset types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swJogOffsetTypes_e

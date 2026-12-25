@@ -3,27 +3,11 @@ type: property
 interface: ISplitLineFeatureData
 member: SplitTargets
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISplitLineFeatureData.GetSplitTargetsCount
-  - ISplitLineFeatureData.IGetSplitTargets
-  - ISplitLineFeatureData.ISetSplitTargets
-  - ISplitLineFeatureData.SplitAll
-keywords:
-  - splittargets
-  - isplitlinefeaturedata
-  - split
-  - line
-  - feature
-  - data
-  - targets
-  - object
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISplitLineFeatureData.SplitTargets
@@ -35,9 +19,6 @@ Gets or sets the faces or bodies to split.
 ```csharp
 System.Object SplitTargets {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +26,11 @@ Array of faces or bodies
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

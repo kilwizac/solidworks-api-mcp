@@ -3,25 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData2
 member: EndFace
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IHoleSeriesFeatureData2.StartFace
-keywords:
-  - endface
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - end
-  - face
-  - object
+since_version: 2014 SP0
+categories: [features, geometry]
 readonly: true
 ---
 
@@ -34,17 +19,18 @@ Gets the end face for this hole series.
 ```csharp
 System.Object EndFace {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 End face
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IHoleSeriesFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleSeriesFeatureData2)
+- [IHoleSeriesFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html)
 
 ## See Also
 

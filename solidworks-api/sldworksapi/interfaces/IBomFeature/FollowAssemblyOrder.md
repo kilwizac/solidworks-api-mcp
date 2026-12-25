@@ -3,24 +3,10 @@ type: method
 interface: IBomFeature
 member: FollowAssemblyOrder
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - assemblies
-  - drawings
-  - features
-related: []
-keywords:
-  - followassemblyorder
-  - ibomfeature
-  - bom
-  - feature
-  - follow
-  - assembly
-  - order
-  - boolean
+categories: [assemblies, drawings, features]
 ---
 
 # IBomFeature.FollowAssemblyOrder
@@ -32,9 +18,6 @@ Obsolete. Superseded by IBomFeature::FollowAssemblyOrder2.
 ```csharp
 System.Boolean FollowAssemblyOrder()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

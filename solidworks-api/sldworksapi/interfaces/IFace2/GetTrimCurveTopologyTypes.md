@@ -3,31 +3,10 @@ type: method
 interface: IFace2
 member: GetTrimCurveTopologyTypes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IFace2.GetTrimCurveTopologyCount
-  - IFace2.GetTrimCurves2
-  - IFace2.IGetTrimCurveSize2
-  - IFace2.IGetTrimCurveTopologyTypes
-keywords:
-  - face
-  - see
-  - also
-  - iface2
-  - trimmed
-  - topology
-  - curve
-  - gettrimcurvetopologytypes
-  - face2
-  - trim
-  - types
-  - object
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IFace2.GetTrimCurveTopologyTypes
@@ -39,25 +18,22 @@ Gets the types of elements in the trim curve topology for this face.
 ```csharp
 System.Object GetTrimCurveTopologyTypes()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of longs or integers (see Long vs. Integer ) indicating topology types as defined in swSelectType_e
+Array of longs or integers (see Long vs. Integer) indicating topology types as defined in swSelectType_e
 
 ## Remarks
 
-Use
-IFace2::GetTrimCurveTopology
-or
-IFace2::IGetTrimCurveTopology
-to get the trim curve topology for this face.
+Use IFace2::GetTrimCurveTopology or IFace2::IGetTrimCurveTopology to get the trim curve topology for this face.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IFace2.GetTrimCurveTopologyCount`
 - `IFace2.GetTrimCurves2`
+- `IFace2.GetTrimCurveTopologyCount`
 - `IFace2.IGetTrimCurveSize2`
 - `IFace2.IGetTrimCurveTopologyTypes`

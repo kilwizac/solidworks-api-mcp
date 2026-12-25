@@ -3,31 +3,10 @@ type: method
 interface: IModelDocExtension
 member: ResetStandardViews
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDoc2.ShowNamedView2
-  - IModelDocExtension.UpdateStandardViews
-keywords:
-  - named
-  - views
-  - view
-  - see
-  - also
-  - iview
-  - resetstandardviews
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - reset
-  - standard
-  - boolean
+since_version: 2014 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.ResetStandardViews
@@ -39,9 +18,6 @@ Returns all standard model views to their default settings.
 ```csharp
 System.Boolean ResetStandardViews()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,7 +27,11 @@ True to return all standard model views to their default settings, false to not
 
 This method works with parts and assemblies only.
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## See Also
 
-- `IModelDoc2.ShowNamedView2`
 - `IModelDocExtension.UpdateStandardViews`
+- `IModelDoc2.ShowNamedView2`

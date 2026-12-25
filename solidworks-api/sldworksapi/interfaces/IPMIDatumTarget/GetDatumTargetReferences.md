@@ -3,21 +3,10 @@ type: method
 interface: IPMIDatumTarget
 member: GetDatumTargetReferences
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getdatumtargetreferences
-  - ipmidatumtarget
-  - ipmi
-  - datum
-  - target
-  - references
-  - object
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIDatumTarget.GetDatumTargetReferences
@@ -29,14 +18,15 @@ Gets the datum references for this PMI datum target.
 ```csharp
 System.Object GetDatumTargetReferences()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of datum string references (see Remarks )
+Array of datum string references (see Remarks)
 
 ## Remarks
 
 The datum references appear in the lower half of the datum target symbols.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

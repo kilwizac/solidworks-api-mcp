@@ -1,23 +1,12 @@
 ---
-type: property
+type: method
 interface: IBody
 member: ResetPropertyExtension
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - resetpropertyextension
-  - ibody
-  - body
-  - reset
-  - extension
-  - void
-readonly: null
+categories: [geometry]
 ---
 
 # IBody.ResetPropertyExtension
@@ -29,10 +18,3 @@ Obsolete. Superseded by IBody2::ResetPropertyExtension2.
 ```csharp
 void ResetPropertyExtension()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

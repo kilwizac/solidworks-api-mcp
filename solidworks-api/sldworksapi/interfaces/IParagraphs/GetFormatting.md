@@ -3,32 +3,10 @@ type: method
 interface: IParagraphs
 member: GetFormatting
 returns: System.Boolean
-parameters:
-  -
-    name: Paragraphspacing
-    type: System.Double
-    description: Paragraph spacing
-  -
-    name: LineSpacing
-    type: System.Double
-    description: Line spacing
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IParagraphs.SetFormatting
-keywords:
-  - getformatting
-  - iparagraphs
-  - paragraphs
-  - formatting
-  - paragraphspacing
-  - double
-  - line
-  - spacing
-  - boolean
+since_version: 2016 SP0
+categories: [dimensions]
 ---
 
 # IParagraphs.GetFormatting
@@ -38,14 +16,9 @@ Gets the formatting of the current paragraph.
 ## Signature
 
 ```csharp
-System.Boolean GetFormatting( 
-   out System.Double
-Paragraphspacing
-,
-   out System.Double
-LineSpacing
-)
+System.Boolean GetFormatting(out System.Double Paragraphspacing, out System.Double LineSpacing)
 ```
+
 ## Parameters
 
 - `Paragraphspacing` (System.Double): Paragraph spacing
@@ -57,9 +30,11 @@ True if successful, false if not
 
 ## Remarks
 
-Before calling this method, set the current paragraph using
-IParagraphs::CurrentParagraph
-.
+Before calling this method, set the current paragraph using IParagraphs::CurrentParagraph.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

@@ -3,24 +3,10 @@ type: method
 interface: IModelDocExtension
 member: IsAbbreviatedViewActive
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - isabbreviatedviewactive
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - abbreviated
-  - view
-  - active
-  - boolean
+since_version: 2015 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.IsAbbreviatedViewActive
@@ -32,10 +18,11 @@ Gets or sets whether the abbreviated view is active.
 ```csharp
 System.Boolean IsAbbreviatedViewActive()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if an abbreviated view is active, false if not
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

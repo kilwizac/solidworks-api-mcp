@@ -3,36 +3,11 @@ type: property
 interface: IView
 member: ProjectedDimensions
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-  - ui
-related:
-  - IView.GetDimensionCount4
-  - IView.GetDimensionIds4
-  - IView.GetDimensionInfo6
-  - IView.GetDimensionString4
-  - IView.IGetDimensionIds4
-  - IView.IGetDimensionInfo6
-  - IView.IGetDimensionString4
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - drawing
-  - views
-  - iview
-  - dimensions
-  - view
-  - projecteddimensions
-  - projected
-  - boolean
-readonly: null
+since_version: 1999
+categories: [dimensions, drawings, ui]
+readonly: false
 ---
 
 # IView.ProjectedDimensions
@@ -44,9 +19,6 @@ Gets or sets whether dimensions in this view are true or projected.
 ```csharp
 System.Boolean ProjectedDimensions {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -55,6 +27,10 @@ True if the dimensions in this drawing view are projected measurements, false if
 ## Remarks
 
 Existing dimensions in this drawing view are deleted when this property is changed.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 

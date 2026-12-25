@@ -1,35 +1,51 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDrawingComponent",
-    "inherits": null,
-    "description": "Represents the referenced component in a drawing view.",
-    "member_count": 19,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": [
-      "Component",
-      "DeSelect",
-      "GetChildren",
-      "GetChildrenCount",
-      "GetLineStyle",
-      "GetLineThickness",
-      "IGetChildren",
-      "IsRoot"
-    ]
-  },
-  "title": "IDrawingComponent",
-  "description": "Represents the referenced component in a drawing view.",
-  "common_members": [
-    "Component",
-    "DeSelect",
-    "GetChildren",
-    "GetChildrenCount",
-    "GetLineStyle",
-    "GetLineThickness",
-    "IGetChildren",
-    "IsRoot"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDrawingComponent",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "drawings"
   ]
+ },
+ "title": "IDrawingComponent",
+ "description": "Represents the referenced component in a drawing view.",
+ "remarks": "This object ties the IComponent2 object of the IAssemblyDoc object with the IView object of the IDrawingDoc object. This functionality allows an application to manipulate the drawing-related settings of a referenced component without having to preselect that component.",
+ "examples": [
+  {
+   "title": "Get Components in Drawing View (VBA)",
+   "href": "Get_Components_in_Drawing_View_Example_VB.htm"
+  },
+  {
+   "title": "Get Components in Drawing View (VB.NET)",
+   "href": "Get_Components_in_Drawing_View_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Components in Drawing View (C#)",
+   "href": "Get_Components_in_Drawing_View_Example_CSharp.htm"
+  },
+  {
+   "title": "Select Drawing Component (C#)",
+   "href": "Select_Drawing_Component_Example_CSharp.htm"
+  },
+  {
+   "title": "Select Drawing Component (VB.NET)",
+   "href": "Select_Drawing_Component_Example_VBNET.htm"
+  },
+  {
+   "title": "Select Drawing Component (VBA)",
+   "href": "Select_Drawing_Component_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IComponent2.GetDrawingComponent",
+  "IDrawingComponent.GetChildren",
+  "IDrawingComponent.IGetChildren",
+  "IEntity.GetDrawingComponent",
+  "ISelectionMgr.GetSelectedObjectsComponent4",
+  "IView.GetVisibleDrawingComponents",
+  "IView.RootDrawingComponent"
+ ]
 }

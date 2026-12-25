@@ -3,25 +3,11 @@ type: property
 interface: IFillPatternFeatureData
 member: PatternFaceArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - patternfacearray
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - face
-  - array
-  - object
-readonly: null
+since_version: 2014 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IFillPatternFeatureData.PatternFaceArray
@@ -33,18 +19,15 @@ Gets or sets the array of faces to pattern in this fill pattern feature.
 ```csharp
 System.Object PatternFaceArray {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IFace2 s to pattern
+Array of IFace2s to pattern
 
 ## Remarks
 
-This property is valid only if
-IFillPatternFeatureData::PatternElement
-is
-swPatternElementSelection_e
-.swFeatureFaces.
+This property is valid only if IFillPatternFeatureData::PatternElement is swPatternElementSelection_e.swFeatureFaces.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

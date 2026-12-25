@@ -3,29 +3,11 @@ type: property
 interface: IDrSection
 member: CutSurfaceBodies
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IDrSection.GetDisplayOnlySurfaceCut
-  - IDrSection.SetDisplayOnlySurfaceCut
-keywords:
-  - section
-  - views
-  - see
-  - also
-  - idrsection
-  - surfaces
-  - cutsurfacebodies
-  - dr
-  - cut
-  - surface
-  - bodies
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [drawings]
+readonly: false
 ---
 
 # IDrSection.CutSurfaceBodies
@@ -37,17 +19,18 @@ Gets or sets whether to hide cut surface bodies in this section view.
 ```csharp
 System.Boolean CutSurfaceBodies {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to hide cut surface bodies in this section view, false to show them
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IDrSection (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDrSection)
+- [IDrSection](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDrSection.html)
 
 ## See Also
 

@@ -3,20 +3,10 @@ type: method
 interface: ISheetMetalFolder
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getfeature
-  - isheetmetalfolder
-  - sheet
-  - metal
-  - folder
-  - feature
+since_version: 2014 SP0
+categories: [features]
 ---
 
 # ISheetMetalFolder.GetFeature
@@ -28,14 +18,15 @@ Gets the feature for this sheet metal folder.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFeature
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- ISheetMetalFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalFolder)
+- [ISheetMetalFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISheetMetalFolder.html)

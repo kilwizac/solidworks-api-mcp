@@ -3,25 +3,11 @@ type: property
 interface: ISimulationMotorFeatureData
 member: SplineData
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationMotorFeatureData.LoadSplineData
-keywords:
-  - splinedata
-  - isimulationmotorfeaturedata
-  - simulation
-  - motor
-  - feature
-  - data
-  - spline
-  - object
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationMotorFeatureData.SplineData
@@ -33,13 +19,14 @@ Gets or sets the spline data points for this motor feature.
 ```csharp
 System.Object SplineData {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of spline data points
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

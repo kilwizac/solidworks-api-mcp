@@ -3,26 +3,10 @@ type: method
 interface: IModelDoc2
 member: EditSeedFeat
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - edit
-  - seed
-  - features
-  - pattern
-  - editseedfeat
-  - imodeldoc2
-  - model
-  - doc2
-  - feat
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.EditSeedFeat
@@ -34,10 +18,7 @@ Gets the pattern seed feature, based on the selected face, and displays the Edit
 ```csharp
 void EditSeedFeat()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

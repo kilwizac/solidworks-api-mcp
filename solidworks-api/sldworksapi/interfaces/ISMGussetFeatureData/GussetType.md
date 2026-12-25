@@ -3,25 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: GussetType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISMGussetFeatureData.EdgeFilletRadius
-  - ISMGussetFeatureData.FilletGussetEdges
-keywords:
-  - gussettype
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - type
-  - int32
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMGussetFeatureData.GussetType
@@ -33,17 +19,18 @@ Gets or sets the type of this gusset.
 ```csharp
 System.Int32 GussetType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of gusset as defined in swSheetMetalRibGussetType_e
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html)
 
 ## See Also
 

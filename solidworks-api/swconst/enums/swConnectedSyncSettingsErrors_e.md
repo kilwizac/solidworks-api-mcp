@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConnectedSyncSettingsErrors_e
-description: Return codes for ISldWorks::UploadToMySolidWorksSettings and ISldWorks::DownloadFromMySolidWorksSettings.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swConnectedSyncSettingsErrors_e

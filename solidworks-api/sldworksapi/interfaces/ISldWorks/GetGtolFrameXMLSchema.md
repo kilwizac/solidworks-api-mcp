@@ -3,28 +3,10 @@ type: method
 interface: ISldWorks
 member: GetGtolFrameXMLSchema
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IGtolFrame.GetSymbolXml
-  - IGtolFrame.SetSymbolXml
-  - ISldWorks.GetGtolFormatData
-keywords:
-  - getgtolframexmlschema
-  - isldworks
-  - sld
-  - works
-  - gtol
-  - frame
-  - xml
-  - schema
-  - string
+since_version: 2023 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetGtolFrameXMLSchema
@@ -36,9 +18,6 @@ Gets the XML schema for Gtol frame symbol XML.
 ```csharp
 System.String GetGtolFrameXMLSchema()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,9 +25,11 @@ XML schema for Gtol Frame symbol XML
 
 ## Remarks
 
-See
-Gtol Frame XML Schema
-.
+See Gtol Frame XML Schema.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## See Also
 

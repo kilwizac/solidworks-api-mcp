@@ -3,19 +3,10 @@ type: method
 interface: IEnumDrSections
 member: Reset
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-related: []
-keywords:
-  - reset
-  - ienumdrsections
-  - dr
-  - sections
-  - void
+categories: [core]
 ---
 
 # IEnumDrSections.Reset
@@ -27,13 +18,6 @@ Resets the sequence to the beginning of the section views enumeration.
 ```csharp
 void Reset()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 

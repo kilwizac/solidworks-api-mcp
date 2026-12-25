@@ -3,27 +3,11 @@ type: property
 interface: IConvertSolidFeatureData
 member: OverrideDefaultAutoReliefParameters
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - overridedefaultautoreliefparameters
-  - iconvertsolidfeaturedata
-  - convert
-  - solid
-  - feature
-  - data
-  - override
-  - default
-  - auto
-  - relief
-  - parameters
-  - boolean
-readonly: null
+since_version: 2025 SP2
+categories: [features]
+readonly: false
 ---
 
 # IConvertSolidFeatureData.OverrideDefaultAutoReliefParameters
@@ -35,9 +19,6 @@ Gets or sets whether to override the default sheet metal auto relief parameters 
 ```csharp
 System.Boolean OverrideDefaultAutoReliefParameters {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,5 +27,9 @@ True to override the default sheet metal auto relief parameters, false to not
 ## Remarks
 
 If this property is set to true, you can set:
-IConvertSolidFeatureData::ReliefRatio
-IConvertSolidFeatureData::ReliefType
+- IConvertSolidFeatureData::ReliefRatio
+- IConvertSolidFeatureData::ReliefType
+
+## Availability
+
+SOLIDWORKS 2025 SP2 and later

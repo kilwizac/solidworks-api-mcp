@@ -1,50 +1,30 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISFSymbol",
-    "member": "IGetArcAtIndex",
-    "returns": "System.Double",
-    "parameters": [
-      {
-        "name": "Index",
-        "type": "System.Int32",
-        "description": "Index of the arc where the index begins at 0"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [
-      "ISFSymbol.GetArcAtIndex"
-    ],
-    "keywords": [
-      "igetarcatindex",
-      "isfsymbol",
-      "isf",
-      "symbol",
-      "arc",
-      "index",
-      "int32",
-      "double"
-    ]
-  },
-  "title": "ISFSymbol.IGetArcAtIndex",
-  "description": "Gets information for the specified arc.",
-  "signature": "System.Double IGetArcAtIndex( \n   System.Int32\nIndex\n)",
-  "parameters": [
-    {
-      "name": "Index",
-      "type": "System.Int32",
-      "description": "Index of the arc where the index begins at 0"
-    }
-  ],
-  "returns": "in-process, unmanaged C++: Pointer to an array of doubles (see Remarks ) VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
-  "remarks": "Call\nISFSymbol::GetArcCount\nbefore calling this method to get the number of arcs in this surface finish symbol.\nThe return value is the following array of doubles :\n[\nlineType\n,\nstartPt\n[3],\nendPt\n[3],\ncenterPt\n[3],\nrotationDir\n]\nwhere:\nlineType\n= Line type as defined in\nswLineTypes_e\nenumeration\nstartPt\n[3]\n= XYZ arc start point\nendPt\n[3]\n= XYZ arc end point\ncenterPt\n[3]\n= XYZ arc center point\nrotationDir\n=\nValue is a boolean returned as a double and represents the rotation direction, where CCW = True and CW = FALS",
-  "examples": [],
-  "related": [
-    "ISFSymbol.GetArcAtIndex"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISFSymbol",
+  "member": "IGetArcAtIndex",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "ISFSymbol.IGetArcAtIndex",
+ "description": "Gets information for the specified arc.",
+ "signature": "System.Double IGetArcAtIndex(System.Int32 Index)",
+ "parameters": [
+  {
+   "name": "Index",
+   "type": "System.Int32",
+   "description": "Index of the arc where the index begins at 0"
+  }
+ ],
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "remarks": "Call ISFSymbol::GetArcCount before calling this method to get the number of arcs in this surface finish symbol.\n\nThe return value is the following array of doubles:\n\n[ lineType, startPt[3], endPt[3], centerPt[3], rotationDir ]\n\nwhere:\n\n| lineType | = Line type as defined in swLineTypes_e enumeration |\n|---|---|\n| startPt[3] | = XYZ arc start point |\n| endPt[3] | = XYZ arc end point |\n| centerPt[3] | = XYZ arc center point |\n| rotationDir | = Value is a boolean returned as a double and represents the rotation direction, where CCW = True and CW = FALS |",
+ "examples": [],
+ "related": [
+  "ISFSymbol.GetArcAtIndex"
+ ]
 }

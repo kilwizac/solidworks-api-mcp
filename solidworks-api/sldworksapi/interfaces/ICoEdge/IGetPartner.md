@@ -3,22 +3,10 @@ type: method
 interface: ICoEdge
 member: IGetPartner
 returns: CoEdge
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-  - geometry
-  - parts
-related:
-  - ICoEdge.GetPartner
-keywords:
-  - igetpartner
-  - icoedge
-  - co
-  - edge
-  - partner
+categories: [documents, geometry, parts]
 ---
 
 # ICoEdge.IGetPartner
@@ -30,9 +18,6 @@ Gets the partner for this coedge.
 ```csharp
 CoEdge IGetPartner()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

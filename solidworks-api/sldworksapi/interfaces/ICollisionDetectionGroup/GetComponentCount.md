@@ -3,22 +3,10 @@ type: method
 interface: ICollisionDetectionGroup
 member: GetComponentCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - getcomponentcount
-  - icollisiondetectiongroup
-  - collision
-  - detection
-  - group
-  - component
-  - count
-  - int32
+since_version: 2019 SP0
+categories: [assemblies]
 ---
 
 # ICollisionDetectionGroup.GetComponentCount
@@ -30,10 +18,11 @@ Gets the number of components in this collision detection group.
 ```csharp
 System.Int32 GetComponentCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of components
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

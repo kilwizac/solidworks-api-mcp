@@ -1,37 +1,99 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IAssemblyDoc",
-    "inherits": null,
-    "description": "Allows access to functions that perform assembly operations; for example, adding new components, adding mate conditions, hiding, and exploding components.",
-    "member_count": 196,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "core",
-      "ui"
-    ],
-    "common_members": [
-      "ActivateGroundPlane",
-      "AddComponent",
-      "AddComponent2",
-      "AddComponent4",
-      "AddComponent5",
-      "AddComponentConfiguration",
-      "AddComponents",
-      "AddComponents3"
-    ]
-  },
-  "title": "IAssemblyDoc",
-  "description": "Allows access to functions that perform assembly operations; for example, adding new components, adding mate conditions, hiding, and exploding components.",
-  "common_members": [
-    "ActivateGroundPlane",
-    "AddComponent",
-    "AddComponent2",
-    "AddComponent4",
-    "AddComponent5",
-    "AddComponentConfiguration",
-    "AddComponents",
-    "AddComponents3"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IAssemblyDoc",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "assemblies",
+   "core",
+   "ui"
   ]
+ },
+ "title": "IAssemblyDoc",
+ "description": "Allows access to functions that perform assembly operations; for example, adding new components, adding mate conditions, hiding, and exploding components.",
+ "remarks": "The SOLIDWORKS API includes functions that are common to all document types; for example, determining the file name associated with a document is a common operation. To expose common document-level functions, the SOLIDWORKS API uses the IModelDoc2 object.\n\nEvents are implemented with delegates in the Microsoft .NET Framework. See the Overview topic for a list of delegates for this interface.",
+ "examples": [
+  {
+   "title": "Run Interference Detection (C#)",
+   "href": "Run_Interference_Detection_Example_CSharp.htm"
+  },
+  {
+   "title": "Run Interference Detection (VB.NET)",
+   "href": "Run_Interference_Detection_Example_VBNET.htm"
+  },
+  {
+   "title": "Run Interference Detection (VBA)",
+   "href": "Run_Interference_Detection_Example_VB.htm"
+  },
+  {
+   "title": "Insert and Save Virtual Assembly (C#)",
+   "href": "Insert_and_Save_Virtual_Assembly_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert and Save Virtual Assembly (VB.NET)",
+   "href": "Insert_and_Save_Virtual_Assembly_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert and Save Virtual Assembly (VBA)",
+   "href": "Insert_and_Save_Virtual_Assembly_Example_VB.htm"
+  },
+  {
+   "title": "Add Components (C#)",
+   "href": "Add_Components_Example_CSharp.htm"
+  },
+  {
+   "title": "Add Components (VB.NET)",
+   "href": "Add_Components_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Components (VBA)",
+   "href": "Add_Components_Example_VB.htm"
+  },
+  {
+   "title": "Add Component and Mate (C++)",
+   "href": "Add_Component_and_Mate_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Add Component and Mate (VBA)",
+   "href": "Add_Component_and_Mate_Example_VB.htm"
+  },
+  {
+   "title": "Insert MidSurface in Assembly (C#)",
+   "href": "Insert_MidSurface_in_Component_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert MidSurface in Component (VB.NET)",
+   "href": "Insert_MidSurface_in_Component_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert MidSurface in Component (VBA)",
+   "href": "Insert_MidSurface_in_Component_Example_VB.htm"
+  },
+  {
+   "title": "Create Auto Route (VBA)",
+   "href": "Create_Auto_Route_Example_VB.htm"
+  },
+  {
+   "title": "Create Auto Route (VB.NET)",
+   "href": "Create_Auto_Route_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Auto Route (C#)",
+   "href": "Create_Auto_Route_Example_CSharp.htm"
+  },
+  {
+   "title": "Add Component and Mate (VB.NET)",
+   "href": "Add_Component_and_Mate_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Component and Mate Example (C#)",
+   "href": "Add_Component_and_Mate_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ICollisionDetectionManager.GetAssembly"
+ ]
 }

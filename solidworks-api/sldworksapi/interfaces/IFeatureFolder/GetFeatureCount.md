@@ -3,25 +3,10 @@ type: method
 interface: IFeatureFolder
 member: GetFeatureCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getfeaturecount
-  - ifeaturefolder
-  - feature
-  - folder
-  - count
-  - int32
-  - contents
-  - featurefolder
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [features]
 ---
 
 # IFeatureFolder.GetFeatureCount
@@ -33,16 +18,17 @@ Gets the number of features in this feature folder.
 ```csharp
 System.Int32 GetFeatureCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of features in the folder
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Get Contents of FeatureFolder (C#) (Get_Contents_of_FeatureFolder_Example_CSharp.htm)
-- Get Contents of FeatureFolder (VB.NET) (Get_Contents_of_FeatureFolder_Example_VBNET.htm)
-- Get Contents of FeatureFolder (VBA) (Get_Contents_of_FeatureFolder_Example_VB.htm)
+- [Get Contents of FeatureFolder (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Contents_of_FeatureFolder_Example_CSharp.htm)
+- [Get Contents of FeatureFolder (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Contents_of_FeatureFolder_Example_VBNET.htm)
+- [Get Contents of FeatureFolder (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Contents_of_FeatureFolder_Example_VB.htm)

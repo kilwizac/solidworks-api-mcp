@@ -7,12 +7,10 @@ const URI_PREFIX = "solidworks://docs/";
 const URI_TEMPLATE = `${URI_PREFIX}{id}`;
 const MIME_TYPE = "text/markdown";
 const MAX_COMPLETIONS = 100;
-/** Cross-reference listings of up to 650 KB: readable by URI, but not something to offer for attaching. */
-const UNLISTED_PAGES = new Set(["Examples Index", "Examples to Members"]);
 
 /**
  * The documentation as MCP resources, so people can browse and attach pages from
- * their client. The guides are listed; the other 14,000 pages are reached through
+ * their client. The guides are listed; the other 15,000 pages are reached through
  * the URI template, whose `id` completes as you type.
  */
 export class DocResources {
@@ -24,7 +22,7 @@ export class DocResources {
   list(): Record<string, unknown> {
     const guides = (this.store.page_ids?.() ?? [])
       .map((id) => this.store.resolve_page?.(id)?.doc)
-      .filter((doc) => doc?.type === "pattern" && !UNLISTED_PAGES.has(getString(doc.id)));
+      .filter((doc) => doc?.type === "pattern");
     return {
       resources: guides.map((doc) => ({
         uri: URI_PREFIX + encodeURIComponent(getString(doc?.id)),

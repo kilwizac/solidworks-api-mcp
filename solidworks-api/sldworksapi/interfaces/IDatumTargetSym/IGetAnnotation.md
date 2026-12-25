@@ -3,25 +3,10 @@ type: method
 interface: IDatumTargetSym
 member: IGetAnnotation
 returns: Annotation
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDatumTargetSym.GetAnnotation
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - datum
-  - targets
-  - igetannotation
-  - idatumtargetsym
-  - target
-  - sym
+since_version: 1999 SP0
+categories: [dimensions]
 ---
 
 # IDatumTargetSym.IGetAnnotation
@@ -33,9 +18,6 @@ Gets the IAnnotation object for this specific datum target symbol.
 ```csharp
 Annotation IGetAnnotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +25,11 @@ Pointer to the IAnnotation object
 
 ## Remarks
 
-The
-IAnnotation
-object is a higher-level object that contains methods general to all types of annotations.
+The IAnnotation object is a higher-level object that contains methods general to all types of annotations.
+
+## Availability
+
+SOLIDWORKS 1999 SP0 and later
 
 ## See Also
 

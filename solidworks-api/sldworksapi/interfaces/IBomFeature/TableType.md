@@ -3,30 +3,11 @@ type: property
 interface: IBomFeature
 member: TableType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related:
-  - IBomFeature.Configuration
-  - IBomFeature.DetailedCutList
-  - IBomFeature.GetConfigurationCount
-  - IBomFeature.GetConfigurations
-  - IBomFeature.IGetConfigurations
-  - IBomFeature.ISetConfigurations
-  - IBomFeature.SetConfigurations
-keywords:
-  - tabletype
-  - ibomfeature
-  - bom
-  - feature
-  - table
-  - type
-  - int32
-readonly: null
+since_version: 2004 SP0
+categories: [drawings, features]
+readonly: false
 ---
 
 # IBomFeature.TableType
@@ -38,24 +19,25 @@ Gets and sets the type of table for the Bill of Materials.
 ```csharp
 System.Int32 TableType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of table for the Bill of Materials as defined in swBomType_e
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- IBomFeature (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBomFeature)
+- [IBomFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBomFeature.html)
 
 ## See Also
 
 - `IBomFeature.Configuration`
-- `IBomFeature.DetailedCutList`
 - `IBomFeature.GetConfigurationCount`
 - `IBomFeature.GetConfigurations`
 - `IBomFeature.IGetConfigurations`
-- `IBomFeature.ISetConfigurations`
 - `IBomFeature.SetConfigurations`
+- `IBomFeature.ISetConfigurations`
+- `IBomFeature.DetailedCutList`

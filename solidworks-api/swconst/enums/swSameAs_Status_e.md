@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSameAs_Status_e
-description: Comparison status.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSameAs_Status_e

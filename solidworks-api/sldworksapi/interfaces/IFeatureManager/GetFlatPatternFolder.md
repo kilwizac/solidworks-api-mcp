@@ -3,25 +3,10 @@ type: method
 interface: IFeatureManager
 member: GetFlatPatternFolder
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getflatpatternfolder
-  - ifeaturemanager
-  - feature
-  - manager
-  - flat
-  - pattern
-  - folder
-  - object
-  - vba
-  - vb
-  - net
+since_version: 2014 SP0
+categories: [features]
 ---
 
 # IFeatureManager.GetFlatPatternFolder
@@ -33,16 +18,17 @@ Gets the interface to the flat-pattern folder feature in the FeatureManager desi
 ```csharp
 System.Object GetFlatPatternFolder()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFlatPatternFolder
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- Get Flat-Pattern Folder Feature (VBA) (Get_Flat_Pattern_Folder_Feature_Example_VB.htm)
-- Get Flat-Pattern Folder Feature (VB.NET) (Get_Flat_Pattern_Folder_Feature_Example_VBNET.htm)
-- Get Flat-Pattern Folder Feature (C#) (Get_Flat_Pattern_Folder_Feature_Example_CSharp.htm)
+- [Get Flat-Pattern Folder Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Flat_Pattern_Folder_Feature_Example_VB.htm)
+- [Get Flat-Pattern Folder Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Flat_Pattern_Folder_Feature_Example_VBNET.htm)
+- [Get Flat-Pattern Folder Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Flat_Pattern_Folder_Feature_Example_CSharp.htm)

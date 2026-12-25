@@ -1,30 +1,12 @@
 ---
-type: property
+type: method
 interface: IModelDoc2
 member: ResetSceneExtProperty
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.AddSceneExtProperty
-  - IModelDoc2.GetSceneExtProperty
-keywords:
-  - scene
-  - extension
-  - resetsceneextproperty
-  - imodeldoc2
-  - model
-  - doc2
-  - reset
-  - ext
-  - void
-readonly: null
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ResetSceneExtProperty
@@ -36,13 +18,10 @@ Resets the extension property for a scene.
 ```csharp
 void ResetSceneExtProperty()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

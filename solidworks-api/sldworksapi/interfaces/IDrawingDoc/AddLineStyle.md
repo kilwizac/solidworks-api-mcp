@@ -3,49 +3,10 @@ type: method
 interface: IDrawingDoc
 member: AddLineStyle
 returns: System.Boolean
-parameters:
-  -
-    name: StyleName
-    type: System.String
-    description: Name of line style
-  -
-    name: StyleDefinition
-    type: System.String
-    description: Comma-delimited string of line lengths and spacing values for the line style
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related:
-  - IDrawingDoc.DeleteLineStyle
-  - IDrawingDoc.GetLineStyles
-  - IDrawingDoc.LoadLineStyles
-  - IDrawingDoc.SaveLineStyles
-  - ISldWorks.GetLineStyles
-keywords:
-  - line
-  - styles
-  - add
-  - drawings
-  - see
-  - also
-  - idrawingdoc
-  - addlinestyle
-  - drawing
-  - doc
-  - style
-  - name
-  - string
-  - definition
-  - boolean
-  - manage
-  - document
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.AddLineStyle
@@ -55,14 +16,9 @@ Adds a line style to the current drawing.
 ## Signature
 
 ```csharp
-System.Boolean AddLineStyle( 
-   System.String
-StyleName
-,
-   System.String
-StyleDefinition
-)
+System.Boolean AddLineStyle(System.String StyleName, System.String StyleDefinition)
 ```
+
 ## Parameters
 
 - `StyleName` (System.String): Name of line style
@@ -76,16 +32,20 @@ True if successful, false if not
 
 Read about line style options in SOLIDWORKS Help.
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Manage Drawing Document Line Styles (C#) (Manage_Drawing_Document_Line_Styles_Example_CSharp.htm)
-- Manage Drawing Document Line Styles (VB.NET) (Manage_Drawing_Document_Line_Styles_Example_VBNET.htm)
-- Manage Drawing Document Line Styles (VBA) (Manage_Drawing_Document_Line_Styles_Example_VB.htm)
+- [Manage Drawing Document Line Styles (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Manage_Drawing_Document_Line_Styles_Example_CSharp.htm)
+- [Manage Drawing Document Line Styles (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Manage_Drawing_Document_Line_Styles_Example_VBNET.htm)
+- [Manage Drawing Document Line Styles (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Manage_Drawing_Document_Line_Styles_Example_VB.htm)
 
 ## See Also
 
 - `IDrawingDoc.DeleteLineStyle`
-- `IDrawingDoc.GetLineStyles`
 - `IDrawingDoc.LoadLineStyles`
+- `IDrawingDoc.GetLineStyles`
 - `IDrawingDoc.SaveLineStyles`
 - `ISldWorks.GetLineStyles`

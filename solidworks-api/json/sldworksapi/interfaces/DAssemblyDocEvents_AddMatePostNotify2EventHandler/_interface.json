@@ -1,17 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_AddMatePostNotify2EventHandler",
-    "inherits": null,
-    "description": "Fired after one or more mates are created in an assembly.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_AddMatePostNotify2EventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_AddMatePostNotify2EventHandler",
+ "description": "Fired after one or more mates are created in an assembly.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_AddMatePostNotify2EventHandler(ref System.Object Mates)",
+ "parameters": [
+  {
+   "name": "Mates",
+   "type": "System.Object",
+   "description": "Array of new mates"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyAddMatePostNotify2 to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notification After Adding a Mate (VBA)",
+   "href": "Fire_Notification_After_Adding_a_Mate_Example_VB.htm"
   },
-  "title": "DAssemblyDocEvents_AddMatePostNotify2EventHandler",
-  "description": "Fired after one or more mates are created in an assembly.",
-  "common_members": []
+  {
+   "title": "Fire Notification After Adding a Mate (VB.NET)",
+   "href": "Fire_Notification_After_Adding_a_Mate_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notification After Adding a Mate (C#)",
+   "href": "Fire_Notification_After_Adding_a_Mate_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

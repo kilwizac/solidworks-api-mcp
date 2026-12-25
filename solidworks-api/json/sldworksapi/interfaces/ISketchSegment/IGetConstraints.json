@@ -1,49 +1,31 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISketchSegment",
-    "member": "IGetConstraints",
-    "returns": "System.String",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "sketches"
-    ],
-    "related": [
-      "IModelDoc2.SketchConstraintsDelAll",
-      "ISketchSegment.GetConstraints",
-      "ISketchSegment.IGetConstraintsCount"
-    ],
-    "keywords": [
-      "constraints",
-      "sketch",
-      "see",
-      "also",
-      "isketch",
-      "igetconstraints",
-      "isketchsegment",
-      "segment",
-      "string"
-    ]
-  },
-  "title": "ISketchSegment.IGetConstraints",
-  "description": "Gets the constraints for this sketch segment.",
-  "signature": "System.String IGetConstraints()",
-  "parameters": [],
-  "returns": "in-process, unmanaged C++: Pointer to an array of sketch segment constraints (see Remarks ) VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
-  "remarks": "The available constraint values are as follows:\nsgHORIZONTAL\nsgHORIZPOINTS\nsgVERTICAL\nsgVERTPOINTS\nsgCOLINEAR\nsgCORADIAL\nsgPERPENDICULAR\nsgPARALLEL\nsgTANGENT\nsgCONCENTRIC\nsgCOINCIDENT\nsgSYMMETRIC\nsgATMIDDLE\nsgATINTERSECT\nsgATPIERCE\nsgFIXED\nsgANGLE\nsgARCANG180\nsgARCANG270\nsgARCANG90\nsgARCANGBOTTOM\nsgARCANGLEFT\nsgARCANGRIGHT\nsgARCANGTOP\nsgDIAMETER\nsgDISTANCE\nsgSAMELENGTH\nsgOFFSETEDGE\nsgSNAPANGLE\nsgSNAPGRID\nsgSNAPLENGTH\nsgUSEEDGE\nsgMERGEPOINTS",
-  "examples": [
-    {
-      "title": "Get Sketch Segment Constraints (C++)",
-      "href": "Get_Sketch_Segment_Constraints_Example_CPlusPlus_COM.htm",
-      "code_blocks": []
-    }
-  ],
-  "related": [
-    "IModelDoc2.SketchConstraintsDelAll",
-    "ISketchSegment.GetConstraints",
-    "ISketchSegment.IGetConstraintsCount"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISketchSegment",
+  "member": "IGetConstraints",
+  "returns": "System.String",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchSegment.IGetConstraints",
+ "description": "Gets the constraints for this sketch segment.",
+ "signature": "System.String IGetConstraints()",
+ "parameters": [],
+ "returns": "- in-process, unmanaged C++: Pointer to an array of sketch segment constraints (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "remarks": "The available constraint values are as follows:\n\n- sgHORIZONTAL\n- sgHORIZPOINTS\n- sgVERTICAL\n- sgVERTPOINTS\n- sgCOLINEAR\n- sgCORADIAL\n- sgPERPENDICULAR\n- sgPARALLEL\n- sgTANGENT\n- sgCONCENTRIC\n- sgCOINCIDENT\n\n- sgSYMMETRIC\n- sgATMIDDLE\n- sgATINTERSECT\n- sgATPIERCE\n- sgFIXED\n\n- sgANGLE\n- sgARCANG180\n- sgARCANG270\n- sgARCANG90\n- sgARCANGBOTTOM\n- sgARCANGLEFT\n\n- sgARCANGRIGHT\n- sgARCANGTOP\n- sgDIAMETER\n- sgDISTANCE\n- sgSAMELENGTH\n- sgOFFSETEDGE\n- sgSNAPANGLE\n- sgSNAPGRID\n- sgSNAPLENGTH\n- sgUSEEDGE\n- sgMERGEPOINTS",
+ "examples": [
+  {
+   "title": "Get Sketch Segment Constraints (C++)",
+   "href": "Get_Sketch_Segment_Constraints_Example_CPlusPlus_COM.htm"
+  }
+ ],
+ "related": [
+  "ISketchSegment.GetConstraints",
+  "ISketchSegment.IGetConstraintsCount",
+  "IModelDoc2.SketchConstraintsDelAll"
+ ]
 }

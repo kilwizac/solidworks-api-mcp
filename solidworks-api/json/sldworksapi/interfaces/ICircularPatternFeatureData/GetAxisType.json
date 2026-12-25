@@ -1,39 +1,24 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ICircularPatternFeatureData",
-    "member": "GetAxisType",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ICircularPatternFeatureData.Axis"
-    ],
-    "keywords": [
-      "getaxistype",
-      "icircularpatternfeaturedata",
-      "circular",
-      "pattern",
-      "feature",
-      "data",
-      "axis",
-      "type",
-      "int32"
-    ]
-  },
-  "title": "ICircularPatternFeatureData.GetAxisType",
-  "description": "Gets the type of geometry used to determine the direction of this circular pattern.",
-  "signature": "System.Int32 GetAxisType()",
-  "parameters": [],
-  "returns": "Geometry type used to create the circular pattern: 0 = reference axis 1 = edge 2 = dimension 3 = sketch line",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "ICircularPatternFeatureData.Axis"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ICircularPatternFeatureData",
+  "member": "GetAxisType",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ICircularPatternFeatureData.GetAxisType",
+ "description": "Gets the type of geometry used to determine the direction of this circular pattern.",
+ "signature": "System.Int32 GetAxisType()",
+ "parameters": [],
+ "returns": "Geometry type used to create the circular pattern:\n- 0 = reference axis\n- 1 = edge\n- 2 = dimension\n- 3 = sketch line",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "ICircularPatternFeatureData.Axis"
+ ]
 }

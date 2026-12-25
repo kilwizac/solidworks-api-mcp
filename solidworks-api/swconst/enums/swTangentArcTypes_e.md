@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTangentArcTypes_e
-description: Tangent arc types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swTangentArcTypes_e

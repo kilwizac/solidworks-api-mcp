@@ -3,46 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: CreateSpeedPak
 returns: System.Boolean
-parameters:
-  -
-    name: SpeedPakType
-    type: System.Int32
-    description: 1 = Mated 2 = Graphics
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - IAssemblyDoc.SetSpeedPakConfigurations
-  - IAssemblyDoc.SetSpeedPakToParent
-  - IAssemblyDoc.UpdateSpeedPak
-  - IAssemblyDoc.UseSpeedPak
-  - IComponent2.IsSpeedPak
-  - IConfigurationManager.AddSpeedPak2
-keywords:
-  - speedpak
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - components
-  - icomponent2
-  - createspeedpak
-  - assembly
-  - doc
-  - create
-  - speed
-  - pak
-  - type
-  - int32
-  - boolean
-  - subassemblies
-  - vb
-  - net
-  - vba
+since_version: 2017 SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.CreateSpeedPak
@@ -52,14 +16,15 @@ Creates the specified type of SpeedPak for the active configurations of the sele
 ## Signature
 
 ```csharp
-System.Boolean CreateSpeedPak( 
-   System.Int32
-SpeedPakType
-)
+System.Boolean CreateSpeedPak(System.Int32 SpeedPakType)
 ```
+
 ## Parameters
 
-- `SpeedPakType` (System.Int32): 1 = Mated 2 = Graphics
+- `SpeedPakType` (System.Int32):
+
+  - 1 = Mated
+  - 2 = Graphics
 
 ## Return Value
 
@@ -69,11 +34,15 @@ True if SpeedPak is created for the active configurations of the selected subass
 
 If a selected subassembly already has SpeedPak, then calling this method again does not create another SpeedPak, regardless if the type of SpeedPak to create is different than the existing SpeedPak.
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## Examples
 
-- Create SpeedPak for Subassemblies (C#) (Create_SpeedPak_for_Subassemblies_Example_CSharp.htm)
-- Create SpeedPak for Subassemblies (VB.NET) (Create_SpeedPak_for_Subassemblies_Example_VBNET.htm)
-- Create SpeedPak for Subassemblies (VBA) (Create_SpeedPak_for_Subassemblies_Example_VB.htm)
+- [Create SpeedPak for Subassemblies (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_SpeedPak_for_Subassemblies_Example_CSharp.htm)
+- [Create SpeedPak for Subassemblies (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_SpeedPak_for_Subassemblies_Example_VBNET.htm)
+- [Create SpeedPak for Subassemblies (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_SpeedPak_for_Subassemblies_Example_VB.htm)
 
 ## See Also
 

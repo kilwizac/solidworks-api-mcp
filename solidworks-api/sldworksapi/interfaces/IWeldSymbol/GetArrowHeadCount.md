@@ -3,26 +3,10 @@ type: method
 interface: IWeldSymbol
 member: GetArrowHeadCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - IWeldSymbol.GetArrowHeadAtIndex
-  - IWeldSymbol.GetArrowHeadInfo
-  - IWeldSymbol.IGetArrowHeadAtIndex
-  - IWeldSymbol.IGetArrowHeadInfo
-keywords:
-  - getarrowheadcount
-  - iweldsymbol
-  - weld
-  - symbol
-  - arrow
-  - head
-  - count
-  - int32
+categories: [dimensions]
 ---
 
 # IWeldSymbol.GetArrowHeadCount
@@ -34,9 +18,6 @@ Gets the number of arrow heads in the weld symbol.
 ```csharp
 System.Int32 GetArrowHeadCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,7 +25,7 @@ Number of arrow heads
 
 ## Examples
 
-- IWeldSymbol (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol)
+- [IWeldSymbol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol.html)
 
 ## See Also
 

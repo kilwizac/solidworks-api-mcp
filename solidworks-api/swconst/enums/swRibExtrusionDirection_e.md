@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRibExtrusionDirection_e
-description: Rib extrusion directions.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swRibExtrusionDirection_e

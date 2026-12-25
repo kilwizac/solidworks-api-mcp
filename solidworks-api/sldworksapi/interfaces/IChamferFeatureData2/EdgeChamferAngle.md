@@ -3,29 +3,11 @@ type: property
 interface: IChamferFeatureData2
 member: EdgeChamferAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IChamferFeatureData2.Type
-keywords:
-  - edgechamferangle
-  - ichamferfeaturedata2
-  - chamfer
-  - feature
-  - data2
-  - edge
-  - angle
-  - double
-  - distances
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IChamferFeatureData2.EdgeChamferAngle
@@ -37,9 +19,6 @@ Gets or sets the angle on the edge of the chamfer feature.
 ```csharp
 System.Double EdgeChamferAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,11 +28,15 @@ Chamfer angle of the edge of the chamfer feature
 
 This method is relevant only for an angle-distance type of chamfer.
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Edge Chamfer Distances (C#) (Get_Edge_Chamfer_Distances_Example_CSharp.htm)
-- Get Edge Chamfer Distances (VB.NET) (Get_Edge_Chamfer_Distances_Example_VBNET.htm)
-- Get Edge Chamfer Distances (VBA) (Get_Edge_Chamfer_Distances_Example_VB.htm)
+- [Get Edge Chamfer Distances (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_CSharp.htm)
+- [Get Edge Chamfer Distances (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_VBNET.htm)
+- [Get Edge Chamfer Distances (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_VB.htm)
 
 ## See Also
 

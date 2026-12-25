@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRackPinionMateDistanceOptions_e
-description: Rack and pinion mate distance options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swRackPinionMateDistanceOptions_e

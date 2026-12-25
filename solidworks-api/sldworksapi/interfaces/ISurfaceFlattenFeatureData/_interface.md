@@ -1,34 +1,30 @@
 ---
 type: interface
 interface: ISurfaceFlattenFeatureData
-inherits: null
-description: Allows access to a surface-flatten feature.
-member_count: 10
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - AccuracyFactor
-  - Faces
-  - FixPointVertex
-  - GuideEdges
-  - KeepInternalControlCurves
-  - MapEdges
-  - ReleaseSelectionAccess
+deprecated: false
+since_version: 2015 SP0
+categories: [features]
 ---
 
 # ISurfaceFlattenFeatureData
 
 Allows access to a surface-flatten feature.
 
-## Common Members
+## Availability
 
-- `AccessSelections`
-- `AccuracyFactor`
-- `Faces`
-- `FixPointVertex`
-- `GuideEdges`
-- `KeepInternalControlCurves`
-- `MapEdges`
-- `ReleaseSelectionAccess`
+SOLIDWORKS 2015 SP0 and later
+
+## Examples
+
+- [Get Data for Surface-flatten Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Surface_Flatten_Feature_Example_VB.htm)
+- [Get Data for Surface-flatten Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Surface_Flatten_Feature_Example_VBNET.htm)
+- [Get Data for Surface-flatten Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Surface_Flatten_Feature_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertFlattenSurface`
+
+## Accessors
+
+- `IFeature.GetDefinition`

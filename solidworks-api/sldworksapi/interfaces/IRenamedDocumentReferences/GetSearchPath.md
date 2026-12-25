@@ -3,31 +3,10 @@ type: method
 interface: IRenamedDocumentReferences
 member: GetSearchPath
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRenamedDocumentReferences.AddSearchFolder
-  - IRenamedDocumentReferences.IncludeFileLocations
-  - IRenamedDocumentReferences.RemoveSearchFolder
-keywords:
-  - getsearchpath
-  - irenameddocumentreferences
-  - renamed
-  - document
-  - references
-  - search
-  - path
-  - object
-  - rename
-  - component
-  - update
-  - vb
-  - net
-  - vba
+since_version: 2016 SP0
+categories: [ui]
 ---
 
 # IRenamedDocumentReferences.GetSearchPath
@@ -39,9 +18,6 @@ Gets the folders to search.
 ```csharp
 System.Object GetSearchPath()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,18 +25,20 @@ Array of strings of the folders to search
 
 ## Remarks
 
-This method is only available if
-IRenamedDocumentReferences::UpdateWhereUsedReferences
-is true.
+This method is only available if IRenamedDocumentReferences::UpdateWhereUsedReferences is true.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- Rename Component and Update References (C#) (Rename_Component_and_Update_References_Example_CSharp.htm)
-- Rename Component and Update References (VB.NET) (Rename_Component_and_Update_References_Example_VBNET.htm)
-- Rename Component and Update References (VBA) (Rename_Component_and_Update_References_Example_VB.htm)
+- [Rename Component and Update References (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Rename_Component_and_Update_References_Example_CSharp.htm)
+- [Rename Component and Update References (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Rename_Component_and_Update_References_Example_VBNET.htm)
+- [Rename Component and Update References (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Rename_Component_and_Update_References_Example_VB.htm)
 
 ## See Also
 
 - `IRenamedDocumentReferences.AddSearchFolder`
-- `IRenamedDocumentReferences.IncludeFileLocations`
 - `IRenamedDocumentReferences.RemoveSearchFolder`
+- `IRenamedDocumentReferences.IncludeFileLocations`

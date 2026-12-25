@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_FileReloadNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when an assembly document is reloaded.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "file-io"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_FileReloadNotifyEventHandler",
-  "description": "Post-notifies the user program when an assembly document is reloaded.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_FileReloadNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies",
+   "file-io"
+  ]
+ },
+ "title": "DAssemblyDocEvents_FileReloadNotifyEventHandler",
+ "description": "Post-notifies the user program when an assembly document is reloaded.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_FileReloadNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyFileReloadNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLocationLabelText_e
-description: Types of text for the upper and lower sections of location labels.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swLocationLabelText_e

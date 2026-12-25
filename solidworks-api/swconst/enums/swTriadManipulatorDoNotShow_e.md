@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTriadManipulatorDoNotShow_e
-description: Triad manipulator visibility options. Bitmask.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swTriadManipulatorDoNotShow_e

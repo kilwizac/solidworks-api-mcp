@@ -1,26 +1,30 @@
 ---
 type: interface
 interface: ITabAndSlotFeatureData
-inherits: null
-description: Allows access to a tab and slot feature.
-member_count: 4
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - ReleaseSelectionAccess
-  - SelectionAddNewGroup
-  - SelectionGetGroups
+deprecated: false
+since_version: 2019 SP0
+categories: [features]
 ---
 
 # ITabAndSlotFeatureData
 
 Allows access to a tab and slot feature.
 
-## Common Members
+## Availability
 
-- `AccessSelections`
-- `ReleaseSelectionAccess`
-- `SelectionAddNewGroup`
-- `SelectionGetGroups`
+SOLIDWORKS 2019 SP0 and later
+
+## Examples
+
+- [Create Tab and Slot (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Tab_And_Slot_Example_CSharp.htm)
+
+## See Also
+
+- `ITabAndSlotGroupData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`
+- `IFeatureManager.CreateDefinition`

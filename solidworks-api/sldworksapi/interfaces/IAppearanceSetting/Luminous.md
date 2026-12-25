@@ -3,20 +3,11 @@ type: property
 interface: IAppearanceSetting
 member: Luminous
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - luminous
-  - iappearancesetting
-  - appearance
-  - setting
-  - double
-readonly: null
+since_version: 2012 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IAppearanceSetting.Luminous
@@ -28,9 +19,6 @@ Gets or sets the brightness emitted from the surface.
 ```csharp
 System.Double Luminous {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,3 +27,7 @@ None.
 ## Remarks
 
 See SOLIDWORKS Help for more information about appearances.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later

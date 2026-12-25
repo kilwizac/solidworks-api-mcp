@@ -3,41 +3,11 @@ type: property
 interface: IFeatureManager
 member: ShowComponentDescriptions
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.ShowComponentConfigurationDescriptions
-  - IFeatureManager.ShowComponentConfigurationNames
-  - IFeatureManager.ShowComponentNames
-  - IFeatureManager.ShowDisplayStateNames
-  - IFeatureManager.ShowFeatureDescription
-  - IFeatureManager.ShowFeatureName
-keywords:
-  - featuremanager
-  - design
-  - tree
-  - see
-  - also
-  - ifeaturemanager
-  - ifeatmgrview
-  - interfaces
-  - component
-  - configurations
-  - components
-  - icomponent2
-  - showcomponentdescriptions
-  - feature
-  - manager
-  - show
-  - descriptions
-  - boolean
-  - names
-  - vba
-readonly: null
+since_version: 2007 SP3
+categories: [features]
+readonly: false
 ---
 
 # IFeatureManager.ShowComponentDescriptions
@@ -49,23 +19,24 @@ Gets or sets whether to show the component configuration descriptions in the Fea
 ```csharp
 System.Boolean ShowComponentDescriptions {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True shows the component configuration descriptions, false does not
 
+## Availability
+
+SOLIDWORKS 2007 SP3 and later
+
 ## Examples
 
-- Show Components and Component Configurations Names and Descriptions (VBA) (Show_Components_and_Component_Configurations_Names_and_Descriptions_Example_VB.htm)
+- [Show Components and Component Configurations Names and Descriptions (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Show_Components_and_Component_Configurations_Names_and_Descriptions_Example_VB.htm)
 
 ## See Also
 
 - `IFeatureManager.ShowComponentConfigurationDescriptions`
 - `IFeatureManager.ShowComponentConfigurationNames`
 - `IFeatureManager.ShowComponentNames`
-- `IFeatureManager.ShowDisplayStateNames`
 - `IFeatureManager.ShowFeatureDescription`
 - `IFeatureManager.ShowFeatureName`
+- `IFeatureManager.ShowDisplayStateNames`

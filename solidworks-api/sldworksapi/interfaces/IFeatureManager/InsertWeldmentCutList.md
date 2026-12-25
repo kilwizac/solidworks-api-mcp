@@ -3,30 +3,10 @@ type: method
 interface: IFeatureManager
 member: InsertWeldmentCutList
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.InsertWeldmentCutList2
-  - IWeldmentCutListFeature
-keywords:
-  - cut
-  - lists
-  - feature
-  - see
-  - also
-  - ifeature
-  - weldment
-  - folders
-  - iweldmentcutlistfeature
-  - insertweldmentcutlist
-  - ifeaturemanager
-  - manager
-  - insert
-  - list
+since_version: 2004 SP4
+categories: [features]
 ---
 
 # IFeatureManager.InsertWeldmentCutList
@@ -38,15 +18,16 @@ Inserts a cut-list-item folder feature containing pre-selected weldment bodies.
 ```csharp
 Feature InsertWeldmentCutList()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IFeature object
 
+## Availability
+
+SOLIDWORKS 2004 SP4 and later
+
 ## See Also
 
-- `IFeatureManager.InsertWeldmentCutList2`
 - `IWeldmentCutListFeature`
+- `IFeatureManager.InsertWeldmentCutList2`

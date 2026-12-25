@@ -3,26 +3,11 @@ type: property
 interface: IMirrorPartFeatureData
 member: ModelDimensions
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-  - parts
-related: []
-keywords:
-  - modeldimensions
-  - imirrorpartfeaturedata
-  - mirror
-  - part
-  - feature
-  - data
-  - model
-  - dimensions
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [dimensions, features, parts]
+readonly: false
 ---
 
 # IMirrorPartFeatureData.ModelDimensions
@@ -34,10 +19,11 @@ Gets or sets whether to import model dimensions.
 ```csharp
 System.Boolean ModelDimensions {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to import model dimensions, false to not
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

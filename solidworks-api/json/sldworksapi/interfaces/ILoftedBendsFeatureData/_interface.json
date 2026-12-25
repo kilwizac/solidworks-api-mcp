@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ILoftedBendsFeatureData",
-    "inherits": null,
-    "description": "Allows access to display information for a lofted bends feature.",
-    "member_count": 18,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "BendLineControlOption",
-      "CanCreateBendLines",
-      "Direction",
-      "FacetValue",
-      "FacetingOption",
-      "FormedMethod",
-      "GetProfileCount"
-    ]
-  },
-  "title": "ILoftedBendsFeatureData",
-  "description": "Allows access to display information for a lofted bends feature.",
-  "common_members": [
-    "AccessSelections",
-    "BendLineControlOption",
-    "CanCreateBendLines",
-    "Direction",
-    "FacetValue",
-    "FacetingOption",
-    "FormedMethod",
-    "GetProfileCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ILoftedBendsFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ILoftedBendsFeatureData",
+ "description": "Allows access to display information for a lofted bends feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert Lofted Bend Feature (VBA)",
+   "href": "Insert_Lofted_Bend_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Insert Lofted Bend Feature (VB.NET)",
+   "href": "Insert_Lofted_Bend_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Lofted Bend Feature (C#)",
+   "href": "Insert_Lofted_Bend_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertSheetMetalLoftedBend",
+  "ISheetMetalFeatureData"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

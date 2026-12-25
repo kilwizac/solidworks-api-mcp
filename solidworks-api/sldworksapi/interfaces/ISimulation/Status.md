@@ -3,18 +3,10 @@ type: property
 interface: ISimulation
 member: Status
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - status
-  - isimulation
-  - simulation
-  - boolean
+since_version: 2006 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -27,10 +19,11 @@ Obsolete. Not superseded.
 ```csharp
 System.Boolean Status {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the Physical Simulation has been calculated, false if it has not or if the calculation was unsuccessful
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

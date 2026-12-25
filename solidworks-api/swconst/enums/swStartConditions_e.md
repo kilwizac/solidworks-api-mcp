@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStartConditions_e
-description: Start conditions.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swStartConditions_e

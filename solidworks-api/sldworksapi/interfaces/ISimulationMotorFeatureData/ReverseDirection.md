@@ -3,26 +3,11 @@ type: property
 interface: ISimulationMotorFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationMotorFeatureData.DirectionReference
-keywords:
-  - reversedirection
-  - isimulationmotorfeaturedata
-  - simulation
-  - motor
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2006 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationMotorFeatureData.ReverseDirection
@@ -34,13 +19,14 @@ Gets or sets whether or not to reverse the direction of the motor.
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to reverse the direction of the motor, false to not
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

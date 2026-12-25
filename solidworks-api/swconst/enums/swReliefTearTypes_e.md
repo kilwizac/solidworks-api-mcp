@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swReliefTearTypes_e
-description: Sheet metal tear-drop relief types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swReliefTearTypes_e

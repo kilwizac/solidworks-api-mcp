@@ -3,21 +3,10 @@ type: method
 interface: ICamera
 member: GetPointOfInterestDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getpointofinterestdistance
-  - icamera
-  - camera
-  - point
-  - interest
-  - distance
-  - double
+since_version: 2007 SP0
+categories: [features]
 ---
 
 # ICamera.GetPointOfInterestDistance
@@ -29,10 +18,11 @@ Gets the distance of the point of interest from the camera.
 ```csharp
 System.Double GetPointOfInterestDistance()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Distance of the point of interest from the camera
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

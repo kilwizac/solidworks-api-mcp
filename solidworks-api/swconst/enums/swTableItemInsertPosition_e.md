@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTableItemInsertPosition_e
-description: Table item insert positions.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swTableItemInsertPosition_e

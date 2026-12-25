@@ -3,29 +3,10 @@ type: method
 interface: ISweepFeatureData
 member: GetD2TwistAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISweepFeatureData.D2ReverseTwistDir
-  - ISweepFeatureData.GetTwistAngle
-  - ISweepFeatureData.SetD2TwistAngle
-keywords:
-  - sweeps
-  - see
-  - also
-  - isweepfeaturedata
-  - twist
-  - getd2twistangle
-  - sweep
-  - feature
-  - data
-  - d2
-  - angle
-  - double
+since_version: 2018 SP0
+categories: [features]
 ---
 
 # ISweepFeatureData.GetD2TwistAngle
@@ -37,9 +18,6 @@ Gets the twist angle in Direction 2 of this bidirectional sweep feature.
 ```csharp
 System.Double GetD2TwistAngle()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,17 +26,15 @@ Angle of twist in radians in Direction 2
 ## Remarks
 
 This property is valid only if:
-ISweepFeatureData::TwistControlType
-is set to
-swTwistControlType_e
-.swTwistControlConstantTwistAlongPath.
-ISweepFeatureData::Direction
-is set to
-swSweepDirection_e
-.swSweepBidirectional.
+- ISweepFeatureData::TwistControlType is set to swTwistControlType_e.swTwistControlConstantTwistAlongPath.
+- ISweepFeatureData::Direction is set to swSweepDirection_e.swSweepBidirectional.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## See Also
 
-- `ISweepFeatureData.D2ReverseTwistDir`
-- `ISweepFeatureData.GetTwistAngle`
 - `ISweepFeatureData.SetD2TwistAngle`
+- `ISweepFeatureData.GetTwistAngle`
+- `ISweepFeatureData.D2ReverseTwistDir`

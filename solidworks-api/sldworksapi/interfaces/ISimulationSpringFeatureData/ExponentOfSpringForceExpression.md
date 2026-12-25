@@ -3,29 +3,11 @@ type: property
 interface: ISimulationSpringFeatureData
 member: ExponentOfSpringForceExpression
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationSpringFeatureData.FreeAngle
-  - ISimulationSpringFeatureData.FreeLength
-  - ISimulationSpringFeatureData.SpringConstant
-keywords:
-  - exponentofspringforceexpression
-  - isimulationspringfeaturedata
-  - simulation
-  - spring
-  - feature
-  - data
-  - exponent
-  - force
-  - expression
-  - int32
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationSpringFeatureData.ExponentOfSpringForceExpression
@@ -37,16 +19,17 @@ Gets or sets the exponent of the spring force expression for this simulation spr
 ```csharp
 System.Int32 ExponentOfSpringForceExpression {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Exponent of the spring force expression
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
+- `ISimulationSpringFeatureData.SpringConstant`
 - `ISimulationSpringFeatureData.FreeAngle`
 - `ISimulationSpringFeatureData.FreeLength`
-- `ISimulationSpringFeatureData.SpringConstant`

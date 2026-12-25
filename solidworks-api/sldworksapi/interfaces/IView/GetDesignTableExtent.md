@@ -3,30 +3,10 @@ type: method
 interface: IView
 member: GetDesignTableExtent
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.HasDesignTable
-  - IView.IGetDesignTableExtent
-keywords:
-  - design
-  - tables
-  - see
-  - also
-  - idesigntable
-  - drawing
-  - views
-  - iview
-  - view
-  - getdesigntableextent
-  - table
-  - extent
-  - object
+since_version: 1999
+categories: [drawings, ui]
 ---
 
 # IView.GetDesignTableExtent
@@ -38,13 +18,14 @@ Gets the size and location of the design table associated with this drawing view
 ```csharp
 System.Object GetDesignTableExtent()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of 6 doubles; the lower left (x,y,z) and upper right (x,y,z) values indicating the design table extents; values are in meters and refer to drawing view space
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 

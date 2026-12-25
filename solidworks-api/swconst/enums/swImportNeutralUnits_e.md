@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImportNeutralUnits_e
-description: Neutral import units.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swImportNeutralUnits_e

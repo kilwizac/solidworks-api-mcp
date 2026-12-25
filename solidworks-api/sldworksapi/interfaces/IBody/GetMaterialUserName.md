@@ -3,22 +3,10 @@ type: method
 interface: IBody
 member: GetMaterialUserName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-  - ui
-related: []
-keywords:
-  - getmaterialusername
-  - ibody
-  - body
-  - material
-  - user
-  - name
-  - string
+categories: [geometry, ui]
 ---
 
 # IBody.GetMaterialUserName
@@ -30,10 +18,3 @@ Obsolete. Superseded by IBody2::GetMaterialUserName2.
 ```csharp
 System.String GetMaterialUserName()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

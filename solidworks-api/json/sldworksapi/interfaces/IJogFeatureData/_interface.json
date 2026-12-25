@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IJogFeatureData",
-    "inherits": null,
-    "description": "Allows access to a jog feature.",
-    "member_count": 22,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "BendRadius",
-      "DimensionPositionType",
-      "FixProjectedLength",
-      "FixedFace",
-      "FixedPoint",
-      "GetCustomBendAllowance",
-      "GetOffsetReferenceType"
-    ]
-  },
-  "title": "IJogFeatureData",
-  "description": "Allows access to a jog feature.",
-  "common_members": [
-    "AccessSelections",
-    "BendRadius",
-    "DimensionPositionType",
-    "FixProjectedLength",
-    "FixedFace",
-    "FixedPoint",
-    "GetCustomBendAllowance",
-    "GetOffsetReferenceType"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IJogFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IJogFeatureData",
+ "description": "Allows access to a jog feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get All Sheet Metal Feature Data (VBA)",
+   "href": "Get_All_Sheet_Metal_Feature_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get All Sheet Metal Feature Data (VB.NET)",
+   "href": "Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get All Sheet Metal Feature Data (C#)",
+   "href": "Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.InsertSheetMetalJog"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

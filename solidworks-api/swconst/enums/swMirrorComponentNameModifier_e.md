@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMirrorComponentNameModifier_e
-description: Prefix or suffix for newly mirrored components.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMirrorComponentNameModifier_e

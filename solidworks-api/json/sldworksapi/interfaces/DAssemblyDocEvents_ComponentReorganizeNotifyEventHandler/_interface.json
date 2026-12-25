@@ -1,17 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when one or more components are reorganized in an assembly or sub-assembly.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler",
+ "description": "Fired when one or more components are reorganized in an assembly or sub-assembly.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler(System.String sourceName, System.String targetName)",
+ "parameters": [
+  {
+   "name": "sourceName",
+   "type": "System.String",
+   "description": "Source name"
   },
-  "title": "DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler",
-  "description": "Fired when one or more components are reorganized in an assembly or sub-assembly.",
-  "common_members": []
+  {
+   "name": "targetName",
+   "type": "System.String",
+   "description": "Target name"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyComponentReorganizeNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Reorganize Components (VBA)",
+   "href": "Reorganize_Components_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

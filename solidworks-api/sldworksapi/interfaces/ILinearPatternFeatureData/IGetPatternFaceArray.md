@@ -3,28 +3,10 @@ type: method
 interface: ILinearPatternFeatureData
 member: IGetPatternFaceArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ILinearPatternFeatureData.BodyPattern
-  - ILinearPatternFeatureData.GetPatternFaceCount
-  - ILinearPatternFeatureData.ISetPatternFaceArray
-  - ILinearPatternFeatureData.PatternFaceArray
-keywords:
-  - igetpatternfacearray
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - face
-  - array
-  - object
+since_version: 2001Plus SP0
+categories: [features, geometry]
 ---
 
 # ILinearPatternFeatureData.IGetPatternFaceArray
@@ -36,23 +18,26 @@ Gets the seed faces in this linear pattern feature.
 ```csharp
 System.Object IGetPatternFaceArray()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-in-process, unmanaged C++: Pointer to an array of seed faces VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- in-process, unmanaged C++: Pointer to an array of seed faces
+
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+
+See In-process Methods for details about this type of method.
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `ILinearPatternFeatureData.BodyPattern`
 - `ILinearPatternFeatureData.GetPatternFaceCount`
 - `ILinearPatternFeatureData.ISetPatternFaceArray`
 - `ILinearPatternFeatureData.PatternFaceArray`
+- `ILinearPatternFeatureData.BodyPattern`

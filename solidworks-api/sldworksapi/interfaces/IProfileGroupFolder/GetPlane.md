@@ -3,21 +3,10 @@ type: method
 interface: IProfileGroupFolder
 member: GetPlane
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getplane
-  - iprofilegroupfolder
-  - profile
-  - group
-  - folder
-  - plane
-  - object
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IProfileGroupFolder.GetPlane
@@ -29,10 +18,11 @@ Gets the profile sketch plane.
 ```csharp
 System.Object GetPlane()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IRefPlane
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

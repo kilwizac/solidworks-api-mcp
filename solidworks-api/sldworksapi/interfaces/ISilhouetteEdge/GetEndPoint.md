@@ -3,23 +3,10 @@ type: method
 interface: ISilhouetteEdge
 member: GetEndPoint
 returns: MathPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - geometry
-related:
-  - ISilhouetteEdge.GetStartPoint
-keywords:
-  - getendpoint
-  - isilhouetteedge
-  - silhouette
-  - edge
-  - end
-  - point
-  - math
+since_version: 2008 SP0
+categories: [drawings, geometry]
 ---
 
 # ISilhouetteEdge.GetEndPoint
@@ -31,13 +18,14 @@ Gets the end point of this silhouette edge.
 ```csharp
 MathPoint GetEndPoint()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 End point
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

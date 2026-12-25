@@ -3,22 +3,11 @@ type: property
 interface: IRuledSurfaceFeatureData
 member: Connect
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - connect
-  - iruledsurfacefeaturedata
-  - ruled
-  - surface
-  - feature
-  - data
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IRuledSurfaceFeatureData.Connect
@@ -30,14 +19,15 @@ Gets or sets whether or not to connect the surfaces of this ruled-surface featur
 ```csharp
 System.Boolean Connect {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to connect surfaces, false to remove connecting surfaces EndOLEPropertyRow
+True to connect surfaces, false to remove connecting surfaces
 
 ## Remarks
 
 Connecting surfaces are usually created between sharp corners.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

@@ -3,36 +3,10 @@ type: method
 interface: IModelDoc2
 member: EditCopy
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.EditCut
-  - IModelDoc2.EditDelete
-  - IModelDoc2.Paste
-keywords:
-  - copy
-  - clipboard
-  - paste
-  - selection
-  - see
-  - also
-  - iselectionmgr
-  - editcopy
-  - imodeldoc2
-  - model
-  - doc2
-  - edit
-  - void
-  - feature
-  - vb
-  - net
-  - vba
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.EditCopy
@@ -44,22 +18,19 @@ Copies the currently selected items and places them in the clipboard.
 ```csharp
 void EditCopy()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Copy and Paste Feature (C#) (Copy_and_Paste_Feature_Example_CSharp.htm)
-- Copy and Paste Feature (VB.NET) (Copy_and_Paste_Feature_Example_VBNET.htm)
-- Copy and Paste Feature (VBA) (Copy_and_Paste_Feature_Example_VB.htm)
+- [Copy and Paste Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Copy_and_Paste_Feature_Example_CSharp.htm)
+- [Copy and Paste Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Copy_and_Paste_Feature_Example_VBNET.htm)
+- [Copy and Paste Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Copy_and_Paste_Feature_Example_VB.htm)
 
 ## See Also
 
+- `IModelDoc2.Paste`
 - `IModelDoc2.EditCut`
 - `IModelDoc2.EditDelete`
-- `IModelDoc2.Paste`

@@ -1,32 +1,25 @@
 ---
 type: interface
 interface: IHoleDataTable
-inherits: null
-description: Allows access to Hole Wizard fastener tables.
-member_count: 7
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - FastenerID
-  - GetCellData
-  - GetColumnNames
-  - GetRowCount
-  - GetRowData
-  - StandardName
-  - TableTypeID
+deprecated: false
+since_version: 2019 SP0
+categories: [documents]
 ---
 
 # IHoleDataTable
 
 Allows access to Hole Wizard fastener tables.
 
-## Common Members
+## Availability
 
-- `FastenerID`
-- `GetCellData`
-- `GetColumnNames`
-- `GetRowCount`
-- `GetRowData`
-- `StandardName`
-- `TableTypeID`
+SOLIDWORKS 2019 SP0 and later
+
+## Examples
+
+- [Get Hole Standards Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Wizard_Hole_Standards_Data_Example_VB.htm)
+- [Get Hole Standards Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Wizard_Hole_Standards_Data_Example_CSharp.htm)
+
+## Accessors
+
+- `IHoleStandardsData.GetFastenerTable`

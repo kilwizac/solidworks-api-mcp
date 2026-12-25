@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConfigurationType_e
-description: Types of configurations.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swConfigurationType_e

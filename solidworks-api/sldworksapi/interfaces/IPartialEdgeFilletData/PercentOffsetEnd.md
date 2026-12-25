@@ -3,27 +3,10 @@ type: property
 interface: IPartialEdgeFilletData
 member: PercentOffsetEnd
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-  - parts
-related:
-  - IPartialEdgeFilletData.PercentOffsetStart
-keywords:
-  - percentoffsetend
-  - ipartialedgefilletdata
-  - partial
-  - edge
-  - fillet
-  - data
-  - percent
-  - offset
-  - end
-  - double
+since_version: 2020 SP0
+categories: [features, geometry, parts]
 readonly: true
 ---
 
@@ -36,9 +19,6 @@ Gets the percentage offset from the end point for this partial edge fillet.
 ```csharp
 System.Double PercentOffsetEnd {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,12 +26,13 @@ None.
 
 ## Remarks
 
-This property is valid only if
-IPartialEdgeFilletData::EndCondition
-is  swSimpleFilletPartialEdgeCondition_e.PartialEdgePercentOffset.
-To modify the end percent offset of the fillet after creation, you must call
-IPartialEdgeFilletData::SetPartialFilletParameters
-.
+This property is valid only if IPartialEdgeFilletData::EndCondition is swSimpleFilletPartialEdgeCondition_e.PartialEdgePercentOffset.
+
+To modify the end percent offset of the fillet after creation, you must call IPartialEdgeFilletData::SetPartialFilletParameters.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## See Also
 

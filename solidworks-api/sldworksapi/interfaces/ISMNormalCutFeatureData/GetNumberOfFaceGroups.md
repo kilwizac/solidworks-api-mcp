@@ -3,28 +3,10 @@ type: method
 interface: ISMNormalCutFeatureData
 member: GetNumberOfFaceGroups
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - getnumberoffacegroups
-  - ismnormalcutfeaturedata
-  - ism
-  - normal
-  - cut
-  - feature
-  - data
-  - number
-  - face
-  - groups
-  - int32
-  - ifeaturemanager
-  - addsmnormalcuttype
+since_version: 2018 SP0
+categories: [features, geometry]
 ---
 
 # ISMNormalCutFeatureData.GetNumberOfFaceGroups
@@ -36,14 +18,15 @@ Obsolete. See ISMNormalCutFeatureData2.
 ```csharp
 System.Int32 GetNumberOfFaceGroups()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of face groups
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IFeatureManager::AddSMNormalCutType (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~AddSMNormalCutType)
+- [IFeatureManager::AddSMNormalCutType](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~AddSMNormalCutType.html)

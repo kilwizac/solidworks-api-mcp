@@ -3,31 +3,11 @@ type: property
 interface: IOneBendFeatureData
 member: BendRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IOneBendFeatureData.BendAngle
-  - IOneBendFeatureData.BendDown
-  - IOneBendFeatureData.BendOrder
-  - IOneBendFeatureData.GetCustomBendAllowance
-  - IOneBendFeatureData.SetCustomBendAllowance
-  - IOneBendFeatureData.UseDefaultBendAllowance
-  - IOneBendFeatureData.UseDefaultBendRadius
-keywords:
-  - bends
-  - radius
-  - bendradius
-  - ionebendfeaturedata
-  - one
-  - bend
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2001 SP1
+categories: [features]
+readonly: false
 ---
 
 # IOneBendFeatureData.BendRadius
@@ -39,20 +19,21 @@ Gets or sets the bend radius of this bend.
 ```csharp
 System.Double BendRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Bend radius
 
+## Availability
+
+SOLIDWORKS 2001 SP1 and later
+
 ## See Also
 
+- `IOneBendFeatureData.GetCustomBendAllowance`
+- `IOneBendFeatureData.SetCustomBendAllowance`
 - `IOneBendFeatureData.BendAngle`
 - `IOneBendFeatureData.BendDown`
 - `IOneBendFeatureData.BendOrder`
-- `IOneBendFeatureData.GetCustomBendAllowance`
-- `IOneBendFeatureData.SetCustomBendAllowance`
 - `IOneBendFeatureData.UseDefaultBendAllowance`
 - `IOneBendFeatureData.UseDefaultBendRadius`

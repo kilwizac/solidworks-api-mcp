@@ -3,23 +3,11 @@ type: property
 interface: ISlicingData
 member: NumberOfPlanes
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISlicingData.PlaneReferences
-keywords:
-  - numberofplanes
-  - islicingdata
-  - slicing
-  - data
-  - number
-  - planes
-  - int32
-readonly: null
+since_version: 2020 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISlicingData.NumberOfPlanes
@@ -31,9 +19,6 @@ Gets or sets the number of slicing planes.
 ```csharp
 System.Int32 NumberOfPlanes {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +28,13 @@ Number of slicing planes
 
 The number of slicing planes cannot exceed 100.
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- ISlicingData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISlicingData)
+- [ISlicingData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISlicingData.html)
 
 ## See Also
 

@@ -3,24 +3,10 @@ type: property
 interface: IMateLoadReference
 member: Name
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - name
-  - imateloadreference
-  - mate
-  - load
-  - reference
-  - string
-  - insert
-  - vb
-  - net
-  - vba
+since_version: 2006 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -33,16 +19,17 @@ Gets the name of this mate load reference.
 ```csharp
 System.String Name {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of mate load reference
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Insert Mate Load Reference (C#) (Insert_Mate_Load_Reference_Example_CSharp.htm)
-- Insert Mate Load Reference (VB.NET) (Insert_Mate_Load_Reference_Example_VBNET.htm)
-- Insert Mate Load Reference (VBA) (Insert_Mate_Load_Reference_Example_VB.htm)
+- [Insert Mate Load Reference (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Mate_Load_Reference_Example_CSharp.htm)
+- [Insert Mate Load Reference (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Mate_Load_Reference_Example_VBNET.htm)
+- [Insert Mate Load Reference (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Mate_Load_Reference_Example_VB.htm)

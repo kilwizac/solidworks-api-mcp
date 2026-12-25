@@ -3,28 +3,10 @@ type: property
 interface: ISurfaceParameterizationData
 member: UMin
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISurfaceParameterizationData.UMax
-  - ISurfaceParameterizationData.UMinBoundType
-  - ISurfaceParameterizationData.UProperties
-keywords:
-  - umin
-  - isurfaceparameterizationdata
-  - surface
-  - parameterization
-  - data
-  - min
-  - double
-  - spline
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -37,22 +19,23 @@ Gets the lowest value in the U parameter range.
 ```csharp
 System.Double UMin {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Lowest U parameter value
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Get B-Spline Surface Parameterization Data (C#) (Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm)
-- Get B-Spline Surface Parameterization Data (VB.NET) (Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm)
-- Get B-Spline Surface Parameterization Data (VBA) (Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm)
+- [Get B-Spline Surface Parameterization Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm)
+- [Get B-Spline Surface Parameterization Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm)
+- [Get B-Spline Surface Parameterization Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm)
 
 ## See Also
 
-- `ISurfaceParameterizationData.UMax`
 - `ISurfaceParameterizationData.UMinBoundType`
 - `ISurfaceParameterizationData.UProperties`
+- `ISurfaceParameterizationData.UMax`

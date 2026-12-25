@@ -1,0 +1,28 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPropertyManagerPage2Handler5",
+  "member": "OnClose",
+  "returns": "void",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IPropertyManagerPage2Handler5.OnClose",
+ "description": "Obsoleted. Superseded by IPropertyManagerPage2Handler6::OnClose.",
+ "signature": "void OnClose(System.Int32 Reason)",
+ "parameters": [
+  {
+   "name": "Reason",
+   "type": "System.Int32",
+   "description": "Reason this method is called as defined in swPropertyManagerPageCloseReasons_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "This handler method is called when the PropertyManager page is about to close.\n\nSOLIDWORKS controls when add-ins can do work. An add-in is unable to do any real work within the PropertyManager2Handler5::OnClose handler because the PropertyManager page and command are closing. So, typically the IPropertyPage2Handler5::AfterClose handler is called after IPropertyManager2Handler5::OnClose to allow an add-in to do work. However:\n\n| If PropertyManager page is... | And you implemented the handler in... | Then you... |\n|---|---|---|\n| Not pinned | C++ | Can prevent the PropertyManager page from closing by setting the HRESULT return value to S_false. |\n|  | Visual Basic | Should use the Err.Raise method with a value of 1 to prevent the PropertyManager page from closing. In VB.NET, use 0 with Err.Raise. |\n|  | NOTE: When control returns to SOLIDWORKS: The IPropertyManager page remains displayed on the screen. The IPropertyManagerPage2Handler5::AfterClose handler is not called. |  |\n| Pinned | C++ or Visual Basic | Set HRESULT to S_false to close the PropertyManager page (i.e., ignore the fact that the page is pinned). This allows your add-in to call the IPropertyManagerPage2Handler5::AfterClose handler and do its work. To avoid aggravating your user, who expected the PropertyManager page to remain pinned, you should re-display and re-pin the PropertyManager page after the add-in finishes its work. |\n\nNOTE: In a previous version of this method, IPropertyManagerPage2Handler3::OnClose, if the user clicked the Cancel button and the PropertyManager page had a pushpin, then this method returned swPropertyManagerPageClose_Closed. This version of this method returns swPropertyManagerPageClose_Cancel in this scenario.",
+ "examples": [],
+ "related": []
+}

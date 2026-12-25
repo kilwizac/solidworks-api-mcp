@@ -3,23 +3,11 @@ type: property
 interface: IFillPatternFeatureData
 member: Margins
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFillPatternFeatureData.PatternLayoutType
-keywords:
-  - margins
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFillPatternFeatureData.Margins
@@ -31,17 +19,18 @@ Gets or sets the distance between the fill boundary and the outermost pattern in
 ```csharp
 System.Double Margins {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Distance between the fill boundary and the outermost pattern instance in the layout; 0 for no margin
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IFillPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData)
+- [IFillPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html)
 
 ## See Also
 

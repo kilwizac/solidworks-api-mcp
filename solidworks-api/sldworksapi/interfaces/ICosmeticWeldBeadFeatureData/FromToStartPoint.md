@@ -3,27 +3,11 @@ type: property
 interface: ICosmeticWeldBeadFeatureData
 member: FromToStartPoint
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICosmeticWeldBeadFeatureData.FromToReverse
-  - ICosmeticWeldBeadFeatureData.FromToWeldLength
-keywords:
-  - fromtostartpoint
-  - icosmeticweldbeadfeaturedata
-  - cosmetic
-  - weld
-  - bead
-  - feature
-  - data
-  - start
-  - point
-  - double
-readonly: null
+since_version: 2013 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICosmeticWeldBeadFeatureData.FromToStartPoint
@@ -35,23 +19,22 @@ Gets or sets the position of the first weld bead with respect to the end of the 
 ```csharp
 System.Double FromToStartPoint {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Position of the first weld bead (see Remarks )
+Position of the first weld bead (see Remarks)
 
 ## Remarks
 
-This property is valid only if
-ICosmeticWeldBeadFeatureData::FromToLength
-is true.
+This property is valid only if ICosmeticWeldBeadFeatureData::FromToLength is true.
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
 
 ## Examples
 
-- ICosmeticWeldBeadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFeatureData)
+- [ICosmeticWeldBeadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFeatureData.html)
 
 ## See Also
 

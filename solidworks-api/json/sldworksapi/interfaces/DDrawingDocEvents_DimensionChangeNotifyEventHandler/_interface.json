@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_DimensionChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a dimension is changed through the\nDimension\ndialog.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions",
-      "drawings"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_DimensionChangeNotifyEventHandler",
-  "description": "Fired when a dimension is changed through the\nDimension\ndialog.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_DimensionChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "dimensions",
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_DimensionChangeNotifyEventHandler",
+ "description": "Fired when a dimension is changed through the Dimension dialog.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_DimensionChangeNotifyEventHandler(System.Object displayDim)",
+ "parameters": [
+  {
+   "name": "displayDim",
+   "type": "System.Object",
+   "description": "Display dimension that changed"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingDimensionChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

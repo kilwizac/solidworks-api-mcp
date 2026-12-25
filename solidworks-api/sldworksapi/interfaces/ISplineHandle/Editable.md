@@ -3,20 +3,11 @@ type: property
 interface: ISplineHandle
 member: Editable
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - editable
-  - isplinehandle
-  - spline
-  - handle
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISplineHandle.Editable
@@ -28,10 +19,11 @@ Gets or sets whether this spline handle can be edited.
 ```csharp
 System.Boolean Editable {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Trueif the spline can be edited, false if not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

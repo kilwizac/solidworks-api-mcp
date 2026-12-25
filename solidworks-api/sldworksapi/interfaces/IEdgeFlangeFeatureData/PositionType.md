@@ -3,32 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: PositionType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.GetPositionReferenceType
-  - IEdgeFlangeFeatureData.PositionOffsetDistance
-  - IEdgeFlangeFeatureData.PositionOffsetReference
-  - IEdgeFlangeFeatureData.PositionOffsetType
-  - IEdgeFlangeFeatureData.ReversePositionOffset
-  - IEdgeFlangeFeatureData.UsePositionOffset
-  - IEdgeFlangeFeatureData.UsePositionTrimSideBends
-keywords:
-  - positiontype
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - position
-  - type
-  - int32
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.PositionType
@@ -40,9 +19,6 @@ Gets or sets the flange position of this edge flange.
 ```csharp
 System.Int32 PositionType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -52,9 +28,13 @@ Position type as defined in swFlangePositionTypes_e
 
 The default value of this property is swFlangePositionTypes_e.swFlangePositionTypeMaterialInside.
 
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
+
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
 
 ## See Also
 

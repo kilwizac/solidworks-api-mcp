@@ -3,30 +3,10 @@ type: method
 interface: IView
 member: GetBaseView
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IDrawingDoc.GetFirstView
-  - IDrawingDoc.IGetFirstView
-  - IView.GetNextView
-  - IView.IGetBaseView
-  - IView.IGetNextView
-keywords:
-  - base
-  - view
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - getbaseview
-  - object
-  - vba
+since_version: 2001Plus SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetBaseView
@@ -38,22 +18,23 @@ Gets the base (parent) view used to create this view.
 ```csharp
 System.Object GetBaseView()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Base view
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Base Views (VBA) (Get_Base_Views_Example_VB.htm)
+- [Get Base Views (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Base_Views_Example_VB.htm)
 
 ## See Also
 
+- `IView.IGetBaseView`
+- `IView.GetNextView`
+- `IView.IGetNextView`
 - `IDrawingDoc.GetFirstView`
 - `IDrawingDoc.IGetFirstView`
-- `IView.GetNextView`
-- `IView.IGetBaseView`
-- `IView.IGetNextView`

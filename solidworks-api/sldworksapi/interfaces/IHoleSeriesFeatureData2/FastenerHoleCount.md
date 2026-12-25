@@ -3,26 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData2
 member: FastenerHoleCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData2.FastenerBottomHoleType
-  - IHoleSeriesFeatureData2.FastenerDefaultUnits
-  - IHoleSeriesFeatureData2.FastenerTopHoleType
-keywords:
-  - fastenerholecount
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - fastener
-  - count
-  - int32
+since_version: 2014 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -35,17 +19,18 @@ Gets the number of fastener holes in this hole series.
 ```csharp
 System.Int32 FastenerHoleCount {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of fastener holes
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IHoleSeriesFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleSeriesFeatureData2)
+- [IHoleSeriesFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html)
 
 ## See Also
 

@@ -3,31 +3,10 @@ type: method
 interface: IEdgeFlangeFeatureData
 member: SetCustomBendAllowance
 returns: void
-parameters:
-  -
-    name: PBendData
-    type: CustomBendAllowance
-    description: Pointer to the ICustomBendAllowance object
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.GetCustomBendAllowance
-  - IEdgeFlangeFeatureData.UseDefaultBendAllowance
-keywords:
-  - custom
-  - bend
-  - allowance
-  - setcustombendallowance
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - void
+since_version: 2003 SP0
+categories: [features, geometry]
 ---
 
 # IEdgeFlangeFeatureData.SetCustomBendAllowance
@@ -37,31 +16,26 @@ Sets the custom bend allowance for this edge flange.
 ## Signature
 
 ```csharp
-void SetCustomBendAllowance( 
-   CustomBendAllowance
-PBendData
-)
+void SetCustomBendAllowance(CustomBendAllowance PBendData)
 ```
+
 ## Parameters
 
 - `PBendData` (CustomBendAllowance): Pointer to the ICustomBendAllowance object
 
-## Return Value
-
-Unknown.
-
 ## Remarks
 
-This method is valid only if
-IEdgeFlangeFeatureData::UseDefaultBendAllowance
-is set to false.
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+This method is valid only if IEdgeFlangeFeatureData::UseDefaultBendAllowance is set to false.
+
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
 
 ## See Also
 

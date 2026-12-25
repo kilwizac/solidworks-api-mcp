@@ -3,24 +3,11 @@ type: property
 interface: ISplitLineFeatureData
 member: SplitType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - features
-related:
-  - ISplitLineFeatureData.GetType
-keywords:
-  - splittype
-  - isplitlinefeaturedata
-  - split
-  - line
-  - feature
-  - data
-  - type
-  - int32
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # ISplitLineFeatureData.SplitType
@@ -32,9 +19,6 @@ Gets or sets the type of split.
 ```csharp
 System.Int32 SplitType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

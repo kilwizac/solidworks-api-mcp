@@ -1,61 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IFlatPatternFeatureData",
-    "member": "SetBreakCorners",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "BBreakCorner",
-        "type": "System.Boolean",
-        "description": "True to add break corners, false to not"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IBreakCornerFeatureData",
-      "IFlatPatternFeatureData.BreakCornerRadius",
-      "IFlatPatternFeatureData.BreakCornerType",
-      "IFlatPatternFeatureData.GetBreakCorners"
-    ],
-    "keywords": [
-      "break",
-      "corners",
-      "see",
-      "ibreakcornerfeaturedata",
-      "corner",
-      "setbreakcorners",
-      "iflatpatternfeaturedata",
-      "flat",
-      "pattern",
-      "feature",
-      "data",
-      "boolean",
-      "void"
-    ]
-  },
-  "title": "IFlatPatternFeatureData.SetBreakCorners",
-  "description": "Sets whether to add break corners to the Flat-Pattern feature.",
-  "signature": "void SetBreakCorners( \n   System.Boolean\nBBreakCorner\n)",
-  "parameters": [
-    {
-      "name": "BBreakCorner",
-      "type": "System.Boolean",
-      "description": "True to add break corners, false to not"
-    }
-  ],
-  "returns": "",
-  "remarks": "See\nAccessing Selections that Define Features\nfor additional details on using this method.",
-  "examples": [],
-  "related": [
-    "IBreakCornerFeatureData",
-    "IFlatPatternFeatureData.BreakCornerRadius",
-    "IFlatPatternFeatureData.BreakCornerType",
-    "IFlatPatternFeatureData.GetBreakCorners"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IFlatPatternFeatureData",
+  "member": "SetBreakCorners",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2003 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IFlatPatternFeatureData.SetBreakCorners",
+ "description": "Sets whether to add break corners to the Flat-Pattern feature.",
+ "signature": "void SetBreakCorners(System.Boolean BBreakCorner)",
+ "parameters": [
+  {
+   "name": "BBreakCorner",
+   "type": "System.Boolean",
+   "description": "True to add break corners, false to not"
+  }
+ ],
+ "returns": "",
+ "remarks": "See Accessing Selections that Define Features for additional details on using this method.",
+ "examples": [],
+ "related": [
+  "IFlatPatternFeatureData.GetBreakCorners",
+  "IFlatPatternFeatureData.BreakCornerRadius",
+  "IFlatPatternFeatureData.BreakCornerType",
+  "IBreakCornerFeatureData"
+ ]
 }

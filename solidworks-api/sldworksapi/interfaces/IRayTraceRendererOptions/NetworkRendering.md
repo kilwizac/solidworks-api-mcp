@@ -3,28 +3,11 @@ type: property
 interface: IRayTraceRendererOptions
 member: NetworkRendering
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRayTraceRendererOptions.ClientWorkload
-  - IRayTraceRendererOptions.NetworkSharedDirectory
-  - IRayTraceRendererOptions.OffloadedRendering
-  - IRayTraceRendererOptions.SendDataForNetworkJob
-keywords:
-  - networkrendering
-  - iraytracerendereroptions
-  - ray
-  - trace
-  - renderer
-  - options
-  - network
-  - rendering
-  - boolean
-readonly: null
+since_version: 2016 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRayTraceRendererOptions.NetworkRendering
@@ -36,9 +19,6 @@ Gets or sets whether to enable network rendering.
 ```csharp
 System.Boolean NetworkRendering {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,9 +28,13 @@ True to enable network rendering, false to not
 
 Only SOLIDWORKS Subscription Services customers can share the effort of rendering across multiple computers.
 
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
 ## See Also
 
 - `IRayTraceRendererOptions.ClientWorkload`
 - `IRayTraceRendererOptions.NetworkSharedDirectory`
-- `IRayTraceRendererOptions.OffloadedRendering`
 - `IRayTraceRendererOptions.SendDataForNetworkJob`
+- `IRayTraceRendererOptions.OffloadedRendering`

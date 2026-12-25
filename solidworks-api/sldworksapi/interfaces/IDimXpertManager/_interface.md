@@ -1,28 +1,23 @@
 ---
 type: interface
 interface: IDimXpertManager
-inherits: null
-description: Allows you to get the DimXpert schema for a configuration.
-member_count: 5
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - DimXpertPart
-  - SchemaComment
-  - SchemaDescription
-  - SchemaName
-  - TreeDisplay
+deprecated: false
+since_version: unknown
+categories: [documents]
 ---
 
 # IDimXpertManager
 
 Allows you to get the DimXpert schema for a configuration.
 
-## Common Members
+## Examples
 
-- `DimXpertPart`
-- `SchemaComment`
-- `SchemaDescription`
-- `SchemaName`
-- `TreeDisplay`
+- [Get DimXpertManager Info (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpertManager_Info_Example_VB.htm)
+- [Get DimXpertManager Info (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpertManager_Info_Example_VBNET.htm)
+
+## Accessors
+
+- `IConfiguration.DimXpertManager`
+- `IModelDocExtension.DimXpertManager`
+- `ISelectionMgr.GetSelectedObject6`

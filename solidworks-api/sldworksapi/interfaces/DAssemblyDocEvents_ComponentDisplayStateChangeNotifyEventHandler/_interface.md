@@ -1,15 +1,30 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_ComponentDisplayStateChangeNotifyEventHandler
-inherits: null
-description: Fired when the display state, such as shaded, wireframe, and so on, of a component is changed.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-common_members: []
+deprecated: false
+since_version: 2005 SP0
+categories: [assemblies]
 ---
 
 # DAssemblyDocEvents_ComponentDisplayStateChangeNotifyEventHandler
 
 Fired when the display state, such as shaded, wireframe, and so on, of a component is changed.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_ComponentDisplayStateChangeNotifyEventHandler(System.Object Component)
+```
+
+## Parameters
+
+- `Component` (System.Object): IComponent2
+
+## Remarks
+
+If developing a C++ application, use swAssemblyComponentDisplayStateChangeNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSFProfileDirection_e
-description: Surface finish profile directions.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swSFProfileDirection_e

@@ -1,32 +1,22 @@
 ---
 type: interface
 interface: ICurveParamData
-inherits: null
-description: Allows access to curve parameterization data.
-member_count: 7
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - CurveTag
-  - CurveType
-  - EndPoint
-  - Sense
-  - StartPoint
-  - UMaxValue
-  - UMinValue
+deprecated: false
+since_version: unknown
+categories: [documents]
 ---
 
 # ICurveParamData
 
 Allows access to curve parameterization data.
 
-## Common Members
+## Examples
 
-- `CurveTag`
-- `CurveType`
-- `EndPoint`
-- `Sense`
-- `StartPoint`
-- `UMaxValue`
-- `UMinValue`
+- [Get Edge Curve Parameterization (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Curve_Parameterization_Example_CSharp.htm)
+- [Get Edge Curve Parameterization (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Curve_Parameterization_Example_VBNET.htm)
+- [Get Edge Curve Parameterization (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Curve_Parameterization_Example_VB.htm)
+
+## Accessors
+
+- `IEdge.GetCurveParams3`

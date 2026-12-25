@@ -1,42 +1,55 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IBodyFolder",
-    "member": "GetBodies",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [
-      "IBodyFolder.GetBodyCount",
-      "IBodyFolder.IGetBodies"
-    ],
-    "keywords": [
-      "bodies",
-      "see",
-      "also",
-      "ibody2",
-      "folder",
-      "getbodies",
-      "ibodyfolder",
-      "body",
-      "object"
-    ]
-  },
-  "title": "IBodyFolder.GetBodies",
-  "description": "Gets the bodies in the folder.",
-  "signature": "System.Object GetBodies()",
-  "parameters": [],
-  "returns": "Array of IBody2 objects",
-  "remarks": "This method gets the bodies in the folder in the order in which they appear in the FeatureManager design tree; it does not get the bodies in any subfolders. See\nAccessing Bodies in Body Folders\nfor details about the IBodyFolder interface.",
-  "examples": [],
-  "related": [
-    "IBodyFolder.GetBodyCount",
-    "IBodyFolder.IGetBodies"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IBodyFolder",
+  "member": "GetBodies",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP2",
+  "categories": [
+   "features",
+   "geometry"
   ]
+ },
+ "title": "IBodyFolder.GetBodies",
+ "description": "Gets the bodies in the folder.",
+ "signature": "System.Object GetBodies()",
+ "parameters": [],
+ "returns": "Array of IBody2 objects",
+ "remarks": "This method gets the bodies in the folder in the order in which they appear in the FeatureManager design tree; it does not get the bodies in any subfolders. See Accessing Bodies in Body Folders for details about the IBodyFolder interface.",
+ "examples": [
+  {
+   "title": "Get Bodies in Body Folders (VBA)",
+   "href": "Get_Bodies_in_Body_Folders_Example_VB.htm"
+  },
+  {
+   "title": "Get Features of Multibody Sheet Metal Part (C#)",
+   "href": "Get_Features_of_Multibody_Sheet_Metal_Part_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Features of Multibody Sheet Metal Part (VB.NET)",
+   "href": "Get_Features_of_Multibody_Sheet_Metal_Part_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Features of Multibody Sheet Metal Part (VBA)",
+   "href": "Get_Features_of_Multibody_Sheet_Metal_Part_Example_VB.htm"
+  },
+  {
+   "title": "Get Solid Bodies from Cut-list Folders and Get Custom Properties (C#)",
+   "href": "Get_Solid_Bodies_from_Cut-list_Folders_and_Get_Custom_Properties_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Solid Bodies from Cut-list Folders and Get Custom Properties (VB.NET)",
+   "href": "Get_Solid_Bodies_from_Cut-list_Folders_and_Get_Custom_Properties_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Solid Bodies from Cut-list Folders and Get Custom Properties (VBA)",
+   "href": "Get_Solid_Bodies_from_Cut-list_Folders_and_Get_Custom_Properties_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IBodyFolder.IGetBodies",
+  "IBodyFolder.GetBodyCount"
+ ]
 }

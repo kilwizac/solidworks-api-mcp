@@ -7,6 +7,7 @@ import type {
   DocFormat,
   EnumMemberIndex,
   ExampleEntry,
+  GuideIndex,
   RootIndex,
   SearchDocument,
   SearchIndex,
@@ -23,8 +24,6 @@ import {
   stripNamespace,
 } from "./util";
 
-export const _EXAMPLE_MEMBER_RE = /^- `([^`]+)`/;
-
 export interface SearchOptions {
   docset?: string | undefined;
   fmt?: DocFormat | undefined;
@@ -40,8 +39,6 @@ export interface DataStoreLike {
   readonly root: string;
   index(): RootIndex;
   json_index(): RootIndex;
-  examples_map(): Record<string, string[]>;
-  progguide_titles(): Record<string, Record<string, unknown>>;
   resolve_member_path(
     interfaceName: string | undefined,
     memberName: string | undefined,
@@ -65,6 +62,8 @@ export interface DataStoreLike {
   search_examples?(query: string): ExampleEntry[];
   /** Optional: which members return, take or refer to each interface and enum. */
   usages?(): UsageIndex;
+  /** Optional: which guides refer to each member, interface and enum. */
+  guides?(): GuideIndex;
   /** Optional: every enum's members with their numeric values. */
   enum_members?(): EnumMemberIndex;
   /** Optional: pre-build lazy structures so the first query is fast. */
@@ -77,8 +76,7 @@ export class DataStore implements DataStoreLike {
   private _index: RootIndex | null = null;
   private _search: SearchIndex | null = null;
   private _json_index: RootIndex | null = null;
-  private _examples_map: Record<string, string[]> | null = null;
-  private _progguide_titles: Record<string, SearchDocument> | null = null;
+  private _guides: GuideIndex | null = null;
   private _pages: Map<string, SearchDocument> | null = null;
   private _categories: string[] | null = null;
   private _examples: ExampleEntry[] | null = null;
@@ -129,6 +127,11 @@ export class DataStore implements DataStoreLike {
     return this._usages;
   }
 
+  guides(): GuideIndex {
+    this._guides ??= asRecord(this._derived("_guides.json")) as GuideIndex;
+    return this._guides;
+  }
+
   enum_members(): EnumMemberIndex {
     this._enum_members ??= asRecord(this._derived("_enum_members.json")) as EnumMemberIndex;
     return this._enum_members;
@@ -175,61 +178,6 @@ export class DataStore implements DataStoreLike {
     return this._example_engine
       .search(query)
       .flatMap(({ doc }) => examples[Number(doc.position)] ?? []);
-  }
-
-  /** Maps `Interface.Member` to the titles of programming-guide examples that use it. */
-  examples_map(): Record<string, string[]> {
-    if (this._examples_map !== null) {
-      return this._examples_map;
-    }
-
-    const mappingPath = path.join(
-      this.root,
-      "json",
-      "sldworksapi",
-      "patterns",
-      "examples-to-members.json",
-    );
-    if (!fs.existsSync(mappingPath)) {
-      this._examples_map = {};
-      return this._examples_map;
-    }
-
-    const mapping = new Map<string, string[]>();
-    let currentTitle: string | null = null;
-    for (const line of asStringList(asRecord(load_json(mappingPath)).body)) {
-      if (line.startsWith("## ")) {
-        currentTitle = line.slice(3).trim();
-        continue;
-      }
-      const member = _EXAMPLE_MEMBER_RE.exec(line)?.[1];
-      if (member && currentTitle) {
-        const titles = mapping.get(member);
-        if (titles) {
-          titles.push(currentTitle);
-        } else {
-          mapping.set(member, [currentTitle]);
-        }
-      }
-    }
-
-    this._examples_map = Object.fromEntries(mapping);
-    return this._examples_map;
-  }
-
-  progguide_titles(): Record<string, SearchDocument> {
-    if (this._progguide_titles !== null) {
-      return this._progguide_titles;
-    }
-    const titles = new Map<string, SearchDocument>();
-    for (const doc of this._search_docs()) {
-      const title = getString(doc.title);
-      if (doc.docset === "progguide" && title) {
-        titles.set(title, doc);
-      }
-    }
-    this._progguide_titles = Object.fromEntries(titles);
-    return this._progguide_titles;
   }
 
   private _full_doc_path(

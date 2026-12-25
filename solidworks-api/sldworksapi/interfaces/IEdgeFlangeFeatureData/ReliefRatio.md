@@ -3,28 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: ReliefRatio
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.ReliefDepth
-  - IEdgeFlangeFeatureData.ReliefTearType
-  - IEdgeFlangeFeatureData.ReliefWidth
-keywords:
-  - reliefratio
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - relief
-  - ratio
-  - double
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.ReliefRatio
@@ -36,9 +19,6 @@ Gets or sets the relief ratio for this edge flange.
 ```csharp
 System.Double ReliefRatio {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,23 +27,28 @@ Relief ratio; default value is 0.5
 ## Remarks
 
 This property is valid only if:
-IEdgeFlangeFeatureData::UseDefaultBendRelief
-is set to false,
+- IEdgeFlangeFeatureData::UseDefaultBendRelief is set to false,
+
 - and -
-IEdgeFlangeFeatureData::UseReliefRatio
-is true.
+
+- IEdgeFlangeFeatureData::UseReliefRatio is true.
+
 - and -
-IEdgeFlangeFeatureData::AutoReliefType
-is set to
-swSheetMetalReliefTypes_e
-.:
-swSheetMetalReliefObround
+
+- IEdgeFlangeFeatureData::AutoReliefType is set to swSheetMetalReliefTypes_e.:
+  - swSheetMetalReliefObround
+
 - or -
-swSheetMetalReliefRectangle.
+
+- swSheetMetalReliefRectangle.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
 
 ## See Also
 

@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRefPlaneFeatureData",
-    "inherits": null,
-    "description": "Allows access to reference plane feature data.",
-    "member_count": 22,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "Angle",
-      "AngleOrDistance",
-      "AutoSize",
-      "Constraint",
-      "Distance",
-      "GetSelectionsCount",
-      "IAccessSelections"
-    ]
-  },
-  "title": "IRefPlaneFeatureData",
-  "description": "Allows access to reference plane feature data.",
-  "common_members": [
-    "AccessSelections",
-    "Angle",
-    "AngleOrDistance",
-    "AutoSize",
-    "Constraint",
-    "Distance",
-    "GetSelectionsCount",
-    "IAccessSelections"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRefPlaneFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IRefPlaneFeatureData",
+ "description": "Allows access to reference plane feature data.",
+ "remarks": "Before calling any of the methods and properties on this interface, you should determine the reference plane's type because some IRefPlaneFeatureData methods and properties only work with constraint-based reference planes and some only work with non-constrained reference planes. Use IRefPlaneFeatureData::Type2 to determine the type of reference plane.\n\nIf IRefPlaneFeatureData::Type2 returns swRefPlaneConstraintBase, then the reference plane is constraint based. To determine if a constraint-based reference plane has angle or offset distances references, call IRefPlaneFeatureData::Type:\n- swRefPlaneAngle is returned for angle references.\n- swRefPlaneDistance is returned for offset distance references.\n\nOtherwise, the reference plane is not constraint based. Call IRefPlaneFeatureData::Type to determine its type.\n\nNOTE: Reference planes created in SOLIDWORKS 2010 or later are constraint based; reference planes created in SOLIDWORKS 2009 or earlier are not.\n\nThe following table shows which IRefPlaneFeatureData methods and properties to use with which types of reference planes.\n\n| Method or property | Constraint-based | Constraint-based; with angle or offset distance; references | Not; constraint-based |\n|---|---|---|---|\n| AccessSelections | ? | ? | ? |\n| GetSelectionsCount | ? | ? | ? |\n| IAccessSelections | ? | ? | ? |\n| IGetSelections | ? | ? | ? |\n| ISetSelections | X | ? | ? |\n| ReleaseSelectionAccess | ? | ? | ? |\n| Angle | X | ? | ? |\n| AngleOrDistance | ? | ? | X |\n| AutoSize | X | ? | ? |\n| Constraint | ? | ? | X |\n| Distance | X | ? | ? |\n| OriginOnCurve | X | ? | ? |\n| ProjectionType | X | ? | ? |\n| Reference | ? | ? | X |\n| ReverseDirection | X | ? | ? |\n| Selections | ?; (get only) | ? | ? |\n| SolutionIndex | X | ? | ? |\n| Type | X | ? | ? |\n| Type2 | ? | ? | X |\n| UseNormalPlane | X | ? | ? |\n\n? = Yes\nX = No",
+ "examples": [
+  {
+   "title": "Insert Reference Plane (VBA)",
+   "href": "Insert_Reference_Plane_Example_VB.htm"
+  },
+  {
+   "title": "Insert Reference Plane (VB.NET)",
+   "href": "Insert_Reference_Plane_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Reference Plane (C#)",
+   "href": "Insert_Reference_Plane_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IRefPlane"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

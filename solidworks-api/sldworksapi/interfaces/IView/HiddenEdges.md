@@ -3,37 +3,11 @@ type: property
 interface: IView
 member: HiddenEdges
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - geometry
-  - ui
-related:
-  - IDrawingDoc.HideEdge
-  - IDrawingDoc.ShowEdge
-keywords:
-  - edge
-  - see
-  - also
-  - iedge
-  - hidden
-  - edges
-  - drawings
-  - view
-  - iview
-  - hiddenedges
-  - object
-  - hide
-  - show
-  - all
-  - drawing
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2008 SP5
+categories: [drawings, geometry, ui]
+readonly: false
 ---
 
 # IView.HiddenEdges
@@ -45,19 +19,20 @@ Gets the hidden edges in the drawing view or sets the hidden edges in the drawin
 ```csharp
 System.Object HiddenEdges {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of hidden edges
 
+## Availability
+
+SOLIDWORKS 2008 SP5 and later
+
 ## Examples
 
-- Hide and Show All Edges in Drawing View (C#) (Hide_and_Show_All_Ediges_in_Drawing_View_Example_CSharp.htm)
-- Hide and Show All Edges in Drawing View (VB.NET) (Hide_and_Show_All_Ediges_in_Drawing_View_Example_VBNET.htm)
-- Hide and Show All Edges in Drawing View (VBA) (Hide_and_Show_All_Edges_in_Drawing_View_Example_VB.htm)
+- [Hide and Show All Edges in Drawing View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Hide_and_Show_All_Ediges_in_Drawing_View_Example_CSharp.htm)
+- [Hide and Show All Edges in Drawing View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Hide_and_Show_All_Ediges_in_Drawing_View_Example_VBNET.htm)
+- [Hide and Show All Edges in Drawing View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Hide_and_Show_All_Edges_in_Drawing_View_Example_VB.htm)
 
 ## See Also
 

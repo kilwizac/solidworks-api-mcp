@@ -1,0 +1,13 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Other Microsoft VBA-enabled Applications",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Other Microsoft VBA-enabled Applications",
+ "body": "Because Microsoft VBA is embedded in SOLIDWORKS, SOLIDWORKS can inter-operate with other VBA-enabled applications, such as Microsoft Excel, Microsoft Access, and Microsoft Visio.\n\nFor example, you can create a VBA application in SOLIDWORKS that attaches to a running instance of Microsoft Excel. You can then access the active sheet and retrieve data to use with SOLIDWORKS.\n\nThe following code shows how to attach to the active Microsoft Excel object, get the value in cell A1 in the active sheet, and use that value to set the density in a SOLIDWORKS part.\n\n' Attach to active Excel object\n\nSet xl = GetObject(, \"Excel.Application\")\n\n' Get active sheet in Excel\n\nSet xlsh = xl.ActiveSheet\n\n' Get value in Excel cell A1\n\ndensity = xlsh.Cells(1,1)\n\n' Set density in SOLIDWORKS part\n\nPart.SetUserPreferenceDoubleValue swMaterialPropertyDensity, density\n\nAlternatively you can also attach to a running instance of SOLIDWORKS from a VBA application created in Microsoft Excel.\n\nIn general, if your application is primarily a SOLIDWORKS API application, then develop the application in SOLIDWORKS.",
+ "members": [],
+ "related": []
+}

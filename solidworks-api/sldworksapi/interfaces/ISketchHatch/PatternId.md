@@ -3,23 +3,11 @@ type: property
 interface: ISketchHatch
 member: PatternId
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchHatch.Pattern
-keywords:
-  - patternid
-  - isketchhatch
-  - sketch
-  - hatch
-  - pattern
-  - id
-  - int32
-readonly: null
+since_version: 2004 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchHatch.PatternId
@@ -31,13 +19,14 @@ Gets the pattern ID for this sketch hatch.
 ```csharp
 System.Int32 PatternId {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Pattern ID as defined in install_dir \ lang \ language \ SLDWRKS.PTN
+Pattern ID as defined in install_dir\lang\language\SLDWRKS.PTN
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

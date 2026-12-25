@@ -3,26 +3,10 @@ type: property
 interface: IImportIgesData
 member: IncludeOnlyLevels
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related:
-  - IImportIgesData.ProcessByLevel
-  - IImportIgesData.SetLevels
-keywords:
-  - includeonlylevels
-  - iimportigesdata
-  - import
-  - iges
-  - data
-  - include
-  - only
-  - levels
-  - object
+since_version: 2005 SP3
+categories: [documents, file-io]
 readonly: true
 ---
 
@@ -35,18 +19,18 @@ Gets the levels (layers) to import.
 ```csharp
 System.Object IncludeOnlyLevels {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of longs or integers (see Long vs. Integer ) indicating the levels to import
+Array of longs or integers (see Long vs. Integer) indicating the levels to import
 
 ## Remarks
 
-IImportIgesData::IncludeAllLevels
-must be false to use this property.
+IImportIgesData::IncludeAllLevels must be false to use this property.
+
+## Availability
+
+SOLIDWORKS 2005 SP3 and later
 
 ## See Also
 

@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_DynamicHighlightNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the application when dynamic highlighting of the selected object changes from on to off, and vice versa.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_DynamicHighlightNotifyEventHandler",
-  "description": "Post-notifies the application when dynamic highlighting of the selected object changes from on to off, and vice versa.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_DynamicHighlightNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_DynamicHighlightNotifyEventHandler",
+ "description": "Post-notifies the application when dynamic highlighting of the selected object changes from on to off, and vice versa.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_DynamicHighlightNotifyEventHandler(System.Boolean bHighlightState)",
+ "parameters": [
+  {
+   "name": "bHighlightState",
+   "type": "System.Boolean",
+   "description": "True if highlighting is on, false if it is off"
+  }
+ ],
+ "returns": "",
+ "remarks": "To send this notification, specify -1 for the index for any of the ISelectionMgr methods. See Example.\n\nIf developing a C++ application, use swDrawingDynamicHighlightNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

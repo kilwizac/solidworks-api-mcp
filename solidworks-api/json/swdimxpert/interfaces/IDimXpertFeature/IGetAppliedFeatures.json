@@ -1,0 +1,28 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertFeature",
+  "member": "IGetAppliedFeatures",
+  "returns": "DimXpertFeature",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IDimXpertFeature.IGetAppliedFeatures",
+ "description": "Gets all of the features that this DimXpert feature applies to.",
+ "signature": "DimXpertFeature IGetAppliedFeatures(System.Int32 Count)",
+ "parameters": [
+  {
+   "name": "Count",
+   "type": "System.Int32",
+   "description": "Number of parent features in the DimXpertManager tree that this feature applies to"
+  }
+ ],
+ "returns": "in-process, unmanaged C++: Pointer to an array of IDimXpertFeature VBA, VB.NET, C#, and C++/CLI: Not supported",
+ "remarks": "Applied features of a DimXpertFeature are its many parents in the feature tree of the DimXpertManager tab of the Management Panel. A single DimXpertFeature can have many applied features.\n\nSee In-process Methods for details about this type of method.\n\nBefore calling this method, call IDimXpertFeature::GetAppliedFeatureCount to get the value for the Count parameter.",
+ "examples": [],
+ "related": []
+}

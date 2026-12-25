@@ -3,21 +3,10 @@ type: method
 interface: ICollisionDetectionGroup
 member: GetTransforms
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - gettransforms
-  - icollisiondetectiongroup
-  - collision
-  - detection
-  - group
-  - transforms
-  - object
+since_version: 2019 SP0
+categories: [assemblies]
 ---
 
 # ICollisionDetectionGroup.GetTransforms
@@ -29,10 +18,11 @@ Gets the current transforms of the components in this collision detection group.
 ```csharp
 System.Object GetTransforms()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of IMathTransform
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

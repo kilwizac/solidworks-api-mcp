@@ -3,30 +3,11 @@ type: property
 interface: IBendsFeatureData
 member: BendRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBendsFeatureData.UseDefaultBendRadius
-keywords:
-  - bendradius
-  - ibendsfeaturedata
-  - bends
-  - feature
-  - data
-  - bend
-  - radius
-  - double
-  - all
-  - sheet
-  - metal
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2001 SP1
+categories: [features]
+readonly: false
 ---
 
 # IBendsFeatureData.BendRadius
@@ -38,19 +19,20 @@ Gets or sets the bend radius for this Flatten-Bends/Process-Bends feature.
 ```csharp
 System.Double BendRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Value of the radius
 
+## Availability
+
+SOLIDWORKS 2001 SP1 and later
+
 ## Examples
 
-- Get All Sheet Metal Feature Data (VBA) (Get_All_Sheet_Metal_Feature_Data_Example_VB.htm)
-- Get All Sheet Metal Feature Data (VB.NET) (Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm)
-- Get All Sheet Metal Feature Data (C#) (Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm)
+- [Get All Sheet Metal Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VB.htm)
+- [Get All Sheet Metal Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm)
+- [Get All Sheet Metal Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm)
 
 ## See Also
 

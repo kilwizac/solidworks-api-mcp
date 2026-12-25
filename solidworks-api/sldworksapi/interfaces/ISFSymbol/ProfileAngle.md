@@ -3,22 +3,11 @@ type: property
 interface: ISFSymbol
 member: ProfileAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - profileangle
-  - isfsymbol
-  - isf
-  - symbol
-  - profile
-  - angle
-  - double
-readonly: null
+since_version: 2025 SP3
+categories: [dimensions]
+readonly: false
 ---
 
 # ISFSymbol.ProfileAngle
@@ -30,10 +19,11 @@ Gets or sets the profile angle of this surface finish symbol.
 ```csharp
 System.Double ProfileAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Profile angle
+
+## Availability
+
+SOLIDWORKS 2025 SP3 and later

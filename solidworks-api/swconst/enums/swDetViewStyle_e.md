@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetViewStyle_e
-description: Detail view styles.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swDetViewStyle_e

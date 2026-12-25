@@ -3,44 +3,11 @@ type: property
 interface: IDisplayDimension
 member: Jogged
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.AutoJogOrdinate
-  - IDisplayDimension.DisplayAsChain
-  - IDisplayDimension.Elevation
-  - IDisplayDimension.EndSymbol
-  - IDisplayDimension.ExtensionLineExtendsFromCenterOfSet
-  - IDisplayDimension.ExtensionLineSameAsLeaderStyle
-  - IDisplayDimension.ExtensionLineUseDocumentDisplay
-  - IDisplayDimension.GetOrdinateDimensionArrowSize
-  - IDisplayDimension.GridBubble
-  - IDisplayDimension.ResetExtensionLineStyle
-  - IDisplayDimension.RunBidirectionally
-  - IDisplayDimension.SetOrdinateDimensionArrowSize
-  - IModelDocExtension.AddOrdinateDimension
-keywords:
-  - ordinate
-  - dimensions
-  - dimension
-  - see
-  - also
-  - idimension
-  - angular
-  - running
-  - jogged
-  - idisplaydimension
-  - display
-  - boolean
-  - insert
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2001 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IDisplayDimension.Jogged
@@ -52,19 +19,20 @@ Gets or sets whether this ordinate or angular running dimension is jogged.
 ```csharp
 System.Boolean Jogged {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if dimension is jogged, false if it is not
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- Insert Angular Running Dimension (VBA) (Set_Properties_of_Angular_Running_Dimension_Example_VB.htm)
-- Insert Angular Running Dimension (VB.NET) (Set_Properties_of_Angular_Running_Dimension_Example_VBNET.htm)
-- Insert Angular Running Dimension (C#) (Set_Properties_of_Angular_Running_Dimension_Example_CSharp.htm)
+- [Insert Angular Running Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Properties_of_Angular_Running_Dimension_Example_VB.htm)
+- [Insert Angular Running Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Properties_of_Angular_Running_Dimension_Example_VBNET.htm)
+- [Insert Angular Running Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Properties_of_Angular_Running_Dimension_Example_CSharp.htm)
 
 ## See Also
 
@@ -72,12 +40,12 @@ True if dimension is jogged, false if it is not
 - `IDisplayDimension.DisplayAsChain`
 - `IDisplayDimension.Elevation`
 - `IDisplayDimension.EndSymbol`
+- `IDisplayDimension.GridBubble`
 - `IDisplayDimension.ExtensionLineExtendsFromCenterOfSet`
+- `IDisplayDimension.RunBidirectionally`
 - `IDisplayDimension.ExtensionLineSameAsLeaderStyle`
 - `IDisplayDimension.ExtensionLineUseDocumentDisplay`
-- `IDisplayDimension.GetOrdinateDimensionArrowSize`
-- `IDisplayDimension.GridBubble`
 - `IDisplayDimension.ResetExtensionLineStyle`
-- `IDisplayDimension.RunBidirectionally`
-- `IDisplayDimension.SetOrdinateDimensionArrowSize`
 - `IModelDocExtension.AddOrdinateDimension`
+- `IDisplayDimension.SetOrdinateDimensionArrowSize`
+- `IDisplayDimension.GetOrdinateDimensionArrowSize`

@@ -3,23 +3,10 @@ type: method
 interface: IFamilyTableFeature
 member: GetTableAnnotations
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-  - features
-related: []
-keywords:
-  - gettableannotations
-  - ifamilytablefeature
-  - family
-  - table
-  - feature
-  - annotations
-  - object
+since_version: 2026 SP0
+categories: [dimensions, drawings, features]
 ---
 
 # IFamilyTableFeature.GetTableAnnotations
@@ -31,16 +18,15 @@ Gets the annotations for this family table feature.
 ```csharp
 System.Object GetTableAnnotations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IFamilyTableAnnotation s
+Array of IFamilyTableAnnotations
 
 ## Remarks
 
-Use
-IFamilyTableFeature::GetTableAnnotationCount
-to determine the size of the array returned by this method.
+Use IFamilyTableFeature::GetTableAnnotationCount to determine the size of the array returned by this method.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: DimpleSize
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - dimplesize
-  - irendermaterial
-  - render
-  - material
-  - dimple
-  - size
-  - double
-readonly: null
+since_version: 2025 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.DimpleSize
@@ -30,9 +19,6 @@ Gets or sets the dimple size.
 ```csharp
 System.Double DimpleSize {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,8 +26,8 @@ Dimple size
 
 ## Remarks
 
-This property is valid only if
-IRenderMaterial::SurfaceFinishShaderType
-is set to
-swAppearanceSurfaceFinishShaderTypes_e
-.swAppearanceSurfaceFinishShaderType_Dimpled.
+This property is valid only if IRenderMaterial::SurfaceFinishShaderType is set to swAppearanceSurfaceFinishShaderTypes_e.swAppearanceSurfaceFinishShaderType_Dimpled.
+
+## Availability
+
+SOLIDWORKS 2025 SP0 and later

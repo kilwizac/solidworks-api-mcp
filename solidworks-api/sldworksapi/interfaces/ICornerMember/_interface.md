@@ -1,24 +1,27 @@
 ---
 type: interface
 interface: ICornerMember
-inherits: null
-description: Allows access to a corner member of a complex or two member structure system corner treatment feature.
-member_count: 3
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - GetUnderlyingMemberFeature
-  - TrimOrder
-  - WeldGap
+deprecated: false
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ICornerMember
 
 Allows access to a corner member of a complex or two member structure system corner treatment feature.
 
-## Common Members
+## Availability
 
-- `GetUnderlyingMemberFeature`
-- `TrimOrder`
-- `WeldGap`
+SOLIDWORKS 2023 SP0 and later
+
+## Examples
+
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)
+
+## Accessors
+
+- `IComplexCornerTreatmentFeatureData.GetBodyTrimMembers`
+- `IComplexCornerTreatmentFeatureData.GetPlanarTrimMembers`
+- `IComplexCornerTreatmentFeatureData.GetTrimToolMember`
+- `ITwoMemberCornerTreatmentFeatureData.GetCornerGroupMembers`

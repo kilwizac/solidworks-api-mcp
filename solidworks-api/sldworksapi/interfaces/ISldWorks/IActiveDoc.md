@@ -3,23 +3,10 @@ type: property
 interface: ISldWorks
 member: IActiveDoc
 returns: ModelDoc
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - iactivedoc
-  - isldworks
-  - sld
-  - works
-  - active
-  - doc
-  - model
+categories: [core, documents, ui]
 readonly: true
 ---
 
@@ -32,10 +19,3 @@ Obsolete. Superseded by ISldWorks::IActiveDoc2.
 ```csharp
 ModelDoc IActiveDoc {get;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

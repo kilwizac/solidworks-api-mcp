@@ -3,22 +3,10 @@ type: method
 interface: IStructureSystemSplitMember
 member: GetSplitReferenceObjectTypes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getsplitreferenceobjecttypes
-  - istructuresystemsplitmember
-  - structure
-  - split
-  - member
-  - reference
-  - object
-  - types
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IStructureSystemSplitMember.GetSplitReferenceObjectTypes
@@ -30,21 +18,20 @@ Gets the types of split member references.
 ```csharp
 System.Object GetSplitReferenceObjectTypes()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of types of split member references as defined by swSelectType_e : swSelFACES swSelDATUMPLANES swSelADVSTRUCTMEMBER
+Array of types of split member references as defined by swSelectType_e:
+- swSelFACES
+- swSelDATUMPLANES
+- swSelADVSTRUCTMEMBER
 
 ## Remarks
 
-This method is valid only if
-IStructureSystemSplitMember::MemberType
-is set to
-swStructureSplitMemberType_e
-.swStructureSplitMember_Reference.
-The array returned by this method maps one-to-one and onto with the array returned by
-IStructureSystemSplitMember::GetSplitReferences
-.
+This method is valid only if IStructureSystemSplitMember::MemberType is set to swStructureSplitMemberType_e.swStructureSplitMember_Reference.
+
+The array returned by this method maps one-to-one and onto with the array returned by IStructureSystemSplitMember::GetSplitReferences.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

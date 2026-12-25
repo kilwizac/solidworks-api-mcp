@@ -3,22 +3,10 @@ type: method
 interface: IDragArrowManipulator
 member: Update
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IDragArrowManipulator.Length
-  - IDragArrowManipulator.LengthOppositeDirection
-keywords:
-  - update
-  - idragarrowmanipulator
-  - drag
-  - arrow
-  - manipulator
-  - boolean
+since_version: 2007 SP0
+categories: [ui]
 ---
 
 # IDragArrowManipulator.Update
@@ -30,9 +18,6 @@ Displays a handle after having modified the length of the handle.
 ```csharp
 System.Boolean Update()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,15 +25,15 @@ True if the length of the handle was updated, false if not
 
 ## Remarks
 
-To change the length of a handle, use
-IDragArrowManipulator::Length
-or
-IDragArrowManipulator::LengthOppositeDirection
-, then use this method to see display the modified handle in the graphics area.
+To change the length of a handle, use IDragArrowManipulator::Length or IDragArrowManipulator::LengthOppositeDirection, then use this method to see display the modified handle in the graphics area.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- IDragArrowManipulator (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDragArrowManipulator)
+- [IDragArrowManipulator](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDragArrowManipulator.html)
 
 ## See Also
 

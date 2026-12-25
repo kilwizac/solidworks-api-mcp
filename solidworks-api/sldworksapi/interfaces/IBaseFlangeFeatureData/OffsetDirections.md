@@ -3,24 +3,11 @@ type: property
 interface: IBaseFlangeFeatureData
 member: OffsetDirections
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - offsetdirections
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - offset
-  - directions
-  - int32
-readonly: null
+since_version: 2001 SP2
+categories: [features]
+readonly: false
 ---
 
 # IBaseFlangeFeatureData.OffsetDirections
@@ -32,14 +19,15 @@ Gets or sets the number of offset directions for this base flange feature.
 ```csharp
 System.Int32 OffsetDirections {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of offset directions
 
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
+
 ## Examples
 
-- IBaseFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData)
+- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)

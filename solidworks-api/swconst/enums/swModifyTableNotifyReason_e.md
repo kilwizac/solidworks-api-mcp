@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swModifyTableNotifyReason_e
-description: Notification reason codes for modifying tables.
-member_count: 18
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 18
+categories: [constants]
 ---
 
 # swModifyTableNotifyReason_e

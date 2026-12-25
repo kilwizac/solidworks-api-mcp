@@ -3,23 +3,10 @@ type: method
 interface: ISurface
 member: IsSwept
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-related:
-  - IModeler.CreateSweptSurface
-  - IModeler.ICreateSweptSurface
-keywords:
-  - surface
-  - see
-  - also
-  - isurface
-  - swept
-  - isswept
-  - boolean
+categories: [documents]
 ---
 
 # ISurface.IsSwept
@@ -31,9 +18,6 @@ Gets whether the surface is swept.
 ```csharp
 System.Boolean IsSwept()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

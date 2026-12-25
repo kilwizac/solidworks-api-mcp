@@ -3,44 +3,33 @@ type: property
 interface: IPMIFrameData
 member: GeometricCharacteristic
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - geometriccharacteristic
-  - ipmiframedata
-  - ipmi
-  - frame
-  - data
-  - geometric
-  - characteristic
-  - int32
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIFrameData.GeometricCharacteristic
 
 Gets the geometric characteristic of this Gtol frame.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Int32 GeometricCharacteristic {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Geometric characteristic as defined in swGeometricCharacteristic_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

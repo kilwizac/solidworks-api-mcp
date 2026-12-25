@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swOrdDimEndSymbol_e
-description: Ordinate dimension end symbols.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swOrdDimEndSymbol_e

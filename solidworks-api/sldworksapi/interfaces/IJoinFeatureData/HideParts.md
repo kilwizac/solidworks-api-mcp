@@ -3,29 +3,11 @@ type: property
 interface: IJoinFeatureData
 member: HideParts
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - joined
-  - parts
-  - see
-  - also
-  - ijoinfeaturedata
-  - hide
-  - show
-  - components
-  - hideparts
-  - join
-  - feature
-  - data
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IJoinFeatureData.HideParts
@@ -37,10 +19,11 @@ Gets or sets whether the original components are hidden after joined.
 ```csharp
 System.Boolean HideParts {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the original components are hidden after joined, false to not
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

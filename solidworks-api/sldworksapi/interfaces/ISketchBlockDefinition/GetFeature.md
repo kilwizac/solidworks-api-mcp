@@ -3,27 +3,10 @@ type: method
 interface: ISketchBlockDefinition
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - feature
-  - ifeature
-  - getfeature
-  - sketch
-  - block
-  - definition
+since_version: 2007 SP0
+categories: [features, sketches]
 ---
 
 # ISketchBlockDefinition.GetFeature
@@ -35,10 +18,11 @@ Gets the feature for this block definition.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Feature
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

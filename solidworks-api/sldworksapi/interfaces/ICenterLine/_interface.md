@@ -1,22 +1,29 @@
 ---
 type: interface
 interface: ICenterLine
-inherits: null
-description: Allows access to a centerline.
-member_count: 2
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - GetAnnotation
-  - GetNext
+deprecated: false
+since_version: unknown
+categories: [dimensions]
 ---
 
 # ICenterLine
 
 Allows access to a centerline.
 
-## Common Members
+## Examples
 
-- `GetAnnotation`
-- `GetNext`
+- [Get Centerlines in Drawing (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Centerlines_in_Drawing_Example_CSharp.htm)
+- [Get Centerlines in Drawing (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Centerlines_in_Drawing_Example_VBNET.htm)
+- [Get Centerlines in Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Centerlines_in_Drawing_Example_VB.htm)
+
+## Accessors
+
+- `IAngleMateFeatureData.EntitiesToMate`
+- `ICenterLine.GetNext`
+- `ICoincidentMateFeatureData.EntitiesToMate`
+- `IDrawingDoc.InsertCenterLine2`
+- `IRackPinionMateFeatureData.EntitiesToMate`
+- `IView.GetFirstCenterLine`
+- `IView.GetCenterLines`
+- `IView.IGetCenterLines`

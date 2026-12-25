@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCheckOutOfDate_e
-description: Check for out-of-date lightweight components options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCheckOutOfDate_e

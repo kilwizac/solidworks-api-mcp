@@ -3,24 +3,11 @@ type: property
 interface: ISimpleFilletFeatureData
 member: RoundCorners
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - roundcorners
-  - isimplefilletfeaturedata
-  - simple
-  - fillet
-  - feature
-  - data
-  - round
-  - corners
-  - boolean
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # ISimpleFilletFeatureData.RoundCorners
@@ -32,10 +19,3 @@ Obsolete. Superseded by ISimpleFilletFeatureData2::RoundCorners.
 ```csharp
 System.Boolean RoundCorners {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

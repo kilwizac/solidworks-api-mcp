@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: IHemFeatureData
-inherits: null
-description: Allows access to a hem feature.
-member_count: 18
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Angle
-  - BendPosition
-  - Edges
-  - GapDistance
-  - GetCustomBendAllowance
-  - GetEdgesCount
-  - IAccessSelections
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IHemFeatureData
 
 Allows access to a hem feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Angle`
-- `BendPosition`
-- `Edges`
-- `GapDistance`
-- `GetCustomBendAllowance`
-- `GetEdgesCount`
-- `IAccessSelections`
+- [Insert Sheet Metal Hem (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Sheet_Metal_Hem_Example_VB.htm)
+- [Insert Sheet Metal Hem (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Sheet_Metal_Hem_Example_VBNET.htm)
+- [Insert Sheet Metal Hem (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Sheet_Metal_Hem_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertSheetMetalHem`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

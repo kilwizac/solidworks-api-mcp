@@ -3,23 +3,11 @@ type: property
 interface: ILayer
 member: Color
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - color
-  - layers
-  - ilayer
-  - layer
-  - int32
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 1999
+categories: [drawings]
+readonly: false
 ---
 
 # ILayer.Color
@@ -31,16 +19,17 @@ Gets and sets the line color for this layer.
 ```csharp
 System.Int32 Color {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 COLORREF value for the color
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Get Layers (C#) (Get_Layers_Example_CSharp.htm)
-- Get Layers (VB.NET) (Get_Layers_Example_VBNET.htm)
-- Get Layers (VBA) (Get_Layers_Example_VB.htm)
+- [Get Layers (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_CSharp.htm)
+- [Get Layers (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VBNET.htm)
+- [Get Layers (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VB.htm)

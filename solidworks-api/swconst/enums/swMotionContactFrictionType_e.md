@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMotionContactFrictionType_e
-description: Motion Study contact friction types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMotionContactFrictionType_e

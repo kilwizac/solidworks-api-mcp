@@ -1,17 +1,14 @@
 ---
 type: enum
 name: swAssemblyLoadComponents_e
-description: Tools &gt; System Options &gt; Performance &gt; Assembly loading.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swAssemblyLoadComponents_e
 
-Tools &gt; System Options &gt; Performance &gt; Assembly loading.
+Tools > System Options > Performance > Assembly loading.
 
 ## Values
 

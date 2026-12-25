@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBOMConfigurationCreationErrors_e
-description: BOM table configuration creation errors.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swBOMConfigurationCreationErrors_e

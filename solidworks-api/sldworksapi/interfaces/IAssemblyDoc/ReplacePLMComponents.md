@@ -3,86 +3,22 @@ type: method
 interface: IAssemblyDoc
 member: ReplacePLMComponents
 returns: System.Boolean
-parameters:
-  -
-    name: PLMID
-    type: System.String
-    description: Unique ID of a replacement component in the collaboration space
-  -
-    name: ConfigName
-    type: System.String
-    description: Name of a configuration (Physical Product) in the replacement component; an empty string indicates the default configuration of the replacement component
-  -
-    name: ReplaceAllInstance
-    type: System.Boolean
-    description: True to replace all instances of the selected components with the replacement component, false to not
-  -
-    name: UseConfigChoice
-    type: System.Int32
-    description: Configuration to use as defined in swReplaceComponentsConfiguration_e
-  -
-    name: ReAttachMates
-    type: System.Boolean
-    description: True to reattach any existing mates to the replacement component, false to not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - IAssemblyDoc.AddPLMComponent
-keywords:
-  - solidworks
-  - connected
-  - 3dexperience
-  - replaceplmcomponents
-  - iassemblydoc
-  - assembly
-  - doc
-  - replace
-  - plm
-  - components
-  - plmid
-  - string
-  - config
-  - name
-  - all
-  - instance
-  - boolean
-  - use
-  - choice
-  - int32
-  - re
-  - attach
-  - mates
+since_version: 2022 SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.ReplacePLMComponents
 
-Replaces a selected SOLIDWORKS Design Augmented component in this assembly with the specified component from a 3DEXPERIENCE collaborative space.
+Replaces a selected SOLIDWORKS Design connected to the 3DEXPERIENCE platform component in this assembly with the specified component from a 3DEXPERIENCE collaborative space.
 
 ## Signature
 
 ```csharp
-System.Boolean ReplacePLMComponents( 
-   System.String
-PLMID
-,
-   System.String
-ConfigName
-,
-   System.Boolean
-ReplaceAllInstance
-,
-   System.Int32
-UseConfigChoice
-,
-   System.Boolean
-ReAttachMates
-)
+System.Boolean ReplacePLMComponents(System.String PLMID, System.String ConfigName, System.Boolean ReplaceAllInstance, System.Int32 UseConfigChoice, System.Boolean ReAttachMates)
 ```
+
 ## Parameters
 
 - `PLMID` (System.String): Unique ID of a replacement component in the collaboration space
@@ -98,6 +34,10 @@ True if the selected component is replaced, false if not
 ## Remarks
 
 Before calling this method, save any components that have been modified in this assembly. This method closes any open component files without saving modifications.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## See Also
 

@@ -3,35 +3,10 @@ type: method
 interface: IFlatPatternFeatureData
 member: GetBreakCorners
 returns: System.Boolean
-parameters:
-  -
-    name: PFeat
-    type: Feature
-    description: Flat-Pattern feature object
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBreakCornerFeatureData
-  - IFlatPatternFeatureData.BreakCornerRadius
-  - IFlatPatternFeatureData.BreakCornerType
-  - IFlatPatternFeatureData.SetBreakCorners
-keywords:
-  - break
-  - corners
-  - see
-  - ibreakcornerfeaturedata
-  - corner
-  - getbreakcorners
-  - iflatpatternfeaturedata
-  - flat
-  - pattern
-  - feature
-  - data
-  - feat
-  - boolean
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IFlatPatternFeatureData.GetBreakCorners
@@ -41,11 +16,9 @@ Gets whether to add break corners to the Flat-Pattern feature.
 ## Signature
 
 ```csharp
-System.Boolean GetBreakCorners( 
-   out Feature
-PFeat
-)
+System.Boolean GetBreakCorners(out Feature PFeat)
 ```
+
 ## Parameters
 
 - `PFeat` (Feature): Flat-Pattern feature object
@@ -54,9 +27,13 @@ PFeat
 
 True to add break corners, false to not
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## See Also
 
-- `IBreakCornerFeatureData`
+- `IFlatPatternFeatureData.SetBreakCorners`
 - `IFlatPatternFeatureData.BreakCornerRadius`
 - `IFlatPatternFeatureData.BreakCornerType`
-- `IFlatPatternFeatureData.SetBreakCorners`
+- `IBreakCornerFeatureData`

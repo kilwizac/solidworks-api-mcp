@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: WidthMirror
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - widthmirror
-  - irendermaterial
-  - render
-  - material
-  - width
-  - mirror
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.WidthMirror
@@ -30,9 +19,6 @@ Gets or sets whether to flip the appearance texture about the selected direction
 ```csharp
 System.Boolean WidthMirror {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,6 +26,8 @@ True to flip the appearance texture about the selected direction horizontally, f
 
 ## Remarks
 
-Call
-IRenderMaterial::HeightMirror
-to flip the appearance texture about the selected direction vertically.
+Call IRenderMaterial::HeightMirror to flip the appearance texture about the selected direction vertically.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

@@ -3,27 +3,11 @@ type: property
 interface: IMiterFlangeFeatureData
 member: UsePositionTrimSideBends
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - usepositiontrimsidebends
-  - imiterflangefeaturedata
-  - miter
-  - flange
-  - feature
-  - data
-  - use
-  - position
-  - trim
-  - side
-  - bends
-  - boolean
-readonly: null
+since_version: 2001 SP2
+categories: [features]
+readonly: false
 ---
 
 # IMiterFlangeFeatureData.UsePositionTrimSideBends
@@ -35,10 +19,11 @@ Gets or sets whether to remove extra material in neighboring bends for this mite
 ```csharp
 System.Boolean UsePositionTrimSideBends {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to remove extra material in neighboring bends, false to not remove material
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later

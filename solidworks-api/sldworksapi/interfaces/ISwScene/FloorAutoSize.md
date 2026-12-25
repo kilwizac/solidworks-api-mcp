@@ -3,24 +3,11 @@ type: property
 interface: ISwScene
 member: FloorAutoSize
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - floor
-  - properties
-  - floorautosize
-  - iswscene
-  - sw
-  - auto
-  - size
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISwScene.FloorAutoSize
@@ -32,14 +19,15 @@ Gets or sets whether to resize the scene floor based on the model bounding box.
 ```csharp
 System.Boolean FloorAutoSize {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to resize the scene floor based on the model bounding box, false to manually specify the width, depth, and rotation of the scene floor
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- ISwScene (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene)
+- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)

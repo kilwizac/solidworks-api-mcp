@@ -3,28 +3,10 @@ type: property
 interface: IMateInPlace
 member: Component
 returns: Component2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - inplace
-  - mates
-  - component
-  - imateinplace
-  - mate
-  - place
-  - component2
-  - names
-  - types
-  - vba
+since_version: 2004 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -37,9 +19,6 @@ Gets the component for this Inplace mate.
 ```csharp
 Component2 Component {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,10 +26,12 @@ Component
 
 ## Remarks
 
-The component instance tree of a subassembly is not loaded because a subassembly does not have a view of its own. Thus, this property returns NULL if the
-Inplace
-mate is in a subassembly.
+The component instance tree of a subassembly is not loaded because a subassembly does not have a view of its own. Thus, this property returns NULL if the Inplace mate is in a subassembly.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- Get Component Names and Types for Inplace Mate (VBA) (Get_Component_Names_and_Types_for_Inplace_Mate_Example_VB.htm)
+- [Get Component Names and Types for Inplace Mate (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Component_Names_and_Types_for_Inplace_Mate_Example_VB.htm)

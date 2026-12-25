@@ -3,23 +3,10 @@ type: method
 interface: IFeatureManager
 member: InsertDeleteBody
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IDeleteBodyFeatureData
-keywords:
-  - insertdeletebody
-  - ifeaturemanager
-  - feature
-  - manager
-  - insert
-  - delete
-  - body
+since_version: 2003 SP0
+categories: [features, geometry]
 ---
 
 # IFeatureManager.InsertDeleteBody
@@ -31,13 +18,14 @@ Obsolete. Superseded by IFeatureManager::InsertDeleteBody2.
 ```csharp
 Feature InsertDeleteBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IFeature object
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

@@ -3,32 +3,10 @@ type: method
 interface: IModelDoc2
 member: DeleteBkgImage
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.GetSceneBkgDIB
-  - IModelDoc2.InsertBkgImage
-  - IModelDoc2.SceneBkgImageFileName
-  - IModelDoc2.SetSceneBkgDIB
-  - IModelDocExtension.GetSceneBkgDIBx64
-  - IModelDocExtension.SetSceneBkgDIBx64
-keywords:
-  - background
-  - image
-  - scene
-  - deletebkgimage
-  - imodeldoc2
-  - model
-  - doc2
-  - delete
-  - bkg
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.DeleteBkgImage
@@ -40,19 +18,16 @@ Deletes any background image.
 ```csharp
 void DeleteBkgImage()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IModelDoc2.GetSceneBkgDIB`
 - `IModelDoc2.InsertBkgImage`
-- `IModelDoc2.SceneBkgImageFileName`
 - `IModelDoc2.SetSceneBkgDIB`
+- `IModelDoc2.SceneBkgImageFileName`
+- `IModelDoc2.GetSceneBkgDIB`
 - `IModelDocExtension.GetSceneBkgDIBx64`
 - `IModelDocExtension.SetSceneBkgDIBx64`

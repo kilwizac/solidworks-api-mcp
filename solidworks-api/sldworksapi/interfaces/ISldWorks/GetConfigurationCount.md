@@ -3,43 +3,10 @@ type: method
 interface: ISldWorks
 member: GetConfigurationCount
 returns: System.Int32
-parameters:
-  -
-    name: FilePathName
-    type: System.String
-    description: Path and file name for the SOLIDWORKS document
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IConfiguration
-  - IConfigurationManager
-  - ISldWorks.GetActiveConfigurationName
-  - ISldWorks.GetConfigurationNames
-  - ISldWorks.IGetConfigurationNames
-keywords:
-  - configuration
-  - see
-  - also
-  - iconfiguration
-  - number
-  - getconfigurationcount
-  - isldworks
-  - sld
-  - works
-  - count
-  - file
-  - path
-  - name
-  - string
-  - int32
-  - work
-  - configurations
-  - vba
+since_version: 2003 SP1
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetConfigurationCount
@@ -49,11 +16,9 @@ Gets the number of configurations in the SOLIDWORKS document, whether the docume
 ## Signature
 
 ```csharp
-System.Int32 GetConfigurationCount( 
-   System.String
-FilePathName
-)
+System.Int32 GetConfigurationCount(System.String FilePathName)
 ```
+
 ## Parameters
 
 - `FilePathName` (System.String): Path and file name for the SOLIDWORKS document
@@ -64,18 +29,20 @@ Number of configurations in SOLIDWORKS document
 
 ## Remarks
 
-Call this method before calling
-ISldWorks::IGetConfigurationNames
-to get the size of the array for that method.
+Call this method before calling ISldWorks::IGetConfigurationNames to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2003 SP1 and later
 
 ## Examples
 
-- Work With Configurations (VBA) (Work_with_Configurations_Example_VB.htm)
+- [Work With Configurations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Work_with_Configurations_Example_VB.htm)
 
 ## See Also
 
-- `IConfiguration`
-- `IConfigurationManager`
-- `ISldWorks.GetActiveConfigurationName`
 - `ISldWorks.GetConfigurationNames`
 - `ISldWorks.IGetConfigurationNames`
+- `ISldWorks.GetActiveConfigurationName`
+- `IConfiguration`
+- `IConfigurationManager`

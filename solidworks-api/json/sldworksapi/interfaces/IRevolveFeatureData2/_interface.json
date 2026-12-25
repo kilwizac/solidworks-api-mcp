@@ -1,35 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRevolveFeatureData2",
-    "inherits": null,
-    "description": "Allows access to a revolve feature.",
-    "member_count": 28,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AssemblyFeatureScope",
-      "AutoSelect",
-      "AutoSelectComponents",
-      "Axis",
-      "Contours",
-      "FeatureScope",
-      "FeatureScopeBodies"
-    ]
-  },
-  "title": "IRevolveFeatureData2",
-  "description": "Allows access to a revolve feature.",
-  "common_members": [
-    "AccessSelections",
-    "AssemblyFeatureScope",
-    "AutoSelect",
-    "AutoSelectComponents",
-    "Axis",
-    "Contours",
-    "FeatureScope",
-    "FeatureScopeBodies"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRevolveFeatureData2",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IRevolveFeatureData2",
+ "description": "Allows access to a revolve feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create 360-degree Revolve Feature (VBA)",
+   "href": "Create_360-degree_Revolve_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Create 360-degree Revolve Feature (VB.NET)",
+   "href": "Create_360-degree_Revolve_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create 360-degree Revolve Feature (C#)",
+   "href": "Create_360-degree_Revolve_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.FeatureRevolve",
+  "IFeatureManager.FeatureRevolveCut2",
+  "IFeatureManager.FeatureRevolveThin",
+  "IFeatureManager.FeatureRevolveThinCut"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

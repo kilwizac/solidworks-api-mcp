@@ -1,0 +1,28 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertTolerance",
+  "member": "IGetPrimaryDatumModifiers",
+  "returns": "swDimXpertMaterialConditionModifier_e",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IDimXpertTolerance.IGetPrimaryDatumModifiers",
+ "description": "Gets all of the primary datum modifiers in this DimXpert geometric tolerance annotation.",
+ "signature": "swDimXpertMaterialConditionModifier_e IGetPrimaryDatumModifiers(System.Int32 Count)",
+ "parameters": [
+  {
+   "name": "Count",
+   "type": "System.Int32",
+   "description": "Number of primary datum modifiers"
+  }
+ ],
+ "returns": "in-process, unmanaged C++: Pointer to an array of integers VBA, VB.NET, C#, and C++/CLI: Not supported",
+ "remarks": "See In-process Methods for details about this type of method.\n\nBefore calling this method, call IDimXpertTolerance::GetPrimaryDatumCount to get the value for the Count parameter.\n\nThe members of the array returned by this method map to the members of the array returned by IGetDimXpertTolerance::IGetPrimaryDatums.",
+ "examples": [],
+ "related": []
+}

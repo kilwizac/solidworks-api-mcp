@@ -3,22 +3,10 @@ type: property
 interface: IAdvancedSaveAsOptions
 member: OverrideDefaults
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-related: []
-keywords:
-  - overridedefaults
-  - iadvancedsaveasoptions
-  - advanced
-  - save
-  - options
-  - override
-  - defaults
-  - boolean
+since_version: 2020 SP2
+categories: [file-io]
 readonly: false
 ---
 
@@ -31,10 +19,11 @@ Sets whether to override defaults only when saving an assembly as a part.
 ```csharp
 System.Boolean OverrideDefaults {set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to override defaults, false to not
+
+## Availability
+
+SOLIDWORKS 2020 SP2 and later

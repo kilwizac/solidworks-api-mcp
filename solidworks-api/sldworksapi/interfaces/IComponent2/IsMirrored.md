@@ -3,25 +3,10 @@ type: method
 interface: IComponent2
 member: IsMirrored
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IAssemblyDoc.MirrorComponents3
-  - IPartDoc.IsMirrored
-keywords:
-  - mirror
-  - components
-  - see
-  - also
-  - icomponent2
-  - ismirrored
-  - component2
-  - mirrored
-  - boolean
+since_version: 2008 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.IsMirrored
@@ -33,15 +18,16 @@ Gets whether this component is mirrored.
 ```csharp
 System.Boolean IsMirrored()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the component is mirrored, false if not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
-- `IAssemblyDoc.MirrorComponents3`
 - `IPartDoc.IsMirrored`
+- `IAssemblyDoc.MirrorComponents3`

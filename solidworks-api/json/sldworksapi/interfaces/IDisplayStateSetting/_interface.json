@@ -1,35 +1,45 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDisplayStateSetting",
-    "inherits": null,
-    "description": "Allows access to display state settings.",
-    "member_count": 11,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Entities",
-      "GetEntityCount",
-      "GetNameCount",
-      "IGetEntities",
-      "IGetNames",
-      "ISetEntities",
-      "ISetNames",
-      "Names"
-    ]
-  },
-  "title": "IDisplayStateSetting",
-  "description": "Allows access to display state settings.",
-  "common_members": [
-    "Entities",
-    "GetEntityCount",
-    "GetNameCount",
-    "IGetEntities",
-    "IGetNames",
-    "ISetEntities",
-    "ISetNames",
-    "Names"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDisplayStateSetting",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IDisplayStateSetting",
+ "description": "Allows access to display state settings.",
+ "remarks": "After accessing this interface:\n1. Call IDisplayStateSetting::Names or IDisplayStateSetting::ISetNames to specify the display states.\n2. Call IDisplayStateSetting::Entities or IDisplayStateSetting::ISetEntities to specify the entities.\n3. Call IDisplayStateSetting::Option to specify the display state scope of the setting.\n4. Get or set one or more of the following properties for the specified display states, entities, and scope:\n   - IModelDocExtension::DisplayMode\n   - IModelDocExtension::Transparency\n   - IModelDocExtension::Visibility\n5. Call IModelDocExtension::GetAppearanceSetting to obtain an IAppearanceSetting object.\n6. Set the properties in the IAppearanceSetting object.\n7. Get or set the material properties for the specified display states, entities, and scope using IModelDocExtension::DisplayStateSpecMaterialPropertyValues.",
+ "examples": [
+  {
+   "title": "Get Display State Settings (VBA)",
+   "href": "Get_Display_State_Settings_Example_VB.htm"
+  },
+  {
+   "title": "Get Display State Settings (VB.NET)",
+   "href": "Get_Display_State_Settings_VBNET.htm"
+  },
+  {
+   "title": "Get Display State Settings (C#)",
+   "href": "Get_Display_State_Settings_CSharp.htm"
+  },
+  {
+   "title": "Change Color of Component in Specific Display State (C#)",
+   "href": "Change_Color_of_Component_in_Specific_Display_State_Example_CSharp.htm"
+  },
+  {
+   "title": "Change Color of Component in Specific Display State (VB.NET)",
+   "href": "Change_Color_of_Component_in_Specific_Display_State_Example_VBNET.htm"
+  },
+  {
+   "title": "Change Color of Component in Specific Display State (VBA)",
+   "href": "Change_Color_of_Component_in_Specific_Display_State_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IModelDocExtension.GetDisplayStateSetting"
+ ]
 }

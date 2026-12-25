@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLinkString
-description: Types of links for errors and trouble-shooting bubbles.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swLinkString

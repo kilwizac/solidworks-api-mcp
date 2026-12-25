@@ -3,23 +3,10 @@ type: method
 interface: ISketchPicture
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - feature
-  - see
-  - also
-  - ifeature
-  - sketch
-  - picture
-  - getfeature
-  - isketchpicture
+since_version: 2008 SP0
+categories: [features, sketches]
 ---
 
 # ISketchPicture.GetFeature
@@ -31,10 +18,11 @@ Gets the feature associated with this sketch picture.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Feature
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

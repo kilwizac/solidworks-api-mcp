@@ -3,30 +3,10 @@ type: method
 interface: IRevisionTableAnnotation
 member: GetRevisionSymbols
 returns: System.Object
-parameters:
-  -
-    name: RevisionId
-    type: System.Int32
-    description: Revision ID
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IRevisionTableAnnotation.CurrentRevision
-  - IRevisionTableAnnotation.GetRevisionSymbolCount
-  - IRevisionTableAnnotation.IGetRevisionSymbols
-keywords:
-  - getrevisionsymbols
-  - irevisiontableannotation
-  - revision
-  - table
-  - annotation
-  - symbols
-  - id
-  - int32
-  - object
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # IRevisionTableAnnotation.GetRevisionSymbols
@@ -36,11 +16,9 @@ Gets the revision symbols associated with the specified revision ID.
 ## Signature
 
 ```csharp
-System.Object GetRevisionSymbols( 
-   System.Int32
-RevisionId
-)
+System.Object GetRevisionSymbols(System.Int32 RevisionId)
 ```
+
 ## Parameters
 
 - `RevisionId` (System.Int32): Revision ID
@@ -49,8 +27,12 @@ RevisionId
 
 Array of revision symbols
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
-- `IRevisionTableAnnotation.CurrentRevision`
 - `IRevisionTableAnnotation.GetRevisionSymbolCount`
 - `IRevisionTableAnnotation.IGetRevisionSymbols`
+- `IRevisionTableAnnotation.CurrentRevision`

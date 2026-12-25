@@ -1,53 +1,33 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ILocalLinearPatternFeatureData",
-    "member": "D2Spacing",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ILocalLinearPatternFeatureData.D2Axis",
-      "ILocalLinearPatternFeatureData.D2ReverseDirection",
-      "ILocalLinearPatternFeatureData.D2TotalInstances",
-      "ILocalLinearPatternFeatureData.GetD2AxisType"
-    ],
-    "keywords": [
-      "d2spacing",
-      "ilocallinearpatternfeaturedata",
-      "local",
-      "linear",
-      "pattern",
-      "feature",
-      "data",
-      "d2",
-      "spacing",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "ILocalLinearPatternFeatureData.D2Spacing",
-  "description": "Gets the spacing between pattern instances in Direction 2 in this bidirectional linear component pattern feature.",
-  "signature": "System.Double D2Spacing {get; set;}",
-  "parameters": [],
-  "returns": "Distance in meters between pattern instances in Direction 2",
-  "remarks": "See\nAccessing Selections that Define Features\nfor additional details on using this property.",
-  "examples": [
-    {
-      "title": "ILocalLinearPatternFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILocalLinearPatternFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ILocalLinearPatternFeatureData",
+  "member": "D2Spacing",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP2",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ILocalLinearPatternFeatureData.D2Axis",
-    "ILocalLinearPatternFeatureData.D2ReverseDirection",
-    "ILocalLinearPatternFeatureData.D2TotalInstances",
-    "ILocalLinearPatternFeatureData.GetD2AxisType"
-  ]
+  "readonly": false
+ },
+ "title": "ILocalLinearPatternFeatureData.D2Spacing",
+ "description": "Gets the spacing between pattern instances in Direction 2 in this bidirectional linear component pattern feature.",
+ "signature": "System.Double D2Spacing {get; set;}",
+ "parameters": [],
+ "returns": "Distance in meters between pattern instances in Direction 2",
+ "remarks": "See Accessing Selections that Define Features for additional details on using this property.",
+ "examples": [
+  {
+   "title": "ILocalLinearPatternFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILocalLinearPatternFeatureData.html"
+  }
+ ],
+ "related": [
+  "ILocalLinearPatternFeatureData.GetD2AxisType",
+  "ILocalLinearPatternFeatureData.D2Axis",
+  "ILocalLinearPatternFeatureData.D2ReverseDirection",
+  "ILocalLinearPatternFeatureData.D2TotalInstances"
+ ]
 }

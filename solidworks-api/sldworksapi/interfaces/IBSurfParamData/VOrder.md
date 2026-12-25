@@ -3,29 +3,10 @@ type: property
 interface: IBSurfParamData
 member: VOrder
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IBSurfParamData.UOrder
-keywords:
-  - vorder
-  - ibsurfparamdata
-  - ib
-  - surf
-  - param
-  - data
-  - order
-  - int32
-  - spline
-  - surface
-  - parameterization
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -38,19 +19,20 @@ Gets the order of the surface in the V direction.
 ```csharp
 System.Int32 VOrder {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Order in the V direction
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Get B-Spline Surface Parameterization Data (C#) (Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm)
-- Get B-Spline Surface Parameterization Data (VB.NET) (Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm)
-- Get B-Spline Surface Parameterization Data (VBA) (Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm)
+- [Get B-Spline Surface Parameterization Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm)
+- [Get B-Spline Surface Parameterization Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm)
+- [Get B-Spline Surface Parameterization Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm)
 
 ## See Also
 

@@ -1,35 +1,60 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMBD3DPdfData",
-    "inherits": null,
-    "description": "Gains access to the details for publishing a SOLIDWORKS MBD 3D PDF.",
-    "member_count": 20,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Accuracy",
-      "CompressLossyTessellation",
-      "CreateAttachSTEP242",
-      "ExcludeFromAnnotationView",
-      "FilePath",
-      "GetAttachments",
-      "GetBomAreaCount",
-      "GetImportedNotes"
-    ]
-  },
-  "title": "IMBD3DPdfData",
-  "description": "Gains access to the details for publishing a SOLIDWORKS MBD 3D PDF.",
-  "common_members": [
-    "Accuracy",
-    "CompressLossyTessellation",
-    "CreateAttachSTEP242",
-    "ExcludeFromAnnotationView",
-    "FilePath",
-    "GetAttachments",
-    "GetBomAreaCount",
-    "GetImportedNotes"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMBD3DPdfData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IMBD3DPdfData",
+ "description": "Gains access to the details for publishing a SOLIDWORKS MBD 3D PDF.",
+ "remarks": "SOLIDWORKS Model Based Definition (MBD) is an integrated drawingless manufacturing solution for SOLIDWORKS.\n\nThis interface and its methods and properties require that the SOLDWORKS MBD add-in be loaded. (ISldWorks::LoadAddIn)\n\nThe MBD3DPdfData object corresponds to the SOLIDWORKS MBD Publish to 3D PDF PropertyManager page.\n\nTypical steps for generating a SOLIDWORKS MBD 3D PDF using the SOLIDWORKS API are:\n1. Get the MBD3DPdfData object using IModelDocExtension::GetMBD3DPdfData.\n2. Set the path and file name of the SOLIDWORKS MBD 3D PDF theme using IMBD3DPdfData::ThemeName.\n3. Get standard and custom views using IMBD3DPdfData::GetStandardViews and IMBD3DPdfData::GetMoreViews.\n4. Set standard and custom views using IMBD3DPdfData::SetStandardViews and IMBD3DPdfData::SetMoreViews.\n5. Get and set text and custom properties in the theme using IMBD3DPdfData::GetTextCustomProperties and ITextAndCustomProperty.\n6. Set the path for the SOLIDWORKS MBD 3D PDF using IMBD3DPdfData::FilePath.\n7. Generate the SOLIDWORKS MBD 3D PDF using IModelDocExtension::PublishTo3DPDF.\n\nSee the SOLIDWORKS Help for details about MBD.",
+ "examples": [
+  {
+   "title": "Publish Text and Custom Properties from Theme to MBD 3D PDF (C#)",
+   "href": "Publish_Text_and_Custom_Properties_from_Theme_to_MBD_3D_PDF_Example_CSharp.htm"
+  },
+  {
+   "title": "Publish Text and Custom Properties from Theme to MBD 3D PDF (VB.NET)",
+   "href": "Publish_Text_and_Custom_Properties_from_Theme_to_MBD_3D_PDF_Example_VBNET.htm"
+  },
+  {
+   "title": "Publish Text and Custom Properties from Theme to MBD 3D PDF (VBA)",
+   "href": "Publish_Text_and_Custom_Properties_from_Theme_to_MBD_3D_PDF_Example_VB.htm"
+  },
+  {
+   "title": "Export BOM's Second Column to BOM Table Area (C#)",
+   "href": "Export_BOM's_Second_Column_to_BOM_Table_Area_Example_CSharp.htm"
+  },
+  {
+   "title": "Export BOM's Second Column to BOM Table Area (VB.NET)",
+   "href": "Export_BOM's_Second_Column_to_BOM_Table_Area_Example_VBNET.htm"
+  },
+  {
+   "title": "Export BOM's Second Column to BOM Table Area (VBA)",
+   "href": "Export_BOM's_Second_Column_to_BOM_Table_Area_Example_VB.htm"
+  },
+  {
+   "title": "Fire Notification When Publishing Part to MBD 3D PDF (VB.NET)",
+   "href": "Fire_Notification_When_Publishing_Part_to_MBD_3D_PDF_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notification When Publishing Part to MBD 3D PDF (C#)",
+   "href": "Fire_Notification_When_Publishing_Part_to_MBD_3D_PDF_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Notification When Publishing Part to MBD 3D PDF (VBA)",
+   "href": "Fire_Notification_When_Publishing_Part_to_MBD_3D_PDF_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IModelDocExtension.PublishTo3DPDF",
+  "IView3D"
+ ],
+ "accessors": [
+  "IModelDocExtension.GetMBD3DPdfData"
+ ]
 }

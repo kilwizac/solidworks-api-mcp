@@ -3,34 +3,10 @@ type: method
 interface: IBreakLine
 member: Select
 returns: System.Boolean
-parameters:
-  -
-    name: Append
-    type: System.Boolean
-    description: True appends the break line to the selection list, false replaces the selection list with this break line
-  -
-    name: Data
-    type: SelectData
-    description: Pointer to the ISelectData object
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - selections
-related: []
-keywords:
-  - select
-  - ibreakline
-  - break
-  - line
-  - append
-  - boolean
-  - data
-  - create
-  - view
-  - net
-  - vba
+since_version: 2005 SP0
+categories: [drawings, selections]
 ---
 
 # IBreakLine.Select
@@ -40,14 +16,9 @@ Selects the break line and marks it.
 ## Signature
 
 ```csharp
-System.Boolean Select( 
-   System.Boolean
-Append
-,
-   SelectData
-Data
-)
+System.Boolean Select(System.Boolean Append, SelectData Data)
 ```
+
 ## Parameters
 
 - `Append` (System.Boolean): True appends the break line to the selection list, false replaces the selection list with this break line
@@ -57,8 +28,12 @@ Data
 
 True if the selection is successful, false if not
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- Create Break View (C#) (Create_Broken_View_Example_CSharp.htm)
-- Create Break View (V.NET) (Create_Broken_View_Example_VBNET.htm)
-- Create Break View (VBA) (Create_Broken_View_Example_VB.htm)
+- [Create Break View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Broken_View_Example_CSharp.htm)
+- [Create Break View (V.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Broken_View_Example_VBNET.htm)
+- [Create Break View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Broken_View_Example_VB.htm)

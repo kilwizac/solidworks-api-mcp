@@ -3,21 +3,10 @@ type: property
 interface: ISimpleFilletFeatureData2
 member: Type
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - type
-  - isimplefilletfeaturedata2
-  - simple
-  - fillet
-  - feature
-  - data2
-  - int32
+since_version: 2001Plus SP0
+categories: [features]
 readonly: true
 ---
 
@@ -30,14 +19,15 @@ Gets the type of simple fillet feature.
 ```csharp
 System.Int32 Type {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of simple fillet feature as defined in swSimpleFilletType_e
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- ISimpleFilletFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimpleHoleFeatureData2)
+- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)

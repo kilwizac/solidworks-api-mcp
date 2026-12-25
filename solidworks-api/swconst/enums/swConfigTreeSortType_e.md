@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConfigTreeSortType_e
-description: Order in which configurations are listed in the ConfigurationManager.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swConfigTreeSortType_e

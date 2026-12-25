@@ -1,35 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IParagraphs",
-    "inherits": null,
-    "description": "Allows access to paragraphs in note annotations.",
-    "member_count": 14,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "Count",
-      "CurrentParagraph",
-      "GetBulletsAndNumbering",
-      "GetFormatting",
-      "GetIndentation",
-      "GetText",
-      "GetTextSegmentCount",
-      "GetTextSegmentFormat"
-    ]
-  },
-  "title": "IParagraphs",
-  "description": "Allows access to paragraphs in note annotations.",
-  "common_members": [
-    "Count",
-    "CurrentParagraph",
-    "GetBulletsAndNumbering",
-    "GetFormatting",
-    "GetIndentation",
-    "GetText",
-    "GetTextSegmentCount",
-    "GetTextSegmentFormat"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IParagraphs",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2016 SP0",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IParagraphs",
+ "description": "Allows access to paragraphs in note annotations.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get and Set Paragraph Properties (VBA)",
+   "href": "Get_and_Set_Paragraph_Properties_Example_VB.htm"
+  },
+  {
+   "title": "Get and Set Paragraph Properties (VB.NET)",
+   "href": "Get_and_Set_Paragraph_Properties_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Paragraph Properties (C#)",
+   "href": "Get_and_Set_Paragraph_Properties_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IAnnotation.GetParagraphs"
+ ]
 }

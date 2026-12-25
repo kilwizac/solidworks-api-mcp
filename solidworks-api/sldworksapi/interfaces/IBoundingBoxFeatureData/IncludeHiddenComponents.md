@@ -3,25 +3,11 @@ type: property
 interface: IBoundingBoxFeatureData
 member: IncludeHiddenComponents
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - includehiddencomponents
-  - iboundingboxfeaturedata
-  - bounding
-  - box
-  - feature
-  - data
-  - include
-  - hidden
-  - components
-  - boolean
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBoundingBoxFeatureData.IncludeHiddenComponents
@@ -33,10 +19,11 @@ Gets or sets whether to include hidden components in this bounding box feature.
 ```csharp
 System.Boolean IncludeHiddenComponents {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to include hidden components, false to not
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

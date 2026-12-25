@@ -1,0 +1,57 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertPart",
+  "member": "InsertPattern",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "IDimXpertPart.InsertPattern",
+ "description": "Inserts a linked, manual, or collection pattern using the selected faces.",
+ "signature": "System.Boolean InsertPattern(DimXpertDimensionOption Option, System.Int32 PatternType, System.Boolean FindAll)",
+ "parameters": [
+  {
+   "name": "Option",
+   "type": "DimXpertDimensionOption",
+   "description": "IDimXpertDimensionOption"
+  },
+  {
+   "name": "PatternType",
+   "type": "System.Int32",
+   "description": "0 = linked\n\n1 = manual\n\n2 = collection"
+  },
+  {
+   "name": "FindAll",
+   "type": "System.Boolean",
+   "description": "True to select similar faces for PatternTypes 1 and 2, false to not. (see Remarks)"
+  }
+ ],
+ "returns": "False",
+ "remarks": "Before calling this method:\n1. Call IDimXpertPart::GetDimOption to get an instance of IDimXpertDimensionOption.\n2. Set IDimXpertDimensionOption::FeatureSelectorOptions to swDimXpertFeatureSelectorOption_Default to enable the FindAll property. If IDimXpertDimensionOption::FeatureSelectorOptions is set to anything other than the default, the FindAll setting is not in force.)\n3. Populate Option with the instance of IDimXpertDimensionOption.\n4. Select the features according to PatternType:\n   1. If PatternType is linked, then select one feature to automatically select all features of the pattern.\n   2. If PatternType is manual or collection and FindAll is set to true, then select one feature to automatically select all similar features on the face.\n5. Set the selection mark for each selected feature to a unique value that is greater than 50.",
+ "examples": [
+  {
+   "title": "Get and Set Pattern (C#)",
+   "href": "Get_and_Set_Pattern_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Set Pattern (VB.NET)",
+   "href": "Get_and_Set_Pattern_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Pattern (VBA)",
+   "href": "Get_and_Set_Pattern_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IDimXpertPart.AutoDimensionScheme",
+  "IDimXpertPart.InsertBasicDimension",
+  "IDimXpertPart.InsertDatum",
+  "IDimXpertPart.InsertLocationDimension",
+  "IDimXpertPart.InsertSizeDimension"
+ ]
+}

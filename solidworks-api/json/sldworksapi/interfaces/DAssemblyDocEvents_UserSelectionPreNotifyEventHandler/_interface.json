@@ -1,19 +1,53 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_UserSelectionPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when an interactive user moves the cursor over or clicks a model view in an assembly document.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "selections",
-      "ui"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_UserSelectionPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "assemblies",
+   "selections",
+   "ui"
+  ]
+ },
+ "title": "DAssemblyDocEvents_UserSelectionPreNotifyEventHandler",
+ "description": "Fired when an interactive user moves the cursor over or clicks a model view in an assembly document.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_UserSelectionPreNotifyEventHandler(System.Int32 SelType)",
+ "parameters": [
+  {
+   "name": "SelType",
+   "type": "System.Int32",
+   "description": "Type of object to be selected as defined by swSelectType_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "Only selections made interactively fire this event; selections made programmatically are ignored by this event.\n\nIf developing a C++ application, use swAssemblyUserSelectionPreNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Disable Selection of Faces and Edges Using a Pre-Notify Event (VBA)",
+   "href": "Disable_Selection_of_Faces_and_Edges_Using_a_Pre-Notify_Event_Example_VB.htm"
   },
-  "title": "DAssemblyDocEvents_UserSelectionPreNotifyEventHandler",
-  "description": "Fired when an interactive user moves the cursor over or clicks a model view in an assembly document.",
-  "common_members": []
+  {
+   "title": "Disable Selection of Faces and Edges Using a Pre-Notify Event (VB.NET)",
+   "href": "Disable_Selection_of_Faces_and_Edges_Using_a_Pre-Notify_Event_Example_VBNET.htm"
+  },
+  {
+   "title": "Disable Selection of Faces and Edges Using a Pre-Notify Event (C#)",
+   "href": "Disable_Selection_of_Faces_and_Edges_Using_a_Pre-Notify_Event_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Preselected Object (C#)",
+   "href": "Get_Preselected_Object_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Preselected Object (VB.NET)",
+   "href": "Get_Preselected_Object_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Preselected Object (VBA)",
+   "href": "Get_Preselected_Object_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

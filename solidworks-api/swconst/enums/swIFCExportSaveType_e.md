@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swIFCExportSaveType_e
-description: IFC export options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swIFCExportSaveType_e

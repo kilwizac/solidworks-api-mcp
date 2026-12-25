@@ -3,23 +3,10 @@ type: method
 interface: IMirrorPartFeatureData
 member: GetTransform
 returns: MathTransform
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - gettransform
-  - imirrorpartfeaturedata
-  - mirror
-  - part
-  - feature
-  - data
-  - transform
-  - math
+since_version: 2014 SP0
+categories: [features, parts]
 ---
 
 # IMirrorPartFeatureData.GetTransform
@@ -31,10 +18,11 @@ Gets the transform of this mirror part feature.
 ```csharp
 MathTransform GetTransform()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IMathTransform
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

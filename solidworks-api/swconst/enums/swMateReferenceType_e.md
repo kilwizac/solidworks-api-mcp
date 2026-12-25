@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMateReferenceType_e
-description: Mate reference types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swMateReferenceType_e

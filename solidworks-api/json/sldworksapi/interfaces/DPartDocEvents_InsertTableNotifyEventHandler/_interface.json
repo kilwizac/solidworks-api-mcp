@@ -1,17 +1,49 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_InsertTableNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies your program when a table has been inserted in a part.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_InsertTableNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_InsertTableNotifyEventHandler",
+ "description": "Notifies your program when a table has been inserted in a part.",
+ "signature": "public delegate System.Int32 DPartDocEvents_InsertTableNotifyEventHandler(TableAnnotation TableAnnotation, System.Int32 TableType, System.String TemplatePath)",
+ "parameters": [
+  {
+   "name": "TableAnnotation",
+   "type": "TableAnnotation",
+   "description": "ITableAnnotation"
   },
-  "title": "DPartDocEvents_InsertTableNotifyEventHandler",
-  "description": "Notifies your program when a table has been inserted in a part.",
-  "common_members": []
+  {
+   "name": "TableType",
+   "type": "System.Int32",
+   "description": "Type of table as defined in swTableAnnotationType_e"
+  },
+  {
+   "name": "TemplatePath",
+   "type": "System.String",
+   "description": "Full path of template used to create this table"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartInsertTableNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notification When Inserting a Table in a Part Document (C#)",
+   "href": "Fire_Notification_When_Inserting_a_Table_in_a_Part_Document_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Notification When Inserting a Table in a Part Document (VB.NET)",
+   "href": "Fire_Notification_When_Inserting_a_Table_in_a_Part_Document_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notification When Inserting a Table in a Part Document (VBA)",
+   "href": "Fire_Notification_When_Inserting_a_Table_in_a_Part_Document_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

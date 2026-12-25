@@ -1,143 +1,75 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IModelDoc2",
-    "member": "ICreateEllipse2",
-    "returns": "SketchSegment",
-    "parameters": [
-      {
-        "name": "CenterX",
-        "type": "System.Double",
-        "description": "X values for the ellipse center point"
-      },
-      {
-        "name": "CenterY",
-        "type": "System.Double",
-        "description": "X values for the ellipse center point"
-      },
-      {
-        "name": "CenterZ",
-        "type": "System.Double",
-        "description": "Y values for the ellipse center point"
-      },
-      {
-        "name": "MajorX",
-        "type": "System.Double",
-        "description": "Z values for the ellipse center point"
-      },
-      {
-        "name": "MajorY",
-        "type": "System.Double",
-        "description": "X values for a point on the ellipse and on the major axis"
-      },
-      {
-        "name": "MajorZ",
-        "type": "System.Double",
-        "description": "Y values for a point on the ellipse and on the major axis"
-      },
-      {
-        "name": "MinorX",
-        "type": "System.Double",
-        "description": "Z values for a point on the ellipse and on the major axis"
-      },
-      {
-        "name": "MinorY",
-        "type": "System.Double",
-        "description": "X values for a point on the ellipse and on the minor axis"
-      },
-      {
-        "name": "MinorZ",
-        "type": "System.Double",
-        "description": "Y values for a point on the ellipse and on the minor axis"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "documents",
-      "ui"
-    ],
-    "related": [
-      "IModelDoc2.CreateEllipse2",
-      "IModelDoc2.CreateEllipticalArc2",
-      "IModelDoc2.CreateEllipticalArcByCenterVB",
-      "IModelDoc2.ICreateEllipticalArc2"
-    ],
-    "keywords": [
-      "ellipses",
-      "icreateellipse2",
-      "imodeldoc2",
-      "model",
-      "doc2",
-      "create",
-      "ellipse2",
-      "center",
-      "double",
-      "major",
-      "minor",
-      "sketch",
-      "segment"
-    ]
-  },
-  "title": "IModelDoc2.ICreateEllipse2",
-  "description": "Creates an ellipse using the specified center point and points.",
-  "signature": "SketchSegment ICreateEllipse2( \n   System.Double\nCenterX\n,\n   System.Double\nCenterY\n,\n   System.Double\nCenterZ\n,\n   System.Double\nMajorX\n,\n   System.Double\nMajorY\n,\n   System.Double\nMajorZ\n,\n   System.Double\nMinorX\n,\n   System.Double\nMinorY\n,\n   System.Double\nMinorZ\n)",
-  "parameters": [
-    {
-      "name": "CenterX",
-      "type": "System.Double",
-      "description": "X values for the ellipse center point"
-    },
-    {
-      "name": "CenterY",
-      "type": "System.Double",
-      "description": "X values for the ellipse center point"
-    },
-    {
-      "name": "CenterZ",
-      "type": "System.Double",
-      "description": "Y values for the ellipse center point"
-    },
-    {
-      "name": "MajorX",
-      "type": "System.Double",
-      "description": "Z values for the ellipse center point"
-    },
-    {
-      "name": "MajorY",
-      "type": "System.Double",
-      "description": "X values for a point on the ellipse and on the major axis"
-    },
-    {
-      "name": "MajorZ",
-      "type": "System.Double",
-      "description": "Y values for a point on the ellipse and on the major axis"
-    },
-    {
-      "name": "MinorX",
-      "type": "System.Double",
-      "description": "Z values for a point on the ellipse and on the major axis"
-    },
-    {
-      "name": "MinorY",
-      "type": "System.Double",
-      "description": "X values for a point on the ellipse and on the minor axis"
-    },
-    {
-      "name": "MinorZ",
-      "type": "System.Double",
-      "description": "Y values for a point on the ellipse and on the minor axis"
-    }
-  ],
-  "returns": "Newly created ellipse",
-  "remarks": "This method creates a partial arc in the active 2D sketch. If a sketch is not active, then a new sketch is\ncreated. You can check for an active sketch using\nIModelDoc2::GetActiveSketch2\nor\nIModelDoc2::IGetActiveSketch2\n.\nFor COM applications, the object pointer returned from this method can be used to call any APIs on the\nISketchSegment\ninterface. The underlying\nISketchArc\nobject can be obtained using QueryInterface on the returned ISketchSegment object.\nOLE applications can define a new ISketchSegment or ISketchArc object using the returned Dispatch pointer. Visual Basic applications interpret the pointer for you automatically, so you can use the returned object to call ISketchSegment or ISketchArc functions.\nIModelDoc2::SetAddToDB\nand\nIModelDoc2::SetDisplayWhenAdded\nincrease performance during entity creation by adding entities directly to the SOLIDWORKS database.\nIModelDoc2::SetAddToDB also avoids some of the peculiarities involved with creating entities via the user interface, such as inferencing, automatic relations, and snapping to the grid. Adding entities directly to the database also increases the performance of this API. When you are done creating entities, it is important to call IModelDoc2::SetAddToDB(false), to restore SOLIDWORKS to its normal operating mode.\nThis method also works with IModelDoc2::SetDisplayWhenAdded. If you have called IModelDoc2::SetAddToDB(True), additional performance can be gained by calling IModelDoc2::SetDisplayWhenAdded(false) to disable immediate display of entities as they are added to the database. When you are done creating all of your sketch entities, you must redraw your document window (see\nIModelDoc2::GraphicsRedraw2\n) to see the entities that you added. You should also restore the original display settings by calling IModelDoc2::SetDisplayWhenAdded(True).\nTo create a partial ellipse, use\nIModelDoc2::CreateEllipticalArcByCenter\nor\nIModelDoc2::ICreateEllipticalArcByCenter\n.",
-  "examples": [],
-  "related": [
-    "IModelDoc2.CreateEllipse2",
-    "IModelDoc2.CreateEllipticalArc2",
-    "IModelDoc2.CreateEllipticalArcByCenterVB",
-    "IModelDoc2.ICreateEllipticalArc2"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDoc2",
+  "member": "ICreateEllipse2",
+  "returns": "SketchSegment",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "core",
+   "documents",
+   "ui"
   ]
+ },
+ "title": "IModelDoc2.ICreateEllipse2",
+ "description": "Creates an ellipse using the specified center point and points.",
+ "signature": "SketchSegment ICreateEllipse2(System.Double CenterX, System.Double CenterY, System.Double CenterZ, System.Double MajorX, System.Double MajorY, System.Double MajorZ, System.Double MinorX, System.Double MinorY, System.Double MinorZ)",
+ "parameters": [
+  {
+   "name": "CenterX",
+   "type": "System.Double",
+   "description": "X values for the ellipse center point"
+  },
+  {
+   "name": "CenterY",
+   "type": "System.Double",
+   "description": "Y values for the ellipse center point"
+  },
+  {
+   "name": "CenterZ",
+   "type": "System.Double",
+   "description": "Z values for the ellipse center point"
+  },
+  {
+   "name": "MajorX",
+   "type": "System.Double",
+   "description": "X values for a point on the ellipse and on the major axis"
+  },
+  {
+   "name": "MajorY",
+   "type": "System.Double",
+   "description": "Y values for a point on the ellipse and on the major axis"
+  },
+  {
+   "name": "MajorZ",
+   "type": "System.Double",
+   "description": "Z values for a point on the ellipse and on the major axis"
+  },
+  {
+   "name": "MinorX",
+   "type": "System.Double",
+   "description": "X values for a point on the ellipse and on the minor axis"
+  },
+  {
+   "name": "MinorY",
+   "type": "System.Double",
+   "description": "Y values for a point on the ellipse and on the minor axis"
+  },
+  {
+   "name": "MinorZ",
+   "type": "System.Double",
+   "description": "Z values for a point on the ellipse and on the minor axis"
+  }
+ ],
+ "returns": "Newly created ellipse",
+ "remarks": "This method creates a partial arc in the active 2D sketch. If a sketch is not active, then a new sketch is created. You can check for an active sketch using IModelDoc2::GetActiveSketch2 or IModelDoc2::IGetActiveSketch2.\n\nFor COM applications, the object pointer returned from this method can be used to call any APIs on the ISketchSegment interface. The underlying ISketchArc object can be obtained using QueryInterface on the returned ISketchSegment object.\n\nOLE applications can define a new ISketchSegment or ISketchArc object using the returned Dispatch pointer. Visual Basic applications interpret the pointer for you automatically, so you can use the returned object to call ISketchSegment or ISketchArc functions.\n\nIModelDoc2::SetAddToDB and IModelDoc2::SetDisplayWhenAdded increase performance during entity creation by adding entities directly to the SOLIDWORKS database.\n\n- IModelDoc2::SetAddToDB also avoids some of the peculiarities involved with creating entities via the user interface, such as inferencing, automatic relations, and snapping to the grid. Adding entities directly to the database also increases the performance of this API. When you are done creating entities, it is important to call IModelDoc2::SetAddToDB(false), to restore SOLIDWORKS to its normal operating mode.\n- This method also works with IModelDoc2::SetDisplayWhenAdded. If you have called IModelDoc2::SetAddToDB(True), additional performance can be gained by calling IModelDoc2::SetDisplayWhenAdded(false) to disable immediate display of entities as they are added to the database. When you are done creating all of your sketch entities, you must redraw your document window (see IModelDoc2::GraphicsRedraw2) to see the entities that you added. You should also restore the original display settings by calling IModelDoc2::SetDisplayWhenAdded(True).\n\nTo create a partial ellipse, use IModelDoc2::CreateEllipticalArcByCenter or IModelDoc2::ICreateEllipticalArcByCenter.",
+ "examples": [],
+ "related": [
+  "IModelDoc2.CreateEllipse2",
+  "IModelDoc2.CreateEllipticalArc2",
+  "IModelDoc2.ICreateEllipticalArc2",
+  "IModelDoc2.CreateEllipticalArcByCenterVB"
+ ]
 }

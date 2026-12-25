@@ -3,23 +3,10 @@ type: method
 interface: IBendTable
 member: GetTableAnnotations
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-related:
-  - IBendTable.GetTableAnnotationCount
-  - IBendTable.IGetTableAnnotations
-keywords:
-  - gettableannotations
-  - ibendtable
-  - bend
-  - table
-  - annotations
-  - object
+since_version: 2012 SP0
+categories: [dimensions, drawings]
 ---
 
 # IBendTable.GetTableAnnotations
@@ -31,13 +18,14 @@ Gets the annotations for this bend table.
 ```csharp
 System.Object GetTableAnnotations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IBendTableAnnotation s
+Array of IBendTableAnnotations
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## See Also
 

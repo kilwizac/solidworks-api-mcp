@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMatesDefaultMisalignment_e
-description: Concentric mate misalignment options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMatesDefaultMisalignment_e

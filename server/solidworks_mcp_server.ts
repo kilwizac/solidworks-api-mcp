@@ -6,12 +6,12 @@ import { fileURLToPath } from "node:url";
 import { Outbox } from "./outbox";
 import { DocResources } from "./resources";
 import { validateArguments } from "./schema";
-import { _EXAMPLE_MEMBER_RE, DataStore, type DataStoreLike } from "./store";
+import { DataStore, type DataStoreLike } from "./store";
 import { SolidWorksTools, type ToolResult } from "./tools";
 import type { JsonRpcId, JsonRpcRequest } from "./types";
 import { asRecord, parse_limit, resolve_data_root } from "./util";
 
-export { _EXAMPLE_MEMBER_RE, DataStore, parse_limit, resolve_data_root, SolidWorksTools };
+export { DataStore, parse_limit, resolve_data_root, SolidWorksTools };
 export type { DataStoreLike };
 
 /**
@@ -34,6 +34,8 @@ const INSTRUCTIONS =
   "keywords, a description or a (partial) API name; solidworks_get_page with a hit's id for its full page " +
   "(or solidworks_lookup_method when you already know the interface and member); " +
   "solidworks_find_related and solidworks_get_examples for related members and example code. " +
+  "Use solidworks_find_usages to learn how to get an object (an IFace2, say) or which members take it, and run " +
+  "SOLIDWORKS code you wrote through solidworks_check_code before handing it over. " +
   "Use solidworks_get_enum_values for sw*_e constants and solidworks_get_interface_members to see what an " +
   "interface offers. Names are case-insensitive; solidworks_list_docsets and solidworks_list_names show what " +
   "exists. Lists report their total and a next_offset when there is more; pass it as offset. A failed lookup " +
@@ -93,6 +95,11 @@ export class MCPServer {
   /** Collects responses while a JSON-RPC batch is being handled. */
   private batchResponses: unknown[] | null = null;
 
+  private instructions(): string {
+    const release = this.store.index().solidworks_version;
+    return release ? `${INSTRUCTIONS} The pages document SOLIDWORKS ${release}.` : INSTRUCTIONS;
+  }
+
   constructor(store: DataStoreLike, outbox: Outbox = new Outbox()) {
     this.store = store;
     this.tools = new SolidWorksTools(store);
@@ -132,7 +139,7 @@ export class MCPServer {
       protocolVersion,
       capabilities: { tools: { listChanged: false }, ...this.resource_capabilities() },
       serverInfo: SERVER_INFO,
-      instructions: INSTRUCTIONS,
+      instructions: this.instructions(),
     });
   }
 
@@ -236,7 +243,7 @@ export class MCPServer {
         return complete({
           supportedVersions: STATELESS_PROTOCOL_VERSIONS,
           capabilities: { tools: {}, ...this.resource_capabilities() },
-          instructions: INSTRUCTIONS,
+          instructions: this.instructions(),
           ...CACHE_HINTS,
         });
       case "tools/list":

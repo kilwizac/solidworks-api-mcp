@@ -3,25 +3,10 @@ type: property
 interface: IFeature
 member: Visible
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.GetUIState
-  - IFeature.IIsSuppressed2
-  - IFeature.ISetSuppression2
-  - IFeature.IsSuppressed2
-  - IFeature.SetSuppression2
-  - IFeature.SetUIState
-keywords:
-  - hidden
-  - feature
-  - visible
-  - ifeature
-  - int32
+since_version: 2004 SP4
+categories: [features]
 readonly: true
 ---
 
@@ -34,13 +19,14 @@ Gets the visibility state of this feature.
 ```csharp
 System.Int32 Visible {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Visibility state as defined by swVisibilityState_e
+
+## Availability
+
+SOLIDWORKS 2004 SP4 and later
 
 ## See Also
 

@@ -3,28 +3,10 @@ type: method
 interface: IDragOperator
 member: ISetDragPoint
 returns: System.Boolean
-parameters:
-  -
-    name: Point
-    type: System.Double
-    description: Array containing the X, Y, Z coordinate of the drag point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IDragOperator.GetDragPoint
-  - IDragOperator.IGetDragPoint
-  - IDragOperator.SetDragPoint
-keywords:
-  - isetdragpoint
-  - idragoperator
-  - drag
-  - operator
-  - point
-  - double
-  - boolean
+since_version: 2001Plus SP0
+categories: [assemblies]
 ---
 
 # IDragOperator.ISetDragPoint
@@ -34,11 +16,9 @@ Sets the drag point.
 ## Signature
 
 ```csharp
-System.Boolean ISetDragPoint( 
-   ref System.Double
-Point
-)
+System.Boolean ISetDragPoint(ref System.Double Point)
 ```
+
 ## Parameters
 
 - `Point` (System.Double): Array containing the X, Y, Z coordinate of the drag point
@@ -46,6 +26,10 @@ Point
 ## Return Value
 
 True if successful, false if not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

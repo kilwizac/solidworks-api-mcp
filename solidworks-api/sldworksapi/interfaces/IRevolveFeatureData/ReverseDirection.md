@@ -3,23 +3,11 @@ type: property
 interface: IRevolveFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reversedirection
-  - irevolvefeaturedata
-  - revolve
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IRevolveFeatureData.ReverseDirection
@@ -31,10 +19,3 @@ Obsolete. Superseded by IRevolveFeatureData2::ReverseDirection.
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,22 +3,10 @@ type: method
 interface: ISimulation
 member: IsAnimationPlaying
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISimulation.Animation
-  - ISimulation.PlayAnimation
-keywords:
-  - isanimationplaying
-  - isimulation
-  - simulation
-  - animation
-  - playing
-  - boolean
+since_version: 2006 SP0
+categories: [documents]
 ---
 
 # ISimulation.IsAnimationPlaying
@@ -30,15 +18,16 @@ Obsolete. Not superseded.
 ```csharp
 System.Boolean IsAnimationPlaying()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if an animation is playing, false if not
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## See Also
 
-- `ISimulation.Animation`
 - `ISimulation.PlayAnimation`
+- `ISimulation.Animation`

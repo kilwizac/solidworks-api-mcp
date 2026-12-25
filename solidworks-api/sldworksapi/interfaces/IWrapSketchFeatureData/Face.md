@@ -3,28 +3,11 @@ type: property
 interface: IWrapSketchFeatureData
 member: Face
 returns: Face2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-  - sketches
-related: []
-keywords:
-  - face
-  - iwrapsketchfeaturedata
-  - wrap
-  - sketch
-  - feature
-  - data
-  - face2
-  - change
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2005 SP0
+categories: [features, geometry, sketches]
+readonly: false
 ---
 
 # IWrapSketchFeatureData.Face
@@ -36,9 +19,6 @@ Gets where this face was applied for this wrap feature or sets the face where to
 ```csharp
 Face2 Face {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,12 +26,14 @@ Face
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- Change Wrap Feature Face (C#) (Change_Wrap_Feature_Face_Example_CSharp.htm)
-- Change Wrap Feature Face (VB.NET) (Change_Wrap_Feature_Face_Example_VBNET.htm)
-- Change Wrap Feature Face (VBA) (Change_Wrap_Feature_Face_Example_VB.htm)
+- [Change Wrap Feature Face (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Wrap_Feature_Face_Example_CSharp.htm)
+- [Change Wrap Feature Face (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Wrap_Feature_Face_Example_VBNET.htm)
+- [Change Wrap Feature Face (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Wrap_Feature_Face_Example_VB.htm)

@@ -1,35 +1,43 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISFSymbol",
-    "inherits": null,
-    "description": "Allows access to display information for surface finish symbols.",
-    "member_count": 51,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "GOSTDefaultSymbol",
-      "GOSTNotation",
-      "GetAngle",
-      "GetAnnotation",
-      "GetArcAtIndex",
-      "GetArcCount",
-      "GetArrowHeadAtIndex",
-      "GetArrowHeadCount"
-    ]
-  },
-  "title": "ISFSymbol",
-  "description": "Allows access to display information for surface finish symbols.",
-  "common_members": [
-    "GOSTDefaultSymbol",
-    "GOSTNotation",
-    "GetAngle",
-    "GetAnnotation",
-    "GetArcAtIndex",
-    "GetArcCount",
-    "GetArrowHeadAtIndex",
-    "GetArrowHeadCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISFSymbol",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "ISFSymbol",
+ "description": "Allows access to display information for surface finish symbols.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Annotation Object (VBA)",
+   "href": "Get_Annotation_Object_Example_VB.htm"
+  },
+  {
+   "title": "Get Annotation Object (VB.NET)",
+   "href": "Get_Annotation_Object_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Annotation Object (C#)",
+   "href": "Get_Annotation_Object_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IAnnotation"
+ ],
+ "accessors": [
+  "IAnnotation.GetSpecificAnnotation",
+  "IAnnotation.IGetSpecificAnnotation",
+  "IModelDocExtension.InsertSurfaceFinishSymbol3",
+  "ISFSymbol.GetNext",
+  "ISFSymbol.IGetNext",
+  "IView.GetFirstSFSymbol",
+  "IView.IGetFirstSFSymbol",
+  "IView.GetSFSymbols",
+  "IView.IGetSFSymbols"
+ ]
 }

@@ -3,25 +3,10 @@ type: method
 interface: ISketch
 member: IEnumSketchTextSegments
 returns: EnumSketchSegments
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetSketchSegments
-  - ISketch.GetSketchTextSegments
-  - ISketch.IEnumSketchSegments
-keywords:
-  - enumerations
-  - sketch
-  - segments
-  - see
-  - also
-  - isketch
-  - text
-  - ienumsketchtextsegments
+since_version: 2000 SP0
+categories: [sketches]
 ---
 
 # ISketch.IEnumSketchTextSegments
@@ -33,16 +18,17 @@ Gets the sketch segments enumeration for the selected text in this sketch.
 ```csharp
 EnumSketchSegments IEnumSketchTextSegments()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch segments enumeration
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## See Also
 
-- `ISketch.GetSketchSegments`
 - `ISketch.GetSketchTextSegments`
+- `ISketch.GetSketchSegments`
 - `ISketch.IEnumSketchSegments`

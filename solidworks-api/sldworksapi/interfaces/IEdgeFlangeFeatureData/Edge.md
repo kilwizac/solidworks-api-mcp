@@ -3,22 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: Edge
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - edge
-  - iedgeflangefeaturedata
-  - flange
-  - feature
-  - data
-  - object
-readonly: null
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.Edge
@@ -30,10 +19,3 @@ Obsolete. Superseded by IEdgeFlangeFeatureData::Edges, IEdgeFlangeFeatureData::I
 ```csharp
 System.Object Edge {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

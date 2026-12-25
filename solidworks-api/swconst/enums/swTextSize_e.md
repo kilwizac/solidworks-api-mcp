@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTextSize_e
-description: Toolbar text sizes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTextSize_e

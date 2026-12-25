@@ -1,9 +1,17 @@
 import path from "node:path";
 
 import { catalogFor, type Catalog } from "./catalog";
-import { CODE_LANGUAGES, checkCode, type ApiLookup, type ApiMember } from "./check";
+import { CODE_LANGUAGES, checkCode, releaseNumber, type ApiLookup, type ApiMember } from "./check";
 import { currentReplacements, isObsolete } from "./obsolete";
-import { describeExamples, exampleUrl, helpUrl, joinProse, renderJsonPage, renderPage } from "./render";
+import {
+  describeExamples,
+  exampleUrl,
+  helpUrl,
+  releaseOf,
+  renderJsonPage,
+  renderPage,
+  splitSections,
+} from "./render";
 import type { DataStoreLike } from "./store";
 import { suggestNames } from "./suggest";
 import type { DocFormat, SearchDocument, SearchResult, ToolDefinition, UsageRole } from "./types";
@@ -47,7 +55,7 @@ const MAX_UNRESOLVED = 20;
 const USAGE_ROLES = ["returns", "accepts", "mentions"] as const satisfies readonly UsageRole[];
 
 /** The `type` values found in the search index. */
-const DOC_TYPES = ["method", "property", "interface", "enum", "pattern"] as const;
+const DOC_TYPES = ["method", "property", "event", "interface", "enum", "pattern"] as const;
 
 /** Categories in the bundled corpus, listed so callers don't have to guess them. */
 export const DOC_CATEGORIES = [
@@ -56,9 +64,13 @@ export const DOC_CATEGORIES = [
 ] as const;
 
 const DOCSET_DESCRIPTIONS: Record<string, string> = {
-  sldworksapi: "SOLIDWORKS API reference: interfaces with their methods, properties and events.",
+  sldworksapi: "SOLIDWORKS API reference: interfaces with their methods and properties, events, and release notes.",
   swconst: "SOLIDWORKS API constants: enumerations (sw*_e) with their values.",
-  progguide: "Programming guide: getting started, best practices and worked example code.",
+  swpublished: "Interfaces an add-in implements: ISwAddin, PropertyManager page handlers and the like.",
+  swcommands: "Ids of SOLIDWORKS commands (swCommands_e) and mouse gestures, for RunCommand and command events.",
+  swdimxpert: "DimXpert (MBD) interfaces, reached through IDimXpertManager.DimXpertPart.",
+  swmotionstudy: "Motion study interfaces, reached through IModelDocExtension.GetMotionStudyManager.",
+  progguide: "Programming guide: getting started, add-ins, macro features, selections, units and other topics.",
 };
 
 const READ_ONLY = {
@@ -77,7 +89,9 @@ const FORMAT_PROPERTY = {
 const DOCSET_PROPERTY = {
   type: "string",
   description:
-    "Documentation set: 'sldworksapi' (API reference), 'swconst' (enum constants) or 'progguide' (examples). See solidworks_list_docsets.",
+    "Documentation set: 'sldworksapi' (API reference), 'swconst' (enums), 'swpublished' (interfaces add-ins implement), " +
+    "'swcommands' (command ids), 'swdimxpert', 'swmotionstudy' or 'progguide' (programming guide). " +
+    "See solidworks_list_docsets.",
 } as const;
 
 const INTERFACE_PROPERTY = {
@@ -87,7 +101,7 @@ const INTERFACE_PROPERTY = {
 
 const MEMBER_PROPERTY = {
   type: "string",
-  description: "Method, property or event name, e.g. 'SelectByID2'. Case-insensitive.",
+  description: "Method or property name, e.g. 'SelectByID2'. Case-insensitive.",
 } as const;
 
 function limitProperty(what: string, defaultValue: number, maximum: number) {
@@ -123,7 +137,7 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
         type: {
           type: "string",
           enum: DOC_TYPES,
-          description: "Restrict to one kind of page ('pattern' = programming-guide example).",
+          description: "Restrict to one kind of page ('event' = event handler signature, 'pattern' = programming guide).",
         },
         interface: { ...INTERFACE_PROPERTY, description: "Restrict to members of this interface." },
         categories: {
@@ -149,14 +163,14 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
     title: "Get documentation page",
     description:
       "Get any documentation page by the 'id' of a search hit: a member, an interface (with a description of every " +
-      "member) or event handler, an enum, " +
-      "or a programming guide such as 'API Getting Started'. Long pages come in parts; pass next_offset to continue.",
+      "member), an event handler, an enum, or a programming guide such as 'Selection Lists' or 'Release Notes 2026'. " +
+      "Long pages come in parts; pass next_offset to continue.",
     inputSchema: {
       type: "object",
       properties: {
         id: {
           type: "string",
-          description: "Page id from a search hit, e.g. 'ISketchManager' or 'Macro Best Practices'. Case-insensitive.",
+          description: "Page id from a search hit, e.g. 'ISketchManager' or 'Persistent Reference IDs'. Case-insensitive.",
         },
         offset: {
           type: "integer",
@@ -193,7 +207,7 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
     name: "solidworks_get_interface_members",
     title: "List interface members",
     description:
-      "List every member (method, property, event) of an interface. Names only by default; with details, each " +
+      "List every member (method, property) of an interface. Names only by default; with details, each " +
       "member's kind and one-line description. Use filter to narrow large interfaces ('IModelDoc2' has 762 members).",
     inputSchema: {
       type: "object",
@@ -270,7 +284,7 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
     description:
       "Find the members that work with an interface or enum: which ones return an 'IFace2' (how to get one), which " +
       "take it as a parameter, and which only refer to it. Signatures often say no more than System.Object; this " +
-      "looks through that. Members used most in the published examples come first; obsolete ones are left out " +
+      "looks through that. guides lists the programming guides that cover it. Members used most in the published examples come first; obsolete ones are left out " +
       "unless include_obsolete is set.",
     inputSchema: {
       type: "object",
@@ -297,8 +311,8 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
     title: "Check code against the API docs",
     description:
       "Check SOLIDWORKS API code (VBA, VB.NET, C#, C++ or Python) against the documentation before handing it over. " +
-      "Reports members and constants that don't exist, obsolete calls with what to use instead, and wrong argument " +
-      "counts, each with its line. It reads the code without compiling or running it: 'unresolved' lists objects whose " +
+      "Reports members and constants that don't exist, obsolete calls with what to use instead, wrong argument " +
+      "counts and, given a version, members that release doesn't have yet, each with its line. It reads the code without compiling or running it: 'unresolved' lists objects whose " +
       "type it couldn't tell, so declare or cast them ('Dim swFeat As SldWorks.Feature', '(IFeature)x') to have their " +
       "calls checked too.",
     inputSchema: {
@@ -306,6 +320,10 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
       properties: {
         code: { type: "string", description: "The code: a whole macro or module, or part of one." },
         language: { type: "string", enum: CODE_LANGUAGES, description: "Detected from the code by default." },
+        version: {
+          type: "string",
+          description: "Oldest SOLIDWORKS release the code must run on, e.g. '2022' or '2022 SP3'.",
+        },
       },
       required: ["code"],
       additionalProperties: false,
@@ -316,15 +334,18 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
     name: "solidworks_get_examples",
     title: "Find example code",
     description:
-      "Find published examples. With interface + member: the examples that use that member. With query: examples and " +
-      "programming guides matching the keywords ('save as pdf'). Most examples are listed by title with the url of " +
-      "their page on help.solidworks.com, where the code is; guides are readable with solidworks_get_page.",
+      "Find published examples. With interface + member: the examples that use that member, and the guides that refer " +
+      "to it. With query: examples and programming guides matching the keywords ('save as pdf'). Examples are listed by " +
+      "title with the url of their page on help.solidworks.com, where the code is; read guides with solidworks_get_page.",
     inputSchema: {
       type: "object",
       properties: {
         interface: INTERFACE_PROPERTY,
         member: MEMBER_PROPERTY,
-        query: { type: "string", description: "Keywords to search the examples and programming guides." },
+        query: {
+          type: "string",
+          description: "Keywords to search the examples and programming guides (the guides come with the first page only).",
+        },
         limit: limitProperty("examples of each kind", DEFAULT_EXAMPLES_LIMIT, MAX_EXAMPLES_LIMIT),
         offset: { ...OFFSET_PROPERTY, description: `Examples to skip. ${OFFSET_PROPERTY.description}` },
         docset: {
@@ -422,7 +443,7 @@ function paginate<T>(
 }
 
 function oneLine(text: unknown): string {
-  return joinProse(getString(text)).replace(/\s+/g, " ");
+  return getString(text).replace(/\s+/g, " ").trim();
 }
 
 function isMarkdownTableSeparator(cols: string[]): boolean {
@@ -487,35 +508,6 @@ function enumValuesFromMarkdown(content: string): EnumValue[] {
 /** Event handler pages (`DPartDocEvents_...EventHandler`), listed after the interfaces proper. */
 const EVENT_HANDLER_RE = /^D\w+Events_/;
 
-const _lowercasedExampleMaps = new WeakMap<object, Map<string, string[]>>();
-
-/**
- * Titles of programming-guide examples mapped to `Interface.Member`. Tries the
- * exact key first, then falls back to a case-insensitive match so documents
- * that spell the name differently from the index still link up.
- */
-function exampleTitles(
-  mapping: Record<string, string[]>,
-  interfaceName: string,
-  memberName: string,
-): string[] {
-  const key = `${interfaceName}.${memberName}`;
-  if (Object.prototype.hasOwnProperty.call(mapping, key)) {
-    return mapping[key] ?? [];
-  }
-
-  let lowered = _lowercasedExampleMaps.get(mapping);
-  if (!lowered) {
-    lowered = new Map();
-    for (const [name, titles] of Object.entries(mapping)) {
-      const loweredName = name.toLowerCase();
-      lowered.set(loweredName, [...new Set([...(lowered.get(loweredName) ?? []), ...titles])]);
-    }
-    _lowercasedExampleMaps.set(mapping, lowered);
-  }
-  return lowered.get(key.toLowerCase()) ?? [];
-}
-
 export class SolidWorksTools {
   static readonly definitions: readonly ToolDefinition[] = TOOL_DEFINITIONS;
   static readonly methods = TOOL_METHODS;
@@ -544,8 +536,17 @@ export class SolidWorksTools {
     return catalogFor(format === "json" ? this.store.json_index() : this.store.index());
   }
 
-  private docsetArg(value: unknown, fallback: string, catalog: Catalog): string {
-    return catalog.canonicalDocset(str(value) ?? fallback);
+  private get release(): string {
+    return releaseOf(this.store.index());
+  }
+
+  /** The docset asked for, or else the one that `has` what is looked for, or `fallback` if none does. */
+  private docsetArg(value: unknown, fallback: string, catalog: Catalog, has?: (docset: string) => unknown): string {
+    const requested = str(value);
+    if (requested || !has || has(fallback)) {
+      return catalog.canonicalDocset(requested ?? fallback);
+    }
+    return catalog.docsets().find(has) ?? fallback;
   }
 
   private unknownDocset(docset: string, catalog: Catalog): ToolResult | null {
@@ -597,13 +598,14 @@ export class SolidWorksTools {
 
   /** What to say about a page next to its content: whether it is obsolete, and where it is published. */
   private pageFacts(doc: SearchDocument | undefined): Record<string, unknown> {
-    const url = doc && helpUrl(doc);
+    const url = doc && helpUrl(doc, this.release);
     return { ...this.status(doc), ...(url ? { url } : {}) };
   }
 
   /** A document as reported to the client, without its (large, noisy) keyword list unless `verbose`. */
   private slimDoc(doc: SearchDocument, verbose: boolean): Record<string, unknown> {
-    const { keywords, ...rest } = doc;
+    // `details` only serves the search, and get_page turns `page` into a url.
+    const { keywords, page: _page, details: _details, ...rest } = doc;
     // Markdown pages are indexed relative to their docset; report them relative to the data root.
     if (typeof rest.path === "string" && !rest.path.startsWith("json/")) {
       rest.path = `${getString(rest.docset)}/${rest.path}`;
@@ -696,14 +698,23 @@ export class SolidWorksTools {
     if (found.doc.type === "interface") {
       return { ...found, content: this.withMembers(found.doc, raw) };
     }
-    const content = renderPage(raw);
-    return {
-      ...found,
-      content:
-        found.doc.type === "enum"
-          ? `${content.trimEnd()}${this.usageSection("Used by", getString(found.doc.title), ["accepts", "returns"])}\n`
-          : content,
-    };
+    const usedBy =
+      found.doc.type === "enum" ? this.usageSection("Used by", getString(found.doc.title), ["accepts", "returns"]) : "";
+    const content = `${renderPage(raw).trimEnd()}${usedBy}${this.guideSection(getString(found.doc.id))}\n`;
+    return { ...found, content };
+  }
+
+  /** Guides that refer to a page's subject, as documents. */
+  private guidesOn(id: string): SearchDocument[] {
+    const guides = this.store.guides?.() ?? {};
+    return (Object.hasOwn(guides, id) ? (guides[id] ?? []) : [])
+      .map((title) => this.store.resolve_page?.(title)?.doc)
+      .filter((doc): doc is SearchDocument => doc !== undefined);
+  }
+
+  private guideSection(id: string): string {
+    const lines = this.guidesOn(id).map((doc) => `- ${getString(doc.id)}`);
+    return lines.length > 0 ? `\n\n## Guides\n\n${lines.join("\n")}` : "";
   }
 
   /** Members with a role towards an interface or enum, split into current and obsolete ones. */
@@ -746,24 +757,25 @@ export class SolidWorksTools {
     });
   }
 
-  /**
-   * The corpus lists only the first eight members of an interface, in alphabetical
-   * order, as its "common members". Lists all of them instead.
-   */
+  /** An interface's page with what the corpus keeps elsewhere: how to get one, and every member. */
   private withMembers(doc: SearchDocument, content: string): string {
-    const members = this.memberDetails(getString(doc.docset), getString(doc.title));
-    const intro = renderPage(content).replace(/## Common Members[\s\S]*$/, "").trimEnd();
+    const title = getString(doc.title);
+    const members = this.memberDetails(getString(doc.docset), title);
+    const { intro, sections } = splitSections(renderPage(content));
     const current = members.filter((member) => !member.obsolete);
-    const section = (heading: string, lines: string[]): string =>
+    const listing = (heading: string, lines: string[]): string =>
       lines.length > 0 ? `\n\n## ${heading} (${lines.length})\n\n${lines.join("\n")}` : "";
     const described = (wanted: (member: MemberDetails) => boolean): string[] =>
       current.filter(wanted).map(({ name, summary }) => `- \`${name}\`: ${summary}`);
+    const kept = (...headings: string[]): string =>
+      headings.map((heading) => (sections.get(heading) ? `\n\n## ${heading}\n\n${sections.get(heading) ?? ""}` : "")).join("");
     return (
       intro +
-      this.usageSection("How to get this object", getString(doc.title), ["returns"]) +
-      section("Properties", described(({ type }) => type === "property")) +
-      section("Methods", described(({ type }) => type !== "property")) +
-      section(
+      kept("Remarks", "Availability") +
+      this.usageSection("How to get this object", title, ["returns"]) +
+      listing("Properties", described(({ type }) => type === "property")) +
+      listing("Methods", described(({ type }) => type !== "property")) +
+      listing(
         "Obsolete members",
         members
           .filter((member) => member.obsolete)
@@ -771,6 +783,8 @@ export class SolidWorksTools {
             instead ? `- \`${name}\`: use ${instead.map((id) => `\`${id}\``).join(" or ")}` : `- \`${name}\``,
           ),
       ) +
+      kept("Examples", "See Also") +
+      this.guideSection(title) +
       "\n"
     );
   }
@@ -806,7 +820,9 @@ export class SolidWorksTools {
     const memberName = str(args.member);
     const format = asDocFormat(args.format, "markdown");
     const catalog = this.catalog(format);
-    const docset = this.docsetArg(args.docset, "sldworksapi", catalog);
+    const docset = this.docsetArg(args.docset, "sldworksapi", catalog, (name) =>
+      catalog.findMember(name, interfaceName, memberName),
+    );
 
     const unknown = this.unknownDocset(docset, catalog);
     if (unknown) {
@@ -825,19 +841,22 @@ export class SolidWorksTools {
     const page = this.store.resolve_page?.(`${names.interface ?? ""}.${names.member ?? ""}`);
     const header = { ...names, path: this.displayPath(resolvedPath), ...this.pageFacts(page?.doc) };
     return format === "json"
-      ? { ...header, data: renderJsonPage(asRecord(load_json(resolvedPath))) }
-      : { ...header, content: renderPage(read_text(resolvedPath)) };
+      ? { ...header, data: renderJsonPage(asRecord(load_json(resolvedPath)), this.release) }
+      : {
+          ...header,
+          content: `${renderPage(read_text(resolvedPath)).trimEnd()}${this.guideSection(getString(page?.doc.id))}\n`,
+        };
   }
 
   get_interface_members(args: ToolArguments): ToolResult {
     const catalog = this.catalog(asDocFormat(args.format, "markdown"));
-    const docset = this.docsetArg(args.docset, "sldworksapi", catalog);
+    const interfaceName = str(args.interface);
+    const docset = this.docsetArg(args.docset, "sldworksapi", catalog, (name) => catalog.findInterface(name, interfaceName));
 
     const unknown = this.unknownDocset(docset, catalog);
     if (unknown) {
       return unknown;
     }
-    const interfaceName = str(args.interface);
     const found = catalog.findInterface(docset, interfaceName);
     if (!found) {
       return this.memberNotFound(catalog, docset, interfaceName, undefined);
@@ -874,7 +893,7 @@ export class SolidWorksTools {
     const enumName = str(args.enum);
     const format = asDocFormat(args.format, "json");
     const catalog = this.catalog(format);
-    const docset = this.docsetArg(args.docset, "swconst", catalog);
+    const docset = this.docsetArg(args.docset, "swconst", catalog, (name) => catalog.findEnum(name, enumName));
 
     const unknown = this.unknownDocset(docset, catalog);
     if (unknown) {
@@ -927,7 +946,9 @@ export class SolidWorksTools {
     const memberName = str(args.member);
     const limit = limitArg(args.limit, DEFAULT_RELATED_LIMIT, MAX_RELATED_LIMIT);
     const catalog = this.catalog("json");
-    const docset = this.docsetArg(args.docset, "sldworksapi", catalog);
+    const docset = this.docsetArg(args.docset, "sldworksapi", catalog, (name) =>
+      catalog.findMember(name, interfaceName, memberName),
+    );
 
     const unknown = this.unknownDocset(docset, catalog);
     if (unknown) {
@@ -986,7 +1007,13 @@ export class SolidWorksTools {
     const found = Object.fromEntries(
       (role ? [role] : (["returns", "accepts"] as const)).map((wanted) => [wanted, listing(wanted)] as const),
     );
-    return { name, ...found, ...(hidden > 0 ? { obsolete_not_listed: hidden } : {}) };
+    const guides = this.guidesOn(name).map((doc) => getString(doc.id));
+    return {
+      name,
+      ...found,
+      ...(hidden > 0 ? { obsolete_not_listed: hidden } : {}),
+      ...(guides.length > 0 ? { guides } : {}),
+    };
   }
 
   private _api: ApiLookup | null = null;
@@ -997,8 +1024,20 @@ export class SolidWorksTools {
       return this._api;
     }
     const catalog = this.catalog("json");
+    const docsets = catalog.docsets();
     const page = (id: string): SearchDocument | undefined => this.store.resolve_page?.(id)?.doc;
-    const interfaceName = (name: string): string | undefined => catalog.findInterface("sldworksapi", name)?.name;
+    const locate = (name: string): { docset: string; name: string } | undefined => {
+      const docset = docsets.find((candidate) => catalog.findInterface(candidate, name));
+      return docset === undefined ? undefined : { docset, name: catalog.findInterface(docset, name)?.name ?? name };
+    };
+    const interfaceName = (name: string): string | undefined => locate(name)?.name;
+    const interfaceNames = docsets
+      .flatMap((docset) => catalog.interfaceNames(docset))
+      .filter((name) => !EVENT_HANDLER_RE.test(name));
+    const memberNames = (name: string): string[] => {
+      const found = locate(name);
+      return found ? catalog.memberNames(found.docset, found.name) : [];
+    };
     const described = new Map<string, string[]>();
     for (const [name, { returns = [] }] of Object.entries(this.store.usages?.() ?? {})) {
       if (interfaceName(name) === name) {
@@ -1007,14 +1046,15 @@ export class SolidWorksTools {
     }
     const members = new Map<string, ApiMember | undefined>();
     const readMember = (owner: string, name: string): ApiMember | undefined => {
-      const found = catalog.findMember("sldworksapi", owner, name);
-      const file = found && this.store.resolve_member_path(found.interface, found.member, "sldworksapi", "json");
+      const docset = locate(owner)?.docset ?? "sldworksapi";
+      const found = catalog.findMember(docset, owner, name);
+      const file = found && this.store.resolve_member_path(found.interface, found.member, docset, "json");
       if (!found || !file) {
         return undefined;
       }
       const id = `${found.interface}.${found.member}`;
       const { frontmatter, parameters } = asRecord(load_json(file));
-      const { type, returns } = asRecord(frontmatter);
+      const { type, returns, since_version: since } = asRecord(frontmatter);
       const possible = described.get(id) ?? [];
       const { obsolete = false, superseded_by: supersededBy = [] } = this.status(page(id));
       return {
@@ -1024,6 +1064,7 @@ export class SolidWorksTools {
         parameters: Array.isArray(parameters) ? parameters.length : 0,
         obsolete,
         supersededBy,
+        since: typeof since === "string" && since !== "unknown" ? since : undefined,
         returns: /^(?:System\.|void\b)/.test(getString(returns)) ? undefined : interfaceName(getString(returns)),
         describedReturns: possible.length === 1 ? possible[0] : undefined,
       };
@@ -1036,8 +1077,11 @@ export class SolidWorksTools {
       }
     }
     const events = new Set(
-      catalog.interfaceNames("sldworksapi").flatMap((name) => /^D\w+?Events_(\w+)EventHandler$/.exec(name)?.[1]?.toLowerCase() ?? []),
+      docsets
+        .flatMap((docset) => catalog.interfaceNames(docset))
+        .flatMap((name) => /^D\w+?Events_(\w+)EventHandler$/.exec(name)?.[1]?.toLowerCase() ?? []),
     );
+    const outdated = (owner: string): boolean => isObsolete(getString(page(owner)?.summary));
     this._api = {
       interface: interfaceName,
       interfaceStatus: (name) => {
@@ -1051,19 +1095,19 @@ export class SolidWorksTools {
         }
         return members.get(key);
       },
-      memberNames: (name) => catalog.memberNames("sldworksapi", name),
-      interfaceNames: () => catalog.interfaceNames("sldworksapi").filter((name) => !EVENT_HANDLER_RE.test(name)),
-      declaredOn: (name) => {
-        const outdated = (owner: string): boolean => isObsolete(getString(page(owner)?.summary));
-        const size = (owner: string): number => catalog.memberNames("sldworksapi", owner).length;
-        return catalog
-          .interfacesWithMember("sldworksapi", name)
+      memberNames,
+      interfaceNames: () => interfaceNames,
+      declaredOn: (name) =>
+        docsets
+          .flatMap((docset) => catalog.interfacesWithMember(docset, name))
           .filter((owner) => !EVENT_HANDLER_RE.test(owner))
-          .sort((left, right) => Number(outdated(left)) - Number(outdated(right)) || size(right) - size(left));
-      },
+          .sort(
+            (left, right) =>
+              Number(outdated(left)) - Number(outdated(right)) || memberNames(right).length - memberNames(left).length,
+          ),
       isEvent: (name) => events.has(name.toLowerCase()),
-      enumeration: (name) => catalog.findEnum("swconst", name)?.name,
-      enumNames: () => catalog.enumNames("swconst"),
+      enumeration: (name) => docsets.map((docset) => catalog.findEnum(docset, name)?.name).find(Boolean),
+      enumNames: () => docsets.flatMap((docset) => catalog.enumNames(docset)),
       enumMembers: (name) => Object.keys(this.store.enum_members?.()[name] ?? {}),
       constant: (name) => constants.get(name.toLowerCase()) ?? [],
       constantNames: () => Array.from(constants.values(), ([first]) => first?.member ?? ""),
@@ -1083,7 +1127,14 @@ export class SolidWorksTools {
       };
     }
     const language = CODE_LANGUAGES.find((known) => known === args.language);
-    const { issues, unresolved, ...report } = checkCode(code, this.api(), language);
+    const version = str(args.version);
+    if (version && releaseNumber(version) === undefined) {
+      return {
+        error: "Invalid arguments",
+        message: `version '${version}' isn't a SOLIDWORKS release; write it like '2022' or '2022 SP3'`,
+      };
+    }
+    const { issues, unresolved, ...report } = checkCode(code, this.api(), { language, version });
     return {
       ...report,
       total: issues.length,
@@ -1103,7 +1154,9 @@ export class SolidWorksTools {
 
     if (interfaceName && memberName) {
       const catalog = this.catalog("json");
-      const memberDocset = this.docsetArg(args.docset, "sldworksapi", catalog);
+      const memberDocset = this.docsetArg(args.docset, "sldworksapi", catalog, (name) =>
+        catalog.findMember(name, interfaceName, memberName),
+      );
       const unknown = this.unknownDocset(memberDocset, catalog);
       if (unknown) {
         return unknown;
@@ -1124,18 +1177,8 @@ export class SolidWorksTools {
         member: canonical?.member ?? memberName,
       };
       const data = asRecord(load_json(resolvedPath));
-      const examples = describeExamples(Array.isArray(data.examples) ? data.examples : []);
-
-      const docsByTitle = this.store.progguide_titles();
-      const related: Array<Record<string, unknown>> = [];
-      for (const title of exampleTitles(this.store.examples_map(), names.interface, names.member)) {
-        const doc = Object.prototype.hasOwnProperty.call(docsByTitle, title)
-          ? docsByTitle[title]
-          : undefined;
-        if (doc) {
-          related.push(this.slimDoc(doc, verbose));
-        }
-      }
+      const examples = describeExamples(Array.isArray(data.examples) ? data.examples : [], this.release);
+      const guides = this.guidesOn(`${names.interface}.${names.member}`).map((doc) => this.slimDoc(doc, verbose));
 
       const { page, more } = paginate(examples, args.offset, limit);
       return {
@@ -1143,25 +1186,26 @@ export class SolidWorksTools {
         total: examples.length,
         examples: page,
         ...more,
-        related_examples: related.slice(0, limit),
+        guides: guides.slice(0, limit),
       };
     }
 
     if (query) {
       const catalog = this.catalog("markdown");
       const exampleDocset = this.docsetArg(args.docset, "progguide", catalog);
+      const isFirstPage = (parse_limit(args.offset, 0) ?? 0) === 0;
       const results = this.store.search_api_scored(query, { docset: exampleDocset, limit });
       const note =
         results.length === 0 ? this.emptySearchNote(catalog, { docset: exampleDocset }) : undefined;
       const examples = note ? [] : (this.store.search_examples?.(query) ?? []);
       const { page, more } = paginate(examples, args.offset, limit);
       return {
-        results: this.slimResults(results, verbose),
+        ...(isFirstPage ? { results: this.slimResults(results, verbose) } : {}),
         total: examples.length,
         ...more,
         examples: page.map(({ title, page, members }) => ({
           title,
-          url: exampleUrl(page),
+          url: exampleUrl(page, this.release),
           members: members.slice(0, MAX_EXAMPLE_MEMBERS),
         })),
         ...(note ? { note } : {}),
@@ -1185,6 +1229,7 @@ export class SolidWorksTools {
   list_docsets(_args: ToolArguments): ToolResult {
     const catalog = this.catalog("markdown");
     return {
+      solidworks_version: this.release,
       docsets: catalog.docsets().map((name) => ({
         docset: name,
         interfaces: catalog.interfaceNames(name).length,
@@ -1196,7 +1241,7 @@ export class SolidWorksTools {
 
   list_names(args: ToolArguments): ToolResult {
     const catalog = this.catalog("markdown");
-    const docset = this.docsetArg(args.docset, "sldworksapi", catalog);
+    const docset = this.docsetArg(args.docset, args.kind === "enum" ? "swconst" : "sldworksapi", catalog);
     const unknown = this.unknownDocset(docset, catalog);
     if (unknown) {
       return unknown;

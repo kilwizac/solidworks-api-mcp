@@ -3,32 +3,10 @@ type: method
 interface: ISurfExtrudeFeatureData
 member: IGetFace
 returns: Face2
-parameters:
-  -
-    name: Forward
-    type: System.Boolean
-    description: True gets the end condition face in the forward direction, false gets it in the reverse direction
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ISurfExtrudeFeatureData.GetFace
-  - ISurfExtrudeFeatureData.ISetFace
-  - ISurfExtrudeFeatureData.SetFace
-keywords:
-  - igetface
-  - isurfextrudefeaturedata
-  - surf
-  - extrude
-  - feature
-  - data
-  - face
-  - forward
-  - boolean
-  - face2
+since_version: 2001Plus SP1
+categories: [features, geometry]
 ---
 
 # ISurfExtrudeFeatureData.IGetFace
@@ -38,11 +16,9 @@ Gets the end condition face for this extruded surface in the forward or reverse 
 ## Signature
 
 ```csharp
-Face2 IGetFace( 
-   System.Boolean
-Forward
-)
+Face2 IGetFace(System.Boolean Forward)
 ```
+
 ## Parameters
 
 - `Forward` (System.Boolean): True gets the end condition face in the forward direction, false gets it in the reverse direction
@@ -53,9 +29,11 @@ End condition face
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## See Also
 

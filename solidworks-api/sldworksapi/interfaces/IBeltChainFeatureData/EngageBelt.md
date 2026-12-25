@@ -3,23 +3,11 @@ type: property
 interface: IBeltChainFeatureData
 member: EngageBelt
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - engagebelt
-  - ibeltchainfeaturedata
-  - belt
-  - chain
-  - feature
-  - data
-  - engage
-  - boolean
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBeltChainFeatureData.EngageBelt
@@ -31,14 +19,15 @@ Gets and sets whether to engage the belt with the pulleys.
 ```csharp
 System.Boolean EngageBelt {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to engage the belt with the pulleys, false to suppress belt mates
 
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
 ## Examples
 
-- IBeltChainFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData)
+- [IBeltChainFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData.html)

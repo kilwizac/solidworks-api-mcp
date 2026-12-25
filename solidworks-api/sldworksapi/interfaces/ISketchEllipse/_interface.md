@@ -1,34 +1,22 @@
 ---
 type: interface
 interface: ISketchEllipse
-inherits: null
-description: Provides access to sketched ellipse entities.
-member_count: 21
 docset: sldworksapi
-categories:
-  - sketches
-common_members:
-  - GetCenterPoint
-  - GetCenterPoint2
-  - GetEndPoint
-  - GetEndPoint2
-  - GetMajorPoint
-  - GetMajorPoint2
-  - GetMinorPoint
-  - GetMinorPoint2
+deprecated: false
+since_version: unknown
+categories: [sketches]
 ---
 
 # ISketchEllipse
 
 Provides access to sketched ellipse entities.
 
-## Common Members
+## Examples
 
-- `GetCenterPoint`
-- `GetCenterPoint2`
-- `GetEndPoint`
-- `GetEndPoint2`
-- `GetMajorPoint`
-- `GetMajorPoint2`
-- `GetMinorPoint`
-- `GetMinorPoint2`
+- [Create Ellipse (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Ellipse_Example_VB.htm)
+- [Create Ellipse (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Ellipse_Example_VBNET.htm)
+- [Create Ellipse (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Ellipse_Example_CSharp.htm)
+
+## Accessors
+
+- `ISketchManager.CreateEllipse`

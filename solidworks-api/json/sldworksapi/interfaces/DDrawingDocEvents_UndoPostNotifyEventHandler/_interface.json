@@ -1,17 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_UndoPostNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired after an Undo action occurs in a drawing document.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_UndoPostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_UndoPostNotifyEventHandler",
+ "description": "Fired after an Undo action occurs in a drawing document.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_UndoPostNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingUndoPostNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Undo Deleted Note and Fire Undo Pre- and Post-notify Events (VBA)",
+   "href": "Undo_Deleted_Note_and_Fire_Undo_Post-Notify_Event_Example_VB.htm"
   },
-  "title": "DDrawingDocEvents_UndoPostNotifyEventHandler",
-  "description": "Fired after an Undo action occurs in a drawing document.",
-  "common_members": []
+  {
+   "title": "Undo Deleted Note and Fire Undo Pre- and Post-notify Events (VB.NET)",
+   "href": "Undo_Deleted_Note_and_Fire_Undo_Post-Notify_Event_Example_VBNET.htm"
+  },
+  {
+   "title": "Undo Deleted Note and Fire Undo Pre- and Post-notify Events (C#)",
+   "href": "Undo_Deleted_Note_and_Fire_Undo_Post-Notify_Event_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

@@ -3,32 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: UpdateFeatureScope
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - assemblies
-  - core
-  - features
-  - ui
-related:
-  - IAssemblyDoc.AddToFeatureScope
-  - IAssemblyDoc.GetFeatureScope
-  - IAssemblyDoc.GetFeatureScopeCount
-  - IAssemblyDoc.RemoveFromFeatureScope
-keywords:
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - feature
-  - scope
-  - updatefeaturescope
-  - assembly
-  - doc
-  - update
-  - void
+categories: [assemblies, core, features, ui]
 ---
 
 # IAssemblyDoc.UpdateFeatureScope
@@ -40,13 +18,6 @@ Updates the feature scope and rebuilds the currently selected assembly feature.
 ```csharp
 void UpdateFeatureScope()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 

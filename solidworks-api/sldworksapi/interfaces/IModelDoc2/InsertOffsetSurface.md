@@ -3,50 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertOffsetSurface
 returns: void
-parameters:
-  -
-    name: Thickness
-    type: System.Double
-    description: Offset of surface from reference
-  -
-    name: Reverse
-    type: System.Boolean
-    description: True to reverse the direction of the offset, false to not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IBody2.CreateOffsetSurface
-  - IBody2.ICreateOffsetSurface
-  - IBody2.MakeOffset
-  - IModeler.CreateOffsetSurface
-  - IModeler.ICreateOffsetSurface
-  - ISurface.GetOffsetSurfParams2
-  - ISurface.IGetOffsetSurfParams2
-  - ISurface.IsOffset
-  - ISurfaceOffsetFeatureData
-keywords:
-  - surface
-  - see
-  - also
-  - isurface
-  - offset
-  - feature
-  - ifeature
-  - insertoffsetsurface
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - thickness
-  - double
-  - reverse
-  - boolean
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.InsertOffsetSurface
@@ -56,33 +16,27 @@ Inserts an offset surface.
 ## Signature
 
 ```csharp
-void InsertOffsetSurface( 
-   System.Double
-Thickness
-,
-   System.Boolean
-Reverse
-)
+void InsertOffsetSurface(System.Double Thickness, System.Boolean Reverse)
 ```
+
 ## Parameters
 
 - `Thickness` (System.Double): Offset of surface from reference
 - `Reverse` (System.Boolean): True to reverse the direction of the offset, false to not
 
-## Return Value
-
-Unknown.
-
 ## Remarks
 
-Make the selections using
-IModelDocExtension::SelectByID2
-before calling this method.
-S
-ee the SOLIDWORKS Help for more information about what entities are valid for selection.
+Make the selections using IModelDocExtension::SelectByID2 before calling this method.
+
+See the SOLIDWORKS Help for more information about what entities are valid for selection.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
+- `ISurfaceOffsetFeatureData`
 - `IBody2.CreateOffsetSurface`
 - `IBody2.ICreateOffsetSurface`
 - `IBody2.MakeOffset`
@@ -91,4 +45,3 @@ ee the SOLIDWORKS Help for more information about what entities are valid for se
 - `ISurface.GetOffsetSurfParams2`
 - `ISurface.IGetOffsetSurfParams2`
 - `ISurface.IsOffset`
-- `ISurfaceOffsetFeatureData`

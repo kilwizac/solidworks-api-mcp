@@ -3,23 +3,10 @@ type: property
 interface: ISketchLine
 member: Infinite
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchLine.MakeInfinite
-keywords:
-  - lines
-  - infinite
-  - isketchline
-  - sketch
-  - line
-  - boolean
-  - make
-  - vba
+since_version: 2007 SP0
+categories: [sketches]
 readonly: true
 ---
 
@@ -27,22 +14,25 @@ readonly: true
 
 Gets whether the line is infinite or finite.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Boolean Infinite {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the line is infinite, false (finite) if not
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Make Line Infinite (VBA) (Make_Line_Infinite_Example_VB.htm)
+- [Make Line Infinite (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Make_Line_Infinite_Example_VB.htm)
 
 ## See Also
 

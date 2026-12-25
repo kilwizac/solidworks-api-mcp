@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPointInferenceBrokerOption_e
-description: Inference points options from add-ins. Bitmask.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swPointInferenceBrokerOption_e

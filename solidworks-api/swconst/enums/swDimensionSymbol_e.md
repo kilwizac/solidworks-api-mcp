@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimensionSymbol_e
-description: Symbols for PMI dimension annotations.
-member_count: 41
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 41
+categories: [constants]
 ---
 
 # swDimensionSymbol_e

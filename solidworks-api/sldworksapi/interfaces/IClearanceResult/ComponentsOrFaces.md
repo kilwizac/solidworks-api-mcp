@@ -3,22 +3,10 @@ type: property
 interface: IClearanceResult
 member: ComponentsOrFaces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - componentsorfaces
-  - iclearanceresult
-  - clearance
-  - result
-  - components
-  - faces
-  - object
-  - iclearanceverificationmgr
+since_version: 2024 SP1
+categories: [geometry]
 readonly: true
 ---
 
@@ -31,14 +19,15 @@ Gets the assembly components, faces, or both involved in this clearance result.
 ```csharp
 System.Object ComponentsOrFaces {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of assembly component s, face s, or both
+Array of assembly components, faces, or both
+
+## Availability
+
+SOLIDWORKS 2024 SP1 and later
 
 ## Examples
 
-- IClearanceVerificationMgr (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr)
+- [IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)

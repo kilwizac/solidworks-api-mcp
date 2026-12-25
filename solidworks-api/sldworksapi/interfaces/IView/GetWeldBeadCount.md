@@ -3,28 +3,10 @@ type: method
 interface: IView
 member: GetWeldBeadCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetWeldBeads
-keywords:
-  - weld
-  - beads
-  - see
-  - iweldmentbeadfeaturedata
-  - iweldbead
-  - interfaces
-  - getweldbeadcount
-  - iview
-  - view
-  - bead
-  - count
-  - int32
+since_version: 2009 SP1
+categories: [drawings, ui]
 ---
 
 # IView.GetWeldBeadCount
@@ -36,9 +18,6 @@ Gets the number of weld beads on this drawing view.
 ```csharp
 System.Int32 GetWeldBeadCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,9 +25,11 @@ Total number of weld beads on this drawing view
 
 ## Remarks
 
-Call this method before calling
-IView::IGetWeldBeads
-to determine the size of the array for that method.
+Call this method before calling IView::IGetWeldBeads to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2009 SP1 and later
 
 ## See Also
 

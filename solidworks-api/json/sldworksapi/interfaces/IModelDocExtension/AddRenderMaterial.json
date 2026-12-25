@@ -1,61 +1,34 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IModelDocExtension",
-    "member": "AddRenderMaterial",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "PRenderMaterial",
-        "type": "RenderMaterial",
-        "description": "Appearance to add to the model"
-      },
-      {
-        "name": "PwMaterialId",
-        "type": "System.Int32",
-        "description": "Appearance ID"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "addrendermaterial",
-      "imodeldocextension",
-      "model",
-      "doc",
-      "extension",
-      "add",
-      "render",
-      "material",
-      "pw",
-      "id",
-      "int32",
-      "boolean"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDocExtension",
+  "member": "AddRenderMaterial",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2008 SP0",
+  "categories": [
+   "core",
+   "ui"
+  ]
+ },
+ "title": "IModelDocExtension.AddRenderMaterial",
+ "description": "Not supported in SOLIDWORKS 2011 and later. Superseded by IModelDocExtension::AddDisplayStateSpecificRenderMaterial and IModelDocExtension::IAddDisplayStateSpecificRenderMaterial.",
+ "signature": "System.Boolean AddRenderMaterial(RenderMaterial PRenderMaterial, out System.Int32 PwMaterialId)",
+ "parameters": [
+  {
+   "name": "PRenderMaterial",
+   "type": "RenderMaterial",
+   "description": "Appearance to add to the model"
   },
-  "title": "IModelDocExtension.AddRenderMaterial",
-  "description": "Not supported in SOLIDWORKS 2011 and later. Superseded by IModelDocExtension::AddDisplayStateSpecificRenderMaterial and IModelDocExtension::IAddDisplayStateSpecificRenderMaterial.",
-  "signature": "System.Boolean AddRenderMaterial( \n   RenderMaterial\nPRenderMaterial\n,\n   out System.Int32\nPwMaterialId\n)",
-  "parameters": [
-    {
-      "name": "PRenderMaterial",
-      "type": "RenderMaterial",
-      "description": "Appearance to add to the model"
-    },
-    {
-      "name": "PwMaterialId",
-      "type": "System.Int32",
-      "description": "Appearance ID"
-    }
-  ],
-  "returns": "True if the appearance is added to the model, false if not",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "PwMaterialId",
+   "type": "System.Int32",
+   "description": "Appearance ID"
+  }
+ ],
+ "returns": "True if the appearance is added to the model, false if not",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

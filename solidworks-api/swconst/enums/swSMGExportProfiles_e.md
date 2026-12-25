@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSMGExportProfiles_e
-description: SMG export profiles.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSMGExportProfiles_e

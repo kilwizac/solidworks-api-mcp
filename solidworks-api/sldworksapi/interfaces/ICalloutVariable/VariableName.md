@@ -3,25 +3,10 @@ type: property
 interface: ICalloutVariable
 member: VariableName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - variablename
-  - icalloutvariable
-  - callout
-  - variable
-  - name
-  - string
-  - hole
-  - variables
-  - vb
-  - net
-  - vba
+since_version: 2016 SP0
+categories: [dimensions]
 readonly: true
 ---
 
@@ -34,9 +19,6 @@ Gets the name of the hole callout variable as it appears in the Dimension Proper
 ```csharp
 System.String VariableName {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,14 +26,14 @@ Name of the hole callout variable as it appears in the Dimension PropertyManager
 
 ## Remarks
 
-Call
-ICalloutVariable::UserReadableVariableName
-to get the name of the hole callout variable as it appears in the Dimension PropertyManager page in the
-Callout value
-drop-down list box.
+Call ICalloutVariable::UserReadableVariableName to get the name of the hole callout variable as it appears in the Dimension PropertyManager page in the Callout value drop-down list box.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- Get and Set Hole Callout Variables (C#) (Get_and_Set_Hole_Callout_Variables_Example_CSharp.htm)
-- Get and Set Hole Callout Variables (VB.NET) (Get_and_Set_Hole_Callout_Variables_Example_VBNET.htm)
-- Get and Set Hole Callout Variables (VBA) (Get_and_Set_Hole_Callout_Variables_Example_VB.htm)
+- [Get and Set Hole Callout Variables (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_CSharp.htm)
+- [Get and Set Hole Callout Variables (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_VBNET.htm)
+- [Get and Set Hole Callout Variables (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_VB.htm)

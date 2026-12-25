@@ -3,27 +3,11 @@ type: property
 interface: IJogFeatureData
 member: OffsetReference
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IJogFeatureData.GetOffsetReferenceType
-  - IJogFeatureData.OffsetDistance
-  - IJogFeatureData.OffsetType
-  - IJogFeatureData.ReverseOffset
-keywords:
-  - offsetreference
-  - ijogfeaturedata
-  - jog
-  - feature
-  - data
-  - offset
-  - reference
-  - object
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # IJogFeatureData.OffsetReference
@@ -35,9 +19,6 @@ Gets or sets the offset reference for this jog feature.
 ```csharp
 System.Object OffsetReference {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +26,11 @@ Offset reference
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## See Also
 

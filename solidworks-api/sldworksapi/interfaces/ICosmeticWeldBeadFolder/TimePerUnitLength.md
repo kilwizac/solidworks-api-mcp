@@ -3,26 +3,11 @@ type: property
 interface: ICosmeticWeldBeadFolder
 member: TimePerUnitLength
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - timeperunitlength
-  - icosmeticweldbeadfolder
-  - cosmetic
-  - weld
-  - bead
-  - folder
-  - time
-  - per
-  - unit
-  - length
-  - double
-readonly: null
+since_version: 2013 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICosmeticWeldBeadFolder.TimePerUnitLength
@@ -34,14 +19,15 @@ Gets or sets the welding time per unit length.
 ```csharp
 System.Double TimePerUnitLength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Welding time per unit length
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## Examples
 
-- ICosmeticWeldBeadFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFolder)
+- [ICosmeticWeldBeadFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFolder.html)

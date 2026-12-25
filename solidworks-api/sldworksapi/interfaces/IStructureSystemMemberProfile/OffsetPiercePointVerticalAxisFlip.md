@@ -3,27 +3,11 @@ type: property
 interface: IStructureSystemMemberProfile
 member: OffsetPiercePointVerticalAxisFlip
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - offsetpiercepointverticalaxisflip
-  - istructuresystemmemberprofile
-  - structure
-  - member
-  - profile
-  - offset
-  - pierce
-  - point
-  - vertical
-  - axis
-  - flip
-  - boolean
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # IStructureSystemMemberProfile.OffsetPiercePointVerticalAxisFlip
@@ -35,10 +19,11 @@ Gets and sets whether to reverse the offset value of the pierce point in the ver
 ```csharp
 System.Boolean OffsetPiercePointVerticalAxisFlip {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to flip the vertical offset, false to not
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

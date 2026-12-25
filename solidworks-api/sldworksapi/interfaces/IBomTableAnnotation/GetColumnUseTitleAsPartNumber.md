@@ -3,36 +3,10 @@ type: method
 interface: IBomTableAnnotation
 member: GetColumnUseTitleAsPartNumber
 returns: System.Boolean
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: 0-based number indicating the part-number column
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - parts
-related:
-  - IBomTableAnnotation.SetColumnUseTitleAsPartNumber
-keywords:
-  - bill
-  - materials
-  - part
-  - numbers
-  - getcolumnusetitleaspartnumber
-  - ibomtableannotation
-  - bom
-  - table
-  - annotation
-  - column
-  - use
-  - title
-  - number
-  - index
-  - int32
-  - boolean
+since_version: 2004 SP0
+categories: [dimensions, parts]
 ---
 
 # IBomTableAnnotation.GetColumnUseTitleAsPartNumber
@@ -42,11 +16,9 @@ Gets whether the document title is being used for the specified part-number colu
 ## Signature
 
 ```csharp
-System.Boolean GetColumnUseTitleAsPartNumber( 
-   System.Int32
-Index
-)
+System.Boolean GetColumnUseTitleAsPartNumber(System.Int32 Index)
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): 0-based number indicating the part-number column
@@ -54,6 +26,10 @@ Index
 ## Return Value
 
 True if document title is being used for the specified part-number column, false if not
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

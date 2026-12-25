@@ -3,24 +3,11 @@ type: property
 interface: IImport3DInterconnectData
 member: CustomProperties
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related: []
-keywords:
-  - customproperties
-  - iimport3dinterconnectdata
-  - import3
-  - interconnect
-  - data
-  - custom
-  - properties
-  - boolean
-readonly: null
+since_version: 2020 SP0
+categories: [documents, file-io]
+readonly: false
 ---
 
 # IImport3DInterconnectData.CustomProperties
@@ -32,14 +19,15 @@ Gets or sets whether to import custom properties.
 ```csharp
 System.Boolean CustomProperties {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to import custom properties, metadata, or user-defined attributes as SOLIDWORKS custom properties, false to not
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IImport3DInterconnectData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IImport3DInterconnectData)
+- [IImport3DInterconnectData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IImport3DInterconnectData.html)

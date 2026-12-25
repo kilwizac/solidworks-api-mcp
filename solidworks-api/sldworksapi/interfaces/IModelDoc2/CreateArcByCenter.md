@@ -3,77 +3,10 @@ type: method
 interface: IModelDoc2
 member: CreateArcByCenter
 returns: System.Boolean
-parameters:
-  -
-    name: P1x
-    type: System.Double
-    description: X coordinate for first point
-  -
-    name: P1y
-    type: System.Double
-    description: Y coordinate for first point
-  -
-    name: P1z
-    type: System.Double
-    description: Z coordinate for first point
-  -
-    name: P2x
-    type: System.Double
-    description: X coordinate for second point
-  -
-    name: P2y
-    type: System.Double
-    description: Y coordinate for second point
-  -
-    name: P2z
-    type: System.Double
-    description: Z coordinate for second point
-  -
-    name: P3x
-    type: System.Double
-    description: X coordinate for third point
-  -
-    name: P3y
-    type: System.Double
-    description: Y coordinate for third point
-  -
-    name: P3z
-    type: System.Double
-    description: Z coordinate for third point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.Create3PointArc
-  - IModelDoc2.CreateArc2
-  - IModelDoc2.CreateTangentArc2
-  - IModelDoc2.ICreateArc2
-keywords:
-  - arcs
-  - create
-  - sketch
-  - entities
-  - createarcbycenter
-  - imodeldoc2
-  - model
-  - doc2
-  - arc
-  - center
-  - p1x
-  - double
-  - p1y
-  - p1z
-  - p2x
-  - p2y
-  - p2z
-  - p3x
-  - p3y
-  - p3z
-  - boolean
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.CreateArcByCenter
@@ -83,35 +16,9 @@ Creates an arc by center in this model document.
 ## Signature
 
 ```csharp
-System.Boolean CreateArcByCenter( 
-   System.Double
-P1x
-,
-   System.Double
-P1y
-,
-   System.Double
-P1z
-,
-   System.Double
-P2x
-,
-   System.Double
-P2y
-,
-   System.Double
-P2z
-,
-   System.Double
-P3x
-,
-   System.Double
-P3y
-,
-   System.Double
-P3z
-)
+System.Boolean CreateArcByCenter(System.Double P1x, System.Double P1y, System.Double P1z, System.Double P2x, System.Double P2y, System.Double P2z, System.Double P3x, System.Double P3y, System.Double P3z)
 ```
+
 ## Parameters
 
 - `P1x` (System.Double): X coordinate for first point
@@ -128,9 +35,13 @@ P3z
 
 True if successful, false otherwise
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
 - `IModelDoc2.Create3PointArc`
 - `IModelDoc2.CreateArc2`
-- `IModelDoc2.CreateTangentArc2`
 - `IModelDoc2.ICreateArc2`
+- `IModelDoc2.CreateTangentArc2`

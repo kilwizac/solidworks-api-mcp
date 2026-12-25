@@ -3,25 +3,11 @@ type: property
 interface: ILinearCouplerMateFeatureData
 member: MateEntity2
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - mateentity2
-  - ilinearcouplermatefeaturedata
-  - linear
-  - coupler
-  - mate
-  - feature
-  - data
-  - entity2
-  - object
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # ILinearCouplerMateFeatureData.MateEntity2
@@ -33,14 +19,15 @@ Gets or sets the entity of the second mated component of this linear/linear coup
 ```csharp
 System.Object MateEntity2 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Second mated component entity
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- ILinearCouplerMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearCouplerMateFeatureData)
+- [ILinearCouplerMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearCouplerMateFeatureData.html)

@@ -3,24 +3,11 @@ type: property
 interface: IBendsFeatureData
 member: BendAllowanceType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - bendallowancetype
-  - ibendsfeaturedata
-  - bends
-  - feature
-  - data
-  - bend
-  - allowance
-  - type
-  - int32
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IBendsFeatureData.BendAllowanceType
@@ -32,9 +19,6 @@ Obsolete. Superseded by IBendsFeatureData::GetCustomBendAllowance and IBendsFeat
 ```csharp
 System.Int32 BendAllowanceType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

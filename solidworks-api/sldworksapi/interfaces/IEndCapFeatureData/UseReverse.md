@@ -3,24 +3,11 @@ type: property
 interface: IEndCapFeatureData
 member: UseReverse
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - usereverse
-  - iendcapfeaturedata
-  - end
-  - cap
-  - feature
-  - data
-  - use
-  - reverse
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # IEndCapFeatureData.UseReverse
@@ -32,14 +19,15 @@ Gets or sets whether to reverse the offset of this end cap feature.
 ```csharp
 System.Boolean UseReverse {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to reverse the offset, false to not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IEndCapFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEndCapFeatureData)
+- [IEndCapFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IEndCapFeatureData.html)

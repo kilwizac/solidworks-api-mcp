@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImageQualityShaded_e
-description: Quality of tessellation of cylindrical surfaces for shaded rendering output.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swImageQualityShaded_e

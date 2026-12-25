@@ -3,20 +3,11 @@ type: property
 interface: IBalloonOptions
 member: Layername
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - layername
-  - iballoonoptions
-  - balloon
-  - options
-  - string
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IBalloonOptions.Layername
@@ -28,9 +19,6 @@ Gets and sets the name of the layer on which to create the balloon.
 ```csharp
 System.String Layername {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,3 +27,7 @@ Layer name
 ## Remarks
 
 See the SOLIDWORKS Help for additional details about balloons.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later

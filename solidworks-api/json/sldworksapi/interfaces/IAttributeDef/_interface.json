@@ -1,35 +1,40 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IAttributeDef",
-    "inherits": null,
-    "description": "Allows access to an attribute definition.",
-    "member_count": 11,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "AddParameter",
-      "CreateInstance",
-      "CreateInstance2",
-      "CreateInstance3",
-      "CreateInstance4",
-      "CreateInstance5",
-      "ICreateInstance",
-      "ICreateInstance2"
-    ]
-  },
-  "title": "IAttributeDef",
-  "description": "Allows access to an attribute definition.",
-  "common_members": [
-    "AddParameter",
-    "CreateInstance",
-    "CreateInstance2",
-    "CreateInstance3",
-    "CreateInstance4",
-    "CreateInstance5",
-    "ICreateInstance",
-    "ICreateInstance2"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IAttributeDef",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IAttributeDef",
+ "description": "Allows access to an attribute definition.",
+ "remarks": "An attribute definition is an application-specific data packet that is automatically saved with the SOLIDWORKS file and reloaded when the file is opened. An application can create attribute data that is attached to an entity in a SOLIDWORKS document.\n\nThe attribute definition describes a template for the data packet. The definition contains the names of the parameters in the attribute, their types and default values. It also allows you to create instances of the definition on entities in your model.\n\nThe general sequence of steps in IAttribute creation is to:\n1. Create an attribute definition (ISldWorks::DefineAttribute)\n2. Add parameters to the attribute definition (IAttributeDef::AddParameter)\n3. Register the attribute definition (IAttributeDef::Register)\n4. Create instances of the attribute definition on objects throughout the model (IAttributeDef::CreateInstance5)\n\nPerform Steps 1 through 3 only once for each working session. In other words, perform Steps 1 through 3 when your DLL or EXE is initially loaded or run. Until the DLL is unloaded or the EXE is closed, you can create an unlimited number of instances of the attribute definition.",
+ "examples": [
+  {
+   "title": "Create Attribute (VBA)",
+   "href": "Create_Attribute_Example_VB.htm"
+  },
+  {
+   "title": "Add Attribute to Feature and Include in Library Feature (C#)",
+   "href": "Add_Attribute_to_Feature_and_Include_in_Library_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Add Attribute to Feature and Include in Library Feature (VB.NET)",
+   "href": "Add_Attribute_to_Feature_and_Include_in_Library_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Attribute to Feature and Include in Library Feature (VBA)",
+   "href": "Add_Attribute_to_Feature_and_Include_In_Library_Feature_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IAttribute.GetDefinition",
+  "IAttribute.IGetDefinition",
+  "ISldWorks.DefineAttribute",
+  "ISldWorks.IDefineAttribute"
+ ]
 }

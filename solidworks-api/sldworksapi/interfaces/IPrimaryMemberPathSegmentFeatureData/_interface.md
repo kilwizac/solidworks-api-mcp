@@ -1,26 +1,32 @@
 ---
 type: interface
 interface: IPrimaryMemberPathSegmentFeatureData
-inherits: null
-description: Allows access to a structure system member created along path segments in a sketch.
-member_count: 4
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - GetPathSegments
-  - GetPathSegmentsTypes
-  - MergeTangentMembers
-  - SetPathSegments
+deprecated: false
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IPrimaryMemberPathSegmentFeatureData
 
 Allows access to a structure system member created along path segments in a sketch.
 
-## Common Members
+## Remarks
 
-- `GetPathSegments`
-- `GetPathSegmentsTypes`
-- `MergeTangentMembers`
-- `SetPathSegments`
+See the IStructureSystemFolder Remarks.
+
+For more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > PrimaryMember PropertyManager topic.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [Create Path Segment Structure System Member (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Path_Segment_SSMember_Example_VBNET.htm)
+- [Create Path Segment Structure System Member (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Path_Segment_SSMember_Example_CSharp.htm)
+
+## Accessors
+
+- `IPrimaryStructuralMemberFeatureData`
+- `IStructureSystemMemberFeatureData`

@@ -3,85 +3,45 @@ type: method
 interface: IModelDoc2
 member: InsertSketchPictureData
 returns: void
-parameters:
-  -
-    name: Width
-    type: System.Int16
-    description: Width of the image
-  -
-    name: Height
-    type: System.Int16
-    description: Height of the image
-  -
-    name: PDataIn
-    type: System.Int32
-    description: Pointer to a raw bitmap (HBITMAP) cast as a long
 docset: sldworksapi
-deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related:
-  - IModelDoc2.InsertSketchPicture
-keywords:
-  - pictures
-  - sketch
-  - see
-  - also
-  - isketch
-  - bitmaps
-  - sketches
-  - insertsketchpicturedata
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - picture
-  - data
-  - width
-  - int16
-  - height
-  - int32
-  - void
+deprecated: true
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.InsertSketchPictureData
+
+Obsolete. Superseded by IModelDoc2::InsertSketchPictureDatax64.
+
+This method is unsafe to use with 64-bit SOLIDWORKS, i.e. all versions since SOLIDWORKS 2016.
+
+The 32-bit integer returned may be to small to contain the 64-bit window handle/pointer, and will be truncated silently. A critical exception will occur sometime later, when the truncated handle/pointer is used.
 
 Inserts a picture into the current sketch.
 
 ## Signature
 
 ```csharp
-void InsertSketchPictureData( 
-   System.Int16
-Width
-,
-   System.Int16
-Height
-,
-   System.Int32
-PDataIn
-)
+void InsertSketchPictureData(System.Int16 Width, System.Int16 Height, System.Int32 PDataIn)
 ```
+
 ## Parameters
 
 - `Width` (System.Int16): Width of the image
 - `Height` (System.Int16): Height of the image
 - `PDataIn` (System.Int32): Pointer to a raw bitmap (HBITMAP) cast as a long
 
-## Return Value
-
-Unknown.
-
 ## Remarks
 
-If your application must be x64 compatible, then use
-IModelDoc2::InsertSketchPictureDatax64
-.
+All applications are required to be compatible with SOLIDWORKS x64. You must replace all calls to 32-bit only APIs with calls to their 64-bit safe counterparts.
+
+See Eliminating 32-bit only API use for more information.
+
 A copy of the specified bitmap data is created. The SOLIDWORKS Design software does not release your bitmap object.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

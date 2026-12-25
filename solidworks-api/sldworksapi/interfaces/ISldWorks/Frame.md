@@ -3,35 +3,10 @@ type: method
 interface: ISldWorks
 member: Frame
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - frame
-  - see
-  - also
-  - iframe
-  - solidworks
-  - isldworks
-  - sld
-  - works
-  - object
-  - switch
-  - documents
-  - vb
-  - net
-  - vba
-  - add
-  - button
-  - context
-  - sensitive
-  - menu
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.Frame
@@ -43,9 +18,6 @@ Gets the SOLIDWORKS main frame.
 ```csharp
 System.Object Frame()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -53,8 +25,8 @@ SOLIDWORKS main frame
 
 ## Examples
 
-- Switch Documents (C#) (Switch_Documents_Example_CSharp.htm)
-- Switch Documents (VB.NET) (Switch_Documents_Example_VBNET.htm)
-- Switch Documents (VBA) (Switch_Documents_Example_VB.htm)
-- Add Button to Context-sensitive Menu (C#) (Add_Button_to_Context-sensitive_Menu_Example_CSharp.htm)
-- Add Button to Context-sensitive Menu (VB.NET) (Add_Button_to_Context-sensitive_Menu_Example_VBNET.htm)
+- [Switch Documents (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Switch_Documents_Example_CSharp.htm)
+- [Switch Documents (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Switch_Documents_Example_VBNET.htm)
+- [Switch Documents (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Switch_Documents_Example_VB.htm)
+- [Add Button to Context-sensitive Menu (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Button_to_Context-sensitive_Menu_Example_CSharp.htm)
+- [Add Button to Context-sensitive Menu (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Button_to_Context-sensitive_Menu_Example_VBNET.htm)

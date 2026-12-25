@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swManipulatorCursor_e
-description: Triad manipulator cursor types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swManipulatorCursor_e

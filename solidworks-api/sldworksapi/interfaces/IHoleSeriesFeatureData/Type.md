@@ -3,32 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData
 member: Type
 returns: System.Int32
-parameters:
-  -
-    name: HoleSeriesWhichPart
-    type: System.Int32
-    description: Which part the hole series passes through as defined by swHoleSeriesWhichParts_e
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData.FastenerBottomHoleType
-  - IHoleSeriesFeatureData.FastenerDefaultUnits
-  - IHoleSeriesFeatureData.FastenerHoleCount
-  - IHoleSeriesFeatureData.FastenerTopHoleType
-  - IHoleSeriesFeatureData.Size
-keywords:
-  - type
-  - iholeseriesfeaturedata
-  - hole
-  - series
-  - feature
-  - data
-  - which
-  - part
-  - int32
+since_version: 2008 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -39,11 +17,9 @@ Obsolete. Superseded by IHoleSeriesFeatureData2::Type.
 ## Signature
 
 ```csharp
-System.Int32 Type( 
-   System.Int32
-HoleSeriesWhichPart
-) {get;}
+System.Int32 Type(System.Int32 HoleSeriesWhichPart) {get;}
 ```
+
 ## Parameters
 
 - `HoleSeriesWhichPart` (System.Int32): Which part the hole series passes through as defined by swHoleSeriesWhichParts_e
@@ -51,6 +27,10 @@ HoleSeriesWhichPart
 ## Return Value
 
 Type of fastener as defined by swWzdHoleStandardFastenerTypes_e
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

@@ -3,28 +3,10 @@ type: method
 interface: IExplodeStep
 member: GetComponents
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IExplodeStep.GetComponent
-  - IExplodeStep.GetComponentName
-  - IExplodeStep.GetComponentXform
-  - IExplodeStep.GetNumOfComponents
-  - IExplodeStep.SetComponents
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - explode
-  - step
-  - getcomponents
-  - iexplodestep
-  - object
+since_version: 2018 SP0
+categories: [assemblies]
 ---
 
 # IExplodeStep.GetComponents
@@ -36,22 +18,23 @@ Gets the components of this explode step.
 ```csharp
 System.Object GetComponents()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of components
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep)
+- [IExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep.html)
 
 ## See Also
 
 - `IExplodeStep.GetComponent`
 - `IExplodeStep.GetComponentName`
 - `IExplodeStep.GetComponentXform`
-- `IExplodeStep.GetNumOfComponents`
 - `IExplodeStep.SetComponents`
+- `IExplodeStep.GetNumOfComponents`

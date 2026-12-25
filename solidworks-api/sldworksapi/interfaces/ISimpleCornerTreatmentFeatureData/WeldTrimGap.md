@@ -3,27 +3,11 @@ type: property
 interface: ISimpleCornerTreatmentFeatureData
 member: WeldTrimGap
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - weldtrimgap
-  - isimplecornertreatmentfeaturedata
-  - simple
-  - corner
-  - treatment
-  - feature
-  - data
-  - weld
-  - trim
-  - gap
-  - double
-  - icornermanagementfolder
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISimpleCornerTreatmentFeatureData.WeldTrimGap
@@ -35,14 +19,15 @@ Gets and sets the weld trim gap of this simple corner treatment feature.
 ```csharp
 System.Double WeldTrimGap {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Weld trim gap between members
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

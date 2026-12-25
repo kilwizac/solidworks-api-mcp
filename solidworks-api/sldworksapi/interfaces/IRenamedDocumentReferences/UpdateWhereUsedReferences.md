@@ -3,29 +3,11 @@ type: property
 interface: IRenamedDocumentReferences
 member: UpdateWhereUsedReferences
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - updatewhereusedreferences
-  - irenameddocumentreferences
-  - renamed
-  - document
-  - references
-  - update
-  - where
-  - used
-  - boolean
-  - rename
-  - component
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2016 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenamedDocumentReferences.UpdateWhereUsedReferences
@@ -37,16 +19,17 @@ Gets or sets whether to update the references to the new file name.
 ```csharp
 System.Boolean UpdateWhereUsedReferences {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to update the references to the new file name, false to continue to reference the old file name
 
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
 ## Examples
 
-- Rename Component and Update References (C#) (Rename_Component_and_Update_References_Example_CSharp.htm)
-- Rename Component and Update References (VB.NET) (Rename_Component_and_Update_References_Example_VBNET.htm)
-- Rename Component and Update References (VBA) (Rename_Component_and_Update_References_Example_VB.htm)
+- [Rename Component and Update References (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Rename_Component_and_Update_References_Example_CSharp.htm)
+- [Rename Component and Update References (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Rename_Component_and_Update_References_Example_VBNET.htm)
+- [Rename Component and Update References (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Rename_Component_and_Update_References_Example_VB.htm)

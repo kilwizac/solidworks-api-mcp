@@ -3,43 +3,11 @@ type: property
 interface: IModelDoc2
 member: MaterialIdName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.IMaterialPropertyValues
-  - IModelDoc2.MaterialPropertyValues
-  - IModelDoc2.MaterialUserName
-  - IModelDocExtension.GetMaterialPropertyValues
-  - IModelDocExtension.IGetMaterialPropertyValues
-  - IModelDocExtension.IRemoveMaterialProperty
-  - IModelDocExtension.ISetMaterialPropertyValues
-  - IModelDocExtension.RemoveMaterialProperty
-  - IModelDocExtension.SetMaterialPropertyValues
-keywords:
-  - materialidname
-  - imodeldoc2
-  - model
-  - doc2
-  - material
-  - id
-  - name
-  - string
-  - vba
-  - add
-  - delete
-  - appearances
-  - specific
-  - display
-  - states
-  - vb
-  - net
-readonly: null
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
+readonly: false
 ---
 
 # IModelDoc2.MaterialIdName
@@ -51,20 +19,21 @@ Obsolete. Superseded by IPartDoc::GetMaterialPropertyName2 and IPartDoc::SetMate
 ```csharp
 System.String MaterialIdName {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Material name
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Set Material Property Name (VBA) (Set_Material_Property_Name_Example_VB.htm)
-- Add and Delete Appearances from Specific Display States (C#) (Add_and_Delete_Materials_from_Specific_Display_States_Example_CSharp.htm)
-- Add and Delete Appearances from Specific Display States (VB.NET) (Add_and_Delete_Materials_from_Specific_Display_States_Example_VBNET.htm)
-- Add and Delete Appearances from Specific Display States (VBA) (Add_and_Delete_Materials_from_Specific_Display_States_Example_VB.htm)
+- [Set Material Property Name (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Material_Property_Name_Example_VB.htm)
+- [Add and Delete Appearances from Specific Display States (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Delete_Materials_from_Specific_Display_States_Example_CSharp.htm)
+- [Add and Delete Appearances from Specific Display States (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Delete_Materials_from_Specific_Display_States_Example_VBNET.htm)
+- [Add and Delete Appearances from Specific Display States (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Delete_Materials_from_Specific_Display_States_Example_VB.htm)
 
 ## See Also
 
@@ -73,7 +42,7 @@ Material name
 - `IModelDoc2.MaterialUserName`
 - `IModelDocExtension.GetMaterialPropertyValues`
 - `IModelDocExtension.IGetMaterialPropertyValues`
-- `IModelDocExtension.IRemoveMaterialProperty`
 - `IModelDocExtension.ISetMaterialPropertyValues`
-- `IModelDocExtension.RemoveMaterialProperty`
 - `IModelDocExtension.SetMaterialPropertyValues`
+- `IModelDocExtension.IRemoveMaterialProperty`
+- `IModelDocExtension.RemoveMaterialProperty`

@@ -3,26 +3,10 @@ type: method
 interface: IFace2
 member: GetSeedFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-  - geometry
-related:
-  - IFace2.GetPatternSeedFeature
-keywords:
-  - seed
-  - features
-  - face
-  - see
-  - also
-  - iface2
-  - getseedfeature
-  - face2
-  - feature
+since_version: 2008 SP4
+categories: [documents, features, geometry]
 ---
 
 # IFace2.GetSeedFeature
@@ -34,13 +18,14 @@ Gets the seed feature of a patterned, mirrored, or copied body for this face.
 ```csharp
 Feature GetSeedFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Seed feature of a patterned, mirrored, or copied body
+
+## Availability
+
+SOLIDWORKS 2008 SP4 and later
 
 ## See Also
 

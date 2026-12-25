@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMBDSTEP242PublishEdition_e
-description: Step 242 publish editions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMBDSTEP242PublishEdition_e

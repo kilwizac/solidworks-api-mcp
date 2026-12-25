@@ -20,8 +20,6 @@ function emptyStore(overrides: Partial<DataStoreLike> = {}): DataStoreLike {
     root: "",
     index: () => ({ docsets: { sldworksapi: { interfaces: {}, enums: {} } } }),
     json_index: () => ({ docsets: { sldworksapi: { interfaces: {}, enums: {} } } }),
-    examples_map: () => ({}),
-    progguide_titles: () => ({}),
     resolve_member_path: () => null,
     resolve_interface_path: () => null,
     resolve_enum_path: () => null,

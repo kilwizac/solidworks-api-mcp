@@ -3,26 +3,11 @@ type: property
 interface: ITableAnnotation
 member: TextVerticalJustification
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ITableAnnotation.CellTextHorizontalJustification
-  - ITableAnnotation.CellTextVerticalJustification
-  - ITableAnnotation.TextHorizontalJustification
-keywords:
-  - table
-  - text
-  - textverticaljustification
-  - itableannotation
-  - annotation
-  - vertical
-  - justification
-  - int32
-readonly: null
+since_version: 2004 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # ITableAnnotation.TextVerticalJustification
@@ -34,16 +19,17 @@ Gets or sets the vertical justification for the text in this table.
 ```csharp
 System.Int32 TextVerticalJustification {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Vertical justification as defined by swTextAlignmentVertical_e
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
+- `ITableAnnotation.TextHorizontalJustification`
 - `ITableAnnotation.CellTextHorizontalJustification`
 - `ITableAnnotation.CellTextVerticalJustification`
-- `ITableAnnotation.TextHorizontalJustification`

@@ -1,25 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPMIDimensionData",
-    "inherits": null,
-    "description": "Allows access to the Product and Manufacturing Information (PMI) for a dimension annotation in a STEP 242 model.",
-    "member_count": 3,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "DimensionText",
-      "GetDimensionItemAtIndex",
-      "GetDimensionItemCount"
-    ]
-  },
-  "title": "IPMIDimensionData",
-  "description": "Allows access to the Product and Manufacturing Information (PMI) for a dimension annotation in a STEP 242 model.",
-  "common_members": [
-    "DimensionText",
-    "GetDimensionItemAtIndex",
-    "GetDimensionItemCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPMIDimensionData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IPMIDimensionData",
+ "description": "Allows access to the Product and Manufacturing Information (PMI) for a dimension annotation in a STEP 242 model.",
+ "remarks": "This interface is valid only if IAnnotation::GetPMIType returns swPMIType_e.swPMIType_Dimension.",
+ "examples": [
+  {
+   "title": "IAnnotation::GetPMIData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html"
+  }
+ ],
+ "related": [
+  "IPMIDatumData",
+  "IPMIGtolData"
+ ],
+ "accessors": []
 }

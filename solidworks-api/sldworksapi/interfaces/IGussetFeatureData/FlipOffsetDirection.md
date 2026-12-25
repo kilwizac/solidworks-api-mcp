@@ -3,24 +3,11 @@ type: property
 interface: IGussetFeatureData
 member: FlipOffsetDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - flipoffsetdirection
-  - igussetfeaturedata
-  - gusset
-  - feature
-  - data
-  - flip
-  - offset
-  - direction
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IGussetFeatureData.FlipOffsetDirection
@@ -32,10 +19,11 @@ Gets or sets whether the offset direction is flipped for this gusset feature.
 ```csharp
 System.Boolean FlipOffsetDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to flip the offset direction, false to not
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

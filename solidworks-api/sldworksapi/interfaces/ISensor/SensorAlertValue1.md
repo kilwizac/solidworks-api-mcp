@@ -3,28 +3,11 @@ type: property
 interface: ISensor
 member: SensorAlertValue1
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ISensor.SensorAlertEnabled
-  - ISensor.SensorAlertState
-  - ISensor.SensorAlertType
-  - ISensor.SensorAlertValue2
-keywords:
-  - sensoralertvalue1
-  - isensor
-  - sensor
-  - alert
-  - value1
-  - double
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2009 SP2
+categories: [ui]
+readonly: false
 ---
 
 # ISensor.SensorAlertValue1
@@ -36,23 +19,24 @@ Gets or sets the alert value for this sensor.
 ```csharp
 System.Double SensorAlertValue1 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Alert value
 
+## Availability
+
+SOLIDWORKS 2009 SP2 and later
+
 ## Examples
 
-- Get and Set Sensor (C#) (Get_and_Set_Sensor_Example_CSharp.htm)
-- Get and Set Sensor (VB.NET) (Get_and_Set_Sensor_Example_VBNET.htm)
-- Get and Set Sensor (VBA) (Get_and_Set_Sensor_Example_VB.htm)
+- [Get and Set Sensor (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_CSharp.htm)
+- [Get and Set Sensor (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VBNET.htm)
+- [Get and Set Sensor (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VB.htm)
 
 ## See Also
 
+- `ISensor.SensorAlertValue2`
 - `ISensor.SensorAlertEnabled`
 - `ISensor.SensorAlertState`
 - `ISensor.SensorAlertType`
-- `ISensor.SensorAlertValue2`

@@ -3,22 +3,10 @@ type: method
 interface: ISilhouetteEdge
 member: GetCurve
 returns: Curve
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - geometry
-related:
-  - ISilhouetteEdge.GetEndPoint
-  - ISilhouetteEdge.GetStartPoint
-keywords:
-  - getcurve
-  - isilhouetteedge
-  - silhouette
-  - edge
-  - curve
+since_version: 2008 SP0
+categories: [drawings, geometry]
 ---
 
 # ISilhouetteEdge.GetCurve
@@ -30,9 +18,6 @@ Gets the curve for this silhouette edge.
 ```csharp
 Curve GetCurve()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,10 @@ Curve
 ## Remarks
 
 After getting the curve, then you can create annotations on that curve.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

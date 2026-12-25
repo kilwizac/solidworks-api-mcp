@@ -3,21 +3,10 @@ type: method
 interface: IView
 member: GetLineCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - getlinecount
-  - iview
-  - view
-  - line
-  - count
-  - int32
+categories: [drawings, ui]
 ---
 
 # IView.GetLineCount
@@ -29,10 +18,3 @@ Obsolete. Superseded by IView::GetLineCount2.
 ```csharp
 System.Int32 GetLineCount()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,20 +3,10 @@ type: method
 interface: ILayerMgr
 member: GetCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - getcount
-  - ilayermgr
-  - layer
-  - mgr
-  - count
-  - int32
+since_version: 1999
+categories: [drawings]
 ---
 
 # ILayerMgr.GetCount
@@ -28,9 +18,6 @@ Gets the number of layers in this drawing document.
 ```csharp
 System.Int32 GetCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,6 +25,8 @@ Number of layers
 
 ## Remarks
 
-Call this method before calling
-ILayerMgr::IGetLayerList
-to determine the size of the array.
+Call this method before calling ILayerMgr::IGetLayerList to determine the size of the array.
+
+## Availability
+
+SOLIDWORKS 1999 and later

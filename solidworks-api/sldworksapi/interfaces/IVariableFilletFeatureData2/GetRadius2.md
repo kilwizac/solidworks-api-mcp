@@ -3,38 +3,10 @@ type: method
 interface: IVariableFilletFeatureData2
 member: GetRadius2
 returns: System.Double
-parameters:
-  -
-    name: PFilletItem
-    type: Vertex
-    description: Vertex at which to get the radius
-  -
-    name: IsAssigned
-    type: System.Boolean
-    description: True if the radius is assigned to a control point, false if not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IVariableFilletFeatureData2.DefaultRadius
-  - IVariableFilletFeatureData2.GetConicRhoOrRadius2
-  - IVariableFilletFeatureData2.ISetRadius
-  - IVariableFilletFeatureData2.SetRadius
-keywords:
-  - getradius2
-  - ivariablefilletfeaturedata2
-  - variable
-  - fillet
-  - feature
-  - data2
-  - radius2
-  - item
-  - vertex
-  - assigned
-  - boolean
-  - double
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IVariableFilletFeatureData2.GetRadius2
@@ -44,14 +16,9 @@ Gets the value of the Distance 1 radius at the specified vertex.
 ## Signature
 
 ```csharp
-System.Double GetRadius2( 
-   Vertex
-PFilletItem
-,
-   out System.Boolean
-IsAssigned
-)
+System.Double GetRadius2(Vertex PFilletItem, out System.Boolean IsAssigned)
 ```
+
 ## Parameters
 
 - `PFilletItem` (Vertex): Vertex at which to get the radius
@@ -59,21 +26,23 @@ IsAssigned
 
 ## Return Value
 
-Fillet radius at the vertex specified by PFilletItem for the symmetric fillet; Distance 1 radius at the vertex for the asymmetric fillet (see Remarks )
+Fillet radius at the vertex specified by PFilletItem for the symmetric fillet; Distance 1 radius at the vertex for the asymmetric fillet (see Remarks)
 
 ## Remarks
 
-Call
-IVariableFilletFeatureData2::GetDistance
-to get the Distance 2 radius at the vertex for the asymmetric fillet.
+Call IVariableFilletFeatureData2::GetDistance to get the Distance 2 radius at the vertex for the asymmetric fillet.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- IVariableFilletFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IVariableFilletFeatureData2)
+- [IVariableFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IVariableFilletFeatureData2.html)
 
 ## See Also
 
-- `IVariableFilletFeatureData2.DefaultRadius`
-- `IVariableFilletFeatureData2.GetConicRhoOrRadius2`
 - `IVariableFilletFeatureData2.ISetRadius`
 - `IVariableFilletFeatureData2.SetRadius`
+- `IVariableFilletFeatureData2.DefaultRadius`
+- `IVariableFilletFeatureData2.GetConicRhoOrRadius2`

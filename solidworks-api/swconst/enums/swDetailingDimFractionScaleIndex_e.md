@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingDimFractionScaleIndex_e
-description: Sizes of stacked dimensions in fractional dimensions.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swDetailingDimFractionScaleIndex_e

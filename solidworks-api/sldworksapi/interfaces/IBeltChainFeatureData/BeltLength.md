@@ -3,23 +3,11 @@ type: property
 interface: IBeltChainFeatureData
 member: BeltLength
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - beltlength
-  - ibeltchainfeaturedata
-  - belt
-  - chain
-  - feature
-  - data
-  - length
-  - double
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBeltChainFeatureData.BeltLength
@@ -31,9 +19,6 @@ Gets and sets the belt length.
 ```csharp
 System.Double BeltLength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,10 +26,12 @@ Belt length
 
 ## Remarks
 
-This property can only be set if
-IBeltChainFeatureData::DrivingLength
-is set to true.
+This property can only be set if IBeltChainFeatureData::DrivingLength is set to true.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IBeltChainFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData)
+- [IBeltChainFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData.html)

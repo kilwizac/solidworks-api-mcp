@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swViewIndication_e
-description: View indicators.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swViewIndication_e

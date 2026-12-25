@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAppearanceTargetType_e
-description: Types of targets to which to apply a copied appearance.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swAppearanceTargetType_e

@@ -3,28 +3,10 @@ type: method
 interface: IRoutingSettings
 member: SaveRoutingSettingsToFile
 returns: System.Boolean
-parameters:
-  -
-    name: RoutingSettingsFilename
-    type: System.String
-    description: Full path name of file to which to save routing settings; file name must have an extension of .sqy
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-related:
-  - IRoutingSettings.LoadRoutingSettingsFromFile
-keywords:
-  - saveroutingsettingstofile
-  - iroutingsettings
-  - routing
-  - settings
-  - save
-  - file
-  - filename
-  - string
-  - boolean
+since_version: 2011 SP0
+categories: [file-io]
 ---
 
 # IRoutingSettings.SaveRoutingSettingsToFile
@@ -34,11 +16,9 @@ Saves routing settings to the specified file.
 ## Signature
 
 ```csharp
-System.Boolean SaveRoutingSettingsToFile( 
-   System.String
-RoutingSettingsFilename
-)
+System.Boolean SaveRoutingSettingsToFile(System.String RoutingSettingsFilename)
 ```
+
 ## Parameters
 
 - `RoutingSettingsFilename` (System.String): Full path name of file to which to save routing settings; file name must have an extension of .sqy
@@ -47,9 +27,13 @@ RoutingSettingsFilename
 
 True if successful, false if not
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- IRoutingSettings (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRoutingSettings)
+- [IRoutingSettings](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRoutingSettings.html)
 
 ## See Also
 

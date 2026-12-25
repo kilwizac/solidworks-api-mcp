@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IShellFeatureData",
-    "inherits": null,
-    "description": "Allows access to a shell feature.",
-    "member_count": 15,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "Direction",
-      "FacesRemoved",
-      "FacesRemovedCount",
-      "GetMultipleThicknessAtIndex",
-      "GetMultipleThicknessFacesCount",
-      "IAccessSelections",
-      "IGetFacesRemoved"
-    ]
-  },
-  "title": "IShellFeatureData",
-  "description": "Allows access to a shell feature.",
-  "common_members": [
-    "AccessSelections",
-    "Direction",
-    "FacesRemoved",
-    "FacesRemovedCount",
-    "GetMultipleThicknessAtIndex",
-    "GetMultipleThicknessFacesCount",
-    "IAccessSelections",
-    "IGetFacesRemoved"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IShellFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IShellFeatureData",
+ "description": "Allows access to a shell feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Shell Feature (VBA)",
+   "href": "Get_Shell_Feature_Data_Example_VB.htm"
+  },
+  {
+   "title": "Create Shell Feature (VB.NET)",
+   "href": "Create_Shell_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Shell Feature (C#)",
+   "href": "Create_Shell_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.InsertFeatureShell"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

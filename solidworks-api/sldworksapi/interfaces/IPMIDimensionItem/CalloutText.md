@@ -3,44 +3,33 @@ type: property
 interface: IPMIDimensionItem
 member: CalloutText
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - callouttext
-  - ipmidimensionitem
-  - ipmi
-  - dimension
-  - item
-  - callout
-  - text
-  - string
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIDimensionItem.CalloutText
 
 Gets the callout value for this PMI dimension item.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.String CalloutText {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Callout value
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

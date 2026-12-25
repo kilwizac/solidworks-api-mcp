@@ -3,19 +3,10 @@ type: method
 interface: IModelDoc
 member: Save
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - file-io
-related: []
-keywords:
-  - save
-  - imodeldoc
-  - model
-  - doc
-  - void
+categories: [file-io]
 ---
 
 # IModelDoc.Save
@@ -27,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::Save.
 ```csharp
 void Save()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

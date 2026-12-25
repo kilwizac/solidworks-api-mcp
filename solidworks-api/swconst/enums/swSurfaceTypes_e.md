@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSurfaceTypes_e
-description: Surface types.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swSurfaceTypes_e

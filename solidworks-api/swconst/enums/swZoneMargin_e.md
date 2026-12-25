@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swZoneMargin_e
-description: Zone margins.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swZoneMargin_e

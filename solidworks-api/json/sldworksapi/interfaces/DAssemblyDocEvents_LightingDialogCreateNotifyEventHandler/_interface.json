@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_LightingDialogCreateNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a lighting dialog has been opened by the user.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_LightingDialogCreateNotifyEventHandler",
-  "description": "Fired when a lighting dialog has been opened by the user.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_LightingDialogCreateNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_LightingDialogCreateNotifyEventHandler",
+ "description": "Fired when a lighting dialog has been opened by the user.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_LightingDialogCreateNotifyEventHandler(System.Object dialog)",
+ "parameters": [
+  {
+   "name": "dialog",
+   "type": "System.Object",
+   "description": "Light dialog"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyLightingDialogCreateNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

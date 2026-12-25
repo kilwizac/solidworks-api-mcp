@@ -3,42 +3,33 @@ type: property
 interface: IFaceHatch
 member: Face
 returns: Face2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - geometry
-related: []
-keywords:
-  - face
-  - ifacehatch
-  - hatch
-  - face2
-  - hatching
-  - data
-  - vba
-readonly: null
+since_version: 2003 SP0
+categories: [drawings, geometry]
+readonly: false
 ---
 
 # IFaceHatch.Face
 
 Gets the face that is associated with the hatch.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 Face2 Face {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the face associated with the hatch
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- Get Hatching Data (VBA) (Get_Hatching_Data_Example_VB.htm)
+- [Get Hatching Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Hatching_Data_Example_VB.htm)

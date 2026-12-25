@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swButtonSize_e
-description: Toolbar button sizes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swButtonSize_e

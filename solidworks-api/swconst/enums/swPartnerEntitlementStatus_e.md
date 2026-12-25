@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPartnerEntitlementStatus_e
-description: Partner entitlement status.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swPartnerEntitlementStatus_e

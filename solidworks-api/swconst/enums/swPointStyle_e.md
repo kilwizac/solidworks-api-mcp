@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPointStyle_e
-description: Point styles.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPointStyle_e

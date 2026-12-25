@@ -3,45 +3,10 @@ type: method
 interface: ITableAnnotation
 member: GetRowHeight
 returns: System.Double
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: Index of row for which to get the height
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ITableAnnotation.DeleteRow
-  - ITableAnnotation.GetLockRowHeight
-  - ITableAnnotation.GetRowVerticalGap
-  - ITableAnnotation.InsertRow
-  - ITableAnnotation.MoveRow
-  - ITableAnnotation.RowCount
-  - ITableAnnotation.RowHidden
-  - ITableAnnotation.SetLockRowHeight
-  - ITableAnnotation.SetRowHeight
-  - ITableAnnotation.SetRowVerticalGap
-  - ITableAnnotation.TotalRowCount
-keywords:
-  - table
-  - rows
-  - getrowheight
-  - itableannotation
-  - annotation
-  - row
-  - height
-  - index
-  - int32
-  - double
-  - components
-  - each
-  - bom
-  - vb
-  - net
-  - vba
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # ITableAnnotation.GetRowHeight
@@ -51,11 +16,9 @@ Gets the height of the specified row of this table.
 ## Signature
 
 ```csharp
-System.Double GetRowHeight( 
-   System.Int32
-Index
-)
+System.Double GetRowHeight(System.Int32 Index)
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): Index of row for which to get the height
@@ -68,22 +31,26 @@ Height of the specified row, in system units
 
 The index for both rows and columns is 0-based.
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Components in Each BOM Table Row (C#) (Get_Components_in_Each_BOM_Table_Row_Example_CSharp.htm)
-- Get Components in Each BOM Table Row (VB.NET) (Get_Components_in_Each_BOM_Table_Row_Example_VBNET.htm)
-- Get Components in Each BOM Table Row (VBA) (Get_Components_in_Each_BOM_Table_Row_VB.htm)
+- [Get Components in Each BOM Table Row (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_in_Each_BOM_Table_Row_Example_CSharp.htm)
+- [Get Components in Each BOM Table Row (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_in_Each_BOM_Table_Row_Example_VBNET.htm)
+- [Get Components in Each BOM Table Row (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_in_Each_BOM_Table_Row_VB.htm)
 
 ## See Also
 
 - `ITableAnnotation.DeleteRow`
-- `ITableAnnotation.GetLockRowHeight`
 - `ITableAnnotation.GetRowVerticalGap`
 - `ITableAnnotation.InsertRow`
 - `ITableAnnotation.MoveRow`
-- `ITableAnnotation.RowCount`
-- `ITableAnnotation.RowHidden`
-- `ITableAnnotation.SetLockRowHeight`
 - `ITableAnnotation.SetRowHeight`
 - `ITableAnnotation.SetRowVerticalGap`
 - `ITableAnnotation.TotalRowCount`
+- `ITableAnnotation.RowCount`
+- `ITableAnnotation.RowHidden`
+- `ITableAnnotation.GetLockRowHeight`
+- `ITableAnnotation.SetLockRowHeight`

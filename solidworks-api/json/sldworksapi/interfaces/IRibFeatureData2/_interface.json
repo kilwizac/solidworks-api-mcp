@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRibFeatureData2",
-    "inherits": null,
-    "description": "Allows access to a rib feature.",
-    "member_count": 16,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "Body",
-      "DraftAngle",
-      "DraftFromWall",
-      "DraftOutward",
-      "EnableDraft",
-      "ExtrusionDirection",
-      "FlipSide"
-    ]
-  },
-  "title": "IRibFeatureData2",
-  "description": "Allows access to a rib feature.",
-  "common_members": [
-    "AccessSelections",
-    "Body",
-    "DraftAngle",
-    "DraftFromWall",
-    "DraftOutward",
-    "EnableDraft",
-    "ExtrusionDirection",
-    "FlipSide"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRibFeatureData2",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IRibFeatureData2",
+ "description": "Allows access to a rib feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Rib Feature Data (VBA)",
+   "href": "Get_Rib_Feature_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get Rib Feature Data (VB.NET)",
+   "href": "Get_Rib_Feature_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Rib Feature Data (C#)",
+   "href": "Get_Rib_Feature_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertRib"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

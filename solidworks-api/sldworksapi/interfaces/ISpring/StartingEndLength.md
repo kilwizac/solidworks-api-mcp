@@ -3,25 +3,11 @@ type: property
 interface: ISpring
 member: StartingEndLength
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISpring.EndingEndLength
-  - ISpring.EndingEndType
-  - ISpring.StartingEndType
-keywords:
-  - startingendlength
-  - ispring
-  - spring
-  - starting
-  - end
-  - length
-  - double
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.StartingEndLength
@@ -33,13 +19,14 @@ Gets or sets the starting end length of a torsion spring.
 ```csharp
 System.Double StartingEndLength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Starting end length
+
+## Availability
+
+SOLIDWORKS 2005 SP1 and later
 
 ## See Also
 

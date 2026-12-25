@@ -3,20 +3,10 @@ type: property
 interface: ITexture
 member: TransY
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ITexture.TransX
-keywords:
-  - transy
-  - itexture
-  - texture
-  - trans
-  - double
+since_version: 2016 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -29,13 +19,14 @@ Gets the y coordinate for the translation point of the texture-based appearance.
 ```csharp
 System.Double TransY {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 y coordinate for the translation point of the texture-based appearance
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

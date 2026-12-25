@@ -3,28 +3,11 @@ type: property
 interface: ISurfaceOffsetFeatureData
 member: Entities
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfaceOffsetFeatureData.GetEntitiesCount
-  - ISurfaceOffsetFeatureData.IGetEntities
-  - ISurfaceOffsetFeatureData.ISetEntities
-keywords:
-  - entities
-  - isurfaceoffsetfeaturedata
-  - surface
-  - offset
-  - feature
-  - data
-  - object
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2012 SP4
+categories: [features]
+readonly: false
 ---
 
 # ISurfaceOffsetFeatureData.Entities
@@ -36,9 +19,6 @@ Gets or sets the offset surfaces and faces of this surface offset feature.
 ```csharp
 System.Object Entities {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,15 +26,17 @@ Array of offset surface or face feature entities
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2012 SP4 and later
 
 ## Examples
 
-- Get Offset Surface Data (VBA) (Get_Offset_Surface_Data_Example_VB.htm)
-- Get Offset Surface Data (VB.NET) (Get_Offset_Surface_Data_Example_VBNET.htm)
-- Get Offset Surface Data (C#) (Get_Offset_Surface_Data_Example_CSharp.htm)
+- [Get Offset Surface Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Offset_Surface_Data_Example_VB.htm)
+- [Get Offset Surface Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Offset_Surface_Data_Example_VBNET.htm)
+- [Get Offset Surface Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Offset_Surface_Data_Example_CSharp.htm)
 
 ## See Also
 

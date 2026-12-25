@@ -1,34 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDeleteBodyFeatureData",
-    "inherits": null,
-    "description": "Allows access to a Body-Delete/Keep feature.",
-    "member_count": 7,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "Bodies",
-      "GetBodiesCount",
-      "IGetBodies",
-      "ISetBodies",
-      "KeepBodies",
-      "ReleaseSelectionAccess"
-    ]
-  },
-  "title": "IDeleteBodyFeatureData",
-  "description": "Allows access to a Body-Delete/Keep feature.",
-  "common_members": [
-    "AccessSelections",
-    "Bodies",
-    "GetBodiesCount",
-    "IGetBodies",
-    "ISetBodies",
-    "KeepBodies",
-    "ReleaseSelectionAccess"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDeleteBodyFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features",
+   "geometry"
   ]
+ },
+ "title": "IDeleteBodyFeatureData",
+ "description": "Allows access to a Body-Delete/Keep feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert Body-Delete/Keep Feature (VBA)",
+   "href": "Insert_Delete_Body_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Insert Body-Delete/Keep Feature (VB.NET)",
+   "href": "Insert_Delete_Body_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Body-Delete/Keep Feature (C#)",
+   "href": "Insert_Delete_Body_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertDeleteBody"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

@@ -3,25 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData2
 member: StartFace
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IHoleSeriesFeatureData2.EndFace
-keywords:
-  - startface
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - start
-  - face
-  - object
+since_version: 2014 SP0
+categories: [features, geometry]
 readonly: true
 ---
 
@@ -34,13 +19,14 @@ Gets the start face for this hole series.
 ```csharp
 System.Object StartFace {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Start face
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## See Also
 

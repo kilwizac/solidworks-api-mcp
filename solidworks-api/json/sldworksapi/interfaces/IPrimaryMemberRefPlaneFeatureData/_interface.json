@@ -1,35 +1,30 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPrimaryMemberRefPlaneFeatureData",
-    "inherits": null,
-    "description": "Allows access to a structure system member created along the intersection of two or more planes.",
-    "member_count": 9,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "GetReferenceAxes",
-      "GetReferenceAxesTypes",
-      "GetReferenceLocations",
-      "GetReferenceLocationsTypes",
-      "GetStartAndEndReferences",
-      "GetStartAndEndReferencesTypes",
-      "SetReferenceAxes",
-      "SetReferenceLocations"
-    ]
-  },
-  "title": "IPrimaryMemberRefPlaneFeatureData",
-  "description": "Allows access to a structure system member created along the intersection of two or more planes.",
-  "common_members": [
-    "GetReferenceAxes",
-    "GetReferenceAxesTypes",
-    "GetReferenceLocations",
-    "GetReferenceLocationsTypes",
-    "GetStartAndEndReferences",
-    "GetStartAndEndReferencesTypes",
-    "SetReferenceAxes",
-    "SetReferenceLocations"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPrimaryMemberRefPlaneFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IPrimaryMemberRefPlaneFeatureData",
+ "description": "Allows access to a structure system member created along the intersection of two or more planes.",
+ "remarks": "The number of members created = (IPrimaryMemberRefPlaneFeatureData::GetReferenceAxes * IPrimaryMemberRefPlaneFeatureData::GetReferenceLocations)\n\nSee the IStructureSystemFolder Remarks.\n\nFor more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > PrimaryMember PropertyManager topic.",
+ "examples": [
+  {
+   "title": "Create Reference Plane Structure System Member (VB.NET)",
+   "href": "Create_Ref_Plane_SSMember_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Reference Plane Structure System Member (C#)",
+   "href": "Create_Ref_Plane_SSMember_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IPrimaryStructuralMemberFeatureData",
+  "IStructureSystemMemberFeatureData"
+ ]
 }

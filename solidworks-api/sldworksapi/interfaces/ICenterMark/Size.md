@@ -3,24 +3,11 @@ type: property
 interface: ICenterMark
 member: Size
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - size
-  - icentermark
-  - center
-  - mark
-  - double
-  - list
-  - marks
-  - drawing
-  - vba
-readonly: null
+since_version: 2001Plus SP1
+categories: [dimensions]
+readonly: false
 ---
 
 # ICenterMark.Size
@@ -32,14 +19,15 @@ Gets or sets the length of the lines in this center mark.
 ```csharp
 System.Double Size {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Length of lines
 
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
+
 ## Examples
 
-- List Center Marks in Drawing (VBA) (List_Center_Marks_in_Drawing_Example_VB.htm)
+- [List Center Marks in Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/List_Center_Marks_in_Drawing_Example_VB.htm)

@@ -3,21 +3,10 @@ type: method
 interface: ITaskpaneView
 member: ShowView
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ITaskpaneView.HideView
-keywords:
-  - showview
-  - itaskpaneview
-  - taskpane
-  - view
-  - show
-  - boolean
+since_version: 2006 SP0
+categories: [ui]
 ---
 
 # ITaskpaneView.ShowView
@@ -29,13 +18,14 @@ Activates the application-level tab of the Task Pane view and makes the view vis
 ```csharp
 System.Boolean ShowView()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if application-level tab of the Task Pane view is visible, false if not
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAddMateError_e
-description: Status after adding or editing a mate.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swAddMateError_e

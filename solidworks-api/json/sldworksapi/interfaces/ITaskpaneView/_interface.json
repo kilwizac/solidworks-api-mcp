@@ -1,35 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ITaskpaneView",
-    "inherits": null,
-    "description": "Provides access to an application-level Task Pane.",
-    "member_count": 16,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "AddControl",
-      "AddCustomButton",
-      "AddCustomButton2",
-      "AddStandardButton",
-      "DeleteView",
-      "DisplayWindowFromHandle",
-      "DisplayWindowFromHandlex64",
-      "GetButtonState"
-    ]
-  },
-  "title": "ITaskpaneView",
-  "description": "Provides access to an application-level Task Pane.",
-  "common_members": [
-    "AddControl",
-    "AddCustomButton",
-    "AddCustomButton2",
-    "AddStandardButton",
-    "DeleteView",
-    "DisplayWindowFromHandle",
-    "DisplayWindowFromHandlex64",
-    "GetButtonState"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ITaskpaneView",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "ITaskpaneView",
+ "description": "Provides access to an application-level Task Pane.",
+ "remarks": "Events are implemented with delegates in the Microsoft .NET Framework. See the Overview topic for a list of delegates for this interface.",
+ "examples": [
+  {
+   "title": "Add Buttons to Task Pane (VBA)",
+   "href": "Add_Buttons_to_Task_Pane_Example_VB.htm"
+  },
+  {
+   "title": "Add Buttons to Task Pane (VB.NET)",
+   "href": "Add_Buttons_to_Task_Pane_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Buttons to Task Pane (C#)",
+   "href": "Add_Buttons_to_Task_Pane_Example_CSharp.htm"
+  },
+  {
+   "title": "Add .NET Controls to SOLIDWORKS using an Add-in (C#)",
+   "href": "Add_.NET_Controls_to_SOLIDWORKS_Using_an_Add-in_Example_CSharp.htm"
+  },
+  {
+   "title": "Add .NET Controls to SOLIDWORKS using an Add-in (VB.NET)",
+   "href": "Add_.NET_Controls_to_SolidWorks_Using_an_Add-in_Example_VBNET.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ISldWorks.CreateTaskpaneView2"
+ ]
 }

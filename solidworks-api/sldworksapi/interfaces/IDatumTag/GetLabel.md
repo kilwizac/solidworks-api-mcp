@@ -3,27 +3,10 @@ type: method
 interface: IDatumTag
 member: GetLabel
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDatumTag.SetLabel
-keywords:
-  - getlabel
-  - idatumtag
-  - datum
-  - tag
-  - label
-  - string
-  - text
-  - tags
-  - gtols
-  - vb
-  - net
-  - vba
+since_version: 2000 SP0
+categories: [dimensions]
 ---
 
 # IDatumTag.GetLabel
@@ -35,19 +18,20 @@ Gets the label for this datum tag.
 ```csharp
 System.String GetLabel()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Text string
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## Examples
 
-- Set Text in Datum Tags and GTols (C#) (Set_Text_in_Datum_Tags_and_GTols_Example_CSharp.htm)
-- Set Text in Datum Tags and GTols (VB.NET) (Set_Text_in_Datum_Tags_and_GTols_Example_VBNET.htm)
-- Set Text in Datum Tags and GTols (VBA) (Set_Text_in_Datum_Tags_and_GTols_Example_VB.htm)
+- [Set Text in Datum Tags and GTols (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Text_in_Datum_Tags_and_GTols_Example_CSharp.htm)
+- [Set Text in Datum Tags and GTols (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Text_in_Datum_Tags_and_GTols_Example_VBNET.htm)
+- [Set Text in Datum Tags and GTols (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Text_in_Datum_Tags_and_GTols_Example_VB.htm)
 
 ## See Also
 

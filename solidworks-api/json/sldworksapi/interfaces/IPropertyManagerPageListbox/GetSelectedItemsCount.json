@@ -1,41 +1,25 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IPropertyManagerPageListbox",
-    "member": "GetSelectedItemsCount",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "selections",
-      "ui"
-    ],
-    "related": [
-      "IPropertyManagerPageListbox.GetSelectedItems"
-    ],
-    "keywords": [
-      "getselecteditemscount",
-      "ipropertymanagerpagelistbox",
-      "manager",
-      "page",
-      "listbox",
-      "selected",
-      "items",
-      "count",
-      "int32"
-    ],
-    "readonly": null
-  },
-  "title": "IPropertyManagerPageListbox.GetSelectedItemsCount",
-  "description": "Gets the number of items currently selected in a list box enabled for multiple selection.",
-  "signature": "System.Int32 GetSelectedItemsCount()",
-  "parameters": [],
-  "returns": "Number of items currently selected in this list box",
-  "remarks": "Call this method before calling\nIPropertyManagerPageListbox::IGetSelectedItems\nto size the array of selected items.",
-  "examples": [],
-  "related": [
-    "IPropertyManagerPageListbox.GetSelectedItems"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPropertyManagerPageListbox",
+  "member": "GetSelectedItemsCount",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "selections",
+   "ui"
   ]
+ },
+ "title": "IPropertyManagerPageListbox.GetSelectedItemsCount",
+ "description": "Gets the number of items currently selected in a list box enabled for multiple selection.",
+ "signature": "System.Int32 GetSelectedItemsCount()",
+ "parameters": [],
+ "returns": "Number of items currently selected in this list box",
+ "remarks": "Call this method before calling IPropertyManagerPageListbox::IGetSelectedItems to size the array of selected items.",
+ "examples": [],
+ "related": [
+  "IPropertyManagerPageListbox.GetSelectedItems"
+ ]
 }

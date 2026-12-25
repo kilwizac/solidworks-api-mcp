@@ -3,30 +3,10 @@ type: method
 interface: IView
 member: GetNoteCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - INote
-  - IView.GetNotes
-keywords:
-  - note
-  - see
-  - also
-  - inote
-  - drawing
-  - views
-  - iview
-  - notes
-  - getnotecount
-  - view
-  - count
-  - int32
-  - vba
+since_version: 2009 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetNoteCount
@@ -38,9 +18,6 @@ Gets the number notes in this drawing view.
 ```csharp
 System.Int32 GetNoteCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,15 +25,17 @@ Number of notes in this drawing view
 
 ## Remarks
 
-Call this method before calling
-IView::IGetNotes
-to determine the size of the array for that method.
+Call this method before calling IView::IGetNotes to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- Get Views and Notes (VBA) (Get_Views_and_Notes_Example_VB.htm)
+- [Get Views and Notes (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Views_and_Notes_Example_VB.htm)
 
 ## See Also
 
-- `INote`
 - `IView.GetNotes`
+- `INote`

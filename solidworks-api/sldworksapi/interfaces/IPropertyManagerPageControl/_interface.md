@@ -1,38 +1,42 @@
 ---
 type: interface
 interface: IPropertyManagerPageControl
-inherits: null
-description: Provides a set of methods and properties common to all
-PropertyManager page
-controls.
-member_count: 13
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - BackgroundColor
-  - Enabled
-  - GetGroupBox
-  - Left
-  - OptionsForResize
-  - SetPictureLabelByName
-  - SetStandardPictureLabel
-  - ShowBubbleTooltip
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IPropertyManagerPageControl
 
-Provides a set of methods and properties common to all
-PropertyManager page
-controls.
+Provides a set of methods and properties common to all PropertyManager page controls.
 
-## Common Members
+## Remarks
 
-- `BackgroundColor`
-- `Enabled`
-- `GetGroupBox`
-- `Left`
-- `OptionsForResize`
-- `SetPictureLabelByName`
-- `SetStandardPictureLabel`
-- `ShowBubbleTooltip`
+These controls include:
+- IPropertyManagerPageActiveX
+- IPropertyManagerPageBitmap
+- IPropertyManagerPageBitmapButton
+- IPropertyManagerPageButton
+- IPropertyManagerPageCheckbox
+- IPropertyManagerPageCombobox
+- IPropertyManagerPageLabel
+- IPropertyManagerPageListbox
+- IPropertyManagerPageNumberbox
+- IPropertyManagerPageOption
+- IPropertyManagerPageSelectionbox
+- IPropertyManagerPageSlider
+- IPropertyManagerPageTab
+- IPropertyManagerPageTextbox
+- IPropertyManagerPageWindowFromHandle
+
+See Using PropertyManagerPage2 and the Related Objects for more information.
+
+## Examples
+
+- [Show Bubble ToolTip for PropertyManager Page Control (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Show_Bubble_ToolTip_for_PropertyManager_Page_Control_Example_VB.htm)
+
+## Accessors
+
+- `IPropertyManagerPage2.AddControl`
+- `IPropertyManagerPage2.IAddControl`

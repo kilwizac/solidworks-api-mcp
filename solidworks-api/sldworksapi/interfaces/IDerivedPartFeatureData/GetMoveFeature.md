@@ -3,23 +3,10 @@ type: method
 interface: IDerivedPartFeatureData
 member: GetMoveFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IFeature
-keywords:
-  - getmovefeature
-  - iderivedpartfeaturedata
-  - derived
-  - part
-  - feature
-  - data
-  - move
+since_version: 2008 SP0
+categories: [features, parts]
 ---
 
 # IDerivedPartFeatureData.GetMoveFeature
@@ -31,13 +18,14 @@ Gets the move/copy feature belonging to this derived part feature.
 ```csharp
 Feature GetMoveFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Move/copy feature
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

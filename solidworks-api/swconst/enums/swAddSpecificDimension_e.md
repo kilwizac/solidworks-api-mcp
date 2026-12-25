@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAddSpecificDimension_e
-description: Status after adding a specific dimension.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swAddSpecificDimension_e

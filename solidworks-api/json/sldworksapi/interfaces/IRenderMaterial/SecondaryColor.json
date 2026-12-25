@@ -1,34 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IRenderMaterial",
-    "member": "SecondaryColor",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "secondarycolor",
-      "irendermaterial",
-      "render",
-      "material",
-      "secondary",
-      "color",
-      "int32"
-    ],
-    "readonly": null
-  },
-  "title": "IRenderMaterial.SecondaryColor",
-  "description": "Gets or sets the secondary color of the appearance.",
-  "signature": "System.Int32 SecondaryColor {get; set;}",
-  "parameters": [],
-  "returns": "RGB value",
-  "remarks": "This property corresponds to the\nCurrent\nColor 2\ncontrol on the Color/Image tab of the Appearances PropertyManager page.\nTo get or set:\nCurrent Color 1\n, call\nIRenderMaterial::PrimaryColor\n.\nCurrent Color 3\n, call\nIRenderMaterial::TertiaryColor\n.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "IRenderMaterial",
+  "member": "SecondaryColor",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "ui"
+  ],
+  "readonly": false
+ },
+ "title": "IRenderMaterial.SecondaryColor",
+ "description": "Gets or sets the secondary color of the appearance.",
+ "signature": "System.Int32 SecondaryColor {get; set;}",
+ "parameters": [],
+ "returns": "RGB value",
+ "remarks": "This property corresponds to the Current Color 2 control on the Color/Image tab of the Appearances PropertyManager page.\n\nTo get or set:\n- Current Color 1, call IRenderMaterial::PrimaryColor.\n- Current Color 3, call IRenderMaterial::TertiaryColor.",
+ "examples": [],
+ "related": []
 }

@@ -3,28 +3,10 @@ type: method
 interface: IEdge
 member: EdgeInFaceSense
 returns: System.Boolean
-parameters:
-  -
-    name: Facedisp
-    type: System.Object
-    description: Face that the edge is on
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IEdge.IEdgeInFaceSense2
-keywords:
-  - edgeinfacesense
-  - iedge
-  - edge
-  - face
-  - sense
-  - facedisp
-  - object
-  - boolean
+categories: [documents, geometry]
 ---
 
 # IEdge.EdgeInFaceSense
@@ -34,11 +16,9 @@ Checks whether the edge and the loop lying on the specified face have the same d
 ## Signature
 
 ```csharp
-System.Boolean EdgeInFaceSense( 
-   System.Object
-Facedisp
-)
+System.Boolean EdgeInFaceSense(System.Object Facedisp)
 ```
+
 ## Parameters
 
 - `Facedisp` (System.Object): Face that the edge is on

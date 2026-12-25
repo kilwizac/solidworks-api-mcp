@@ -3,23 +3,10 @@ type: method
 interface: ISketchRelation
 member: GetEntitiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getentitiescount
-  - isketchrelation
-  - sketch
-  - relation
-  - entities
-  - count
-  - int32
-  - replace
-  - vba
+since_version: 2004 SP0
+categories: [sketches]
 ---
 
 # ISketchRelation.GetEntitiesCount
@@ -31,9 +18,6 @@ Gets the number of entities associated with this sketch relation.
 ```csharp
 System.Int32 GetEntitiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,14 +25,12 @@ Number of entities for this sketch relation
 
 ## Remarks
 
-Call this method before calling
-ISketchRelation::IGetDefinitionEntities
-,
-ISketchRelation::IGetEntities
-, or
-ISketchRelation::IGetEntitiesType
-to determine the size of array for the entities or types of entities associated with the sketch relation.
+Call this method before calling ISketchRelation::IGetDefinitionEntities, ISketchRelation::IGetEntities, or ISketchRelation::IGetEntitiesType to determine the size of array for the entities or types of entities associated with the sketch relation.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- Replace Sketch Relation (VBA) (Replace_Sketch_Relation_Example_VB.htm)
+- [Replace Sketch Relation (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Replace_Sketch_Relation_Example_VB.htm)

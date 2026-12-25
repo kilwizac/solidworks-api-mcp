@@ -3,21 +3,11 @@ type: property
 interface: ISpring
 member: SpringType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISpring.DefineType
-keywords:
-  - springtype
-  - ispring
-  - spring
-  - type
-  - int32
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.SpringType
@@ -29,13 +19,14 @@ Gets or sets the type of parameters that define the spring.
 ```csharp
 System.Int32 SpringType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of parameters that define the spring as defined in swSpringType_e
+
+## Availability
+
+SOLIDWORKS 2005 SP1 and later
 
 ## See Also
 

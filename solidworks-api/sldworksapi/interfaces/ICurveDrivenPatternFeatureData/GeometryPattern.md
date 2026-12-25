@@ -3,24 +3,11 @@ type: property
 interface: ICurveDrivenPatternFeatureData
 member: GeometryPattern
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - geometrypattern
-  - icurvedrivenpatternfeaturedata
-  - curve
-  - driven
-  - pattern
-  - feature
-  - data
-  - geometry
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ICurveDrivenPatternFeatureData.GeometryPattern
@@ -32,9 +19,6 @@ Gets or sets whether to create the pattern using only the geometry (faces and ed
 ```csharp
 System.Boolean GeometryPattern {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,13 +26,12 @@ True to use only the geometry of the feature to create the pattern (faster), fal
 
 ## Remarks
 
-This property is valid only if
-ICurveDrivenPatternFeatureData::BodyPattern
-is false.
-If this property is true, you can call
-ICurveDrivenPatternFeatureData::SetFeatureScope
-.
-For more information, see the
-Curve Driven Patterns and the
-Curve Driven Pattern PropertyManager
-topic in the SOLIDWORKS Design user-interface help.
+This property is valid only if ICurveDrivenPatternFeatureData::BodyPattern is false.
+
+If this property is true, you can call ICurveDrivenPatternFeatureData::SetFeatureScope.
+
+For more information, see the Curve Driven Patterns and the Curve Driven Pattern PropertyManager topic in the SOLIDWORKS Design user-interface help.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

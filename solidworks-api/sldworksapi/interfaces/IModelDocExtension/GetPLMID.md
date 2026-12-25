@@ -3,40 +3,26 @@ type: method
 interface: IModelDocExtension
 member: GetPLMID
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - solidworks
-  - connected
-  - 3dexperience
-  - getplmid
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - plmid
-  - string
+since_version: 2020 SP3.1
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetPLMID
 
-Gets the ID of this SOLIDWORKS Design Augmented document.
+Gets the ID of this SOLIDWORKS Design connected to the 3DEXPERIENCE platform document.
 
 ## Signature
 
 ```csharp
 System.String GetPLMID()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Document ID
+
+## Availability
+
+SOLIDWORKS 2020 SP3.1 and later

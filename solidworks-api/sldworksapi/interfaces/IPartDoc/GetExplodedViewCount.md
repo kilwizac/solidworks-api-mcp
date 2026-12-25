@@ -3,35 +3,10 @@ type: method
 interface: IPartDoc
 member: GetExplodedViewCount
 returns: System.Int32
-parameters:
-  -
-    name: ConfigurationName
-    type: System.String
-    description: Name of the configuration
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related:
-  - IPartDoc.CreateExplodedView
-  - IPartDoc.GetExplodedViewConfigurationName
-  - IPartDoc.GetExplodedViewNames
-  - IPartDoc.ShowExploded
-keywords:
-  - getexplodedviewcount
-  - ipartdoc
-  - part
-  - doc
-  - exploded
-  - view
-  - count
-  - configuration
-  - name
-  - string
-  - int32
+since_version: 2020 SP0
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.GetExplodedViewCount
@@ -41,11 +16,9 @@ Gets the number of explode views in the specified configuration of this multibod
 ## Signature
 
 ```csharp
-System.Int32 GetExplodedViewCount( 
-   System.String
-ConfigurationName
-)
+System.Int32 GetExplodedViewCount(System.String ConfigurationName)
 ```
+
 ## Parameters
 
 - `ConfigurationName` (System.String): Name of the configuration
@@ -54,9 +27,13 @@ ConfigurationName
 
 Number of explode views in the specified configuration
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## See Also
 
-- `IPartDoc.CreateExplodedView`
-- `IPartDoc.GetExplodedViewConfigurationName`
-- `IPartDoc.GetExplodedViewNames`
 - `IPartDoc.ShowExploded`
+- `IPartDoc.GetExplodedViewNames`
+- `IPartDoc.GetExplodedViewConfigurationName`
+- `IPartDoc.CreateExplodedView`

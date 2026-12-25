@@ -3,31 +3,10 @@ type: method
 interface: ISketchLine
 member: GetBendLineDirection
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - bendlines
-  - sheet
-  - metal
-  - see
-  - also
-  - isheetmetalfeaturedata
-  - getbendlinedirection
-  - isketchline
-  - sketch
-  - line
-  - bend
-  - direction
-  - int32
-  - bendline
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [sketches]
 ---
 
 # ISketchLine.GetBendLineDirection
@@ -39,16 +18,17 @@ Gets whether the sketch line is a bendline, and, if it is, the direction of the 
 ```csharp
 System.Int32 GetBendLineDirection()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Bendline direction as defined in swBendLineDirection_e
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Get Direction of Bendline (C#) (Get_Direction_of_Bendline_Example_CSharp.htm)
-- Get Direction of Bendline (VB.NET) (Get_Direction_of_Bendline_Example_VBNET.htm)
-- Get Direction of Bendline (VBA) (Get_Direction_of_Bendline_Example_VB.htm)
+- [Get Direction of Bendline (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Direction_of_Bendline_Example_CSharp.htm)
+- [Get Direction of Bendline (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Direction_of_Bendline_Example_VBNET.htm)
+- [Get Direction of Bendline (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Direction_of_Bendline_Example_VB.htm)

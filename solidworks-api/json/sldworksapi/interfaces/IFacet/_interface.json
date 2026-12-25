@@ -1,28 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IFacet",
-    "inherits": null,
-    "description": "Allows access to a triangular facet of a mesh or graphics body.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "geometry"
-    ],
-    "common_members": [
-      "GetBody",
-      "GetFacetEdges",
-      "GetFacetVertices",
-      "Select"
-    ]
-  },
-  "title": "IFacet",
-  "description": "Allows access to a triangular facet of a mesh or graphics body.",
-  "common_members": [
-    "GetBody",
-    "GetFacetEdges",
-    "GetFacetVertices",
-    "Select"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IFacet",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "documents",
+   "geometry"
   ]
+ },
+ "title": "IFacet",
+ "description": "Allows access to a triangular facet of a mesh or graphics body.",
+ "remarks": "For more information about graphics bodies, read the Graphics Mesh and Mesh BREP Bodies topic in SOLIDWORKS Design user-interface help > Parts and Features.",
+ "examples": [
+  {
+   "title": "Inspect Facets of Graphics and Mesh Bodies (VB.NET)",
+   "href": "Inspect_Facets_Example_VBNET.htm"
+  },
+  {
+   "title": "Inspect Facets of Graphics and Mesh Bodies (C#)",
+   "href": "Inspect_Facets_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IGraphicsBody.GetFacets",
+  "IMeshBody.GetFacets"
+ ]
 }

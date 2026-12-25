@@ -1,31 +1,28 @@
 ---
 type: interface
 interface: IEnumSketchSegments
-inherits: null
-description: Allows access to the
-sketch segments
-enumeration.
-member_count: 4
 docset: sldworksapi
-categories:
-  - core
-  - sketches
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: false
+since_version: unknown
+categories: [core, sketches]
 ---
 
 # IEnumSketchSegments
 
-Allows access to the
-sketch segments
-enumeration.
+Allows access to the sketch segments enumeration.
 
-## Common Members
+## Remarks
 
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+For use in in-process DLLs only.
+
+## Examples
+
+- [Select All Sketch Segments (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Select_All_Sketch_Segments_Example_CPlusPlus_COM.htm)
+
+## Accessors
+
+- `IEnumSketchSegments.Clone`
+- `IModelDoc2.ICreateClippedSplines`
+- `IModelDoc2.ICreateSplinesByEqnParams`
+- `ISketch.IEnumSketchSegments`
+- `ISketch.IEnumSketchTextSegments`

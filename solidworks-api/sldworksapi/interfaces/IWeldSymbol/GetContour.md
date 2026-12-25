@@ -3,26 +3,10 @@ type: method
 interface: IWeldSymbol
 member: GetContour
 returns: System.Int32
-parameters:
-  -
-    name: Top
-    type: System.Boolean
-    description: If true, then get the contour setting for the portion of the symbol above the horizontal line; if false, then get the contour setting for the portion of the symbol below the horizontal line
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getcontour
-  - iweldsymbol
-  - weld
-  - symbol
-  - contour
-  - top
-  - boolean
-  - int32
+since_version: 1999
+categories: [dimensions]
 ---
 
 # IWeldSymbol.GetContour
@@ -32,11 +16,9 @@ Gets the contour settings for this weld symbol.
 ## Signature
 
 ```csharp
-System.Int32 GetContour( 
-   System.Boolean
-Top
-)
+System.Int32 GetContour(System.Boolean Top)
 ```
+
 ## Parameters
 
 - `Top` (System.Boolean): If true, then get the contour setting for the portion of the symbol above the horizontal line; if false, then get the contour setting for the portion of the symbol below the horizontal line
@@ -47,10 +29,12 @@ Contour setting as defined by swWeldSymbolContourTypes_e
 
 ## Remarks
 
-To set the contour settings for a weld symbol, use
-IWeldSymbol::SetText
-.
+To set the contour settings for a weld symbol, use IWeldSymbol::SetText.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## Examples
 
-- IWeldSymbol (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol)
+- [IWeldSymbol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol.html)

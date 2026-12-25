@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_FileSaveAsNotifyEventHandler",
-    "inherits": null,
-    "description": "Obsolete. Superseded by\nDDrawingDocEvents_FileSaveAsNotify2EventHandler\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings",
-      "file-io"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_FileSaveAsNotifyEventHandler",
-  "description": "Obsolete. Superseded by\nDDrawingDocEvents_FileSaveAsNotify2EventHandler\n.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_FileSaveAsNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "drawings",
+   "file-io"
+  ]
+ },
+ "title": "DDrawingDocEvents_FileSaveAsNotifyEventHandler",
+ "description": "Obsolete. Superseded by DDrawingDocEvents_FileSaveAsNotify2EventHandler.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_FileSaveAsNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Name of the current document"
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

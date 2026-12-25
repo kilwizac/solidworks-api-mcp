@@ -3,28 +3,11 @@ type: property
 interface: IRayTraceRendererOptions
 member: DefaultImagePath
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRayTraceRendererOptions.ImageFormat
-  - IRayTraceRendererOptions.ImageHeight
-  - IRayTraceRendererOptions.ImageWidth
-keywords:
-  - defaultimagepath
-  - iraytracerendereroptions
-  - ray
-  - trace
-  - renderer
-  - options
-  - default
-  - image
-  - path
-  - string
-readonly: null
+since_version: 2011 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRayTraceRendererOptions.DefaultImagePath
@@ -36,13 +19,14 @@ Gets or sets the default path to which to save the image.
 ```csharp
 System.String DefaultImagePath {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Path to which to save the image
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUpdateProgressError_e
-description: User progress errors.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swUpdateProgressError_e

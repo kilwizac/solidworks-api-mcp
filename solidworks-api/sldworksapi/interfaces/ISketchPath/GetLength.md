@@ -3,20 +3,10 @@ type: method
 interface: ISketchPath
 member: GetLength
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getlength
-  - isketchpath
-  - sketch
-  - path
-  - length
-  - double
+since_version: 2007 SP4
+categories: [sketches]
 ---
 
 # ISketchPath.GetLength
@@ -28,14 +18,15 @@ Gets the length of the sketch path.
 ```csharp
 System.Double GetLength()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Length of the sketch path
 
+## Availability
+
+SOLIDWORKS 2007 SP4 and later
+
 ## Examples
 
-- ISketchPath (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath)
+- [ISketchPath](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath.html)

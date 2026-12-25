@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStructureProfilePiercePointType_e
-description: Structure profile pierce points.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swStructureProfilePiercePointType_e

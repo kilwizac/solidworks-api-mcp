@@ -3,27 +3,10 @@ type: method
 interface: ITablePatternFeatureData
 member: GetBasePoint
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ITablePatternFeatureData.IGetBasePoint
-keywords:
-  - base
-  - point
-  - getbasepoint
-  - itablepatternfeaturedata
-  - table
-  - pattern
-  - feature
-  - data
-  - object
-  - driven
-  - properties
-  - vba
+since_version: 2001Plus SP0
+categories: [features]
 ---
 
 # ITablePatternFeatureData.GetBasePoint
@@ -35,17 +18,18 @@ Gets the base point for this table-driven pattern feature.
 ```csharp
 System.Object GetBasePoint()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Base point
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Table-driven Pattern Properties (VBA) (Get_Table-driven_Pattern_Properties_Example_VB.htm)
+- [Get Table-driven Pattern Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Table-driven_Pattern_Properties_Example_VB.htm)
 
 ## See Also
 

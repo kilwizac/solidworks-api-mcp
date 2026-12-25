@@ -1,36 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ICircularPatternFeatureData",
-    "member": "StructureSystemToPatternArray",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "structuresystemtopatternarray",
-      "icircularpatternfeaturedata",
-      "circular",
-      "pattern",
-      "feature",
-      "data",
-      "structure",
-      "array",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "ICircularPatternFeatureData.StructureSystemToPatternArray",
-  "description": "Gets or sets the structure systems to pattern in this circular pattern feature.",
-  "signature": "System.Object StructureSystemToPatternArray {get; set;}",
-  "parameters": [],
-  "returns": "Array of IStructureSystemFolder s",
-  "remarks": "This property is valid only if\nICircularPatternFeatureData::BodyPattern\nis true.\nUse the setter of this property to change structure systems to pattern only after the feature has been created.\nBefore using this property in .NET code, read\nIDispatch Object Arrays as Input in .NET\n. To remove a structure system from the pattern, set this property to a DispatchWrapper array containing one null element.\nFor more information, see the\nSOLIDWORKS Design user-interface help > Weldments and Structure System > Pattern and Mirror Support\ntopic.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "ICircularPatternFeatureData",
+  "member": "StructureSystemToPatternArray",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2023 SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "ICircularPatternFeatureData.StructureSystemToPatternArray",
+ "description": "Gets or sets the structure systems to pattern in this circular pattern feature.",
+ "signature": "System.Object StructureSystemToPatternArray {get; set;}",
+ "parameters": [],
+ "returns": "Array of IStructureSystemFolders",
+ "remarks": "This property is valid only if ICircularPatternFeatureData::BodyPattern is true.\n\nUse the setter of this property to change structure systems to pattern only after the feature has been created.\n\nBefore using this property in .NET code, read IDispatch Object Arrays as Input in .NET. To remove a structure system from the pattern, set this property to a DispatchWrapper array containing one null element.\n\nFor more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Pattern and Mirror Support topic.",
+ "examples": [],
+ "related": []
 }

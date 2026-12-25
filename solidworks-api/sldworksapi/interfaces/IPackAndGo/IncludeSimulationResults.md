@@ -3,27 +3,11 @@ type: property
 interface: IPackAndGo
 member: IncludeSimulationResults
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - includesimulationresults
-  - ipackandgo
-  - pack
-  - go
-  - include
-  - simulation
-  - results
-  - boolean
-  - assembly
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2011 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IPackAndGo.IncludeSimulationResults
@@ -35,16 +19,17 @@ Gets or sets whether to add the model's SOLIDWORKS Simulation results to Pack an
 ```csharp
 System.Boolean IncludeSimulationResults {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the model's SOLIDWORKS Simulation results are added to Pack and Go, false if not
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Pack and Go an Assembly (C#) (Pack_and_Go_an_Assembly_Example_CSharp.htm)
-- Pack and Go an Assembly (VB.NET) (Pack_and_Go_an_Assembly_Example_VBNET.htm)
-- Pack and Go an Assembly (VBA) (Pack_and_Go_an_Assembly_Example_VB.htm)
+- [Pack and Go an Assembly (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Pack_and_Go_an_Assembly_Example_CSharp.htm)
+- [Pack and Go an Assembly (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Pack_and_Go_an_Assembly_Example_VBNET.htm)
+- [Pack and Go an Assembly (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Pack_and_Go_an_Assembly_Example_VB.htm)

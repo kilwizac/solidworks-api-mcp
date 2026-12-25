@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEndConditions_e
-description: End conditions for creation of a variety of features.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swEndConditions_e

@@ -3,64 +3,10 @@ type: method
 interface: ISketchManager
 member: CreateCenterLine
 returns: SketchSegment
-parameters:
-  -
-    name: X1
-    type: System.Double
-    description: X coordinate of first end point, in meters
-  -
-    name: Y1
-    type: System.Double
-    description: Y coordinate of first end point, in meters
-  -
-    name: Z1
-    type: System.Double
-    description: Z coordinate of first end point, in meters
-  -
-    name: X2
-    type: System.Double
-    description: X coordinate of second end point, in meters
-  -
-    name: Y2
-    type: System.Double
-    description: Y coordinate of second end point, in meters
-  -
-    name: Z2
-    type: System.Double
-    description: Z coordinate of second end point, in meters
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - centerlines
-  - see
-  - also
-  - icenterline
-  - create
-  - sketch
-  - isketch
-  - centerline
-  - createcenterline
-  - isketchmanager
-  - manager
-  - center
-  - line
-  - x1
-  - double
-  - y1
-  - z1
-  - x2
-  - y2
-  - z2
-  - segment
-  - 3d
-  - plane
-  - vb
-  - net
-  - vba
+since_version: 2008 SP0
+categories: [sketches]
 ---
 
 # ISketchManager.CreateCenterLine
@@ -70,26 +16,9 @@ Creates a center line between the specified points.
 ## Signature
 
 ```csharp
-SketchSegment CreateCenterLine( 
-   System.Double
-X1
-,
-   System.Double
-Y1
-,
-   System.Double
-Z1
-,
-   System.Double
-X2
-,
-   System.Double
-Y2
-,
-   System.Double
-Z2
-)
+SketchSegment CreateCenterLine(System.Double X1, System.Double Y1, System.Double Z1, System.Double X2, System.Double Y2, System.Double Z2)
 ```
+
 ## Parameters
 
 - `X1` (System.Double): X coordinate of first end point, in meters
@@ -105,14 +34,14 @@ Sketch segment for the center line
 
 ## Remarks
 
-You can also create centerline construction geometry using
-ISketchManager::CreateLine
-and
-ISketchSegment::ConstructionGeometry
-.
+You can also create centerline construction geometry using ISketchManager::CreateLine and ISketchSegment::ConstructionGeometry.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## Examples
 
-- Create 3D Sketch Plane (C#) (Create_3D_Sketch_Plane_Example_CSharp.htm)
-- Create 3D Sketch Plane (VB.NET) (Create_3D_Sketch_Plane_Example_VBNET.htm)
-- Create 3D Sketch Plane (VBA) (Create_3D_Sketch_Plane_Example_VB.htm)
+- [Create 3D Sketch Plane (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_3D_Sketch_Plane_Example_CSharp.htm)
+- [Create 3D Sketch Plane (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_3D_Sketch_Plane_Example_VBNET.htm)
+- [Create 3D Sketch Plane (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_3D_Sketch_Plane_Example_VB.htm)

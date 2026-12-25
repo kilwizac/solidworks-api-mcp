@@ -1,34 +1,26 @@
 ---
 type: interface
 interface: IDetailCircle
-inherits: null
-description: Allows access to a detail circle.
-member_count: 34
 docset: sldworksapi
-categories:
-  - drawings
-common_members:
-  - GetArrowInfo
-  - GetConnectingLine
-  - GetDetailView
-  - GetDisplay
-  - GetLabel
-  - GetLabelPosition
-  - GetLeaderInfo
-  - GetName
+deprecated: false
+since_version: unknown
+categories: [drawings]
 ---
 
 # IDetailCircle
 
 Allows access to a detail circle.
 
-## Common Members
+## Examples
 
-- `GetArrowInfo`
-- `GetConnectingLine`
-- `GetDetailView`
-- `GetDisplay`
-- `GetLabel`
-- `GetLabelPosition`
-- `GetLeaderInfo`
-- `GetName`
+- [Create Detail Circle and Detail View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Detail_Circle_and_Detail_View_Example_CSharp.htm)
+- [Create Detail Circle and Detail View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Detail_Circle_and_Detail_View_Example_VBNET.htm)
+- [Create Detail Circle and Detail View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Detail_Circle_and_Detail_View_Example_VB.htm)
+
+## Accessors
+
+- `IFeature.GetSpecificFeature2`
+- `IView.GetDetail`
+- `IView.IGetDetail`
+- `IView.GetDetailCircles`
+- `IView.IGetDetailCircles`

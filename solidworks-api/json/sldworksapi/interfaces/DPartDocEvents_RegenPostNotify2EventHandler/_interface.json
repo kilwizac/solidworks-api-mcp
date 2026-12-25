@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_RegenPostNotify2EventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when a part document has been rebuilt or rolled back.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_RegenPostNotify2EventHandler",
-  "description": "Post-notifies the user program when a part document has been rebuilt or rolled back.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_RegenPostNotify2EventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_RegenPostNotify2EventHandler",
+ "description": "Post-notifies the user program when a part document has been rebuilt or rolled back.",
+ "signature": "public delegate System.Int32 DPartDocEvents_RegenPostNotify2EventHandler(System.Object stopFeature)",
+ "parameters": [
+  {
+   "name": "stopFeature",
+   "type": "System.Object",
+   "description": "- If a rollback, IFeature immediately below the rollback bar in the FeatureManager design tree\n- If a rebuild, NULL"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartRegenPostNotify2 to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -3,27 +3,11 @@ type: property
 interface: ISimulationSpringFeatureData
 member: DampingConstant
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationSpringFeatureData.ExponentOfDamperForceExpression
-  - ISimulationSpringFeatureData.HasDamper
-keywords:
-  - dampingconstant
-  - isimulationspringfeaturedata
-  - simulation
-  - spring
-  - feature
-  - data
-  - damping
-  - constant
-  - double
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationSpringFeatureData.DampingConstant
@@ -35,15 +19,16 @@ Gets or sets the damping constant for this simulation spring feature.
 ```csharp
 System.Double DampingConstant {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Damping constant
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `ISimulationSpringFeatureData.ExponentOfDamperForceExpression`
 - `ISimulationSpringFeatureData.HasDamper`
+- `ISimulationSpringFeatureData.ExponentOfDamperForceExpression`

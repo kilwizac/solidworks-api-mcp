@@ -3,34 +3,10 @@ type: method
 interface: INote
 member: GetBalloonOptions
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IModelDocExtension.InsertBOMBalloon2
-  - INote.GetBalloonInfo
-  - INote.GetBalloonPadding
-  - INote.GetBalloonSize
-  - INote.GetBalloonStack
-  - INote.GetBalloonStyle
-  - INote.GetBomBalloonText
-  - INote.GetBomBalloonTextStyle
-  - INote.HasBalloon
-  - INote.IsBomBalloon
-  - INote.IsStackedBalloon
-  - INote.MakeStackedBalloon
-  - INote.SetBalloon
-keywords:
-  - getballoonoptions
-  - inote
-  - note
-  - balloon
-  - options
-  - object
-  - iballoonoptions
+since_version: 2023 SP2
+categories: [dimensions]
 ---
 
 # INote.GetBalloonOptions
@@ -42,30 +18,31 @@ Gets the balloon options for this note.
 ```csharp
 System.Object GetBalloonOptions()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IBalloonOptions
 
+## Availability
+
+SOLIDWORKS 2023 SP2 and later
+
 ## Examples
 
-- IBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBalloonOptions)
+- [IBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBalloonOptions.html)
 
 ## See Also
 
-- `IModelDocExtension.InsertBOMBalloon2`
 - `INote.GetBalloonInfo`
 - `INote.GetBalloonPadding`
 - `INote.GetBalloonSize`
-- `INote.GetBalloonStack`
 - `INote.GetBalloonStyle`
+- `INote.GetBalloonStack`
 - `INote.GetBomBalloonText`
 - `INote.GetBomBalloonTextStyle`
-- `INote.HasBalloon`
 - `INote.IsBomBalloon`
-- `INote.IsStackedBalloon`
 - `INote.MakeStackedBalloon`
 - `INote.SetBalloon`
+- `IModelDocExtension.InsertBOMBalloon2`
+- `INote.HasBalloon`
+- `INote.IsStackedBalloon`

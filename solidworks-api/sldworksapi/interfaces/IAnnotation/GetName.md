@@ -3,45 +3,10 @@ type: method
 interface: IAnnotation
 member: GetName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IAnnotation.GetDimXpertName
-  - IAnnotation.SetName
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - name
-  - getname
-  - string
-  - change
-  - text
-  - format
-  - vba
-  - display
-  - dimensions
-  - gtols
-  - surface
-  - finish
-  - symbols
-  - table
-  - contents
-  - types
-  - entities
-  - selected
-  - dimension
-  - bom
-  - balloon
-  - dimxpert
-  - feature
-  - vb
-  - net
+since_version: 1999
+categories: [dimensions]
 ---
 
 # IAnnotation.GetName
@@ -53,26 +18,27 @@ Gets the name of this annotation.
 ```csharp
 System.String GetName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of this annotation
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Change Text Format (VBA) (Change_Text_Format_Example_VB.htm)
-- Get Display Dimensions, Gtols, and Surface-finish Symbols (VBA) (Get_Display_Dimensions,_Gtols,_and_Surface-Finish_Symbols_Example_VB.htm)
-- Get Table Annotation and Contents (VBA) (Get_Table_Annotation_and_Contents_Example_VB.htm)
-- Get Types of Entities for Selected Dimension (VBA) (Get_Types_of_Entities_for_Selected_Dimension_Example_VB.htm)
-- Set BOM Balloon (VBA) (Set_BOM_Balloon_Example_VB.htm)
-- Get DimXpert Display Dimensions and Feature (C#) (Get_DimXpert_Display_Dimensions_and_Feature_Example_CSharp.htm)
-- Get DimXpert Display Dimensions and Feature (VB.NET) (Get_DimXpert_Display_Dimensions_and_Feature_Example_VBNET.htm)
-- Get DimXpert Display Dimensions and Feature (VBA) (Get_DimXpert_Display_Dimensions_and_Feature_Example_VB.htm)
+- [Change Text Format (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Text_Format_Example_VB.htm)
+- [Get Display Dimensions, Gtols, and Surface-finish Symbols (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Display_Dimensions,_Gtols,_and_Surface-Finish_Symbols_Example_VB.htm)
+- [Get Table Annotation and Contents (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Table_Annotation_and_Contents_Example_VB.htm)
+- [Get Types of Entities for Selected Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Types_of_Entities_for_Selected_Dimension_Example_VB.htm)
+- [Set BOM Balloon (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_BOM_Balloon_Example_VB.htm)
+- [Get DimXpert Display Dimensions and Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_CSharp.htm)
+- [Get DimXpert Display Dimensions and Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VBNET.htm)
+- [Get DimXpert Display Dimensions and Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_DimXpert_Display_Dimensions_and_Feature_Example_VB.htm)
 
 ## See Also
 
-- `IAnnotation.GetDimXpertName`
 - `IAnnotation.SetName`
+- `IAnnotation.GetDimXpertName`

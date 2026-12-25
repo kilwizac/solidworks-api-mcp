@@ -3,23 +3,10 @@ type: method
 interface: ICornerManagementFolder
 member: GetTreatmentGroupFolderCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - gettreatmentgroupfoldercount
-  - icornermanagementfolder
-  - corner
-  - management
-  - folder
-  - treatment
-  - group
-  - count
-  - int32
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ICornerManagementFolder.GetTreatmentGroupFolderCount
@@ -31,14 +18,15 @@ Gets the number of corner treatment group folders.
 ```csharp
 System.Int32 GetTreatmentGroupFolderCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of corner treatment group folders
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

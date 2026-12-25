@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPackAndGoFolderOptions_e
-description: Types of folder structure options for Pack and Go.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPackAndGoFolderOptions_e

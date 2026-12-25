@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTolType_e
-description: Dimension tolerance types.
-member_count: 13
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 13
+categories: [constants]
 ---
 
 # swTolType_e

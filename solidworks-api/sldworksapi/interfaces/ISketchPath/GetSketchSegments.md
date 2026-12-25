@@ -3,22 +3,10 @@ type: method
 interface: ISketchPath
 member: GetSketchSegments
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchPath.GetSketchSegmentCount
-  - ISketchPath.IGetSketchSegments
-keywords:
-  - getsketchsegments
-  - isketchpath
-  - sketch
-  - path
-  - segments
-  - object
+since_version: 2007 SP4
+categories: [sketches]
 ---
 
 # ISketchPath.GetSketchSegments
@@ -30,17 +18,18 @@ Gets the sketch segments in this sketch path.
 ```csharp
 System.Object GetSketchSegments()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of sketch segments
 
+## Availability
+
+SOLIDWORKS 2007 SP4 and later
+
 ## Examples
 
-- ISketchPath (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath)
+- [ISketchPath](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath.html)
 
 ## See Also
 

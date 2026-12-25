@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBitmapControlStandardTypes_e
-description: Bitmap control standard types.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swBitmapControlStandardTypes_e

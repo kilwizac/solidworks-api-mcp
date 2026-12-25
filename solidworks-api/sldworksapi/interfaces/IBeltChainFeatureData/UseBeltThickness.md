@@ -3,24 +3,11 @@ type: property
 interface: IBeltChainFeatureData
 member: UseBeltThickness
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - usebeltthickness
-  - ibeltchainfeaturedata
-  - belt
-  - chain
-  - feature
-  - data
-  - use
-  - thickness
-  - boolean
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBeltChainFeatureData.UseBeltThickness
@@ -32,9 +19,6 @@ Gets and sets whether to specify belt thickness.
 ```csharp
 System.Boolean UseBeltThickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ True to specify belt thickness, false to not
 
 ## Remarks
 
-If this property is true, use
-IBeltChainFeatureData::BeltThickness
-to specify belt thickness.
+If this property is true, use IBeltChainFeatureData::BeltThickness to specify belt thickness.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IBeltChainFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData)
+- [IBeltChainFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData.html)

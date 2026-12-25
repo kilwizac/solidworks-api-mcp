@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeaturesToPatternType_e
-description: Seed instance types for patterns.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swFeaturesToPatternType_e

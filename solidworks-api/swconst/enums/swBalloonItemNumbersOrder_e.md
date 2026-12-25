@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBalloonItemNumbersOrder_e
-description: Balloon item ordering options. Bitmask.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swBalloonItemNumbersOrder_e

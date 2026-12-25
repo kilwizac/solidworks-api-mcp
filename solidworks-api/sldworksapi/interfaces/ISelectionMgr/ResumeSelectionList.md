@@ -3,26 +3,10 @@ type: method
 interface: ISelectionMgr
 member: ResumeSelectionList
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - documents
-  - selections
-related: []
-keywords:
-  - resumeselectionlist
-  - iselectionmgr
-  - selection
-  - mgr
-  - resume
-  - list
-  - void
-  - objects
-  - vb
-  - net
-  - vba
+since_version: 2012 SP0
+categories: [documents, selections]
 ---
 
 # ISelectionMgr.ResumeSelectionList
@@ -34,39 +18,24 @@ Obsolete. Superseded by ISelectionMgr::ResumeSelectionList2.
 ```csharp
 void ResumeSelectionList()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 To add objects to a selection list without preselecting the objects in the user interface:
-Call
-ISelectionMgr::SuspendSelectionList
-to suspend the current selection list, preserving its contents and starting a new selection list.
-To populate a new selection list, call
-ISelectionMgr::AddSelectionListObject
-or
-ISelectionMgr::AddSelectionListObjects
-.
-NOTE
-: To add objects in a
-selection set
-in a new selection list, call
-ISelectionSet::Select
-.
-Process the objects in the new selection list.
-Call ISelectionMgr::ResumeSelectionList to reinstate the suspended selection list.
-To programmatically preselect objects in the user interface and add them to a selection list, use
-IModelDocExtension::SelectByID2
-.
+1. Call ISelectionMgr::SuspendSelectionList to suspend the current selection list, preserving its contents and starting a new selection list.
+2. To populate a new selection list, call ISelectionMgr::AddSelectionListObject or ISelectionMgr::AddSelectionListObjects.
+   NOTE: To add objects in a selection set in a new selection list, call ISelectionSet::Select.
+3. Process the objects in the new selection list.
+4. Call ISelectionMgr::ResumeSelectionList to reinstate the suspended selection list.
+
+To programmatically preselect objects in the user interface and add them to a selection list, use IModelDocExtension::SelectByID2.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- Get Objects in Selection List (C#) (Get_Objects_in_Selection_Set_Example_CSharp.htm)
-- Get Objects in Selection List (VB.NET) (Get_Objects_in_Selection_Set_Example_VBNET.htm)
-- Get Objects in Selection List (VBA) (Get_Objects_in_Selection_Set_Example_VB.htm)
+- [Get Objects in Selection List (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Objects_in_Selection_Set_Example_CSharp.htm)
+- [Get Objects in Selection List (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Objects_in_Selection_Set_Example_VBNET.htm)
+- [Get Objects in Selection List (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Objects_in_Selection_Set_Example_VB.htm)

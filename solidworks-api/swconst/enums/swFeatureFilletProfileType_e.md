@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureFilletProfileType_e
-description: Fillet cross-sectional profile shapes.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swFeatureFilletProfileType_e

@@ -3,21 +3,11 @@ type: property
 interface: IHemFeatureData
 member: Angle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - angle
-  - ihemfeaturedata
-  - hem
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # IHemFeatureData.Angle
@@ -29,10 +19,11 @@ Gets or sets the hem size angle.
 ```csharp
 System.Double Angle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Angle in radians
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

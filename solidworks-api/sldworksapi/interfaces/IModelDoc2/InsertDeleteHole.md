@@ -3,24 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertDeleteHole
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - insertdeletehole
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - delete
-  - hole
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.InsertDeleteHole
@@ -32,10 +18,7 @@ Obsolete. Supserseded by IFeatureManager::InsertDeleteHoleForSurface.
 ```csharp
 void InsertDeleteHole()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

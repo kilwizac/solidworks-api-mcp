@@ -1,25 +1,35 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICutListSortOptions",
-    "inherits": null,
-    "description": "Allows access to cut list sorting options.",
-    "member_count": 3,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "CollectIdenticalBodies",
-      "GetFacesOrFeaturesToExclude",
-      "SetFacesOrFeaturesToExclude"
-    ]
-  },
-  "title": "ICutListSortOptions",
-  "description": "Allows access to cut list sorting options.",
-  "common_members": [
-    "CollectIdenticalBodies",
-    "GetFacesOrFeaturesToExclude",
-    "SetFacesOrFeaturesToExclude"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICutListSortOptions",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2020 SP0",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ICutListSortOptions",
+ "description": "Allows access to cut list sorting options.",
+ "remarks": "The sub-weldment folder structure is retained for all cut list sorting options.\n\nSee Sorting Cut Lists in the SOLIDWORKS Design user-interface help.",
+ "examples": [
+  {
+   "title": "Get Features of Multibody Sheet Metal Part (VBA)",
+   "href": "Get_Features_of_Multibody_Sheet_Metal_Part_Example_VB.htm"
+  },
+  {
+   "title": "Get Features of Multibody Sheet Metal Part (VB.NET)",
+   "href": "Get_Features_of_Multibody_Sheet_Metal_Part_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Features of Multibody Sheet Metal Part (C#)",
+   "href": "Get_Features_of_Multibody_Sheet_Metal_Part_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IBodyFolder.SortCutList"
+ ],
+ "accessors": [
+  "IBodyFolder.GetCutListSortOptions"
+ ]
 }

@@ -3,24 +3,10 @@ type: method
 interface: IModelDoc2
 member: AddIns
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - add
-  - ins
-  - dialog
-  - addins
-  - imodeldoc2
-  - model
-  - doc2
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.AddIns
@@ -32,16 +18,11 @@ Displays the Add-In Manager dialog box.
 ```csharp
 void AddIns()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-See
-ISldWorks::LoadAddIn
-for details on how to programmatically load an add-in.
+See ISldWorks::LoadAddIn for details on how to programmatically load an add-in.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

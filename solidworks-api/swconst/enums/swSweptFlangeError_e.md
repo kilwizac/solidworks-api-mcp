@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSweptFlangeError_e
-description: Swept flange creation errors. Bitmask.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swSweptFlangeError_e

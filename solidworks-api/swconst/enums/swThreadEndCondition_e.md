@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swThreadEndCondition_e
-description: Thread end conditions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swThreadEndCondition_e

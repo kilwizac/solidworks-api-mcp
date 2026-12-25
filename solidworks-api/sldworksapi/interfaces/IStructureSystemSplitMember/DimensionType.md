@@ -3,24 +3,11 @@ type: property
 interface: IStructureSystemSplitMember
 member: DimensionType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-related: []
-keywords:
-  - dimensiontype
-  - istructuresystemsplitmember
-  - structure
-  - split
-  - member
-  - dimension
-  - type
-  - int32
-readonly: null
+since_version: 2022 SP0
+categories: [dimensions, features]
+readonly: false
 ---
 
 # IStructureSystemSplitMember.DimensionType
@@ -32,10 +19,11 @@ Gets the type of dimension split for this structure system split member.
 ```csharp
 System.Int32 DimensionType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of dimension split member as defined by swSplitMemberDimensionType_e
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

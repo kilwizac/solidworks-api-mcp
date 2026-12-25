@@ -1,35 +1,51 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ITextFormat",
-    "inherits": null,
-    "description": "Allows access to and control of the formatting of text used in annotations.",
-    "member_count": 17,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "BackWards",
-      "Bold",
-      "CharHeight",
-      "CharHeightInPts",
-      "CharSpacingFactor",
-      "Escapement",
-      "IsHeightSpecifiedInPts",
-      "Italic"
-    ]
-  },
-  "title": "ITextFormat",
-  "description": "Allows access to and control of the formatting of text used in annotations.",
-  "common_members": [
-    "BackWards",
-    "Bold",
-    "CharHeight",
-    "CharHeightInPts",
-    "CharSpacingFactor",
-    "Escapement",
-    "IsHeightSpecifiedInPts",
-    "Italic"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ITextFormat",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ITextFormat",
+ "description": "Allows access to and control of the formatting of text used in annotations.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get All Elements of Sketch (VBA)",
+   "href": "Get_All_Elements_of_Sketch_Example_VB.htm"
+  },
+  {
+   "title": "Get Arrow in Projected View (C#)",
+   "href": "Get_Arrow_in_Projected_View_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Arrow in Projected View (VB.NET)",
+   "href": "Get_Arrow_in_Projected_View_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Arrow in Projected View (VBA)",
+   "href": "Get_Arrow_in_Projected_View_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IAnnotation.GetTextFormat",
+  "IAnnotation.IGetTextFormat",
+  "ICallout.TextFormat",
+  "IDetailCircle.GetTextFormat",
+  "IDrSection.GetTextFormat",
+  "IDrSection.IGetTextFormat",
+  "IModelDocExtension.GetUserPreferenceTextFormat",
+  "IPageSetup.FooterTextFormat",
+  "IPageSetup.HeaderTextFormat",
+  "IParagraphs.GetTextSegmentFormat",
+  "IProjectionArrow.GetTextFormat",
+  "IProjectionArrow.IGetTextFormat",
+  "ISketchText.GetTextFormat",
+  "ISketchText.IGetTextFormat",
+  "ITableAnnotation.GetTextFormat"
+ ]
 }

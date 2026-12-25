@@ -3,25 +3,10 @@ type: method
 interface: IScaleFeatureData
 member: GetBodiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IScaleFeatureData.Bodies
-  - IScaleFeatureData.IGetBodies
-  - IScaleFeatureData.ISetBodies
-keywords:
-  - getbodiescount
-  - iscalefeaturedata
-  - scale
-  - feature
-  - data
-  - bodies
-  - count
-  - int32
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IScaleFeatureData.GetBodiesCount
@@ -33,9 +18,6 @@ Gets the number of scaled bodies for this scale feature.
 ```csharp
 System.Int32 GetBodiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,16 +25,18 @@ Number of bodies that are scaled
 
 ## Remarks
 
-Call this method before calling
-IScaleFeatureDta::IGetBodies
-to get the size of the array for that method.
+Call this method before calling IScaleFeatureDta::IGetBodies to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- IScaleFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IScaleFeatureData)
+- [IScaleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IScaleFeatureData.html)
 
 ## See Also
 
-- `IScaleFeatureData.Bodies`
 - `IScaleFeatureData.IGetBodies`
 - `IScaleFeatureData.ISetBodies`
+- `IScaleFeatureData.Bodies`

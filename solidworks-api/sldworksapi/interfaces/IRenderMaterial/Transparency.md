@@ -3,20 +3,11 @@ type: property
 interface: IRenderMaterial
 member: Transparency
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - transparency
-  - irendermaterial
-  - render
-  - material
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.Transparency
@@ -28,10 +19,11 @@ Gets or sets the degree to which a material allows light to pass through for ill
 ```csharp
 System.Double Transparency {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Degree to which a material allows light to pass through
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

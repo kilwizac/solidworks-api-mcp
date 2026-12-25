@@ -3,27 +3,11 @@ type: property
 interface: IConvertSolidFeatureData
 member: OverrideDefaultSheetMetalParameters
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - overridedefaultsheetmetalparameters
-  - iconvertsolidfeaturedata
-  - convert
-  - solid
-  - feature
-  - data
-  - override
-  - default
-  - sheet
-  - metal
-  - parameters
-  - boolean
-readonly: null
+since_version: 2025 SP2
+categories: [features]
+readonly: false
 ---
 
 # IConvertSolidFeatureData.OverrideDefaultSheetMetalParameters
@@ -35,9 +19,6 @@ Gets or sets whether to override the default sheet metal parameters such as shee
 ```csharp
 System.Boolean OverrideDefaultSheetMetalParameters {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,5 +27,9 @@ True to override the default sheet metal parameters, false to not
 ## Remarks
 
 If this property is set to true, you can set:
-IConvertSolidFeatureData::SheetThickness
-IConvertSolidFeatureData::BendRadius
+- IConvertSolidFeatureData::SheetThickness
+- IConvertSolidFeatureData::BendRadius
+
+## Availability
+
+SOLIDWORKS 2025 SP2 and later

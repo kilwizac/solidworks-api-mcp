@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRepairSketchOption_e
-description: Options for repairing sketches. Bitmask.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swRepairSketchOption_e

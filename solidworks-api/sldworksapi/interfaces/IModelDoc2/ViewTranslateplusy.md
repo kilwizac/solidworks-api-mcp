@@ -3,31 +3,10 @@ type: method
 interface: IModelDoc2
 member: ViewTranslateplusy
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ViewTranslate
-  - IModelDoc2.ViewTranslateminusx
-  - IModelDoc2.ViewTranslateminusy
-  - IModelDoc2.ViewTranslateplusx
-keywords:
-  - translate
-  - model
-  - view
-  - see
-  - also
-  - iview
-  - viewtranslateplusy
-  - imodeldoc2
-  - doc2
-  - translateplusy
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ViewTranslateplusy
@@ -39,13 +18,10 @@ Dynamically shifts the view up.
 ```csharp
 void ViewTranslateplusy()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

@@ -3,28 +3,10 @@ type: method
 interface: IUserUnit
 member: ConvertDoubleToSystemValue
 returns: System.Double
-parameters:
-  -
-    name: UserValue
-    type: System.Double
-    description: Value to convert
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related:
-  - IUserUnit.ConvertToSystemValue
-  - IUserUnit.ConvertToUserUnit
-keywords:
-  - convertdoubletosystemvalue
-  - iuserunit
-  - user
-  - unit
-  - convert
-  - double
-  - value
+since_version: 2001 SP0
+categories: [documents, ui]
 ---
 
 # IUserUnit.ConvertDoubleToSystemValue
@@ -34,11 +16,9 @@ Converts a double value to a document unit value.
 ## Signature
 
 ```csharp
-System.Double ConvertDoubleToSystemValue( 
-   System.Double
-UserValue
-)
+System.Double ConvertDoubleToSystemValue(System.Double UserValue)
 ```
+
 ## Parameters
 
 - `UserValue` (System.Double): Value to convert
@@ -47,9 +27,13 @@ UserValue
 
 Converted document unit value
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- IUserUnit (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit)
+- [IUserUnit](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit.html)
 
 ## See Also
 

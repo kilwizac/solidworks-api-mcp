@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_PropertySheetCreateNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when an exported\nISWPropertySheet\nis created so that the application can add pages to it.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_PropertySheetCreateNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_PropertySheetCreateNotifyEventHandler",
+ "description": "Notifies the user program when an exported ISWPropertySheet is created so that the application can add pages to it.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_PropertySheetCreateNotifyEventHandler(System.Object Sheet, System.Int32 sheetType)",
+ "parameters": [
+  {
+   "name": "Sheet",
+   "type": "System.Object",
+   "description": "Property sheet"
   },
-  "title": "DSldWorksEvents_PropertySheetCreateNotifyEventHandler",
-  "description": "Notifies the user program when an exported\nISWPropertySheet\nis created so that the application can add pages to it.",
-  "common_members": []
+  {
+   "name": "sheetType",
+   "type": "System.Int32",
+   "description": "Type of the property sheet as defined in swPropSheetType_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppPropertySheetCreateNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -3,25 +3,10 @@ type: method
 interface: IModelDoc2
 member: Scale
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - scale
-  - see
-  - also
-  - iscalefeaturedata
-  - parts
-  - imodeldoc2
-  - model
-  - doc2
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.Scale
@@ -33,10 +18,7 @@ Scales the part.
 ```csharp
 void Scale()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

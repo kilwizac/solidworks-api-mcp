@@ -3,28 +3,10 @@ type: method
 interface: IDerivedPatternFeatureData
 member: GetSeedComponentCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IDerivedPatternFeatureData.IGetSeedComponentArray
-  - IDerivedPatternFeatureData.ISetSeedComponentArray
-  - IDerivedPatternFeatureData.SeedComponentArray
-keywords:
-  - pattern
-  - seed
-  - components
-  - getseedcomponentcount
-  - iderivedpatternfeaturedata
-  - derived
-  - feature
-  - data
-  - component
-  - count
-  - int32
+since_version: 2001 SP2
+categories: [features]
 ---
 
 # IDerivedPatternFeatureData.GetSeedComponentCount
@@ -36,13 +18,14 @@ Gets the number of seed component features for this derived pattern feature.
 ```csharp
 System.Int32 GetSeedComponentCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of seed component features on which the pattern is based
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

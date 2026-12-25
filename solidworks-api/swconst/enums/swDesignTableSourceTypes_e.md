@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDesignTableSourceTypes_e
-description: Types of source files for design tables.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDesignTableSourceTypes_e

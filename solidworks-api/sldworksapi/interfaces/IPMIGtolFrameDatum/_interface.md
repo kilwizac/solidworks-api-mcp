@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: IPMIGtolFrameDatum
-inherits: null
-description: Allows access to a Product and Manufacturing Information (PMI) Gtol datum box.
-member_count: 9
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - Datum
-  - DatumLinked1
-  - DatumLinked2
-  - DatumLinkedModifier1
-  - DatumLinkedModifier2
-  - DatumLinkedModifierValue1
-  - DatumLinkedModifierValue2
-  - DatumModifier
+deprecated: false
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIGtolFrameDatum
 
 Allows access to a Product and Manufacturing Information (PMI) Gtol datum box.
 
-## Common Members
+## Remarks
 
-- `Datum`
-- `DatumLinked1`
-- `DatumLinked2`
-- `DatumLinkedModifier1`
-- `DatumLinkedModifier2`
-- `DatumLinkedModifierValue1`
-- `DatumLinkedModifierValue2`
-- `DatumModifier`
+This interface allows you to access the primary, secondary, and tertiary frame datum.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
+## Examples
+
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
+
+## Accessors
+
+- `IPMIFrameData.GetGtolDatumAtIndex`

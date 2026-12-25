@@ -3,22 +3,10 @@ type: method
 interface: IMassProperty2
 member: GetOverrideOptions
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMassProperty2.SetOverrideOptions
-keywords:
-  - getoverrideoptions
-  - imassproperty2
-  - mass
-  - property2
-  - override
-  - options
-  - object
+since_version: 2020 SP0
+categories: [documents]
 ---
 
 # IMassProperty2.GetOverrideOptions
@@ -30,17 +18,18 @@ Gets the mass property override options for the selected bodies/components.
 ```csharp
 System.Object GetOverrideOptions()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IMassPropertyOverrideOptions
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IMassProperty2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMassProperty2)
+- [IMassProperty2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMassProperty2.html)
 
 ## See Also
 

@@ -3,28 +3,10 @@ type: property
 interface: ILibraryFormToolFeatureData
 member: OverrideSettings
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILibraryFormToolFeatureData.OverrideDocumentSettings
-  - ILibraryFormToolFeatureData.ShowCenter
-  - ILibraryFormToolFeatureData.ShowProfile
-  - ILibraryFormToolFeatureData.ShowPunch
-keywords:
-  - overridesettings
-  - ilibraryformtoolfeaturedata
-  - library
-  - form
-  - tool
-  - feature
-  - data
-  - override
-  - settings
-  - boolean
+since_version: 2025 SP2
+categories: [features]
 readonly: true
 ---
 
@@ -37,13 +19,14 @@ Gets whether the document settings are overridden when displaying this forming t
 ```csharp
 System.Boolean OverrideSettings {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to override document settings, false to not
+
+## Availability
+
+SOLIDWORKS 2025 SP2 and later
 
 ## See Also
 

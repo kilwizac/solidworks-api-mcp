@@ -3,24 +3,11 @@ type: property
 interface: ISweepFeatureData
 member: CircularProfileDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - circularprofilediameter
-  - isweepfeaturedata
-  - sweep
-  - feature
-  - data
-  - circular
-  - profile
-  - diameter
-  - double
-readonly: null
+since_version: 2017 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISweepFeatureData.CircularProfileDiameter
@@ -32,9 +19,6 @@ Gets or sets the diameter of the circular profile for this sweep feature.
 ```csharp
 System.Double CircularProfileDiameter {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ Diameter of the circular profile
 
 ## Remarks
 
-This property is valid only if
-ISweepFeatureData::CircularProfile
-is set to true.
+This property is valid only if ISweepFeatureData::CircularProfile is set to true.
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- ISweepFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData)
+- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)

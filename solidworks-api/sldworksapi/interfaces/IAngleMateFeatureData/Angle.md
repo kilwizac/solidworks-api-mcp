@@ -3,24 +3,11 @@ type: property
 interface: IAngleMateFeatureData
 member: Angle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related:
-  - IAngleMateFeatureData.MaximumAngle
-  - IAngleMateFeatureData.MinimumAngle
-keywords:
-  - angle
-  - ianglematefeaturedata
-  - mate
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IAngleMateFeatureData.Angle
@@ -32,9 +19,6 @@ Gets or sets the angle of this angle mate.
 ```csharp
 System.Double Angle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,15 +26,17 @@ Angle in radians
 
 ## Remarks
 
-If
-IAngleMateFeatureData::IsAdvancedMate
-is true, then this property specifies the starting angle of this mate.
+If IAngleMateFeatureData::IsAdvancedMate is true, then this property specifies the starting angle of this mate.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IAngleMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAngleMateFeatureData)
+- [IAngleMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAngleMateFeatureData.html)
 
 ## See Also
 
-- `IAngleMateFeatureData.MaximumAngle`
 - `IAngleMateFeatureData.MinimumAngle`
+- `IAngleMateFeatureData.MaximumAngle`

@@ -1,30 +1,24 @@
 ---
 type: interface
 interface: IPMIFrameData
-inherits: null
-description: Allows access to a Product and Manufacturing Information (PMI) Gtol frame.
-member_count: 6
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - FrameNumber
-  - GeometricCharacteristic
-  - GetGtolBoxAtIndex
-  - GetGtolBoxCount
-  - GetGtolDatumAtIndex
-  - GetGtolDatumCount
+deprecated: false
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIFrameData
 
 Allows access to a Product and Manufacturing Information (PMI) Gtol frame.
 
-## Common Members
+## Availability
 
-- `FrameNumber`
-- `GeometricCharacteristic`
-- `GetGtolBoxAtIndex`
-- `GetGtolBoxCount`
-- `GetGtolDatumAtIndex`
-- `GetGtolDatumCount`
+SOLIDWORKS 2019 SP0 and later
+
+## Examples
+
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
+
+## Accessors
+
+- `IPMIGtolData.GetFrameAtIndex`

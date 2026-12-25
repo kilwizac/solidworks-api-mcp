@@ -3,23 +3,10 @@ type: method
 interface: IPMIGtolData
 member: GetSecondPoint
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IPMIGtolData.GetFirstPoint
-keywords:
-  - getsecondpoint
-  - ipmigtoldata
-  - ipmi
-  - gtol
-  - data
-  - second
-  - point
-  - string
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIGtolData.GetSecondPoint
@@ -31,13 +18,14 @@ Gets the label of the second point for tolerances applied between two points or 
 ```csharp
 System.String GetSecondPoint()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Label of the second point
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## See Also
 

@@ -3,20 +3,10 @@ type: method
 interface: INote
 member: IGetTextPoint
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - igettextpoint
-  - inote
-  - note
-  - text
-  - point
-  - double
+categories: [dimensions]
 ---
 
 # INote.IGetTextPoint
@@ -28,10 +18,3 @@ Obsolete. Superseded by INote::IGetTextPoint.
 ```csharp
 System.Double IGetTextPoint()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

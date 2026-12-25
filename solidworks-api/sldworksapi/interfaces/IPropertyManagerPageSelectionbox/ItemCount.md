@@ -3,23 +3,10 @@ type: property
 interface: IPropertyManagerPageSelectionbox
 member: ItemCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - selections
-  - ui
-related: []
-keywords:
-  - itemcount
-  - ipropertymanagerpageselectionbox
-  - manager
-  - page
-  - selectionbox
-  - item
-  - count
-  - int32
+since_version: 2004 SP4
+categories: [selections, ui]
 readonly: true
 ---
 
@@ -32,9 +19,6 @@ Gets the number of items currently in this selection box.
 ```csharp
 System.Int32 ItemCount {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,6 +26,8 @@ Number of items currently in this selection box
 
 ## Remarks
 
-Use this property before using
-IPropertyManagerPageSelectionBox::SelectionIndex
-.
+Use this property before using IPropertyManagerPageSelectionBox::SelectionIndex.
+
+## Availability
+
+SOLIDWORKS 2004 SP4 and later

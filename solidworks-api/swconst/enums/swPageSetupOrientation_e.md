@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPageSetupOrientation_e
-description: Page orientation set-up values.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swPageSetupOrientation_e

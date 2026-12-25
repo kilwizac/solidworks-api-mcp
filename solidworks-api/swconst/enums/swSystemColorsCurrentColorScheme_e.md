@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSystemColorsCurrentColorScheme_e
-description: Current color schemes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSystemColorsCurrentColorScheme_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swToolbar_e
-description: Toolbar identifiers.
-member_count: 45
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 45
+categories: [constants]
 ---
 
 # swToolbar_e

@@ -1,46 +1,30 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IDistanceMateFeatureData",
-    "member": "MinimumDistance",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "related": [
-      "IDistanceMateFeatureData.Distance"
-    ],
-    "keywords": [
-      "minimumdistance",
-      "idistancematefeaturedata",
-      "distance",
-      "mate",
-      "feature",
-      "data",
-      "minimum",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IDistanceMateFeatureData.MinimumDistance",
-  "description": "Gets or sets the minimum distance of this limit distance mate.",
-  "signature": "System.Double MinimumDistance {get; set;}",
-  "parameters": [],
-  "returns": "Minimum distance",
-  "remarks": "This property is valid only if\nIDistanceMateFeatureData::IsAdvancedMate\nis set to true.",
-  "examples": [
-    {
-      "title": "IDistanceMateFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IDistanceMateFeatureData",
+  "member": "MinimumDistance",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "IDistanceMateFeatureData.Distance"
-  ]
+  "readonly": false
+ },
+ "title": "IDistanceMateFeatureData.MinimumDistance",
+ "description": "Gets or sets the minimum distance of this limit distance mate.",
+ "signature": "System.Double MinimumDistance {get; set;}",
+ "parameters": [],
+ "returns": "Minimum distance",
+ "remarks": "This property is valid only if IDistanceMateFeatureData::IsAdvancedMate is set to true.",
+ "examples": [
+  {
+   "title": "IDistanceMateFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData.html"
+  }
+ ],
+ "related": [
+  "IDistanceMateFeatureData.Distance"
+ ]
 }

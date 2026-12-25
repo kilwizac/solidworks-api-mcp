@@ -3,27 +3,10 @@ type: method
 interface: IStructuralMemberFeatureData
 member: GetPathSegmentsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IStructuralMemberFeatureData.GetPathSegmentAt
-  - IStructuralMemberFeatureData.ISetPathSegments
-  - IStructuralMemberFeatureData.PathSegments
-keywords:
-  - getpathsegmentscount
-  - istructuralmemberfeaturedata
-  - structural
-  - member
-  - feature
-  - data
-  - path
-  - segments
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [features]
 ---
 
 # IStructuralMemberFeatureData.GetPathSegmentsCount
@@ -35,9 +18,6 @@ Gets the number of path segments for this structural member.
 ```csharp
 System.Int32 GetPathSegmentsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,12 +25,14 @@ Number of path segments
 
 ## Remarks
 
-Call this method before calling
-IStructuralMemberFeatureData::IGetPathSegments
-to get the size of the array for that method.
+Call this method before calling IStructuralMemberFeatureData::IGetPathSegments to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 
-- `IStructuralMemberFeatureData.GetPathSegmentAt`
-- `IStructuralMemberFeatureData.ISetPathSegments`
 - `IStructuralMemberFeatureData.PathSegments`
+- `IStructuralMemberFeatureData.ISetPathSegments`
+- `IStructuralMemberFeatureData.GetPathSegmentAt`

@@ -3,29 +3,11 @@ type: property
 interface: IDecal
 member: MaskType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IDecal.GetMaskExcludedColorsCount
-  - IDecal.IGetMaskExcludedColors
-  - IDecal.ISetMaskExcludedColors
-  - IDecal.MaskFilename
-  - IDecal.MaskInvert
-keywords:
-  - masktype
-  - idecal
-  - decal
-  - mask
-  - type
-  - int32
-  - types
-  - each
-  - vba
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDecal.MaskType
@@ -37,17 +19,22 @@ Gets or sets the type of mask used with this decal.
 ```csharp
 System.Int32 MaskType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Type of mask: 0 = No mask 1 = Image mask file 2 = Selective color mask 3 = Use decal image alpha channel
+Type of mask:
+- 0 = No mask
+- 1 = Image mask file
+- 2 = Selective color mask
+- 3 = Use decal image alpha channel
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## Examples
 
-- Get Mask Types of Each Decal (VBA) (Get_Mask_Types_of_Each_Decal_Example_VB.htm)
+- [Get Mask Types of Each Decal (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mask_Types_of_Each_Decal_Example_VB.htm)
 
 ## See Also
 

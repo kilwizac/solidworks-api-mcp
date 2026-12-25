@@ -1,0 +1,38 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertCompoundWidthFeature",
+  "member": "GetNominalLongitude",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IDimXpertCompoundWidthFeature.GetNominalLongitude",
+ "description": "Gets components of the longitudinal vector for this width.",
+ "signature": "System.Boolean GetNominalLongitude(out System.Double I, out System.Double J, out System.Double K)",
+ "parameters": [
+  {
+   "name": "I",
+   "type": "System.Double",
+   "description": "I component of the longitudinal unit vector of the width"
+  },
+  {
+   "name": "J",
+   "type": "System.Double",
+   "description": "J component of the longitudinal unit vector of the width"
+  },
+  {
+   "name": "K",
+   "type": "System.Double",
+   "description": "K component of the longitudinal unit vector of the width"
+  }
+ ],
+ "returns": "True if method call is successful; false otherwise",
+ "remarks": "The i, j, and k components of the longitudinal vector indicate the direction of a feature's length with respect to its part axes. For example, if the length of a feature goes along the y-axis of the part, its longitudinal vector is (0, 1, 0).",
+ "examples": [],
+ "related": []
+}

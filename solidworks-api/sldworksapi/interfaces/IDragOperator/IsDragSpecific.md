@@ -3,21 +3,11 @@ type: property
 interface: IDragOperator
 member: IsDragSpecific
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - isdragspecific
-  - idragoperator
-  - drag
-  - operator
-  - specific
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [assemblies]
+readonly: false
 ---
 
 # IDragOperator.IsDragSpecific
@@ -29,10 +19,11 @@ Gets or sets the drag-specific setting.
 ```csharp
 System.Boolean IsDragSpecific {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True sets drag specific, false sets drag possible
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

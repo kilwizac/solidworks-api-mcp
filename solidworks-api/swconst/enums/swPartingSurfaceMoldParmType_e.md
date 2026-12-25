@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPartingSurfaceMoldParmType_e
-description: Types of mold parting surfaces.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPartingSurfaceMoldParmType_e

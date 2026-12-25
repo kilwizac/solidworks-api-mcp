@@ -1,0 +1,29 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertFeature",
+  "member": "IGetAppliedAnnotations",
+  "returns": "DimXpertAnnotation",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "dimensions",
+   "features"
+  ]
+ },
+ "title": "IDimXpertFeature.IGetAppliedAnnotations",
+ "description": "Gets all of the annotations applied to this DimXpert feature.",
+ "signature": "DimXpertAnnotation IGetAppliedAnnotations(System.Int32 Count)",
+ "parameters": [
+  {
+   "name": "Count",
+   "type": "System.Int32",
+   "description": "Number of annotations applied to this DimXpert feature"
+  }
+ ],
+ "returns": "in-process, unmanaged C++: Pointer to an array of IDimXpertAnnotation VBA, VB.NET, C#, and C++/CLI: Not supported",
+ "remarks": "See In-process Methods for details about this type of method.\n\nBefore calling this method, call IDimXpertFeature::GetAppliedAnnotationCount to get the value for the Count parameter.",
+ "examples": [],
+ "related": []
+}

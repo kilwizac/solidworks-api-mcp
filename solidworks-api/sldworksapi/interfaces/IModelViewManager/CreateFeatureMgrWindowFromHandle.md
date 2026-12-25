@@ -3,85 +3,28 @@ type: method
 interface: IModelViewManager
 member: CreateFeatureMgrWindowFromHandle
 returns: FeatMgrView
-parameters:
-  -
-    name: BitMapFile
-    type: System.String
-    description: Fully qualified path to the bitmap file that you want to use for the control
-  -
-    name: WindowHandle
-    type: System.Int32
-    description: Handle of the .NET tab control
-  -
-    name: ToolTip
-    type: System.String
-    description: Text for the ToolTip
-  -
-    name: WhichPane
-    type: System.Int32
-    description: Pane to use as defined in swFeatMgrPane_e
 docset: sldworksapi
-deprecated: false
-since_version: unknown
-categories:
-  - features
-  - ui
-related:
-  - IModelViewManager.DisplayWindowFromHandle
-keywords:
-  - featuremanager
-  - design
-  - tree
-  - see
-  - also
-  - ifeaturemanager
-  - ifeatmgrview
-  - interfaces
-  - net
-  - controls
-  - createfeaturemgrwindowfromhandle
-  - imodelviewmanager
-  - model
-  - view
-  - manager
-  - create
-  - feature
-  - mgr
-  - window
-  - handle
-  - bit
-  - map
-  - file
-  - string
-  - int32
-  - tool
-  - tip
-  - which
-  - pane
-  - feat
+deprecated: true
+since_version: 2011 SP0
+categories: [features, ui]
 ---
 
 # IModelViewManager.CreateFeatureMgrWindowFromHandle
+
+Obsolete. Superseded by IModelViewManager::CreateFeatureMgrWindowFromHandlex64.
+
+This method is unsafe to use with 64-bit SOLIDWORKS, i.e. all versions since SOLIDWORKS 2016.
+
+The 32-bit integer returned may be to small to contain the 64-bit window handle/pointer, and will be truncated silently. A critical exception will occur sometime later, when the truncated handle/pointer is used.
 
 Creates a new view in the FeatureManager design tree using the specified .NET tab control.
 
 ## Signature
 
 ```csharp
-FeatMgrView CreateFeatureMgrWindowFromHandle( 
-   System.String
-BitMapFile
-,
-   System.Int32
-WindowHandle
-,
-   System.String
-ToolTip
-,
-   System.Int32
-WhichPane
-)
+FeatMgrView CreateFeatureMgrWindowFromHandle(System.String BitMapFile, System.Int32 WindowHandle, System.String ToolTip, System.Int32 WhichPane)
 ```
+
 ## Parameters
 
 - `BitMapFile` (System.String): Fully qualified path to the bitmap file that you want to use for the control
@@ -95,9 +38,13 @@ IFeatMgrView
 
 ## Remarks
 
-If your application must be x64 compatible, then use
-IModelViewManager::CreateFeatureMgrWindowFromHandlex64
-.
+All applications are required to be compatible with SOLIDWORKS x64. You must replace all calls to 32-bit only APIs with calls to their 64-bit safe counterparts.
+
+See Eliminating 32-bit only API use for more information.
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## See Also
 

@@ -1,0 +1,33 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPropertyManagerPage2Handler7",
+  "member": "OnSliderPositionChanged",
+  "returns": "void",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IPropertyManagerPage2Handler7.OnSliderPositionChanged",
+ "description": "Obsoleted. Superseded by IPropertyManagerPage2Handler8::OnSliderPositionChanged.",
+ "signature": "void OnSliderPositionChanged(System.Int32 Id, System.Double Value)",
+ "parameters": [
+  {
+   "name": "Id",
+   "type": "System.Int32",
+   "description": "ID of slider control"
+  },
+  {
+   "name": "Value",
+   "type": "System.Double",
+   "description": "Value indicating the new position of the slider"
+  }
+ ],
+ "returns": "",
+ "remarks": "Although Value is declared as a double, the value of a slider is always a long. When this method is called, Value can be cast to a long.\n\nIf IPropertyManagerPageSlider::Style is set to swPropMgrPageSliderStyle_NotifyWhileTracking, then you can use:\n- IPropertyManagerPage2Handler7::OnSliderPositionChanged to receive notifications every time the position of the slider changes because the slider is being dragged.\n  NOTE: This might result in numerous calls to the handler, which is fine if the add-in responds quickly to each call. However, if the add-in responds slowly, then a performance bottleneck might occur.\n- IPropertyManagerPage2Handler7::OnSliderTrackingCompleted to receive one notification when dragging of the slider is completed.",
+ "examples": [],
+ "related": []
+}

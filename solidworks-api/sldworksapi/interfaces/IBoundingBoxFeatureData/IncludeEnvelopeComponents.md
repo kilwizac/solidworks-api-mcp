@@ -3,25 +3,11 @@ type: property
 interface: IBoundingBoxFeatureData
 member: IncludeEnvelopeComponents
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - includeenvelopecomponents
-  - iboundingboxfeaturedata
-  - bounding
-  - box
-  - feature
-  - data
-  - include
-  - envelope
-  - components
-  - boolean
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBoundingBoxFeatureData.IncludeEnvelopeComponents
@@ -33,10 +19,11 @@ Gets or sets whether to include envelope components in this bounding box feature
 ```csharp
 System.Boolean IncludeEnvelopeComponents {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to include envelope components, false to not
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

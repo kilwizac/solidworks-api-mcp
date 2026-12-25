@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImportDxfDwg_LayerVisibility_e
-description: DXF/DWG layer visibility states.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swImportDxfDwg_LayerVisibility_e

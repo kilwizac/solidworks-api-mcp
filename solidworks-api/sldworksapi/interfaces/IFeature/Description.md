@@ -3,19 +3,11 @@ type: property
 interface: IFeature
 member: Description
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - description
-  - ifeature
-  - feature
-  - string
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFeature.Description
@@ -27,10 +19,11 @@ Gets or sets the description for this feature.
 ```csharp
 System.String Description {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Feature description
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

@@ -1,35 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ILayer",
-    "inherits": null,
-    "description": "Allows access to the properties and items on a layer, including the color, width, name, etc., used to define the layer.",
-    "member_count": 9,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": [
-      "Color",
-      "Description",
-      "GetID",
-      "GetItems",
-      "Name",
-      "Printable",
-      "Style",
-      "Visible"
-    ]
-  },
-  "title": "ILayer",
-  "description": "Allows access to the properties and items on a layer, including the color, width, name, etc., used to define the layer.",
-  "common_members": [
-    "Color",
-    "Description",
-    "GetID",
-    "GetItems",
-    "Name",
-    "Printable",
-    "Style",
-    "Visible"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ILayer",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "drawings"
   ]
+ },
+ "title": "ILayer",
+ "description": "Allows access to the properties and items on a layer, including the color, width, name, etc., used to define the layer.",
+ "remarks": "The ILayer interface is managed and accessible from the ILayerMgr interface. Layers are only supported in SOLIDWORKS drawing documents.",
+ "examples": [
+  {
+   "title": "Get Layers (C#)",
+   "href": "Get_Layers_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Layers (VB.NET)",
+   "href": "Get_Layers_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Layers (VBA)",
+   "href": "Get_Layers_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ILayerMgr",
+  "IDrawingDoc"
+ ],
+ "accessors": [
+  "ILayerMgr.GetLayerById",
+  "ILayerMgr.IGetLayerById",
+  "ILayerMgr.GetLayer",
+  "ILayerMgr.IGetLayer"
+ ]
 }

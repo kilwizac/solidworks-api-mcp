@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMessageBoxBtn_e
-description: Message box control buttons.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swMessageBoxBtn_e

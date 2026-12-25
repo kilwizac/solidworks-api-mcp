@@ -3,25 +3,11 @@ type: property
 interface: ISpring
 member: StartingEndType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISpring.EndingEndLength
-  - ISpring.EndingEndType
-  - ISpring.StartingEndLength
-keywords:
-  - startingendtype
-  - ispring
-  - spring
-  - starting
-  - end
-  - type
-  - int32
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.StartingEndType
@@ -33,16 +19,17 @@ Gets or sets the starting end type for either an extension spring or a torsion s
 ```csharp
 System.Int32 StartingEndType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Starting end type as defined in swSpringExtensionEndType_e for an extension spring or swSpringTorsionEndType_e for a torsion spring
 
+## Availability
+
+SOLIDWORKS 2005 SP1 and later
+
 ## See Also
 
+- `ISpring.StartingEndLength`
 - `ISpring.EndingEndLength`
 - `ISpring.EndingEndType`
-- `ISpring.StartingEndLength`

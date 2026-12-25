@@ -3,24 +3,10 @@ type: property
 interface: IFaceDecalProperties
 member: TextureRenderMode
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - ui
-related: []
-keywords:
-  - texturerendermode
-  - ifacedecalproperties
-  - face
-  - decal
-  - properties
-  - texture
-  - render
-  - mode
-  - int32
+since_version: 2008 SP0
+categories: [geometry, ui]
 readonly: true
 ---
 
@@ -33,14 +19,17 @@ Gets the render mode of the texture of the decal.
 ```csharp
 System.Int32 TextureRenderMode {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Render mode of the texture of the decal: 0 = Image 1 = Luminance
+Render mode of the texture of the decal:
+- 0 = Image
+- 1 = Luminance
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## Examples
 
-- IFaceDecalProperties (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties)
+- [IFaceDecalProperties](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties.html)

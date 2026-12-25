@@ -3,28 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetPrintSpecification
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.PrintOut4
-keywords:
-  - print
-  - specification
-  - getprintspecification
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - object
-  - drawing
-  - vba
-  - vb
-  - net
+since_version: 2015 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetPrintSpecification
@@ -36,19 +18,20 @@ Gets the IPrintSpecification object for this document.
 ```csharp
 System.Object GetPrintSpecification()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IPrintSpecification
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Print Drawing (VBA) (Print_Drawing_as_High_Quality_Example_VB.htm)
-- Print Drawing (VB.NET) (Print_Drawing_as_High_Quality_Example_VBNET.htm)
-- Print Drawing (C#) (Print_Drawing_as_High_Quality_Example_CSharp.htm)
+- [Print Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Print_Drawing_as_High_Quality_Example_VB.htm)
+- [Print Drawing (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Print_Drawing_as_High_Quality_Example_VBNET.htm)
+- [Print Drawing (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Print_Drawing_as_High_Quality_Example_CSharp.htm)
 
 ## See Also
 

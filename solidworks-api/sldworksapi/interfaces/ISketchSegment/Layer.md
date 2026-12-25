@@ -3,24 +3,11 @@ type: property
 interface: ISketchSegment
 member: Layer
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchSegment.Color
-  - ISketchSegment.LayerOverride
-  - ISketchSegment.Style
-  - ISketchSegment.Width
-keywords:
-  - layer
-  - isketchsegment
-  - sketch
-  - segment
-  - string
-readonly: null
+since_version: 1999
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchSegment.Layer
@@ -32,9 +19,6 @@ gets or sets the layer used by this sketch segment.
 ```csharp
 System.String Layer {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,12 +27,18 @@ Name of the layer used for this sketch segment
 ## Remarks
 
 Layers are only supported in drawing documents.
+
 Sketch segments can be created on a specific layer. This property gets or sets the layer used by this sketch segment.
+
 The return value may be an empty string because an old document may not contain layers. This also occurs if sketch segments have been generated in a new document that has no layers defined.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 
-- `ISketchSegment.Color`
 - `ISketchSegment.LayerOverride`
+- `ISketchSegment.Color`
 - `ISketchSegment.Style`
 - `ISketchSegment.Width`

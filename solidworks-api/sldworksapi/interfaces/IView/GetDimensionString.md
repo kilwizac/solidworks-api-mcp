@@ -3,22 +3,10 @@ type: method
 interface: IView
 member: GetDimensionString
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-  - drawings
-  - ui
-related: []
-keywords:
-  - getdimensionstring
-  - iview
-  - view
-  - dimension
-  - string
-  - object
+categories: [dimensions, drawings, ui]
 ---
 
 # IView.GetDimensionString
@@ -30,10 +18,3 @@ Obsolete. Superseded by IView::GetDimensionString4 and IView::IGetDimensionStrin
 ```csharp
 System.Object GetDimensionString()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

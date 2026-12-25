@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAddControlOptions_e
-description: Options for PropertyManager page, group box, and tab controls. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swAddControlOptions_e
@@ -20,3 +17,7 @@ Options for PropertyManager page, group box, and tab controls. Bitmask.
 | `swControlOptions_Enabled` | 2 |  |
 | `swControlOptions_SmallGapAbove` | 4 |  |
 | `swControlOptions_Visible` | 1 |  |
+
+## Remarks
+
+Bitmask

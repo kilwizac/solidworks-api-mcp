@@ -1,23 +1,12 @@
 ---
-type: property
+type: method
 interface: IPropertyManagerPageCombobox
 member: Clear
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - clear
-  - ipropertymanagerpagecombobox
-  - manager
-  - page
-  - combobox
-  - void
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
 ---
 
 # IPropertyManagerPageCombobox.Clear
@@ -29,10 +18,7 @@ Clears all items from the attached drop-down list for this combo box.
 ```csharp
 void Clear()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

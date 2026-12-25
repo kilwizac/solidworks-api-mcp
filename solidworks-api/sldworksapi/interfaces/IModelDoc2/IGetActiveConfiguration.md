@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc2
 member: IGetActiveConfiguration
 returns: Configuration
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - igetactiveconfiguration
-  - imodeldoc2
-  - model
-  - doc2
-  - active
-  - configuration
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.IGetActiveConfiguration
@@ -30,10 +18,3 @@ Obsolete. Superseded by IConfigurationManager::ActiveConfiguration.
 ```csharp
 Configuration IGetActiveConfiguration()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,25 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetSphericalBoxDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - getsphericalboxdiameter
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - spherical
-  - box
-  - diameter
-  - double
-  - iboundingboxfeaturedata
+since_version: 2024 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetSphericalBoxDiameter
@@ -33,14 +18,15 @@ Gets the diameter of the spherical bounding box of this model.
 ```csharp
 System.Double GetSphericalBoxDiameter()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Diameter of the sphere that encloses this model's bounding box
 
+## Availability
+
+SOLIDWORKS 2024 SP0 and later
+
 ## Examples
 
-- IBoundingBoxFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBoundingBoxFeatureData)
+- [IBoundingBoxFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBoundingBoxFeatureData.html)

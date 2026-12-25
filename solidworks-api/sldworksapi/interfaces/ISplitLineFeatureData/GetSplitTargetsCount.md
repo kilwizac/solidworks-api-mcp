@@ -3,26 +3,10 @@ type: method
 interface: ISplitLineFeatureData
 member: GetSplitTargetsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISplitLineFeatureData.ISetSplitTargets
-  - ISplitLineFeatureData.SplitAll
-  - ISplitLineFeatureData.SplitTargets
-keywords:
-  - getsplittargetscount
-  - isplitlinefeaturedata
-  - split
-  - line
-  - feature
-  - data
-  - targets
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [features]
 ---
 
 # ISplitLineFeatureData.GetSplitTargetsCount
@@ -34,9 +18,6 @@ Gets the number of faces or bodies to split.
 ```csharp
 System.Int32 GetSplitTargetsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,12 +25,14 @@ Number of faces or bodies to split
 
 ## Remarks
 
-Call this method before calling
-ISplitLineFeatureData::IGetSplitTargets
-to get the size of the array for that method.
+Call this method before calling ISplitLineFeatureData::IGetSplitTargets to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 
 - `ISplitLineFeatureData.ISetSplitTargets`
-- `ISplitLineFeatureData.SplitAll`
 - `ISplitLineFeatureData.SplitTargets`
+- `ISplitLineFeatureData.SplitAll`

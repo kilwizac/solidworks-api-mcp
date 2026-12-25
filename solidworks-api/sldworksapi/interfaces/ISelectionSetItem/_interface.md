@@ -1,23 +1,34 @@
 ---
 type: interface
 interface: ISelectionSetItem
-inherits: null
-description: Allows access to a selection set item.
-member_count: 2
 docset: sldworksapi
-categories:
-  - selections
-  - ui
-common_members:
-  - GetCorrespondingItem
-  - RemoveFromSelectionSet
+deprecated: false
+since_version: 2017 SP0
+categories: [selections, ui]
 ---
 
 # ISelectionSetItem
 
 Allows access to a selection set item.
 
-## Common Members
+## Availability
 
-- `GetCorrespondingItem`
-- `RemoveFromSelectionSet`
+SOLIDWORKS 2017 SP0 and later
+
+## Examples
+
+- [Create and Delete Selection Sets (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Delete_Selection_Sets_Example_CSharp.htm)
+- [Create and Delete Selection Sets (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Delete_Selection_Sets_Example_VBNET.htm)
+- [Create and Delete Selection Sets (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Delete_Selection_Sets_Example_VB.htm)
+- [Get Dispatch Objects for Selection Set Items (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dispatch_Objects_for_Selection_Set_Items_Example_CSharp.htm)
+- [Get Dispatch Objects for Selection Set Items (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dispatch_Objects_for_Selection_Set_Items_Example_VBNET.htm)
+- [Get Dispatch Objects for Selection Set Items (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dispatch_Objects_for_Selection_Set_Items_Example_VB.htm)
+
+## See Also
+
+- `ISelectionSetFolder`
+- `ISelectionSet`
+
+## Accessors
+
+- `ISelectionSet.GetSelectionSetItems`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropMgrPageLabelUnderlineStyle_e
-description: Underline style of PropertyManager page label.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPropMgrPageLabelUnderlineStyle_e

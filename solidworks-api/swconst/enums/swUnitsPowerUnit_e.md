@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUnitsPowerUnit_e
-description: Types of power units.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swUnitsPowerUnit_e

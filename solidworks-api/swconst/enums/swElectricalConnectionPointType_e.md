@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swElectricalConnectionPointType_e
-description: Electrical connection point types.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swElectricalConnectionPointType_e

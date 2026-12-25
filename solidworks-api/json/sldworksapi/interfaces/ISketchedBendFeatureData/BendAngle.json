@@ -1,44 +1,33 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISketchedBendFeatureData",
-    "member": "BendAngle",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "sketches"
-    ],
-    "related": [],
-    "keywords": [
-      "bends",
-      "angle",
-      "bendangle",
-      "isketchedbendfeaturedata",
-      "sketched",
-      "bend",
-      "feature",
-      "data",
-      "double",
-      "overridevalue"
-    ],
-    "readonly": null
-  },
-  "title": "ISketchedBendFeatureData.BendAngle",
-  "description": "Gets or sets the bend angle of this sketched bend.",
-  "signature": "System.Double BendAngle {get; set;}",
-  "parameters": [],
-  "returns": "0.261799 <= Bend angle in increments of 0.261799 radians (15 degrees) <= 1.5708",
-  "remarks": "",
-  "examples": [
-    {
-      "title": "ISketchedBendFeatureData::OverrideValue",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData~OverrideValue",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISketchedBendFeatureData",
+  "member": "BendAngle",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP2",
+  "categories": [
+   "features",
+   "sketches"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "ISketchedBendFeatureData.BendAngle",
+ "description": "Gets or sets the bend angle of this sketched bend.",
+ "signature": "System.Double BendAngle {get; set;}",
+ "parameters": [],
+ "returns": "0.261799 <= Bend angle in increments of 0.261799 radians (15 degrees) <= 1.5708",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "ISketchedBendFeatureData::OverrideValue",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData~OverrideValue.html"
+  },
+  {
+   "title": "Change Bend Radius of Sketched Bend (VBA)",
+   "href": "Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

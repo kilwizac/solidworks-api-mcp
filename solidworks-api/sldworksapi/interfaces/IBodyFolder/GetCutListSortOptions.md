@@ -3,25 +3,10 @@ type: method
 interface: IBodyFolder
 member: GetCutListSortOptions
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IBodyFolder.SortCutList
-keywords:
-  - getcutlistsortoptions
-  - ibodyfolder
-  - body
-  - folder
-  - cut
-  - list
-  - sort
-  - options
-  - object
+since_version: 2020 SP0
+categories: [features, geometry]
 ---
 
 # IBodyFolder.GetCutListSortOptions
@@ -33,17 +18,18 @@ Gets the cut list sort options.
 ```csharp
 System.Object GetCutListSortOptions()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-ICutListSortOptions ; Null if IBodyFolder::GetAutomaticCutList returns false
+ICutListSortOptions; Null if IBodyFolder::GetAutomaticCutList returns false
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- IBodyFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBodyFolder)
+- [IBodyFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBodyFolder.html)
 
 ## See Also
 

@@ -1,36 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISweptFlangeFeatureData",
-    "member": "ReliefType",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "relieftype",
-      "isweptflangefeaturedata",
-      "swept",
-      "flange",
-      "feature",
-      "data",
-      "relief",
-      "type",
-      "int32"
-    ],
-    "readonly": null
-  },
-  "title": "ISweptFlangeFeatureData.ReliefType",
-  "description": "Gets or sets the bend relief type for this swept flange feature.",
-  "signature": "System.Int32 ReliefType {get; set;}",
-  "parameters": [],
-  "returns": "Bend relief type as defined by swSheetMetalReliefTypes_e",
-  "remarks": "This property is valid:\nfor regular swept flanges,\n- and -\nfor cylindrical or conical swept flanges only during creation.\nThe setter of this property is valid only if\nISweptFlangeFeatureData::UseDefaultBendRelief\nis false.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISweptFlangeFeatureData",
+  "member": "ReliefType",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2021 SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "ISweptFlangeFeatureData.ReliefType",
+ "description": "Gets or sets the bend relief type for this swept flange feature.",
+ "signature": "System.Int32 ReliefType {get; set;}",
+ "parameters": [],
+ "returns": "Bend relief type as defined by swSheetMetalReliefTypes_e",
+ "remarks": "This property is valid:\n- for regular swept flanges,\n\n- and -\n\n- for cylindrical or conical swept flanges only during creation.\n\nThe setter of this property is valid only if ISweptFlangeFeatureData::UseDefaultBendRelief is false.",
+ "examples": [],
+ "related": []
 }

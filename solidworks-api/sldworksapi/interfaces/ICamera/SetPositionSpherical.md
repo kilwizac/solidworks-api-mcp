@@ -3,43 +3,10 @@ type: method
 interface: ICamera
 member: SetPositionSpherical
 returns: void
-parameters:
-  -
-    name: L
-    type: System.Double
-    description: Distance from target
-  -
-    name: A1
-    type: System.Double
-    description: Longitude about target
-  -
-    name: A2
-    type: System.Double
-    description: Latitude about target
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.GetPosition
-  - ICamera.GetPositionCartesian
-  - ICamera.GetPositionEntity
-  - ICamera.GetPositionSpherical
-  - ICamera.LockCameraPosition
-  - ICamera.PositionType
-  - ICamera.SetPositionCartesian
-  - ICamera.SetPositionEntity
-keywords:
-  - setpositionspherical
-  - icamera
-  - camera
-  - position
-  - spherical
-  - double
-  - a1
-  - a2
-  - void
+since_version: 2007 SP1
+categories: [features]
 ---
 
 # ICamera.SetPositionSpherical
@@ -49,17 +16,9 @@ Sets the spherical coordinates for the camera position relative to the target, b
 ## Signature
 
 ```csharp
-void SetPositionSpherical( 
-   System.Double
-L
-,
-   System.Double
-A1
-,
-   System.Double
-A2
-)
+void SetPositionSpherical(System.Double L, System.Double A1, System.Double A2)
 ```
+
 ## Parameters
 
 - `L` (System.Double): Distance from target
@@ -70,13 +29,17 @@ A2
 
 Latitude about target
 
+## Availability
+
+SOLIDWORKS 2007 SP1 and later
+
 ## See Also
 
 - `ICamera.GetPosition`
 - `ICamera.GetPositionCartesian`
 - `ICamera.GetPositionEntity`
 - `ICamera.GetPositionSpherical`
-- `ICamera.LockCameraPosition`
-- `ICamera.PositionType`
 - `ICamera.SetPositionCartesian`
 - `ICamera.SetPositionEntity`
+- `ICamera.LockCameraPosition`
+- `ICamera.PositionType`

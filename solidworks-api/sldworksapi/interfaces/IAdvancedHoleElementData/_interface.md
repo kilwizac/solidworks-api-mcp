@@ -1,34 +1,43 @@
 ---
 type: interface
 interface: IAdvancedHoleElementData
-inherits: null
-description: Allows access to Advanced Hole element data.
-member_count: 13
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - BlindDepth
-  - CalloutString
-  - Diameter
-  - DiameterOverride
-  - ElementType
-  - EndCondition
-  - FastenerType
-  - OffsetDistance
+deprecated: false
+since_version: 2018 SP0
+categories: [features]
 ---
 
 # IAdvancedHoleElementData
 
 Allows access to Advanced Hole element data.
 
-## Common Members
+## Remarks
 
-- `BlindDepth`
-- `CalloutString`
-- `Diameter`
-- `DiameterOverride`
-- `ElementType`
-- `EndCondition`
-- `FastenerType`
-- `OffsetDistance`
+IAdvancedHoleElementData is extended by the following:
+- ICounterboreElementData
+- ICountersinkElementData
+- IStraightElementData
+- IStraightTapElementData
+- ITaperedTapElementData
+
+After accessing the IAdvancedHoleElementData object, cast it to a hole type-specific object using one of the interfaces above and set the hole type-specific properties.
+
+To create an Advanced Hole feature, see the IFeatureManager::AdvancedHole Remarks.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
+## Examples
+
+- [Create Advanced Hole Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Advanced_Hole_Example_VB.htm)
+- [Create Advanced Hole Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Advanced_Hole_Example_VBNET.htm)
+- [Create Advanced Hole Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Advanced_Hole_Example_CSharp.htm)
+
+## See Also
+
+- `IAdvancedHoleFeatureData`
+
+## Accessors
+
+- `IModelDocExtension.CreateAdvancedHoleElementData`

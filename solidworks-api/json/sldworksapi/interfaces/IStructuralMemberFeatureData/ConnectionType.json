@@ -1,62 +1,35 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IStructuralMemberFeatureData",
-    "member": "ConnectionType",
-    "returns": "System.Int32",
-    "parameters": [
-      {
-        "name": "AtPoint",
-        "type": "SketchPoint",
-        "description": "Connect point"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IStructuralMemberFeatureData.ApplyCornerTreatment",
-      "IStructuralMemberFeatureData.CornerTreatmentType",
-      "IStructuralMemberFeatureData.GetConnectionPoints",
-      "IStructuralMemberFeatureData.GetConnectionPointsCount",
-      "IStructuralMemberFeatureData.IGetConnectionPoints"
-    ],
-    "keywords": [
-      "connectiontype",
-      "istructuralmemberfeaturedata",
-      "structural",
-      "member",
-      "feature",
-      "data",
-      "connection",
-      "type",
-      "point",
-      "sketch",
-      "int32"
-    ],
-    "readonly": null
-  },
-  "title": "IStructuralMemberFeatureData.ConnectionType",
-  "description": "Gets or sets the type of corner treatment at the specified connection point of this structural member.",
-  "signature": "System.Int32 ConnectionType( \n   SketchPoint\nAtPoint\n) {get; set;}",
-  "parameters": [
-    {
-      "name": "AtPoint",
-      "type": "SketchPoint",
-      "description": "Connect point"
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IStructuralMemberFeatureData",
+  "member": "ConnectionType",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "features"
   ],
-  "returns": "Type of corner treatment as defined in swSolidworksWeldmentEndCondOptions_e",
-  "remarks": "See\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [],
-  "related": [
-    "IStructuralMemberFeatureData.ApplyCornerTreatment",
-    "IStructuralMemberFeatureData.CornerTreatmentType",
-    "IStructuralMemberFeatureData.GetConnectionPoints",
-    "IStructuralMemberFeatureData.GetConnectionPointsCount",
-    "IStructuralMemberFeatureData.IGetConnectionPoints"
-  ]
+  "readonly": false
+ },
+ "title": "IStructuralMemberFeatureData.ConnectionType",
+ "description": "Gets or sets the type of corner treatment at the specified connection point of this structural member.",
+ "signature": "System.Int32 ConnectionType(SketchPoint AtPoint) {get; set;}",
+ "parameters": [
+  {
+   "name": "AtPoint",
+   "type": "SketchPoint",
+   "description": "Connect point"
+  }
+ ],
+ "returns": "Type of corner treatment as defined in swSolidworksWeldmentEndCondOptions_e",
+ "remarks": "See Accessing Selections that Define Features for additional details.",
+ "examples": [],
+ "related": [
+  "IStructuralMemberFeatureData.ApplyCornerTreatment",
+  "IStructuralMemberFeatureData.CornerTreatmentType",
+  "IStructuralMemberFeatureData.GetConnectionPoints",
+  "IStructuralMemberFeatureData.GetConnectionPointsCount",
+  "IStructuralMemberFeatureData.IGetConnectionPoints"
+ ]
 }

@@ -3,27 +3,10 @@ type: property
 interface: ISheetMetalGaugeTableParameters
 member: OverrideThickness
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISheetMetalGaugeTableParameters.GetThickness
-  - ISheetMetalGaugeTableParameters.ReverseDirection
-  - ISheetMetalGaugeTableParameters.SetThickness
-keywords:
-  - overridethickness
-  - isheetmetalgaugetableparameters
-  - sheet
-  - metal
-  - gauge
-  - table
-  - parameters
-  - override
-  - thickness
-  - boolean
+since_version: 2021 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -36,20 +19,21 @@ Gets whether the gauge thickness of this gauge table is overridden.
 ```csharp
 System.Boolean OverrideThickness {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if gauge thickness is overridden, false if not
 
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
 ## Examples
 
-- ISheetMetalGaugeTableParameters (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters)
+- [ISheetMetalGaugeTableParameters](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html)
 
 ## See Also
 
-- `ISheetMetalGaugeTableParameters.GetThickness`
 - `ISheetMetalGaugeTableParameters.ReverseDirection`
+- `ISheetMetalGaugeTableParameters.GetThickness`
 - `ISheetMetalGaugeTableParameters.SetThickness`

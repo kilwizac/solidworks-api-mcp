@@ -3,21 +3,11 @@ type: property
 interface: IView3D
 member: Translation
 returns: MathVector
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - translation
-  - iview3d
-  - view3
-  - math
-  - vector
-readonly: null
+since_version: 2015 SP0
+categories: [drawings, ui]
+readonly: false
 ---
 
 # IView3D.Translation
@@ -29,10 +19,11 @@ Gets or sets the translation vector of this 3D View.
 ```csharp
 MathVector Translation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Translation vector
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

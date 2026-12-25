@@ -1,22 +1,12 @@
 ---
-type: property
+type: method
 interface: IPropertyManagerPage
 member: Show
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - show
-  - ipropertymanagerpage
-  - manager
-  - page
-  - int32
-readonly: null
+categories: [documents]
 ---
 
 # IPropertyManagerPage.Show
@@ -28,10 +18,3 @@ Obsolete. Superseded by IPropertyManagerPage2::Show2.
 ```csharp
 System.Int32 Show()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

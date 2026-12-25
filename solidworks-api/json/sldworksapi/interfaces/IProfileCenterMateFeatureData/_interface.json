@@ -1,30 +1,28 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IProfileCenterMateFeatureData",
-    "inherits": null,
-    "description": "Allows access to profile center mate feature data.",
-    "member_count": 5,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": [
-      "EntitiesToMate",
-      "FlipDimension",
-      "LockRotation",
-      "MateAlignment",
-      "OffsetDistance"
-    ]
-  },
-  "title": "IProfileCenterMateFeatureData",
-  "description": "Allows access to profile center mate feature data.",
-  "common_members": [
-    "EntitiesToMate",
-    "FlipDimension",
-    "LockRotation",
-    "MateAlignment",
-    "OffsetDistance"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IProfileCenterMateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "assemblies",
+   "features"
   ]
+ },
+ "title": "IProfileCenterMateFeatureData",
+ "description": "Allows access to profile center mate feature data.",
+ "remarks": "A profile center mate centrally aligns rectangular and circular profiles to each other and fully defines the components.\n\nIMateFeatureData is the parent of this advanced mate interface.\n\nTo create a profile center mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify IProfileCenterMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities using Mark = 1.\n3. Specify other properties of the ProfileCenterMateFeatureData object.\n\nTo edit a profile center mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a ProfileCenterMateFeatureData object.\n3. Modify the ProfileCenterMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete a profile center mate, use IModelDocExtension::DeleteSelection2.",
+ "examples": [
+  {
+   "title": "Create and Edit Profile Center Mate (VBA)",
+   "href": "Create_Profile_Center_Mate_Example_VB.htm"
+  },
+  {
+   "title": "Create and Edit Profile Center Mate (C#)",
+   "href": "Create_Profile_Center_Mate_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

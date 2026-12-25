@@ -1,6 +1,6 @@
 {
   "name": "solidworks-mcp",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "MCP server providing intelligent access to SolidWorks API documentation",
   "type": "module",
   "private": true,
@@ -10,13 +10,16 @@
   "scripts": {
     "solidworks-mcp": "bun run server/solidworks_mcp_server.ts",
     "start": "bun run solidworks-mcp",
-    "repair:enums": "bun run scripts/repair_enums.ts",
+    "fetch:help": "bun run scripts/fetch_help.ts",
+    "convert:help": "bun run scripts/convert_help.ts",
     "build:indexes": "bun run scripts/build_derived_indexes.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@types/node": "^24.19.5",
+    "cheerio": "^1.2.0",
+    "domhandler": "5.0.3",
     "typescript": "^5.9.3",
     "vitest": "^4.1.12"
   },

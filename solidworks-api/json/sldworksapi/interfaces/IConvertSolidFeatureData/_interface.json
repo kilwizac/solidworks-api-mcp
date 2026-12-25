@@ -1,35 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IConvertSolidFeatureData",
-    "inherits": null,
-    "description": "Allows access to a convert solid feature.",
-    "member_count": 27,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "BendEdges",
-      "BendRadius",
-      "CornerDefaults",
-      "GaugeBendRadius",
-      "GaugeTableFile",
-      "GaugeThickness",
-      "GetBendEdgesCount"
-    ]
-  },
-  "title": "IConvertSolidFeatureData",
-  "description": "Allows access to a convert solid feature.",
-  "common_members": [
-    "AccessSelections",
-    "BendEdges",
-    "BendRadius",
-    "CornerDefaults",
-    "GaugeBendRadius",
-    "GaugeTableFile",
-    "GaugeThickness",
-    "GetBendEdgesCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IConvertSolidFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2025 SP2",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IConvertSolidFeatureData",
+ "description": "Allows access to a convert solid feature.",
+ "remarks": "To create a ConvertSolid feature:\n1. Ensure that the Sheet Metal tab is visible on the CommandManager toolbar.\n2. Call IModelDocExtension::SelectByID2 to select the fixed face (with Mark=0) and bend edges (with Mark=1).\n3. Call IFeatureManager::CreateDefinition(swFmSolidToSheetMetal) to create this feature data object.\n4. Instantiate and specify the ICustomBendAllowance object.\n5. Call IConvertSolidFeatureData::Initialize.\n6. Call IFeatureManager::CreateFeature to create the ConvertSolid feature.\n\nTo modify a ConvertSolid feature:\n1. Call IFeature::GetDefinition to obtain this feature data object.\n2. Call IConvertSolidFeatureData::AccessSelections.\n3. Modify properties as needed.\n4. Call IFeature::ModifyDefinition to finalize any changes or IConvertSolidFeatureData::ReleaseSelectionAccess if no changes were made.\n\nFor more information about converting solids or surface bodies to sheet metal parts, see the SOLIDWORKS Design user-interface online help > Sheet Metal > Comparing Sheet Metal Design Methods > Convert to Sheet Metal Tool topics.",
+ "examples": [
+  {
+   "title": "Create ConvertSolid Feature (VB.NET)",
+   "href": "Create_ConvertSolid_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create ConvertSolid Feature (C#)",
+   "href": "Create_ConvertSolid_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

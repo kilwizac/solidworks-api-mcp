@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCameraPositionType_e
-description: Camera position styles.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCameraPositionType_e

@@ -3,25 +3,10 @@ type: method
 interface: IMacroFeatureData
 member: GetParentsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IMacroFeatureData.IGetParents
-  - IMacroFeatureData.ISetParents
-  - IMacroFeatureData.Parents
-keywords:
-  - getparentscount
-  - imacrofeaturedata
-  - macro
-  - feature
-  - data
-  - parents
-  - count
-  - int32
+since_version: 2006 SP0
+categories: [features]
 ---
 
 # IMacroFeatureData.GetParentsCount
@@ -33,9 +18,6 @@ Gets the number of parent features for this macro feature.
 ```csharp
 System.Int32 GetParentsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +25,11 @@ Number of parent features for this macro feature
 
 ## Remarks
 
-Call this method before using
-IMacroFeatureData::IGetParents
-to determine the size of the array for that method.
+Call this method before using IMacroFeatureData::IGetParents to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

@@ -3,27 +3,10 @@ type: method
 interface: IAnnotationView
 member: ActivateAndReorient
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-  - ui
-related:
-  - IAnnotationView.Activate
-  - IAnnotationView.Hide
-  - IAnnotationView.Orient
-  - IAnnotationView.Show
-keywords:
-  - activateandreorient
-  - iannotationview
-  - annotation
-  - view
-  - activate
-  - reorient
-  - boolean
+since_version: 2008 SP0
+categories: [dimensions, documents, ui]
 ---
 
 # IAnnotationView.ActivateAndReorient
@@ -35,9 +18,6 @@ Activates and reorients this annotation view.
 ```csharp
 System.Boolean ActivateAndReorient()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,9 +27,13 @@ True if the annotation view is activated and reoriented, false if not
 
 The annotation view is oriented normal to its plane.
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
 - `IAnnotationView.Activate`
-- `IAnnotationView.Hide`
 - `IAnnotationView.Orient`
+- `IAnnotationView.Hide`
 - `IAnnotationView.Show`

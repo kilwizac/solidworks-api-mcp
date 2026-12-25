@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: ILibraryFeatureData
-inherits: null
-description: Allows access to library feature data.
-member_count: 26
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - ConfigurationName
-  - GetAllConfigurationNames
-  - GetConfigurationCount
-  - GetDimensions
-  - GetDimensionsCount
-  - GetPlacementPlane
-  - GetPlacementPlane2
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ILibraryFeatureData
 
 Allows access to library feature data.
 
-## Common Members
+## Remarks
 
-- `AccessSelections`
-- `ConfigurationName`
-- `GetAllConfigurationNames`
-- `GetConfigurationCount`
-- `GetDimensions`
-- `GetDimensionsCount`
-- `GetPlacementPlane`
-- `GetPlacementPlane2`
+See Library Features and LibraryFeatureData Objects.
+
+## Examples
+
+- [Get Library Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Library_Feature_Data_Example_VB.htm)
+- [Get Library Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Library_Feature_Data_Example_VBNET.htm)
+- [Get Library Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Library_Feature_Data_Example_CSharp.htm)
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`
+- `IFeatureManager.CreateDefinition`

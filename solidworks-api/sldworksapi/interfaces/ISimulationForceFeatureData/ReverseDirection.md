@@ -3,26 +3,11 @@ type: property
 interface: ISimulationForceFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationForceFeatureData.ActionDirection
-keywords:
-  - reversedirection
-  - isimulationforcefeaturedata
-  - simulation
-  - force
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationForceFeatureData.ReverseDirection
@@ -34,13 +19,14 @@ Gets or sets whether to reverse the direction of the force.
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to reverse the direction of the force, false to not
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

@@ -3,22 +3,11 @@ type: property
 interface: IAdvancedHoleElementData
 member: Diameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - diameter
-  - iadvancedholeelementdata
-  - advanced
-  - hole
-  - element
-  - data
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IAdvancedHoleElementData.Diameter
@@ -30,9 +19,6 @@ Gets or sets the diameter of this Advanced Hole element.
 ```csharp
 System.Double Diameter {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,10 +26,12 @@ Diameter of the Advanced Hole
 
 ## Remarks
 
-This property is valid only if
-IAdvancedHoleElementData::DiameterOverride
-is set to true.
+This property is valid only if IAdvancedHoleElementData::DiameterOverride is set to true.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IAdvancedHoleElementData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleElementData)
+- [IAdvancedHoleElementData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleElementData.html)

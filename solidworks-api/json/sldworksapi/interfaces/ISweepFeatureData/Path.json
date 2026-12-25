@@ -1,56 +1,35 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISweepFeatureData",
-    "member": "Path",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ISweepFeatureData.Direction",
-      "ISweepFeatureData.EndTangencyType",
-      "ISweepFeatureData.GetPathAlignmentDirectionVector",
-      "ISweepFeatureData.GetPathType",
-      "ISweepFeatureData.PathAlignmentType",
-      "ISweepFeatureData.SetPathAlignmentDirectionVector"
-    ],
-    "keywords": [
-      "sweeps",
-      "see",
-      "also",
-      "isweepfeaturedata",
-      "path",
-      "sweep",
-      "feature",
-      "data",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "ISweepFeatureData.Path",
-  "description": "Gets or sets the sweep path for this sweep feature.",
-  "signature": "System.Object Path {get; set;}",
-  "parameters": [],
-  "returns": "A set of sketched curves contained in one sketch, a curve, or a set of model edges",
-  "remarks": "See\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [
-    {
-      "title": "ISweepFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISweepFeatureData",
+  "member": "Path",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ISweepFeatureData.Direction",
-    "ISweepFeatureData.EndTangencyType",
-    "ISweepFeatureData.GetPathAlignmentDirectionVector",
-    "ISweepFeatureData.GetPathType",
-    "ISweepFeatureData.PathAlignmentType",
-    "ISweepFeatureData.SetPathAlignmentDirectionVector"
-  ]
+  "readonly": false
+ },
+ "title": "ISweepFeatureData.Path",
+ "description": "Gets or sets the sweep path for this sweep feature.",
+ "signature": "System.Object Path {get; set;}",
+ "parameters": [],
+ "returns": "A set of sketched curves contained in one sketch, a curve, or a set of model edges",
+ "remarks": "See Accessing Selections that Define Features for additional details.",
+ "examples": [
+  {
+   "title": "ISweepFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html"
+  }
+ ],
+ "related": [
+  "ISweepFeatureData.GetPathAlignmentDirectionVector",
+  "ISweepFeatureData.SetPathAlignmentDirectionVector",
+  "ISweepFeatureData.EndTangencyType",
+  "ISweepFeatureData.GetPathType",
+  "ISweepFeatureData.PathAlignmentType",
+  "ISweepFeatureData.Direction"
+ ]
 }

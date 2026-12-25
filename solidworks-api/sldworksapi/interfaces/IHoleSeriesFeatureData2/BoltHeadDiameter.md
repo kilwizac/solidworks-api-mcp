@@ -3,27 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData2
 member: BoltHeadDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData2.BoltDiameter
-  - IHoleSeriesFeatureData2.Material
-  - IHoleSeriesFeatureData2.NutDiameter
-keywords:
-  - boltheaddiameter
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - bolt
-  - head
-  - diameter
-  - double
+since_version: 2014 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -36,17 +19,18 @@ Gets the diameter of the head of the bolt in this hole series.
 ```csharp
 System.Double BoltHeadDiameter {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Diameter of head of the bolt
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IHoleSeriesFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleSeriesFeatureData2)
+- [IHoleSeriesFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html)
 
 ## See Also
 

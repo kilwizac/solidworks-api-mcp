@@ -1,54 +1,34 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IHoleSeriesFeatureData2",
-    "member": "Type",
-    "returns": "System.Int32",
-    "parameters": [
-      {
-        "name": "HoleSeriesWhichPart",
-        "type": "System.Int32",
-        "description": "Which part the hole series passes through as defined by swHoleSeriesWhichParts_e"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "type",
-      "iholeseriesfeaturedata2",
-      "hole",
-      "series",
-      "feature",
-      "data2",
-      "which",
-      "part",
-      "int32"
-    ],
-    "readonly": true
-  },
-  "title": "IHoleSeriesFeatureData2.Type",
-  "description": "Gets the type of fastener in the specified part in this hole series.",
-  "signature": "System.Int32 Type( \n   System.Int32\nHoleSeriesWhichPart\n) {get;}",
-  "parameters": [
-    {
-      "name": "HoleSeriesWhichPart",
-      "type": "System.Int32",
-      "description": "Which part the hole series passes through as defined by swHoleSeriesWhichParts_e"
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IHoleSeriesFeatureData2",
+  "member": "Type",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2014 SP0",
+  "categories": [
+   "features"
   ],
-  "returns": "Type of fastener as defined by swWzdHoleStandardFastenerTypes_e",
-  "remarks": "",
-  "examples": [
-    {
-      "title": "IHoleSeriesFeatureData2",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleSeriesFeatureData2",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+  "readonly": true
+ },
+ "title": "IHoleSeriesFeatureData2.Type",
+ "description": "Gets the type of fastener in the specified part in this hole series.",
+ "signature": "System.Int32 Type(System.Int32 HoleSeriesWhichPart) {get;}",
+ "parameters": [
+  {
+   "name": "HoleSeriesWhichPart",
+   "type": "System.Int32",
+   "description": "Which part the hole series passes through as defined by swHoleSeriesWhichParts_e"
+  }
+ ],
+ "returns": "Type of fastener as defined by swWzdHoleStandardFastenerTypes_e",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "IHoleSeriesFeatureData2",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html"
+  }
+ ],
+ "related": []
 }

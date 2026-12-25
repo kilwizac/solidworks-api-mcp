@@ -3,25 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: InsertNewPart
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - assemblies
-  - core
-  - parts
-  - ui
-related: []
-keywords:
-  - insertnewpart
-  - iassemblydoc
-  - assembly
-  - doc
-  - insert
-  - new
-  - part
-  - void
+categories: [assemblies, core, parts, ui]
 ---
 
 # IAssemblyDoc.InsertNewPart
@@ -33,10 +18,3 @@ Obsolete. Superseded by IAssemblyDoc::InsertNewPart2.
 ```csharp
 void InsertNewPart()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,34 +3,10 @@ type: method
 interface: ICornerReliefFeatureData
 member: CollectAllCorners
 returns: System.Int32
-parameters:
-  -
-    name: ReliefType
-    type: System.Int32
-    description: Corner relief type as defined by swCornerReliefType_e
-  -
-    name: Corners
-    type: System.Object
-    description: Array of ISMCornerReliefData s
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - collectallcorners
-  - icornerrelieffeaturedata
-  - corner
-  - relief
-  - feature
-  - data
-  - collect
-  - all
-  - corners
-  - type
-  - int32
-  - object
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # ICornerReliefFeatureData.CollectAllCorners
@@ -40,18 +16,13 @@ Creates corners, all with the specified relief, in a selected sheet-metal body.
 ## Signature
 
 ```csharp
-System.Int32 CollectAllCorners( 
-   System.Int32
-ReliefType
-,
-   out System.Object
-Corners
-)
+System.Int32 CollectAllCorners(System.Int32 ReliefType, out System.Object Corners)
 ```
+
 ## Parameters
 
 - `ReliefType` (System.Int32): Corner relief type as defined by swCornerReliefType_e
-- `Corners` (System.Object): Array of ISMCornerReliefData s
+- `Corners` (System.Object): Array of ISMCornerReliefDatas
 
 ## Return Value
 
@@ -59,10 +30,12 @@ Error code as defined by swCornerReliefError_e
 
 ## Remarks
 
-Before calling this method, call
-ICornerReliefFeatureData::SetBodyScope
-.
+Before calling this method, call ICornerReliefFeatureData::SetBodyScope.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- ICornerReliefFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerReliefFeatureData)
+- [ICornerReliefFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerReliefFeatureData.html)

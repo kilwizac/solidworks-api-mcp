@@ -3,35 +3,11 @@ type: property
 interface: IWizardHoleFeatureData2
 member: CosmeticThreadType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - cosmetic
-  - threads
-  - see
-  - also
-  - icosmeticthreadfeaturedata
-  - icthread
-  - interfaces
-  - pipe
-  - tap
-  - holes
-  - isimpleholefeaturedata2
-  - iwizardholefeaturedata2
-  - cosmeticthreadtype
-  - wizard
-  - hole
-  - feature
-  - data2
-  - thread
-  - type
-  - int32
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData2.CosmeticThreadType
@@ -43,9 +19,6 @@ Gets or sets the type of cosmetic thread for this tap or pipe-tap Hole Wizard fe
 ```csharp
 System.Int32 CosmeticThreadType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -53,10 +26,12 @@ Type of cosmetic thread as defined in swWzdHoleCosmeticThreadTypes_e
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- IWizardHoleFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWizardHoleFeatureData2)
+- [IWizardHoleFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IWizardHoleFeatureData2.html)

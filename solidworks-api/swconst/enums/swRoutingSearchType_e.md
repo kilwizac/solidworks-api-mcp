@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRoutingSearchType_e
-description: Routing search types.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swRoutingSearchType_e

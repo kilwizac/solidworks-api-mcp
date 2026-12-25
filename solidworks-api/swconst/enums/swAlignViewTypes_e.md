@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAlignViewTypes_e
-description: View alignments.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swAlignViewTypes_e

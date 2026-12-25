@@ -3,23 +3,11 @@ type: property
 interface: IDrSection
 member: RandomizeScale
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IDrSection.ScaleHatchPattern
-keywords:
-  - randomizescale
-  - idrsection
-  - dr
-  - section
-  - randomize
-  - scale
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [drawings]
+readonly: false
 ---
 
 # IDrSection.RandomizeScale
@@ -31,9 +19,6 @@ Gets or sets whether to randomize the scale when auto hatching this section view
 ```csharp
 System.Boolean RandomizeScale {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,9 +26,11 @@ True to randomize the scale when auto hatching, false to not
 
 ## Remarks
 
-This property is valid only if
-IDrSectionView::GetAutoHatch
-is true.
+This property is valid only if IDrSectionView::GetAutoHatch is true.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## See Also
 

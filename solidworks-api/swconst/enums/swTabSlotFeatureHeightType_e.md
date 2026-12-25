@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTabSlotFeatureHeightType_e
-description: Types of tab height calculations in Tab and Slot groups.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTabSlotFeatureHeightType_e

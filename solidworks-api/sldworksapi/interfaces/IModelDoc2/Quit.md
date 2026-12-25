@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc2
 member: Quit
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - document
-  - quit
-  - imodeldoc2
-  - model
-  - doc2
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.Quit
@@ -30,16 +18,11 @@ Closes the active document without saving changes (see Remarks).
 ```csharp
 void Quit()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-This method is not available. Use
-ISldWorks::QuitDoc
-instead.
+This method is not available. Use ISldWorks::QuitDoc instead.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

@@ -3,20 +3,10 @@ type: property
 interface: ISketch
 member: IModelToSketchXform
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - imodeltosketchxform
-  - isketch
-  - sketch
-  - model
-  - xform
-  - double
+categories: [sketches]
 readonly: true
 ---
 
@@ -24,15 +14,10 @@ readonly: true
 
 Obsolete. Superseded by ISketch::ModelToSketchTransform.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Double IModelToSketchXform {get;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

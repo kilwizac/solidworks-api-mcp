@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: IShellFeatureData
-inherits: null
-description: Allows access to a shell feature.
-member_count: 15
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Direction
-  - FacesRemoved
-  - FacesRemovedCount
-  - GetMultipleThicknessAtIndex
-  - GetMultipleThicknessFacesCount
-  - IAccessSelections
-  - IGetFacesRemoved
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IShellFeatureData
 
 Allows access to a shell feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Direction`
-- `FacesRemoved`
-- `FacesRemovedCount`
-- `GetMultipleThicknessAtIndex`
-- `GetMultipleThicknessFacesCount`
-- `IAccessSelections`
-- `IGetFacesRemoved`
+- [Create Shell Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Shell_Feature_Data_Example_VB.htm)
+- [Create Shell Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Shell_Feature_Example_VBNET.htm)
+- [Create Shell Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Shell_Feature_Example_CSharp.htm)
+
+## See Also
+
+- `IModelDoc2.InsertFeatureShell`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

@@ -3,26 +3,10 @@ type: method
 interface: IRefPointFeatureData
 member: GetSelectionsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related:
-  - IRefPointFeatureData.ISetSelections
-  - IRefPointFeatureData.Selections
-keywords:
-  - getselectionscount
-  - irefpointfeaturedata
-  - ref
-  - point
-  - feature
-  - data
-  - selections
-  - count
-  - int32
+since_version: 2004 SP0
+categories: [features, selections]
 ---
 
 # IRefPointFeatureData.GetSelectionsCount
@@ -34,9 +18,6 @@ Gets the number of entities selected to use to create the reference point.
 ```csharp
 System.Int32 GetSelectionsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,9 +25,11 @@ Number of selected entities
 
 ## Remarks
 
-Call this method before calling
-IRefPointFeatureData::IGetSelections
-.
+Call this method before calling IRefPointFeatureData::IGetSelections.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

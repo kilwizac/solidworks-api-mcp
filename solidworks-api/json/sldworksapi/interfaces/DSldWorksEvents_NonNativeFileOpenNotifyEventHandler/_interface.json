@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_NonNativeFileOpenNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when non-native SOLIDWORKS files are opened.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_NonNativeFileOpenNotifyEventHandler",
-  "description": "Fired when non-native SOLIDWORKS files are opened.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_NonNativeFileOpenNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_NonNativeFileOpenNotifyEventHandler",
+ "description": "Fired when non-native SOLIDWORKS files are opened.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_NonNativeFileOpenNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Name of the opened file"
+  }
+ ],
+ "returns": "",
+ "remarks": "This event occurs after automatic healing if it is enabled. To enable automatic healing, set swImportAutoRunImportDiagnosticsPersist and swImportAutoRunImportDiagnostics to True. See swUserPreferenceToggle_e, Import for details about these two enumerators.\n\nThe file types handled include files with these extensions: .dxf, .dwg, .igs, .sat, .step, .vda, .wrl, and .dll.\n\nOn receiving this event, you can call ISldWorks::ActiveDoc or ISldWorks::IActiveDoc2 to get the active IModelDoc2 pointer.\n\nIn an environment when multiple applications are simultaneously loaded and have access to the SOLIDWORKS application through its APIs, exercise caution when this notification is processed. The active IModelDoc2 may not be the one that corresponds to the FileName argument. For example, this can occur when one of the translator DLL's receives this event and picks up the non-native file and generates a new SOLIDWORKS document. This could happen prior to your application receiving this event.\n\nIf developing a C++ application, use swAppNonNativeFileOpenNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

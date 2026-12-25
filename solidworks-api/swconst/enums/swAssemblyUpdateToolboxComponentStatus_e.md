@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAssemblyUpdateToolboxComponentStatus_e
-description: Status of updating SOLIDWORKS Toolbox components in assemblies using the current information in Toolbox Settings.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swAssemblyUpdateToolboxComponentStatus_e

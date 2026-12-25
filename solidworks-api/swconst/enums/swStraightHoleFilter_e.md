@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStraightHoleFilter_e
-description: Filters for straight hole elements that use the PEM standard in Advanced Holes.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swStraightHoleFilter_e

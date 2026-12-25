@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAssemblyDeleteOptions_e
-description: Assembly delete options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swAssemblyDeleteOptions_e

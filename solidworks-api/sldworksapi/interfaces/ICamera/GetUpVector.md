@@ -3,21 +3,10 @@ type: method
 interface: ICamera
 member: GetUpVector
 returns: MathVector
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.GetViewVector
-keywords:
-  - getupvector
-  - icamera
-  - camera
-  - up
-  - vector
-  - math
+since_version: 2006 SP0
+categories: [features]
 ---
 
 # ICamera.GetUpVector
@@ -29,13 +18,14 @@ Gets the camera's up direction.
 ```csharp
 MathVector GetUpVector()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Point to IMathVector object
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

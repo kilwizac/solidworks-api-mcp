@@ -3,22 +3,10 @@ type: method
 interface: IMacroFeatureData
 member: GetBaseName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getbasename
-  - imacrofeaturedata
-  - macro
-  - feature
-  - data
-  - base
-  - name
-  - string
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IMacroFeatureData.GetBaseName
@@ -30,10 +18,11 @@ Gets the name of the base feature for this macro feature.
 ```csharp
 System.String GetBaseName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of the base feature
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

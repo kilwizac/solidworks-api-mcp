@@ -3,27 +3,10 @@ type: method
 interface: IView
 member: SetLightweightToResolved
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.IsLightweight
-  - IView.SetResolvedToLightweight
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - lightweight
-  - view
-  - setlightweighttoresolved
-  - resolved
-  - void
+since_version: 2005 SP0
+categories: [drawings, ui]
 ---
 
 # IView.SetLightweightToResolved
@@ -35,13 +18,10 @@ Changes the drawing view from lightweight to resolved.
 ```csharp
 void SetLightweightToResolved()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

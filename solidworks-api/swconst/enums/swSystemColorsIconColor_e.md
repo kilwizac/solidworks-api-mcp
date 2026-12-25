@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSystemColorsIconColor_e
-description: System icon colors.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSystemColorsIconColor_e

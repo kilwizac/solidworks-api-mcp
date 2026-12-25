@@ -3,24 +3,11 @@ type: property
 interface: IThickenFeatureData
 member: ThicknessSide
 returns: System.Int16
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IThickenFeatureData.Thickness
-keywords:
-  - thicknessside
-  - ithickenfeaturedata
-  - thicken
-  - feature
-  - data
-  - thickness
-  - side
-  - int16
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IThickenFeatureData.ThicknessSide
@@ -32,17 +19,18 @@ Gets or sets which side to apply thickness.
 ```csharp
 System.Int16 ThicknessSide {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Side thickness type as defined in swThickenThicknessType_e
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- IThickenFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThickenFeatureData)
+- [IThickenFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThickenFeatureData.html)
 
 ## See Also
 

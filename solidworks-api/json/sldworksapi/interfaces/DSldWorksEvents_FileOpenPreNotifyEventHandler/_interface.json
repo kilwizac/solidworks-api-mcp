@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_FileOpenPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program of a\nFileOpenNotify2\nevent.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_FileOpenPreNotifyEventHandler",
-  "description": "Pre-notifies the user program of a\nFileOpenNotify2\nevent.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_FileOpenPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP4",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_FileOpenPreNotifyEventHandler",
+ "description": "Pre-notifies the user program of a FileOpenNotify2 event.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_FileOpenPreNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Full path and name of file to open"
+  }
+ ],
+ "returns": "",
+ "remarks": "This event is only fired when opening these SOLIDWORKS files: parts, drawings, and assemblies. It is not fired when opening files like templates, translator files, and so on.\n\nThis event is fired before SOLIDWORKS begins loading the file. A SOLIDWORKS file can be opened in many ways; for example, File, Open in the user interface, ISldWorks::OpenDoc6 in the API, Load Model from a Detached drawing, Lightweight component being resolved, and so on. This event is fired in all of these cases.\n\nIf you want to allow SOLIDWORKS to open the file, return S_OK (or 0) from the handler. If you do not want to allow SOLIDWORKS to open the file, return S_false (or any code other than S_OK) from the handler.\n\nThe event that occurs after this event is DocumentLoadNotify.\n\nIf developing a C++ application, use swAppFileOpenPreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

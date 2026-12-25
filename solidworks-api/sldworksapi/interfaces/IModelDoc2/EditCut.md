@@ -3,35 +3,10 @@ type: method
 interface: IModelDoc2
 member: EditCut
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.EditCopy
-  - IModelDoc2.EditDelete
-  - IModelDoc2.Paste
-keywords:
-  - cut
-  - selection
-  - see
-  - also
-  - iselectionmgr
-  - editcut
-  - imodeldoc2
-  - model
-  - doc2
-  - edit
-  - void
-  - paste
-  - sketch
-  - vb
-  - net
-  - vba
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.EditCut
@@ -43,19 +18,16 @@ Cuts the currently selected items and places them on the Microsoft Windows Clipb
 ```csharp
 void EditCut()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Cut and Paste Sketch (C#) (Cut_and_Paste_Sketch_Example_CSharp.htm)
-- Cut and Paste Sketch (VB.NET) (Cut_and_Paste_Sketch_Example_VBNET.htm)
-- Cut and Paste Sketch (VBA) (Cut_and_Paste_Sketch_Example_VB.htm)
+- [Cut and Paste Sketch (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_and_Paste_Sketch_Example_CSharp.htm)
+- [Cut and Paste Sketch (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_and_Paste_Sketch_Example_VBNET.htm)
+- [Cut and Paste Sketch (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_and_Paste_Sketch_Example_VB.htm)
 
 ## See Also
 

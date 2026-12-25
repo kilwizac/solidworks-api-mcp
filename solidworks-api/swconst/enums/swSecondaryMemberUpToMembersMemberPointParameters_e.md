@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSecondaryMemberUpToMembersMemberPointParameters_e
-description: Point parameters for structure system secondary up-to members.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSecondaryMemberUpToMembersMemberPointParameters_e

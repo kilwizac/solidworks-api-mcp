@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTrimToolMemberObjectType_e
-description: Structure system complex corner treatment trim tools.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swTrimToolMemberObjectType_e

@@ -3,24 +3,10 @@ type: method
 interface: IDrawingComponent
 member: IsRoot
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - isroot
-  - idrawingcomponent
-  - drawing
-  - component
-  - root
-  - boolean
-  - components
-  - properties
-  - view
-  - vba
+since_version: 2004 SP0
+categories: [drawings]
 ---
 
 # IDrawingComponent.IsRoot
@@ -32,9 +18,6 @@ Gets whether this is the root drawing component.
 ```csharp
 System.Boolean IsRoot()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,6 +27,10 @@ True if this component is the root drawing component, false if not
 
 This method assists with traversal.
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Components' Properties in Drawing View (VBA) (Get_Components_Properties_in_Drawing_View_Example_VB.htm)
+- [Get Components' Properties in Drawing View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_Properties_in_Drawing_View_Example_VB.htm)

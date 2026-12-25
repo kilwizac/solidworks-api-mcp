@@ -3,21 +3,11 @@ type: property
 interface: IRibFeatureData
 member: Thickness
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - thickness
-  - iribfeaturedata
-  - rib
-  - feature
-  - data
-  - double
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IRibFeatureData.Thickness
@@ -29,10 +19,3 @@ Obsolete. Superseded by IRibFeatureData2::Thickness.
 ```csharp
 System.Double Thickness {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

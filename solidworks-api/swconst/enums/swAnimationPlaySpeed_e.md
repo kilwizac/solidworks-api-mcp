@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAnimationPlaySpeed_e
-description: Speeds to play animations.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swAnimationPlaySpeed_e

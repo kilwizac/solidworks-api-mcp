@@ -3,23 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reversedirection
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.ReverseDirection
@@ -31,9 +19,6 @@ Gets or sets whether to reverse the direction of the Blind or Revolutions end co
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,11 +26,13 @@ True to reverse the direction of the Blind or Revolutions end condition, false t
 
 ## Remarks
 
-This property is valid only if
-IThreadFeatureData::EndCondition
-is set to
-swThreadEndCondition_e
-:
-swThreadEndCondition_Blind
+This property is valid only if IThreadFeatureData::EndCondition is set to swThreadEndCondition_e:
+- swThreadEndCondition_Blind
+
 - or -
-swThreadEndCondition_Revolutions.
+
+- swThreadEndCondition_Revolutions.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later

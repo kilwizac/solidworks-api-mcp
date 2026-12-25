@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swQuadant_e
-description: Angular dimension types
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swQuadant_e

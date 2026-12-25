@@ -3,39 +3,10 @@ type: method
 interface: IConfigurationManager
 member: SortConfigurationTree
 returns: void
-parameters:
-  -
-    name: InSelType
-    type: System.Int32
-    description: Order in which to list configurations in the ConfigurationManager as defined in swConfigTreeSortType_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - reorder
-  - configurations
-  - configuration
-  - see
-  - also
-  - iconfiguration
-  - configurationmanager
-  - sortconfigurationtree
-  - iconfigurationmanager
-  - manager
-  - sort
-  - tree
-  - sel
-  - type
-  - int32
-  - void
-  - specify
-  - order
-  - vb
-  - net
-  - vba
+since_version: 2017 SP0
+categories: [documents]
 ---
 
 # IConfigurationManager.SortConfigurationTree
@@ -45,21 +16,19 @@ Specifies the order in which to list configurations in the ConfigurationManager.
 ## Signature
 
 ```csharp
-void SortConfigurationTree( 
-   System.Int32
-InSelType
-)
+void SortConfigurationTree(System.Int32 InSelType)
 ```
+
 ## Parameters
 
 - `InSelType` (System.Int32): Order in which to list configurations in the ConfigurationManager as defined in swConfigTreeSortType_e
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- Specify Order of Configurations (C#) (Specify_Order_of_Configurations_Example_CSharp.htm)
-- Specify Order of Configurations (VB.NET) (Specify_Order_of_Configurations_Example_VBNET.htm)
-- Specify Order of Configurations (VBA) (Specify_Order_of_Configurations_Example_VB.htm)
+- [Specify Order of Configurations (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Specify_Order_of_Configurations_Example_CSharp.htm)
+- [Specify Order of Configurations (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Specify_Order_of_Configurations_Example_VBNET.htm)
+- [Specify Order of Configurations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Specify_Order_of_Configurations_Example_VB.htm)

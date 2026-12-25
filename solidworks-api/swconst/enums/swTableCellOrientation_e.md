@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTableCellOrientation_e
-description: Orientations of text in table cells.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swTableCellOrientation_e

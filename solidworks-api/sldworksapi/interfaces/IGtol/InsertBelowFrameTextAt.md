@@ -3,42 +3,10 @@ type: method
 interface: IGtol
 member: InsertBelowFrameTextAt
 returns: System.Boolean
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: 1-based index where to insert the line of Text in the below frame
-  -
-    name: Text
-    type: System.String
-    description: Text to insert
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.DeleteBelowFrameTextAt
-  - IGtol.GetBelowFrameTextAt
-  - IGtol.GetBelowFrameTextLineCount
-  - IGtol.SetBelowFrameTextAt
-keywords:
-  - frame
-  - see
-  - also
-  - iframe
-  - geometric
-  - tolerancing
-  - insertbelowframetextat
-  - igtol
-  - gtol
-  - insert
-  - below
-  - text
-  - index
-  - int32
-  - string
-  - boolean
+since_version: 2018 SP0
+categories: [dimensions]
 ---
 
 # IGtol.InsertBelowFrameTextAt
@@ -48,14 +16,9 @@ Inserts the specified text at the specified line index in the below frame of thi
 ## Signature
 
 ```csharp
-System.Boolean InsertBelowFrameTextAt( 
-   System.Int32
-Index
-,
-   System.String
-Text
-)
+System.Boolean InsertBelowFrameTextAt(System.Int32 Index, System.String Text)
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): 1-based index where to insert the line of Text in the below frame
@@ -65,9 +28,13 @@ Text
 
 True if text line successfully inserted, false if not
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IGTol (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtol)
+- [IGTol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtol.html)
 
 ## See Also
 

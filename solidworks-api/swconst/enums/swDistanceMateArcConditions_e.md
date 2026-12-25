@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDistanceMateArcConditions_e
-description: Arc conditions for cylindrical distance mates.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swDistanceMateArcConditions_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSetRouteFixedLengthError_e
-description: Routing fixed-length errors.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swSetRouteFixedLengthError_e

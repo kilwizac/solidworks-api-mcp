@@ -1,37 +1,69 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDrawingDoc",
-    "inherits": null,
-    "description": "Allows access to functions that perform drawing operations.",
-    "member_count": 274,
-    "docset": "sldworksapi",
-    "categories": [
-      "core",
-      "drawings",
-      "ui"
-    ],
-    "common_members": [
-      "ActivateSheet",
-      "ActivateView",
-      "ActiveDrawingView",
-      "AddCenterMark",
-      "AddChamferDim",
-      "AddHoleCallout",
-      "AddHoleCallout2",
-      "AddLineStyle"
-    ]
-  },
-  "title": "IDrawingDoc",
-  "description": "Allows access to functions that perform drawing operations.",
-  "common_members": [
-    "ActivateSheet",
-    "ActivateView",
-    "ActiveDrawingView",
-    "AddCenterMark",
-    "AddChamferDim",
-    "AddHoleCallout",
-    "AddHoleCallout2",
-    "AddLineStyle"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDrawingDoc",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "core",
+   "drawings",
+   "ui"
   ]
+ },
+ "title": "IDrawingDoc",
+ "description": "Allows access to functions that perform drawing operations.",
+ "remarks": "Creating, aligning, and accessing drawing views are a few of the functions you find on the IDrawingDoc object.\n\nThe SOLIDWORKS API also includes functions that are common to all document types. For example, determining the file name associated with a document is a common operation. The SOLIDWORKS API uses the IModelDoc2 object to expose common document-level functions.\n\nEvents are implemented with delegates in the Microsoft .NET Framework. See the Overview topic for a list of delegates for this interface.",
+ "examples": [
+  {
+   "title": "Copy and Paste Drawing Sheet (C#)",
+   "href": "Copy_and_Paste_Drawing_Sheet_Example_CSharp.htm"
+  },
+  {
+   "title": "Copy and Paste Drawing Sheet (VB.NET)",
+   "href": "Copy_and_Paste_Drawing_Sheet_Example_VBNET.htm"
+  },
+  {
+   "title": "Copy and Paste Drawing Sheet (VBA)",
+   "href": "Copy_and_Paste_Drawing_Sheet_Example_VB.htm"
+  },
+  {
+   "title": "Manage Drawing Document Line Styles (C#)",
+   "href": "Manage_Drawing_Document_Line_Styles_Example_CSharp.htm"
+  },
+  {
+   "title": "Manage Drawing Document Line Styles (VB.NET)",
+   "href": "Manage_Drawing_Document_Line_Styles_Example_VBNET.htm"
+  },
+  {
+   "title": "Manage Drawing Document Line Styles (VBA)",
+   "href": "Manage_Drawing_Document_Line_Styles_Example_VB.htm"
+  },
+  {
+   "title": "Activate Each View on Current Sheet (VBA)",
+   "href": "Activate_Each_View_on_Current_Sheet_Example_VB.htm"
+  },
+  {
+   "title": "Insert Spline in Drawing (C++)",
+   "href": "Insert_Spline_in_Drawing_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Get Notes from New or Existing Title Block (C#)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Notes from New or Existing Title Block (VB.NET)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Notes from New or Existing Title Block (VBA)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_VB.htm"
+  },
+  {
+   "title": "Insert Revision Cloud into a Drawing (VBA)",
+   "href": "Insert_Revision_Cloud_into_Drawing_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

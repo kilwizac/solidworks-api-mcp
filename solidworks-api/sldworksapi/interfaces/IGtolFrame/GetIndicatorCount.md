@@ -3,21 +3,10 @@ type: method
 interface: IGtolFrame
 member: GetIndicatorCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getindicatorcount
-  - igtolframe
-  - gtol
-  - frame
-  - indicator
-  - count
-  - int32
+since_version: 2023 SP0
+categories: [dimensions]
 ---
 
 # IGtolFrame.GetIndicatorCount
@@ -29,9 +18,6 @@ Gets the number of indicators in this Gtol frame.
 ```csharp
 System.Int32 GetIndicatorCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,10 +26,14 @@ Number of indicators in this Gtol frame
 ## Remarks
 
 Use this method to determine IndicatorIndex parameters before calling:
-IGtolFrame::DeleteIndicator
-IGtolFrame::GetIndicator
-IGtolFrame::SetIndicator
+- IGtolFrame::DeleteIndicator
+- IGtolFrame::GetIndicator
+- IGtolFrame::SetIndicator
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- IGtolFrame (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame)
+- [IGtolFrame](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html)

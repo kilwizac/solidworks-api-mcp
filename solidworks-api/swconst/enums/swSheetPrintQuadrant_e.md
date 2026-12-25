@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSheetPrintQuadrant_e
-description: Quadrant options to print in TIFF format a high quality (zoomed) image of a drawing sheet. Used for machine learning and pixel compare tests.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swSheetPrintQuadrant_e

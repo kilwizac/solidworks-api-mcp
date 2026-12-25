@@ -3,25 +3,10 @@ type: method
 interface: ITaskpaneView
 member: IsActiveTab
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - isactivetab
-  - itaskpaneview
-  - taskpane
-  - view
-  - active
-  - tab
-  - boolean
-  - create
-  - task
-  - pane
-  - add
+since_version: 2024 SP2
+categories: [ui]
 ---
 
 # ITaskpaneView.IsActiveTab
@@ -33,14 +18,15 @@ Gets whether this Task Pane view is active.
 ```csharp
 System.Boolean IsActiveTab()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this Task Pane view is active, false if not
 
+## Availability
+
+SOLIDWORKS 2024 SP2 and later
+
 ## Examples
 
-- Create Task Pane View Add-in (C#) (Create_TaskPaneView_Add-in_Example_CSharp.htm)
+- [Create Task Pane View Add-in (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_TaskPaneView_Add-in_Example_CSharp.htm)

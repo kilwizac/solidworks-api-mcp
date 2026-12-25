@@ -3,26 +3,10 @@ type: method
 interface: ITabAndSlotFeatureData
 member: SelectionAddNewGroup
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related: []
-keywords:
-  - selectionaddnewgroup
-  - itabandslotfeaturedata
-  - tab
-  - slot
-  - feature
-  - data
-  - selection
-  - add
-  - new
-  - group
-  - object
+since_version: 2019 SP0
+categories: [features, selections]
 ---
 
 # ITabAndSlotFeatureData.SelectionAddNewGroup
@@ -34,14 +18,15 @@ Adds a Tab and Slot group.
 ```csharp
 System.Object SelectionAddNewGroup()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 ITabAndSlotGroupData
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- ITabAndSlotFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITabAndSlotFeatureData)
+- [ITabAndSlotFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITabAndSlotFeatureData.html)

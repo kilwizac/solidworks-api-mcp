@@ -2,21 +2,11 @@
 type: method
 interface: IBody
 member: IGetExcessBodyArray
-returns: System.Intptr
-parameters: []
+returns: System.IntPtr
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - igetexcessbodyarray
-  - ibody
-  - body
-  - excess
-  - array
-  - intptr
+categories: [geometry]
 ---
 
 # IBody.IGetExcessBodyArray
@@ -28,10 +18,3 @@ Obsolete. Superseded by IBody2::IGetExcessBodyArray.
 ```csharp
 System.IntPtr IGetExcessBodyArray()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

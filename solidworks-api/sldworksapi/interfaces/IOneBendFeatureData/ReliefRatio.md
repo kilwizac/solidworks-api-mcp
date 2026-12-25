@@ -3,31 +3,11 @@ type: property
 interface: IOneBendFeatureData
 member: ReliefRatio
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IOneBendFeatureData.ReliefDepth
-  - IOneBendFeatureData.ReliefWidth
-  - IOneBendFeatureData.UseAutoRelief
-  - IOneBendFeatureData.UseDefaultBendRelief
-  - IOneBendFeatureData.UseReliefRatio
-keywords:
-  - bends
-  - reliefs
-  - reliefratio
-  - ionebendfeaturedata
-  - one
-  - bend
-  - feature
-  - data
-  - relief
-  - ratio
-  - double
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IOneBendFeatureData.ReliefRatio
@@ -39,13 +19,14 @@ Gets and sets the relief ratio for the one bend feature.
 ```csharp
 System.Double ReliefRatio {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Relief ratio
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

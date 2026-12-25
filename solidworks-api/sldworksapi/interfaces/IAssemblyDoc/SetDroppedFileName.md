@@ -3,36 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: SetDroppedFileName
 returns: System.Boolean
-parameters:
-  -
-    name: FileName
-    type: System.String
-    description: Name of the file to use for the rest of the drop process
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - file-io
-  - ui
-related:
-  - DAssemblyDocEvents_FileDropPreNotifyEventHandler
-  - IAssemblyDoc.GetDroppedAtEntity
-  - IAssemblyDoc.SetDroppedFileConfigName
-  - IAssemblyDoc.SetDroppedFileFeatureName
-  - IPartDoc.SetDroppedFileName
-keywords:
-  - files
-  - dropped
-  - setdroppedfilename
-  - iassemblydoc
-  - assembly
-  - doc
-  - file
-  - name
-  - string
-  - boolean
+since_version: 2001Plus SP0
+categories: [assemblies, core, file-io, ui]
 ---
 
 # IAssemblyDoc.SetDroppedFileName
@@ -42,11 +16,9 @@ Sets the new file name for a recently dropped file.
 ## Signature
 
 ```csharp
-System.Boolean SetDroppedFileName( 
-   System.String
-FileName
-)
+System.Boolean SetDroppedFileName(System.String FileName)
 ```
+
 ## Parameters
 
 - `FileName` (System.String): Name of the file to use for the rest of the drop process
@@ -55,10 +27,14 @@ FileName
 
 True if name is set, false if not
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
-- `DAssemblyDocEvents_FileDropPreNotifyEventHandler`
 - `IAssemblyDoc.GetDroppedAtEntity`
 - `IAssemblyDoc.SetDroppedFileConfigName`
 - `IAssemblyDoc.SetDroppedFileFeatureName`
+- `DAssemblyDocEvents_FileDropPreNotifyEventHandler`
 - `IPartDoc.SetDroppedFileName`

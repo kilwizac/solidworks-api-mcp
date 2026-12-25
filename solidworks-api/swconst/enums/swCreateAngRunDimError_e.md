@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCreateAngRunDimError_e
-description: Statuses when inserting an angular running dimension.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swCreateAngRunDimError_e

@@ -1,0 +1,18 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "SOLIDWORKS Partner Program",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "SOLIDWORKS Partner Program",
+ "body": "As of SOLIDWORKS 2021, SOLIDWORKS Partners must register their products with the SOLIDWORKS Partner Program. The SOLIDWORKS Partner Program team, in turn, provides license keys and a sample add-in that registered SOLIDWORKS Partners can modify to create their add-ins. The sample add-in:\n- Implements both ISwAddin and ISwPEManager.\n- Employs an ISwPEClassFactory callback object that allows the add-in to transfer a license key to SOLIDWORKS Design for entitlement verification and receive back an ISwPEToken object.\n\nLicense keys provide better quality and security and may be extended in the future to afford SOLIDWORKS Partners special entitlements.\n\nSOLIDWORKS Partners can obtain more information from the SOLIDWORKS Partner Team by emailing SOLIDWORKS.PartnerProgram@3ds.com.\n\nDuring the load of the partner's add-in, SOLIDWORKS Design uses the partner's license key to verify entitlement and determine how to display the partner's add-in in the Tools > Add-Ins dialog:\n\nPartner Gold Add-ins\n\nPartner Solution Add-ins\n\nOther Add-ins - Unregistered add-ins\n\n## For SOLIDWORKS Design Desktop...\n\nSOLIDWORKS Design lists the registered partner add-in under Partner Gold Add-ins or Partner Solution Add-ins according to its verified entitlement. If the entitlement type in the license key does not match the current registry value, SOLIDWORKS Design still lists the add-in according to the entitlement in the license key. The registry is updated with the entitlement in the license key. To see the add-in listed under its proper entitlement, re-open Tools > Add-Ins.\n\n- or -\n\nSOLIDWORKS Design lists the add-in under Other Add-ins because:\n- The add-in does not send a license key back to SOLIDWORKS Design at load time.\n- The add-in does not implement ISwPEManager.\n- The license key passed its expiration date.\n- One or more license key tokens do not match corresponding values in the registry (add-in GUID, add-in name, or SOLIDWORKS version).\n\n## For SOLIDWORKS Design connected to the 3DEXPERIENCE platform...\n\nSOLIDWORKS Design lists the partner add-in under Partner Gold Add-ins or Partner Solution Add-ins according to its verified entitlement. If the entitlement type in the license key does not match the current registry value, SOLIDWORKS Design still lists the add-in according to the entitlement in the license key. The registry is updated with the entitlement in the license key. To see the add-in listed under its proper entitlement, re-open Tools > Add-ins.\n\n- or -\n\nSOLIDWORKS Design lists the add-in under Other Addin-ins if the add-in does not implement ISwPEManager or the add-in does not send a license key to SOLIDWORKS Design. In either case, the SOLIDWORKS Partner may be in violation of its partner agreement with SOLIDWORKS.\n\n- or -\n\nSOLIDWORKS Design lists the add-in under Other Add-ins but does not load it (unchecked) because:\n- The license key passed its expiration date, or the license key is not valid for the current release of SOLIDWORKS Design.\n- One or more license key tokens do not match corresponding values in the registry (add-in GUID, add-in name, or SOLIDWORKS version).",
+ "members": [
+  "ISwAddin",
+  "ISwPEManager",
+  "ISwPEClassFactory",
+  "ISwPEToken"
+ ],
+ "related": []
+}

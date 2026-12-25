@@ -3,24 +3,10 @@ type: method
 interface: IDerivedPartFeatureData
 member: GetModelDoc
 returns: ModelDoc2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - getmodeldoc
-  - iderivedpartfeaturedata
-  - derived
-  - part
-  - feature
-  - data
-  - model
-  - doc
-  - doc2
+since_version: 2008 SP0
+categories: [features, parts]
 ---
 
 # IDerivedPartFeatureData.GetModelDoc
@@ -32,10 +18,11 @@ Gets the model document from which this part was derived (i.e., the base model d
 ```csharp
 ModelDoc2 GetModelDoc()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Base model document
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

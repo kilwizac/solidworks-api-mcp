@@ -3,27 +3,11 @@ type: property
 interface: ICurveDrivenPatternFeatureData
 member: PatternFeatureArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICurveDrivenPatternFeatureData.GetPatternFeatureCount
-  - ICurveDrivenPatternFeatureData.IGetPatternFeatureArray
-  - ICurveDrivenPatternFeatureData.ISetPatternFeatureArray
-keywords:
-  - patternfeaturearray
-  - icurvedrivenpatternfeaturedata
-  - curve
-  - driven
-  - pattern
-  - feature
-  - data
-  - array
-  - object
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ICurveDrivenPatternFeatureData.PatternFeatureArray
@@ -35,9 +19,6 @@ Gets or sets the list of features to include in this curve-driven feature patter
 ```csharp
 System.Object PatternFeatureArray {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,12 +26,13 @@ Array of features
 
 ## Remarks
 
-This property is valid only if
-ICurveDrivenPatternFeatureData::BodyPattern
-is false.
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+This property is valid only if ICurveDrivenPatternFeatureData::BodyPattern is false.
+
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

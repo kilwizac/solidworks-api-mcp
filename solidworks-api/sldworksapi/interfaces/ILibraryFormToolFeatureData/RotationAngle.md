@@ -3,25 +3,11 @@ type: property
 interface: ILibraryFormToolFeatureData
 member: RotationAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - rotationangle
-  - ilibraryformtoolfeaturedata
-  - library
-  - form
-  - tool
-  - feature
-  - data
-  - rotation
-  - angle
-  - double
-readonly: null
+since_version: 2025 SP2
+categories: [features]
+readonly: false
 ---
 
 # ILibraryFormToolFeatureData.RotationAngle
@@ -33,14 +19,15 @@ Gets or sets the rotation angle of this forming tool.
 ```csharp
 System.Double RotationAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Rotation angle
 
+## Availability
+
+SOLIDWORKS 2025 SP2 and later
+
 ## Examples
 
-- ILibraryFormToolFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILibraryFormToolFeatureData)
+- [ILibraryFormToolFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILibraryFormToolFeatureData.html)

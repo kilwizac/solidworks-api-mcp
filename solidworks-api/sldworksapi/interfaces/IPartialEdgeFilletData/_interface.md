@@ -1,36 +1,30 @@
 ---
 type: interface
 interface: IPartialEdgeFilletData
-inherits: null
-description: Allows access to partial fillet/chamfer properties.
-member_count: 12
 docset: sldworksapi
-categories:
-  - features
-  - geometry
-  - parts
-common_members:
-  - AlongEdgeDirection
-  - DistanceOffsetEnd
-  - DistanceOffsetStart
-  - EndCondition
-  - PercentOffsetEnd
-  - PercentOffsetStart
-  - ReferenceOffsetEnd
-  - ReferenceOffsetEndType
+deprecated: false
+since_version: 2020 SP0
+categories: [features, geometry, parts]
 ---
 
 # IPartialEdgeFilletData
 
 Allows access to partial fillet/chamfer properties.
 
-## Common Members
+## Remarks
 
-- `AlongEdgeDirection`
-- `DistanceOffsetEnd`
-- `DistanceOffsetStart`
-- `EndCondition`
-- `PercentOffsetEnd`
-- `PercentOffsetStart`
-- `ReferenceOffsetEnd`
-- `ReferenceOffsetEndType`
+Use IFeature.GetErrorCode2 after creating the partial edge fillet feature to see if anything is wrong with the new feature.
+
+For more information, see the Partial Edge Parameters section of the Constant Size Fillets topic in the SOLIDWORKS Design user-interface help.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
+## Examples
+
+- [Create Partial Chamfer (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Partial_Chamfer_Example_CSharp.htm)
+
+## Accessors
+
+- `ISimpleFilletFeatureData2.GetPartialEdgeFilletData`

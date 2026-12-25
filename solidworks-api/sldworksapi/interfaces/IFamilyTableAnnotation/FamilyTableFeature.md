@@ -3,22 +3,10 @@ type: property
 interface: IFamilyTableAnnotation
 member: FamilyTableFeature
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-related: []
-keywords:
-  - familytablefeature
-  - ifamilytableannotation
-  - family
-  - table
-  - annotation
-  - feature
-  - object
+since_version: 2026 SP0
+categories: [dimensions, features]
 readonly: true
 ---
 
@@ -31,10 +19,11 @@ Gets the family table feature for this annotation.
 ```csharp
 System.Object FamilyTableFeature {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFamilyTableFeature
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

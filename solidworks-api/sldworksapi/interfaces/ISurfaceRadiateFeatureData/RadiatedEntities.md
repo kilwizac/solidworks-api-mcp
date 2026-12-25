@@ -3,27 +3,11 @@ type: property
 interface: ISurfaceRadiateFeatureData
 member: RadiatedEntities
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfaceRadiateFeatureData.GetRadiatedEntitiesCount
-  - ISurfaceRadiateFeatureData.IGetRadiatedEntities
-  - ISurfaceRadiateFeatureData.ISetRadiatedEntities
-keywords:
-  - radiatedentities
-  - isurfaceradiatefeaturedata
-  - surface
-  - radiate
-  - feature
-  - data
-  - radiated
-  - entities
-  - object
-readonly: null
+since_version: 2001Plus SP2
+categories: [features]
+readonly: false
 ---
 
 # ISurfaceRadiateFeatureData.RadiatedEntities
@@ -35,9 +19,6 @@ Gets or sets the radiated entities for this surface radiate feature.
 ```csharp
 System.Object RadiatedEntities {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,13 +26,15 @@ Array of radiated entities
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
 
 ## Examples
 
-- ISurfaceRadiateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData)
+- [ISurfaceRadiateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData.html)
 
 ## See Also
 

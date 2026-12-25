@@ -1,0 +1,72 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwColorContour1",
+  "member": "Value",
+  "returns": "System.Int32",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2010 SP5",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwColorContour1.Value",
+ "description": "Gets the value that is associated with the specified location on the model.",
+ "signature": "System.Int32 Value(System.Object face, System.Single vertex_x, System.Single vertex_y, System.Single vertex_z, System.Single normal_x, System.Single normal_y, System.Single normal_z, out System.Double Value)",
+ "parameters": [
+  {
+   "name": "face",
+   "type": "System.Object",
+   "description": "Face to color"
+  },
+  {
+   "name": "vertex_x",
+   "type": "System.Single",
+   "description": "X coordinate of vertex to color"
+  },
+  {
+   "name": "vertex_y",
+   "type": "System.Single",
+   "description": "Y coordinate of vertex to color"
+  },
+  {
+   "name": "vertex_z",
+   "type": "System.Single",
+   "description": "Z coordinate of vertex to color"
+  },
+  {
+   "name": "normal_x",
+   "type": "System.Single",
+   "description": "X coordinate of normal to color"
+  },
+  {
+   "name": "normal_y",
+   "type": "System.Single",
+   "description": "Y coordinate of normal to color"
+  },
+  {
+   "name": "normal_z",
+   "type": "System.Single",
+   "description": "Z coordinate of normal to color"
+  },
+  {
+   "name": "Value",
+   "type": "System.Double",
+   "description": "Function of the specified face or coordinates of the model (see Remarks)"
+  }
+ ],
+ "returns": "Not used",
+ "remarks": "When you implement this method, you need to populate the Value output parameter. Value can be a function of the specified coordinates or the properties of the face. By default Value is the input parameter for ISwColorContour1::Color and ISwColorContour1::DisplayString.\n\nIn VB.NET implementations, you need to change the name of the Value output parameter to avoid a compiler error. When you change the name, use the same name for the input parameters of your ISwColorContour1::Color and ISwColorContour1::DisplayString implementations.",
+ "examples": [
+  {
+   "title": "Custom Colorize a Model Example (C#)",
+   "href": "Custom_Colorize_a_Model_Example_CSharp.htm"
+  },
+  {
+   "title": "Custom Colorize a Model Example (VB.NET)",
+   "href": "Custom_Colorize_a_Model_Example_VBNET.htm"
+  }
+ ],
+ "related": []
+}

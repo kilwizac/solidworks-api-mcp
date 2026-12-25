@@ -3,38 +3,11 @@ type: property
 interface: IAssemblyDoc
 member: LargeDesignReviewTransparencyLevelDynamic
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - IAssemblyDoc.LargeDesignReviewTransparencyLevel
-  - IAssemblyDoc.LargeDesignReviewTransparencyLevelEnabled
-keywords:
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - large
-  - design
-  - review
-  - mode
-  - largedesignreviewtransparencyleveldynamic
-  - assembly
-  - doc
-  - transparency
-  - level
-  - dynamic
-  - boolean
-  - components
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2013 SP0
+categories: [assemblies, core, ui]
+readonly: false
 ---
 
 # IAssemblyDoc.LargeDesignReviewTransparencyLevelDynamic
@@ -46,9 +19,6 @@ Gets or sets whether to dynamically modify the transparency level of unmodified 
 ```csharp
 System.Boolean LargeDesignReviewTransparencyLevelDynamic {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -57,15 +27,18 @@ True to dynamically modify the transparency level of unmodified components in th
 ## Remarks
 
 This property is valid only when the assembly is opened in Large Design Review mode, and one or more of its components have been modified. When this property is enabled, modified components are opaque, and unmodified components change transparency as the transparency level slider moves.
-The Filter Modified Components PropertyManager page appears when you click
-Filter Modified Components
-on the Large Design Review toolbar.
+
+The Filter Modified Components PropertyManager page appears when you click Filter Modified Components on the Large Design Review toolbar.
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
 
 ## Examples
 
-- Set Transparency of Components in Large Design Review (C#) (Set_Transparency_of_Components_LDR_Mode_Example_CSharp.htm)
-- Set Transparency of Components in Large Design Review (VB.NET) (Set_Transparency_of_Components_LDR_Mode_Example_VBNET.htm)
-- Set Transparency of Components in Large Design Review (VBA) (Set_Transparency_of_Components_LDR_Mode_Example_VB.htm)
+- [Set Transparency of Components in Large Design Review (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Transparency_of_Components_LDR_Mode_Example_CSharp.htm)
+- [Set Transparency of Components in Large Design Review (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Transparency_of_Components_LDR_Mode_Example_VBNET.htm)
+- [Set Transparency of Components in Large Design Review (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Transparency_of_Components_LDR_Mode_Example_VB.htm)
 
 ## See Also
 

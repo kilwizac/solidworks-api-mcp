@@ -3,44 +3,32 @@ type: property
 interface: ISketch
 member: ModelToSketchTransform
 returns: MathTransform
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - IModelDoc2.SketchSplineByEqnParams
-  - IModelDoc2.SketchSplineByEqnParams2
-keywords:
-  - transform
-  - model
-  - sketch
-  - see
-  - also
-  - isketch
-  - transforms
-  - modeltosketchtransform
-  - math
-readonly: null
+since_version: 2001Plus SP2
+categories: [sketches]
+readonly: false
 ---
 
 # ISketch.ModelToSketchTransform
 
 Gets the model-to-sketch transform for this sketch.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 MathTransform ModelToSketchTransform {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Math transform
+
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
 
 ## See Also
 

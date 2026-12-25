@@ -3,21 +3,10 @@ type: method
 interface: ISketchEllipse
 member: IGetCenterPoint
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - igetcenterpoint
-  - isketchellipse
-  - sketch
-  - ellipse
-  - center
-  - point
-  - double
+categories: [sketches]
 ---
 
 # ISketchEllipse.IGetCenterPoint
@@ -29,10 +18,3 @@ Obsolete. Superseded by ISketchEllipse::GetCenterPoint2 and ISketchEllipse::IGet
 ```csharp
 System.Double IGetCenterPoint()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,24 +3,10 @@ type: method
 interface: IDatumTargetSym
 member: GetDisplaySymbol
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDatumTargetSym.GetDisplaySizeOutside
-  - IDatumTargetSym.SetDisplay
-keywords:
-  - getdisplaysymbol
-  - idatumtargetsym
-  - datum
-  - target
-  - sym
-  - display
-  - symbol
-  - boolean
+since_version: 2000 SP0
+categories: [dimensions]
 ---
 
 # IDatumTargetSym.GetDisplaySymbol
@@ -32,9 +18,6 @@ Gets whether the datum target symbol is displayed.
 ```csharp
 System.Boolean GetDisplaySymbol()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,10 +26,12 @@ True if the datum target symbol is displayed, false if it is not
 ## Remarks
 
 Use:
-IDatumTargetSym::GetDisplayTargetArea
-to determine whether the datum target area part of this annotation is displayed.
-IDatumTargetSym::SetDisplay
-to enable or disable the display of the target area or symbol.
+- IDatumTargetSym::GetDisplayTargetArea to determine whether the datum target area part of this annotation is displayed.
+- IDatumTargetSym::SetDisplay to enable or disable the display of the target area or symbol.
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 

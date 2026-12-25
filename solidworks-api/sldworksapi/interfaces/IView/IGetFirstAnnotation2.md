@@ -3,22 +3,10 @@ type: method
 interface: IView
 member: IGetFirstAnnotation2
 returns: Annotation
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-  - drawings
-  - ui
-related: []
-keywords:
-  - igetfirstannotation2
-  - iview
-  - view
-  - first
-  - annotation2
-  - annotation
+categories: [dimensions, drawings, ui]
 ---
 
 # IView.IGetFirstAnnotation2
@@ -30,10 +18,3 @@ Obsolete. Superseded by IView::GetFirstAnnotation3.
 ```csharp
 Annotation IGetFirstAnnotation2()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,21 +3,10 @@ type: method
 interface: IRevisionCloud
 member: GetNext
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IView.GetRevisionClouds
-keywords:
-  - getnext
-  - irevisioncloud
-  - revision
-  - cloud
-  - next
-  - object
+since_version: 2013 SP0
+categories: [dimensions]
 ---
 
 # IRevisionCloud.GetNext
@@ -29,9 +18,6 @@ Gets the next revision cloud in a drawing view or sheet.
 ```csharp
 System.Object GetNext()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,12 +26,12 @@ IRevisionCloud
 ## Remarks
 
 You can traverse the revision cloud annotations in a drawing view as follows:
-Call
-IView::GetFirstRevisionCloud
-to get the first revision cloud.
-Call this method
-IView::GetRevisionCloudCount
-times to access the other revision clouds.
+1. Call IView::GetFirstRevisionCloud to get the first revision cloud.
+2. Call this method IView::GetRevisionCloudCount times to access the other revision clouds.
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
 
 ## See Also
 

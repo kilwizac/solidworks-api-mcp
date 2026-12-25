@@ -1,34 +1,35 @@
 ---
 type: interface
 interface: IPMIDimensionItem
-inherits: null
-description: Allows access to a Product and Manufacturing Information (PMI) dimension item.
-member_count: 14
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - AdditionalSymbol
-  - CalloutText
-  - InstanceCount
-  - IsReferenceOnly
-  - MaxVariation
-  - MinVariation
-  - Prefix
-  - Suffix
+deprecated: false
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIDimensionItem
 
 Allows access to a Product and Manufacturing Information (PMI) dimension item.
 
-## Common Members
+## Remarks
 
-- `AdditionalSymbol`
-- `CalloutText`
-- `InstanceCount`
-- `IsReferenceOnly`
-- `MaxVariation`
-- `MinVariation`
-- `Prefix`
-- `Suffix`
+This API does not yet support the fit tolerance information typically associated with shafts in holes, such as classification, hole fit, and shaft fit.
+
+If IPMIDimensionItem::TolType returns swTolType_e:
+- swTolFIT
+- swTolFITTOLONLY
+- swTolFITWITHTOL
+
+then no classfication, hole fit, or shaft fit data is available through this API.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
+## Examples
+
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
+
+## Accessors
+
+- `IPMIDimensionData.GetDimensionItemAtIndex`

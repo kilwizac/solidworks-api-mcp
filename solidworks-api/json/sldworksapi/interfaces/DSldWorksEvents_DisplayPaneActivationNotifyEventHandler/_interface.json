@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_DisplayPaneActivationNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the Display Pane is activated.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_DisplayPaneActivationNotifyEventHandler",
-  "description": "Fired when the Display Pane is activated.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_DisplayPaneActivationNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2024 SP2",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_DisplayPaneActivationNotifyEventHandler",
+ "description": "Fired when the Display Pane is activated.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_DisplayPaneActivationNotifyEventHandler(System.Int32 ActivePaneIndex)",
+ "parameters": [
+  {
+   "name": "ActivePaneIndex",
+   "type": "System.Int32",
+   "description": "Display Pane as defined by swDisplayPaneIndex_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppDisplayPaneActivationNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Create Task Pane View Add-in (C#)",
+   "href": "Create_TaskPaneView_Add-in_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

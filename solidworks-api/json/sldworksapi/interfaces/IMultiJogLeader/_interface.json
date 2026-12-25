@@ -1,35 +1,42 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMultiJogLeader",
-    "inherits": null,
-    "description": "Allows access to display information for multi-jog leaders.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "GetAnnotation",
-      "GetArrowHeadAtIndex",
-      "GetArrowHeadCount",
-      "GetDisplayData",
-      "GetLineAtIndex",
-      "GetLineCount",
-      "GetNext",
-      "IGetAnnotation"
-    ]
-  },
-  "title": "IMultiJogLeader",
-  "description": "Allows access to display information for multi-jog leaders.",
-  "common_members": [
-    "GetAnnotation",
-    "GetArrowHeadAtIndex",
-    "GetArrowHeadCount",
-    "GetDisplayData",
-    "GetLineAtIndex",
-    "GetLineCount",
-    "GetNext",
-    "IGetAnnotation"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMultiJogLeader",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IMultiJogLeader",
+ "description": "Allows access to display information for multi-jog leaders.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Multi-jog Leader Data (C#)",
+   "href": "Get_Multi-jog_Leader_Data_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Multi-jog Leader Data (VB.NET)",
+   "href": "Get_Multi-jog_Leader_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Multi-jog Leader Data (VBA)",
+   "href": "Get_Multi-jog_Leader_Data_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IAnnotation"
+ ],
+ "accessors": [
+  "IDrawingDoc.InsertMultiJogLeader3",
+  "IDrawingDoc.IInsertMultiJogLeader3",
+  "IMultiJogLeader.GetNext",
+  "IMultiJogLeader.IGetNext",
+  "IView.GetFirstMultiJogLeader",
+  "IView.IGetFirstMultiJogLeader",
+  "IView.GetMultiJogLeaders",
+  "IView.IGetMultiJogLeaders"
+ ]
 }

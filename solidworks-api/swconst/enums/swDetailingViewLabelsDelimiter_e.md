@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingViewLabelsDelimiter_e
-description: Formats for the auxiliary view scale labels.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swDetailingViewLabelsDelimiter_e

@@ -3,29 +3,10 @@ type: method
 interface: IBomTableAnnotation
 member: Sort
 returns: System.Boolean
-parameters:
-  -
-    name: SortData
-    type: BomTableSortData
-    description: IBomTableSortData
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IBomTableAnnotation.ApplySavedSortScheme
-keywords:
-  - table
-  - sort
-  - ibomtableannotation
-  - bom
-  - annotation
-  - data
-  - boolean
-  - vb
-  - net
-  - vba
+since_version: 2012 SP0
+categories: [dimensions]
 ---
 
 # IBomTableAnnotation.Sort
@@ -35,11 +16,9 @@ Sorts this BOM table using the specified sorting data.
 ## Signature
 
 ```csharp
-System.Boolean Sort( 
-   BomTableSortData
-SortData
-)
+System.Boolean Sort(BomTableSortData SortData)
 ```
+
 ## Parameters
 
 - `SortData` (BomTableSortData): IBomTableSortData
@@ -50,18 +29,19 @@ True if sorted successfully, false if not
 
 ## Remarks
 
-Before calling this method, call
-IBomTableAnnotation::GetBomTableSortData
-to populate SortData.
-See
-Sorting Tables
-for more information.
+Before calling this method, call IBomTableAnnotation::GetBomTableSortData to populate SortData.
+
+See Sorting Tables for more information.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- Sort Table (C#) (Sort_Table_Example_CSharp.htm)
-- Sort Table (VB.NET) (Sort_Table_Example_VBNET.htm)
-- Sort Table (VBA) (Sort_Table_Example_VB.htm)
+- [Sort Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_CSharp.htm)
+- [Sort Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_VBNET.htm)
+- [Sort Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_VB.htm)
 
 ## See Also
 

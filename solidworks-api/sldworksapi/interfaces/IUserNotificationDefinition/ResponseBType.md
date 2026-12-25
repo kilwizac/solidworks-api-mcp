@@ -3,23 +3,11 @@ type: property
 interface: IUserNotificationDefinition
 member: ResponseBType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - responsebtype
-  - iusernotificationdefinition
-  - user
-  - notification
-  - definition
-  - response
-  - type
-  - int32
-readonly: null
+since_version: 2022 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IUserNotificationDefinition.ResponseBType
@@ -31,10 +19,11 @@ Gets or sets the second response user control for this message bar.
 ```csharp
 System.Int32 ResponseBType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Second response user control as defined by swUserNotificationResponseType_e
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

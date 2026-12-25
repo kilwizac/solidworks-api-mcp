@@ -3,35 +3,11 @@ type: property
 interface: IStructuralMemberFeatureData
 member: ConnectionType
 returns: System.Int32
-parameters:
-  -
-    name: AtPoint
-    type: SketchPoint
-    description: Connect point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IStructuralMemberFeatureData.ApplyCornerTreatment
-  - IStructuralMemberFeatureData.CornerTreatmentType
-  - IStructuralMemberFeatureData.GetConnectionPoints
-  - IStructuralMemberFeatureData.GetConnectionPointsCount
-  - IStructuralMemberFeatureData.IGetConnectionPoints
-keywords:
-  - connectiontype
-  - istructuralmemberfeaturedata
-  - structural
-  - member
-  - feature
-  - data
-  - connection
-  - type
-  - point
-  - sketch
-  - int32
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IStructuralMemberFeatureData.ConnectionType
@@ -41,11 +17,9 @@ Gets or sets the type of corner treatment at the specified connection point of t
 ## Signature
 
 ```csharp
-System.Int32 ConnectionType( 
-   SketchPoint
-AtPoint
-) {get; set;}
+System.Int32 ConnectionType(SketchPoint AtPoint) {get; set;}
 ```
+
 ## Parameters
 
 - `AtPoint` (SketchPoint): Connect point
@@ -56,9 +30,11 @@ Type of corner treatment as defined in swSolidworksWeldmentEndCondOptions_e
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

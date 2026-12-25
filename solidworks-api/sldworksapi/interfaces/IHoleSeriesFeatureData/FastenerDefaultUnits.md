@@ -3,29 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData
 member: FastenerDefaultUnits
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData.FastenerBottomHoleType
-  - IHoleSeriesFeatureData.FastenerHoleCount
-  - IHoleSeriesFeatureData.FastenerTopHoleType
-  - IHoleSeriesFeatureData.Size
-  - IHoleSeriesFeatureData.Type
-keywords:
-  - fastenerdefaultunits
-  - iholeseriesfeaturedata
-  - hole
-  - series
-  - feature
-  - data
-  - fastener
-  - default
-  - units
-  - string
+since_version: 2008 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -38,13 +19,14 @@ Obsolete. Superseded by IHoleSeriesFeatureData2::FastenerDefaultUnits.
 ```csharp
 System.String FastenerDefaultUnits {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Fastener default units
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

@@ -1,17 +1,44 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_PromptBodiesToKeepNotifyEventHandler",
-    "inherits": null,
-    "description": "Generated when a body is cut into multiple bodies.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_PromptBodiesToKeepNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_PromptBodiesToKeepNotifyEventHandler",
+ "description": "Generated when a body is cut into multiple bodies.",
+ "signature": "public delegate System.Int32 DPartDocEvents_PromptBodiesToKeepNotifyEventHandler(System.Object Feature, ref System.Object Bodies)",
+ "parameters": [
+  {
+   "name": "Feature",
+   "type": "System.Object",
+   "description": "Feature"
   },
-  "title": "DPartDocEvents_PromptBodiesToKeepNotifyEventHandler",
-  "description": "Generated when a body is cut into multiple bodies.",
-  "common_members": []
+  {
+   "name": "Bodies",
+   "type": "System.Object",
+   "description": "Array of bodies"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartPromptBodiesToKeepNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Cut Body and Keep All Bodies (C#)",
+   "href": "Cut_Body_and_Keep_All_Bodies_Example_CSharp.htm"
+  },
+  {
+   "title": "Cut Body and Keep All Bodies (VB.NET)",
+   "href": "Cut_Body_and_Keep_All_Bodies_Example_VBNET.htm"
+  },
+  {
+   "title": "Cut Body and Keep All Bodies (VBA)",
+   "href": "Cut_Body_and_Keep_All_Bodies_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

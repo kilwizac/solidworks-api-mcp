@@ -3,22 +3,11 @@ type: property
 interface: IDSPBRMaterial
 member: FlipFlop
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - flipflop
-  - idspbrmaterial
-  - idspbr
-  - material
-  - flip
-  - flop
-  - double
-readonly: null
+since_version: 2026 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDSPBRMaterial.FlipFlop
@@ -30,9 +19,6 @@ Gets or sets the directional-dependent color (flip flop) effects of this materia
 ```csharp
 System.Double FlipFlop {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,7 +27,10 @@ None.
 ## Remarks
 
 For more information about this property:
-Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Flip-flop" in the pop up. Click
-Next result
-repeatedly.
-Search for "Flipflop in materials science and engineering" on the web.
+- Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Flip-flop" in the pop up. Click Next result repeatedly.
+
+- Search for "Flipflop in materials science and engineering" on the web.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

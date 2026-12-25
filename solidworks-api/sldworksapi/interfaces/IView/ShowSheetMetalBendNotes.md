@@ -3,32 +3,11 @@ type: property
 interface: IView
 member: ShowSheetMetalBendNotes
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - note
-  - see
-  - also
-  - inote
-  - bend
-  - line
-  - notes
-  - drawing
-  - views
-  - iview
-  - view
-  - showsheetmetalbendnotes
-  - show
-  - sheet
-  - metal
-  - boolean
-readonly: null
+since_version: 2006 SP0
+categories: [drawings, ui]
+readonly: false
 ---
 
 # IView.ShowSheetMetalBendNotes
@@ -40,10 +19,11 @@ Gets or sets whether to show sheet metal bend notes.
 ```csharp
 System.Boolean ShowSheetMetalBendNotes {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to show sheet metal bend notes, false to not
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

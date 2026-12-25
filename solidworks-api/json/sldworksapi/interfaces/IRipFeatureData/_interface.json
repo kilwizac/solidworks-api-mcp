@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRipFeatureData",
-    "inherits": null,
-    "description": "Allows access to a rip feature.",
-    "member_count": 10,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "Edges",
-      "Gap",
-      "GetDirection",
-      "GetEdgesCount",
-      "IAccessSelections",
-      "IGetEdges",
-      "ISetEdges"
-    ]
-  },
-  "title": "IRipFeatureData",
-  "description": "Allows access to a rip feature.",
-  "common_members": [
-    "AccessSelections",
-    "Edges",
-    "Gap",
-    "GetDirection",
-    "GetEdgesCount",
-    "IAccessSelections",
-    "IGetEdges",
-    "ISetEdges"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRipFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IRipFeatureData",
+ "description": "Allows access to a rip feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Access Edges on Rip Feature (VBA)",
+   "href": "Access_and_Release_Access_to_Edges_Example_VB.htm"
+  },
+  {
+   "title": "Access Edges on Rip Feature (VB.NET)",
+   "href": "Access_and_Release_Access_to_Edges_Example_VBNET.htm"
+  },
+  {
+   "title": "Access Edges on Rip Feature (C#)",
+   "href": "Access_and_Release_Access_to_Edges_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.InsertRip"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

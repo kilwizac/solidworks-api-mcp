@@ -3,25 +3,10 @@ type: method
 interface: IExplodeStep
 member: GetComponentXform
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IExplodeStep.GetComponents
-  - IExplodeStep.GetSpecificComponentXForm
-  - IExplodeStep.IGetComponentXform
-keywords:
-  - transform
-  - explode
-  - step
-  - getcomponentxform
-  - iexplodestep
-  - component
-  - xform
-  - object
+since_version: 2001 SP0
+categories: [assemblies]
 ---
 
 # IExplodeStep.GetComponentXform
@@ -33,16 +18,17 @@ Gets the transform of this explode step.
 ```csharp
 System.Object GetComponentXform()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of 16 doubles describing the transform of the explode step
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## See Also
 
+- `IExplodeStep.IGetComponentXform`
 - `IExplodeStep.GetComponents`
 - `IExplodeStep.GetSpecificComponentXForm`
-- `IExplodeStep.IGetComponentXform`

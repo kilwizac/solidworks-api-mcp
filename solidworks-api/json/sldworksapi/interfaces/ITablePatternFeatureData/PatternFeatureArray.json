@@ -1,54 +1,32 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ITablePatternFeatureData",
-    "member": "PatternFeatureArray",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ITablePatternFeatureData.GetPatternFeatureCount",
-      "ITablePatternFeatureData.IGetPatternFeatureArray",
-      "ITablePatternFeatureData.ISetPatternFeatureArray"
-    ],
-    "keywords": [
-      "pattern",
-      "seed",
-      "features",
-      "patternfeaturearray",
-      "itablepatternfeaturedata",
-      "table",
-      "feature",
-      "data",
-      "array",
-      "object",
-      "driven",
-      "properties",
-      "vba"
-    ],
-    "readonly": null
-  },
-  "title": "ITablePatternFeatureData.PatternFeatureArray",
-  "description": "Gets or sets the seed features used to create the table-driven pattern feature.",
-  "signature": "System.Object PatternFeatureArray {get; set;}",
-  "parameters": [],
-  "returns": "Array of the features used to create this table-driven pattern feature",
-  "remarks": "See\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [
-    {
-      "title": "Get Table-driven Pattern Properties (VBA)",
-      "href": "Get_Table-driven_Pattern_Properties_Example_VB.htm",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ITablePatternFeatureData",
+  "member": "PatternFeatureArray",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ITablePatternFeatureData.GetPatternFeatureCount",
-    "ITablePatternFeatureData.IGetPatternFeatureArray",
-    "ITablePatternFeatureData.ISetPatternFeatureArray"
-  ]
+  "readonly": false
+ },
+ "title": "ITablePatternFeatureData.PatternFeatureArray",
+ "description": "Gets or sets the seed features used to create the table-driven pattern feature.",
+ "signature": "System.Object PatternFeatureArray {get; set;}",
+ "parameters": [],
+ "returns": "Array of the features used to create this table-driven pattern feature",
+ "remarks": "See Accessing Selections that Define Features for additional details.",
+ "examples": [
+  {
+   "title": "Get Table-driven Pattern Properties (VBA)",
+   "href": "Get_Table-driven_Pattern_Properties_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ITablePatternFeatureData.GetPatternFeatureCount",
+  "ITablePatternFeatureData.IGetPatternFeatureArray",
+  "ITablePatternFeatureData.ISetPatternFeatureArray"
+ ]
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAddOrdinateDims_e
-description: Types of ordinate dimensions.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swAddOrdinateDims_e

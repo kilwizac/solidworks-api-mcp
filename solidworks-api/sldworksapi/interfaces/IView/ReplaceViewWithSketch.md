@@ -3,34 +3,10 @@ type: method
 interface: IView
 member: ReplaceViewWithSketch
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - sketches
-  - ui
-related:
-  - IView.InsertViewAsBlock
-  - IView.ReplaceViewWithBlock
-keywords:
-  - view
-  - see
-  - also
-  - iview
-  - sketch
-  - drawing
-  - views
-  - isketch
-  - blocks
-  - replaceviewwithsketch
-  - replace
-  - boolean
-  - convert
-  - vba
-  - vb
-  - net
+since_version: 2013 SP0
+categories: [drawings, sketches, ui]
 ---
 
 # IView.ReplaceViewWithSketch
@@ -42,21 +18,22 @@ Converts this view into a sketch.
 ```csharp
 System.Boolean ReplaceViewWithSketch()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True if the view is successfully replaced with a sketch , false if not
+True if the view is successfully replaced with a sketch, false if not
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
 
 ## Examples
 
-- Convert Drawing Views to Sketch Blocks (VBA) (Convert_Drawing_Views_to_Sketches_Example_VB.htm)
-- Convert Drawing Views to Sketch Blocks (VB.NET) (Convert_Drawing_Views_to_Sketches_Example_VBNET.htm)
-- Convert Drawing Views to Sketch Blocks (C#) (Convert_Drawing_Views_to_Sketches_Example_CSharp.htm)
+- [Convert Drawing Views to Sketch Blocks (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Convert_Drawing_Views_to_Sketches_Example_VB.htm)
+- [Convert Drawing Views to Sketch Blocks (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Convert_Drawing_Views_to_Sketches_Example_VBNET.htm)
+- [Convert Drawing Views to Sketch Blocks (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Convert_Drawing_Views_to_Sketches_Example_CSharp.htm)
 
 ## See Also
 
-- `IView.InsertViewAsBlock`
 - `IView.ReplaceViewWithBlock`
+- `IView.InsertViewAsBlock`

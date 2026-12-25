@@ -1,17 +1,16 @@
 ---
 type: interface
 interface: ISwPEToken
-inherits: null
-description: *
-For future use*
-member_count: 0
 docset: sldworksapi
-categories:
-  - documents
-common_members: []
+deprecated: false
+since_version: unknown
+categories: [documents]
 ---
 
 # ISwPEToken
 
-*
-For future use*
+*For future use*
+
+## Accessors
+
+- `ISwPEClassFactory.SetPartnerKey`

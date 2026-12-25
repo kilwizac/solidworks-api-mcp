@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRefPlaneReferenceConstraints_e
-description: Reference plane constraints. Bitmask.
-member_count: 14
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 14
+categories: [constants]
 ---
 
 # swRefPlaneReferenceConstraints_e

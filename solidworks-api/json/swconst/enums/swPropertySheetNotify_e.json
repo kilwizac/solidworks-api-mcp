@@ -1,42 +1,42 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swPropertySheetNotify_e",
-    "description": "Property sheet notifications.",
-    "member_count": 5,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swPropertySheetNotify_e",
-  "description": "Property sheet notifications.",
-  "values": [
-    {
-      "member": "swPropertySheetCreateControlNotify",
-      "value": "5",
-      "description": "CreateControlNotify"
-    },
-    {
-      "member": "swPropertySheetDestroyNotify",
-      "value": "1",
-      "description": "DestroyNotify"
-    },
-    {
-      "member": "swPropertySheetHelpNotify",
-      "value": "2",
-      "description": "HelpNotify"
-    },
-    {
-      "member": "swPropertySheetOnCancelNotify",
-      "value": "4",
-      "description": "OnCancelNotify"
-    },
-    {
-      "member": "swPropertySheetOnOKNotify",
-      "value": "3",
-      "description": "OnOKNotify"
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swPropertySheetNotify_e",
+  "docset": "swconst",
+  "member_count": 5,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swPropertySheetNotify_e",
+ "description": "Property sheet notifications.",
+ "values": [
+  {
+   "member": "swPropertySheetCreateControlNotify",
+   "value": "5",
+   "description": "CreateControlNotify"
+  },
+  {
+   "member": "swPropertySheetDestroyNotify",
+   "value": "1",
+   "description": "DestroyNotify"
+  },
+  {
+   "member": "swPropertySheetHelpNotify",
+   "value": "2",
+   "description": "HelpNotify"
+  },
+  {
+   "member": "swPropertySheetOnCancelNotify",
+   "value": "4",
+   "description": "OnCancelNotify"
+  },
+  {
+   "member": "swPropertySheetOnOKNotify",
+   "value": "3",
+   "description": "OnOKNotify"
+  }
+ ],
+ "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports property sheet events (e.g., SwPropertySheet.h), include:\n\nBEGIN_SINK_MAP(CSwPropertySheet)\n\nSINK_ENTRY_EX(ID_SWPROPERTYSHEET_EVENTS, DIID_DSwPropertySheetEvents, swPropertySheetCreateControlNotify, CreateControlNotify)\n\nSINK_ENTRY_EX(ID_SWPROPERTYSHEET_EVENTS, DIID_DSwPropertySheetEvents, swPropertySheetDestroyNotify, DestroyNotify)\n\nEND_SINK_MAP()\n\nIf developing a C++ application, use these enumerators to register for notifications for ISWPropertySheet events.",
+ "related": []
 }

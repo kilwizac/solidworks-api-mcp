@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLoopProcessOption_e
-description: Loop processing options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swLoopProcessOption_e

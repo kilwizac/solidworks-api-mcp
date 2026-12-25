@@ -3,43 +3,10 @@ type: method
 interface: IView
 member: AlignWithView
 returns: System.Boolean
-parameters:
-  -
-    name: AlignType
-    type: System.Int32
-    description: Type of alignment to set as defined by swAlignViewTypes_e
-  -
-    name: BaseView
-    type: View
-    description: View with which to align, if aligning with another view
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.AlignDrawingView
-  - IView.GetAlignment
-  - IView.RemoveAlignment
-  - IView.UseDefaultAlignment
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - alignment
-  - view
-  - alignwithview
-  - align
-  - type
-  - int32
-  - base
-  - boolean
-  - vb
-  - net
-  - vba
+since_version: 2004 SP0
+categories: [drawings, ui]
 ---
 
 # IView.AlignWithView
@@ -49,14 +16,9 @@ Sets view alignment.
 ## Signature
 
 ```csharp
-System.Boolean AlignWithView( 
-   System.Int32
-AlignType
-,
-   View
-BaseView
-)
+System.Boolean AlignWithView(System.Int32 AlignType, View BaseView)
 ```
+
 ## Parameters
 
 - `AlignType` (System.Int32): Type of alignment to set as defined by swAlignViewTypes_e
@@ -69,30 +31,29 @@ True if view alignment is set, false if not
 ## Remarks
 
 AlignType tells how to align this view.
-If AlignType is set to...
-Then BaseView...
-swAlignViewHorizontalCenter
-must be specified as the view with which to align.
-swAlignViewVerticalCenter
-must be specified as the view with which to align.
-swAlignViewHorizontalOrigin
-must be specified as the view with which to align.
-swAlignViewVerticalOrigin
-must be specified as the view with which to align.
-swNoViewAlignment
-is ignored.
-swDefaultViewAlignment
-is ignored.
+
+| If AlignType is set to... | Then BaseView... |
+|---|---|
+| swAlignViewHorizontalCenter | must be specified as the view with which to align. |
+| swAlignViewVerticalCenter | must be specified as the view with which to align. |
+| swAlignViewHorizontalOrigin | must be specified as the view with which to align. |
+| swAlignViewVerticalOrigin | must be specified as the view with which to align. |
+| swNoViewAlignment | is ignored. |
+| swDefaultViewAlignment | is ignored. |
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- Align Drawing Views (C#) (Align_Drawing_Views_Example_CSharp.htm)
-- Align Drawing Views (VB.NET) (Align_Drawing_Views_Example_VBNET.htm)
-- Align Drawing Views (VBA) (Align_Drawing_Views_Example_VB.htm)
+- [Align Drawing Views (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Align_Drawing_Views_Example_CSharp.htm)
+- [Align Drawing Views (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Align_Drawing_Views_Example_VBNET.htm)
+- [Align Drawing Views (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Align_Drawing_Views_Example_VB.htm)
 
 ## See Also
 
-- `IView.AlignDrawingView`
 - `IView.GetAlignment`
 - `IView.RemoveAlignment`
 - `IView.UseDefaultAlignment`
+- `IView.AlignDrawingView`

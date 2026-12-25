@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStraightHoleFitType_e
-description: Fit types for straight hole elements of the Advanced Hole.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swStraightHoleFitType_e

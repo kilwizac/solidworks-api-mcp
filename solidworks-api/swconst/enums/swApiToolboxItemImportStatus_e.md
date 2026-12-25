@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swApiToolboxItemImportStatus_e
-description: Return codes for toolbox item import.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swApiToolboxItemImportStatus_e

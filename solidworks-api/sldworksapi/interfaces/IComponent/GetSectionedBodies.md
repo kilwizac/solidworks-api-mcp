@@ -3,25 +3,10 @@ type: method
 interface: IComponent
 member: GetSectionedBodies
 returns: System.Object
-parameters:
-  -
-    name: ViewIn
-    type: System.Object
-    description: 
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getsectionedbodies
-  - icomponent
-  - component
-  - sectioned
-  - bodies
-  - view
-  - object
+categories: [documents]
 ---
 
 # IComponent.GetSectionedBodies
@@ -31,15 +16,9 @@ Obsolete. Superseded by IComponent2::GetSectionedBodies.
 ## Signature
 
 ```csharp
-System.Object GetSectionedBodies( 
-   System.Object
-ViewIn
-)
+System.Object GetSectionedBodies(System.Object ViewIn)
 ```
+
 ## Parameters
 
-- `ViewIn` (System.Object): 
-
-## Return Value
-
-Unknown.
+- `ViewIn` (System.Object)

@@ -3,28 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: ProfileLengthDim
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISMGussetFeatureData.FlipDimSides
-  - ISMGussetFeatureData.ProfileAngleDim
-  - ISMGussetFeatureData.ProfileHeightDim
-keywords:
-  - profilelengthdim
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - profile
-  - length
-  - dim
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMGussetFeatureData.ProfileLengthDim
@@ -36,9 +19,6 @@ Gets or sets the length of the d1 leg of this gusset.
 ```csharp
 System.Double ProfileLengthDim {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,16 +26,17 @@ Length of d1 leg
 
 ## Remarks
 
-This property is valid only if
-ISMGussetFeatureData::ProfileDimensionScheme
-is set to 1.
-See the
-ISMGussetFeatureData
-Remarks.
+This property is valid only if ISMGussetFeatureData::ProfileDimensionScheme is set to 1.
+
+See the ISMGussetFeatureData Remarks.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html)
 
 ## See Also
 

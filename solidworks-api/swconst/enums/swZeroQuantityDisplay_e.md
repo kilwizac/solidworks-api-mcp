@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swZeroQuantityDisplay_e
-description: Characters or values to display when values are zero (0).
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swZeroQuantityDisplay_e

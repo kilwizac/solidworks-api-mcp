@@ -1,44 +1,27 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISurfaceTrimFeatureData",
-    "member": "PiecesToKeep",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ISurfaceTrimFeatureData.GetPiecesToKeepCount",
-      "ISurfaceTrimFeatureData.IGetPiecesToKeep",
-      "ISurfaceTrimFeatureData.ISetPiecesToKeep"
-    ],
-    "keywords": [
-      "piecestokeep",
-      "isurfacetrimfeaturedata",
-      "surface",
-      "trim",
-      "feature",
-      "data",
-      "pieces",
-      "keep",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "ISurfaceTrimFeatureData.PiecesToKeep",
-  "description": "Gets the pieces to keep for this surface trim feature.",
-  "signature": "System.Object PiecesToKeep {get; set;}",
-  "parameters": [],
-  "returns": "Array of pieces to keep",
-  "remarks": "See\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [],
-  "related": [
-    "ISurfaceTrimFeatureData.GetPiecesToKeepCount",
-    "ISurfaceTrimFeatureData.IGetPiecesToKeep",
-    "ISurfaceTrimFeatureData.ISetPiecesToKeep"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISurfaceTrimFeatureData",
+  "member": "PiecesToKeep",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP2",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "ISurfaceTrimFeatureData.PiecesToKeep",
+ "description": "Gets the pieces to keep for this surface trim feature.\n\nNOTE: This property is a get-only property. Set is not implemented.",
+ "signature": "System.Object PiecesToKeep {get; set;}",
+ "parameters": [],
+ "returns": "Array of pieces to keep",
+ "remarks": "See Accessing Selections that Define Features for additional details.",
+ "examples": [],
+ "related": [
+  "ISurfaceTrimFeatureData.GetPiecesToKeepCount",
+  "ISurfaceTrimFeatureData.IGetPiecesToKeep",
+  "ISurfaceTrimFeatureData.ISetPiecesToKeep"
+ ]
 }

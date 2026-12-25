@@ -1,17 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_AddCustomPropertyNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when the user adds a custom property.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_AddCustomPropertyNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_AddCustomPropertyNotifyEventHandler",
+ "description": "Post-notifies the user program when the user adds a custom property.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_AddCustomPropertyNotifyEventHandler(System.String propName, System.String Configuration, System.String Value, System.Int32 valueType)",
+ "parameters": [
+  {
+   "name": "propName",
+   "type": "System.String",
+   "description": "Name of added property"
   },
-  "title": "DAssemblyDocEvents_AddCustomPropertyNotifyEventHandler",
-  "description": "Post-notifies the user program when the user adds a custom property.",
-  "common_members": []
+  {
+   "name": "Configuration",
+   "type": "System.String",
+   "description": "Configuration name"
+  },
+  {
+   "name": "Value",
+   "type": "System.String",
+   "description": "Value of the property"
+  },
+  {
+   "name": "valueType",
+   "type": "System.Int32",
+   "description": "Valid type for VARIANT; see Microsoft MSDN for a list of valid VARIANT types"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyAddCustomPropertyNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

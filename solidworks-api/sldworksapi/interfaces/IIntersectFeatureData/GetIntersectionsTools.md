@@ -3,24 +3,10 @@ type: method
 interface: IIntersectFeatureData
 member: GetIntersectionsTools
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IIntersectFeatureData.GetIntersectionsToolsCount
-  - IIntersectFeatureData.SetIntersectionsTools
-keywords:
-  - getintersectionstools
-  - iintersectfeaturedata
-  - intersect
-  - feature
-  - data
-  - intersections
-  - tools
-  - object
+since_version: 2015 SP0
+categories: [features]
 ---
 
 # IIntersectFeatureData.GetIntersectionsTools
@@ -32,13 +18,14 @@ Gets the intersecting solids, surfaces, and planes in this intersect feature.
 ```csharp
 System.Object GetIntersectionsTools()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of intersecting solids , surfaces , and planes in this intersect feature
+Array of intersecting solids, surfaces, and planes in this intersect feature
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMIDatumTargetSymbolStyle_e
-description: PMI datum target symbol styles.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPMIDatumTargetSymbolStyle_e

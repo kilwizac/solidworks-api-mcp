@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSearchFolderTypes_e
-description: Search folder types.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swSearchFolderTypes_e

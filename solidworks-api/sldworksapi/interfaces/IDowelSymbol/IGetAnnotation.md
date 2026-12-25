@@ -3,25 +3,10 @@ type: method
 interface: IDowelSymbol
 member: IGetAnnotation
 returns: Annotation
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDowelSymbol.GetAnnotation
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - dowel
-  - pin
-  - symbols
-  - igetannotation
-  - idowelsymbol
-  - symbol
+since_version: 2001Plus SP0
+categories: [dimensions]
 ---
 
 # IDowelSymbol.IGetAnnotation
@@ -33,13 +18,14 @@ Gets the IAnnotation object for this dowel symbol.
 ```csharp
 Annotation IGetAnnotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to an IAnnotation object
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

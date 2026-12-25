@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTableCellRangeIdentifier_e
-description: Table cell-range identifiers.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swTableCellRangeIdentifier_e

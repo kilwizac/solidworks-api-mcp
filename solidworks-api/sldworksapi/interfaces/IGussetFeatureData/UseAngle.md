@@ -3,23 +3,11 @@ type: property
 interface: IGussetFeatureData
 member: UseAngle
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - useangle
-  - igussetfeaturedata
-  - gusset
-  - feature
-  - data
-  - use
-  - angle
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IGussetFeatureData.UseAngle
@@ -31,15 +19,15 @@ Gets or sets whether an angle is used for specifying the dimensions of the polyg
 ```csharp
 System.Boolean UseAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True if an angle is used, false if not EndOLEPropertyRow
+True if an angle is used, false if not
 
 ## Remarks
 
-IGussetFeatureData::ProfileType
-must be set to swGussetProfilePolygon.
+IGussetFeatureData::ProfileType must be set to swGussetProfilePolygon.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

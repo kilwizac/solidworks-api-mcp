@@ -3,25 +3,10 @@ type: method
 interface: ILocalSketchPatternFeatureData
 member: GetBasePoint
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - getbasepoint
-  - ilocalsketchpatternfeaturedata
-  - local
-  - sketch
-  - pattern
-  - feature
-  - data
-  - base
-  - point
-  - object
+since_version: 2015 SP0
+categories: [features, sketches]
 ---
 
 # ILocalSketchPatternFeatureData.GetBasePoint
@@ -33,10 +18,11 @@ Gets the data for the base point from which this sketch-driven component pattern
 ```csharp
 System.Object GetBasePoint()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of doubles describing the x, y, and z values of the base point
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

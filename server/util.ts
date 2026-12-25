@@ -34,7 +34,7 @@ export function cacheKey(...parts: Array<string | undefined>): string {
  * `SolidWorks.Interop.sldworks.IModelDoc2` and VBA's `SldWorks.ModelDoc2`.
  */
 export function stripNamespace(name: string): string {
-  return name.trim().replace(/^(?:SolidWorks\.Interop\.\w+|SldWorks|SwConst)\.(?=\w)/i, "");
+  return name.trim().replace(/^(?:SolidWorks\.Interop\.\w+|SldWorks|SwConst|SwPublished|SwCommands|SwDimXpert|SwMotionStudy)\.(?=\w)/i, "");
 }
 
 /** Lowercased name -> canonical name, first spelling wins. */
@@ -106,15 +106,6 @@ export function read_text(filePath: string): string {
 /** Whether an example's link is a help page of its own, not a reference to another API topic. */
 export function isExamplePage(href: unknown): href is string {
   return typeof href === "string" && /^[^/:#]+\.html?$/i.test(href);
-}
-
-/** Joins a signature the help pages split across many lines back into one. */
-export function tidySignature(signature: string): string {
-  return signature
-    .replace(/\s+/g, " ")
-    .replace(/\( /g, "(")
-    .replace(/ ([,)])/g, "$1")
-    .trim();
 }
 
 /** Parses a user-supplied limit: numbers and numeric strings are truncated, negatives clamp to 0. */

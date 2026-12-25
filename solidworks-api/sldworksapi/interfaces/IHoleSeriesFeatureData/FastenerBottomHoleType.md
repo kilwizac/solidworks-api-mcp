@@ -3,29 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData
 member: FastenerBottomHoleType
 returns: System.Int16
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData.FastenerDefaultUnits
-  - IHoleSeriesFeatureData.FastenerHoleCount
-  - IHoleSeriesFeatureData.FastenerTopHoleType
-  - IHoleSeriesFeatureData.Size
-  - IHoleSeriesFeatureData.Type
-keywords:
-  - fastenerbottomholetype
-  - iholeseriesfeaturedata
-  - hole
-  - series
-  - feature
-  - data
-  - fastener
-  - bottom
-  - type
-  - int16
+since_version: 2008 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -38,13 +19,14 @@ Obsolete. Superseded by IHoleSeriesFeatureData2::FastenerBottomHoleType.
 ```csharp
 System.Int16 FastenerBottomHoleType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Fastener bottom hole type as defined in swWzdHoleStandardFastenerTypes_e
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

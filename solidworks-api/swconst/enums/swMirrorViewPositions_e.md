@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMirrorViewPositions_e
-description: Mirror view orientations.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMirrorViewPositions_e

@@ -3,30 +3,11 @@ type: property
 interface: ISweepFeatureData
 member: TangentPropagation
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISweepFeatureData.EndTangencyType
-  - ISweepFeatureData.MaintainTangency
-  - ISweepFeatureData.StartTangencyType
-keywords:
-  - tangent
-  - sweeps
-  - see
-  - also
-  - isweepfeaturedata
-  - tangency
-  - tangentpropagation
-  - sweep
-  - feature
-  - data
-  - propagation
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ISweepFeatureData.TangentPropagation
@@ -38,9 +19,6 @@ Gets or sets whether to propagate the sweep to the next tangent edge for this sw
 ```csharp
 System.Boolean TangentPropagation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,16 +26,18 @@ True to propagate the sweep to the next tangent edge, false to cause the sweep t
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- ISweepFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData)
+- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)
 
 ## See Also
 
 - `ISweepFeatureData.EndTangencyType`
-- `ISweepFeatureData.MaintainTangency`
 - `ISweepFeatureData.StartTangencyType`
+- `ISweepFeatureData.MaintainTangency`

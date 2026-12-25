@@ -3,24 +3,11 @@ type: property
 interface: ITessellation
 member: NeedEdgeFinMap
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - neededgefinmap
-  - itessellation
-  - tessellation
-  - need
-  - edge
-  - fin
-  - map
-  - boolean
-readonly: null
+since_version: 2001 SP0
+categories: [documents, geometry]
+readonly: false
 ---
 
 # ITessellation.NeedEdgeFinMap
@@ -32,10 +19,11 @@ Gets or sets the need edge fin map option.
 ```csharp
 System.Boolean NeedEdgeFinMap {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True generates this information, false does not
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later

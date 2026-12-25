@@ -3,38 +3,10 @@ type: method
 interface: ISurfExtrudeFeatureData
 member: SetVertex
 returns: void
-parameters:
-  -
-    name: Forward
-    type: System.Boolean
-    description: True sets the vertex in the forward direction, false sets it in the reverse direction
-  -
-    name: Vtx
-    type: System.Object
-    description: End condition vertex
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ISurfExtrudeFeatureData.GetVertex
-  - ISurfExtrudeFeatureData.IGetVertex
-  - ISurfExtrudeFeatureData.ISetVertex
-keywords:
-  - setvertex
-  - isurfextrudefeaturedata
-  - surf
-  - extrude
-  - feature
-  - data
-  - vertex
-  - forward
-  - boolean
-  - vtx
-  - object
-  - void
+since_version: 2001Plus SP1
+categories: [features, geometry]
 ---
 
 # ISurfExtrudeFeatureData.SetVertex
@@ -44,25 +16,20 @@ Sets the end condition vertex in the forward or reverse direction for this extru
 ## Signature
 
 ```csharp
-void SetVertex( 
-   System.Boolean
-Forward
-,
-   System.Object
-Vtx
-)
+void SetVertex(System.Boolean Forward, System.Object Vtx)
 ```
+
 ## Parameters
 
 - `Forward` (System.Boolean): True sets the vertex in the forward direction, false sets it in the reverse direction
 - `Vtx` (System.Object): End condition vertex
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2001Plus SP1 and later
 
 ## See Also
 
+- `ISurfExtrudeFeatureData.ISetVertex`
 - `ISurfExtrudeFeatureData.GetVertex`
 - `ISurfExtrudeFeatureData.IGetVertex`
-- `ISurfExtrudeFeatureData.ISetVertex`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBalloonQuantityPlacement_e
-description: Balloon quantity placement options.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swBalloonQuantityPlacement_e

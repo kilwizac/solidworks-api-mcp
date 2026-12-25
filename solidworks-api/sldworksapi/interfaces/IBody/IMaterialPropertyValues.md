@@ -3,21 +3,11 @@ type: property
 interface: IBody
 member: IMaterialPropertyValues
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - imaterialpropertyvalues
-  - ibody
-  - body
-  - material
-  - values
-  - double
-readonly: null
+categories: [geometry]
+readonly: false
 ---
 
 # IBody.IMaterialPropertyValues
@@ -29,10 +19,3 @@ Obsolete. Superseded by IBody2::IMaterialPropertyValues2.
 ```csharp
 System.Double IMaterialPropertyValues {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

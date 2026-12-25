@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swJogDimensionPositionType_e
-description: Jog dimension position types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swJogDimensionPositionType_e

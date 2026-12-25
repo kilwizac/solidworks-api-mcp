@@ -3,25 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: GetVisibleComponentsInViewCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related: []
-keywords:
-  - getvisiblecomponentsinviewcount
-  - iassemblydoc
-  - assembly
-  - doc
-  - visible
-  - components
-  - view
-  - count
-  - int32
+since_version: 2003 SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.GetVisibleComponentsInViewCount
@@ -33,9 +18,6 @@ Gets the number of visible components in this assembly.
 ```csharp
 System.Int32 GetVisibleComponentsInViewCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,6 +25,8 @@ Number of visible components in this assembly
 
 ## Remarks
 
-Call this method before calling
-IAssembly_Doc::IGetVisibleComponentsInView
-.
+Call this method before calling IAssembly_Doc::IGetVisibleComponentsInView.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

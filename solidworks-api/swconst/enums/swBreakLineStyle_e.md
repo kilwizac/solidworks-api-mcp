@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBreakLineStyle_e
-description: Break line styles.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swBreakLineStyle_e

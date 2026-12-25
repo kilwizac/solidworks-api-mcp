@@ -3,35 +3,24 @@ type: property
 interface: ICamera
 member: AspectRatio
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - aspectratio
-  - icamera
-  - camera
-  - aspect
-  - ratio
-  - double
-readonly: null
+since_version: 2006 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICamera.AspectRatio
 
 Gets the aspect ratio (width/height) of the field of view rectangle for the camera.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Double AspectRatio {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,3 +29,7 @@ Width/height ratio of the view rectangle for the camera
 ## Remarks
 
 The rectangle is best-fit into a rendering window to determine the actual composition.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

@@ -3,24 +3,11 @@ type: property
 interface: IStackedBalloonOptions
 member: BalloonsPerLine
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - balloonsperline
-  - istackedballoonoptions
-  - stacked
-  - balloon
-  - options
-  - balloons
-  - per
-  - line
-  - int32
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IStackedBalloonOptions.BalloonsPerLine
@@ -32,9 +19,6 @@ Gets and sets the number of stacked balloons per line.
 ```csharp
 System.Int32 BalloonsPerLine {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,6 +28,10 @@ Number of balloons per line; specify a number >= 2
 
 See the SOLIDWORKS Help for additional details about stacked balloons.
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- IStackedBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IStackedBalloonOptions)
+- [IStackedBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IStackedBalloonOptions.html)

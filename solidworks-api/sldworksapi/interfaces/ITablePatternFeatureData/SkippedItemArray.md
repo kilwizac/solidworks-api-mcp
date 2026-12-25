@@ -3,28 +3,11 @@ type: property
 interface: ITablePatternFeatureData
 member: SkippedItemArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ITablePatternFeatureData.GetSkippedItemCount
-  - ITablePatternFeatureData.IGetSkippedItemArray
-  - ITablePatternFeatureData.ISetSkippedItemArray
-keywords:
-  - skippeditemarray
-  - itablepatternfeaturedata
-  - table
-  - pattern
-  - feature
-  - data
-  - skipped
-  - item
-  - array
-  - object
-readonly: null
+since_version: 2004 SP0
+categories: [features]
+readonly: false
 ---
 
 # ITablePatternFeatureData.SkippedItemArray
@@ -36,9 +19,6 @@ Gets or sets the skipped items for this table-driven pattern feature.
 ```csharp
 System.Object SkippedItemArray {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,9 +26,11 @@ None.
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

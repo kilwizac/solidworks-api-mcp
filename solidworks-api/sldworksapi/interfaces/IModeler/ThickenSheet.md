@@ -3,38 +3,10 @@ type: method
 interface: IModeler
 member: ThickenSheet
 returns: Body2
-parameters:
-  -
-    name: Sheet
-    type: Body2
-    description: Sheet body that defines the profile for the temporary thickened body
-  -
-    name: Thickness
-    type: System.Double
-    description: Thickness of the temporary thickened body
-  -
-    name: Direction
-    type: System.Int32
-    description: Direction in which to thicken the sheet body as defined in swThickenDirection_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - thickensheet
-  - imodeler
-  - modeler
-  - thicken
-  - sheet
-  - body2
-  - thickness
-  - double
-  - direction
-  - int32
-  - body
-  - vba
+since_version: 2008 SP0
+categories: [documents]
 ---
 
 # IModeler.ThickenSheet
@@ -44,17 +16,9 @@ Thickens a sheet body.
 ## Signature
 
 ```csharp
-Body2 ThickenSheet( 
-   Body2
-Sheet
-,
-   System.Double
-Thickness
-,
-   System.Int32
-Direction
-)
+Body2 ThickenSheet(Body2 Sheet, System.Double Thickness, System.Int32 Direction)
 ```
+
 ## Parameters
 
 - `Sheet` (Body2): Sheet body that defines the profile for the temporary thickened body
@@ -69,6 +33,10 @@ Temporary thickened body
 
 If you set Direction to swThickenDirection_Both, then the value set for Thickness is used in both directions.
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Thicken Sheet Body (VBA) (Thicken_Sheet_Body_Example_VB.htm)
+- [Thicken Sheet Body (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Thicken_Sheet_Body_Example_VB.htm)

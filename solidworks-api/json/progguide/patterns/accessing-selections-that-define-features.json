@@ -1,0 +1,20 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Selections that Define Features",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Selections that Define Features",
+ "body": "## To access selections that define features:\n1. First, call the AccessSelections method for that feature data object (e.g., ICosmeticThreadFeatureData, IExtrudeFeatureData2, IRevolveFeatureData2, ISweepFeatureData, etc.).\n2. Then, call the desired method for that feature data object.\n3. Finally, release the feature data object:\n\n| If you... | Then... |\n|---|---|\n| modified the feature data object using IFeature::ModifyDefinition or IFeature::IModifyDefinition2 | the feature data object is automatically released. |\n| did not modify the feature data object | call that feature data object's ReleaseSelectionAccess method. |",
+ "members": [
+  "ICosmeticThreadFeatureData",
+  "IExtrudeFeatureData",
+  "IRevolveFeatureData2",
+  "ISweepFeatureData",
+  "IFeature.ModifyDefinition",
+  "IFeature.IModifyDefinition2"
+ ],
+ "related": []
+}

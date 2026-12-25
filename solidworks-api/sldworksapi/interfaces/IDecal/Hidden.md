@@ -3,19 +3,11 @@ type: property
 interface: IDecal
 member: Hidden
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - hidden
-  - idecal
-  - decal
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDecal.Hidden
@@ -27,10 +19,11 @@ Gets or sets whether the decal hidden.
 ```csharp
 System.Boolean Hidden {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the decal is hidden, false if not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

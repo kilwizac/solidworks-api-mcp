@@ -3,23 +3,11 @@ type: property
 interface: IDisplayDimension
 member: ShowTolParenthesis
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - showtolparenthesis
-  - idisplaydimension
-  - display
-  - dimension
-  - show
-  - tol
-  - parenthesis
-  - boolean
-readonly: null
+categories: [dimensions]
+readonly: false
 ---
 
 # IDisplayDimension.ShowTolParenthesis
@@ -31,10 +19,3 @@ Obsolete. Superseded by IDisplayDimension::ShowParenthesis.
 ```csharp
 System.Boolean ShowTolParenthesis {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swParameterizationPropertyType_e
-description: Properties of U and V parameters.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swParameterizationPropertyType_e

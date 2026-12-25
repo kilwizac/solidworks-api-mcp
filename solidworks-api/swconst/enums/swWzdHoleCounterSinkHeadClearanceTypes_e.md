@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWzdHoleCounterSinkHeadClearanceTypes_e
-description: Hole Wizard countersink hole clearance types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swWzdHoleCounterSinkHeadClearanceTypes_e

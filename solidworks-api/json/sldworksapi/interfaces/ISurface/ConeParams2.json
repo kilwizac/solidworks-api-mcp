@@ -1,61 +1,38 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISurface",
-    "member": "ConeParams2",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [
-      "ISurface.IsCone"
-    ],
-    "keywords": [
-      "conical",
-      "surfaces",
-      "surface",
-      "see",
-      "also",
-      "isurface",
-      "coneparams2",
-      "cone",
-      "params2",
-      "object",
-      "parameters",
-      "vba",
-      "vb",
-      "net"
-    ],
-    "readonly": true
-  },
-  "title": "ISurface.ConeParams2",
-  "description": "Gets the parameters of a conical surface.",
-  "signature": "System.Object ConeParams2 {get;}",
-  "parameters": [],
-  "returns": "Array of doubles describing the parameters of a conical surface",
-  "remarks": "Returns an array of 11 doubles:\norigin.x\norigin.y\norigin.z\naxis.x\naxis.y\naxis.z\nradius\nhalf angle\nreference_direction.x\nreference_direction.y\nreference_direction.z\nHalf angle element is in radians. Origin, radius, and reference direction elements are in meters.",
-  "examples": [
-    {
-      "title": "Get Parameters of Conical Surface (VBA)",
-      "href": "Get_Parameters_of_Conical_Surface_Example_VB.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Get Parameters of Conical Surface (VB.NET)",
-      "href": "Get_Parameters_of_Conical_Surface_Example_VBNET.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Get Parameters of Conical Surface (C#)",
-      "href": "Get_Parameters_of_Conical_Surface_Example_CSharp.htm",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISurface",
+  "member": "ConeParams2",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2015 SP0",
+  "categories": [
+   "documents"
   ],
-  "related": [
-    "ISurface.IsCone"
-  ]
+  "readonly": true
+ },
+ "title": "ISurface.ConeParams2",
+ "description": "Gets the parameters of a conical surface.",
+ "signature": "System.Object ConeParams2 {get;}",
+ "parameters": [],
+ "returns": "Array of doubles describing the parameters of a conical surface",
+ "remarks": "Returns an array of 11 doubles:\n- origin.x\n- origin.y\n- origin.z\n- axis.x\n- axis.y\n- axis.z\n- radius\n- half angle\n- reference_direction.x\n- reference_direction.y\n- reference_direction.z\n\nHalf angle element is in radians. Origin, radius, and reference direction elements are in meters.",
+ "examples": [
+  {
+   "title": "Get Parameters of Conical Surface (VBA)",
+   "href": "Get_Parameters_of_Conical_Surface_Example_VB.htm"
+  },
+  {
+   "title": "Get Parameters of Conical Surface (VB.NET)",
+   "href": "Get_Parameters_of_Conical_Surface_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Parameters of Conical Surface (C#)",
+   "href": "Get_Parameters_of_Conical_Surface_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ISurface.IsCone"
+ ]
 }

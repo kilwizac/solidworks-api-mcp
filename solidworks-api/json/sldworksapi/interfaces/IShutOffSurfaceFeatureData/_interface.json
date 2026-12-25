@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IShutOffSurfaceFeatureData",
-    "inherits": null,
-    "description": "Allows access to a shut-off surface feature.",
-    "member_count": 16,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "Edges",
-      "FlipFaceTangentTo",
-      "GetEdgeCount",
-      "GetFaceTangentTo",
-      "GetLoopCount",
-      "GetLoopEdgeCount",
-      "IGetEdges"
-    ]
-  },
-  "title": "IShutOffSurfaceFeatureData",
-  "description": "Allows access to a shut-off surface feature.",
-  "common_members": [
-    "AccessSelections",
-    "Edges",
-    "FlipFaceTangentTo",
-    "GetEdgeCount",
-    "GetFaceTangentTo",
-    "GetLoopCount",
-    "GetLoopEdgeCount",
-    "IGetEdges"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IShutOffSurfaceFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IShutOffSurfaceFeatureData",
+ "description": "Allows access to a shut-off surface feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Shut-Off Surface Data (VBA)",
+   "href": "Get_Shut-Off_Surface_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get Shut-Off Surface Data (VB.NET)",
+   "href": "Get_Shut-Off_Surface_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Shut-Off Surface Data (C#)",
+   "href": "Get_Shut-Off_Surface_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertMoldShutOffSurface"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

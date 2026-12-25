@@ -1,34 +1,36 @@
 ---
 type: interface
 interface: IBalloonOptions
-inherits: null
-description: Allows access to balloon options.
-member_count: 16
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - CustomSize
-  - ItemNumberIncrement
-  - ItemNumberStart
-  - ItemOrder
-  - Layername
-  - LowerText
-  - LowerTextContent
-  - QuantityDenotationText
+deprecated: false
+since_version: unknown
+categories: [dimensions]
 ---
 
 # IBalloonOptions
 
 Allows access to balloon options.
 
-## Common Members
+## Remarks
 
-- `CustomSize`
-- `ItemNumberIncrement`
-- `ItemNumberStart`
-- `ItemOrder`
-- `Layername`
-- `LowerText`
-- `LowerTextContent`
-- `QuantityDenotationText`
+To create a BOM balloon:
+1. Select an item for which to create a BOM balloon.
+2. Call IModelDocExtension::CreateBalloonOptions to create an IBalloonOptions object.
+3. Set the properties on the IBalloonOptions object.
+4. Pass the IBalloonOptions object in a call to IModelDocExtension::InsertBOMBalloon2.
+
+## Examples
+
+- [Insert and Show BOM Table and BOM Balloon (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Show_BOM_Table_and_BOM_Balloon_Example_VB.htm)
+- [Insert and Show BOM Table and BOM Balloon (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Show_BOM_Table_and_BOM_Balloon_Example_VBNET.htm)
+- [Insert and Show BOM Table and BOM Balloon (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Show_BOM_Table_and_BOM_Balloon_Example_CSharp.htm)
+
+## See Also
+
+- `IStackedBalloonOptions`
+- `IAutoBalloonOptions`
+
+## Accessors
+
+- `IModelDocExtension.CreateBalloonOptions`
+- `INote.GetBalloonOptions`

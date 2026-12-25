@@ -3,23 +3,10 @@ type: method
 interface: ISFSymbol
 member: GetTriangleCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - ISFSymbol.GetTriangleAtIndex
-  - ISFSymbol.IGetTriangleAtIndex
-keywords:
-  - gettrianglecount
-  - isfsymbol
-  - isf
-  - symbol
-  - triangle
-  - count
-  - int32
+categories: [dimensions]
 ---
 
 # ISFSymbol.GetTriangleCount
@@ -31,9 +18,6 @@ Gets the number of triangles in this surface finish symbol.
 ```csharp
 System.Int32 GetTriangleCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

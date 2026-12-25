@@ -3,23 +3,10 @@ type: method
 interface: IBody2
 member: GetExcessBodyArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.IGetExcessBodyArray
-keywords:
-  - getexcessbodyarray
-  - ibody2
-  - body2
-  - excess
-  - body
-  - array
-  - object
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.GetExcessBodyArray
@@ -31,13 +18,14 @@ Gets the excess bodies after sewing.
 ```csharp
 System.Object GetExcessBodyArray()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of excess bodies
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

@@ -3,30 +3,10 @@ type: method
 interface: IPartDoc
 member: GetMateReferenceEntity
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related: []
-keywords:
-  - mate
-  - references
-  - see
-  - also
-  - imatereference
-  - entities
-  - entity
-  - ientity
-  - getmatereferenceentity
-  - ipartdoc
-  - part
-  - doc
-  - reference
-  - object
+since_version: 2001 SP0
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.GetMateReferenceEntity
@@ -38,10 +18,11 @@ Gets the mate reference entity.
 ```csharp
 System.Object GetMateReferenceEntity()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Mate reference entity
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later

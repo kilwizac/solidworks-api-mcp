@@ -3,43 +3,33 @@ type: property
 interface: IPMIDatumFeature
 member: Label
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-related: []
-keywords:
-  - label
-  - ipmidatumfeature
-  - ipmi
-  - datum
-  - feature
-  - string
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions, features]
+readonly: false
 ---
 
 # IPMIDatumFeature.Label
 
 Gets the non-numeric label of this PMI datum.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.String Label {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Datum label
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

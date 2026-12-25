@@ -3,25 +3,11 @@ type: property
 interface: ISweepFeatureData
 member: AlignWithEndFaces
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - alignwithendfaces
-  - isweepfeaturedata
-  - sweep
-  - feature
-  - data
-  - align
-  - end
-  - faces
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ISweepFeatureData.AlignWithEndFaces
@@ -33,25 +19,21 @@ Gets or sets whether to align this sweep with the end faces.
 ```csharp
 System.Boolean AlignWithEndFaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True aligns the sweep with the end faces (default for swept-cut and swept-boss), false does not (default for swept-surface) (see Remarks )
+True aligns the sweep with the end faces (default for swept-cut and swept-boss), false does not (default for swept-surface) (see Remarks)
 
 ## Remarks
 
-You must set this property to false if
-ISweepFeatureData::TwistControlType
-is set to
-swTwistControlType_e
-.swTwistControlConstantTwistAlongPath.
-See
-Accessing Selections that Define Features
-for additional details.
+You must set this property to false if ISweepFeatureData::TwistControlType is set to swTwistControlType_e.swTwistControlConstantTwistAlongPath.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- ISweepFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData)
+- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)

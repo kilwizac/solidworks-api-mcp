@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: MetallicMix
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - metallicmix
-  - irendermaterial
-  - render
-  - material
-  - metallic
-  - mix
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.MetallicMix
@@ -30,10 +19,11 @@ Gets or sets the metallic quality of a material for illuminating the appearance.
 ```csharp
 System.Double MetallicMix {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Metallic quality
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

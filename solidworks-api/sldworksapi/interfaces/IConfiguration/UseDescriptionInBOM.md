@@ -3,31 +3,11 @@ type: property
 interface: IConfiguration
 member: UseDescriptionInBOM
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - bill
-  - materials
-  - configurations
-  - configuration
-  - see
-  - also
-  - iconfiguration
-  - usedescriptioninbom
-  - use
-  - description
-  - bom
-  - boolean
-  - display
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2017 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IConfiguration.UseDescriptionInBOM
@@ -39,16 +19,17 @@ Gets or sets whether the description of the configuration is displayed in the bi
 ```csharp
 System.Boolean UseDescriptionInBOM {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True displays the description of the configuration in the bill of materials, false does not
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## Examples
 
-- Display Configuration Description in Bill of Materials (C#) (Display_Configuration_Description_in_Bill_of_Materials_Example_CSharp.htm)
-- Display Configuration Description in Bill of Materials (VB.NET) (Display_Configuration_Description_in_Bill_of_Materials_Example_VBNET.htm)
-- Display Configuration Description in Bill of Materials (VBA) (Display_Configuration_Description_in_Bill_of_Materials_Example_VB.htm)
+- [Display Configuration Description in Bill of Materials (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Configuration_Description_in_Bill_of_Materials_Example_CSharp.htm)
+- [Display Configuration Description in Bill of Materials (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Configuration_Description_in_Bill_of_Materials_Example_VBNET.htm)
+- [Display Configuration Description in Bill of Materials (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Configuration_Description_in_Bill_of_Materials_Example_VB.htm)

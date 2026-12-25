@@ -1,0 +1,15 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Macro Features and Strong Name Versioning",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Macro Features and Strong Name Versioning",
+ "body": "If you run different major versions of SOLIDWORKS (e.g., SOLIDWORKS 2008 and SOLIDWORKS 2009) on the same system, then you should strongly name macro features that are COM features (i.e., implemented within a DLL file) and their servers beginning with SOLIDWORKS 2009. Otherwise, SOLIDWORKS cannot distinguish between macro features created in different major versions of SOLIDWORKS and may invoke the wrong macro feature if you run a different major version of SOLIDWORKS than the version just run.\n\nStrongly naming macro features ensures that the macro features are unaffected when installing or uninstalling different major versions of SOLIDWORKS. SOLIDWORKS has implemented strong naming to be compatible with your applications that use macro features.\n\nStrong name versioning of a macro feature allows your application to choose to use either the version of the macro feature server used to create the feature or to use the version of the running SOLIDWORKS, if different.\n\nTo implement strong name versioning, you must perform the following steps at each SOLIDWORKS major version release beginning with SOLIDWORKS 2009:\n1. Increment the version number of the type library in the macro feature server’s IDL file; for example:\n\n...\n\n[\n\nuuid(A0BFC86A-8107-4ACD-886E-398DC76BBC80),\n\nversion(17.0),\n\nhelpstring(\"sldFuncFeat 17.0 Type Library\")\n\n]\n\nlibrary SLDFUNCFEATLib\n\n...\n\n2. Increment the version number of the macro feature server’s type library in your macro feature server’s .h file; for example:\n\npublic IDispatchImpl<IFuncFeatApp, &IID_IFuncFeatApp, &LIBID_SLDFUNCFEATLib, 17, 0>\n\n3. Replace the CLSID with a new UUID and increment the version number of ProgID in all macro feature and macro feature server files, including the macro feature’s .rgs file.\n\n4. Increment ProgID in IFeatureManager::IInsertMacroFeature3 in the macro feature’s .cpp file; for example:\n\nFeatMan->IInsertMacroFeature3(_bstr_t(baseName),\n\n_bstr_t(\"SldFuncFeat.LipGrooveFeature.17\"),\n\nmacroMethods, LipGrooveParamNum, LipGrooveParamName,\n\nLipGrooveParamType, paramVal, LipGrooveDimNum, dimType,\n\ndimValue, bodyCount, pEditBodies, 3, icons,\n\nswMacroFeatureIsPatternable | swMacroFeatureNoCachedBody,\n\n&pFeat);\n\n5. Register the version of the macro feature to use with SOLIDWORKS by including a line of code similar to the following in your macro feature’s .rgs file:\n\nCurVer = s ‘SldFuncFeat.LipGrooveFeature.17’ //Substitute your macro feature name and version\n\nwhich creates the following registry key:\n\nHCLM/SOFTWARE/SOLIDWORKS/SOLIDWORKS 2009/MacroFeatures/SldFuncFeat.LipGrooveFeature/CurVer=SldFuncFeat.LipGrooveFeature.17",
+ "members": [
+  "IFeatureManager.IInsertMacroFeature3"
+ ],
+ "related": []
+}

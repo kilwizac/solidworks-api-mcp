@@ -1,21 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPrimaryStructuralMemberFeatureData",
-    "inherits": null,
-    "description": "Allows access to a primary structure system member.",
-    "member_count": 1,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "PrimaryMemberType"
-    ]
-  },
-  "title": "IPrimaryStructuralMemberFeatureData",
-  "description": "Allows access to a primary structure system member.",
-  "common_members": [
-    "PrimaryMemberType"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPrimaryStructuralMemberFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IPrimaryStructuralMemberFeatureData",
+ "description": "Allows access to a primary structure system member.",
+ "remarks": "This interface is a superclass of the following interfaces, i.e., you can cast this interface to any of the following:\n- IPrimaryMemberFacePlaneIntersectionFeatureData\n- IPrimaryMemberPathSegmentFeatureData\n- IPrimaryMemberPointLengthFeatureData\n- IPrimaryMemberRefPlaneFeatureData\n\nSee the IStructureSystemFolder Remarks.",
+ "examples": [
+  {
+   "title": "IPrimaryMemberFacePlaneIntersectionFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData.html"
+  },
+  {
+   "title": "IPrimaryMemberPointLengthFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData.html"
+  },
+  {
+   "title": "IPrimaryMemberPathSegmentFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData.html"
+  },
+  {
+   "title": "IPrimaryMemberRefPlaneFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberRefPlaneFeatureData.html"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IStructureSystemMemberFeatureData"
+ ]
 }

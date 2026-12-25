@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_ModifyNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when a document is marked as dirty for the first time.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_ModifyNotifyEventHandler",
-  "description": "Notifies the user program when a document is marked as dirty for the first time.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_ModifyNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_ModifyNotifyEventHandler",
+ "description": "Notifies the user program when a document is marked as dirty for the first time.",
+ "signature": "public delegate System.Int32 DPartDocEvents_ModifyNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If the user saves the document in the current SOLIDWORKS Design session, then the event is fired when the document is marked dirty again.\n\nIf developing a C++ application, use swPartModifyNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

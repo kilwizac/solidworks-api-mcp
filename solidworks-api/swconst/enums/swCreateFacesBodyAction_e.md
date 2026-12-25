@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCreateFacesBodyAction_e
-description: Options for creating missing faces on an open body.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swCreateFacesBodyAction_e

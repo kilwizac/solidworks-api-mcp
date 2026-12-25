@@ -1,37 +1,23 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IBoundingBoxFeatureData",
-    "member": "ReleaseSelectionAccess",
-    "returns": "void",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "selections"
-    ],
-    "related": [],
-    "keywords": [
-      "releaseselectionaccess",
-      "iboundingboxfeaturedata",
-      "bounding",
-      "box",
-      "feature",
-      "data",
-      "release",
-      "selection",
-      "access",
-      "void"
-    ]
-  },
-  "title": "IBoundingBoxFeatureData.ReleaseSelectionAccess",
-  "description": "Releases access to the selections for this bounding box feature.",
-  "signature": "void ReleaseSelectionAccess()",
-  "parameters": [],
-  "returns": "",
-  "remarks": "IBoundingBoxFeatureData::AccessSelections\nputs the model into a rollback state to allow access to the selections that define this feature.\nUse this method to restore the rollback state if you did not modify the feature or use\nIFeature::ModifyDefinition\nif you did.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IBoundingBoxFeatureData",
+  "member": "ReleaseSelectionAccess",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "features",
+   "selections"
+  ]
+ },
+ "title": "IBoundingBoxFeatureData.ReleaseSelectionAccess",
+ "description": "Releases access to the selections for this bounding box feature.",
+ "signature": "void ReleaseSelectionAccess()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "IBoundingBoxFeatureData::AccessSelections puts the model into a rollback state to allow access to the selections that define this feature.\n\nUse this method to restore the rollback state if you did not modify the feature or use IFeature::ModifyDefinition if you did.",
+ "examples": [],
+ "related": []
 }

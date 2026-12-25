@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSensorAlertType_e
-description: Types of sensor alert.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swSensorAlertType_e

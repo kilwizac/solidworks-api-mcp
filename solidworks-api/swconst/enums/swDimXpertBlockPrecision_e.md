@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimXpertBlockPrecision_e
-description: DimXpert block tolerance precisions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDimXpertBlockPrecision_e

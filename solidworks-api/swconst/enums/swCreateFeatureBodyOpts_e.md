@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCreateFeatureBodyOpts_e
-description: Options for creating bodies. Bitmask.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCreateFeatureBodyOpts_e

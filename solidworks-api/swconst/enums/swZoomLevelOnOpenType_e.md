@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swZoomLevelOnOpenType_e
-description: Display zoom-to level when opening drawings.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swZoomLevelOnOpenType_e

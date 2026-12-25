@@ -3,40 +3,10 @@ type: method
 interface: IDrawingDoc
 member: GetLineFontId
 returns: System.Int32
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: Index position of the line font which is within the index range returned by IDrawingDoc::GetLineFontCount2
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related:
-  - IDrawingDoc.GetLineFontCount2
-  - IDrawingDoc.GetLineFontInfo2
-  - IDrawingDoc.GetLineFontName2
-  - IDrawingDoc.SetLineColor
-  - IDrawingDoc.SetLineStyle
-  - IDrawingDoc.SetLineWidth
-keywords:
-  - drawings
-  - see
-  - also
-  - idrawingdoc
-  - lines
-  - fonts
-  - getlinefontid
-  - drawing
-  - doc
-  - line
-  - font
-  - id
-  - index
-  - int32
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.GetLineFontId
@@ -46,11 +16,9 @@ Gets the associated line font ID.
 ## Signature
 
 ```csharp
-System.Int32 GetLineFontId( 
-   System.Int32
-Index
-)
+System.Int32 GetLineFontId(System.Int32 Index)
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): Index position of the line font which is within the index range returned by IDrawingDoc::GetLineFontCount2
@@ -65,9 +33,9 @@ SOLIDWORKS uses the line font ID to represent specific line fonts whose names ar
 
 ## See Also
 
-- `IDrawingDoc.GetLineFontCount2`
-- `IDrawingDoc.GetLineFontInfo2`
 - `IDrawingDoc.GetLineFontName2`
+- `IDrawingDoc.GetLineFontInfo2`
 - `IDrawingDoc.SetLineColor`
 - `IDrawingDoc.SetLineStyle`
 - `IDrawingDoc.SetLineWidth`
+- `IDrawingDoc.GetLineFontCount2`

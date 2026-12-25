@@ -3,23 +3,11 @@ type: property
 interface: IPartExplodeStep
 member: ExplodeDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - parts
-related: []
-keywords:
-  - explodedistance
-  - ipartexplodestep
-  - part
-  - explode
-  - step
-  - distance
-  - double
-readonly: null
+since_version: 2020 SP0
+categories: [documents, parts]
+readonly: false
 ---
 
 # IPartExplodeStep.ExplodeDistance
@@ -31,14 +19,15 @@ Gets or sets the distance to move bodies in this explode step.
 ```csharp
 System.Double ExplodeDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Distance in meters to move bodies
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IPartExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep)
+- [IPartExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep.html)

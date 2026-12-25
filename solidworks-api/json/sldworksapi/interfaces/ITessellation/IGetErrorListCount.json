@@ -1,102 +1,52 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ITessellation",
-    "member": "IGetErrorListCount",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "FaceErrArrayCount",
-        "type": "System.Int32",
-        "description": "Number of face errors"
-      },
-      {
-        "name": "FacetErrArrayCount",
-        "type": "System.Int32",
-        "description": "Number of facet errors"
-      },
-      {
-        "name": "VertexPointErrArrayCount",
-        "type": "System.Int32",
-        "description": "Number of vertex point errors"
-      },
-      {
-        "name": "VertexNormalErrArrayCount",
-        "type": "System.Int32",
-        "description": "Number of vertex point errors"
-      },
-      {
-        "name": "VertexParamsErrArrayCount",
-        "type": "System.Int32",
-        "description": "Number of vertex parameter errors"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [
-      "ITessellation.GetErrorList",
-      "ITessellation.IGetErrorList2",
-      "ITessellation.NeedErrorList"
-    ],
-    "keywords": [
-      "igeterrorlistcount",
-      "itessellation",
-      "tessellation",
-      "error",
-      "list",
-      "count",
-      "face",
-      "err",
-      "array",
-      "int32",
-      "facet",
-      "vertex",
-      "point",
-      "normal",
-      "params",
-      "void"
-    ]
-  },
-  "title": "ITessellation.IGetErrorListCount",
-  "description": "Gets number of tessellation errors by error type.",
-  "signature": "void IGetErrorListCount( \n   out System.Int32\nFaceErrArrayCount\n,\n   out System.Int32\nFacetErrArrayCount\n,\n   out System.Int32\nVertexPointErrArrayCount\n,\n   out System.Int32\nVertexNormalErrArrayCount\n,\n   out System.Int32\nVertexParamsErrArrayCount\n)",
-  "parameters": [
-    {
-      "name": "FaceErrArrayCount",
-      "type": "System.Int32",
-      "description": "Number of face errors"
-    },
-    {
-      "name": "FacetErrArrayCount",
-      "type": "System.Int32",
-      "description": "Number of facet errors"
-    },
-    {
-      "name": "VertexPointErrArrayCount",
-      "type": "System.Int32",
-      "description": "Number of vertex point errors"
-    },
-    {
-      "name": "VertexNormalErrArrayCount",
-      "type": "System.Int32",
-      "description": "Number of vertex point errors"
-    },
-    {
-      "name": "VertexParamsErrArrayCount",
-      "type": "System.Int32",
-      "description": "Number of vertex parameter errors"
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "ITessellation.GetErrorList",
-    "ITessellation.IGetErrorList2",
-    "ITessellation.NeedErrorList"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ITessellation",
+  "member": "IGetErrorListCount",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP0",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ITessellation.IGetErrorListCount",
+ "description": "Gets number of tessellation errors by error type.",
+ "signature": "void IGetErrorListCount(out System.Int32 FaceErrArrayCount, out System.Int32 FacetErrArrayCount, out System.Int32 VertexPointErrArrayCount, out System.Int32 VertexNormalErrArrayCount, out System.Int32 VertexParamsErrArrayCount)",
+ "parameters": [
+  {
+   "name": "FaceErrArrayCount",
+   "type": "System.Int32",
+   "description": "Number of face errors"
+  },
+  {
+   "name": "FacetErrArrayCount",
+   "type": "System.Int32",
+   "description": "Number of facet errors"
+  },
+  {
+   "name": "VertexPointErrArrayCount",
+   "type": "System.Int32",
+   "description": "Number of vertex point errors"
+  },
+  {
+   "name": "VertexNormalErrArrayCount",
+   "type": "System.Int32",
+   "description": "Number of vertex point errors"
+  },
+  {
+   "name": "VertexParamsErrArrayCount",
+   "type": "System.Int32",
+   "description": "Number of vertex parameter errors"
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "ITessellation.IGetErrorList2",
+  "ITessellation.GetErrorList",
+  "ITessellation.NeedErrorList"
+ ]
 }

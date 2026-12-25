@@ -3,27 +3,11 @@ type: property
 interface: ISimulation3DContactFeatureData
 member: DynamicFrictionVelocity
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulation3DContactFeatureData.DynamicFrictionCoefficient
-keywords:
-  - friction
-  - dynamicfrictionvelocity
-  - isimulation3dcontactfeaturedata
-  - simulation3
-  - contact
-  - feature
-  - data
-  - dynamic
-  - velocity
-  - double
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulation3DContactFeatureData.DynamicFrictionVelocity
@@ -35,9 +19,6 @@ Gets or sets the dynamic friction velocity in a 3D Contact feature.
 ```csharp
 System.Double DynamicFrictionVelocity {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,15 +26,15 @@ Dynamic friction velocity
 
 ## Remarks
 
-Available only when
-ISimulation3DContactFeatureData::FrictionOption
-is
-swMotionContactFrictionType_e
-.swMotionContactFrictionDynamic.
+Available only when ISimulation3DContactFeatureData::FrictionOption is swMotionContactFrictionType_e.swMotionContactFrictionDynamic.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- ISimulation3DContactFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulation3DContactFeatureData)
+- [ISimulation3DContactFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulation3DContactFeatureData.html)
 
 ## See Also
 

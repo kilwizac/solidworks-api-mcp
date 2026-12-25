@@ -3,24 +3,10 @@ type: property
 interface: IMacroFeatureData
 member: PatternTransform
 returns: MathTransform
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IMacroFeatureData.FeatureTransform
-  - IMacroFeatureData.GetEditTargetTransform
-keywords:
-  - patterntransform
-  - imacrofeaturedata
-  - macro
-  - feature
-  - data
-  - pattern
-  - transform
-  - math
+since_version: 2006 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -33,15 +19,16 @@ Gets the pattern transform.
 ```csharp
 MathTransform PatternTransform {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Math transform
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## See Also
 
-- `IMacroFeatureData.FeatureTransform`
 - `IMacroFeatureData.GetEditTargetTransform`
+- `IMacroFeatureData.FeatureTransform`

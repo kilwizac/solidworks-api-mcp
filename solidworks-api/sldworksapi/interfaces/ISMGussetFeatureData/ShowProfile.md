@@ -3,25 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: ShowProfile
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISMGussetFeatureData.ShowCenter
-keywords:
-  - showprofile
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - show
-  - profile
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMGussetFeatureData.ShowProfile
@@ -33,9 +19,6 @@ Gets or sets whether to display the profile of the gusset in its flattened state
 ```csharp
 System.Boolean ShowProfile {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,13 +26,15 @@ True to display the profile of the flattened gusset, false to not
 
 ## Remarks
 
-This property is valid only if
-ISMGussetFeatureData::OverrideDocSettings
-is true.
+This property is valid only if ISMGussetFeatureData::OverrideDocSettings is true.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData.html)
 
 ## See Also
 

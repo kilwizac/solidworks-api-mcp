@@ -3,35 +3,10 @@ type: method
 interface: IModelDoc2
 member: ObjectDisplayAsIcon
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ObjectDisplayContent
-  - IModelDoc2.ObjectResetsize
-  - IModelDocExtension.CreateOLEObject
-  - IModelDocExtension.GetOLEObjectCount
-  - IModelDocExtension.GetOLEObjects
-  - IModelDocExtension.ICreateOLEObject
-  - IModelDocExtension.IGetOLEObjects
-  - IModelDocExtension.InsertObjectFromFile
-  - ISwOLEObject
-keywords:
-  - ole
-  - objects
-  - objectdisplayasicon
-  - imodeldoc2
-  - model
-  - doc2
-  - object
-  - display
-  - icon
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ObjectDisplayAsIcon
@@ -43,22 +18,19 @@ Shows the current OLE object as an icon.
 ```csharp
 void ObjectDisplayAsIcon()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
 - `IModelDoc2.ObjectDisplayContent`
 - `IModelDoc2.ObjectResetsize`
+- `IModelDocExtension.InsertObjectFromFile`
+- `IModelDocExtension.ICreateOLEObject`
 - `IModelDocExtension.CreateOLEObject`
 - `IModelDocExtension.GetOLEObjectCount`
 - `IModelDocExtension.GetOLEObjects`
-- `IModelDocExtension.ICreateOLEObject`
 - `IModelDocExtension.IGetOLEObjects`
-- `IModelDocExtension.InsertObjectFromFile`
 - `ISwOLEObject`

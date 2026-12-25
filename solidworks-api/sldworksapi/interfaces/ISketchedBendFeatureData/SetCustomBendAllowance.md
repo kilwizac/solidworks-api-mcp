@@ -3,33 +3,10 @@ type: method
 interface: ISketchedBendFeatureData
 member: SetCustomBendAllowance
 returns: void
-parameters:
-  -
-    name: PBendData
-    type: CustomBendAllowance
-    description: Custom bend allowance
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - ISketchedBendFeatureData.GetCustomBendAllowance
-  - ISketchedBendFeatureData.UseDefaultBendAllowance
-keywords:
-  - bends
-  - custom
-  - bend
-  - allowance
-  - setcustombendallowance
-  - isketchedbendfeaturedata
-  - sketched
-  - feature
-  - data
-  - void
-  - deduction
-  - vba
+since_version: 2003 SP0
+categories: [features, sketches]
 ---
 
 # ISketchedBendFeatureData.SetCustomBendAllowance
@@ -39,28 +16,24 @@ Sets the custom bend allowance for this sketched bend.
 ## Signature
 
 ```csharp
-void SetCustomBendAllowance( 
-   CustomBendAllowance
-PBendData
-)
+void SetCustomBendAllowance(CustomBendAllowance PBendData)
 ```
+
 ## Parameters
 
 - `PBendData` (CustomBendAllowance): Custom bend allowance
 
-## Return Value
-
-Unknown.
-
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- Set Custom Bend Deduction (VBA) (Set_Custom_Bend_Deduction_Example_VB.htm)
+- [Set Custom Bend Deduction (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Custom_Bend_Deduction_Example_VB.htm)
 
 ## See Also
 

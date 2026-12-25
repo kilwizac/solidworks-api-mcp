@@ -3,28 +3,10 @@ type: property
 interface: ISketchBlockInstance
 member: BlockToSketchTransform
 returns: MathTransform
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchBlockInstance.GetSketch
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - coordinates
-  - transform
-  - block
-  - blocktosketchtransform
-  - sketch
-  - instance
-  - math
+since_version: 2007 SP0
+categories: [sketches]
 readonly: true
 ---
 
@@ -37,13 +19,14 @@ Gets the MathTransform required to transform coordinates from the sketch block s
 ```csharp
 MathTransform BlockToSketchTransform {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Math transform
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

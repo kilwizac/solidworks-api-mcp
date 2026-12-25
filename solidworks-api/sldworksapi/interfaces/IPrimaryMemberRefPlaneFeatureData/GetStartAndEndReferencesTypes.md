@@ -3,27 +3,10 @@ type: method
 interface: IPrimaryMemberRefPlaneFeatureData
 member: GetStartAndEndReferencesTypes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getstartandendreferencestypes
-  - iprimarymemberrefplanefeaturedata
-  - primary
-  - member
-  - ref
-  - plane
-  - feature
-  - data
-  - start
-  - end
-  - references
-  - types
-  - object
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IPrimaryMemberRefPlaneFeatureData.GetStartAndEndReferencesTypes
@@ -35,10 +18,13 @@ Gets the types of the start and end reference entities of this structure system 
 ```csharp
 System.Object GetStartAndEndReferencesTypes()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of start and end reference types as defined by swSelectType_e : swSelDATUMPLANES swSelFACES
+Array of start and end reference types as defined by swSelectType_e:
+- swSelDATUMPLANES
+- swSelFACES
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

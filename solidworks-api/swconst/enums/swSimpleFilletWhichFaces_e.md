@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSimpleFilletWhichFaces_e
-description: Faces for simple-fillet features.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swSimpleFilletWhichFaces_e

@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: EditSketch
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - editsketch
-  - imodeldoc
-  - model
-  - doc
-  - edit
-  - sketch
-  - void
+categories: [sketches]
 ---
 
 # IModelDoc.EditSketch
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::EditSketch.
 ```csharp
 void EditSketch()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

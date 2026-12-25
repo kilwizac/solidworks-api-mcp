@@ -1,60 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IBody",
-    "member": "ICreateExtrusionSurfaceDLL",
-    "returns": "Surface",
-    "parameters": [
-      {
-        "name": "ProfileCurve",
-        "type": "Curve",
-        "description": ""
-      },
-      {
-        "name": "AxisDirection",
-        "type": "System.Double",
-        "description": ""
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "geometry"
-    ],
-    "related": [],
-    "keywords": [
-      "icreateextrusionsurfacedll",
-      "ibody",
-      "body",
-      "create",
-      "extrusion",
-      "surface",
-      "dll",
-      "profile",
-      "curve",
-      "axis",
-      "direction",
-      "double"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IBody",
+  "member": "ICreateExtrusionSurfaceDLL",
+  "returns": "Surface",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "geometry"
+  ]
+ },
+ "title": "IBody.ICreateExtrusionSurfaceDLL",
+ "description": "Obsolete. Superseded by IBody2::ICreateExtrusionSurfaceDLL.",
+ "signature": "Surface ICreateExtrusionSurfaceDLL(Curve ProfileCurve, ref System.Double AxisDirection)",
+ "parameters": [
+  {
+   "name": "ProfileCurve",
+   "type": "Curve",
+   "description": ""
   },
-  "title": "IBody.ICreateExtrusionSurfaceDLL",
-  "description": "Obsolete. Superseded by IBody2::ICreateExtrusionSurfaceDLL.",
-  "signature": "Surface ICreateExtrusionSurfaceDLL( \n   Curve\nProfileCurve\n,\n   ref System.Double\nAxisDirection\n)",
-  "parameters": [
-    {
-      "name": "ProfileCurve",
-      "type": "Curve",
-      "description": ""
-    },
-    {
-      "name": "AxisDirection",
-      "type": "System.Double",
-      "description": ""
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "AxisDirection",
+   "type": "System.Double",
+   "description": ""
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

@@ -3,23 +3,10 @@ type: method
 interface: IPMIGtolData
 member: GetText
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - gettext
-  - ipmigtoldata
-  - ipmi
-  - gtol
-  - data
-  - text
-  - string
-  - iannotation
-  - getpmidata
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIGtolData.GetText
@@ -31,14 +18,15 @@ Gets the text of this PMI Gtol.
 ```csharp
 System.String GetText()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Text of this PMI Gtol
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

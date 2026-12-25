@@ -1,28 +1,28 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IConcentricMateFeatureData",
-    "inherits": null,
-    "description": "Allows access to a concentric mate feature.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": [
-      "EntitiesToMate",
-      "LockRotation",
-      "MateAlignment",
-      "PickPoints"
-    ]
-  },
-  "title": "IConcentricMateFeatureData",
-  "description": "Allows access to a concentric mate feature.",
-  "common_members": [
-    "EntitiesToMate",
-    "LockRotation",
-    "MateAlignment",
-    "PickPoints"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IConcentricMateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "assemblies",
+   "features"
   ]
+ },
+ "title": "IConcentricMateFeatureData",
+ "description": "Allows access to a concentric mate feature.",
+ "remarks": "A concentric mate:\n- Places selections so that they share the same axis.\n- Can be configured to prevent rotation.\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create a concentric mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify IConcentricMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 1.\n3. Specify other properties of the ConcentricMateFeatureData object.\n\nTo edit a concentric mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a ConcentricMateFeatureData object.\n3. Modify the ConcentricMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete this concentric mate, use IModelDocExtension::DeleteSelection2.",
+ "examples": [
+  {
+   "title": "Create Standard Mates (VBA)",
+   "href": "Create_Standard_Mates_Example_VB.htm"
+  },
+  {
+   "title": "Create Standard Mates (C#)",
+   "href": "Create_Standard_Mates_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

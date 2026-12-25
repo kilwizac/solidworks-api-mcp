@@ -3,34 +3,10 @@ type: method
 interface: ISketchManager
 member: InsertExplodeLineSketch
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - IAssemblyDoc.AutoExplode
-  - ISketch.InsertRouteLine
-  - ISketchManager.Insert3DSketch
-keywords:
-  - explode
-  - lines
-  - sketch
-  - see
-  - also
-  - isketch
-  - line
-  - insertexplodelinesketch
-  - isketchmanager
-  - manager
-  - insert
-  - boolean
-  - route
-  - vb
-  - net
-  - vba
-  - jog
+since_version: 2010 SP0
+categories: [sketches]
 ---
 
 # ISketchManager.InsertExplodeLineSketch
@@ -42,22 +18,23 @@ Inserts or closes an explode line sketch in an exploded view.
 ```csharp
 System.Boolean InsertExplodeLineSketch()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the explode line sketch is inserted or closed, false if not
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Insert Explode Line Sketch and Route Line (VB.NET) (Insert_Exploded_Line_Sketch_and_Route_Line_Example_VBNET.htm)
-- Insert Explode Line Sketch and Route Line (VBA) (Insert_Exploded_Line_Sketch_and_Route_Line_Example_VB.htm)
-- Insert Explode Line Sketch and Jog Line (VB.NET) (Insert_Explode_Line_Sketch_and_Jog_Line_Example_VBNET.htm)
-- Insert Explode Line Sketch and Jog Line (VBA) (Insert_Explode_Line_Sketch_and_Jog_Line_Example_VB.htm)
-- Insert Explode Line Sketch and Jog Line (C#) (Insert_Explode_Line_Sketch_and_Jog_Line_Example_CSharp.htm)
-- Insert Explode Line Sketch and Route Line (C#) (Insert_Exploded_Line_Sketch_and_Route_Line_Example_CSharp.htm)
+- [Insert Explode Line Sketch and Route Line (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Exploded_Line_Sketch_and_Route_Line_Example_VBNET.htm)
+- [Insert Explode Line Sketch and Route Line (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Exploded_Line_Sketch_and_Route_Line_Example_VB.htm)
+- [Insert Explode Line Sketch and Jog Line (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Explode_Line_Sketch_and_Jog_Line_Example_VBNET.htm)
+- [Insert Explode Line Sketch and Jog Line (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Explode_Line_Sketch_and_Jog_Line_Example_VB.htm)
+- [Insert Explode Line Sketch and Jog Line (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Explode_Line_Sketch_and_Jog_Line_Example_CSharp.htm)
+- [Insert Explode Line Sketch and Route Line (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Exploded_Line_Sketch_and_Route_Line_Example_CSharp.htm)
 
 ## See Also
 

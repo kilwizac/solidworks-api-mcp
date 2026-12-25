@@ -3,27 +3,10 @@ type: method
 interface: IDisplayDimension
 member: GetSupportsGenericText
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getsupportsgenerictext
-  - idisplaydimension
-  - display
-  - dimension
-  - supports
-  - generic
-  - text
-  - boolean
-  - solidworks
-  - version
-  - vb
-  - net
-  - vba
+since_version: 2011 SP4
+categories: [dimensions]
 ---
 
 # IDisplayDimension.GetSupportsGenericText
@@ -35,16 +18,17 @@ Gets whether the display dimension was created in SOLIDWORKS 2011 or later, whic
 ```csharp
 System.Boolean GetSupportsGenericText()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the display dimension was created in SOLIDWORKS 2011 or later and is generic text, false if the display dimension was created in an earlier release of SOLIDWORKS and is dimension text
 
+## Availability
+
+SOLIDWORKS 2011 SP4 and later
+
 ## Examples
 
-- Get SOLIDWORKS Version of Display Dimension (C#) (Get_SOLIDWORKS_Version_of_Display_Dimension_Example_CSharp.htm)
-- Get SOLIDWORKS Version of Display Dimension (VB.NET) (Get_SOLIDWORKS_Version_of_Display_Dimension_Example_VBNET.htm)
-- Get SOLIDWORKS Version of Display Dimension (VBA) (Get_SOLIDWORKS_Version_of_Display_Dimension_Example_VB.htm)
+- [Get SOLIDWORKS Version of Display Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_SOLIDWORKS_Version_of_Display_Dimension_Example_CSharp.htm)
+- [Get SOLIDWORKS Version of Display Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_SOLIDWORKS_Version_of_Display_Dimension_Example_VBNET.htm)
+- [Get SOLIDWORKS Version of Display Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_SOLIDWORKS_Version_of_Display_Dimension_Example_VB.htm)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserPreferenceStringValue_e
-description: User-preference enumerators for system options and document properties.
-member_count: 140
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 140
+categories: [constants]
 ---
 
 # swUserPreferenceStringValue_e
@@ -157,3 +154,11 @@ User-preference enumerators for system options and document properties.
 | `swWeldmentGenericCutlistID` |  | See System Options and Document Properties. |
 | `swWeldmentSheetmetalCutlistID` |  | See System Options and Document Properties. |
 | `swWeldmentStructureCutlistID` |  | See System Options and Document Properties. |
+
+## See Also
+
+- `swUserPreferenceDoubleValue_e`
+- `swUserPreferenceIntegerValue_e`
+- `swUserPreferenceStringListValue_e`
+- `swUserPreferenceTextFormat_e`
+- `swUserPreferenceToggle_e`

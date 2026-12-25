@@ -1,35 +1,30 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPrimaryMemberPointLengthFeatureData",
-    "inherits": null,
-    "description": "Allows access to a structure system member originating at a point and extending to a specified end condition.",
-    "member_count": 10,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "DirectionReference",
-      "EndCondition",
-      "EndPlane",
-      "EndPoint",
-      "GetPoints",
-      "GetPointsTypes",
-      "Length",
-      "ReverseDirection"
-    ]
-  },
-  "title": "IPrimaryMemberPointLengthFeatureData",
-  "description": "Allows access to a structure system member originating at a point and extending to a specified end condition.",
-  "common_members": [
-    "DirectionReference",
-    "EndCondition",
-    "EndPlane",
-    "EndPoint",
-    "GetPoints",
-    "GetPointsTypes",
-    "Length",
-    "ReverseDirection"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPrimaryMemberPointLengthFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IPrimaryMemberPointLengthFeatureData",
+ "description": "Allows access to a structure system member originating at a point and extending to a specified end condition.",
+ "remarks": "See the IStructureSystemFolder Remarks.\n\nFor more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > PrimaryMember PropertyManager topic.",
+ "examples": [
+  {
+   "title": "Create Point Length Structure System Member (VB.NET)",
+   "href": "Create_Point_Length_SSMember_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Point Length Structure System Member (C#)",
+   "href": "Create_Point_Length_SSMember_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IPrimaryStructuralMemberFeatureData",
+  "IStructureSystemMemberFeatureData"
+ ]
 }

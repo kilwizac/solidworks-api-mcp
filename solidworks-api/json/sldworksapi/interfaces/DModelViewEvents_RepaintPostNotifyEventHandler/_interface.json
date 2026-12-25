@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DModelViewEvents_RepaintPostNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when a view has been repainted.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": []
-  },
-  "title": "DModelViewEvents_RepaintPostNotifyEventHandler",
-  "description": "Post-notifies the user program when a view has been repainted.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DModelViewEvents_RepaintPostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "DModelViewEvents_RepaintPostNotifyEventHandler",
+ "description": "Post-notifies the user program when a view has been repainted.",
+ "signature": "public delegate System.Int32 DModelViewEvents_RepaintPostNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swViewRepaintPostNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

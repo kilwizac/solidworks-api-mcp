@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_RenameDisplayTitleNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the display title changes for an item in the FeatureManager design tree.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_RenameDisplayTitleNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2020 SP4",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_RenameDisplayTitleNotifyEventHandler",
+ "description": "Fired when the display title changes for an item in the FeatureManager design tree.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_RenameDisplayTitleNotifyEventHandler(System.String oldName, System.String NewName)",
+ "parameters": [
+  {
+   "name": "oldName",
+   "type": "System.String",
+   "description": "Previous display title"
   },
-  "title": "DAssemblyDocEvents_RenameDisplayTitleNotifyEventHandler",
-  "description": "Fired when the display title changes for an item in the FeatureManager design tree.",
-  "common_members": []
+  {
+   "name": "NewName",
+   "type": "System.String",
+   "description": "New display title"
+  }
+ ],
+ "returns": "",
+ "remarks": "Change the display title by using IModelDocExtension::DisplayTitle.\n\nIf developing a C++ application, use swAssemblyRenamedDisplayTitleNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPrimaryMemberPointLengthEndCondition_e
-description: Structure system primary member point length end conditions.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPrimaryMemberPointLengthEndCondition_e

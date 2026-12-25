@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHandleWindowFromHandleCreationFailure_e
-description: Actions on failure to create a .NET control on a PropertyManager page.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swHandleWindowFromHandleCreationFailure_e

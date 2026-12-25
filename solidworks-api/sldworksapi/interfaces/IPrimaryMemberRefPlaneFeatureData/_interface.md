@@ -1,34 +1,34 @@
 ---
 type: interface
 interface: IPrimaryMemberRefPlaneFeatureData
-inherits: null
-description: Allows access to a structure system member created along the intersection of two or more planes.
-member_count: 9
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - GetReferenceAxes
-  - GetReferenceAxesTypes
-  - GetReferenceLocations
-  - GetReferenceLocationsTypes
-  - GetStartAndEndReferences
-  - GetStartAndEndReferencesTypes
-  - SetReferenceAxes
-  - SetReferenceLocations
+deprecated: false
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IPrimaryMemberRefPlaneFeatureData
 
 Allows access to a structure system member created along the intersection of two or more planes.
 
-## Common Members
+## Remarks
 
-- `GetReferenceAxes`
-- `GetReferenceAxesTypes`
-- `GetReferenceLocations`
-- `GetReferenceLocationsTypes`
-- `GetStartAndEndReferences`
-- `GetStartAndEndReferencesTypes`
-- `SetReferenceAxes`
-- `SetReferenceLocations`
+The number of members created = (IPrimaryMemberRefPlaneFeatureData::GetReferenceAxes * IPrimaryMemberRefPlaneFeatureData::GetReferenceLocations)
+
+See the IStructureSystemFolder Remarks.
+
+For more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > PrimaryMember PropertyManager topic.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [Create Reference Plane Structure System Member (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Ref_Plane_SSMember_Example_VBNET.htm)
+- [Create Reference Plane Structure System Member (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Ref_Plane_SSMember_Example_CSharp.htm)
+
+## Accessors
+
+- `IPrimaryStructuralMemberFeatureData`
+- `IStructureSystemMemberFeatureData`

@@ -3,24 +3,11 @@ type: property
 interface: IBeltChainFeatureData
 member: PulleyComponents
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - pulleycomponents
-  - ibeltchainfeaturedata
-  - belt
-  - chain
-  - feature
-  - data
-  - pulley
-  - components
-  - object
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBeltChainFeatureData.PulleyComponents
@@ -32,9 +19,6 @@ Gets and sets the components in this belt/chain assembly feature.
 ```csharp
 System.Object PulleyComponents {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,12 +26,12 @@ Array of pulley members, e.g., cylindrical faces, axes, wheels, gears
 
 ## Remarks
 
-The array maps one-to-one with the arrays of
-IBeltChainFeatureData::FlipSides
-and
-IBeltChainFeatureData::PulleyDiameters
-.
+The array maps one-to-one with the arrays of IBeltChainFeatureData::FlipSides and IBeltChainFeatureData::PulleyDiameters.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IBeltChainFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData)
+- [IBeltChainFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData.html)

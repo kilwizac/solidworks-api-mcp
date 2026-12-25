@@ -1,0 +1,39 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwComFeature",
+  "member": "Edit",
+  "returns": "System.Object",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2003 SP0",
+  "categories": [
+   "documents",
+   "features"
+  ]
+ },
+ "title": "ISwComFeature.Edit",
+ "description": "Allows you to edit the definition of a macro feature created using COM.",
+ "signature": "System.Object Edit(System.Object app, System.Object modelDoc, System.Object feature)",
+ "parameters": [
+  {
+   "name": "app",
+   "type": "System.Object",
+   "description": "SOLIDWORKS application"
+  },
+  {
+   "name": "modelDoc",
+   "type": "System.Object",
+   "description": "SOLIDWORKS document in which the macro feature appears"
+  },
+  {
+   "name": "feature",
+   "type": "System.Object",
+   "description": "Macro feature whose definition you want to edit"
+  }
+ ],
+ "returns": "True if editing the definition of the macro feature is successful, false if not",
+ "remarks": "This method is required. See Exposed COM DLL or Executable and Macro Features and Overview of Macro Features for more information.",
+ "examples": [],
+ "related": []
+}

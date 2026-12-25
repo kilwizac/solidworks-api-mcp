@@ -3,34 +3,10 @@ type: method
 interface: IMathPoint
 member: AddVector
 returns: System.Object
-parameters:
-  -
-    name: VectorObjIn
-    type: System.Object
-    description: Math vector by which to translate this math point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMathPoint.IAddVector
-  - IMathPoint.ISubtractVector
-  - IMathPoint.SubtractVector
-keywords:
-  - addvector
-  - imathpoint
-  - math
-  - point
-  - add
-  - vector
-  - obj
-  - object
-  - locate
-  - apex
-  - conical
-  - face
-  - vba
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IMathPoint.AddVector
@@ -40,11 +16,9 @@ Translates a math point by a math vector to create a new math point.
 ## Signature
 
 ```csharp
-System.Object AddVector( 
-   System.Object
-VectorObjIn
-)
+System.Object AddVector(System.Object VectorObjIn)
 ```
+
 ## Parameters
 
 - `VectorObjIn` (System.Object): Math vector by which to translate this math point
@@ -53,12 +27,16 @@ VectorObjIn
 
 Newly created translated math point or NULL if the operation fails
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- Locate Apex of Conical Face (VBA) (Locate_Apex_of_Conical_Face_Example_VB.htm)
+- [Locate Apex of Conical Face (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Locate_Apex_of_Conical_Face_Example_VB.htm)
 
 ## See Also
 
 - `IMathPoint.IAddVector`
-- `IMathPoint.ISubtractVector`
 - `IMathPoint.SubtractVector`
+- `IMathPoint.ISubtractVector`

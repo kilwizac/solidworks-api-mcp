@@ -1,17 +1,14 @@
 ---
 type: enum
 name: sw3DExperienceCfgType_e
-description: Types of configurations viewed in SOLIDWORKS Design Augmented.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # sw3DExperienceCfgType_e
 
-Types of configurations viewed in SOLIDWORKS Design Augmented.
+Types of configurations viewed in SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
 
 ## Values
 

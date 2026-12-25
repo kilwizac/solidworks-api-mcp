@@ -3,24 +3,11 @@ type: property
 interface: IConcentricMateFeatureData
 member: MateAlignment
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - matealignment
-  - iconcentricmatefeaturedata
-  - concentric
-  - mate
-  - feature
-  - data
-  - alignment
-  - int32
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IConcentricMateFeatureData.MateAlignment
@@ -32,14 +19,15 @@ Gets or sets the mate alignment of this concentric mate.
 ```csharp
 System.Int32 MateAlignment {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Mate alignment as defined in swMateAlign_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IConcentricMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConcentricMateFeatureData)
+- [IConcentricMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConcentricMateFeatureData.html)

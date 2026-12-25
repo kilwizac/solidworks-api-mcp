@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDraftType_e
-description: Draft types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDraftType_e

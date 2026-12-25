@@ -3,41 +3,10 @@ type: method
 interface: IShellFeatureData
 member: ISetFacesRemoved
 returns: void
-parameters:
-  -
-    name: Count
-    type: System.Int32
-    description: Number of faces
-  -
-    name: FaceArray
-    type: System.Object
-    description: in-process, unmanaged C++: Pointer to an array of faces to remove of size Count VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IShellFeatureData.FacesRemoved
-  - IShellFeatureData.FacesRemovedCount
-  - IShellFeatureData.IGetFacesRemoved
-keywords:
-  - shell
-  - see
-  - also
-  - ishellfeaturedata
-  - removed
-  - faces
-  - isetfacesremoved
-  - feature
-  - data
-  - count
-  - int32
-  - face
-  - array
-  - object
-  - void
+since_version: 2001Plus SP0
+categories: [features, geometry]
 ---
 
 # IShellFeatureData.ISetFacesRemoved
@@ -47,31 +16,30 @@ Sets the faces to remove in this shell feature.
 ## Signature
 
 ```csharp
-void ISetFacesRemoved( 
-   System.Int32
-Count
-,
-   ref System.Object
-FaceArray
-)
+void ISetFacesRemoved(System.Int32 Count, ref System.Object FaceArray)
 ```
+
 ## Parameters
 
 - `Count` (System.Int32): Number of faces
-- `FaceArray` (System.Object): in-process, unmanaged C++: Pointer to an array of faces to remove of size Count VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- `FaceArray` (System.Object):
 
-## Return Value
+  - in-process, unmanaged C++: Pointer to an array of faces to remove of size Count
 
-Unknown.
+  VBA, VB.NET, C#, and C++/CLI: Not supported
+
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
+- `IShellFeatureData.IGetFacesRemoved`
 - `IShellFeatureData.FacesRemoved`
 - `IShellFeatureData.FacesRemovedCount`
-- `IShellFeatureData.IGetFacesRemoved`

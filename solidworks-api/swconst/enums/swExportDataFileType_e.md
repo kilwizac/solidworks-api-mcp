@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swExportDataFileType_e
-description: Export data file types.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swExportDataFileType_e

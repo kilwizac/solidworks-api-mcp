@@ -3,20 +3,10 @@ type: method
 interface: IFlatPatternFolder
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getfeature
-  - iflatpatternfolder
-  - flat
-  - pattern
-  - folder
-  - feature
+since_version: 2014 SP0
+categories: [features]
 ---
 
 # IFlatPatternFolder.GetFeature
@@ -28,14 +18,15 @@ Gets the feature for this flat-pattern folder.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFeature
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IFlatPatternFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFlatPatternFolder)
+- [IFlatPatternFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IFlatPatternFolder.html)

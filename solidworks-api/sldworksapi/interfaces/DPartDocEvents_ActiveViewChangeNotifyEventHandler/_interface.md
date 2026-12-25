@@ -1,16 +1,26 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_ActiveViewChangeNotifyEventHandler
-inherits: null
-description: Fired when the active view changes.
-member_count: 0
 docset: sldworksapi
-categories:
-  - parts
-  - ui
-common_members: []
+deprecated: false
+since_version: 2009 SP0
+categories: [parts, ui]
 ---
 
 # DPartDocEvents_ActiveViewChangeNotifyEventHandler
 
 Fired when the active view changes.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_ActiveViewChangeNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swPartActiveViewChangeNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

@@ -1,34 +1,29 @@
 ---
 type: interface
 interface: ISecondaryMemberUpToMembersFeatureData
-inherits: null
-description: Allows access to a secondary structure system up-to member that is created between a selected point and one or more primary structure system members or between one or more point-member pairs.
-member_count: 12
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - DistanceMember
-  - GetFromPoint
-  - GetFromPointMembers
-  - GetPointMemberPairs
-  - LengthRatioMember
-  - MemberPointParametersType
-  - RevDirectionDistanceMember
-  - RevDirectionLengthRatioMember
+deprecated: false
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ISecondaryMemberUpToMembersFeatureData
 
 Allows access to a secondary structure system up-to member that is created between a selected point and one or more primary structure system members or between one or more point-member pairs.
 
-## Common Members
+## Remarks
 
-- `DistanceMember`
-- `GetFromPoint`
-- `GetFromPointMembers`
-- `GetPointMemberPairs`
-- `LengthRatioMember`
-- `MemberPointParametersType`
-- `RevDirectionDistanceMember`
-- `RevDirectionLengthRatioMember`
+For more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Secondary Members > Creating Secondary Members with the Up to Members Method topic.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
+## Examples
+
+- [ISecondaryMemberBetweenPointsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html)
+
+## Accessors
+
+- `ISecondaryStructuralMemberFeatureData`
+- `IStructureSystemMemberFeatureData`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimensionTextParts_e
-description: Options for getting and setting display dimension text.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swDimensionTextParts_e
@@ -17,7 +14,7 @@ Options for getting and setting display dimension text.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDimensionTextAll` | 0 | Entire dimension text string ( IDisplayDimension::SetText only) |
+| `swDimensionTextAll` | 0 | Entire dimension text string (IDisplayDimension::SetText only) |
 | `swDimensionTextCalloutAbove` | 3 | Callout-above portion of the text |
 | `swDimensionTextCalloutAboveDefinition` | 7 | Definition of the callout portion of the text above the dimension |
 | `swDimensionTextCalloutBelow` | 4 | Callout-below portion of the text |

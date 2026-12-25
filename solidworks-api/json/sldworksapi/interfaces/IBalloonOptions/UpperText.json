@@ -1,34 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IBalloonOptions",
-    "member": "UpperText",
-    "returns": "System.String",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [],
-    "keywords": [
-      "uppertext",
-      "iballoonoptions",
-      "balloon",
-      "options",
-      "upper",
-      "text",
-      "string"
-    ],
-    "readonly": null
-  },
-  "title": "IBalloonOptions.UpperText",
-  "description": "Gets and sets the upper text of the balloon.",
-  "signature": "System.String UpperText {get; set;}",
-  "parameters": [],
-  "returns": "Upper text of the balloon (see Remarks )",
-  "remarks": "You can only get or set the upper text in a BOM balloon using\nINote::GetBomBalloonText\nor\nINote::SetBomBalloonText\nafter\ninserting a BOM balloon\n.\nSee the SOLIDWORKS Help for additional details about balloons.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "IBalloonOptions",
+  "member": "UpperText",
+  "returns": "System.String",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2012 SP0",
+  "categories": [
+   "dimensions"
+  ],
+  "readonly": false
+ },
+ "title": "IBalloonOptions.UpperText",
+ "description": "Gets and sets the upper text of the balloon.",
+ "signature": "System.String UpperText {get; set;}",
+ "parameters": [],
+ "returns": "Upper text of the balloon (see Remarks)",
+ "remarks": "You can only get or set the upper text in a BOM balloon using INote::GetBomBalloonText or INote::SetBomBalloonText after inserting a BOM balloon.\n\nSee the SOLIDWORKS Help for additional details about balloons.",
+ "examples": [],
+ "related": []
 }

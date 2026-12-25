@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTabEdgesType_e
-description: Types of tab edge treatments for Tab and Slot groups.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTabEdgesType_e

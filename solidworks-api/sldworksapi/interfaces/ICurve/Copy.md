@@ -3,19 +3,10 @@ type: method
 interface: ICurve
 member: Copy
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-related:
-  - ICurve.ICopy
-keywords:
-  - copy
-  - icurve
-  - curve
-  - object
+categories: [documents]
 ---
 
 # ICurve.Copy
@@ -27,9 +18,6 @@ Gets a copy of this curve.
 ```csharp
 System.Object Copy()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

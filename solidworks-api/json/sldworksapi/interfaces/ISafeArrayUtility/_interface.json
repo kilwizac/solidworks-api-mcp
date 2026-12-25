@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISafeArrayUtility",
-    "inherits": null,
-    "description": "Access the ISafeArrayUtility interface, which can:\nget an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type and return a packed Variant SafeArray to use in methods that requires passing a packed Variant SafeArray.\nget a packed Variant SafeArray and return an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type.\nget a Variant SafeArray and return the number of SafeArray objects in the Variant SafeArray and their data type.\nget and put a value in a Variant SafeArray of the same data type.",
-    "member_count": 21,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "GetBoolean",
-      "GetBstr",
-      "GetByte",
-      "GetDispatch",
-      "GetDouble",
-      "GetInfo",
-      "GetLong",
-      "GetLongLong"
-    ]
-  },
-  "title": "ISafeArrayUtility",
-  "description": "Access the ISafeArrayUtility interface, which can:\nget an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type and return a packed Variant SafeArray to use in methods that requires passing a packed Variant SafeArray.\nget a packed Variant SafeArray and return an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type.\nget a Variant SafeArray and return the number of SafeArray objects in the Variant SafeArray and their data type.\nget and put a value in a Variant SafeArray of the same data type.",
-  "common_members": [
-    "GetBoolean",
-    "GetBstr",
-    "GetByte",
-    "GetDispatch",
-    "GetDouble",
-    "GetInfo",
-    "GetLong",
-    "GetLongLong"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISafeArrayUtility",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2015 SP0",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ISafeArrayUtility",
+ "description": "Access the ISafeArrayUtility interface, which can:\n- get an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type and return a packed Variant SafeArray to use in methods that requires passing a packed Variant SafeArray.\n- get a packed Variant SafeArray and return an unpacked array of native SOLIDWORKS Dispatch-based objects of the same data type.\n- get a Variant SafeArray and return the number of SafeArray objects in the Variant SafeArray and their data type.\n- get and put a value in a Variant SafeArray of the same data type.",
+ "remarks": "The ISafeArrayUtility interface replaces the SOLIDWORKS SafeArray template class, which you might have used in earlier versions of SOLIDWORKS to instantiate SafeArrays for methods requiring Variant arrays in your C++ projects.\n\nThis ISafeArrayUtility interface's methods are only compatible with raw pointers and BSTRs; this interface's methods are not compatible with smart pointers (i.e., reference counted) or the Active Template Library (ATL) class CComBSTR. For example:\n\nIDispatch* pDisp1; //This works\n\nIDispatchPtr pDisp2 //This does not work\n\nCComPtr<IDispatch> pDisp3 //This does not work\n\nBSTR fileName1 //This works\n\nCComBSTR fileName2 //This does not work",
+ "examples": [
+  {
+   "title": "Get Names of Configurations Using Variant (C++)",
+   "href": "ConfigurationTraversalCPP.htm"
+  },
+  {
+   "title": "Get Object's Persistent Reference ID (C++)",
+   "href": "Get_Object_s_Persistent_Reference_ID_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Get Spline Points (C++)",
+   "href": "Get_Spline_Points_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Get Scale Factor of Each Model View (C++)",
+   "href": "Get_Scale_of_Each_Model_View_Example_CPlusPlus_COM.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ISldWorks.GetSafeArrayUtility"
+ ]
 }

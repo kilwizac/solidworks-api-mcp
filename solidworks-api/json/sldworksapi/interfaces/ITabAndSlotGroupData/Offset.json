@@ -1,41 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ITabAndSlotGroupData",
-    "member": "Offset",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "offset",
-      "itabandslotgroupdata",
-      "tab",
-      "slot",
-      "group",
-      "data",
-      "boolean",
-      "itabandslotfeaturedata"
-    ],
-    "readonly": null
-  },
-  "title": "ITabAndSlotGroupData.Offset",
-  "description": "Gets or sets whether to offset the tabs/slots from the edge of the model.",
-  "signature": "System.Boolean Offset {get; set;}",
-  "parameters": [],
-  "returns": "True to offset the tabs/slots, false to not",
-  "remarks": "If you set this property to true, also set:\nITabAndSlotGroupData::D1OffsetFromStart\nITabAndSlotGroupData::D2OffsetFromEnd",
-  "examples": [
-    {
-      "title": "ITabAndSlotFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITabAndSlotFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ITabAndSlotGroupData",
+  "member": "Offset",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "ITabAndSlotGroupData.Offset",
+ "description": "Gets or sets whether to offset the tabs/slots from the edge of the model.",
+ "signature": "System.Boolean Offset {get; set;}",
+ "parameters": [],
+ "returns": "True to offset the tabs/slots, false to not",
+ "remarks": "If you set this property to true, also set:\n- ITabAndSlotGroupData::D1OffsetFromStart\n- ITabAndSlotGroupData::D2OffsetFromEnd",
+ "examples": [
+  {
+   "title": "ITabAndSlotFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITabAndSlotFeatureData.html"
+  }
+ ],
+ "related": []
 }

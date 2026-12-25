@@ -3,22 +3,11 @@ type: property
 interface: ITableAnnotation
 member: UpperCase
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - uppercase
-  - itableannotation
-  - table
-  - annotation
-  - upper
-  - case
-  - int32
-readonly: null
+since_version: 2018 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # ITableAnnotation.UpperCase
@@ -30,10 +19,11 @@ Gets or sets whether text in the table is all upper case.
 ```csharp
 System.Int32 UpperCase {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 1 if text is all upper case, 0 if not
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later

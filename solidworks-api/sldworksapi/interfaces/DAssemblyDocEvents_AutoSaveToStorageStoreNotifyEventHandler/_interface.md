@@ -1,16 +1,26 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_AutoSaveToStorageStoreNotifyEventHandler
-inherits: null
-description: Fired when the assembly document is automatically saved to third-party IStorage storage.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-  - file-io
-common_members: []
+deprecated: false
+since_version: 2010 SP0
+categories: [assemblies, file-io]
 ---
 
 # DAssemblyDocEvents_AutoSaveToStorageStoreNotifyEventHandler
 
 Fired when the assembly document is automatically saved to third-party IStorage storage.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_AutoSaveToStorageStoreNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAssemblyAutoSaveToStorageStoreNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later

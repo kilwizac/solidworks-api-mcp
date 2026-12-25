@@ -1,17 +1,14 @@
 ---
 type: enum
 name: swTaskPaneBitmapsOptions_e
-description: SOLIDWORKS standard Task Pane toolbar bitmap buttons .
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swTaskPaneBitmapsOptions_e
 
-SOLIDWORKS standard Task Pane toolbar bitmap buttons .
+SOLIDWORKS standard Task Pane toolbar bitmap buttons.
 
 ## Values
 

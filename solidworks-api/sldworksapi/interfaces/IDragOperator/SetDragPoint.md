@@ -3,28 +3,10 @@ type: method
 interface: IDragOperator
 member: SetDragPoint
 returns: System.Boolean
-parameters:
-  -
-    name: Point
-    type: System.Object
-    description: Array of size 3 containing the X, Y, Z coordinate of the drag point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IDragOperator.GetDragPoint
-  - IDragOperator.IGetDragPoint
-  - IDragOperator.ISetDragPoint
-keywords:
-  - setdragpoint
-  - idragoperator
-  - drag
-  - operator
-  - point
-  - object
-  - boolean
+since_version: 2001Plus SP0
+categories: [assemblies]
 ---
 
 # IDragOperator.SetDragPoint
@@ -34,11 +16,9 @@ Sets the drag point.
 ## Signature
 
 ```csharp
-System.Boolean SetDragPoint( 
-   System.Object
-Point
-)
+System.Boolean SetDragPoint(System.Object Point)
 ```
+
 ## Parameters
 
 - `Point` (System.Object): Array of size 3 containing the X, Y, Z coordinate of the drag point
@@ -46,6 +26,10 @@ Point
 ## Return Value
 
 True if successful, false if not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

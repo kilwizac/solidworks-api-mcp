@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMoveableDatumDirection_e
-description: Directions for moveable datum target symbols.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swMoveableDatumDirection_e

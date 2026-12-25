@@ -3,32 +3,10 @@ type: property
 interface: IAssemblyDoc
 member: InterferenceDetectionManager
 returns: InterferenceDetectionMgr
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related: []
-keywords:
-  - interference
-  - detection
-  - interferencedetectionmanager
-  - iassemblydoc
-  - assembly
-  - doc
-  - manager
-  - mgr
-  - run
-  - vb
-  - net
-  - vba
-  - detect
-  - interferences
-  - using
-  - transform
+since_version: 2007 SP0
+categories: [assemblies, core, ui]
 readonly: true
 ---
 
@@ -41,19 +19,20 @@ Gets the Interference Detection manager, which allows you to run interference de
 ```csharp
 InterferenceDetectionMgr InterferenceDetectionManager {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IInterferenceDetectionMgr
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Run Interference Detection (C#) (Run_Interference_Detection_Example_CSharp.htm)
-- Run Interference Detection (VB.NET) (Run_Interference_Detection_Example_VBNET.htm)
-- Run Interference Detection (VBA) (Run_Interference_Detection_Example_VB.htm)
-- Detect Interferences Using a Transform (VBA) (Detect_Interferences_Using_a_Transform_Example_VB.htm)
-- Detect Interferences Using a Transform (VB.NET) (Detect_Interferences_Using_a_Transform_Example_VBNET.htm)
-- Detect Interferences Using a Transform (C#) (Detect_Interferences_Using_a_Transform_Example_CSharp.htm)
+- [Run Interference Detection (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_CSharp.htm)
+- [Run Interference Detection (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VBNET.htm)
+- [Run Interference Detection (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VB.htm)
+- [Detect Interferences Using a Transform (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Detect_Interferences_Using_a_Transform_Example_VB.htm)
+- [Detect Interferences Using a Transform (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Detect_Interferences_Using_a_Transform_Example_VBNET.htm)
+- [Detect Interferences Using a Transform (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Detect_Interferences_Using_a_Transform_Example_CSharp.htm)

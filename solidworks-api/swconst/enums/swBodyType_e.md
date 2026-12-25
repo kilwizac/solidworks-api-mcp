@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBodyType_e
-description: Valid body types.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swBodyType_e

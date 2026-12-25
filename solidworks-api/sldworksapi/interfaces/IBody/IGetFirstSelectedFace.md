@@ -3,21 +3,10 @@ type: method
 interface: IBody
 member: IGetFirstSelectedFace
 returns: Face
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-  - selections
-related: []
-keywords:
-  - igetfirstselectedface
-  - ibody
-  - body
-  - first
-  - selected
-  - face
+categories: [geometry, selections]
 ---
 
 # IBody.IGetFirstSelectedFace
@@ -29,10 +18,3 @@ Obsolete. Superseded by IBody2::IGetFirstSelectedFace.
 ```csharp
 Face IGetFirstSelectedFace()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,23 +3,11 @@ type: property
 interface: IHelixFeatureData
 member: TaperOutward
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - taperoutward
-  - ihelixfeaturedata
-  - helix
-  - feature
-  - data
-  - taper
-  - outward
-  - boolean
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IHelixFeatureData.TaperOutward
@@ -31,10 +19,11 @@ Gets or sets the direction of the taper for this constant-pitch helix feature.
 ```csharp
 System.Boolean TaperOutward {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if outward, false if inward
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

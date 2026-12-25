@@ -1,39 +1,25 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISldWorks",
-    "member": "RunBatchSaveProcess",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "documents",
-      "file-io",
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "3dexperience",
-      "runbatchsaveprocess",
-      "isldworks",
-      "sld",
-      "works",
-      "run",
-      "batch",
-      "save",
-      "process",
-      "boolean"
-    ]
-  },
-  "title": "ISldWorks.RunBatchSaveProcess",
-  "description": "Batch saves files to 3DEXPERIENCE.",
-  "signature": "System.Boolean RunBatchSaveProcess()",
-  "parameters": [],
-  "returns": "True if batch save successful, false if not",
-  "remarks": "This method is valid only for\nSOLIDWORKS Design Augmented\n.\nCall this method:\nafter loading the files to save using\nISldWorks::ShowBatchSaveTo3DExperienceDlg\n.\nbefore calling\nISldWorks::GetBatchUploadedFilesInfo\n.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISldWorks",
+  "member": "RunBatchSaveProcess",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP3",
+  "categories": [
+   "core",
+   "documents",
+   "file-io",
+   "ui"
+  ]
+ },
+ "title": "ISldWorks.RunBatchSaveProcess",
+ "description": "Batch saves files to 3DEXPERIENCE.",
+ "signature": "System.Boolean RunBatchSaveProcess()",
+ "parameters": [],
+ "returns": "True if batch save successful, false if not",
+ "remarks": "This method is valid only for SOLIDWORKS Design connected to the 3DEXPERIENCE platform.\n\nCall this method:\n- after loading the files to save using ISldWorks::ShowBatchSaveTo3DExperienceDlg.\n- before calling ISldWorks::GetBatchUploadedFilesInfo.",
+ "examples": [],
+ "related": []
 }

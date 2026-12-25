@@ -1,35 +1,58 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDerivedPatternFeatureData",
-    "inherits": null,
-    "description": "Allows access to a derived pattern feature.",
-    "member_count": 18,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "DrivingFeatureSkippedItemArray",
-      "ForceUseSeedConfiguration",
-      "GetSeedComponentCount",
-      "GetSkippedItemCount",
-      "GetTransform",
-      "IAccessSelections",
-      "IAccessSelections2"
-    ]
-  },
-  "title": "IDerivedPatternFeatureData",
-  "description": "Allows access to a derived pattern feature.",
-  "common_members": [
-    "AccessSelections",
-    "DrivingFeatureSkippedItemArray",
-    "ForceUseSeedConfiguration",
-    "GetSeedComponentCount",
-    "GetSkippedItemCount",
-    "GetTransform",
-    "IAccessSelections",
-    "IAccessSelections2"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDerivedPatternFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IDerivedPatternFeatureData",
+ "description": "Allows access to a derived pattern feature.",
+ "remarks": "Read Pattern Features and their Feature Data Objects.\n\nBefore calling IFeatureManager::CreateDefinition, you must pre-select the entities needed to create the derived pattern feature. Use IModelDocExtension::SelectByID2 to select the seed components and pattern feature in any order using Marks:\n- seed component = 1\n- pattern feature = 2\n\nYou must call IFeatureManager::CreateFeature after initializing this feature data object in order to successfully create the derived pattern feature.\n\nNOTE: A derived pattern feature is also called a pattern driven pattern feature.\n\nFor more information, see the SOLIDWORKS Design user-interface help > Assemblies > Basic Component Operations > Component Patterns > Pattern Driven Component Pattern PropertyManager topic.",
+ "examples": [
+  {
+   "title": "Get and Set Seed Components (C#)",
+   "href": "Get_and_Set_Seed_Components_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Set Seed Components (VB.NET)",
+   "href": "Get_and_Set_Seed_Components_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Seed Components (VBA)",
+   "href": "Get_and_Set_Seed_Components_Example_VB.htm"
+  },
+  {
+   "title": "Get Number of Instances Skipped in Driving Feature (C#)",
+   "href": "Get_Number_of_Instances_Skipped_in_Driving_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Number of Instances Skipped in Driving Feature (VB.NET)",
+   "href": "Get_Number_of_Instances_Skipped_in_Driving_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Number of Instances Skipped in Driving Feature (VBA)",
+   "href": "Get_Number_of_Instances_Skipped_in_Driving_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Create Derived Pattern Feature (C#)",
+   "href": "Create_Derived_Pattern_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Derived Pattern Feature (VB.NET)",
+   "href": "Create_Derived_Pattern_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Derived Pattern Feature (VBA)",
+   "href": "Create_Derived_Pattern_Feature_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

@@ -3,28 +3,10 @@ type: method
 interface: ISketchContour
 member: GetEdgesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - sketches
-related:
-  - ISketchContour.GetEdges
-keywords:
-  - edge
-  - see
-  - also
-  - iedge
-  - sketch
-  - contours
-  - getedgescount
-  - isketchcontour
-  - contour
-  - edges
-  - count
-  - int32
+since_version: 2003 SP0
+categories: [geometry, sketches]
 ---
 
 # ISketchContour.GetEdgesCount
@@ -36,9 +18,6 @@ Gets the number of edges in this sketch contour.
 ```csharp
 System.Int32 GetEdgesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,9 +25,11 @@ Number of edges
 
 ## Remarks
 
-Call this method before calling
-ISketchContour::IGetEdges
-to get the size of the array for that method.
+Call this method before calling ISketchContour::IGetEdges to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

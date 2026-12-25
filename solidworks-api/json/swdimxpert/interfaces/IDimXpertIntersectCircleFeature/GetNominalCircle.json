@@ -1,0 +1,67 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertIntersectCircleFeature",
+  "member": "GetNominalCircle",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IDimXpertIntersectCircleFeature.GetNominalCircle",
+ "description": "Gets the coordinates and vector for this DimXpert intersect circle.",
+ "signature": "System.Boolean GetNominalCircle(out System.Double R, out System.Double X, out System.Double Y, out System.Double Z, out System.Double I, out System.Double J, out System.Double K)",
+ "parameters": [
+  {
+   "name": "R",
+   "type": "System.Double",
+   "description": "Radius of the intersect circle"
+  },
+  {
+   "name": "X",
+   "type": "System.Double",
+   "description": "X-coordinate of the origin of the intersect circle"
+  },
+  {
+   "name": "Y",
+   "type": "System.Double",
+   "description": "Y-coordinate of the origin of the intersect circle"
+  },
+  {
+   "name": "Z",
+   "type": "System.Double",
+   "description": "Z-coordinate of the origin of the intersect circle"
+  },
+  {
+   "name": "I",
+   "type": "System.Double",
+   "description": "I component of the direction vector of the intersect circle"
+  },
+  {
+   "name": "J",
+   "type": "System.Double",
+   "description": "J component of the direction vector of the intersect circle"
+  },
+  {
+   "name": "K",
+   "type": "System.Double",
+   "description": "K component of the direction vector of the intersect circle"
+  }
+ ],
+ "returns": "True if method call is successful; false otherwise",
+ "remarks": "The i, j, and k vector components indicate the pierce direction of a feature. For example, if a feature is sketched on the front x-y plane, its pierce vector is (0, 0, 1).",
+ "examples": [
+  {
+   "title": "Get DimXpert Intersect Features Example (VBA)",
+   "href": "Get_DimXpert_Intersect_Features_Example_VB.htm"
+  },
+  {
+   "title": "Get DimXpert Intersect Features Example (VB.NET)",
+   "href": "Get_DimXpert_Intersect_Features_Example_VBNET.htm"
+  }
+ ],
+ "related": []
+}

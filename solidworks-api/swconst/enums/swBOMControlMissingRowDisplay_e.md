@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBOMControlMissingRowDisplay_e
-description: How to handle empty rows in BOM tables.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swBOMControlMissingRowDisplay_e

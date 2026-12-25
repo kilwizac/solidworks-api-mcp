@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchCheckFeatureProfileUsage_e
-description: Types of features to check to see if this sketch is valid for use in creating the specified feature.
-member_count: 24
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 24
+categories: [constants]
 ---
 
 # swSketchCheckFeatureProfileUsage_e

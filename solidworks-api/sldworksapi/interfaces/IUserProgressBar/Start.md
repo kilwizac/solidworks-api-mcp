@@ -3,38 +3,10 @@ type: method
 interface: IUserProgressBar
 member: Start
 returns: System.Boolean
-parameters:
-  -
-    name: LowerBound
-    type: System.Int32
-    description: Lower bound of range
-  -
-    name: UpperBound
-    type: System.Int32
-    description: Upper bound of range
-  -
-    name: ProgressBarTitle
-    type: System.String
-    description: Title of progress indicator to show in status bar
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - start
-  - iuserprogressbar
-  - user
-  - progress
-  - bar
-  - lower
-  - bound
-  - int32
-  - upper
-  - title
-  - string
-  - boolean
+since_version: 2007 SP0
+categories: [ui]
 ---
 
 # IUserProgressBar.Start
@@ -44,17 +16,9 @@ Sets the range of the progress indicator display and shows it on the SOLIDWORKS 
 ## Signature
 
 ```csharp
-System.Boolean Start( 
-   System.Int32
-LowerBound
-,
-   System.Int32
-UpperBound
-,
-   System.String
-ProgressBarTitle
-)
+System.Boolean Start(System.Int32 LowerBound, System.Int32 UpperBound, System.String ProgressBarTitle)
 ```
+
 ## Parameters
 
 - `LowerBound` (System.Int32): Lower bound of range
@@ -65,6 +29,10 @@ ProgressBarTitle
 
 True if progress indicator successfully started, false if not
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- IUserProgressBar (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserProgressBar)
+- [IUserProgressBar](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserProgressBar.html)

@@ -3,19 +3,10 @@ type: property
 interface: ICommandGroup
 member: Name
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - name
-  - icommandgroup
-  - command
-  - group
-  - string
+since_version: 2006 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -28,18 +19,16 @@ Gets the name of the CommandGroup.
 ```csharp
 System.String Name {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Name of the CommandGroup that corresponds to the name specified in ICommandManager::AddContextMenu , and ICommandManager::CreateCommandGroup .
+Name of the CommandGroup that corresponds to the name specified in ICommandManager::AddContextMenu,
+and ICommandManager::CreateCommandGroup.
 
 ## Remarks
 
-If you used
-ICommandManager::GetGroups
-or
-ICommandManager::IGetGroups
-, then use this property to get the specific CommandGroup with which you want to work.
+If you used ICommandManager::GetGroups or ICommandManager::IGetGroups, then use this property to get the specific CommandGroup with which you want to work.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

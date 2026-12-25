@@ -3,21 +3,10 @@ type: method
 interface: ILayerMgr
 member: IGetLayerList
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - ILayerMgr.GetLayerList
-keywords:
-  - igetlayerlist
-  - ilayermgr
-  - layer
-  - mgr
-  - list
-  - string
+since_version: 1999
+categories: [drawings]
 ---
 
 # ILayerMgr.IGetLayerList
@@ -29,20 +18,24 @@ Gets a list of layers in this drawing document.
 ```csharp
 System.String IGetLayerList()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-in-process, unmanaged C++: Pointer to an array of strings containing the name of each ILayer object in this ILayerMgr object VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- in-process, unmanaged C++: Pointer to an array of strings containing the name of each ILayer object in this ILayerMgr object
+
+VBA, VB.NET, C#, and C++/CLI: Not supported
+
+See In-process Methods for details about this type of method.
 
 ## Remarks
 
 This is a 0-based array (first element is at position 0).
-Call
-ILayerMgr::GetCount
-to determine the size of the array.
+
+Call ILayerMgr::GetCount to determine the size of the array.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 

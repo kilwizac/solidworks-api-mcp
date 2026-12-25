@@ -3,26 +3,10 @@ type: method
 interface: ISketchPatternFeatureData
 member: GetBasePoint
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - ISketchPatternFeatureData.IGetBasePoint
-keywords:
-  - base
-  - point
-  - points
-  - getbasepoint
-  - isketchpatternfeaturedata
-  - sketch
-  - pattern
-  - feature
-  - data
-  - object
+since_version: 2001 SP0
+categories: [features, sketches]
 ---
 
 # ISketchPatternFeatureData.GetBasePoint
@@ -34,17 +18,18 @@ Gets the base point data from which this sketch pattern is created.
 ```csharp
 System.Object GetBasePoint()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of doubles describing the x, y, and z values of the base point
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- ISketchPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData)
+- [ISketchPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData.html)
 
 ## See Also
 

@@ -3,37 +3,10 @@ type: method
 interface: IModelDoc2
 member: ViewDisplayCurvature
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - surface
-  - see
-  - also
-  - isurface
-  - curvatures
-  - curvature
-  - display
-  - show
-  - hide
-  - viewdisplaycurvature
-  - imodeldoc2
-  - model
-  - doc2
-  - view
-  - void
-  - toggle
-  - vba
-  - hidden
-  - lines
-  - vb
-  - net
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ViewDisplayCurvature
@@ -45,17 +18,14 @@ Toggles the display of surface curvature on and off.
 ```csharp
 void ViewDisplayCurvature()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Toggle Display of Surface Curvatures (VBA) (Toggle_Display_of_Surface_Curvatures_Example_VB.htm)
-- Display Hidden Lines (VBA) (Display_Hidden_Lines_Example_VB.htm)
-- Display Hidden Lines (VB.NET) (Display_Hidden_Lines_Example_VBNET.htm)
-- Display Hidden Lines (C#) (Display_Hidden_Lines_Example_CSharp.htm)
+- [Toggle Display of Surface Curvatures (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Toggle_Display_of_Surface_Curvatures_Example_VB.htm)
+- [Display Hidden Lines (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Hidden_Lines_Example_VB.htm)
+- [Display Hidden Lines (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Hidden_Lines_Example_VBNET.htm)
+- [Display Hidden Lines (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Hidden_Lines_Example_CSharp.htm)

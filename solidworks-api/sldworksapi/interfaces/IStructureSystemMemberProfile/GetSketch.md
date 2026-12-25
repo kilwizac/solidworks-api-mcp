@@ -3,22 +3,10 @@ type: method
 interface: IStructureSystemMemberProfile
 member: GetSketch
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - getsketch
-  - istructuresystemmemberprofile
-  - structure
-  - member
-  - profile
-  - sketch
-  - object
+since_version: 2022 SP0
+categories: [features, sketches]
 ---
 
 # IStructureSystemMemberProfile.GetSketch
@@ -30,10 +18,11 @@ Gets the sketch that contains all of the pierce points used to define this struc
 ```csharp
 System.Object GetSketch()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 ISketch
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

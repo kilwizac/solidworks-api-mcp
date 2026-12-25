@@ -1,34 +1,32 @@
 ---
 type: interface
 interface: ICosmeticWeldBeadFeatureData
-inherits: null
-description: Allows access to a cosmetic weld bead feature.
-member_count: 26
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BeadSize
-  - FromToLength
-  - FromToReverse
-  - FromToStartPoint
-  - FromToWeldLength
-  - Gap
-  - GapOrPitch
+deprecated: false
+since_version: 2013 SP0
+categories: [features]
 ---
 
 # ICosmeticWeldBeadFeatureData
 
 Allows access to a cosmetic weld bead feature.
 
-## Common Members
+## Availability
 
-- `AccessSelections`
-- `BeadSize`
-- `FromToLength`
-- `FromToReverse`
-- `FromToStartPoint`
-- `FromToWeldLength`
-- `Gap`
-- `GapOrPitch`
+SOLIDWORKS 2013 SP0 and later
+
+## Examples
+
+- [Insert Cosmetic Weld Bead (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Cosmetic_Weld_Bead_Example_VB.htm)
+- [Insert Cosmetic Weld Bead (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Cosmetic_Weld_Bead_Example_VBNET.htm)
+- [Insert Cosmetic Weld Bead (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Cosmetic_Weld_Bead_Example_CSharp.htm)
+
+## See Also
+
+- `ICosmeticWeldBeadFolder`
+- `IFeatureManager.InsertCosmeticWeldBead2`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

@@ -1,23 +1,12 @@
 ---
-type: property
+type: method
 interface: IPropertyManagerPageListbox
 member: Clear
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - clear
-  - ipropertymanagerpagelistbox
-  - manager
-  - page
-  - listbox
-  - void
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
 ---
 
 # IPropertyManagerPageListbox.Clear
@@ -29,10 +18,7 @@ Clears all items from attached drop-down list for this list box.
 ```csharp
 void Clear()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swShutOffSurfaceFeatureStatus_e
-description: Shut-off surface features statuses.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swShutOffSurfaceFeatureStatus_e

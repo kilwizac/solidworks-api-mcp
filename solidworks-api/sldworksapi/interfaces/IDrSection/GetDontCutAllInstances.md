@@ -3,36 +3,10 @@ type: method
 interface: IDrSection
 member: GetDontCutAllInstances
 returns: System.Boolean
-parameters:
-  -
-    name: LpComp
-    type: Component
-    description: Pointer to the IComponent2 object
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IDrSection.SetDontCutAllInstances
-keywords:
-  - section
-  - views
-  - see
-  - also
-  - idrsection
-  - components
-  - icomponent2
-  - getdontcutallinstances
-  - dr
-  - dont
-  - cut
-  - all
-  - instances
-  - lp
-  - comp
-  - component
-  - boolean
+since_version: 2005 SP0
+categories: [drawings]
 ---
 
 # IDrSection.GetDontCutAllInstances
@@ -42,11 +16,9 @@ Gets whether all instances of the specified component are uncut in this section 
 ## Signature
 
 ```csharp
-System.Boolean GetDontCutAllInstances( 
-   Component
-LpComp
-)
+System.Boolean GetDontCutAllInstances(Component LpComp)
 ```
+
 ## Parameters
 
 - `LpComp` (Component): Pointer to the IComponent2 object
@@ -54,6 +26,10 @@ LpComp
 ## Return Value
 
 True if all instances of the selected component are left uncut, false if only the selected component is left uncut
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

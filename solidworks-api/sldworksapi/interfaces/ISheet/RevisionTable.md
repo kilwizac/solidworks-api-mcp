@@ -3,29 +3,10 @@ type: property
 interface: ISheet
 member: RevisionTable
 returns: RevisionTableAnnotation
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - ISheet.InsertRevisionTable
-keywords:
-  - revision
-  - tables
-  - see
-  - also
-  - irevisiontableannotation
-  - irevisiontablefeature
-  - interfaces
-  - sheets
-  - sheet
-  - isheet
-  - table
-  - annotation
-  - revisiontable
-  - vba
+since_version: 2004 SP0
+categories: [drawings]
 readonly: true
 ---
 
@@ -38,17 +19,18 @@ Gets the revision table annotation for this drawing sheet.
 ```csharp
 RevisionTableAnnotation RevisionTable {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Revision table annotation
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Revision Table Annotation (VBA) (Get_Revision_Table_Example_VB.htm)
+- [Get Revision Table Annotation (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Revision_Table_Example_VB.htm)
 
 ## See Also
 

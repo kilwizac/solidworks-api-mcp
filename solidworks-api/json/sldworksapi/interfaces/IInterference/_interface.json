@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IInterference",
-    "inherits": null,
-    "description": "Allows access to the components that interfere when interference detection is calculated.",
-    "member_count": 8,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": [
-      "Components",
-      "GetComponentCount",
-      "GetInterferenceBody",
-      "IGetComponents",
-      "Ignore",
-      "IsFastener",
-      "IsPossibleInterference",
-      "Volume"
-    ]
-  },
-  "title": "IInterference",
-  "description": "Allows access to the components that interfere when interference detection is calculated.",
-  "common_members": [
-    "Components",
-    "GetComponentCount",
-    "GetInterferenceBody",
-    "IGetComponents",
-    "Ignore",
-    "IsFastener",
-    "IsPossibleInterference",
-    "Volume"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IInterference",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "assemblies"
   ]
+ },
+ "title": "IInterference",
+ "description": "Allows access to the components that interfere when interference detection is calculated.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Run Interference Detection (C#)",
+   "href": "Run_Interference_Detection_Example_CSharp.htm"
+  },
+  {
+   "title": "Run Interference Detection (VB.NET)",
+   "href": "Run_Interference_Detection_Example_VBNET.htm"
+  },
+  {
+   "title": "Run Interference Detection (VBA)",
+   "href": "Run_Interference_Detection_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IInterferenceDetectionMgr",
+  "ICollision"
+ ],
+ "accessors": [
+  "IInterferenceDetectionMgr.GetInterferences",
+  "IInterferenceDetectionMgr.IGetInterferences"
+ ]
 }

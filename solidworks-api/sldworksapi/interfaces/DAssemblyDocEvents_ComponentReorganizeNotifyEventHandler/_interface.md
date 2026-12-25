@@ -1,15 +1,35 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler
-inherits: null
-description: Fired when one or more components are reorganized in an assembly or sub-assembly.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-common_members: []
+deprecated: false
+since_version: 2009 SP0
+categories: [assemblies]
 ---
 
 # DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler
 
 Fired when one or more components are reorganized in an assembly or sub-assembly.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_ComponentReorganizeNotifyEventHandler(System.String sourceName, System.String targetName)
+```
+
+## Parameters
+
+- `sourceName` (System.String): Source name
+- `targetName` (System.String): Target name
+
+## Remarks
+
+If developing a C++ application, use swAssemblyComponentReorganizeNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
+## Examples
+
+- [Reorganize Components (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Reorganize_Components_Example_VB.htm)

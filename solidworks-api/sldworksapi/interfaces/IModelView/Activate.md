@@ -3,19 +3,10 @@ type: method
 interface: IModelView
 member: Activate
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - activate
-  - imodelview
-  - model
-  - view
-  - void
+since_version: 2008 SP0
+categories: [ui]
 ---
 
 # IModelView.Activate
@@ -27,10 +18,7 @@ Activates the model view.
 ```csharp
 void Activate()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2008 SP0 and later

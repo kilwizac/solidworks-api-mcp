@@ -3,27 +3,11 @@ type: property
 interface: ILocalCircularPatternFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILocalCircularPatternFeatureData.Axis
-  - ILocalCircularPatternFeatureData.GetAxisType
-keywords:
-  - reversedirection
-  - ilocalcircularpatternfeaturedata
-  - local
-  - circular
-  - pattern
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2001 SP2
+categories: [features]
+readonly: false
 ---
 
 # ILocalCircularPatternFeatureData.ReverseDirection
@@ -35,15 +19,16 @@ Gets or sets whether the direction axis for this local circular pattern is rever
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True reverses the direction, false does not
 
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
+
 ## See Also
 
-- `ILocalCircularPatternFeatureData.Axis`
 - `ILocalCircularPatternFeatureData.GetAxisType`
+- `ILocalCircularPatternFeatureData.Axis`

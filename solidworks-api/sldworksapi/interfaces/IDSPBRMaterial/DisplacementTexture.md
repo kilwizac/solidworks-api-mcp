@@ -3,22 +3,11 @@ type: property
 interface: IDSPBRMaterial
 member: DisplacementTexture
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - displacementtexture
-  - idspbrmaterial
-  - idspbr
-  - material
-  - displacement
-  - texture
-  - string
-readonly: null
+since_version: 2026 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDSPBRMaterial.DisplacementTexture
@@ -30,9 +19,6 @@ Gets or sets the displacement texture map for this material.
 ```csharp
 System.String DisplacementTexture {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,3 +27,7 @@ Displacement texture map
 ## Remarks
 
 For more information about this property, search for "displacement texture map" on the web.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

@@ -1,0 +1,62 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertIntersectLineFeature",
+  "member": "GetNominalLine",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IDimXpertIntersectLineFeature.GetNominalLine",
+ "description": "Gets the coordinates and vector for this DimXpert intersect line.",
+ "signature": "System.Boolean GetNominalLine(out System.Double X, out System.Double Y, out System.Double Z, out System.Double I, out System.Double J, out System.Double K)",
+ "parameters": [
+  {
+   "name": "X",
+   "type": "System.Double",
+   "description": "X-coordinate of the intersect line"
+  },
+  {
+   "name": "Y",
+   "type": "System.Double",
+   "description": "Y-coordinate of the intersect line"
+  },
+  {
+   "name": "Z",
+   "type": "System.Double",
+   "description": "Z-coordinate of the intersect line"
+  },
+  {
+   "name": "I",
+   "type": "System.Double",
+   "description": "I component of the direction vector of the intersect line"
+  },
+  {
+   "name": "J",
+   "type": "System.Double",
+   "description": "J component of the direction vector of the intersect line"
+  },
+  {
+   "name": "K",
+   "type": "System.Double",
+   "description": "K component of the direction vector of the intersect line"
+  }
+ ],
+ "returns": "True if method call is successful; false otherwise",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get DimXpert Intersect Features Example (VBA)",
+   "href": "Get_DimXpert_Intersect_Features_Example_VB.htm"
+  },
+  {
+   "title": "Get DimXpert Intersect Features Example (VB.NET)",
+   "href": "Get_DimXpert_Intersect_Features_Example_VBNET.htm"
+  }
+ ],
+ "related": []
+}

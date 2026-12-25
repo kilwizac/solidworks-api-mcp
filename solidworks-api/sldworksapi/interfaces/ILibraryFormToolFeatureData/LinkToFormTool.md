@@ -3,24 +3,11 @@ type: property
 interface: ILibraryFormToolFeatureData
 member: LinkToFormTool
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - linktoformtool
-  - ilibraryformtoolfeaturedata
-  - library
-  - form
-  - tool
-  - feature
-  - data
-  - link
-  - boolean
-readonly: null
+since_version: 2025 SP2
+categories: [features]
+readonly: false
 ---
 
 # ILibraryFormToolFeatureData.LinkToFormTool
@@ -32,14 +19,15 @@ Gets or sets whether to link this forming tool to its part in the Design Library
 ```csharp
 System.Boolean LinkToFormTool {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to link this forming tool to its part in the Design Library, false to not
 
+## Availability
+
+SOLIDWORKS 2025 SP2 and later
+
 ## Examples
 
-- ILibraryFormToolFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILibraryFormToolFeatureData)
+- [ILibraryFormToolFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILibraryFormToolFeatureData.html)

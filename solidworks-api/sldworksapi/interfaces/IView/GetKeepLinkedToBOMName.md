@@ -3,44 +3,10 @@ type: method
 interface: IView
 member: GetKeepLinkedToBOMName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetBomTable
-  - IView.GetKeepLinkedToBOM
-  - IView.IGetBomTable
-  - IView.IInsertBomTable
-  - IView.InsertBomTable
-  - IView.InsertBomTable2
-  - IView.InsertWeldmentTable
-  - IView.SetKeepLinkedToBOM
-keywords:
-  - bill
-  - materials
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - view
-  - table
-  - weldment
-  - cut
-  - list
-  - tables
-  - lists
-  - iweldmentcutlistfeature
-  - getkeeplinkedtobomname
-  - keep
-  - linked
-  - bom
-  - name
-  - string
+since_version: 2006 SP2
+categories: [drawings, ui]
 ---
 
 # IView.GetKeepLinkedToBOMName
@@ -52,13 +18,14 @@ Gets the name of the BOM or weldment cut-list table feature to which this drawin
 ```csharp
 System.String GetKeepLinkedToBOMName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of BOM or weldment cut-list table feature
+
+## Availability
+
+SOLIDWORKS 2006 SP2 and later
 
 ## See Also
 

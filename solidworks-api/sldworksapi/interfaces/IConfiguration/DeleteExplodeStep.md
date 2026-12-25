@@ -3,36 +3,10 @@ type: method
 interface: IConfiguration
 member: DeleteExplodeStep
 returns: System.Boolean
-parameters:
-  -
-    name: ExplodeStepName
-    type: System.String
-    description: Name of the explode step to delete
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IConfiguration.AddExplodeStep
-  - IConfiguration.AddPartExplodeStep
-  - IConfiguration.AddRadialExplodeStep
-  - IConfiguration.GetExplodeStep
-  - IConfiguration.GetNumberOfExplodeSteps
-  - IConfiguration.GetPartExplodeStep
-  - IConfiguration.IAddExplodeStep
-  - IConfiguration.IGetExplodeStep
-keywords:
-  - deleteexplodestep
-  - iconfiguration
-  - configuration
-  - delete
-  - explode
-  - step
-  - name
-  - string
-  - boolean
-  - iexplodestep
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IConfiguration.DeleteExplodeStep
@@ -42,11 +16,9 @@ Deletes the specified explode step.
 ## Signature
 
 ```csharp
-System.Boolean DeleteExplodeStep( 
-   System.String
-ExplodeStepName
-)
+System.Boolean DeleteExplodeStep(System.String ExplodeStepName)
 ```
+
 ## Parameters
 
 - `ExplodeStepName` (System.String): Name of the explode step to delete
@@ -59,17 +31,21 @@ True if the explode step was deleted successfully, false if not
 
 This method is valid only for the active configuration.
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- IExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep)
+- [IExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep.html)
 
 ## See Also
 
 - `IConfiguration.AddExplodeStep`
-- `IConfiguration.AddPartExplodeStep`
-- `IConfiguration.AddRadialExplodeStep`
+- `IConfiguration.IAddExplodeStep`
 - `IConfiguration.GetExplodeStep`
 - `IConfiguration.GetNumberOfExplodeSteps`
-- `IConfiguration.GetPartExplodeStep`
-- `IConfiguration.IAddExplodeStep`
 - `IConfiguration.IGetExplodeStep`
+- `IConfiguration.AddRadialExplodeStep`
+- `IConfiguration.AddPartExplodeStep`
+- `IConfiguration.GetPartExplodeStep`

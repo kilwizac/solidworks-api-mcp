@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBasicDimType_e
-description: Basic dimension types for DimXpert geometric tolerances.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swBasicDimType_e

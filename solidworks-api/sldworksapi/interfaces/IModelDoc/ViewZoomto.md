@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: ViewZoomto
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - viewzoomto
-  - imodeldoc
-  - model
-  - doc
-  - view
-  - zoomto
-  - void
+categories: [ui]
 ---
 
 # IModelDoc.ViewZoomto
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ViewZoomto.
 ```csharp
 void ViewZoomto()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -1,45 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISplitBodyFeatureData",
-    "member": "TrimTools",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [
-      "ISplitBodyFeatureData.GetTrimToolsCount",
-      "ISplitBodyFeatureData.IGetTrimTools",
-      "ISplitBodyFeatureData.ISetTrimTools"
-    ],
-    "keywords": [
-      "trimtools",
-      "isplitbodyfeaturedata",
-      "split",
-      "body",
-      "feature",
-      "data",
-      "trim",
-      "tools",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "ISplitBodyFeatureData.TrimTools",
-  "description": "Gets the trimming surfaces used as trim tools in this Split feature.",
-  "signature": "System.Object TrimTools {get; set;}",
-  "parameters": [],
-  "returns": "Array of trimming surfaces used as trim tools: Planar and non-planar faces Reference planes Reference surfaces Sketches",
-  "remarks": "See\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [],
-  "related": [
-    "ISplitBodyFeatureData.GetTrimToolsCount",
-    "ISplitBodyFeatureData.IGetTrimTools",
-    "ISplitBodyFeatureData.ISetTrimTools"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISplitBodyFeatureData",
+  "member": "TrimTools",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "features",
+   "geometry"
+  ],
+  "readonly": false
+ },
+ "title": "ISplitBodyFeatureData.TrimTools",
+ "description": "Gets the trimming surfaces used as trim tools in this Split feature.\n\nNOTE: This property is a get-only property. Set is not implemented.",
+ "signature": "System.Object TrimTools {get; set;}",
+ "parameters": [],
+ "returns": "Array of trimming surfaces used as trim tools:\n- Planar and non-planar faces\n- Reference planes\n- Reference surfaces\n- Sketches",
+ "remarks": "See Accessing Selections that Define Features for additional details.",
+ "examples": [],
+ "related": [
+  "ISplitBodyFeatureData.GetTrimToolsCount",
+  "ISplitBodyFeatureData.IGetTrimTools",
+  "ISplitBodyFeatureData.ISetTrimTools"
+ ]
 }

@@ -3,34 +3,10 @@ type: method
 interface: IMate2
 member: GetTorque
 returns: MathVector
-parameters:
-  -
-    name: Angle
-    type: System.Double
-    description: Angle
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IMate2.GetForce
-  - IMate2.SetForce
-  - IMate2.SetTorque
-keywords:
-  - torque
-  - mates
-  - see
-  - also
-  - imate2
-  - motion
-  - studies
-  - gettorque
-  - mate2
-  - angle
-  - double
-  - math
-  - vector
+since_version: 2009 SP0
+categories: [assemblies]
 ---
 
 # IMate2.GetTorque
@@ -40,11 +16,9 @@ Gets the angle and the axis of the torque applied to this mate.
 ## Signature
 
 ```csharp
-MathVector GetTorque( 
-   out System.Double
-Angle
-)
+MathVector GetTorque(out System.Double Angle)
 ```
+
 ## Parameters
 
 - `Angle` (System.Double): Angle
@@ -53,8 +27,12 @@ Angle
 
 Axis
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
+- `IMate2.SetTorque`
 - `IMate2.GetForce`
 - `IMate2.SetForce`
-- `IMate2.SetTorque`

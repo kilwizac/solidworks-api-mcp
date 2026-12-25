@@ -1,68 +1,36 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IHoleSeriesFeatureData",
-    "member": "GetHoleBottomMateEntity",
-    "returns": "System.Object",
-    "parameters": [
-      {
-        "name": "HoleInstance",
-        "type": "System.Int32",
-        "description": "Index number of the hole whose entity you want"
-      },
-      {
-        "name": "HoleType",
-        "type": "System.Int16",
-        "description": "Type of hole as defined by swWzdHoleTypes_e"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IHoleSeriesFeatureData.GetHoleTopMateEntity",
-      "IHoleSeriesFeatureData.IGetHoleTopMateEntity"
-    ],
-    "keywords": [
-      "getholebottommateentity",
-      "iholeseriesfeaturedata",
-      "hole",
-      "series",
-      "feature",
-      "data",
-      "bottom",
-      "mate",
-      "entity",
-      "instance",
-      "int32",
-      "type",
-      "int16",
-      "object"
-    ]
-  },
-  "title": "IHoleSeriesFeatureData.GetHoleBottomMateEntity",
-  "description": "Obsolete. Superseded by IHoleSeriesFeatureData2::GetHoleBottomMateEntity.",
-  "signature": "System.Object GetHoleBottomMateEntity( \n   System.Int32\nHoleInstance\n,\n   System.Int16\nHoleType\n)",
-  "parameters": [
-    {
-      "name": "HoleInstance",
-      "type": "System.Int32",
-      "description": "Index number of the hole whose entity you want"
-    },
-    {
-      "name": "HoleType",
-      "type": "System.Int16",
-      "description": "Type of hole as defined by swWzdHoleTypes_e"
-    }
-  ],
-  "returns": "Entity to which the bottom of the hole is mated",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "IHoleSeriesFeatureData.GetHoleTopMateEntity",
-    "IHoleSeriesFeatureData.IGetHoleTopMateEntity"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IHoleSeriesFeatureData",
+  "member": "GetHoleBottomMateEntity",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2008 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IHoleSeriesFeatureData.GetHoleBottomMateEntity",
+ "description": "Obsolete. Superseded by IHoleSeriesFeatureData2::GetHoleBottomMateEntity.",
+ "signature": "System.Object GetHoleBottomMateEntity(System.Int32 HoleInstance, System.Int16 HoleType)",
+ "parameters": [
+  {
+   "name": "HoleInstance",
+   "type": "System.Int32",
+   "description": "Index number of the hole whose entity you want"
+  },
+  {
+   "name": "HoleType",
+   "type": "System.Int16",
+   "description": "Type of hole as defined by swWzdHoleTypes_e"
+  }
+ ],
+ "returns": "Entity to which the bottom of the hole is mated",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "IHoleSeriesFeatureData.IGetHoleTopMateEntity",
+  "IHoleSeriesFeatureData.GetHoleTopMateEntity"
+ ]
 }

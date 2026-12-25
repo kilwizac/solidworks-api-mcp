@@ -3,23 +3,11 @@ type: property
 interface: IIntersectFeatureData
 member: CapPlanar
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - capplanar
-  - iintersectfeaturedata
-  - intersect
-  - feature
-  - data
-  - cap
-  - planar
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # IIntersectFeatureData.CapPlanar
@@ -31,14 +19,15 @@ Gets or sets whether to close the flat openings of surfaces.
 ```csharp
 System.Boolean CapPlanar {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to close the flat openings, false to not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IIntersectFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IIntersectFeatureData)
+- [IIntersectFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IIntersectFeatureData.html)

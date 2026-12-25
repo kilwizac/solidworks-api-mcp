@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEdgesInContextEditTransparencyType_e
-description: In-context edit transparency edge types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swEdgesInContextEditTransparencyType_e

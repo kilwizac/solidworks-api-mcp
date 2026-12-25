@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_EndTranslationNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when the SOLIDWORKS application is finished importing a file.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_EndTranslationNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP3",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_EndTranslationNotifyEventHandler",
+ "description": "Notifies the user program when the SOLIDWORKS application is finished importing a file.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_EndTranslationNotifyEventHandler(System.String FileName, System.Int32 Options)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Name of imported file"
   },
-  "title": "DSldWorksEvents_EndTranslationNotifyEventHandler",
-  "description": "Notifies the user program when the SOLIDWORKS application is finished importing a file.",
-  "common_members": []
+  {
+   "name": "Options",
+   "type": "System.Int32",
+   "description": "Option as defined in swTranslationNotifyOptions_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "This event occurs after automatic healing if it is enabled. To enable automatic healing, set swImportAutoRunImportDiagnosticsPersist and swImportAutoRunImportDiagnostics to True. See swUserPreferenceToggle_e, Import for details about these two enumerators.\n\nIf developing a C++ application, use swAppEndTranslationNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

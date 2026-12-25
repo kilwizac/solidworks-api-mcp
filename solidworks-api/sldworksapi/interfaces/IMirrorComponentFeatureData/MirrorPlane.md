@@ -3,24 +3,11 @@ type: property
 interface: IMirrorComponentFeatureData
 member: MirrorPlane
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - mirrorplane
-  - imirrorcomponentfeaturedata
-  - mirror
-  - component
-  - feature
-  - data
-  - plane
-  - object
-readonly: null
+since_version: 2020 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IMirrorComponentFeatureData.MirrorPlane
@@ -32,14 +19,15 @@ Gets or sets the plane about which components are mirrored.
 ```csharp
 System.Object MirrorPlane {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFace2 or IRefPlane
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IMirrorComponentFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData)
+- [IMirrorComponentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData.html)

@@ -1,16 +1,26 @@
 ---
-type: interface
+type: event
 interface: DDrawingDocEvents_FileReloadPreNotifyEventHandler
-inherits: null
-description: Pre-notifies the user application when a drawing document is reloaded.
-member_count: 0
 docset: sldworksapi
-categories:
-  - drawings
-  - file-io
-common_members: []
+deprecated: false
+since_version: 2004 SP0
+categories: [drawings, file-io]
 ---
 
 # DDrawingDocEvents_FileReloadPreNotifyEventHandler
 
 Pre-notifies the user application when a drawing document is reloaded.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DDrawingDocEvents_FileReloadPreNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swDrawingFileReloadPreNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swThickenThicknessType_e
-description: Thicken thickness directions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swThickenThicknessType_e

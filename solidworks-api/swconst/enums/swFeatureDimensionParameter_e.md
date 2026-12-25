@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureDimensionParameter_e
-description: Pattern display dimension options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swFeatureDimensionParameter_e

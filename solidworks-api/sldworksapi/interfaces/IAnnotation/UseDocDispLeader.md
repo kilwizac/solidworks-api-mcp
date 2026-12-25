@@ -3,41 +3,11 @@ type: property
 interface: IAnnotation
 member: UseDocDispLeader
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IAnnotation.BentLeaderLength
-  - IAnnotation.GetDashedLeader
-  - IAnnotation.GetLeaderAllAround
-  - IAnnotation.GetLeaderCount
-  - IAnnotation.GetLeaderPerpendicular
-  - IAnnotation.GetLeaderPointsAtIndex
-  - IAnnotation.GetLeaderSide
-  - IAnnotation.GetLeaderStyle
-  - IAnnotation.GetMultiJogLeaderCount
-  - IAnnotation.GetMultiJogLeaders
-  - IAnnotation.LeaderLineStyle
-  - IAnnotation.LeaderThickness
-  - IAnnotation.LeaderThicknessCustom
-  - IAnnotation.SetLeader3
-keywords:
-  - leaders
-  - annotations
-  - annotation
-  - see
-  - also
-  - iannotation
-  - usedocdispleader
-  - use
-  - doc
-  - disp
-  - leader
-  - boolean
-readonly: null
+since_version: 2009 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IAnnotation.UseDocDispLeader
@@ -49,17 +19,17 @@ Gets or sets whether to use the document's leader's line style and thickness or 
 ```csharp
 System.Boolean UseDocDispLeader {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to use the document's leaders' line style and thickness, false to use a specified line style and thickness
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `IAnnotation.BentLeaderLength`
 - `IAnnotation.GetDashedLeader`
 - `IAnnotation.GetLeaderAllAround`
 - `IAnnotation.GetLeaderCount`
@@ -69,7 +39,8 @@ True to use the document's leaders' line style and thickness, false to use a spe
 - `IAnnotation.GetLeaderStyle`
 - `IAnnotation.GetMultiJogLeaderCount`
 - `IAnnotation.GetMultiJogLeaders`
+- `IAnnotation.SetLeader3`
+- `IAnnotation.BentLeaderLength`
 - `IAnnotation.LeaderLineStyle`
 - `IAnnotation.LeaderThickness`
 - `IAnnotation.LeaderThicknessCustom`
-- `IAnnotation.SetLeader3`

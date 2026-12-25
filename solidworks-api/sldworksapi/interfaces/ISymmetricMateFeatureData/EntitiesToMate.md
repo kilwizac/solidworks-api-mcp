@@ -3,24 +3,11 @@ type: property
 interface: ISymmetricMateFeatureData
 member: EntitiesToMate
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - entitiestomate
-  - isymmetricmatefeaturedata
-  - symmetric
-  - mate
-  - feature
-  - data
-  - entities
-  - object
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # ISymmetricMateFeatureData.EntitiesToMate
@@ -32,14 +19,15 @@ Gets or sets the entities in this symmetry mate.
 ```csharp
 System.Object EntitiesToMate {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of two similar entities: vertexes , sketch points , edges , axes , sketch lines , planes , planar faces , spheres of equal radii, or cylinders of equal radii
+Array of two similar entities: vertexes, sketch points, edges, axes, sketch lines, planes, planar faces, spheres of equal radii, or cylinders of equal radii
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- ISymmetricMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISymmetricMateFeatureData)
+- [ISymmetricMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISymmetricMateFeatureData.html)

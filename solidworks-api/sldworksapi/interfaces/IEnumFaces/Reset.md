@@ -3,18 +3,10 @@ type: method
 interface: IEnumFaces
 member: Reset
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - reset
-  - ienumfaces
-  - faces
-  - void
+categories: [geometry]
 ---
 
 # IEnumFaces.Reset
@@ -26,10 +18,3 @@ Obsolete. Superseded by IEnumFaces2::Reset.
 ```csharp
 void Reset()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

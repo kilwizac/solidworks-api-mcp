@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swModelRouteType_e
-description: Route types for connection points.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swModelRouteType_e

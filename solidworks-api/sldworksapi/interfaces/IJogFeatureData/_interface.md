@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: IJogFeatureData
-inherits: null
-description: Allows access to a jog feature.
-member_count: 22
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BendRadius
-  - DimensionPositionType
-  - FixProjectedLength
-  - FixedFace
-  - FixedPoint
-  - GetCustomBendAllowance
-  - GetOffsetReferenceType
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IJogFeatureData
 
 Allows access to a jog feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `BendRadius`
-- `DimensionPositionType`
-- `FixProjectedLength`
-- `FixedFace`
-- `FixedPoint`
-- `GetCustomBendAllowance`
-- `GetOffsetReferenceType`
+- [Get All Sheet Metal Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VB.htm)
+- [Get All Sheet Metal Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm)
+- [Get All Sheet Metal Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm)
+
+## See Also
+
+- `IModelDoc2.InsertSheetMetalJog`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

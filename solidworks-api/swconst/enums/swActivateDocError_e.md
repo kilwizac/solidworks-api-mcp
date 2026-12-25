@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swActivateDocError_e
-description: Document activation errors. Bitmask.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swActivateDocError_e
@@ -19,3 +16,7 @@ Document activation errors. Bitmask.
 |---|---|---|
 | `swDocNeedsRebuildWarning` | 2 | The document that was activated needs to be rebuilt (your application can use EditRebuild on the PartDoc, AssemblyDoc, or DrawingDoc to perform the rebuild). |
 | `swGenericActivateError` | 1 | An unspecified error was encountered, and the document was not activated. |
+
+## Remarks
+
+Bitmask

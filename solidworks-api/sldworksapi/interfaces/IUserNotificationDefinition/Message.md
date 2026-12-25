@@ -3,22 +3,11 @@ type: property
 interface: IUserNotificationDefinition
 member: Message
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - message
-  - iusernotificationdefinition
-  - user
-  - notification
-  - definition
-  - string
-  - iusernotificationhandler
-readonly: null
+since_version: 2022 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IUserNotificationDefinition.Message
@@ -30,9 +19,6 @@ Gets or sets the message displayed on this message bar.
 ```csharp
 System.String Message {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,6 +28,6 @@ Non-empty message string
 
 This property must be set.
 
-## Examples
+## Availability
 
-- IUserNotificationHandler (ms-its:swpublishedapi.chm::/SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.IUserNotificationHandler.html)
+SOLIDWORKS 2022 SP0 and later

@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: AnisotropicBias
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - anisotropicbias
-  - irendermaterial
-  - render
-  - material
-  - anisotropic
-  - bias
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.AnisotropicBias
@@ -30,10 +19,11 @@ Gets or sets the anisotropic bias, which makes the effect of light on the surfac
 ```csharp
 System.Double AnisotropicBias {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Anisotropic bias
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPresentationOpts_e
-description: SOLIDWORKS Presentation options. Bitmask.
-member_count: 32
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 32
+categories: [constants]
 ---
 
 # swPresentationOpts_e

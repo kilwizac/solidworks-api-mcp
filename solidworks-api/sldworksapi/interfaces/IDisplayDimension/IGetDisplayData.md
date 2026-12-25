@@ -3,22 +3,10 @@ type: method
 interface: IDisplayDimension
 member: IGetDisplayData
 returns: DisplayData
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.GetDisplayData
-keywords:
-  - display
-  - data
-  - see
-  - idisplaydata
-  - igetdisplaydata
-  - idisplaydimension
-  - dimension
+categories: [dimensions]
 ---
 
 # IDisplayDimension.IGetDisplayData
@@ -30,9 +18,6 @@ Gets the display data for this display dimension.
 ```csharp
 DisplayData IGetDisplayData()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

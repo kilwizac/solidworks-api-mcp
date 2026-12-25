@@ -3,51 +3,38 @@ type: property
 interface: ICamera
 member: DepthOfFieldEnabled
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.DepthOfFieldOffset
-keywords:
-  - depthoffieldenabled
-  - icamera
-  - camera
-  - depth
-  - field
-  - enabled
-  - boolean
-  - insert
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2006 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICamera.DepthOfFieldEnabled
 
 Gets whether depth of field effects are enabled or disabled.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Boolean DepthOfFieldEnabled {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if depth of field effects are enabled, false if they are disabled
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Insert Camera (C#) (Insert_Camera_Example_CSharp.htm)
-- Insert Camera (VB.NET) (Insert_Camera_Example_VBNET.htm)
-- Insert Camera (VBA) (Insert_Camera_Example_VB.htm)
+- [Insert Camera (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_CSharp.htm)
+- [Insert Camera (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_VBNET.htm)
+- [Insert Camera (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_VB.htm)
 
 ## See Also
 

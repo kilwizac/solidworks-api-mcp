@@ -1,17 +1,46 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_SuppressionStateChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the suppression state of a feature changes.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_SuppressionStateChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_SuppressionStateChangeNotifyEventHandler",
+ "description": "Fired when the suppression state of a feature changes.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_SuppressionStateChangeNotifyEventHandler(Feature Feature, System.Int32 NewSuppressionState, System.Int32 PreviousSuppressionState, System.Int32 ConfigurationOption, ref System.Object ConfigurationNames)",
+ "parameters": [
+  {
+   "name": "Feature",
+   "type": "Feature",
+   "description": "Feature that changed suppression state"
   },
-  "title": "DAssemblyDocEvents_SuppressionStateChangeNotifyEventHandler",
-  "description": "Fired when the suppression state of a feature changes.",
-  "common_members": []
+  {
+   "name": "NewSuppressionState",
+   "type": "System.Int32",
+   "description": "New suppression state for the feature as defined by swFeatureSuppressionAction_e"
+  },
+  {
+   "name": "PreviousSuppressionState",
+   "type": "System.Int32",
+   "description": "Previous suppression state for the feature as defined by swFeatureSuppressionAction_e"
+  },
+  {
+   "name": "ConfigurationOption",
+   "type": "System.Int32",
+   "description": "Configuration option as defined by swInConfigurationOpts_e"
+  },
+  {
+   "name": "ConfigurationNames",
+   "type": "System.Object",
+   "description": "Array of configurations in which the suppression state of the feature changes"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblySuppressionStateChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -3,70 +3,28 @@ type: method
 interface: IModelViewManager
 member: DisplayWindowFromHandle
 returns: System.Boolean
-parameters:
-  -
-    name: Name
-    type: System.String
-    description: User-defined label that appears on the tab
-  -
-    name: WindowHandle
-    type: System.Int32
-    description: Handle of the .NET control
-  -
-    name: SplitWindow
-    type: System.Boolean
-    description: True to add a splitter window, false to not
 docset: sldworksapi
-deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IModelViewManager.CreateFeatureMgrWindowFromHandle
-keywords:
-  - featuremanager
-  - design
-  - tree
-  - see
-  - also
-  - ifeaturemanager
-  - ifeatmgrview
-  - interfaces
-  - net
-  - controls
-  - displaywindowfromhandle
-  - imodelviewmanager
-  - model
-  - view
-  - manager
-  - display
-  - window
-  - handle
-  - name
-  - string
-  - int32
-  - split
-  - boolean
+deprecated: true
+since_version: 2011 SP0
+categories: [ui]
 ---
 
 # IModelViewManager.DisplayWindowFromHandle
+
+Obsolete. Superseded by IModelViewManager::DisplayWindowFromHandlex64.
+
+This method is unsafe to use with 64-bit SOLIDWORKS, i.e. all versions since SOLIDWORKS 2016.
+
+The 32-bit integer returned may be to small to contain the 64-bit window handle/pointer, and will be truncated silently. A critical exception will occur sometime later, when the truncated handle/pointer is used.
 
 Displays a .NET control in this model view.
 
 ## Signature
 
 ```csharp
-System.Boolean DisplayWindowFromHandle( 
-   System.String
-Name
-,
-   System.Int32
-WindowHandle
-,
-   System.Boolean
-SplitWindow
-)
+System.Boolean DisplayWindowFromHandle(System.String Name, System.Int32 WindowHandle, System.Boolean SplitWindow)
 ```
+
 ## Parameters
 
 - `Name` (System.String): User-defined label that appears on the tab
@@ -79,9 +37,13 @@ True if .NET control is created, false if not
 
 ## Remarks
 
-If your application must be x64 compatible, then use
-IModelViewManager::DisplayWindowFromHandlex64
-.
+All applications are required to be compatible with SOLIDWORKS x64. You must replace all calls to 32-bit only APIs with calls to their 64-bit safe counterparts.
+
+See Eliminating 32-bit only API use for more information.
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## See Also
 

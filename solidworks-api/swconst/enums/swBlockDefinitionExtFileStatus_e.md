@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBlockDefinitionExtFileStatus_e
-description: Block definition external file status.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swBlockDefinitionExtFileStatus_e

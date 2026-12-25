@@ -3,20 +3,10 @@ type: method
 interface: IWeldBead
 member: GetAnnotation
 returns: Annotation
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IWeldBead.GetNext
-keywords:
-  - getannotation
-  - iweldbead
-  - weld
-  - bead
-  - annotation
+since_version: 2005 SP0
+categories: [dimensions]
 ---
 
 # IWeldBead.GetAnnotation
@@ -28,17 +18,18 @@ Gets the annotation for this weld bead.
 ```csharp
 Annotation GetAnnotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Annotation
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- IWeldBead (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldBead)
+- [IWeldBead](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldBead.html)
 
 ## See Also
 

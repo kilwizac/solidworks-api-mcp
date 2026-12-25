@@ -3,25 +3,10 @@ type: method
 interface: IModelDoc2
 member: GetInferenceMode
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.AutoInferToggle
-  - IModelDoc2.SetInferenceMode
-keywords:
-  - getinferencemode
-  - imodeldoc2
-  - model
-  - doc2
-  - inference
-  - mode
-  - boolean
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.GetInferenceMode
@@ -33,17 +18,14 @@ Obsolete. Superseded by SketchManager::InferenceMode.
 ```csharp
 System.Boolean GetInferenceMode()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 This method affects sketch-entity snapping or inferring constraints to other geometry during creation.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

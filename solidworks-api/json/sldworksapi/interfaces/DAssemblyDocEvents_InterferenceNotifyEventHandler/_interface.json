@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_InterferenceNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies your program about an interference between parts in the assembly during the\nMove/Rotate Component\ncommand.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_InterferenceNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_InterferenceNotifyEventHandler",
+ "description": "Notifies your program about an interference between parts in the assembly during the Move/Rotate Component command.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_InterferenceNotifyEventHandler(ref System.Object PComp, ref System.Object PFace)",
+ "parameters": [
+  {
+   "name": "PComp",
+   "type": "System.Object",
+   "description": "Array of components that interfere"
   },
-  "title": "DAssemblyDocEvents_InterferenceNotifyEventHandler",
-  "description": "Notifies your program about an interference between parts in the assembly during the\nMove/Rotate Component\ncommand.",
-  "common_members": []
+  {
+   "name": "PFace",
+   "type": "System.Object",
+   "description": "Array of faces that interfere"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyInterferenceNotify to register for this notification.\n\nThis notification is only sent when faces clash during the Move/Rotate Component command, which executes as an interactive drag of a component, and if collision detection is enabled in the user interface.\n\nYou can use this notification with IAssemblyDoc::IToolsCheckInterference3.",
+ "examples": [],
+ "related": []
 }

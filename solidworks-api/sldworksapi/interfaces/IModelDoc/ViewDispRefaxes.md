@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc
 member: ViewDispRefaxes
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - viewdisprefaxes
-  - imodeldoc
-  - model
-  - doc
-  - view
-  - disp
-  - refaxes
-  - void
+categories: [ui]
 ---
 
 # IModelDoc.ViewDispRefaxes
@@ -30,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ViewDispRefaxes.
 ```csharp
 void ViewDispRefaxes()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

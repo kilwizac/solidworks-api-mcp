@@ -3,22 +3,11 @@ type: property
 interface: IScaleFeatureData
 member: CoordinateSystem
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - coordinatesystem
-  - iscalefeaturedata
-  - scale
-  - feature
-  - data
-  - coordinate
-  - object
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IScaleFeatureData.CoordinateSystem
@@ -30,9 +19,6 @@ Gets or sets the coordinate system of the scale feature.
 ```csharp
 System.Object CoordinateSystem {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,10 +26,12 @@ Pointer to the coordinate system feature
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- IScaleFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IScaleFeatureData)
+- [IScaleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IScaleFeatureData.html)

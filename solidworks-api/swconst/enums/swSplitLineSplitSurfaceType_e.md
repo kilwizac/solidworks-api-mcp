@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSplitLineSplitSurfaceType_e
-description: Split line surface types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSplitLineSplitSurfaceType_e

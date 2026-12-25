@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTranslationNotifyOptions_e
-description: Translation notification options. Bitmask.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swTranslationNotifyOptions_e

@@ -3,27 +3,10 @@ type: method
 interface: IModelDoc2
 member: DeleteBendTable
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.InsertBendTableEdit
-  - IModelDoc2.InsertBendTableNew
-  - IModelDoc2.InsertBendTableOpen
-keywords:
-  - bend
-  - table
-  - deletebendtable
-  - imodeldoc2
-  - model
-  - doc2
-  - delete
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.DeleteBendTable
@@ -35,13 +18,10 @@ Deletes a bend table.
 ```csharp
 void DeleteBendTable()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

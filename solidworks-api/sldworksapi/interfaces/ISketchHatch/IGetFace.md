@@ -3,20 +3,10 @@ type: method
 interface: ISketchHatch
 member: IGetFace
 returns: Face
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-  - sketches
-related: []
-keywords:
-  - igetface
-  - isketchhatch
-  - sketch
-  - hatch
-  - face
+categories: [geometry, sketches]
 ---
 
 # ISketchHatch.IGetFace
@@ -28,10 +18,3 @@ Obsolete. Superseded by ISketchHatch::IGetFace2.
 ```csharp
 Face IGetFace()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

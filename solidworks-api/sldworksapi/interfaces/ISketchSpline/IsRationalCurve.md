@@ -3,24 +3,10 @@ type: property
 interface: ISketchSpline
 member: IsRationalCurve
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchSpline.MakeRational
-keywords:
-  - isrationalcurve
-  - isketchspline
-  - sketch
-  - spline
-  - rational
-  - curve
-  - boolean
-  - edit
-  - vba
+since_version: 2019 SP0
+categories: [sketches]
 readonly: true
 ---
 
@@ -33,17 +19,18 @@ Gets whether this spline is rational or non-rational.
 ```csharp
 System.Boolean IsRationalCurve {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if rational, false if non-rational
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- Edit Spline (VBA) (Edit_Spline_Example_VB.htm)
+- [Edit Spline (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Edit_Spline_Example_VB.htm)
 
 ## See Also
 

@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: ISurfaceKnitFeatureData
-inherits: null
-description: Allows access to a Surface-Knit feature.
-member_count: 14
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Entities
-  - GetEntitiesCount
-  - IAccessSelections
-  - IGetEntities
-  - ISetEntities
-  - KnitTolerance
-  - MaxValueForGapRange
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ISurfaceKnitFeatureData
 
 Allows access to a Surface-Knit feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Entities`
-- `GetEntitiesCount`
-- `IAccessSelections`
-- `IGetEntities`
-- `ISetEntities`
-- `KnitTolerance`
-- `MaxValueForGapRange`
+- [Create Surface Knit Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Surface_Knit_Feature_Example_VBNET.htm)
+- [Create Surface Knit Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Surface_Knit_Feature_Example_VB6.htm)
+- [Create Surface Knit Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Surface_Knit_Feature_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertSewRefSurface`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

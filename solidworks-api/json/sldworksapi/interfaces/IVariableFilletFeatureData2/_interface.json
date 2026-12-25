@@ -1,35 +1,48 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IVariableFilletFeatureData2",
-    "inherits": null,
-    "description": "Allows access to a variable radius fillet feature.",
-    "member_count": 45,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AsymmetricFillet",
-      "ConicTypeForCrossSectionProfile",
-      "CurvatureContinuous",
-      "DefaultConicRhoOrRadius",
-      "DefaultDistance",
-      "DefaultRadius",
-      "FilletEdgeCount"
-    ]
-  },
-  "title": "IVariableFilletFeatureData2",
-  "description": "Allows access to a variable radius fillet feature.",
-  "common_members": [
-    "AccessSelections",
-    "AsymmetricFillet",
-    "ConicTypeForCrossSectionProfile",
-    "CurvatureContinuous",
-    "DefaultConicRhoOrRadius",
-    "DefaultDistance",
-    "DefaultRadius",
-    "FilletEdgeCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IVariableFilletFeatureData2",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IVariableFilletFeatureData2",
+ "description": "Allows access to a variable radius fillet feature.",
+ "remarks": "To create a variable fillet feature, follow the instructions in the Remarks section of IFeatureManager::FeatureFillet3.\n\nTo edit a variable fillet feature:\n1. Call IFeature::GetDefinition.\n2. Call IVariableFilletFeatureData2::AccessSelections.\n3. Modify properties on this interface as needed and call IFeature::ModifyDefinition.\n4. If nothing is modified, call IVariableFilletFeatureData2::ReleaseSelectionAccess.\n\nFor more information, read the Variable Size Fillets topic in the SOLIDWORKS Design user-interface help.",
+ "examples": [
+  {
+   "title": "Create Variable Radius Asymmetric Elliptical Fillet (VBA)",
+   "href": "Create_Asymmetric_Elliptic_Fillets_Example_VB.htm"
+  },
+  {
+   "title": "Create Variable Radius Asymmetric Elliptical Fillet (VB.NET)",
+   "href": "Create_Asymmetric_Elliptic_Fillets_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Variable Radius Asymmetric Elliptical Fillet (C#)",
+   "href": "Create_Asymmetric_Elliptic_Fillets_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Curvature Continuous Variable Fillet Feature (C#)",
+   "href": "Create_Curvature_Continuous_Variable_Fillet_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Curvature Continuous Variable Fillet Feature (VB.NET)",
+   "href": "Create_Curvature_Continuous_Variable_Fillet_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Curvature Continuous Variable Fillet Feature (VBA)",
+   "href": "Create_Curvature_Continuous_Variable_Fillet_Feature_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISimpleFilletFeatureData2",
+  "IChamferFeatureData2"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition"
+ ]
 }

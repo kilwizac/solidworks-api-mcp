@@ -1,0 +1,43 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwCalloutHandler",
+  "member": "OnStringValueChanged",
+  "returns": "System.Boolean",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwCalloutHandler.OnStringValueChanged",
+ "description": "Allows access to and modifcation of text in a specific row in a callout.",
+ "signature": "System.Boolean OnStringValueChanged(System.Object pManipulator, System.Int32 RowID, System.String Text)",
+ "parameters": [
+  {
+   "name": "pManipulator",
+   "type": "System.Object",
+   "description": "ICallout object whose text was edited"
+  },
+  {
+   "name": "RowID",
+   "type": "System.Int32",
+   "description": "Row in which the text was edi"
+  },
+  {
+   "name": "Text",
+   "type": "System.String",
+   "description": "New text of RowID"
+  }
+ ],
+ "returns": "True to use updated text in RowID, false to use original text in RowID",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Multi-row Callouts (VBA)",
+   "href": "Create_Multi-row_Callouts_Example_VB.htm"
+  }
+ ],
+ "related": []
+}

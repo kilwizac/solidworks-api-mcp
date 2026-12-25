@@ -3,34 +3,10 @@ type: method
 interface: IView
 member: IsExploded
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IAssemblyDoc.AutoExplode
-  - IAssemblyDoc.CreateExplodedView
-  - IAssemblyDoc.GetExplodedViewConfigurationName
-  - IAssemblyDoc.GetExplodedViewCount2
-  - IAssemblyDoc.GetExplodedViewNames2
-  - IAssemblyDoc.ShowExploded2
-  - IAssemblyDoc.ViewCollapseAssembly
-  - IAssemblyDoc.ViewExplodeAssembly
-  - IModelDocExtension.IsExploded
-  - IView.ShowExploded
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - exploded
-  - view
-  - isexploded
-  - boolean
+categories: [drawings, ui]
 ---
 
 # IView.IsExploded
@@ -42,9 +18,6 @@ Gets whether the drawing view is currently showing the assembly as exploded or c
 ```csharp
 System.Boolean IsExploded()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -52,6 +25,8 @@ True if this drawing view is showing an exploded assembly view, false if collaps
 
 ## See Also
 
+- `IView.ShowExploded`
+- `IModelDocExtension.IsExploded`
 - `IAssemblyDoc.AutoExplode`
 - `IAssemblyDoc.CreateExplodedView`
 - `IAssemblyDoc.GetExplodedViewConfigurationName`
@@ -60,5 +35,3 @@ True if this drawing view is showing an exploded assembly view, false if collaps
 - `IAssemblyDoc.ShowExploded2`
 - `IAssemblyDoc.ViewCollapseAssembly`
 - `IAssemblyDoc.ViewExplodeAssembly`
-- `IModelDocExtension.IsExploded`
-- `IView.ShowExploded`

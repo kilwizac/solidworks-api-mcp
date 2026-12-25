@@ -1,37 +1,24 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IDetailCircle",
-    "member": "GetConnectingLine",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "drawings"
-    ],
-    "related": [
-      "IDetailCircle.IGetConnectingLine"
-    ],
-    "keywords": [
-      "getconnectingline",
-      "idetailcircle",
-      "detail",
-      "circle",
-      "connecting",
-      "line",
-      "object"
-    ]
-  },
-  "title": "IDetailCircle.GetConnectingLine",
-  "description": "Gets the end point coordinates of the connecting line for this detail circle.",
-  "signature": "System.Object GetConnectingLine()",
-  "parameters": [],
-  "returns": "Array (see Remarks )",
-  "remarks": "This is only valid if there is a connecting line. Use\nIDetailCircle::GetStyle\nto determine if this detail circle is valid for this command.\nretval[0]\nX-coordinate of first connecting line point\nretval[1]\nY-coordinate of first connecting line point\nretval[2]\nZ-coordinate of first connecting line point\nretval[3]\nX-coordinate of second connecting line point\nretval[4]\nY-coordinate of second connecting line point\nretval[5]\nZ-coordinate of second connecting line point",
-  "examples": [],
-  "related": [
-    "IDetailCircle.IGetConnectingLine"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDetailCircle",
+  "member": "GetConnectingLine",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP0",
+  "categories": [
+   "drawings"
   ]
+ },
+ "title": "IDetailCircle.GetConnectingLine",
+ "description": "Gets the end point coordinates of the connecting line for this detail circle.",
+ "signature": "System.Object GetConnectingLine()",
+ "parameters": [],
+ "returns": "Array (see Remarks)",
+ "remarks": "This is only valid if there is a connecting line. Use IDetailCircle::GetStyle to determine if this detail circle is valid for this command.\n\n| retval[0] | X-coordinate of first connecting line point |\n|---|---|\n| retval[1] | Y-coordinate of first connecting line point |\n| retval[2] | Z-coordinate of first connecting line point |\n| retval[3] | X-coordinate of second connecting line point |\n| retval[4] | Y-coordinate of second connecting line point |\n| retval[5] | Z-coordinate of second connecting line point |",
+ "examples": [],
+ "related": [
+  "IDetailCircle.IGetConnectingLine"
+ ]
 }

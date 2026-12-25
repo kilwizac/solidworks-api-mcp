@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSheetMetalOverlapTypes_e
-description: Sheet metal overlap types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSheetMetalOverlapTypes_e

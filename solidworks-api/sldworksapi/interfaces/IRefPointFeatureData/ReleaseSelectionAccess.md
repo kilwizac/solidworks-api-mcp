@@ -3,25 +3,10 @@ type: method
 interface: IRefPointFeatureData
 member: ReleaseSelectionAccess
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related: []
-keywords:
-  - releaseselectionaccess
-  - irefpointfeaturedata
-  - ref
-  - point
-  - feature
-  - data
-  - release
-  - selection
-  - access
-  - void
+since_version: 2004 SP0
+categories: [features, selections]
 ---
 
 # IRefPointFeatureData.ReleaseSelectionAccess
@@ -33,26 +18,17 @@ Releases access to the selections that created this reference point feature.
 ```csharp
 void ReleaseSelectionAccess()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-IRefPointFeatureData::AccessSelections
-and
-IRefPointFeatureData::IAccessSelections
-put the model in a rollback state to allow access to the selections that define the feature.
-Use this method to restore the rollback state if you did not modify the feature, or use
-IFeature::ModifyDefinition
-or
-IFeature::IModifyDefinition2
-if you did modify the feature.
+IRefPointFeatureData::AccessSelections and IRefPointFeatureData::IAccessSelections put the model in a rollback state to allow access to the selections that define the feature.
+
+Use this method to restore the rollback state if you did not modify the feature, or use IFeature::ModifyDefinition or IFeature::IModifyDefinition2 if you did modify the feature.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- IRefPointFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRefPointFeatureData)
+- [IRefPointFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRefPointFeatureData.html)

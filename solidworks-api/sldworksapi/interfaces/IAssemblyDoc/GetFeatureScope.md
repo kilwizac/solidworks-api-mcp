@@ -3,35 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: GetFeatureScope
 returns: System.Object
-parameters:
-  -
-    name: FeatureIn
-    type: Feature
-    description: IFeature
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - features
-  - ui
-related:
-  - IAssemblyDoc.AddToFeatureScope
-  - IAssemblyDoc.GetFeatureScopeCount
-  - IAssemblyDoc.IGetFeatureScope
-  - IAssemblyDoc.UpdateFeatureScope
-keywords:
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - feature
-  - scope
-  - getfeaturescope
-  - assembly
-  - doc
-  - object
+since_version: 2003 SP0
+categories: [assemblies, core, features, ui]
 ---
 
 # IAssemblyDoc.GetFeatureScope
@@ -41,11 +16,9 @@ Gets the components affected by this feature.
 ## Signature
 
 ```csharp
-System.Object GetFeatureScope( 
-   Feature
-FeatureIn
-)
+System.Object GetFeatureScope(Feature FeatureIn)
 ```
+
 ## Parameters
 
 - `FeatureIn` (Feature): IFeature
@@ -57,11 +30,16 @@ Array of components affected by this feature
 ## Remarks
 
 Feature scope information is only provided if the assembly is opened in its own window.
+
 This method gets both the components affected and potentially affected by this feature. Thus, not all of the components in this list are necessarily affected by this feature.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 
+- `IAssemblyDoc.IGetFeatureScope`
 - `IAssemblyDoc.AddToFeatureScope`
 - `IAssemblyDoc.GetFeatureScopeCount`
-- `IAssemblyDoc.IGetFeatureScope`
 - `IAssemblyDoc.UpdateFeatureScope`

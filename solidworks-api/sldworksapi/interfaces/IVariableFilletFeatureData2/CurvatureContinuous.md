@@ -3,28 +3,11 @@ type: property
 interface: IVariableFilletFeatureData2
 member: CurvatureContinuous
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - curvaturecontinuous
-  - ivariablefilletfeaturedata2
-  - variable
-  - fillet
-  - feature
-  - data2
-  - curvature
-  - continuous
-  - boolean
-  - create
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2016 SP0
+categories: [features]
+readonly: false
 ---
 
 # IVariableFilletFeatureData2.CurvatureContinuous
@@ -36,9 +19,6 @@ Gets or sets whether to create a smoother curvature between adjacent surfaces fo
 ```csharp
 System.Boolean CurvatureContinuous {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,12 +26,14 @@ True to make curvatures continuous, false to not
 
 ## Remarks
 
-This property supersedes any
-IVariableFilletFeatureData2::ConicTypeForCrossSectionProfile
-setting. Curvature continuous fillets are smoother than standard fillets because there is no jump in curvature at the boundary.
+This property supersedes any IVariableFilletFeatureData2::ConicTypeForCrossSectionProfile setting. Curvature continuous fillets are smoother than standard fillets because there is no jump in curvature at the boundary.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- Create Curvature Continuous Variable Fillet Feature (C#) (Create_Curvature_Continuous_Variable_Fillet_Feature_Example_CSharp.htm)
-- Create Curvature Continuous Variable Fillet Feature (VB.NET) (Create_Curvature_Continuous_Variable_Fillet_Feature_Example_VBNET.htm)
-- Create Curvature Continuous Variable Fillet Feature (VBA) (Create_Curvature_Continuous_Variable_Fillet_Feature_Example_VB.htm)
+- [Create Curvature Continuous Variable Fillet Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Curvature_Continuous_Variable_Fillet_Feature_Example_CSharp.htm)
+- [Create Curvature Continuous Variable Fillet Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Curvature_Continuous_Variable_Fillet_Feature_Example_VBNET.htm)
+- [Create Curvature Continuous Variable Fillet Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Curvature_Continuous_Variable_Fillet_Feature_Example_VB.htm)

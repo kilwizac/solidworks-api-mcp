@@ -3,28 +3,10 @@ type: property
 interface: ISheetMetalGaugeTableParameters
 member: OverrideRadius
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISheetMetalGaugeTableParameters.GetAvailableRadii
-  - ISheetMetalGaugeTableParameters.GetCurrentRadius
-  - ISheetMetalGaugeTableParameters.GetRadiiCount
-  - ISheetMetalGaugeTableParameters.SetRadius
-keywords:
-  - overrideradius
-  - isheetmetalgaugetableparameters
-  - sheet
-  - metal
-  - gauge
-  - table
-  - parameters
-  - override
-  - radius
-  - boolean
+since_version: 2021 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -37,21 +19,22 @@ Gets whether the bend radius of this gauge table is overridden.
 ```csharp
 System.Boolean OverrideRadius {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if gauge table bend radius is overridden, false if not
 
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
 ## Examples
 
-- ISheetMetalGaugeTableParameters (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters)
+- [ISheetMetalGaugeTableParameters](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html)
 
 ## See Also
 
+- `ISheetMetalGaugeTableParameters.SetRadius`
 - `ISheetMetalGaugeTableParameters.GetAvailableRadii`
 - `ISheetMetalGaugeTableParameters.GetCurrentRadius`
 - `ISheetMetalGaugeTableParameters.GetRadiiCount`
-- `ISheetMetalGaugeTableParameters.SetRadius`

@@ -3,31 +3,11 @@ type: property
 interface: IJoinFeatureData
 member: JoinedParts
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IJoinFeatureData.GetJoinedPartsCount
-  - IJoinFeatureData.IGetJoinedParts
-  - IJoinFeatureData.ISetJoinedParts
-keywords:
-  - joined
-  - parts
-  - see
-  - also
-  - ijoinfeaturedata
-  - edit
-  - identify
-  - joinedparts
-  - join
-  - feature
-  - data
-  - object
-readonly: null
+since_version: 2005 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IJoinFeatureData.JoinedParts
@@ -39,9 +19,6 @@ Gets and sets the parts to join.
 ```csharp
 System.Object JoinedParts {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,9 +26,11 @@ Array of joined parts, the IComponent2 objects
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

@@ -3,22 +3,11 @@ type: property
 interface: ISwOLEObject
 member: Boundaries
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISwOLEObject.IGetBoundaries
-  - ISwOLEObject.ISetBoundaries
-keywords:
-  - boundaries
-  - iswoleobject
-  - sw
-  - ole
-  - object
-readonly: null
+since_version: 2006 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISwOLEObject.Boundaries
@@ -30,13 +19,16 @@ Gets or sets the boundaries for this OLE object.
 ```csharp
 System.Object Boundaries {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of these coordinates: Drawings: sheet coordinates Parts or assemblies: screen pixel coordinates
+Array of these coordinates:
+- Drawings: sheet coordinates
+- Parts or assemblies: screen pixel coordinates
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

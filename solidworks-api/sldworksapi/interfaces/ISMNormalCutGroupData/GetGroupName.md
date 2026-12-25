@@ -3,23 +3,10 @@ type: method
 interface: ISMNormalCutGroupData
 member: GetGroupName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getgroupname
-  - ismnormalcutgroupdata
-  - ism
-  - normal
-  - cut
-  - group
-  - data
-  - name
-  - string
+since_version: 2019 SP0
+categories: [features]
 ---
 
 # ISMNormalCutGroupData.GetGroupName
@@ -31,10 +18,11 @@ Gets the name of the group.
 ```csharp
 System.String GetGroupName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of the group
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

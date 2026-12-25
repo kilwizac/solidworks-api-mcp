@@ -3,29 +3,10 @@ type: property
 interface: IMateReference
 member: ReferenceAlignment
 returns: System.Int32
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: Mate reference entity as defined by swMateReferenceIndex_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - referencealignment
-  - imatereference
-  - mate
-  - reference
-  - alignment
-  - index
-  - int32
-  - properties
-  - vba
-  - vb
-  - net
+since_version: 2005 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -36,11 +17,9 @@ Gets the mate reference alignment for the specified mate reference entity in the
 ## Signature
 
 ```csharp
-System.Int32 ReferenceAlignment( 
-   System.Int32
-Index
-) {get;}
+System.Int32 ReferenceAlignment(System.Int32 Index) {get;}
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): Mate reference entity as defined by swMateReferenceIndex_e
@@ -51,15 +30,16 @@ Type of alignment as defined by swMateReferenceAlignment_e
 
 ## Remarks
 
-Before calling this property, call
-IMateReference::ReferenceEntityCount
-to determine the number of mate reference entities for the mate reference.
-This method returns -1 if there is no reference entity. See
-IMateReference::ReferenceEntity
-for details.
+Before calling this property, call IMateReference::ReferenceEntityCount to determine the number of mate reference entities for the mate reference.
+
+This method returns -1 if there is no reference entity. See IMateReference::ReferenceEntity for details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- Get Mate Reference Properties (VBA) (Get_Mate_Reference_Properties_Example_VB.htm)
-- Get Mate Reference Properties (VB.NET) (Get_Mate_Reference_Properties_Example_VBNET.htm)
-- Get Mate Reference Properties (C#) (Get_Mate_Reference_Properties_Example_CSharp.htm)
+- [Get Mate Reference Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mate_Reference_Properties_Example_VB.htm)
+- [Get Mate Reference Properties (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mate_Reference_Properties_Example_VBNET.htm)
+- [Get Mate Reference Properties (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mate_Reference_Properties_Example_CSharp.htm)

@@ -1,0 +1,38 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMotionStudyManager",
+  "member": "ActivateMotionStudy",
+  "returns": "System.Boolean",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IMotionStudyManager.ActivateMotionStudy",
+ "description": "Activates the specified study.",
+ "signature": "System.Boolean ActivateMotionStudy(System.String MotionStudyName)",
+ "parameters": [
+  {
+   "name": "MotionStudyName",
+   "type": "System.String",
+   "description": "Name of study to activate"
+  }
+ ],
+ "returns": "True if the specified study is activated, false if not",
+ "remarks": "To get the names of the available studies, you can call IMotionStudyManager::GetMotionStudyNames or IMotionStudyManager::IGetMotionStudyNames. The names of motion studies also appear on the MotionManager tabs.",
+ "examples": [
+  {
+   "title": "Create Motion Studies (VBA)",
+   "href": "Create_Motion_Studies_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IMotionStudyManager.CreateMotionStudy",
+  "IMotionStudyManager.DeleteMotionStudy",
+  "IMotionStudyManager.GetMotionStudy",
+  "IMotionStudyManager.GetMotionStudyCount"
+ ]
+}

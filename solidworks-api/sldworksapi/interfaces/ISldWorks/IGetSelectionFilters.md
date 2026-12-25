@@ -3,33 +3,10 @@ type: method
 interface: ISldWorks
 member: IGetSelectionFilters
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - selections
-  - ui
-related:
-  - ISldWorks.GetSelectionFilter
-  - ISldWorks.GetSelectionFilters
-  - ISldWorks.ISetSelectionFilters
-  - ISldWorks.SetApplySelectionFilter
-  - ISldWorks.SetSelectionFilter
-  - ISldWorks.SetSelectionFilters
-keywords:
-  - selection
-  - see
-  - also
-  - iselectionmgr
-  - filters
-  - igetselectionfilters
-  - isldworks
-  - sld
-  - works
-  - int32
+since_version: 2000 SP0
+categories: [core, documents, selections, ui]
 ---
 
 # ISldWorks.IGetSelectionFilters
@@ -41,28 +18,30 @@ Gets all active selection filters.
 ```csharp
 System.Int32 IGetSelectionFilters()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-in-process, unmanaged C++: Ponter ot an array of long values representing the swSelectType_e enumeration VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- in-process, unmanaged C++: Ponter ot an array of long values representing the swSelectType_e enumeration
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+
+See In-process Methods for details about this type of method.
 
 ## Remarks
 
-To determine...
-Call...
-Size of the array to pass
-ISldWorks::IGetSelectionFiltersCount
-If the selection filter is active or not
-ISldWorks::GetApplySelectionFilter
+| To determine... | Call... |
+|---|---|
+| Size of the array to pass | ISldWorks::IGetSelectionFiltersCount |
+| If the selection filter is active or not | ISldWorks::GetApplySelectionFilter |
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 
 - `ISldWorks.GetSelectionFilter`
 - `ISldWorks.GetSelectionFilters`
+- `ISldWorks.SetSelectionFilters`
+- `ISldWorks.SetSelectionFilter`
 - `ISldWorks.ISetSelectionFilters`
 - `ISldWorks.SetApplySelectionFilter`
-- `ISldWorks.SetSelectionFilter`
-- `ISldWorks.SetSelectionFilters`

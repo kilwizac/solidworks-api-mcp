@@ -1,112 +1,112 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swPropertyManagerPageOptions_e",
-    "description": "Options for PropertyManager pages. Bitmask.",
-    "member_count": 19,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swPropertyManagerPageOptions_e",
-  "description": "Options for PropertyManager pages. Bitmask.",
-  "values": [
-    {
-      "member": "swPropertyManagerOptions_AbortCommands",
-      "value": "1024",
-      "description": "Abort active command when PropertyManager page is displayed"
-    },
-    {
-      "member": "swPropertyManagerOptions_AllowHorizontalResize",
-      "value": "",
-      "description": "Obsolete; a s of SOLIDWORKS 2006 and later, all PropertyManager pages can be resized horizontally"
-    },
-    {
-      "member": "swPropertyManagerOptions_CancelButton",
-      "value": "2",
-      "description": ""
-    },
-    {
-      "member": "swPropertyManagerOptions_CanEscapeCancel",
-      "value": "4096",
-      "description": "When a user presses the Esc key, the PropertyManager page will close the page; this enumerator only applies to pages that do not contain selection boxes"
-    },
-    {
-      "member": "swPropertyManagerOptions_CloseDialogButton",
-      "value": "8",
-      "description": ""
-    },
-    {
-      "member": "swPropertyManagerOptions_DisablePageBuildDuringHandlers",
-      "value": "32768",
-      "description": "Paint the PropertyManager page after control returns to SOLIDWORKS from the add-in's handler; may help eliminate any flickering of the PropertyManager page of the add-in changes the visibility of numerous controls on the PropertyManager page"
-    },
-    {
-      "member": "swPropertyManagerOptions_DisableSelection",
-      "value": "256",
-      "description": ""
-    },
-    {
-      "member": "swPropertyManagerOptions_GrayOutDisabledSelectionListboxes",
-      "value": "65536",
-      "description": "Controls whether a PropertyManager page should show its disabled selection list boxes so that they appear grayed out by coloring their backgrounds the same color as the divider box background. NOTE: Disabled selection list boxes should be hidden; graying them out is an exception to SOLIDWORKS standard practice."
-    },
-    {
-      "member": "swPropertyManagerOptions_HandleKeystrokes",
-      "value": "8192",
-      "description": "Enables processing of keystrokes while the PropertyManager page is displayed; disabled by default"
-    },
-    {
-      "member": "swPropertyManagerOptions_LockedPage",
-      "value": "4",
-      "description": ""
-    },
-    {
-      "member": "swPropertyManagerOptions_MultiplePages",
-      "value": "16",
-      "description": ""
-    },
-    {
-      "member": "swPropertyManagerOptions_OkayButton",
-      "value": "1",
-      "description": ""
-    },
-    {
-      "member": "swPropertyManagerOptions_PreviewButton",
-      "value": "128",
-      "description": ""
-    },
-    {
-      "member": "swPropertyManagerOptions_PushpinButton",
-      "value": "32",
-      "description": ""
-    },
-    {
-      "member": "swPropertyManagerOptions_RedoButton",
-      "value": "16384",
-      "description": ""
-    },
-    {
-      "member": "swPropertyManagerOptions_SupportsChainSelection",
-      "value": "131072",
-      "description": "If set, then show Select Chain : on the shortcut menu if a sketch entity is currently selected. - or - if nothing is selected, but the cursor is over a sketch entity when the right-mouse button was clicked."
-    },
-    {
-      "member": "swPropertyManagerOptions_SupportsIsolate",
-      "value": "262144",
-      "description": "If set, then show Isolate item in right-mouse button menu of assembly components. This option must be used with swPropertyManagerOptions_LockedPage."
-    },
-    {
-      "member": "swPropertyManagerOptions_UndoButton",
-      "value": "2048",
-      "description": ""
-    },
-    {
-      "member": "swPropertyManagerOptions_WhatsNew",
-      "value": "512",
-      "description": "Indicates that you want a What's New button to appear on your PropertyManager page"
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swPropertyManagerPageOptions_e",
+  "docset": "swconst",
+  "member_count": 19,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swPropertyManagerPageOptions_e",
+ "description": "Options for PropertyManager pages. Bitmask.",
+ "values": [
+  {
+   "member": "swPropertyManagerOptions_AbortCommands",
+   "value": "1024",
+   "description": "Abort active command when PropertyManager page is displayed"
+  },
+  {
+   "member": "swPropertyManagerOptions_AllowHorizontalResize",
+   "value": "",
+   "description": "Obsolete; as of SOLIDWORKS 2006 and later, all PropertyManager pages can be resized horizontally"
+  },
+  {
+   "member": "swPropertyManagerOptions_CancelButton",
+   "value": "2",
+   "description": ""
+  },
+  {
+   "member": "swPropertyManagerOptions_CanEscapeCancel",
+   "value": "4096",
+   "description": "When a user presses the Esc key, the PropertyManager page will close the page; this enumerator only applies to pages that do not contain selection boxes"
+  },
+  {
+   "member": "swPropertyManagerOptions_CloseDialogButton",
+   "value": "8",
+   "description": ""
+  },
+  {
+   "member": "swPropertyManagerOptions_DisablePageBuildDuringHandlers",
+   "value": "32768",
+   "description": "Paint the PropertyManager page after control returns to SOLIDWORKS from the add-in's handler; may help eliminate any flickering of the PropertyManager page of the add-in changes the visibility of numerous controls on the PropertyManager page"
+  },
+  {
+   "member": "swPropertyManagerOptions_DisableSelection",
+   "value": "256",
+   "description": ""
+  },
+  {
+   "member": "swPropertyManagerOptions_GrayOutDisabledSelectionListboxes",
+   "value": "65536",
+   "description": "Controls whether a PropertyManager page should show its disabled selection list boxes so that they appear grayed out by coloring their backgrounds the same color as the divider box background.\n\nNOTE: Disabled selection list boxes should be hidden; graying them out is an exception to SOLIDWORKS standard practice."
+  },
+  {
+   "member": "swPropertyManagerOptions_HandleKeystrokes",
+   "value": "8192",
+   "description": "Enables processing of keystrokes while the PropertyManager page is displayed; disabled by default"
+  },
+  {
+   "member": "swPropertyManagerOptions_LockedPage",
+   "value": "4",
+   "description": ""
+  },
+  {
+   "member": "swPropertyManagerOptions_MultiplePages",
+   "value": "16",
+   "description": ""
+  },
+  {
+   "member": "swPropertyManagerOptions_OkayButton",
+   "value": "1",
+   "description": ""
+  },
+  {
+   "member": "swPropertyManagerOptions_PreviewButton",
+   "value": "128",
+   "description": ""
+  },
+  {
+   "member": "swPropertyManagerOptions_PushpinButton",
+   "value": "32",
+   "description": ""
+  },
+  {
+   "member": "swPropertyManagerOptions_RedoButton",
+   "value": "16384",
+   "description": ""
+  },
+  {
+   "member": "swPropertyManagerOptions_SupportsChainSelection",
+   "value": "131072",
+   "description": "If set, then show Select Chain:\n- on the shortcut menu if a sketch entity is currently selected.\n  - or -\n- if nothing is selected, but the cursor is over a sketch entity when the right-mouse button was clicked."
+  },
+  {
+   "member": "swPropertyManagerOptions_SupportsIsolate",
+   "value": "262144",
+   "description": "If set, then show Isolate item in right-mouse button menu of assembly components. This option must be used with swPropertyManagerOptions_LockedPage."
+  },
+  {
+   "member": "swPropertyManagerOptions_UndoButton",
+   "value": "2048",
+   "description": ""
+  },
+  {
+   "member": "swPropertyManagerOptions_WhatsNew",
+   "value": "512",
+   "description": "Indicates that you want a What's New button to appear on your PropertyManager page"
+  }
+ ],
+ "remarks": "",
+ "related": []
 }

@@ -3,26 +3,11 @@ type: property
 interface: ICosmeticThreadFeatureData
 member: StartFromFacePlane
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - startfromfaceplane
-  - icosmeticthreadfeaturedata
-  - cosmetic
-  - thread
-  - feature
-  - data
-  - start
-  - face
-  - plane
-  - object
-readonly: null
+since_version: 2015 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ICosmeticThreadFeatureData.StartFromFacePlane
@@ -34,10 +19,11 @@ Gets or sets the start face or plane.
 ```csharp
 System.Object StartFromFacePlane {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFace2 or IRefPlane
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

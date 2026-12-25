@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSheetMetalGussetProfileDimType_e
-description: Sheet metal gusset profile dimensioning schemes.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSheetMetalGussetProfileDimType_e

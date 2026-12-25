@@ -3,31 +3,11 @@ type: property
 interface: IOneBendFeatureData
 member: ReliefDepth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IOneBendFeatureData.AutoReliefType
-  - IOneBendFeatureData.ReliefRatio
-  - IOneBendFeatureData.ReliefWidth
-  - IOneBendFeatureData.UseDefaultBendRelief
-  - IOneBendFeatureData.UseReliefRatio
-keywords:
-  - bends
-  - reliefs
-  - reliefdepth
-  - ionebendfeaturedata
-  - one
-  - bend
-  - feature
-  - data
-  - relief
-  - depth
-  - double
-readonly: null
+since_version: 2001 SP1
+categories: [features]
+readonly: false
 ---
 
 # IOneBendFeatureData.ReliefDepth
@@ -39,13 +19,14 @@ Gets or sets the relief depth for this bend.
 ```csharp
 System.Double ReliefDepth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Relief depth
+
+## Availability
+
+SOLIDWORKS 2001 SP1 and later
 
 ## See Also
 

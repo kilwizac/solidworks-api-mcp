@@ -3,23 +3,10 @@ type: method
 interface: ITableAnchor
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - feature
-  - see
-  - also
-  - ifeature
-  - table
-  - anchor
-  - getfeature
-  - itableanchor
+since_version: 2006 SP0
+categories: [drawings, features]
 ---
 
 # ITableAnchor.GetFeature
@@ -31,10 +18,11 @@ Gets the feature for this table anchor.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFeature object for this table anchor
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

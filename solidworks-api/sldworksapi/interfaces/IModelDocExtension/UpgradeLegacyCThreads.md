@@ -3,25 +3,10 @@ type: method
 interface: IModelDocExtension
 member: UpgradeLegacyCThreads
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.HasLegacyCThreads
-keywords:
-  - upgradelegacycthreads
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - upgrade
-  - legacy
-  - threads
-  - boolean
+since_version: 2019 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.UpgradeLegacyCThreads
@@ -33,9 +18,6 @@ Upgrades cosmetic thread features in this legacy model to the latest cosmetic th
 ```csharp
 System.Boolean UpgradeLegacyCThreads()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,12 +26,12 @@ True if cosmetic threads upgraded successfully in this legacy model, false if no
 ## Remarks
 
 This method:
-is valid only if the system option allowing the upgrade of legacy files containing cosmetic threads is selected.
-corresponds to the user-interface command,
-feature_manager_design_tree_top_node
-RMB
-> Upgrade cosmetic thread features
-.
+- is valid only if the system option allowing the upgrade of legacy files containing cosmetic threads is selected.
+- corresponds to the user-interface command, feature_manager_design_tree_top_node RMB > Upgrade cosmetic thread features.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## See Also
 

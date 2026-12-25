@@ -3,21 +3,10 @@ type: method
 interface: IMate2
 member: RemoveMisalignment
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IMate2.ForceMisalignment
-keywords:
-  - removemisalignment
-  - imate2
-  - mate2
-  - remove
-  - misalignment
-  - boolean
+since_version: 2018 SP0
+categories: [assemblies]
 ---
 
 # IMate2.RemoveMisalignment
@@ -29,9 +18,6 @@ Removes the misaligned mate condition of this concentric mate.
 ```csharp
 System.Boolean RemoveMisalignment()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,6 +26,10 @@ True if the misaligned mate condition is successfully removed, false if not
 ## Remarks
 
 After calling this method, one of the concentric mates may be unsolvable.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## See Also
 

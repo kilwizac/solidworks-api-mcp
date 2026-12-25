@@ -3,22 +3,10 @@ type: method
 interface: IComponent2
 member: GetRenderMaterialsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IComponent2.GetRenderMaterials
-keywords:
-  - getrendermaterialscount
-  - icomponent2
-  - component2
-  - render
-  - materials
-  - count
-  - int32
+since_version: 2008 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.GetRenderMaterialsCount
@@ -30,9 +18,6 @@ Obsolete. Superseded by IComponent2::GetRenderMaterialsCount2.
 ```csharp
 System.Int32 GetRenderMaterialsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,9 +25,11 @@ Number of appearances
 
 ## Remarks
 
-Call this method before calling
-IComponent::IGetRenderMaterials
-to get the size of the array for that method.
+Call this method before calling IComponent::IGetRenderMaterials to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

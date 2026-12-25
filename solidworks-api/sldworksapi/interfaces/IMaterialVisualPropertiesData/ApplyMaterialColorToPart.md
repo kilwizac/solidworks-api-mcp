@@ -3,26 +3,11 @@ type: property
 interface: IMaterialVisualPropertiesData
 member: ApplyMaterialColorToPart
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - parts
-  - ui
-related: []
-keywords:
-  - applymaterialcolortopart
-  - imaterialvisualpropertiesdata
-  - material
-  - visual
-  - properties
-  - data
-  - apply
-  - color
-  - part
-  - boolean
-readonly: null
+since_version: 2007 SP0
+categories: [parts, ui]
+readonly: false
 ---
 
 # IMaterialVisualPropertiesData.ApplyMaterialColorToPart
@@ -34,14 +19,15 @@ Gets or sets whether the part color matches the material color.
 ```csharp
 System.Boolean ApplyMaterialColorToPart {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the part color matches the material color, false if not
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- IMaterialVisualPropertiesData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMaterialVisualPropertiesData)
+- [IMaterialVisualPropertiesData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IMaterialVisualPropertiesData.html)

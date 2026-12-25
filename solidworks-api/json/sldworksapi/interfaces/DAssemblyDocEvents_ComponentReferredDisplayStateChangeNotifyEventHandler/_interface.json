@@ -1,17 +1,64 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_ComponentReferredDisplayStateChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a component's referenced display state changes.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_ComponentReferredDisplayStateChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_ComponentReferredDisplayStateChangeNotifyEventHandler",
+ "description": "Fired when a component's referenced display state changes.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_ComponentReferredDisplayStateChangeNotifyEventHandler(System.Object componentModel, System.String CompName, System.Int32 oldDSId, System.String oldDSName, System.Int32 newDSId, System.String newDSName)",
+ "parameters": [
+  {
+   "name": "componentModel",
+   "type": "System.Object",
+   "description": "IComponent2 whose referenced display state is changing"
   },
-  "title": "DAssemblyDocEvents_ComponentReferredDisplayStateChangeNotifyEventHandler",
-  "description": "Fired when a component's referenced display state changes.",
-  "common_members": []
+  {
+   "name": "CompName",
+   "type": "System.String",
+   "description": "Name of component"
+  },
+  {
+   "name": "oldDSId",
+   "type": "System.Int32",
+   "description": "Original referenced display state ID of the component"
+  },
+  {
+   "name": "oldDSName",
+   "type": "System.String",
+   "description": "Original referenced display state name for the component"
+  },
+  {
+   "name": "newDSId",
+   "type": "System.Int32",
+   "description": "New referenced display state ID of the component"
+  },
+  {
+   "name": "newDSName",
+   "type": "System.String",
+   "description": "New referenced display state name for the component"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use ComponentReferredDisplayStateChangeNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notification When Component Referenced Display State Changes (C#)",
+   "href": "Fire_Notification_When_Component_Referenced_Display_State_Changes_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Notification When Component Referenced Display State Changes (VB.NET)",
+   "href": "Fire_Notification_When_Component_Referenced_Display_State_Changes_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notification When Component Referenced Display State Changes (VBA)",
+   "href": "Fire_Notification_When_Component_Referenced_Display_State_Changed_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

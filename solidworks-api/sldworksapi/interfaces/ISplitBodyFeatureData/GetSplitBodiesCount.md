@@ -3,27 +3,10 @@ type: method
 interface: ISplitBodyFeatureData
 member: GetSplitBodiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ISplitBodyFeatureData.GetSplitBodies
-  - ISplitBodyFeatureData.ISetSplitBodies
-  - ISplitBodyFeatureData.SetSplitBodies
-keywords:
-  - getsplitbodiescount
-  - isplitbodyfeaturedata
-  - split
-  - body
-  - feature
-  - data
-  - bodies
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [features, geometry]
 ---
 
 # ISplitBodyFeatureData.GetSplitBodiesCount
@@ -35,9 +18,6 @@ Gets the number of split bodies in this Split feature.
 ```csharp
 System.Int32 GetSplitBodiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +25,11 @@ Number of split bodies
 
 ## Remarks
 
-Call this method before calling
-ISplitBodyFeatureData::IGetSplitBodies
-to determine the size of the array for that method.
+Call this method before calling ISplitBodyFeatureData::IGetSplitBodies to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

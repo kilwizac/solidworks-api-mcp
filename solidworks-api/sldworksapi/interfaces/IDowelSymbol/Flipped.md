@@ -3,25 +3,11 @@ type: property
 interface: IDowelSymbol
 member: Flipped
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - flipped
-  - idowelsymbol
-  - dowel
-  - symbol
-  - boolean
-  - flip
-  - pin
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2001Plus SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IDowelSymbol.Flipped
@@ -33,9 +19,6 @@ Gets or sets whether to flip this dowel symbol.
 ```csharp
 System.Boolean Flipped {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,12 +26,14 @@ True if the dowel is flipped, false if it is not
 
 ## Remarks
 
-Call
-IModelDoc2::EditRebuild3
-after flipping the dowel pin symbol.
+Call IModelDoc2::EditRebuild3 after flipping the dowel pin symbol.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Flip Dowel Pin Symbol (VBA) (Flip_Dowel_Pin_Symbol_Example_VB.htm)
-- Flip Dowel Pin Symbol (C#) (Flip_Dowel_Pin_Symbol_Example_CSharp.htm)
-- Flip Dowel Pin Symbol (VB.NET) (Flip_Dowel_Pin_Symbol_Example_VBNET.htm)
+- [Flip Dowel Pin Symbol (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Flip_Dowel_Pin_Symbol_Example_VB.htm)
+- [Flip Dowel Pin Symbol (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Flip_Dowel_Pin_Symbol_Example_CSharp.htm)
+- [Flip Dowel Pin Symbol (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Flip_Dowel_Pin_Symbol_Example_VBNET.htm)

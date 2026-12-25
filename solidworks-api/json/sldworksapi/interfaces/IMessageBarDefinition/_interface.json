@@ -1,35 +1,22 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMessageBarDefinition",
-    "inherits": null,
-    "description": "Allows access to a message bar in an add-in.",
-    "member_count": 9,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "IncludeDoNotShowAgain",
-      "Message",
-      "ResponseAText",
-      "ResponseAType",
-      "ResponseBText",
-      "ResponseBType",
-      "Severity",
-      "Title"
-    ]
-  },
-  "title": "IMessageBarDefinition",
-  "description": "Allows access to a message bar in an add-in.",
-  "common_members": [
-    "IncludeDoNotShowAgain",
-    "Message",
-    "ResponseAText",
-    "ResponseAType",
-    "ResponseBText",
-    "ResponseBType",
-    "Severity",
-    "Title"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMessageBarDefinition",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IMessageBarDefinition",
+ "description": "Allows access to a message bar in an add-in.",
+ "remarks": "A message bar:\n- Allows an add-in to display a message to users.\n- Is a modeless dialog that contains a unique message.\n- Only appears within the context of a document open in its own frame.\n- May be stacked with other message bars in the user interface.\n- Requires an IMessageBarHandler to handle message bar events.",
+ "examples": [],
+ "related": [
+  "IUserNotificationDefinition"
+ ],
+ "accessors": [
+  "ISldWorks.DefineMessageBar"
+ ]
 }

@@ -3,24 +3,11 @@ type: property
 interface: ISheetMetalFeatureData
 member: BendAllowance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - bendallowance
-  - isheetmetalfeaturedata
-  - sheet
-  - metal
-  - feature
-  - data
-  - bend
-  - allowance
-  - double
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # ISheetMetalFeatureData.BendAllowance
@@ -32,10 +19,3 @@ Obsolete. Superseded by ISheetMetalFeatureData::GetCustomBendAllowance and IShee
 ```csharp
 System.Double BendAllowance {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

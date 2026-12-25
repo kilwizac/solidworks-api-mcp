@@ -3,21 +3,10 @@ type: method
 interface: ISketchEllipse
 member: IGetMajorPoint
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - igetmajorpoint
-  - isketchellipse
-  - sketch
-  - ellipse
-  - major
-  - point
-  - double
+categories: [sketches]
 ---
 
 # ISketchEllipse.IGetMajorPoint
@@ -29,10 +18,3 @@ Obsolete. Superseded by ISketchEllipse::GetMajorPoint2 and ISketchEllispe::IGetM
 ```csharp
 System.Double IGetMajorPoint()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

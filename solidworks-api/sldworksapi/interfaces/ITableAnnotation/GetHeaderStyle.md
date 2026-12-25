@@ -3,23 +3,10 @@ type: method
 interface: ITableAnnotation
 member: GetHeaderStyle
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ITableAnnotation.GetHeaderCount
-  - ITableAnnotation.SetHeader
-keywords:
-  - table
-  - header
-  - getheaderstyle
-  - itableannotation
-  - annotation
-  - style
-  - int32
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # ITableAnnotation.GetHeaderStyle
@@ -31,13 +18,14 @@ Gets the header style of this table.
 ```csharp
 System.Int32 GetHeaderStyle()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Style of table header as defined in swTableHeaderPosition_e
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

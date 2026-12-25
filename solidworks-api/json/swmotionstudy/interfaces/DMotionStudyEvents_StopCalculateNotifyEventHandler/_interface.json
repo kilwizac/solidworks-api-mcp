@@ -1,0 +1,39 @@
+{
+ "frontmatter": {
+  "type": "event",
+  "interface": "DMotionStudyEvents_StopCalculateNotifyEventHandler",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DMotionStudyEvents_StopCalculateNotifyEventHandler",
+ "description": "Fired when a motion study's calculation ends.",
+ "signature": "public delegate System.Int32 DMotionStudyEvents_StopCalculateNotifyEventHandler(System.Double Time)",
+ "parameters": [
+  {
+   "name": "Time",
+   "type": "System.Double",
+   "description": "Time when event fired (i.e., time at which calculations stop)"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, then use swMotionStudyStopCalculateNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Events for External Output Time Step Changes (C#)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Events for External Output Time Step Changes (VB.NET)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Events for External Output Time Step Changes (VBA)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_VB.htm"
+  }
+ ],
+ "related": []
+}

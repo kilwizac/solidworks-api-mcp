@@ -3,30 +3,11 @@ type: property
 interface: IChamferFeatureData2
 member: Edges
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IChamferFeatureData2.GetEdgeCount
-  - IChamferFeatureData2.IGetEdges
-  - IChamferFeatureData2.ISetEdges
-keywords:
-  - edges
-  - ichamferfeaturedata2
-  - chamfer
-  - feature
-  - data2
-  - object
-  - edge
-  - distances
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IChamferFeatureData2.Edges
@@ -38,9 +19,6 @@ Gets or sets a list of the edges to which a chamfer is applied.
 ```csharp
 System.Object Edges {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,15 +26,17 @@ List of chamfered edges
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Get Edge Chamfer Distances (C#) (Get_Edge_Chamfer_Distances_Example_CSharp.htm)
-- Get Edge Chamfer Distances (VB.NET) (Get_Edge_Chamfer_Distances_Example_VBNET.htm)
-- Get Edge Chamfer Distances (VBA) (Get_Edge_Chamfer_Distances_Example_VB.htm)
+- [Get Edge Chamfer Distances (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_CSharp.htm)
+- [Get Edge Chamfer Distances (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_VBNET.htm)
+- [Get Edge Chamfer Distances (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_VB.htm)
 
 ## See Also
 

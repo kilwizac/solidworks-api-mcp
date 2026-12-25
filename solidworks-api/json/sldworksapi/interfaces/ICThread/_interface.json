@@ -1,35 +1,42 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICThread",
-    "inherits": null,
-    "description": "Allows access to a cosmetic thread.",
-    "member_count": 10,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "GetAnnotation",
-      "GetDisplayData",
-      "GetNext",
-      "GetPatternedTransformsCount",
-      "IGetAnnotation",
-      "IGetDisplayData",
-      "IGetNext",
-      "IGetPatternedTransforms"
-    ]
-  },
-  "title": "ICThread",
-  "description": "Allows access to a cosmetic thread.",
-  "common_members": [
-    "GetAnnotation",
-    "GetDisplayData",
-    "GetNext",
-    "GetPatternedTransformsCount",
-    "IGetAnnotation",
-    "IGetDisplayData",
-    "IGetNext",
-    "IGetPatternedTransforms"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICThread",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "ICThread",
+ "description": "Allows access to a cosmetic thread.",
+ "remarks": "A cosmetic thread annotation in a drawing is typically associated with a cosmetic thread feature in the underlying model. The name of the annotation is the same as the name of the feature.\n\nUse:\n1. IAnnotation::GetName to get the name of the CThread annotation in the drawing.\n2. IPartDoc::FeatureByName or IPartDoc::IFeatureByName with that name, to get that feature in the model.\n3. ICosmeticThreadFeatureData to access the cosmetic thread model data once you have the feature.",
+ "examples": [
+  {
+   "title": "Get Patterned Cosmetic Thread Annotations Data (C#)",
+   "href": "Get_Patterned_Cosmetic_Thread_Annotations_Data_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Patterned Cosmetic Thread Annotations Data (VB.NET)",
+   "href": "Get_Patterned_Cosmetic_Thread_Annotations_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Patterned Cosmetic Thread Annotations Data (VBA)",
+   "href": "Get_Patterned_Cosmetic_Thread_Annotations_Data_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IModelDocExtension.HasLegacyCThreads"
+ ],
+ "accessors": [
+  "IAnnotation.GetSpecificAnnotation",
+  "IAnnotation.IGetSpecificAnnotation",
+  "ICThread.GetNext",
+  "ICThread.IGetNext",
+  "IView.GetFirstCThread",
+  "IView.IGetFirstCThread",
+  "IView.GetCThreads",
+  "IView.IGetCThreads"
+ ]
 }

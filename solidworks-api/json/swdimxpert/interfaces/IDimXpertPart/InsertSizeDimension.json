@@ -1,0 +1,48 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertPart",
+  "member": "InsertSizeDimension",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "dimensions",
+   "parts"
+  ]
+ },
+ "title": "IDimXpertPart.InsertSizeDimension",
+ "description": "Inserts a size dimension for the selected face or edge.",
+ "signature": "System.Boolean InsertSizeDimension(DimXpertDimensionOption Option)",
+ "parameters": [
+  {
+   "name": "Option",
+   "type": "DimXpertDimensionOption",
+   "description": "IDimXpertDimensionOption"
+  }
+ ],
+ "returns": "True if size dimension is created, false if not",
+ "remarks": "Before calling this method:\n1. Call IDimXpertPart::GetDimOption to get an instance of IDimXpertDimensionOption.\n2. Set IDimXpertDimensionOption::TextPosition and/or IDimXpertDimensionOption::FeatureSelectorOptions.\n3. Populate Option with the instance of IDimXpertDimensionOption.\n4. Select a face or edge.",
+ "examples": [
+  {
+   "title": "Get and Set Size Dimension (C#)",
+   "href": "Get_and_Set_Size_Dimension_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Set Size Dimension (VB.NET)",
+   "href": "Get_and_Set_Size_Dimension_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Size Dimension (VBA)",
+   "href": "Get_and_Set_Size_Dimension_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IDimXpertPart.AutoDimensionScheme",
+  "IDimXpertPart.InsertBasicDimension",
+  "IDimXpertPart.InsertDatum",
+  "IDimXpertPart.InsertLocationDimension",
+  "IDimXpertPart.InsertPattern"
+ ]
+}

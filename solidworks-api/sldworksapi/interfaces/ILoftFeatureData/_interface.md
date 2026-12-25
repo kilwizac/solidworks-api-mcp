@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: ILoftFeatureData
-inherits: null
-description: Allows access to a loft feature.
-member_count: 48
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - AdvancedSmoothing
-  - AutoSelect
-  - Centerline
-  - Close
-  - EndConstraintApplyToAll
-  - EndConstraintDraftAngle
-  - EndConstraintDraftAngleDirection
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ILoftFeatureData
 
 Allows access to a loft feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `AdvancedSmoothing`
-- `AutoSelect`
-- `Centerline`
-- `Close`
-- `EndConstraintApplyToAll`
-- `EndConstraintDraftAngle`
-- `EndConstraintDraftAngleDirection`
+- [Get Guide Curves in Loft Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Guide_Curves_in_Loft_Feature_Example_CSharp.htm)
+- [Get Guide Curves in Loft Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Guide_Curves_in_Loft_Feature_Example_VBNET.htm)
+- [Get Guide Curves in Loft Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Guide_Curves_in_Loft_Feature_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.InsertCutBlend`
+- `IFeatureManager.InsertProtrusionBlend`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

@@ -1,0 +1,39 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwAddinBroker",
+  "member": "GetSelectedObjectsBBox",
+  "returns": "void",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "documents",
+   "selections"
+  ]
+ },
+ "title": "ISwAddinBroker.GetSelectedObjectsBBox",
+ "description": "Gets the selected entities bounding box from an add-in.",
+ "signature": "void GetSelectedObjectsBBox(System.Object pDoc, System.Int32 Option, out System.Object BoxCorners)",
+ "parameters": [
+  {
+   "name": "pDoc",
+   "type": "System.Object",
+   "description": "SOLIDWORKS document"
+  },
+  {
+   "name": "Option",
+   "type": "System.Int32",
+   "description": "Option as defined in swAddinBrokerBBoxOption_e"
+  },
+  {
+   "name": "BoxCorners",
+   "type": "System.Object",
+   "description": "Array of six doubles of the points of the bounding box"
+  }
+ ],
+ "returns": "",
+ "remarks": "The order of the points follows the same convention as all SOLIDWORKS bounding boxes.",
+ "examples": [],
+ "related": []
+}

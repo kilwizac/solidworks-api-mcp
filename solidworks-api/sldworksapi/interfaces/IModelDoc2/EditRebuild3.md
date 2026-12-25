@@ -3,67 +3,10 @@ type: method
 interface: IModelDoc2
 member: EditRebuild3
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IConfiguration.AddRebuildSaveMark
-  - IConfiguration.NeedsRebuild
-  - IConfigurationManager.AddRebuildSaveMark
-  - IModelDoc2.ForceRebuild3
-  - IModelDoc2.Rebuild
-  - IModelDocExtension.EditRebuildAll
-  - IModelDocExtension.ForceRebuildAll
-  - IModelDocExtension.NeedsRebuild2
-keywords:
-  - rebuild
-  - models
-  - configuration
-  - see
-  - also
-  - iconfiguration
-  - configurations
-  - editrebuild3
-  - imodeldoc2
-  - model
-  - doc2
-  - edit
-  - rebuild3
-  - boolean
-  - calculate
-  - closest
-  - distance
-  - between
-  - faces
-  - vba
-  - change
-  - dimensions
-  - gear
-  - mate
-  - find
-  - outside
-  - edges
-  - face
-  - intersecting
-  - edge
-  - insert
-  - dxf
-  - file
-  - add
-  - dimension
-  - traverse
-  - bodies
-  - modify
-  - surface
-  - cut
-  - feature
-  - vb
-  - net
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.EditRebuild3
@@ -75,9 +18,6 @@ Rebuilds only those features that need to be rebuilt in the active configuration
 ```csharp
 System.Boolean EditRebuild3()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -87,27 +27,31 @@ True if only those features that need to be rebuilt are rebuilt in the active co
 
 This method only works in-context of the active document.
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Calculate Closest Distance Between Faces (VBA) (Calculate_Closest_Distance_Between_Faces_Example_VB.htm)
-- Change Dimensions of Gear Mate (VBA) (Change_Dimensions_of_Gear_Mate_Example_VB.htm)
-- Find Outside Edges of Face (VBA) (Find_Outside_Edges_of_Face_Example_VB.htm)
-- Get Intersecting Face and Edge (VBA) (Get_Intersecting_Face_and_Edge_Example_VB.htm)
-- Get Intersecting Faces (VBA) (Get_Intersecting_Faces_Example_VB.htm)
-- Insert DXF File and Add Dimension (VBA) (Insert_DXF_File_and_Add_Dimension_Example_VB.htm)
-- Rebuild Model (VBA) (Rebuild_Example_VB.htm)
-- Traverse Bodies (C++) (Traverse_Bodies_Example_CPlusPlusCLI.htm)
-- Modify Surface-cut Feature (C#) (Modify_Surface_Cut_Feature_Example_CSharp.htm)
-- Modify Surface-cut Feature (VB.NET) (Modify_Surface_Cut_Feature_Example_VBNET.htm)
-- Modify Surface-cut Feature (VBA) (Modify_Surface_Cut_Feature_Example_VB.htm)
+- [Calculate Closest Distance Between Faces (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Calculate_Closest_Distance_Between_Faces_Example_VB.htm)
+- [Change Dimensions of Gear Mate (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Dimensions_of_Gear_Mate_Example_VB.htm)
+- [Find Outside Edges of Face (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Find_Outside_Edges_of_Face_Example_VB.htm)
+- [Get Intersecting Face and Edge (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Intersecting_Face_and_Edge_Example_VB.htm)
+- [Get Intersecting Faces (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Intersecting_Faces_Example_VB.htm)
+- [Insert DXF File and Add Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_DXF_File_and_Add_Dimension_Example_VB.htm)
+- [Rebuild Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Rebuild_Example_VB.htm)
+- [Traverse Bodies (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Bodies_Example_CPlusPlusCLI.htm)
+- [Modify Surface-cut Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Surface_Cut_Feature_Example_CSharp.htm)
+- [Modify Surface-cut Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Surface_Cut_Feature_Example_VBNET.htm)
+- [Modify Surface-cut Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Surface_Cut_Feature_Example_VB.htm)
 
 ## See Also
 
+- `IModelDoc2.ForceRebuild3`
+- `IModelDoc2.Rebuild`
+- `IModelDocExtension.NeedsRebuild2`
+- `IModelDocExtension.EditRebuildAll`
+- `IModelDocExtension.ForceRebuildAll`
 - `IConfiguration.AddRebuildSaveMark`
 - `IConfiguration.NeedsRebuild`
 - `IConfigurationManager.AddRebuildSaveMark`
-- `IModelDoc2.ForceRebuild3`
-- `IModelDoc2.Rebuild`
-- `IModelDocExtension.EditRebuildAll`
-- `IModelDocExtension.ForceRebuildAll`
-- `IModelDocExtension.NeedsRebuild2`

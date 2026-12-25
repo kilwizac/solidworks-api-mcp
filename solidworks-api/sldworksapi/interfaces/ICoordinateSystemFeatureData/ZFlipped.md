@@ -3,29 +3,11 @@ type: property
 interface: ICoordinateSystemFeatureData
 member: ZFlipped
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICoordinateSystemFeatureData.GetZAxisEntitiesCount
-  - ICoordinateSystemFeatureData.GetZAxisEntitiesTypes
-  - ICoordinateSystemFeatureData.IGetZAxisEntities
-  - ICoordinateSystemFeatureData.IGetZAxisEntitiesTypes
-  - ICoordinateSystemFeatureData.ISetZAxisEntities
-  - ICoordinateSystemFeatureData.ZAxisEntities
-keywords:
-  - coordinate
-  - axis
-  - zflipped
-  - icoordinatesystemfeaturedata
-  - feature
-  - data
-  - flipped
-  - boolean
-readonly: null
+since_version: 2009 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICoordinateSystemFeatureData.ZFlipped
@@ -37,19 +19,20 @@ Gets or sets whether to flip the z axis of this coordinate system feature.
 ```csharp
 System.Boolean ZFlipped {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to flip the z axis, false to not
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
 - `ICoordinateSystemFeatureData.GetZAxisEntitiesCount`
-- `ICoordinateSystemFeatureData.GetZAxisEntitiesTypes`
 - `ICoordinateSystemFeatureData.IGetZAxisEntities`
-- `ICoordinateSystemFeatureData.IGetZAxisEntitiesTypes`
 - `ICoordinateSystemFeatureData.ISetZAxisEntities`
 - `ICoordinateSystemFeatureData.ZAxisEntities`
+- `ICoordinateSystemFeatureData.GetZAxisEntitiesTypes`
+- `ICoordinateSystemFeatureData.IGetZAxisEntitiesTypes`

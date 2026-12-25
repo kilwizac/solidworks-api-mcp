@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_LoadFromStorageStoreNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when it is safe to load data from third-party IStorage storage.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_LoadFromStorageStoreNotifyEventHandler",
-  "description": "Fired when it is safe to load data from third-party IStorage storage.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_LoadFromStorageStoreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_LoadFromStorageStoreNotifyEventHandler",
+ "description": "Fired when it is safe to load data from third-party IStorage storage.",
+ "signature": "public delegate System.Int32 DPartDocEvents_LoadFromStorageStoreNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "Call IModelDocExtension::IGet3rdPartyStorageStore after receiving this notification. This notification is sent even when the third-party storage node is empty.\n\nIf developing a C++ application, use swPartLoadFromStorageStoreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

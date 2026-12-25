@@ -3,21 +3,10 @@ type: method
 interface: IMate2
 member: ForceMisalignment
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IMate2.RemoveMisalignment
-keywords:
-  - forcemisalignment
-  - imate2
-  - mate2
-  - force
-  - misalignment
-  - boolean
+since_version: 2018 SP0
+categories: [assemblies]
 ---
 
 # IMate2.ForceMisalignment
@@ -29,13 +18,14 @@ Forces a misaligned mate condition for this concentric mate.
 ```csharp
 System.Boolean ForceMisalignment()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the misaligned mate condition is successfully created, false if not
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## See Also
 

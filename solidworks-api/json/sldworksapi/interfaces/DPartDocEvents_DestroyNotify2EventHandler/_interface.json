@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_DestroyNotify2EventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when a part document is about to be destroyed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_DestroyNotify2EventHandler",
-  "description": "Pre-notifies the user program when a part document is about to be destroyed.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_DestroyNotify2EventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_DestroyNotify2EventHandler",
+ "description": "Pre-notifies the user program when a part document is about to be destroyed.",
+ "signature": "public delegate System.Int32 DPartDocEvents_DestroyNotify2EventHandler(System.Int32 DestroyType)",
+ "parameters": [
+  {
+   "name": "DestroyType",
+   "type": "System.Int32",
+   "description": "Value as defined by swDestroyNotifyType_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "The DestroyType argument indicates whether the part is being removed from memory (swDestroyNotifyDestroy) or if it remains open due to an outside reference (swDestroyNotifyHidden).\n\nIf developing a C++ application, use swPartDestroyNotify2 to register for this notification.",
+ "examples": [],
+ "related": []
 }

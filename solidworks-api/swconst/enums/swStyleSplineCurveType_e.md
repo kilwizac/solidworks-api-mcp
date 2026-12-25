@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStyleSplineCurveType_e
-description: Curve types and degrees for style splines.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swStyleSplineCurveType_e

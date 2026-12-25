@@ -1,0 +1,35 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPropertyManagerPage2Handler5",
+  "member": "OnPopupMenuItemUpdate",
+  "returns": "void",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IPropertyManagerPage2Handler5.OnPopupMenuItemUpdate",
+ "description": "Obsoleted. Superseded by IPropertyManagerPage2Handler6::OnPopupMenuItemUpdate.",
+ "signature": "void OnPopupMenuItemUpdate(System.Int32 Id, ref System.Int32 retval)",
+ "parameters": [
+  {
+   "name": "Id",
+   "type": "System.Int32",
+   "description": "Unique user-defined ID for a pop-up menu item (see IPropertyManagerPage2::AddMenuPopupItem)"
+  },
+  {
+   "name": "retval",
+   "type": "System.Int32",
+   "description": "State of the specified unique user-defined pop-up menu item:\n- 0 - Not selected (i.e., not checked) and disabled (i.e., grayed out)\n- 1 - Not selected and enabled\n- 2 - Selected (i.e., checked) and disabled\n- 3 - Selected and enabled"
+  }
+ ],
+ "returns": "",
+ "remarks": "Thus, this method:\n- Processes a request for the state of the specified pop-up menu item associated with the PropertyManager page.\n- Passes the state back to SOLIDWORKS.",
+ "examples": [],
+ "related": [
+  "IPropertyManagerPage2Handler5.OnPopupMenuItem"
+ ]
+}

@@ -3,24 +3,11 @@ type: property
 interface: IChamferFeatureData2
 member: PropagateFeatureToParts
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - propagatefeaturetoparts
-  - ichamferfeaturedata2
-  - chamfer
-  - feature
-  - data2
-  - propagate
-  - parts
-  - boolean
-readonly: null
+since_version: 2011 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IChamferFeatureData2.PropagateFeatureToParts
@@ -32,10 +19,11 @@ Gets or sets whether to extend the chamfer feature to all affected parts in the 
 ```csharp
 System.Boolean PropagateFeatureToParts {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to extend the chamfer feature to all affected parts in the assembly, false to not
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later

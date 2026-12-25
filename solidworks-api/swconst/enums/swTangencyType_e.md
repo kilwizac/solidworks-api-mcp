@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTangencyType_e
-description: Tangency options for lofts and profile twist options for sweeps.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swTangencyType_e

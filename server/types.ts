@@ -9,6 +9,8 @@ export interface SearchDocument {
   type?: string | null;
   docset?: string | null;
   href?: string | null;
+  /** More text to find the page by, such as what its parameters are for. Not shown in results. */
+  details?: string;
   [key: string]: unknown;
 }
 
@@ -28,6 +30,10 @@ export interface DocsetIndex {
 }
 
 export interface RootIndex {
+  /** The release the pages document, such as "2026". */
+  solidworks_version?: string;
+  /** When the corpus was converted. */
+  generated?: string;
   docsets?: Record<string, DocsetIndex>;
 }
 
@@ -53,6 +59,9 @@ export type UsageRole = "returns" | "accepts" | "mentions";
 
 /** Interface or enum name -> the ids of the members using it, by role, most used in examples first. */
 export type UsageIndex = Record<string, Partial<Record<UsageRole, string[]>>>;
+
+/** `Interface.Member`, interface or enum -> the titles of the guides that refer to it. */
+export type GuideIndex = Record<string, string[]>;
 
 export interface ToolAnnotations {
   title?: string;

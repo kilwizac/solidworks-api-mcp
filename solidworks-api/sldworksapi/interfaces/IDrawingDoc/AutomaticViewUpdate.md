@@ -3,29 +3,11 @@ type: property
 interface: IDrawingDoc
 member: AutomaticViewUpdate
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related: []
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - update
-  - automatic
-  - automaticviewupdate
-  - idrawingdoc
-  - doc
-  - view
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [core, drawings, ui]
+readonly: false
 ---
 
 # IDrawingDoc.AutomaticViewUpdate
@@ -37,10 +19,11 @@ Gets or sets whether the drawing views in this drawing are automatically updated
 ```csharp
 System.Boolean AutomaticViewUpdate {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True updates the views automatically, false does not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

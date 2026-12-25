@@ -1,20 +1,23 @@
 ---
 type: interface
 interface: ILight
-inherits: null
-description: Allows access to the light feature.
-member_count: 1
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - GetID
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ILight
 
 Allows access to the light feature.
 
-## Common Members
+## Examples
 
-- `GetID`
+- [Redirect Spotlight (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Redirect_Spotlight_Example_VB.htm)
+- [Add Spotlight and Get Light Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Spotlight_and_Get_Light_Feature_Example_CSharp.htm)
+- [Add Spotlight and Get Light Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Spotlight_and_Get_Light_Feature_Example_VBNET.htm)
+- [Add Spotlight and Get Light Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Spotlight_and_Get_Light_Feature_Example_VB.htm)
+
+## Accessors
+
+- `IFeature.GetSpecificFeature2`

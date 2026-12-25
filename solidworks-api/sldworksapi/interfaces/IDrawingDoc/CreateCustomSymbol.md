@@ -3,39 +3,10 @@ type: method
 interface: IDrawingDoc
 member: CreateCustomSymbol
 returns: System.Object
-parameters:
-  -
-    name: Segments
-    type: System.Object
-    description: 
-  -
-    name: Points
-    type: System.Object
-    description: 
-  -
-    name: Notes
-    type: System.Object
-    description: 
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related: []
-keywords:
-  - createcustomsymbol
-  - idrawingdoc
-  - drawing
-  - doc
-  - create
-  - custom
-  - symbol
-  - segments
-  - object
-  - points
-  - notes
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.CreateCustomSymbol
@@ -45,23 +16,11 @@ Obsolete. Superseded by ISkethcManager::MakeSketchBlockFromFile, ISketchManager:
 ## Signature
 
 ```csharp
-System.Object CreateCustomSymbol( 
-   System.Object
-Segments
-,
-   System.Object
-Points
-,
-   System.Object
-Notes
-)
+System.Object CreateCustomSymbol(System.Object Segments, System.Object Points, System.Object Notes)
 ```
+
 ## Parameters
 
-- `Segments` (System.Object): 
-- `Points` (System.Object): 
-- `Notes` (System.Object): 
-
-## Return Value
-
-Unknown.
+- `Segments` (System.Object)
+- `Points` (System.Object)
+- `Notes` (System.Object)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMIDatumTargetAreaStyle_e
-description: PMI datum target area styles.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swPMIDatumTargetAreaStyle_e

@@ -3,30 +3,10 @@ type: method
 interface: IConvertSolidFeatureData
 member: SetFixedFace
 returns: void
-parameters:
-  -
-    name: FaceIn
-    type: System.Object
-    description: IFace2
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IConvertSolidFeatureData.GetFixedFace
-keywords:
-  - setfixedface
-  - iconvertsolidfeaturedata
-  - convert
-  - solid
-  - feature
-  - data
-  - fixed
-  - face
-  - object
-  - void
+since_version: 2025 SP2
+categories: [features, geometry]
 ---
 
 # IConvertSolidFeatureData.SetFixedFace
@@ -36,22 +16,20 @@ Sets the face that remains in place when the part is flattened in this convert s
 ## Signature
 
 ```csharp
-void SetFixedFace( 
-   System.Object
-FaceIn
-)
+void SetFixedFace(System.Object FaceIn)
 ```
+
 ## Parameters
 
 - `FaceIn` (System.Object): IFace2
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2025 SP2 and later
 
 ## Examples
 
-- IConvertSolidFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData)
+- [IConvertSolidFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData.html)
 
 ## See Also
 

@@ -3,26 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: EdgeFilletRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - edgefilletradius
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - edge
-  - fillet
-  - radius
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ISMGussetFeatureData.EdgeFilletRadius
@@ -34,9 +19,6 @@ Gets or sets the fillet radius of edges in this flat-back gusset.
 ```csharp
 System.Double EdgeFilletRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,8 +26,8 @@ Gusset edge fillet radius
 
 ## Remarks
 
-This property is valid only if
-ISMGussetFeatureData::FilletGussetEdges
-is true and
-ISMGussetFeatureData::GussetType
-is set to 1.
+This property is valid only if ISMGussetFeatureData::FilletGussetEdges is true and ISMGussetFeatureData::GussetType is set to 1.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

@@ -3,32 +3,10 @@ type: method
 interface: ISketchSpline
 member: Simplify
 returns: void
-parameters:
-  -
-    name: ToleranceIn
-    type: System.Double
-    description: Smoothing factor, in meters, to use to simplify sketch
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - simplify
-  - isketchspline
-  - sketch
-  - spline
-  - tolerance
-  - double
-  - void
-  - create
-  - equation
-  - driven
-  - curve
-  - vba
-  - vb
-  - net
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchSpline.Simplify
@@ -38,25 +16,23 @@ Reduces the number of points in a spline to increase system performance in model
 ## Signature
 
 ```csharp
-void Simplify( 
-   System.Double
-ToleranceIn
-)
+void Simplify(System.Double ToleranceIn)
 ```
+
 ## Parameters
 
 - `ToleranceIn` (System.Double): Smoothing factor, in meters, to use to simplify sketch
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 The sketch must be in edit mode and a spline must be preselected.
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Create Equation-driven Curve (VBA) (Create_Equation-driven_Curve_Example_VB.htm)
-- Create Equation-driven Curve (VB.NET) (Create_Equation-driven_Curve_Example_VBNET.htm)
-- Create Equation-driven Curve (C#) (Create_Equation-driven_Curve_Example_CSharp.htm)
+- [Create Equation-driven Curve (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Equation-driven_Curve_Example_VB.htm)
+- [Create Equation-driven Curve (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Equation-driven_Curve_Example_VBNET.htm)
+- [Create Equation-driven Curve (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Equation-driven_Curve_Example_CSharp.htm)

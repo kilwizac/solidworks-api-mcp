@@ -1,32 +1,22 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IDisplayDimension",
-    "member": "GetOverride",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [],
-    "keywords": [
-      "getoverride",
-      "idisplaydimension",
-      "display",
-      "dimension",
-      "override",
-      "boolean"
-    ]
-  },
-  "title": "IDisplayDimension.GetOverride",
-  "description": "Gets whether to display the actual dimension value or to override it with another value.",
-  "signature": "System.Boolean GetOverride()",
-  "parameters": [],
-  "returns": "True to display the override value, false to display the actual dimension value",
-  "remarks": "Use\nIDisplayDimension::GetOverrideValue\nto get the override value.\nUse\nIDisplayDimension::SetOverride\nto set whether to override the actual dimension value with another value and, if so, that value.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDisplayDimension",
+  "member": "GetOverride",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "dimensions"
+  ]
+ },
+ "title": "IDisplayDimension.GetOverride",
+ "description": "Gets whether to display the actual dimension value or to override it with another value.",
+ "signature": "System.Boolean GetOverride()",
+ "parameters": [],
+ "returns": "True to display the override value, false to display the actual dimension value",
+ "remarks": "Use IDisplayDimension::GetOverrideValue to get the override value.\n\nUse IDisplayDimension::SetOverride to set whether to override the actual dimension value with another value and, if so, that value.",
+ "examples": [],
+ "related": []
 }

@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_SaveToStorageStoreNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when it is safe to save data to third-party IStorage storage.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "file-io"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_SaveToStorageStoreNotifyEventHandler",
-  "description": "Fired when it is safe to save data to third-party IStorage storage.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_SaveToStorageStoreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies",
+   "file-io"
+  ]
+ },
+ "title": "DAssemblyDocEvents_SaveToStorageStoreNotifyEventHandler",
+ "description": "Fired when it is safe to save data to third-party IStorage storage.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_SaveToStorageStoreNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblySaveToStorageStoreNotify to register for this notification.\n\nCall IModelDocExtension::IGet3rdPartyStorageStore after receiving this notification.",
+ "examples": [],
+ "related": []
 }

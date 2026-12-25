@@ -1,34 +1,26 @@
 ---
 type: interface
 interface: ICamera
-inherits: null
-description: Allows access to the camera feature.
-member_count: 32
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AspectRatio
-  - DepthOfFieldEnabled
-  - DepthOfFieldOffset
-  - FieldOfViewAngle
-  - FieldOfViewDepth
-  - FieldOfViewHeight
-  - GetFocalDistance
-  - GetPointOfInterestDistance
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ICamera
 
 Allows access to the camera feature.
 
-## Common Members
+## Examples
 
-- `AspectRatio`
-- `DepthOfFieldEnabled`
-- `DepthOfFieldOffset`
-- `FieldOfViewAngle`
-- `FieldOfViewDepth`
-- `FieldOfViewHeight`
-- `GetFocalDistance`
-- `GetPointOfInterestDistance`
+- [Insert and Rotate Camera (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Rotate_Camera_Example_CSharp.htm)
+- [Insert and Rotate Camera (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Rotate_Camera_Example_VBNET.htm)
+- [Insert and Rotate Camera (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Rotate_Camera_Example_VB.htm)
+
+## Accessors
+
+- `IFeature.GetSpecificFeature2`
+- `IModelDocExtension.GetCameraById`
+- `IModelDocExtension.GetCameraDefinition`
+- `IModelDocExtension.InsertCamera`
+- `IModelView.Camera`

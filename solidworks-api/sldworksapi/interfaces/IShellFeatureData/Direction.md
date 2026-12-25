@@ -3,23 +3,11 @@ type: property
 interface: IShellFeatureData
 member: Direction
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - shell
-  - see
-  - also
-  - ishellfeaturedata
-  - direction
-  - feature
-  - data
-  - int32
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IShellFeatureData.Direction
@@ -31,14 +19,15 @@ Gets and sets the direction of this shell feature.
 ```csharp
 System.Int32 Direction {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 0 for inward shell, 1 for outward shell
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- IShellFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShellFeatureData)
+- [IShellFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShellFeatureData.html)

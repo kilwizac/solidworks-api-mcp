@@ -3,27 +3,10 @@ type: property
 interface: IMate2
 member: MateLoadReference
 returns: MateLoadReference
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - mate
-  - load
-  - references
-  - mates
-  - see
-  - also
-  - imate2
-  - supplemental
-  - faces
-  - mateloadreference
-  - imateloadreference
-  - mate2
-  - reference
+since_version: 2006 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -36,10 +19,11 @@ Gets the mate load reference associated with this mate.
 ```csharp
 MateLoadReference MateLoadReference {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Mate load reference for this mate, or Nothing or null if none exists
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

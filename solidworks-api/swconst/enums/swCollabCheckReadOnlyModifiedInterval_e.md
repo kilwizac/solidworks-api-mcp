@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCollabCheckReadOnlyModifiedInterval_e
-description: Intervals when to check files for modifications that were opened read-only in a multi-user environment.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swCollabCheckReadOnlyModifiedInterval_e

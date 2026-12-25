@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPackAndGoSaveStatus_e
-description: Status of each document intended for Pack and Go.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swPackAndGoSaveStatus_e

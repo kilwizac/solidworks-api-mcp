@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserPreferenceToggle_e
-description: User-preference enumerators for system options and document properties.
-member_count: 818
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 826
+categories: [constants]
 ---
 
 # swUserPreferenceToggle_e
@@ -331,6 +328,7 @@ User-preference enumerators for system options and document properties.
 | `swDrawingDetailInferCorner` |  | See System Options and Document Properties. |
 | `swDrawingDisableNoteDimensionInference` |  | See System Options and Document Properties. |
 | `swDrawingDisableNoteMergeWhenDragging` |  | See System Options and Document Properties. |
+| `swDrawingDisallowCreationOfMirrorViews` |  | See System Options and Document Properties. |
 | `swDrawingDisplayArcCenterPoints` |  | See System Options and Document Properties. |
 | `swDrawingDisplayEntityPoints` |  | See System Options and Document Properties. |
 | `swDrawingDisplaySketchHatchBehindGeometry` |  | See System Options and Document Properties. |
@@ -405,11 +403,14 @@ User-preference enumerators for system options and document properties.
 | `swEnable3DEXPERIENCEIntegration` |  | See System Options and Document Properties. |
 | `swEnableAllowCosmeticThreadsUpgrade` |  | See System Options and Document Properties. |
 | `swEnableConfirmationCorner` |  | See System Options and Document Properties. |
+| `swEnableInterfDetMultiThread` |  | Registry setting to control whether to perform interference detection on a secondary thread; to set, call ISldWorks::SetUserPreferenceToggle swUserPreferenceToggle_e.swEnableInterfDetProgressDlg True/False |
+| `swEnableInterfDetProgressDlg` |  | Registry setting to control whether to display the progress dialog during interference detection; to set, call ISldWorks::SetUserPreferenceToggle swUserPreferenceToggle_e.swEnableInterfDetProgressDlg True/False |
 | `swEnableMouseGestures` |  | See System Options and Document Properties. |
 | `swEnablePerformanceEmail` |  | See System Options and Document Properties. |
 | `swEnablePerformanceFeedback` |  | See System Options and Document Properties. |
 | `swEnablePerformancePipeline` |  | See System Options and Document Properties. |
 | `swEnablePropertyManager` |  | See System Options and Document Properties. |
+| `swEnableSaveToVersion` |  | See System Options and Document Properties. |
 | `swEnableSoundsForSolidWorksEvents` |  | See System Options and Document Properties. |
 | `swEnableVSTAVersion3` |  | See System Options and Document Properties. |
 | `swEnhanceSmallFaceSelectionPrecision` |  | See System Options and Document Properties. |
@@ -425,6 +426,7 @@ User-preference enumerators for system options and document properties.
 | `swExtRefOpenReadOnly` |  | See System Options and Document Properties. |
 | `swExtRefShowXInFeatureTree` |  | See System Options and Document Properties. |
 | `swExtRefUpdateCompNames` |  | See System Options and Document Properties. |
+| `swFamilyTableDimName` |  | See System Options and Document Properties. |
 | `swFeatureManagerDynamicHighlight` |  | See System Options and Document Properties. |
 | `swFeatureManagerEnablePreviewHiddenComponents` |  | See System Options and Document Properties. |
 | `swFeatureManagerEnableRenamingComponent` |  | See System Options and Document Properties. |
@@ -493,6 +495,7 @@ User-preference enumerators for system options and document properties.
 | `swImageQualityWireframeHighCurveQuality` |  | See System Options and Document Properties. |
 | `swImageQualityZoomToFitForPreviewImages` |  | See System Options and Document Properties. |
 | `swImport2dCurvesAs2dSketch` |  | See System Options and Document Properties. |
+| `swImportAssemblyHybrid` |  | See System Options and Document Properties. |
 | `swImportAutoRunImportDiagnostics` |  | See System Options and Document Properties. |
 | `swImportAutoRunImportDiagnosticsPersist` |  | See System Options and Document Properties. |
 | `swImportCustomProperties` |  | See System Options and Document Properties. |
@@ -511,6 +514,7 @@ User-preference enumerators for system options and document properties.
 | `swImportNeutralAnalyticalConversion` |  | See System Options and Document Properties. |
 | `swImportNeutralReferencePlane` |  | See System Options and Document Properties. |
 | `swImportNeutralRunDiagnostics` |  | See System Options and Document Properties. |
+| `swImportPSEnableTemplates` |  | See System Options and Document Properties. |
 | `swImportReferenceAxis` |  | See System Options and Document Properties. |
 | `swImportReferencePlane` |  | See System Options and Document Properties. |
 | `swImportSLDXMLImportAssemblyMatesData` |  | See System Options and Document Properties. |
@@ -775,7 +779,7 @@ User-preference enumerators for system options and document properties.
 | `swTableHoleDualDimensionDisplay` |  | See System Options and Document Properties. |
 | `swTableHoleShowUnitsForDualDisplay` |  | See System Options and Document Properties. |
 | `swTablePunchDualDimensionsDisplay` |  | See System Options and Document Properties. |
-| `swTablePunchShowUnitsForDualDisplay` |  | See System Options and Document Properties . |
+| `swTablePunchShowUnitsForDualDisplay` |  | See System Options and Document Properties. |
 | `swTertiaryDisplayStateName` |  | See System Options and Document Properties. |
 | `swTertiaryFileTitle` |  | See System Options and Document Properties. |
 | `swTertiaryRevision` |  | See System Options and Document Properties. |
@@ -824,6 +828,7 @@ User-preference enumerators for system options and document properties.
 | `swViewZoomFitAndCenter` |  | See System Options and Document Properties. |
 | `swVrmlStlImportAsPSMesh` |  | See System Options and Document Properties. |
 | `swVrmlStlImportSegmented` |  | See System Options and Document Properties. |
+| `swWarnOnDupCompRefsForDlg` | 849 | right-click on the assembly in the FeatureManager design tree, select Edit Component References... In the Component References dialog, Warn if there are duplicate Component References check box corresponds to this user preference. |
 | `swWarnSaveUpdateErrors` |  | See System Options and Document Properties. |
 | `swWarnSavingReferencedDoc` |  | See System Options and Document Properties. |
 | `swWarnStartingSketchInContextAssembly` |  | See System Options and Document Properties. |
@@ -835,3 +840,10 @@ User-preference enumerators for system options and document properties.
 | `swWeldmentUseEnglishDescriptionNameInCutlist` |  | See System Options and Document Properties. |
 | `swWhileOpeningAssembliesAutoDismissMessages` |  | See System Options and Document Properties. |
 | `swXTAssemSaveFormat` |  | See System Options and Document Properties. |
+
+## See Also
+
+- `swUserPreferenceIntegerValue_e`
+- `swUserPreferenceStringListValue_e`
+- `swUserPreferenceStringValue_e`
+- `swUserPreferenceTextFormat_e`

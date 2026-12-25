@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCreateSeedCutType_e
-description: Pattern seed cut types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swCreateSeedCutType_e

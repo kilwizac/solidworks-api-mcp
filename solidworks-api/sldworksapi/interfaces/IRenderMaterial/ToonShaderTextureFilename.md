@@ -3,25 +3,11 @@ type: property
 interface: IRenderMaterial
 member: ToonShaderTextureFilename
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-  - ui
-related: []
-keywords:
-  - toonshadertexturefilename
-  - irendermaterial
-  - render
-  - material
-  - toon
-  - shader
-  - texture
-  - filename
-  - string
-readonly: null
+since_version: 2009 SP0
+categories: [file-io, ui]
+readonly: false
 ---
 
 # IRenderMaterial.ToonShaderTextureFilename
@@ -33,10 +19,11 @@ Gets or sets the path and filename for the toon shader texture file.
 ```csharp
 System.String ToonShaderTextureFilename {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Path and filename for the toon shader texture file
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

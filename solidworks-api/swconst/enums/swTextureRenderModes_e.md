@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTextureRenderModes_e
-description: Texture render modes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTextureRenderModes_e

@@ -3,28 +3,11 @@ type: property
 interface: ISketchManager
 member: AutoSolve
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetAutomaticSolve
-keywords:
-  - automatic
-  - solve
-  - sketch
-  - geometry
-  - see
-  - also
-  - isketch
-  - autosolve
-  - isketchmanager
-  - manager
-  - auto
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchManager.AutoSolve
@@ -36,13 +19,14 @@ Gets or sets whether SOLIDWORKS automatically solves the sketch geometry of the 
 ```csharp
 System.Boolean AutoSolve {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if automatic solve is on, false if off
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

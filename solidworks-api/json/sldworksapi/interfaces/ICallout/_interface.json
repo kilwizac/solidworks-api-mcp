@@ -1,35 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICallout",
-    "inherits": null,
-    "description": "Allows add-in applications to manipulate single and multi-row callouts.",
-    "member_count": 20,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Display",
-      "EnablePushPin",
-      "FontSize",
-      "GetLeader",
-      "GetTargetPoint",
-      "IgnoreValue",
-      "Label2",
-      "MultipleLeaders"
-    ]
-  },
-  "title": "ICallout",
-  "description": "Allows add-in applications to manipulate single and multi-row callouts.",
-  "common_members": [
-    "Display",
-    "EnablePushPin",
-    "FontSize",
-    "GetLeader",
-    "GetTargetPoint",
-    "IgnoreValue",
-    "Label2",
-    "MultipleLeaders"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICallout",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "ICallout",
+ "description": "Allows add-in applications to manipulate single and multi-row callouts.",
+ "remarks": "To create callouts, you must implement the ISwCalloutHandler interface.",
+ "examples": [
+  {
+   "title": "Create Multi-row Callouts (VBA)",
+   "href": "Create_Multi-row_Callouts_Example_VB.htm"
+  },
+  {
+   "title": "Create a Callout Independent of a Selection (C#)",
+   "href": "Create_a_Callout_Independent_of_a_Selection_Example_CSharp.htm"
+  },
+  {
+   "title": "Create a Callout Independent of a Selection (VB.NET)",
+   "href": "Create_a_Callout_Independent_of_a_Selection_Example_VBNET.htm"
+  },
+  {
+   "title": "Create a Callout Independent of a Selection (VBA)",
+   "href": "Create_a_Callout_Independent_of_a_Selection_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IModelDocExtension.CreateCallout",
+  "IModelView.CreateCallout",
+  "IPropertyManagerPageSelectionbox.Callout",
+  "ISelectData.Callout",
+  "ISelectionMgr.CreateCallout2"
+ ]
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: sw3DPMISaveOptions_e
-description: 3D PMI (Product and Manufacturing Information) save options when comparing two different versions of the same model. Bitmask.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # sw3DPMISaveOptions_e

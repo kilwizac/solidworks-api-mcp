@@ -3,30 +3,10 @@ type: method
 interface: IModelDoc2
 member: PrintPreview
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.IPageSetup
-  - IModelDoc2.PageSetup
-  - IModelDoc2.PrintDirect
-  - IModelDoc2.Printer
-  - IModelDocExtension.IPrintOut2
-  - IModelDocExtension.PrintOut2
-keywords:
-  - print
-  - previews
-  - printpreview
-  - imodeldoc2
-  - model
-  - doc2
-  - preview
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.PrintPreview
@@ -38,19 +18,16 @@ Displays the Print Preview page for the current document.
 ```csharp
 void PrintPreview()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IModelDoc2.IPageSetup`
-- `IModelDoc2.PageSetup`
-- `IModelDoc2.PrintDirect`
-- `IModelDoc2.Printer`
-- `IModelDocExtension.IPrintOut2`
 - `IModelDocExtension.PrintOut2`
+- `IModelDocExtension.IPrintOut2`
+- `IModelDoc2.Printer`
+- `IModelDoc2.PageSetup`
+- `IModelDoc2.IPageSetup`
+- `IModelDoc2.PrintDirect`

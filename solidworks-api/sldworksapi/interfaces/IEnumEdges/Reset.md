@@ -3,19 +3,10 @@ type: method
 interface: IEnumEdges
 member: Reset
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - geometry
-related: []
-keywords:
-  - reset
-  - ienumedges
-  - edges
-  - void
+categories: [core, geometry]
 ---
 
 # IEnumEdges.Reset
@@ -27,13 +18,6 @@ Resets the sequence to the beginning of the edges enumeration.
 ```csharp
 void Reset()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 

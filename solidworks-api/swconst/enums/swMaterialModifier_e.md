@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMaterialModifier_e
-description: Material modifiers in Gtol frames.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swMaterialModifier_e

@@ -3,24 +3,11 @@ type: property
 interface: ISheetMetalFeatureData
 member: Thickness
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - sheet
-  - metal
-  - see
-  - also
-  - isheetmetalfeaturedata
-  - thickness
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2001 SP1
+categories: [features]
+readonly: false
 ---
 
 # ISheetMetalFeatureData.Thickness
@@ -32,10 +19,11 @@ Gets or sets the sheet metal thickness.
 ```csharp
 System.Double Thickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Value of the thickness
+
+## Availability
+
+SOLIDWORKS 2001 SP1 and later

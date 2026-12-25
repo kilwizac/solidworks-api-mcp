@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swNumberedListType_e
-description: Numbered list types.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swNumberedListType_e

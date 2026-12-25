@@ -3,33 +3,10 @@ type: method
 interface: IInterferenceDetectionMgr
 member: GetInterferenceComponents
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IInterference.Components
-  - IInterference.GetComponentCount
-  - IInterference.IGetComponents
-  - IInterferenceDetectionMgr.GetInterferenceComponentCount
-  - IInterferenceDetectionMgr.IGetInterferenceComponents
-  - IInterferenceDetectionMgr.MakeInterferingPartsTransparent
-  - IInterferenceDetectionMgr.NonInterferingComponentDisplay
-  - IInterferenceDetectionMgr.TreatSubAssembliesAsComponents
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - interfering
-  - getinterferencecomponents
-  - iinterferencedetectionmgr
-  - interference
-  - detection
-  - mgr
-  - object
+since_version: 2007 SP0
+categories: [assemblies]
 ---
 
 # IInterferenceDetectionMgr.GetInterferenceComponents
@@ -41,21 +18,22 @@ Calculates and gets the interfering components.
 ```csharp
 System.Object GetInterferenceComponents()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of the interfering components
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## See Also
 
-- `IInterference.Components`
-- `IInterference.GetComponentCount`
-- `IInterference.IGetComponents`
 - `IInterferenceDetectionMgr.GetInterferenceComponentCount`
 - `IInterferenceDetectionMgr.IGetInterferenceComponents`
 - `IInterferenceDetectionMgr.MakeInterferingPartsTransparent`
 - `IInterferenceDetectionMgr.NonInterferingComponentDisplay`
 - `IInterferenceDetectionMgr.TreatSubAssembliesAsComponents`
+- `IInterference.GetComponentCount`
+- `IInterference.IGetComponents`
+- `IInterference.Components`

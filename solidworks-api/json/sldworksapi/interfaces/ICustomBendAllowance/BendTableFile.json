@@ -1,47 +1,33 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ICustomBendAllowance",
-    "member": "BendTableFile",
-    "returns": "System.String",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "file-io"
-    ],
-    "related": [],
-    "keywords": [
-      "bend",
-      "table",
-      "sheet",
-      "metal",
-      "see",
-      "also",
-      "isheetmetalfeaturedata",
-      "bendtablefile",
-      "icustombendallowance",
-      "custom",
-      "allowance",
-      "file",
-      "string"
-    ],
-    "readonly": null
-  },
-  "title": "ICustomBendAllowance.BendTableFile",
-  "description": "Gets or sets the path and file name for the bend table.",
-  "signature": "System.String BendTableFile {get; set;}",
-  "parameters": [],
-  "returns": "Path and file name for the bend table",
-  "remarks": "When using this property to set the path and file name for a bend table, then the\ntype of custom bend allowance\nis set to this type. However, the last ICustomBendAllowance property called to set a value also re-sets the type of custom bend allowance to its type.\nSee the ICustomBendAllowance Remarks.",
-  "examples": [
-    {
-      "title": "ICustomBendAllowance",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICustomBendAllowance",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ICustomBendAllowance",
+  "member": "BendTableFile",
+  "returns": "System.String",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2003 SP0",
+  "categories": [
+   "features",
+   "file-io"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "ICustomBendAllowance.BendTableFile",
+ "description": "Gets or sets the path and file name for the bend table.",
+ "signature": "System.String BendTableFile {get; set;}",
+ "parameters": [],
+ "returns": "Path and file name for the bend table",
+ "remarks": "When using this property to set the path and file name for a bend table, then the type of custom bend allowance is set to this type. However, the last ICustomBendAllowance property called to set a value also re-sets the type of custom bend allowance to its type.\n\nSee the ICustomBendAllowance Remarks.",
+ "examples": [
+  {
+   "title": "ICustomBendAllowance",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICustomBendAllowance.html"
+  },
+  {
+   "title": "Change Bend Radius of Sketch Bend (VBA)",
+   "href": "Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

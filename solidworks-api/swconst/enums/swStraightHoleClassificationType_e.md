@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStraightHoleClassificationType_e
-description: Classification types for straight hole elements of the Advanced Hole.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swStraightHoleClassificationType_e

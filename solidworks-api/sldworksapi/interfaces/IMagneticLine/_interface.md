@@ -1,34 +1,22 @@
 ---
 type: interface
 interface: IMagneticLine
-inherits: null
-description: Allows access to a magnetic line.
-member_count: 10
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - AddNote
-  - Angle
-  - EndPoint
-  - EqualSpacing
-  - GetNotes
-  - GetNotesCount
-  - IGetNotes
-  - Length
+deprecated: false
+since_version: unknown
+categories: [dimensions]
 ---
 
 # IMagneticLine
 
 Allows access to a magnetic line.
 
-## Common Members
+## Examples
 
-- `AddNote`
-- `Angle`
-- `EndPoint`
-- `EqualSpacing`
-- `GetNotes`
-- `GetNotesCount`
-- `IGetNotes`
-- `Length`
+- [Insert Magnetic Line (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Magnetic_Line_Example_VB.htm)
+- [Insert Magnetic Line (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Magnetic_Line_Example_VBNET.htm)
+- [Insert Magnetic Line (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Magnetic_Line_Example_CSharp.htm)
+
+## Accessors
+
+- `ISheet.InsertMagneticLine`

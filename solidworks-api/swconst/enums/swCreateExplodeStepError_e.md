@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCreateExplodeStepError_e
-description: Return codes when creating an explode step.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swCreateExplodeStepError_e

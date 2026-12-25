@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropMgrPageSliderStyle_e
-description: PropertyManager page slider styles. Bitmask.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swPropMgrPageSliderStyle_e

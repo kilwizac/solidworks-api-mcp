@@ -3,25 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: EndConditionOffsetReverse
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - endconditionoffsetreverse
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - end
-  - condition
-  - offset
-  - reverse
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.EndConditionOffsetReverse
@@ -33,9 +19,6 @@ Gets or sets whether to flip the offset of the end condition to the opposite sid
 ```csharp
 System.Boolean EndConditionOffsetReverse {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,14 +27,16 @@ True to flip the offset, false to not (default)
 ## Remarks
 
 This property is valid only if:
-IThreadFeatureData::EndCondition
-is set to
-swThreadEndCondition_e
-.swThreadEndCondition_UpToSelection.
+- IThreadFeatureData::EndCondition is set to swThreadEndCondition_e.swThreadEndCondition_UpToSelection.
+
 - and -
-IThreadFeatureData::EndConditionOffset
-is set to true.
+
+- IThreadFeatureData::EndConditionOffset is set to true.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)

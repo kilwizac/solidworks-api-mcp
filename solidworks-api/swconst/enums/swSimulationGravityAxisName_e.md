@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSimulationGravityAxisName_e
-description: Simulation graivity axis names.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSimulationGravityAxisName_e

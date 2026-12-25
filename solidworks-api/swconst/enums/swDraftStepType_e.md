@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDraftStepType_e
-description: Draft step types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDraftStepType_e

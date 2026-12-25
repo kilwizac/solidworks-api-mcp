@@ -3,38 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertCurveFileEnd
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - file-io
-  - ui
-related:
-  - IModelDoc2.InsertCurveFile
-keywords:
-  - curve
-  - see
-  - also
-  - icurve
-  - reference
-  - geometry
-  - insertcurvefileend
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - file
-  - end
-  - boolean
-  - free
-  - point
-  - feature
-  - vb
-  - net
-  - vba
+since_version: 2001Plus SP0
+categories: [core, documents, file-io, ui]
 ---
 
 # IModelDoc2.InsertCurveFileEnd
@@ -46,9 +18,6 @@ Creates a curve.
 ```csharp
 System.Boolean InsertCurveFileEnd()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -57,19 +26,20 @@ True if curve is created successfully, false if not
 ## Remarks
 
 This method:
-is the last method called to create a curve.
-and
-IModelDoc2::InsertCurveFileBegin
-must enclose all of the calls to
-IModelDoc2::InsertCurveFilePoint
-.
+- is the last method called to create a curve.
+- and IModelDoc2::InsertCurveFileBegin must enclose all of the calls to IModelDoc2::InsertCurveFilePoint.
+
 See the examples.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Insert Free Point Curve Feature (C#) (Insert_Free_Point_Curve_Feature_Example_CSharp.htm)
-- Insert Free Point Curve Feature (VB.NET) (Insert_Free_Point_Curve_Feature_Example_VBNET.htm)
-- Insert Free Point Curve Feature (VBA) (Insert_Free_Point_Curve_Feature_Example_VB.htm)
+- [Insert Free Point Curve Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Free_Point_Curve_Feature_Example_CSharp.htm)
+- [Insert Free Point Curve Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Free_Point_Curve_Feature_Example_VBNET.htm)
+- [Insert Free Point Curve Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Free_Point_Curve_Feature_Example_VB.htm)
 
 ## See Also
 

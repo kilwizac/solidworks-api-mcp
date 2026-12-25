@@ -1,34 +1,32 @@
 ---
 type: interface
 interface: ISecondaryMemberBetweenPointsFeatureData
-inherits: null
-description: Allows access to a secondary structure system member that is created between the end points on primary structure system member pairs.
-member_count: 12
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - DistanceMember1
-  - DistanceMember2
-  - GetMemberPairs
-  - LengthRatioMember1
-  - LengthRatioMember2
-  - RevDirectionDistanceMember1
-  - RevDirectionDistanceMember2
-  - RevDirectionLengthRatioMember1
+deprecated: false
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # ISecondaryMemberBetweenPointsFeatureData
 
 Allows access to a secondary structure system member that is created between the end points on primary structure system member pairs.
 
-## Common Members
+## Remarks
 
-- `DistanceMember1`
-- `DistanceMember2`
-- `GetMemberPairs`
-- `LengthRatioMember1`
-- `LengthRatioMember2`
-- `RevDirectionDistanceMember1`
-- `RevDirectionDistanceMember2`
-- `RevDirectionLengthRatioMember1`
+See the IStructureSystemFolder Remarks.
+
+For more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Secondary Member PropertyManager topic.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [Create Secondary Structure System Members (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Secondary_SSMembers_Example_VBNET.htm)
+- [Create Secondary Structure System Members (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Secondary_SSMembers_Example_CSharp.htm)
+
+## Accessors
+
+- `ISecondaryStructuralMemberFeatureData`
+- `IStructureSystemMemberFeatureData`

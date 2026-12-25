@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRefGeometryError_e
-description: Errors when setting geometry of moveable rotational datum target symbols.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swRefGeometryError_e

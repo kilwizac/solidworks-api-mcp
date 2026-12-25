@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimXpertTolType_e
-description: DimXpert tolerance types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDimXpertTolType_e

@@ -3,29 +3,10 @@ type: method
 interface: ISwScene
 member: GetP2SFileName
 returns: void
-parameters:
-  -
-    name: Val
-    type: System.String
-    description: Fully qualilfied path to a scene file ( *.p2s )
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related: []
-keywords:
-  - scene
-  - file
-  - getp2sfilename
-  - iswscene
-  - sw
-  - p2
-  - name
-  - val
-  - string
-  - void
+since_version: 2015 SP0
+categories: [documents, file-io]
 ---
 
 # ISwScene.GetP2SFileName
@@ -35,19 +16,17 @@ Gets the scene file for this scene.
 ## Signature
 
 ```csharp
-void GetP2SFileName( 
-   out System.String
-Val
-)
+void GetP2SFileName(out System.String Val)
 ```
+
 ## Parameters
 
-- `Val` (System.String): Fully qualilfied path to a scene file ( *.p2s )
+- `Val` (System.String): Fully qualilfied path to a scene file (*.p2s)
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- ISwScene (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene)
+- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)

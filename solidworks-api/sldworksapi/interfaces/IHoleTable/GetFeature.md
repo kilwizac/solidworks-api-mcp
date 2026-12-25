@@ -3,23 +3,10 @@ type: method
 interface: IHoleTable
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - feature
-  - see
-  - also
-  - ifeature
-  - hole
-  - table
-  - getfeature
-  - iholetable
+since_version: 2004 SP0
+categories: [drawings, features]
 ---
 
 # IHoleTable.GetFeature
@@ -31,10 +18,11 @@ Gets the IFeature object for this hole table.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IFeature object
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later

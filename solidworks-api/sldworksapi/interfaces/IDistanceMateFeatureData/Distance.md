@@ -3,24 +3,11 @@ type: property
 interface: IDistanceMateFeatureData
 member: Distance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related:
-  - IDistanceMateFeatureData.MaximumDistance
-  - IDistanceMateFeatureData.MinimumDistance
-keywords:
-  - distance
-  - idistancematefeaturedata
-  - mate
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IDistanceMateFeatureData.Distance
@@ -32,9 +19,6 @@ Gets or sets the distance of this distance mate.
 ```csharp
 System.Double Distance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,13 +26,15 @@ Distance between mates
 
 ## Remarks
 
-If
-IDistanceMateFeatureData::IsAdvancedMate
-is true, then this property specifies the starting distance of this mate.
+If IDistanceMateFeatureData::IsAdvancedMate is true, then this property specifies the starting distance of this mate.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IDistanceMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData)
+- [IDistanceMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData.html)
 
 ## See Also
 

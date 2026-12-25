@@ -3,31 +3,10 @@ type: method
 interface: IPartDoc
 member: EditRollback
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related:
-  - IFeatureManager.EditRollback
-keywords:
-  - rollback
-  - part
-  - editrollback
-  - ipartdoc
-  - doc
-  - edit
-  - void
-  - move
-  - bar
-  - using
-  - feature
-  - vb
-  - net
-  - vba
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.EditRollback
@@ -39,19 +18,12 @@ Rolls back the part's history to the feature just before the currently selected 
 ```csharp
 void EditRollback()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Examples
 
-- Move Rollback Bar Using Feature (C#) (Move_Rollback_Bar_Using_Feature_Example_CSharp.htm)
-- Move Rollback Bar Using Feature (VB.NET) (Move_Rollback_Bar_Using_Feature_Example_VBNET.htm)
-- Move Rollback Bar Using Feature (VBA) (Move_Rollback_Bar_Using_Feature_Example_VB.htm)
+- [Move Rollback Bar Using Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Rollback_Bar_Using_Feature_Example_CSharp.htm)
+- [Move Rollback Bar Using Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Rollback_Bar_Using_Feature_Example_VBNET.htm)
+- [Move Rollback Bar Using Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Rollback_Bar_Using_Feature_Example_VB.htm)
 
 ## See Also
 

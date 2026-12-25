@@ -1,34 +1,26 @@
 ---
 type: interface
 interface: IMaterialVisualPropertiesData
-inherits: null
-description: Allows access to a material on a part.
-member_count: 8
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - AdvancedGraphics
-  - Angle
-  - ApplyAppearance
-  - ApplyMaterialColorToPart
-  - ApplyMaterialHatchToSection
-  - BlendColor
-  - RealView
-  - Scale2
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IMaterialVisualPropertiesData
 
 Allows access to a material on a part.
 
-## Common Members
+## Examples
 
-- `AdvancedGraphics`
-- `Angle`
-- `ApplyAppearance`
-- `ApplyMaterialColorToPart`
-- `ApplyMaterialHatchToSection`
-- `BlendColor`
-- `RealView`
-- `Scale2`
+- [Get and Set Material Visual Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Material_Visual_Properties_Example_VB.htm)
+- [Get and Set Material Visual Properties (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Material_Visual_Properties_Example_VBNET.htm)
+- [Get and Set Material Visual Properties (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Material_Visual_Properties_Example_CSharp.htm)
+
+## See Also
+
+- `IPartDoc`
+
+## Accessors
+
+- `IPartDoc.GetMaterialVisualProperties`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDynamicMode_e
-description: Dynamic modes.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swDynamicMode_e

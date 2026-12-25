@@ -3,31 +3,10 @@ type: property
 interface: IFeature
 member: CustomPropertyManager
 returns: CustomPropertyManager
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IConfiguration.CustomPropertyManager
-  - IModelDocExtension.CustomPropertyManager
-keywords:
-  - custom
-  - properties
-  - see
-  - also
-  - icustompropertymanager
-  - features
-  - custompropertymanager
-  - ifeature
-  - feature
-  - manager
-  - add
-  - vba
-  - cut
-  - list
-  - item
+since_version: 2004 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -40,20 +19,21 @@ Gets the custom property information for weldment and cut-list item features onl
 ```csharp
 CustomPropertyManager CustomPropertyManager {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the ICustomPropertyManager object
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Add and Get Custom Properties (VBA) (Add_and_Get_Custom_Properties_Example_VB.htm)
-- Get Custom Properties for Cut-list Item (VBA) (Get_Custom_Properties_for_Cut-list_Item_Example_VB.htm)
+- [Add and Get Custom Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Get_Custom_Properties_Example_VB.htm)
+- [Get Custom Properties for Cut-list Item (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Custom_Properties_for_Cut-list_Item_Example_VB.htm)
 
 ## See Also
 
-- `IConfiguration.CustomPropertyManager`
 - `IModelDocExtension.CustomPropertyManager`
+- `IConfiguration.CustomPropertyManager`

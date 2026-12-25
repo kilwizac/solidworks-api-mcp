@@ -1,36 +1,49 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICoEdge",
-    "inherits": null,
-    "description": "Allows access to the underlying edge and loop as well as various coedge data.",
-    "member_count": 18,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "geometry"
-    ],
-    "common_members": [
-      "Evaluate",
-      "Evaluate2",
-      "GetCurve",
-      "GetCurveParams",
-      "GetEdge",
-      "GetLoop",
-      "GetNext",
-      "GetPartner"
-    ]
-  },
-  "title": "ICoEdge",
-  "description": "Allows access to the underlying edge and loop as well as various coedge data.",
-  "common_members": [
-    "Evaluate",
-    "Evaluate2",
-    "GetCurve",
-    "GetCurveParams",
-    "GetEdge",
-    "GetLoop",
-    "GetNext",
-    "GetPartner"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICoEdge",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents",
+   "geometry"
   ]
+ },
+ "title": "ICoEdge",
+ "description": "Allows access to the underlying edge and loop as well as various coedge data.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Select Edges of All Holes on Face (VBA)",
+   "href": "Select_Edges_of_All_Holes_on_Face_Example_VB.htm"
+  },
+  {
+   "title": "Select Edges of All Holes on Face (C#)",
+   "href": "Select_Edges_of_All_Holes_on_Face_Example_CSharp.htm"
+  },
+  {
+   "title": "Select Edges of All Holes on Face (VB.NET)",
+   "href": "Select_Edges_of_All_Holes_on_Face_Example_VBNET.htm"
+  }
+ ],
+ "related": [
+  "IEnumCoEdges",
+  "IEdge",
+  "ILoop2"
+ ],
+ "accessors": [
+  "ICoEdge.GetNext",
+  "ICoEdge.IGetNext",
+  "ICoEdge.GetPartner",
+  "ICoEdge.IGetPartner",
+  "IDiagnoseResult.GetCoEdgesAtGap",
+  "IDiagnoseResult.IGetCoEdgesAtGap",
+  "IEnumCoEdges.Next",
+  "ILoop2.GetCoEdges",
+  "ILoop2.IGetCoEdges",
+  "ILoop2.GetFirstCoEdge",
+  "ILoop2.IGetFirstCoEdge",
+  "ISMGussetFeatureData.ReferenceLine"
+ ]
 }

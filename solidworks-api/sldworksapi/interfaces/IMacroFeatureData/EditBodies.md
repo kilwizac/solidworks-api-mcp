@@ -3,32 +3,11 @@ type: property
 interface: IMacroFeatureData
 member: EditBodies
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IMacroFeatureData.EnableMultiBodyConsume
-  - IMacroFeatureData.GetEditBodiesCount
-  - IMacroFeatureData.IGetEditBodies
-  - IMacroFeatureData.ISetEditBodies
-keywords:
-  - editbodies
-  - imacrofeaturedata
-  - macro
-  - feature
-  - data
-  - edit
-  - bodies
-  - object
-  - cut
-  - body
-  - half
-  - using
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [features]
+readonly: false
 ---
 
 # IMacroFeatureData.EditBodies
@@ -40,9 +19,6 @@ Gets or sets the bodies to be modified by this macro feature.
 ```csharp
 System.Object EditBodies {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,17 +26,19 @@ Array of bodies
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Cut Body in Half Using Macro Feature (VBA) (Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
+- [Cut Body in Half Using Macro Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
 
 ## See Also
 
-- `IMacroFeatureData.EnableMultiBodyConsume`
 - `IMacroFeatureData.GetEditBodiesCount`
 - `IMacroFeatureData.IGetEditBodies`
 - `IMacroFeatureData.ISetEditBodies`
+- `IMacroFeatureData.EnableMultiBodyConsume`

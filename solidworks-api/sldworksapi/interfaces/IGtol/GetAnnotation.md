@@ -3,23 +3,10 @@ type: method
 interface: IGtol
 member: GetAnnotation
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.IGetAnnotation
-keywords:
-  - getannotation
-  - igtol
-  - gtol
-  - annotation
-  - object
-  - vba
-  - vb
-  - net
+since_version: 1999
+categories: [dimensions]
 ---
 
 # IGtol.GetAnnotation
@@ -31,9 +18,6 @@ Gets the annotation for this specific Gtol.
 ```csharp
 System.Object GetAnnotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,11 +27,15 @@ Pointer to the IAnnotation object
 
 The IAnnotation object is a higher-level object that contains methods that are available to all types of annotations.
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Get Annotation Object (VBA) (Get_Annotation_Object_Example_VB.htm)
-- Get Annotation Object (VB.NET) (Get_Annotation_Object_Example_VBNET.htm)
-- Get Annotation Object (C#) (Get_Annotation_Object_Example_CSharp.htm)
+- [Get Annotation Object (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotation_Object_Example_VB.htm)
+- [Get Annotation Object (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotation_Object_Example_VBNET.htm)
+- [Get Annotation Object (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotation_Object_Example_CSharp.htm)
 
 ## See Also
 

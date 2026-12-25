@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSweptFlangePositionTypes_e
-description: Types of swept flange position.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSweptFlangePositionTypes_e

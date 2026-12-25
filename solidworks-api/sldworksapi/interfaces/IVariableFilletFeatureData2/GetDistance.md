@@ -3,29 +3,10 @@ type: method
 interface: IVariableFilletFeatureData2
 member: GetDistance
 returns: System.Double
-parameters:
-  -
-    name: PFilletItem
-    type: System.Object
-    description: Vertex at which to get the radius
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IVariableFilletFeatureData2.SetDistance
-keywords:
-  - getdistance
-  - ivariablefilletfeaturedata2
-  - variable
-  - fillet
-  - feature
-  - data2
-  - distance
-  - item
-  - object
-  - double
+since_version: 2015 SP0
+categories: [features]
 ---
 
 # IVariableFilletFeatureData2.GetDistance
@@ -35,11 +16,9 @@ Gets the Distance 2 radius for this asymmetric fillet.
 ## Signature
 
 ```csharp
-System.Double GetDistance( 
-   System.Object
-PFilletItem
-)
+System.Double GetDistance(System.Object PFilletItem)
 ```
+
 ## Parameters
 
 - `PFilletItem` (System.Object): Vertex at which to get the radius
@@ -50,13 +29,15 @@ Distance 2 radius at the vertex for the asymmetric fillet
 
 ## Remarks
 
-Call
-IVariableFilletFeatureData2::GetRadius2
-to get the Distance 1 radius at the vertex for this asymmetric fillet.
+Call IVariableFilletFeatureData2::GetRadius2 to get the Distance 1 radius at the vertex for this asymmetric fillet.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- IVariableFilletFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IVariableFilletFeatureData2)
+- [IVariableFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IVariableFilletFeatureData2.html)
 
 ## See Also
 

@@ -62,8 +62,7 @@ class FakeStore {
   private readonly _jsonSearchData: { documents: SearchDoc[] };
   private readonly _indexData: RootIndex;
   private readonly _jsonIndexData: RootIndex;
-  private readonly _examplesMapData: Record<string, string[]>;
-  private readonly _progguideTitlesData: Record<string, Record<string, unknown>>;
+  private readonly _guidesData: Record<string, string[]>;
 
   constructor(options: {
     root?: string;
@@ -71,8 +70,7 @@ class FakeStore {
     jsonSearchDocs?: SearchDoc[];
     indexData?: RootIndex;
     jsonIndexData?: RootIndex;
-    examplesMapData?: Record<string, string[]>;
-    progguideTitlesData?: Record<string, Record<string, unknown>>;
+    guidesData?: Record<string, string[]>;
   } = {}) {
     this.root = options.root ?? "";
     this._searchData = { documents: [...(options.searchDocs ?? [])] };
@@ -81,8 +79,7 @@ class FakeStore {
     };
     this._indexData = options.indexData ?? { docsets: {} };
     this._jsonIndexData = options.jsonIndexData ?? { docsets: {} };
-    this._examplesMapData = options.examplesMapData ?? {};
-    this._progguideTitlesData = options.progguideTitlesData ?? {};
+    this._guidesData = options.guidesData ?? {};
   }
 
   index(): RootIndex {
@@ -101,12 +98,13 @@ class FakeStore {
     return this._jsonSearchData;
   }
 
-  examples_map(): Record<string, string[]> {
-    return this._examplesMapData;
+  guides(): Record<string, string[]> {
+    return this._guidesData;
   }
 
-  progguide_titles(): Record<string, Record<string, unknown>> {
-    return this._progguideTitlesData;
+  resolve_page(id: string): { doc: SearchDoc; path: string } | null {
+    const doc = this._searchData.documents.find(({ title }) => title === id);
+    return doc ? { doc, path: "" } : null;
   }
 
   private _docset_index(docset: string, format: DocFormat): Record<string, unknown> {
@@ -430,11 +428,7 @@ describe("Limit parsing contracts", () => {
             },
           },
         },
-        examplesMapData: { "IFoo.Bar": ["Guide 1", "Guide 2"] },
-        progguideTitlesData: {
-          "Guide 1": { title: "Guide 1" },
-          "Guide 2": { title: "Guide 2" },
-        },
+        guidesData: { "IFoo.Bar": ["Macro Guide A", "Macro Guide B"] },
       });
       const server = new MCPServer(store);
 
@@ -455,7 +449,7 @@ describe("Limit parsing contracts", () => {
         member: "Bar",
         limit: -1,
       });
-      expect(negativeMemberExamples.related_examples).toEqual([]);
+      expect(negativeMemberExamples.guides).toEqual([]);
     } finally {
       fs.rmSync(tempRoot, { recursive: true, force: true });
     }
@@ -487,7 +481,7 @@ describe("Missing docs and error safety", () => {
     });
   });
 
-  it("get examples ignores missing related titles", () => {
+  it("get examples ignores guides that don't exist", () => {
     const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "sw-mcp-"));
     try {
       const relativePath = "json/sldworksapi/interfaces/IFoo/members/Bar.json";
@@ -515,8 +509,8 @@ describe("Missing docs and error safety", () => {
             },
           },
         },
-        examplesMapData: { "IFoo.Bar": ["Known Guide", "Unknown Guide"] },
-        progguideTitlesData: { "Known Guide": { title: "Known Guide", docset: "progguide" } },
+        searchDocs: [{ title: "Known Guide", docset: "progguide" }],
+        guidesData: { "IFoo.Bar": ["Known Guide", "Unknown Guide"] },
       });
       const server = new MCPServer(store);
 
@@ -526,19 +520,20 @@ describe("Missing docs and error safety", () => {
         limit: 10,
       });
 
-      const related = result.related_examples as Array<Record<string, unknown>>;
-      expect(related.map((item) => item.title)).toEqual(["Known Guide"]);
+      const guides = result.guides as Array<Record<string, unknown>>;
+      expect(guides.map((item) => item.title)).toEqual(["Known Guide"]);
     } finally {
       fs.rmSync(tempRoot, { recursive: true, force: true });
     }
   });
 
-  it("examples map is empty when mapping file is missing", () => {
+  it("derived indexes are empty when their files are missing", () => {
     const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "sw-mcp-"));
     try {
       const store = new DataStore(tempRoot);
-      expect(store.examples_map()).toEqual({});
-      expect(store.examples_map()).toEqual({});
+      expect(store.guides()).toEqual({});
+      expect(store.usages()).toEqual({});
+      expect(store.examples()).toEqual([]);
     } finally {
       fs.rmSync(tempRoot, { recursive: true, force: true });
     }
@@ -1013,13 +1008,13 @@ describe("Second code review regressions", () => {
     }
   });
 
-  it("finds related examples for non-canonical member capitalization", () => {
+  it("finds guides for non-canonical member capitalization", () => {
     const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "sw-mcp-"));
     try {
       const relativePath = "json/sldworksapi/interfaces/IFoo/members/Bar.json";
       writeJson(path.join(tempRoot, "_index.json"), { docsets: {} });
       writeJson(path.join(tempRoot, "_search_index.json"), {
-        documents: [{ title: "Guide 1", docset: "progguide" }],
+        documents: [{ id: "Guide 1", title: "Guide 1", docset: "progguide", path: "patterns/guide-1.md" }],
       });
       writeJson(path.join(tempRoot, "json", "_index.json"), {
         docsets: {
@@ -1028,10 +1023,7 @@ describe("Second code review regressions", () => {
       });
       writeJson(path.join(tempRoot, "json", "_search_index.json"), { documents: [] });
       writeJson(path.join(tempRoot, relativePath), { examples: [] });
-      writeJson(
-        path.join(tempRoot, "json", "sldworksapi", "patterns", "examples-to-members.json"),
-        { body: ["## Guide 1", "- `IFoo.Bar`"] },
-      );
+      writeJson(path.join(tempRoot, "_guides.json"), { "IFoo.Bar": ["Guide 1"] });
       const server = new MCPServer(new DataStore(tempRoot));
 
       for (const [interfaceName, member] of [
@@ -1041,7 +1033,7 @@ describe("Second code review regressions", () => {
       ] as const) {
         const result = server.tools.get_examples({ interface: interfaceName, member });
         expect(
-          (result.related_examples as Array<{ title: string }>).map((doc) => doc.title),
+          (result.guides as Array<{ title: string }>).map((doc) => doc.title),
           `${interfaceName}.${member}`,
         ).toEqual(["Guide 1"]);
       }

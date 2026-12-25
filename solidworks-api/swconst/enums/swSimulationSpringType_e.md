@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSimulationSpringType_e
-description: Simulation spring types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSimulationSpringType_e

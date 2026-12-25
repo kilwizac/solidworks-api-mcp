@@ -3,30 +3,10 @@ type: method
 interface: IModelDoc2
 member: CreateGroup
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IAnnotation
-  - IModelDoc2.RemoveGroups
-  - IModelDoc2.RemoveItemsFromGroup
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - group
-  - creategroup
-  - imodeldoc2
-  - model
-  - doc2
-  - create
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.CreateGroup
@@ -38,13 +18,10 @@ Creates an annotation group from the currently selected annotations.
 ```csharp
 void CreateGroup()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

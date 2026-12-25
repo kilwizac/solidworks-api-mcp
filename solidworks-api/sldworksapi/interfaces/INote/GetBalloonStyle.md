@@ -3,41 +3,10 @@ type: method
 interface: INote
 member: GetBalloonStyle
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - INote.GetBalloonInfo
-  - INote.GetBalloonOptions
-  - INote.GetBalloonSize
-  - INote.GetBalloonStack
-  - INote.GetBomBalloonText
-  - INote.GetBomBalloonTextStyle
-  - INote.HasBalloon
-  - INote.IGetBalloonInfo
-  - INote.IsBomBalloon
-  - INote.IsStackedBalloon
-  - INote.IsStackedBalloonMaster
-  - INote.SetBalloon
-  - INote.SetBomBalloonText
-keywords:
-  - balloons
-  - see
-  - also
-  - iballoonstack
-  - notes
-  - note
-  - inote
-  - getballoonstyle
-  - balloon
-  - style
-  - int32
-  - bom
-  - properties
-  - vba
+since_version: 2000 SP0
+categories: [dimensions]
 ---
 
 # INote.GetBalloonStyle
@@ -49,22 +18,22 @@ Gets the balloon style of this note.
 ```csharp
 System.Int32 GetBalloonStyle()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Balloon style as defined in swBalloonStyle_e
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## Examples
 
-- Get BOM Balloon Properties (VBA) (Get_BOM_Balloon_Properties_Example_VB.htm)
+- [Get BOM Balloon Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_BOM_Balloon_Properties_Example_VB.htm)
 
 ## See Also
 
 - `INote.GetBalloonInfo`
-- `INote.GetBalloonOptions`
 - `INote.GetBalloonSize`
 - `INote.GetBalloonStack`
 - `INote.GetBomBalloonText`
@@ -76,3 +45,4 @@ Balloon style as defined in swBalloonStyle_e
 - `INote.IsStackedBalloonMaster`
 - `INote.SetBalloon`
 - `INote.SetBomBalloonText`
+- `INote.GetBalloonOptions`

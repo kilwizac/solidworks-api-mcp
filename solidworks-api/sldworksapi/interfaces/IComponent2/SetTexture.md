@@ -3,39 +3,10 @@ type: method
 interface: IComponent2
 member: SetTexture
 returns: System.Boolean
-parameters:
-  -
-    name: Config_name
-    type: System.String
-    description: Name of configuration
-  -
-    name: TextureIn
-    type: Texture
-    description: Pointer to the ITexture object
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IComponent2.GetTexture
-  - IComponent2.RemoveTexture
-  - IComponent2.RemoveTextureByDisplayState
-  - IComponent2.SetTextureByDisplayState
-  - IModelDocExtension.CreateTexture
-keywords:
-  - texture
-  - see
-  - also
-  - itexture
-  - components
-  - icomponent2
-  - settexture
-  - component2
-  - config
-  - name
-  - string
-  - boolean
+since_version: 2005 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.SetTexture
@@ -45,14 +16,9 @@ Applies texture to this component in the specified configuration.
 ## Signature
 
 ```csharp
-System.Boolean SetTexture( 
-   System.String
-Config_name
-,
-   Texture
-TextureIn
-)
+System.Boolean SetTexture(System.String Config_name, Texture TextureIn)
 ```
+
 ## Parameters
 
 - `Config_name` (System.String): Name of configuration
@@ -62,10 +28,14 @@ TextureIn
 
 True if texture is applied, false if not
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## See Also
 
 - `IComponent2.GetTexture`
 - `IComponent2.RemoveTexture`
-- `IComponent2.RemoveTextureByDisplayState`
 - `IComponent2.SetTextureByDisplayState`
+- `IComponent2.RemoveTextureByDisplayState`
 - `IModelDocExtension.CreateTexture`

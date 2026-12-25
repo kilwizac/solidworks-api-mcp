@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBlockInstanceTextDisplay_e
-description: Block instance text display.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swBlockInstanceTextDisplay_e

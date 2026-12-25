@@ -3,21 +3,10 @@ type: method
 interface: ILoop2
 member: IGetFace
 returns: Face2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - ILoop2.GetFace
-keywords:
-  - igetface
-  - iloop2
-  - loop2
-  - face
-  - face2
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # ILoop2.IGetFace
@@ -29,13 +18,14 @@ Gets the face containing this loop.
 ```csharp
 Face2 IGetFace()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Face
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

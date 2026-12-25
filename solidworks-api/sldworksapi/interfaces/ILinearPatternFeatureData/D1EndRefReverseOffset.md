@@ -3,27 +3,11 @@ type: property
 interface: ILinearPatternFeatureData
 member: D1EndRefReverseOffset
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - d1endrefreverseoffset
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - d1
-  - end
-  - ref
-  - reverse
-  - offset
-  - boolean
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILinearPatternFeatureData.D1EndRefReverseOffset
@@ -35,18 +19,15 @@ Gets or sets whether to reverse the offset from the up-to-reference geometry in 
 ```csharp
 System.Boolean D1EndRefReverseOffset {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to reverse ILinearPatternFeatureData::D1EndRefOffset from ILinearPatternFeatureData::D1EndReference , false to not
+True to reverse ILinearPatternFeatureData::D1EndRefOffset from ILinearPatternFeatureData::D1EndReference, false to not
 
 ## Remarks
 
-This property is valid only if
-ILinearPatternFeatureData::D1EndCondition
-is set to
-swPatternEndCondition_e
-.swPatternEndCondition_UpToReference.
+This property is valid only if ILinearPatternFeatureData::D1EndCondition is set to swPatternEndCondition_e.swPatternEndCondition_UpToReference.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

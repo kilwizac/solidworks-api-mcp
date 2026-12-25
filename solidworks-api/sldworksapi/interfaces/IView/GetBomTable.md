@@ -3,33 +3,10 @@ type: method
 interface: IView
 member: GetBomTable
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetKeepLinkedToBOM
-  - IView.GetKeepLinkedToBOMName
-  - IView.IGetBomTable
-  - IView.IInsertBomTable
-  - IView.InsertBomTable
-  - IView.InsertBomTable2
-keywords:
-  - bill
-  - materials
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - view
-  - getbomtable
-  - bom
-  - table
-  - object
+categories: [drawings, ui]
 ---
 
 # IView.GetBomTable
@@ -41,9 +18,6 @@ Gets the BOM table found in this drawing view.
 ```csharp
 System.Object GetBomTable()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -55,9 +29,9 @@ This method only returns a BOM table if there is a Microsoft Excel-based BOM for
 
 ## See Also
 
-- `IView.GetKeepLinkedToBOM`
-- `IView.GetKeepLinkedToBOMName`
-- `IView.IGetBomTable`
-- `IView.IInsertBomTable`
 - `IView.InsertBomTable`
 - `IView.InsertBomTable2`
+- `IView.IGetBomTable`
+- `IView.GetKeepLinkedToBOM`
+- `IView.GetKeepLinkedToBOMName`
+- `IView.IInsertBomTable`

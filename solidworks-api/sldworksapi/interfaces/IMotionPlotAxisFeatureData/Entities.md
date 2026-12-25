@@ -3,30 +3,11 @@ type: property
 interface: IMotionPlotAxisFeatureData
 member: Entities
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - entities
-  - imotionplotaxisfeaturedata
-  - motion
-  - plot
-  - axis
-  - feature
-  - data
-  - object
-  - create
-  - plots
-  - values
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2011 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # IMotionPlotAxisFeatureData.Entities
@@ -38,9 +19,6 @@ Gets or sets the entities whose motion you want to measure.
 ```csharp
 System.Object Entities {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,8 +28,12 @@ Array of entities to measure
 
 See the SOLIDWORKS Motion Studies Help for details about which entities can be measured.
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Create Plots and Get Values (C#) (Create_Plots_and_Get_Values_Example_CSharp.htm)
-- Create Plots and Get Values (VB.NET) (Create_Plots_and_Get_Values_Example_VBNET.htm)
-- Create Plots and Get Values (VBA) (Create_Plots_and_Get_Values_Example_VB.htm)
+- [Create Plots and Get Values (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Plots_and_Get_Values_Example_CSharp.htm)
+- [Create Plots and Get Values (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Plots_and_Get_Values_Example_VBNET.htm)
+- [Create Plots and Get Values (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Plots_and_Get_Values_Example_VB.htm)

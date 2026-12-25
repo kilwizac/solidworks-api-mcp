@@ -3,28 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData2
 member: Size
 returns: System.String
-parameters:
-  -
-    name: HoleSeriesWhichPart
-    type: System.Int32
-    description: Which part the hole series passes through as defined by swHoleSeriesWhichParts_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - size
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - which
-  - part
-  - int32
-  - string
+since_version: 2014 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -35,11 +17,9 @@ Gets the fastener size in the specified part in this hole series.
 ## Signature
 
 ```csharp
-System.String Size( 
-   System.Int32
-HoleSeriesWhichPart
-) {get;}
+System.String Size(System.Int32 HoleSeriesWhichPart) {get;}
 ```
+
 ## Parameters
 
 - `HoleSeriesWhichPart` (System.Int32): Which part the hole series passes through as defined by swHoleSeriesWhichParts_e
@@ -48,6 +28,10 @@ HoleSeriesWhichPart
 
 Fastener size
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IHoleSeriesFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleSeriesFeatureData2)
+- [IHoleSeriesFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html)

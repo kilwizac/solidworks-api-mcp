@@ -1,0 +1,43 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMotionStudy",
+  "member": "SetFireOutputTimeStepEvents",
+  "returns": "void",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IMotionStudy.SetFireOutputTimeStepEvents",
+ "description": "Sets whether output time step change events are fired at output time steps or integrator time steps.",
+ "signature": "void SetFireOutputTimeStepEvents(System.Boolean FireOutputEvents)",
+ "parameters": [
+  {
+   "name": "FireOutputEvents",
+   "type": "System.Boolean",
+   "description": "True if output time step change events are fired at output time steps; false if output time step change events are fired at integrator time steps"
+  }
+ ],
+ "returns": "",
+ "remarks": "By default, these output time step change events are fired at integrator time steps:\n- ForceOutputTimeStepChangeNotify event\n- MotorOutputTimeStepChangeNotify event\n- OutputTimeStepChangeNotify event\n\nIf you want to fire these events at output time steps, then set this method to true.",
+ "examples": [
+  {
+   "title": "Fire Events for External Output Time Step Changes (C#)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Events for External Output Time Step Changes (VB.NET)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Events for External Output Time Step Changes (VBA)",
+   "href": "Fire_Events_for_External_Output_Time_Step_Changes_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IMotionStudy.GetFireOutputTimeStepEvents"
+ ]
+}

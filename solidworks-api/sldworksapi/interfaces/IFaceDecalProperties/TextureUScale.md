@@ -3,27 +3,10 @@ type: property
 interface: IFaceDecalProperties
 member: TextureUScale
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - ui
-related:
-  - IFaceDecalProperties.TextureAngleUV
-  - IFaceDecalProperties.TextureTranslationU
-  - IFaceDecalProperties.TextureTranslationV
-  - IFaceDecalProperties.TextureVScale
-keywords:
-  - textureuscale
-  - ifacedecalproperties
-  - face
-  - decal
-  - properties
-  - texture
-  - scale
-  - double
+since_version: 2008 SP0
+categories: [geometry, ui]
 readonly: true
 ---
 
@@ -36,21 +19,22 @@ Gets the decal texture scale in the U direction.
 ```csharp
 System.Double TextureUScale {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Decal texture scale in the U direction
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- IFaceDecalProperties (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties)
+- [IFaceDecalProperties](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties.html)
 
 ## See Also
 
+- `IFaceDecalProperties.TextureVScale`
 - `IFaceDecalProperties.TextureAngleUV`
 - `IFaceDecalProperties.TextureTranslationU`
 - `IFaceDecalProperties.TextureTranslationV`
-- `IFaceDecalProperties.TextureVScale`

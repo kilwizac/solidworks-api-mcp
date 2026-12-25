@@ -3,24 +3,10 @@ type: property
 interface: IVariableFilletFeatureData
 member: FilletEdgeCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - filletedgecount
-  - ivariablefilletfeaturedata
-  - variable
-  - fillet
-  - feature
-  - data
-  - edge
-  - count
-  - int32
+categories: [features, geometry]
 readonly: true
 ---
 
@@ -33,10 +19,3 @@ Obsolete. Superseded by IVariableFilletFeatureData2::FilletEdgeCount.
 ```csharp
 System.Int32 FilletEdgeCount {get;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

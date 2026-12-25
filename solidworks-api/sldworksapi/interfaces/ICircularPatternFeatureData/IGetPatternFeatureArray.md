@@ -3,26 +3,10 @@ type: method
 interface: ICircularPatternFeatureData
 member: IGetPatternFeatureArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICircularPatternFeatureData.BodyPattern
-  - ICircularPatternFeatureData.GetPatternFeatureCount
-  - ICircularPatternFeatureData.ISetPatternFeatureArray
-  - ICircularPatternFeatureData.PatternFeatureArray
-keywords:
-  - igetpatternfeaturearray
-  - icircularpatternfeaturedata
-  - circular
-  - pattern
-  - feature
-  - data
-  - array
-  - object
+since_version: 2001 SP0
+categories: [features]
 ---
 
 # ICircularPatternFeatureData.IGetPatternFeatureArray
@@ -34,23 +18,26 @@ Gets the seed features for this circular pattern.
 ```csharp
 System.Object IGetPatternFeatureArray()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-in-process, unmanaged C++: Pointer to an array of seed features VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+in-process, unmanaged C++: Pointer to an array of seed features
+
+VBA, VB.NET, C#, and C++/CLI: Not supported
+
+See In-process Methods for details about this type of method.
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 
-- `ICircularPatternFeatureData.BodyPattern`
-- `ICircularPatternFeatureData.GetPatternFeatureCount`
 - `ICircularPatternFeatureData.ISetPatternFeatureArray`
 - `ICircularPatternFeatureData.PatternFeatureArray`
+- `ICircularPatternFeatureData.GetPatternFeatureCount`
+- `ICircularPatternFeatureData.BodyPattern`

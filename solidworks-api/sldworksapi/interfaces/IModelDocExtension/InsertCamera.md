@@ -3,28 +3,10 @@ type: method
 interface: IModelDocExtension
 member: InsertCamera
 returns: Camera
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - camera
-  - see
-  - also
-  - icamera
-  - insert
-  - insertcamera
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - vb
-  - net
-  - vba
+since_version: 2006 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.InsertCamera
@@ -36,16 +18,17 @@ Inserts a camera in this document.
 ```csharp
 Camera InsertCamera()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Camera
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Insert Camera (C#) (Insert_Camera_Example_CSharp.htm)
-- Insert Camera (VB.NET) (Insert_Camera_Example_VBNET.htm)
-- Insert Camera (VBA) (Insert_Camera_Example_VB.htm)
+- [Insert Camera (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_CSharp.htm)
+- [Insert Camera (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_VBNET.htm)
+- [Insert Camera (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_VB.htm)

@@ -3,21 +3,10 @@ type: method
 interface: IBomTableAnnotation
 member: GetBomTableSortData
 returns: BomTableSortData
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getbomtablesortdata
-  - ibomtableannotation
-  - bom
-  - table
-  - annotation
-  - sort
-  - data
+since_version: 2012 SP0
+categories: [dimensions]
 ---
 
 # IBomTableAnnotation.GetBomTableSortData
@@ -29,10 +18,11 @@ Gets an instance of IBomTableSortData.
 ```csharp
 BomTableSortData GetBomTableSortData()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IBomTableSortData
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later

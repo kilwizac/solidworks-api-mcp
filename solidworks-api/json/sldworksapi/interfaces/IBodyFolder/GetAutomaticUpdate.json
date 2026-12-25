@@ -1,42 +1,28 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IBodyFolder",
-    "member": "GetAutomaticUpdate",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [],
-    "keywords": [
-      "cut",
-      "lists",
-      "getautomaticupdate",
-      "ibodyfolder",
-      "body",
-      "folder",
-      "automatic",
-      "update",
-      "boolean"
-    ]
-  },
-  "title": "IBodyFolder.GetAutomaticUpdate",
-  "description": "Gets whether to automatically update cut lists.",
-  "signature": "System.Boolean GetAutomaticUpdate()",
-  "parameters": [],
-  "returns": "True to automatically update cut lists, false to update them manually",
-  "remarks": "To update cut lists...\nCall...\nManually\nIBodyFolder::UpdateCutList\nAutomatically\nIBodyFolder::SetAutomaticUpdate",
-  "examples": [
-    {
-      "title": "IBodyFolder",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBodyFolder",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IBodyFolder",
+  "member": "GetAutomaticUpdate",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2015 SP0",
+  "categories": [
+   "features",
+   "geometry"
+  ]
+ },
+ "title": "IBodyFolder.GetAutomaticUpdate",
+ "description": "Gets whether to automatically update cut lists.",
+ "signature": "System.Boolean GetAutomaticUpdate()",
+ "parameters": [],
+ "returns": "True to automatically update cut lists, false to update them manually",
+ "remarks": "| To update cut lists... | Call... |\n|---|---|\n| Manually | IBodyFolder::UpdateCutList |\n| Automatically | IBodyFolder::SetAutomaticUpdate |",
+ "examples": [
+  {
+   "title": "IBodyFolder",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBodyFolder.html"
+  }
+ ],
+ "related": []
 }

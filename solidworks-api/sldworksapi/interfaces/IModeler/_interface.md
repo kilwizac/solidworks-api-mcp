@@ -1,34 +1,23 @@
 ---
 type: interface
 interface: IModeler
-inherits: null
-description: Provides an interface to temporary body objects.
-member_count: 124
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - CheckInterference
-  - CheckInterference3
-  - CheckInterferenceBetweenTwoBodies
-  - CopyWizardHole
-  - CreateArc
-  - CreateBodiesFromSheets
-  - CreateBodiesFromSheets2
-  - CreateBodyFromBox
+deprecated: false
+since_version: unknown
+categories: [documents]
 ---
 
 # IModeler
 
 Provides an interface to temporary body objects.
 
-## Common Members
+## Examples
 
-- `CheckInterference`
-- `CheckInterference3`
-- `CheckInterferenceBetweenTwoBodies`
-- `CopyWizardHole`
-- `CreateArc`
-- `CreateBodiesFromSheets`
-- `CreateBodiesFromSheets2`
-- `CreateBodyFromBox`
+- [Check Interference Using IModeler::CheckInterference (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Check_Interference_using_Modeler_CheckInterference_Example_VB.htm)
+- [Create Loft Body (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Loft_Body_Example_VBNET.htm)
+- [Create Loft Body (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Loft_Body_Example_VB.htm)
+- [Create Loft Body (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Loft_Body_Example_CSharp.htm)
+
+## Accessors
+
+- `ISldWorks.GetModeler`

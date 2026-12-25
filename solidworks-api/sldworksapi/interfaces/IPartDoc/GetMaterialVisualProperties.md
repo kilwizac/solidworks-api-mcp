@@ -3,37 +3,10 @@ type: method
 interface: IPartDoc
 member: GetMaterialVisualProperties
 returns: MaterialVisualPropertiesData
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related:
-  - IPartDoc.GetMaterialPropertyName2
-  - IPartDoc.IMaterialPropertyValues
-  - IPartDoc.MaterialIdName
-  - IPartDoc.MaterialPropertyValues
-  - IPartDoc.MaterialUserName
-  - IPartDoc.SetMaterialVisualProperties
-keywords:
-  - properties
-  - material
-  - visual
-  - parts
-  - see
-  - also
-  - ipartdoc
-  - materials
-  - getmaterialvisualproperties
-  - part
-  - doc
-  - data
-  - vba
-  - vb
-  - net
+since_version: 2007 SP0
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.GetMaterialVisualProperties
@@ -45,25 +18,26 @@ Gets the material visual properties for this part.
 ```csharp
 MaterialVisualPropertiesData GetMaterialVisualProperties()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Material visual properties data
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get and Set Material Visual Properties (VBA) (Get_and_Set_Material_Visual_Properties_Example_VB.htm)
-- Get and Set Material Visual Properties (VB.NET) (Get_and_Set_Material_Visual_Properties_Example_VBNET.htm)
-- Get and Set Material Visual Properties (C#) (Get_and_Set_Material_Visual_Properties_Example_CSharp.htm)
+- [Get and Set Material Visual Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Material_Visual_Properties_Example_VB.htm)
+- [Get and Set Material Visual Properties (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Material_Visual_Properties_Example_VBNET.htm)
+- [Get and Set Material Visual Properties (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Material_Visual_Properties_Example_CSharp.htm)
 
 ## See Also
 
-- `IPartDoc.GetMaterialPropertyName2`
+- `IPartDoc.SetMaterialVisualProperties`
 - `IPartDoc.IMaterialPropertyValues`
 - `IPartDoc.MaterialIdName`
 - `IPartDoc.MaterialPropertyValues`
 - `IPartDoc.MaterialUserName`
-- `IPartDoc.SetMaterialVisualProperties`
+- `IPartDoc.GetMaterialPropertyName2`

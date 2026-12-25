@@ -3,23 +3,11 @@ type: property
 interface: ISweepFeatureData
 member: AdvancedSmoothing
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - advancedsmoothing
-  - isweepfeaturedata
-  - sweep
-  - feature
-  - data
-  - advanced
-  - smoothing
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ISweepFeatureData.AdvancedSmoothing
@@ -31,9 +19,6 @@ Gets or sets whether to apply advanced smoothing to this sweep feature.
 ```csharp
 System.Boolean AdvancedSmoothing {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,10 +26,12 @@ True enables advanced smoothing, false (default) disables it
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- ISweepFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData)
+- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)

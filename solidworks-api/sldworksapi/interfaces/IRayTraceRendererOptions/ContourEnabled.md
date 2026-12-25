@@ -3,24 +3,11 @@ type: property
 interface: IRayTraceRendererOptions
 member: ContourEnabled
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - contourenabled
-  - iraytracerendereroptions
-  - ray
-  - trace
-  - renderer
-  - options
-  - contour
-  - enabled
-  - boolean
-readonly: null
+since_version: 2011 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRayTraceRendererOptions.ContourEnabled
@@ -32,10 +19,11 @@ Obsolete. Superseded by IRayTraceRendererOptions::ContourCartoonRenderingEnabled
 ```csharp
 System.Boolean ContourEnabled {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to render with contour lines, false to not
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later

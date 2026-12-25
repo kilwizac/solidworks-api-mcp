@@ -3,27 +3,11 @@ type: property
 interface: ILocalSketchPatternFeatureData
 member: PatternComponentArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - ILocalSketchPatternFeatureData.GetPatternComponentCount
-keywords:
-  - patterncomponentarray
-  - ilocalsketchpatternfeaturedata
-  - local
-  - sketch
-  - pattern
-  - feature
-  - data
-  - component
-  - array
-  - object
-readonly: null
+since_version: 2015 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # ILocalSketchPatternFeatureData.PatternComponentArray
@@ -35,9 +19,6 @@ Gets or sets the components to pattern for this sketch-driven component pattern 
 ```csharp
 System.Object PatternComponentArray {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +26,11 @@ Array of components
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## See Also
 

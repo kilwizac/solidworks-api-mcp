@@ -3,37 +3,10 @@ type: method
 interface: IModelDocExtension
 member: DeleteAttachment
 returns: System.Boolean
-parameters:
-  -
-    name: FileName
-    type: System.String
-    description: Name of the file to delete from the Attachments folder in the FeatureManager design tree
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.GetAttachmentCount
-  - IModelDocExtension.GetAttachments
-  - IModelDocExtension.IGetAttachments
-  - IModelDocExtension.InsertAttachment
-keywords:
-  - attachments
-  - design
-  - binder
-  - deleteattachment
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - delete
-  - attachment
-  - file
-  - name
-  - string
-  - boolean
+since_version: 2005 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.DeleteAttachment
@@ -43,11 +16,9 @@ Deletes the specified file in the Attachments folder in the FeatureManager desig
 ## Signature
 
 ```csharp
-System.Boolean DeleteAttachment( 
-   System.String
-FileName
-)
+System.Boolean DeleteAttachment(System.String FileName)
 ```
+
 ## Parameters
 
 - `FileName` (System.String): Name of the file to delete from the Attachments folder in the FeatureManager design tree
@@ -55,6 +26,10 @@ FileName
 ## Return Value
 
 True if the file is deleted, false if not
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

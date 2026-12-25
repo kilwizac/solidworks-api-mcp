@@ -1,34 +1,34 @@
 ---
 type: interface
 interface: ISMNormalCutFeatureData
-inherits: null
-description: Obsolete. Superseded by
-ISMNormalCutFeatureData2
-.
-member_count: 6
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - AddAGroupOfFaces
-  - GetNumberOfFaceGroups
-  - Offset
-  - ReleaseSelectionAccess
-  - RemoveAGroupOfFaces
+deprecated: true
+since_version: 2018 SP0
+categories: [features]
 ---
 
 # ISMNormalCutFeatureData
 
-Obsolete. Superseded by
-ISMNormalCutFeatureData2
-.
+Obsolete. Superseded by ISMNormalCutFeatureData2.
 
-## Common Members
+## Remarks
 
-- `AccessSelections`
-- `AddAGroupOfFaces`
-- `GetNumberOfFaceGroups`
-- `Offset`
-- `ReleaseSelectionAccess`
-- `RemoveAGroupOfFaces`
+See the SOLIDWORKS documentation for more information about Normal Cut features.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
+## Examples
+
+- [IFeatureManager::AddSMNormalCutType](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~AddSMNormalCutType.html)
+
+## See Also
+
+- `IFeatureManager.AddSMNormalCut`
+- `IFeatureManager.AddSMNormalCutType`
+- `IFeatureManager.FinishSMNormalCut`
+
+## Accessors
+
+- `IFeature.GetDefinition`

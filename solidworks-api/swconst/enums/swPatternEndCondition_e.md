@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPatternEndCondition_e
-description: Pattern spacing options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swPatternEndCondition_e

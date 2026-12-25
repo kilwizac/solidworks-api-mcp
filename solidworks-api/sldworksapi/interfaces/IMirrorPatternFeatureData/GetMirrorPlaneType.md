@@ -3,27 +3,10 @@ type: method
 interface: IMirrorPatternFeatureData
 member: GetMirrorPlaneType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IMirrorPatternFeatureData.Plane
-keywords:
-  - getmirrorplanetype
-  - imirrorpatternfeaturedata
-  - mirror
-  - pattern
-  - feature
-  - data
-  - plane
-  - type
-  - int32
-  - vb
-  - net
-  - vba
+since_version: 2000 SP2
+categories: [features]
 ---
 
 # IMirrorPatternFeatureData.GetMirrorPlaneType
@@ -35,19 +18,22 @@ Gets whether the mirror plane is a face or a reference plane.
 ```csharp
 System.Int32 GetMirrorPlaneType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Type of object specified as the mirror plane: 0 = face 1 = plane
+Type of object specified as the mirror plane:
+- 0 = face
+- 1 = plane
+
+## Availability
+
+SOLIDWORKS 2000 SP2 and later
 
 ## Examples
 
-- Get Mirror Pattern Feature Data (C#) (Get_Mirror_Pattern_Feature_Data_Example_CSharp.htm)
-- Get Mirror Pattern Feature Data (VB.NET) (Get_Mirror_Pattern_Feature_Data_Example_VBNET.htm)
-- Get Mirror Pattern Feature Data (VBA) (Get_Mirror_Feature_Data_Example_VB.htm)
+- [Get Mirror Pattern Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Pattern_Feature_Data_Example_CSharp.htm)
+- [Get Mirror Pattern Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Pattern_Feature_Data_Example_VBNET.htm)
+- [Get Mirror Pattern Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Feature_Data_Example_VB.htm)
 
 ## See Also
 

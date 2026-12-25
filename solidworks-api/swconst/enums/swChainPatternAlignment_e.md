@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swChainPatternAlignment_e
-description: Chain pattern alignments.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swChainPatternAlignment_e

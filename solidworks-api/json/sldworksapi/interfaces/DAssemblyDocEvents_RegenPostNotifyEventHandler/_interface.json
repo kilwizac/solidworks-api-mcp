@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_RegenPostNotifyEventHandler",
-    "inherits": null,
-    "description": "Obsolete. Superseded by\nDAssemblyDocEvents RegenPostNotify2EventHandler\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_RegenPostNotifyEventHandler",
-  "description": "Obsolete. Superseded by\nDAssemblyDocEvents RegenPostNotify2EventHandler\n.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_RegenPostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_RegenPostNotifyEventHandler",
+ "description": "Obsolete. Superseded by DAssemblyDocEvents RegenPostNotify2EventHandler.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_RegenPostNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyRegenPostNotify to register for this notification.\n\nYou can also use IModelDoc2::GetUpdateStamp to determine when changes take place in this document.",
+ "examples": [],
+ "related": []
 }

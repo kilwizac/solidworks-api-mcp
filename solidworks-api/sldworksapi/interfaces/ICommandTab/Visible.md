@@ -3,20 +3,11 @@ type: property
 interface: ICommandTab
 member: Visible
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - visible
-  - icommandtab
-  - command
-  - tab
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # ICommandTab.Visible
@@ -28,10 +19,7 @@ Gets or sets whether to show or hide this CommandManager tab.
 ```csharp
 System.Boolean Visible {get; set;}
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2008 SP0 and later

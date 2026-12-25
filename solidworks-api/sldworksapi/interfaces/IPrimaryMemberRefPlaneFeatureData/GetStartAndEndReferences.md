@@ -3,26 +3,10 @@ type: method
 interface: IPrimaryMemberRefPlaneFeatureData
 member: GetStartAndEndReferences
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getstartandendreferences
-  - iprimarymemberrefplanefeaturedata
-  - primary
-  - member
-  - ref
-  - plane
-  - feature
-  - data
-  - start
-  - end
-  - references
-  - object
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IPrimaryMemberRefPlaneFeatureData.GetStartAndEndReferences
@@ -34,14 +18,15 @@ Gets the start and end reference entities that are used to define the length of 
 ```csharp
 System.Object GetStartAndEndReferences()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of two parallel entities ( IRefPlane s and/or IFace2 s)
+Array of two parallel entities (IRefPlanes and/or IFace2s)
 
 ## Remarks
 
 The parallel entities returned by this method must be perpendicular and intersect the reference axes.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

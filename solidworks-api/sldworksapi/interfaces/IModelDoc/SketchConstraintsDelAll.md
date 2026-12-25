@@ -3,23 +3,10 @@ type: method
 interface: IModelDoc
 member: SketchConstraintsDelAll
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - sketchconstraintsdelall
-  - imodeldoc
-  - model
-  - doc
-  - sketch
-  - constraints
-  - del
-  - all
-  - void
+categories: [sketches]
 ---
 
 # IModelDoc.SketchConstraintsDelAll
@@ -31,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::SketchConstraintsDelAll.
 ```csharp
 void SketchConstraintsDelAll()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

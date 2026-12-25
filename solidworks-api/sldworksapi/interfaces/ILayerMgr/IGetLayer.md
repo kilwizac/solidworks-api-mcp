@@ -3,25 +3,10 @@ type: method
 interface: ILayerMgr
 member: IGetLayer
 returns: Layer
-parameters:
-  -
-    name: NameIn
-    type: System.String
-    description: Layer name
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - ILayerMgr.GetLayer
-keywords:
-  - igetlayer
-  - ilayermgr
-  - layer
-  - mgr
-  - name
-  - string
+since_version: 1999
+categories: [drawings]
 ---
 
 # ILayerMgr.IGetLayer
@@ -31,11 +16,9 @@ Gets the specified layer in this drawing document.
 ## Signature
 
 ```csharp
-Layer IGetLayer( 
-   System.String
-NameIn
-)
+Layer IGetLayer(System.String NameIn)
 ```
+
 ## Parameters
 
 - `NameIn` (System.String): Layer name
@@ -46,13 +29,11 @@ ILayer object
 
 ## Remarks
 
-You can get the layer name by calling
-ILayerMgr::GetCurrentLayer
-, create a new layer calling
-ILayerMgr::AddLayer
-, or obtain a list of layer names by calling
-ILayerMgr::IGetLayerList
-.
+You can get the layer name by calling ILayerMgr::GetCurrentLayer, create a new layer calling ILayerMgr::AddLayer, or obtain a list of layer names by calling ILayerMgr::IGetLayerList.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 

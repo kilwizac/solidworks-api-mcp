@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropMgrPageSelectionBoxStyle_e
-description: PropertyManager page selection box styles. Bitmask.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPropMgrPageSelectionBoxStyle_e

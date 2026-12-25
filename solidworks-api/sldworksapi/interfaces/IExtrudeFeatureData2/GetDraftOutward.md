@@ -3,36 +3,10 @@ type: method
 interface: IExtrudeFeatureData2
 member: GetDraftOutward
 returns: System.Boolean
-parameters:
-  -
-    name: Forward
-    type: System.Boolean
-    description: True for forward direction, false for reverse
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IExtrudeFeatureData2.GetDraftAngle
-  - IExtrudeFeatureData2.GetDraftWhileExtruding
-  - IExtrudeFeatureData2.SetDraftAngle
-  - IExtrudeFeatureData2.SetDraftOutward
-  - IExtrudeFeatureData2.SetDraftWhileExtruding
-keywords:
-  - drafts
-  - see
-  - also
-  - idraftfeaturedata2
-  - extrude
-  - getdraftoutward
-  - iextrudefeaturedata2
-  - feature
-  - data2
-  - draft
-  - outward
-  - forward
-  - boolean
+since_version: 2001Plus SP0
+categories: [features]
 ---
 
 # IExtrudeFeatureData2.GetDraftOutward
@@ -42,11 +16,9 @@ Gets whether the extrusion feature is drafted outward in the forward or reverse 
 ## Signature
 
 ```csharp
-System.Boolean GetDraftOutward( 
-   System.Boolean
-Forward
-)
+System.Boolean GetDraftOutward(System.Boolean Forward)
 ```
+
 ## Parameters
 
 - `Forward` (System.Boolean): True for forward direction, false for reverse
@@ -54,6 +26,10 @@ Forward
 ## Return Value
 
 True if feature is drafted outward, false if not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

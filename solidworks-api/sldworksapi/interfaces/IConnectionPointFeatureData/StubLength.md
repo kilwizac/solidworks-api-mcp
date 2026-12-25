@@ -3,27 +3,11 @@ type: property
 interface: IConnectionPointFeatureData
 member: StubLength
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - connection
-  - point
-  - stub
-  - length
-  - stublength
-  - iconnectionpointfeaturedata
-  - feature
-  - data
-  - double
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2010 SP1
+categories: [features]
+readonly: false
 ---
 
 # IConnectionPointFeatureData.StubLength
@@ -35,16 +19,17 @@ Gets and sets the stub length that extends from the connector or fitting when in
 ```csharp
 System.Double StubLength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Length of stub that extends from this connection point
 
+## Availability
+
+SOLIDWORKS 2010 SP1 and later
+
 ## Examples
 
-- Get and Set Connection Point Feature Data (VBA) (Get_and_Set_Connection_Point_Feature_Data_Example_VB.htm)
-- Get and Set Connection Point Feature Data (VB.NET) (Get_and_Set_Connection_Point_Feature_Data_Example_VBNET.htm)
-- Get and Set Connection Point Feature Data (C#) (Get_and_Set_Connection_Point_Feature_Data_Example_CSharp.htm)
+- [Get and Set Connection Point Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_VB.htm)
+- [Get and Set Connection Point Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_VBNET.htm)
+- [Get and Set Connection Point Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_CSharp.htm)

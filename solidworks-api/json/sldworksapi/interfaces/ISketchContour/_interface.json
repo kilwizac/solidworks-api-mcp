@@ -1,35 +1,44 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchContour",
-    "inherits": null,
-    "description": "Provides access to sketch contours.",
-    "member_count": 11,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "DeSelect",
-      "GetEdges",
-      "GetEdgesCount",
-      "GetSketchSegments",
-      "GetSketchSegmentsCount",
-      "IGetEdges",
-      "IGetSketchSegments",
-      "IsClosed"
-    ]
-  },
-  "title": "ISketchContour",
-  "description": "Provides access to sketch contours.",
-  "common_members": [
-    "DeSelect",
-    "GetEdges",
-    "GetEdgesCount",
-    "GetSketchSegments",
-    "GetSketchSegmentsCount",
-    "IGetEdges",
-    "IGetSketchSegments",
-    "IsClosed"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchContour",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchContour",
+ "description": "Provides access to sketch contours.",
+ "remarks": "Sketch contours are a collection of end-point connected sketch segments that might, or might not, form a face depending on whether the sketch segments form a closed area.",
+ "examples": [
+  {
+   "title": "Get Sketch Contours (VBA)",
+   "href": "Get_Sketch_Contours_Example_VB.htm"
+  },
+  {
+   "title": "Create Extrude Feature Using Sketch Contours (C#)",
+   "href": "Create_Extrude_Feature_Using_Sketch_Contours_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Extrude Feature Using Sketch Contours (VB.NET)",
+   "href": "Create_Extrude_Feature_Using_Sketch_Contours_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Extrude Feature Using Sketch Contours (VBA)",
+   "href": "Create_Extrude_Feature_Using_Sketch_Contours_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IExtrudeFeatureData2.Contours",
+  "IExtrudeFeatureData2.IGetContours",
+  "IRevolveFeatureData2.Contours",
+  "IRevolveFeatureData2.IGetContours",
+  "ISketch.GetSketchContours",
+  "ISketch.IGetSketchContours",
+  "ISplitLineFeatureData.Contours",
+  "ISplitLineFeatureData.IGetContours"
+ ]
 }

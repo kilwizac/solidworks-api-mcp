@@ -3,24 +3,10 @@ type: method
 interface: IFamilyTableFeature
 member: GetUseAllConfigurations
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - getuseallconfigurations
-  - ifamilytablefeature
-  - family
-  - table
-  - feature
-  - use
-  - all
-  - configurations
-  - boolean
+since_version: 2026 SP0
+categories: [drawings, features]
 ---
 
 # IFamilyTableFeature.GetUseAllConfigurations
@@ -32,9 +18,6 @@ Gets whether all configurations are used in this family table feature.
 ```csharp
 System.Boolean GetUseAllConfigurations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,6 +25,8 @@ True if all configurations are used, false if only some are used.
 
 ## Remarks
 
-Use
-IFamilyTableFeature::GetConfigurations
-to obtain the configurations used in this feature.
+Use IFamilyTableFeature::GetConfigurations to obtain the configurations used in this feature.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

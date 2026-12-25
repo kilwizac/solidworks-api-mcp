@@ -1,35 +1,57 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPackAndGo",
-    "inherits": null,
-    "description": "Allows access to Pack and Go.",
-    "member_count": 21,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "AddExternalDocuments",
-      "AddPrefix",
-      "AddSuffix",
-      "FlattenToSingleFolder",
-      "FolderStructureOption",
-      "GetDocumentNames",
-      "GetDocumentNamesCount",
-      "GetDocumentSaveToNames"
-    ]
-  },
-  "title": "IPackAndGo",
-  "description": "Allows access to Pack and Go.",
-  "common_members": [
-    "AddExternalDocuments",
-    "AddPrefix",
-    "AddSuffix",
-    "FlattenToSingleFolder",
-    "FolderStructureOption",
-    "GetDocumentNames",
-    "GetDocumentNamesCount",
-    "GetDocumentSaveToNames"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPackAndGo",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IPackAndGo",
+ "description": "Allows access to Pack and Go.",
+ "remarks": "Call IModelDocExtension::SavePackAndGo after setting up Pack and Go.",
+ "examples": [
+  {
+   "title": "Pack and Go an Assembly (C#)",
+   "href": "Pack_and_Go_an_Assembly_Example_CSharp.htm"
+  },
+  {
+   "title": "Pack and Go an Assembly (VB.NET)",
+   "href": "Pack_and_Go_an_Assembly_Example_VBNET.htm"
+  },
+  {
+   "title": "Pack and Go an Assembly (VBA)",
+   "href": "Pack_and_Go_an_Assembly_Example_VB.htm"
+  },
+  {
+   "title": "Add and Remove Files from Pack and Go (C#)",
+   "href": "Add_and_Remove_Files_from_Pack_and_Go_Example_CSharp.htm"
+  },
+  {
+   "title": "Add and Remove Files from Pack and Go (VB.NET)",
+   "href": "Add_and_Remove_Files_from_Pack_and_Go_Example_VBNET.htm"
+  },
+  {
+   "title": "Add and Remove Files from Pack and Go (VBA)",
+   "href": "Add_and_Remove_Files_from_Pack_and_Go_Example_VB.htm"
+  },
+  {
+   "title": "Pack and Go Part and Linked Equation (C#)",
+   "href": "Pack_and_Go_Part_and_Linked_Equation_Example_CSharp.htm"
+  },
+  {
+   "title": "Pack and Go Part and Linked Equation (VB.NET)",
+   "href": "Pack_and_Go_Part_and_Linked_Equation_Example_vbnet.htm"
+  },
+  {
+   "title": "Pack and Go Part and Linked Equation (VBA)",
+   "href": "Pack_and_Go_Part_and_Linked_Equation_Example_vb.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IModelDocExtension.GetPackAndGo"
+ ]
 }

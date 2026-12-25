@@ -1,17 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DMouseEvents_MouseMBtnDownNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the middle-mouse button is pressed down.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DMouseEvents_MouseMBtnDownNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DMouseEvents_MouseMBtnDownNotifyEventHandler",
+ "description": "Fired when the middle-mouse button is pressed down.",
+ "signature": "public delegate System.Int32 DMouseEvents_MouseMBtnDownNotifyEventHandler(System.Int32 X, System.Int32 Y, System.Int32 WParam)",
+ "parameters": [
+  {
+   "name": "X",
+   "type": "System.Int32",
+   "description": "x coordinate of the pointer in the window space"
   },
-  "title": "DMouseEvents_MouseMBtnDownNotifyEventHandler",
-  "description": "Fired when the middle-mouse button is pressed down.",
-  "common_members": []
+  {
+   "name": "Y",
+   "type": "System.Int32",
+   "description": "y coordinate of the pointer in the window space"
+  },
+  {
+   "name": "WParam",
+   "type": "System.Int32",
+   "description": "Data about the state of the keyboard at the time the event was sent; see MSDN for details on how to decode this data"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swMouseMBtnDownNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

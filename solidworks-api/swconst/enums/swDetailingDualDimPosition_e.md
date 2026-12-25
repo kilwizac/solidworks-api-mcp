@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingDualDimPosition_e
-description: Detailing dual dimension positions.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swDetailingDualDimPosition_e

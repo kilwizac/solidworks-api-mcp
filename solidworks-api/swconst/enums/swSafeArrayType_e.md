@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSafeArrayType_e
-description: SafeArray types.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swSafeArrayType_e

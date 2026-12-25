@@ -1,35 +1,49 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IHoleTable",
-    "inherits": null,
-    "description": "Allows access to a hole table feature in a drawing document.",
-    "member_count": 19,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": [
-      "AddHole",
-      "AssignTagPrefix",
-      "CombineSameSize",
-      "CombineTags",
-      "DatumOrigin",
-      "EnableUpdate",
-      "GetFeature",
-      "GetHoleLocationPrecision"
-    ]
-  },
-  "title": "IHoleTable",
-  "description": "Allows access to a hole table feature in a drawing document.",
-  "common_members": [
-    "AddHole",
-    "AssignTagPrefix",
-    "CombineSameSize",
-    "CombineTags",
-    "DatumOrigin",
-    "EnableUpdate",
-    "GetFeature",
-    "GetHoleLocationPrecision"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IHoleTable",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "drawings"
   ]
+ },
+ "title": "IHoleTable",
+ "description": "Allows access to a hole table feature in a drawing document.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Hide or Show First Column in Hole Table (C#)",
+   "href": "Hide_or_Show_First_Column_in_Hole_Table_Example_CSharp.htm"
+  },
+  {
+   "title": "Hide or Show First Column in Hole Table (VB.NET)",
+   "href": "Hide_or_Show_First_Column_in_Hole_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Hide or Show First Column in Hole Table (VBA)",
+   "href": "Hide_or_Show_First_Column_in_Hole_Table_Example_VB.htm"
+  },
+  {
+   "title": "Get Labels of Datum Origin (C#)",
+   "href": "Get_Labels_of_Datum_Origin_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Labels of Datum Origin (VB.NET)",
+   "href": "Get_Labels_of_Datum_Origin_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Labels of Datum Origin (VBA)",
+   "href": "Get_Labels_of_Datum_Origin_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IHoleTableAnnotation",
+  "ITableAnnotation"
+ ],
+ "accessors": [
+  "IDatumOrigin.Table",
+  "IHoleTableAnnotation.HoleTable"
+ ]
 }

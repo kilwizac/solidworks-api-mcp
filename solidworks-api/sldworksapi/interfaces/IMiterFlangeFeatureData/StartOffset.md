@@ -3,25 +3,11 @@ type: property
 interface: IMiterFlangeFeatureData
 member: StartOffset
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IMiterFlangeFeatureData.EndOffset
-keywords:
-  - startoffset
-  - imiterflangefeaturedata
-  - miter
-  - flange
-  - feature
-  - data
-  - start
-  - offset
-  - double
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # IMiterFlangeFeatureData.StartOffset
@@ -33,13 +19,14 @@ Gets or sets the start offset for this miter flange.
 ```csharp
 System.Double StartOffset {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Start offset for this miter flange
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## See Also
 

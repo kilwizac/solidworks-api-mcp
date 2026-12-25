@@ -3,25 +3,10 @@ type: property
 interface: IAdvancedHoleFeatureData
 member: FarSideElementsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - farsideelementscount
-  - iadvancedholefeaturedata
-  - advanced
-  - hole
-  - feature
-  - data
-  - far
-  - side
-  - elements
-  - count
-  - int32
+since_version: 2018 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -34,14 +19,15 @@ Gets the number of far side hole elements in this Advanced Hole.
 ```csharp
 System.Int32 FarSideElementsCount {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of far side hole elements
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IAdvancedHoleFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleFeatureData)
+- [IAdvancedHoleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleFeatureData.html)

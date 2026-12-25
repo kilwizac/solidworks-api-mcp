@@ -3,23 +3,10 @@ type: property
 interface: IStructureSystemMemberProfile
 member: ProfileAlignmentObjectType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - profilealignmentobjecttype
-  - istructuresystemmemberprofile
-  - structure
-  - member
-  - profile
-  - alignment
-  - object
-  - type
-  - int32
+since_version: 2022 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -32,10 +19,18 @@ Gets the type of profile alignment entity.
 ```csharp
 System.Int32 ProfileAlignmentObjectType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Profile alignment object type as defined by swSelectType_e : swSelDATUMPLANES swSelDATUMAXES swSelDATUMLINES swSelFACES swSelEDGES swSelSKETCHSEGS swSelSURFACEBODIES
+Profile alignment object type as defined by swSelectType_e:
+- swSelDATUMPLANES
+- swSelDATUMAXES
+- swSelDATUMLINES
+- swSelFACES
+- swSelEDGES
+- swSelSKETCHSEGS
+- swSelSURFACEBODIES
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

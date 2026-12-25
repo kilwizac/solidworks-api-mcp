@@ -1,17 +1,14 @@
 ---
 type: enum
 name: swCADFamilyCfgOptions_e
-description: SOLIDWORKS Design Augmented family configuration options. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCADFamilyCfgOptions_e
 
-SOLIDWORKS Design Augmented family configuration options. Bitmask.
+SOLIDWORKS Design connected to the 3DEXPERIENCE platform family configuration options. Bitmask.
 
 ## Values
 

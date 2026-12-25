@@ -3,29 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: UseDefaultBendAllowance
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.GetCustomBendAllowance
-  - IEdgeFlangeFeatureData.SetCustomBendAllowance
-keywords:
-  - bend
-  - allowance
-  - usedefaultbendallowance
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - use
-  - default
-  - boolean
-readonly: null
+since_version: 2003 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.UseDefaultBendAllowance
@@ -37,9 +19,6 @@ Gets or sets whether to use the default bend allowance for this edge flange.
 ```csharp
 System.Boolean UseDefaultBendAllowance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,9 +28,13 @@ True uses the default bend allowance (default), false uses a custom bend allowan
 
 If this property is set to true, then the default KFactor is 0.5.
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
 
 ## See Also
 

@@ -3,21 +3,10 @@ type: property
 interface: ISketchContour
 member: Sketch
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - sketch
-  - see
-  - also
-  - isketch
-  - contours
-  - isketchcontour
-  - contour
+since_version: 2003 SP0
+categories: [sketches]
 readonly: true
 ---
 
@@ -30,10 +19,11 @@ Gets the sketch for this sketch contour.
 ```csharp
 Sketch Sketch {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

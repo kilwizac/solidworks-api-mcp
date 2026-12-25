@@ -3,26 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertObject
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDocExtension.InsertObjectFromFile
-keywords:
-  - microsoft
-  - object
-  - dialog
-  - insertobject
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.InsertObject
@@ -34,13 +18,10 @@ Activates the Microsoft Insert Object dialog.
 ```csharp
 void InsertObject()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

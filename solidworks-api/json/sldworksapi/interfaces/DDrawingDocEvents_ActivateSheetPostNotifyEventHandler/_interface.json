@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_ActivateSheetPostNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program after activating the drawing sheet.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_ActivateSheetPostNotifyEventHandler",
-  "description": "Notifies the user program after activating the drawing sheet.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_ActivateSheetPostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2013 SP0",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_ActivateSheetPostNotifyEventHandler",
+ "description": "Notifies the user program after activating the drawing sheet.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_ActivateSheetPostNotifyEventHandler(System.String SheetName)",
+ "parameters": [
+  {
+   "name": "SheetName",
+   "type": "System.String",
+   "description": "Name of the drawing sheet"
+  }
+ ],
+ "returns": "",
+ "remarks": "This event only fires when a drawing sheet is interactively activated in the SOLIDWORKS Design user interface; this event does not fire when a sheet is activated via an API call.\n\nIf developing a C++ application, use swDrawingActivateSheetPostNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notification When Activating a Sheet (VBA)",
+   "href": "Fire_Notification_When_Sheet_is_Activated_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

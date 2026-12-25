@@ -3,26 +3,11 @@ type: property
 interface: ICallout
 member: MultipleLeaders
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - multipleleaders
-  - icallout
-  - callout
-  - multiple
-  - leaders
-  - boolean
-  - create
-  - multi
-  - row
-  - callouts
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [ui]
+readonly: false
 ---
 
 # ICallout.MultipleLeaders
@@ -34,14 +19,15 @@ Gets or sets the display of multiple leaders for this callout.
 ```csharp
 System.Boolean MultipleLeaders {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to display multiple leaders, false to not
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Create Multi-row Callouts (VBA) (Create_Multi-row_Callouts_Example_VB.htm)
+- [Create Multi-row Callouts (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Multi-row_Callouts_Example_VB.htm)

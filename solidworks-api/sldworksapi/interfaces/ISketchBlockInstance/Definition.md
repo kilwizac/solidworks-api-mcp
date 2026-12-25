@@ -3,29 +3,11 @@ type: property
 interface: ISketchBlockInstance
 member: Definition
 returns: SketchBlockDefinition
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - definitions
-  - definition
-  - sketch
-  - block
-  - instance
-  - part
-  - assembly
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchBlockInstance.Definition
@@ -37,14 +19,15 @@ Gets or sets the block definition for this block instance.
 ```csharp
 SketchBlockDefinition Definition {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Block definition for this block instance
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get Block Instance in Part or Assembly (VBA) (Get_Block_Instance_in_Part_or_Assembly_Example_VB.htm)
+- [Get Block Instance in Part or Assembly (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Block_Instance_in_Part_or_Assembly_Example_VB.htm)

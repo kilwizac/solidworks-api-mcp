@@ -3,25 +3,11 @@ type: property
 interface: IAdvancedHoleElementData
 member: BlindDepth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IStraightTapElementData.Equation
-keywords:
-  - blinddepth
-  - iadvancedholeelementdata
-  - advanced
-  - hole
-  - element
-  - data
-  - blind
-  - depth
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IAdvancedHoleElementData.BlindDepth
@@ -33,9 +19,6 @@ Gets or sets the depth for the blind end condition of this Advanced Hole element
 ```csharp
 System.Double BlindDepth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,20 +26,18 @@ Blind depth
 
 ## Remarks
 
-This property is valid only if
-IAdvancedHoleFeatureData::UseBaselineDimensions
-is set to false,
-IAdvancedHoleElementData::EndCondition
-is set to
-swEndConditions_e
-.swEndCondBlind, and the hole element's corresponding override property is set to true:
-ICounterboreElementData::EndConditionOverride
-ICountersinkElementData::EndConditionOverride
-ITaperedTapElementData::EndConditionOverride
+This property is valid only if IAdvancedHoleFeatureData::UseBaselineDimensions is set to false, IAdvancedHoleElementData::EndCondition is set to swEndConditions_e.swEndCondBlind, and the hole element's corresponding override property is set to true:
+- ICounterboreElementData::EndConditionOverride
+- ICountersinkElementData::EndConditionOverride
+- ITaperedTapElementData::EndConditionOverride
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IAdvancedHoleElementData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleElementData)
+- [IAdvancedHoleElementData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleElementData.html)
 
 ## See Also
 

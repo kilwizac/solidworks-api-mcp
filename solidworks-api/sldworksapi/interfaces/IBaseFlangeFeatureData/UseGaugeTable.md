@@ -3,43 +3,11 @@ type: property
 interface: IBaseFlangeFeatureData
 member: UseGaugeTable
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBaseFlangeFeatureData.GaugeTablePath
-  - IBaseFlangeFeatureData.GetTableRadii
-  - IBaseFlangeFeatureData.GetTableRadiiCount
-  - IBaseFlangeFeatureData.GetTableThicknesses
-  - IBaseFlangeFeatureData.GetTableThicknessesCount
-  - IBaseFlangeFeatureData.IGetTableRadii
-  - IBaseFlangeFeatureData.IGetTableThicknesses
-  - IBaseFlangeFeatureData.KFactor
-  - IBaseFlangeFeatureData.OverrideKFactor
-  - IBaseFlangeFeatureData.OverrideRadius
-  - IBaseFlangeFeatureData.OverrideThickness
-  - IBaseFlangeFeatureData.TableKFactor
-  - IBaseFlangeFeatureData.TableRadius
-  - IBaseFlangeFeatureData.TableThickness
-  - IBaseFlangeFeatureData.ThicknessTableName
-keywords:
-  - usegaugetable
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - use
-  - gauge
-  - table
-  - boolean
-  - create
-  - using
-  - vba
-readonly: null
+since_version: 2008 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBaseFlangeFeatureData.UseGaugeTable
@@ -51,32 +19,33 @@ Gets or sets whether to use a gauge table for this base flange feature.
 ```csharp
 System.Boolean UseGaugeTable {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to use a gauge table, false to not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Create Base-Flange Feature Using Gauge Table (VBA) (Create_Base-Flange_Feature_Using_Gauge_Table_Example_VB.htm)
+- [Create Base-Flange Feature Using Gauge Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Base-Flange_Feature_Using_Gauge_Table_Example_VB.htm)
 
 ## See Also
 
-- `IBaseFlangeFeatureData.GaugeTablePath`
 - `IBaseFlangeFeatureData.GetTableRadii`
+- `IBaseFlangeFeatureData.IGetTableRadii`
 - `IBaseFlangeFeatureData.GetTableRadiiCount`
 - `IBaseFlangeFeatureData.GetTableThicknesses`
-- `IBaseFlangeFeatureData.GetTableThicknessesCount`
-- `IBaseFlangeFeatureData.IGetTableRadii`
 - `IBaseFlangeFeatureData.IGetTableThicknesses`
+- `IBaseFlangeFeatureData.GetTableThicknessesCount`
+- `IBaseFlangeFeatureData.GaugeTablePath`
 - `IBaseFlangeFeatureData.KFactor`
 - `IBaseFlangeFeatureData.OverrideKFactor`
 - `IBaseFlangeFeatureData.OverrideRadius`
 - `IBaseFlangeFeatureData.OverrideThickness`
 - `IBaseFlangeFeatureData.TableKFactor`
-- `IBaseFlangeFeatureData.TableRadius`
 - `IBaseFlangeFeatureData.TableThickness`
 - `IBaseFlangeFeatureData.ThicknessTableName`
+- `IBaseFlangeFeatureData.TableRadius`

@@ -1,64 +1,38 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IEnvironment",
-    "member": "GetIsBound",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "SymId",
-        "type": "System.String",
-        "description": "Name of the geometric tolerance symbol formatted as: < LibraryName-SymbolName > where LibraryName and SymbolName are in the SOLIDWORKS text file C:\\ProgramData\\SolidWorks\\SolidWorks 20 nn \\ lang \\ english\\gtol.sym . NOTE : You must include the right- and left-angle brackets and separate LibraryName and SymbolName with a hyphen; for example, <MOD-DEG>."
-      },
-      {
-        "name": "Retval",
-        "type": "System.Boolean",
-        "description": "True if the geometric tolerance symbol is bound, false if not"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [],
-    "keywords": [
-      "getisbound",
-      "ienvironment",
-      "environment",
-      "bound",
-      "sym",
-      "id",
-      "string",
-      "retval",
-      "boolean",
-      "void"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IEnvironment",
+  "member": "GetIsBound",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2017 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IEnvironment.GetIsBound",
+ "description": "Gets whether the specified geometric tolerance symbol is bound.",
+ "signature": "void GetIsBound(System.String SymId, out System.Boolean Retval)",
+ "parameters": [
+  {
+   "name": "SymId",
+   "type": "System.String",
+   "description": "Name of the geometric tolerance symbol formatted as:\n\n<LibraryName-SymbolName>\n\nwhere LibraryName and SymbolName are in the SOLIDWORKS text file C:\\ProgramData\\SolidWorks\\SolidWorks 20nn\\lang\\english\\gtol.sym.\n\nNOTE: You must include the right- and left-angle brackets and separate LibraryName and SymbolName with a hyphen; for example, <MOD-DEG>."
   },
-  "title": "IEnvironment.GetIsBound",
-  "description": "Gets whether the specified geometric tolerance symbol is bound.",
-  "signature": "void GetIsBound( \n   System.String\nSymId\n,\n   out System.Boolean\nRetval\n)",
-  "parameters": [
-    {
-      "name": "SymId",
-      "type": "System.String",
-      "description": "Name of the geometric tolerance symbol formatted as: < LibraryName-SymbolName > where LibraryName and SymbolName are in the SOLIDWORKS text file C:\\ProgramData\\SolidWorks\\SolidWorks 20 nn \\ lang \\ english\\gtol.sym . NOTE : You must include the right- and left-angle brackets and separate LibraryName and SymbolName with a hyphen; for example, <MOD-DEG>."
-    },
-    {
-      "name": "Retval",
-      "type": "System.Boolean",
-      "description": "True if the geometric tolerance symbol is bound, false if not"
-    }
-  ],
-  "returns": "",
-  "remarks": "Bound controls the horizontal spacing of a geometric tolerance symbol within a row of text in notes and dimensions.",
-  "examples": [
-    {
-      "title": "IEnvironment",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEnvironment",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+  {
+   "name": "Retval",
+   "type": "System.Boolean",
+   "description": "True if the geometric tolerance symbol is bound, false if not"
+  }
+ ],
+ "returns": "",
+ "remarks": "Bound controls the horizontal spacing of a geometric tolerance symbol within a row of text in notes and dimensions.",
+ "examples": [
+  {
+   "title": "IEnvironment",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEnvironment.html"
+  }
+ ],
+ "related": []
 }

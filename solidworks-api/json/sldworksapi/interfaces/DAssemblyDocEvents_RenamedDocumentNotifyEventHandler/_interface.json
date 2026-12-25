@@ -1,17 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_RenamedDocumentNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when saving an assembly document in which a renamed component file is referenced by other assembly documents.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_RenamedDocumentNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2016 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_RenamedDocumentNotifyEventHandler",
+ "description": "Fired when saving an assembly document in which a renamed component file is referenced by other assembly documents.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_RenamedDocumentNotifyEventHandler(ref System.Object RenamedDocumentInterface)",
+ "parameters": [
+  {
+   "name": "RenamedDocumentInterface",
+   "type": "System.Object",
+   "description": "RenamedDocumentReferences object"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyRenamedDocumentNotify to register for this notification.\n\n| To... | Use... |\n|---|---|\n| Rename a component file | IModelDocExtension::RenameDocument |\n| Get whether an assembly document has renamed components | IModelDocExtension::HasRenamedDocuments |",
+ "examples": [
+  {
+   "title": "Rename Component and Update References (C#)",
+   "href": "Rename_Component_and_Update_References_Example_CSharp.htm"
   },
-  "title": "DAssemblyDocEvents_RenamedDocumentNotifyEventHandler",
-  "description": "Fired when saving an assembly document in which a renamed component file is referenced by other assembly documents.",
-  "common_members": []
+  {
+   "title": "Rename Component and Update References (VB.NET)",
+   "href": "Rename_Component_and_Update_References_Example_VBNET.htm"
+  },
+  {
+   "title": "Rename Component and Update References (VBA)",
+   "href": "Rename_Component_and_Update_References_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

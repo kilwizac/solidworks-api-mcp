@@ -3,21 +3,11 @@ type: property
 interface: IHelixFeatureData
 member: Taper
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - taper
-  - ihelixfeaturedata
-  - helix
-  - feature
-  - data
-  - boolean
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IHelixFeatureData.Taper
@@ -29,10 +19,11 @@ Gets or sets whether this constant-pitch helix feature is tapered.
 ```csharp
 System.Boolean Taper {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if helix is tapered, false if not tapered
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

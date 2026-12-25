@@ -3,57 +3,29 @@ import path from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { repairEntry } from "../scripts/repair_enums";
+import corrections from "../scripts/convert/enum_corrections.json" with { type: "json" };
 import { DataStore, SolidWorksTools, resolve_data_root } from "../server/solidworks_mcp_server";
 
 const root = resolve_data_root(undefined);
 
-describe("repairEntry", () => {
-  const repair = (value: string, description: string, enumName = "swAny_e", member = "swAny") =>
-    repairEntry(enumName, { member, value, description });
-
-  it("recovers hexadecimal values that were cut off at the x", () => {
-    expect(repair("0", "x2000; Opens it")).toMatchObject({ value: "8192", description: "Opens it" });
-    expect(repair("0", "x4 or 4")).toMatchObject({ value: "4", description: "" });
-    expect(repair("0", "x1004 or 4100 = Bitmask")).toMatchObject({ value: "4100", description: "Bitmask" });
-  });
-
-  it("trusts the hexadecimal number where the two disagree", () => {
-    expect(repair("10", "or 0x10")).toMatchObject({ value: "16", description: "" });
-    expect(repair("8", "or 0x8; Not checked")).toMatchObject({ value: "8", description: "Not checked" });
-  });
-
-  it("leaves ordinary entries alone, apart from stray separators", () => {
-    expect(repair("1", "= Family member")).toMatchObject({ value: "1", description: "Family member" });
-    expect(repair("0", "xCAD document")).toMatchObject({ value: "0", description: "xCAD document" });
-    expect(repair("", "Not used.")).toMatchObject({ value: "", description: "Not used." });
-  });
-
-  it("corrects published numbers that differ from the type library, once", () => {
-    const fixed = repair("1", "", "swHemPositionTypes_e", "swHemPositionTypeInside");
-    expect(fixed.value).toBe("0");
-    expect(fixed.description).toContain("The help page says 1");
-    expect(repairEntry("swHemPositionTypes_e", fixed)).toEqual(fixed);
-  });
-});
-
 describe.skipIf(!fs.existsSync(root))("the corpus", () => {
   const tools = new SolidWorksTools(new DataStore(root));
-  const enumDirectory = path.join(root, "json", "swconst", "enums");
-  const enums = fs.readdirSync(enumDirectory).map((name) => ({
-    name: name.slice(0, -".json".length),
-    values: JSON.parse(fs.readFileSync(path.join(enumDirectory, name), "utf8")).values as Array<{
+  const enums = fs.globSync("json/*/enums/*.json", { cwd: root }).map((file) => ({
+    name: path.basename(file, ".json"),
+    values: JSON.parse(fs.readFileSync(path.join(root, file), "utf8")).values as Array<{
       member: string;
       value: string;
       description: string;
     }>,
   }));
 
-  it("has only repaired enum pages", () => {
-    const damaged = enums.flatMap(({ name, values }) =>
-      values.filter((entry) => JSON.stringify(repairEntry(name, entry)) !== JSON.stringify(entry)),
+  it("has the numbers of the type library where the help pages get them wrong", () => {
+    const stated = new Map(enums.flatMap(({ name, values }) => values.map(({ member, value }) => [`${name}.${member}`, value])));
+    const wrong = Object.entries(corrections as unknown as Record<string, Record<string, [string, string]>>).flatMap(
+      ([name, members]) =>
+        Object.entries(members).filter(([member, [, correct]]) => stated.get(`${name}.${member}`) !== correct),
     );
-    expect(damaged).toEqual([]);
+    expect(wrong).toEqual([]);
   });
 
   it("gives enum values as whole numbers or not at all", () => {
@@ -61,12 +33,20 @@ describe.skipIf(!fs.existsSync(root))("the corpus", () => {
     expect(odd).toEqual([]);
   });
 
-  it("states the same enum values in both formats", () => {
+  it("states the same enum values in both formats, but for line breaks in descriptions", () => {
     for (const { name } of enums) {
       const read = (format: string) =>
-        tools.get_enum_values({ enum: name, limit: 1000, format }).values;
+        (tools.get_enum_values({ enum: name, limit: 5000, format }).values as Array<{ description: string }>).map(
+          (value) => ({ ...value, description: value.description.replace(/\s+/g, " ") }),
+        );
       expect(read("markdown"), name).toEqual(read("json"));
     }
+  });
+
+  it("has no two files that are one on Windows and macOS", () => {
+    const files = fs.readdirSync(root, { recursive: true }).map((file) => String(file).toLowerCase());
+    const seen = new Set<string>();
+    expect(files.filter((file) => seen.size === seen.add(file).size)).toEqual([]);
   });
 
   it("has the option flags of GetOpenFileName2", () => {

@@ -3,33 +3,10 @@ type: method
 interface: IFeatureManager
 member: InsertLiveSectionPlane
 returns: Feature
-parameters:
-  -
-    name: Type
-    type: System.Int16
-    description: Not used. Specify any integer value.
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.MoveRotateLiveSectionPlane
-keywords:
-  - live
-  - section
-  - planes
-  - see
-  - also
-  - irefplane
-  - insertlivesectionplane
-  - ifeaturemanager
-  - feature
-  - manager
-  - insert
-  - plane
-  - type
-  - int16
+since_version: 2009 SP0
+categories: [features]
 ---
 
 # IFeatureManager.InsertLiveSectionPlane
@@ -39,11 +16,9 @@ Inserts a Live Section Plane using the selected plane or planar face.
 ## Signature
 
 ```csharp
-Feature InsertLiveSectionPlane( 
-   System.Int16
-Type
-)
+Feature InsertLiveSectionPlane(System.Int16 Type)
 ```
+
 ## Parameters
 
 - `Type` (System.Int16): Not used. Specify any integer value.
@@ -51,6 +26,10 @@ Type
 ## Return Value
 
 Feature
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

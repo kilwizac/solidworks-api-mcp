@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInterfaceBrightnessColor_e
-description: Background colors.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swInterfaceBrightnessColor_e
@@ -26,3 +23,7 @@ Background colors.
 | `swIBColor_EnabledTextColor` | 1 | Color of text when text is enabled |
 | `swIBColor_FeatureMgrBkgnd` | 0 | Background color is the same as the FeatureManager design tree's background color |
 | `swIBColor_InactiveTabColor` | 4 | Color of a tab's fill area when the tab is inactive |
+
+## Remarks
+
+If you want your add-in to use the same colors for your buttons as used by the SOLIDWORKS CommandManager buttons, then you can query and use these values.

@@ -3,26 +3,11 @@ type: property
 interface: IWidthMateFeatureData
 member: PercentDistanceFromEnd
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - percentdistancefromend
-  - iwidthmatefeaturedata
-  - width
-  - mate
-  - feature
-  - data
-  - percent
-  - distance
-  - end
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IWidthMateFeatureData.PercentDistanceFromEnd
@@ -34,9 +19,6 @@ Gets or sets the percentage of distance from the end of this width mate.
 ```csharp
 System.Double PercentDistanceFromEnd {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,8 +26,8 @@ Percentage of distance from the end
 
 ## Remarks
 
-This property is valid only if
-IWidthMateFeatureData::ConstraintType
-is set to
-swMateWidthOptions_e
-.swMateWidth_Percent.
+This property is valid only if IWidthMateFeatureData::ConstraintType is set to swMateWidthOptions_e.swMateWidth_Percent.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later

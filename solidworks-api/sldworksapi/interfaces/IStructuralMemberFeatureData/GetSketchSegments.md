@@ -3,33 +3,10 @@ type: method
 interface: IStructuralMemberFeatureData
 member: GetSketchSegments
 returns: System.Object
-parameters:
-  -
-    name: PBodyIn
-    type: Body2
-    description: IBody2 whose path sketch segments to get
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - getsketchsegments
-  - istructuralmemberfeaturedata
-  - structural
-  - member
-  - feature
-  - data
-  - sketch
-  - segments
-  - body
-  - body2
-  - object
-  - vba
-  - vb
-  - net
+since_version: 2015 SP0
+categories: [features, sketches]
 ---
 
 # IStructuralMemberFeatureData.GetSketchSegments
@@ -39,21 +16,23 @@ Gets the sketch segments that define the path of the specified structural member
 ## Signature
 
 ```csharp
-System.Object GetSketchSegments( 
-   Body2
-PBodyIn
-)
+System.Object GetSketchSegments(Body2 PBodyIn)
 ```
+
 ## Parameters
 
 - `PBodyIn` (Body2): IBody2 whose path sketch segments to get
 
 ## Return Value
 
-Array of ISketchSegment s
+Array of ISketchSegments
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- Get Structural Member Body Sketch Segments (VBA) (Get_Structural_Member_Body_Sketch_Segments_Example_VB.htm)
-- Get Structural Member Body Sketch Segments (VB.NET) (Get_Structural_Member_Body_Sketch_Segments_Example_VBNET.htm)
-- Get Structural Member Body Sketch Segments (C#) (Get_Structural_Member_Body_Sketch_Segments_Example_CSharp.htm)
+- [Get Structural Member Body Sketch Segments (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Structural_Member_Body_Sketch_Segments_Example_VB.htm)
+- [Get Structural Member Body Sketch Segments (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Structural_Member_Body_Sketch_Segments_Example_VBNET.htm)
+- [Get Structural Member Body Sketch Segments (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Structural_Member_Body_Sketch_Segments_Example_CSharp.htm)

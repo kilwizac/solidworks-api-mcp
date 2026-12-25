@@ -1,53 +1,35 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IExplodeStep",
-    "member": "ExplodeStepType",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "assemblies"
-    ],
-    "related": [
-      "IExplodeStep.DivergeDirection",
-      "IExplodeStep.DivergeFromAxis",
-      "IExplodeStep.ReverseRotationDirection",
-      "IExplodeStep.ReverseTranslationDirection",
-      "IExplodeStep.RotateAboutEachComponentOrigin",
-      "IExplodeStep.RotationAngle"
-    ],
-    "keywords": [
-      "explodesteptype",
-      "iexplodestep",
-      "explode",
-      "step",
-      "type",
-      "int32"
-    ],
-    "readonly": true
-  },
-  "title": "IExplodeStep.ExplodeStepType",
-  "description": "Gets the type of this explode step.",
-  "signature": "System.Int32 ExplodeStepType {get;}",
-  "parameters": [],
-  "returns": "Explode step type as defined in swAssemblyExplodeStepType_e",
-  "remarks": "",
-  "examples": [
-    {
-      "title": "IExplodeStep",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IExplodeStep",
+  "member": "ExplodeStepType",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "assemblies"
   ],
-  "related": [
-    "IExplodeStep.DivergeDirection",
-    "IExplodeStep.DivergeFromAxis",
-    "IExplodeStep.ReverseRotationDirection",
-    "IExplodeStep.ReverseTranslationDirection",
-    "IExplodeStep.RotateAboutEachComponentOrigin",
-    "IExplodeStep.RotationAngle"
-  ]
+  "readonly": true
+ },
+ "title": "IExplodeStep.ExplodeStepType",
+ "description": "Gets the type of this explode step.",
+ "signature": "System.Int32 ExplodeStepType {get;}",
+ "parameters": [],
+ "returns": "Explode step type as defined in swAssemblyExplodeStepType_e",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "IExplodeStep",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep.html"
+  }
+ ],
+ "related": [
+  "IExplodeStep.DivergeDirection",
+  "IExplodeStep.DivergeFromAxis",
+  "IExplodeStep.ReverseRotationDirection",
+  "IExplodeStep.ReverseTranslationDirection",
+  "IExplodeStep.RotateAboutEachComponentOrigin",
+  "IExplodeStep.RotationAngle"
+ ]
 }

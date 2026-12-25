@@ -1,78 +1,38 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IFeatureManager",
-    "member": "MoveToFolder",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "MoveToFeat",
-        "type": "System.String",
-        "description": "Folder to which to move feature"
-      },
-      {
-        "name": "MoveFromFeat",
-        "type": "System.String",
-        "description": "Folder from which to move feature"
-      },
-      {
-        "name": "IsFolder",
-        "type": "System.Boolean",
-        "description": "True if feature is a folder, false if a feature"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "folders",
-      "move",
-      "solid",
-      "bodies",
-      "features",
-      "featuremanager",
-      "design",
-      "tree",
-      "see",
-      "also",
-      "ifeaturemanager",
-      "ifeatmgrview",
-      "interfaces",
-      "movetofolder",
-      "feature",
-      "manager",
-      "folder",
-      "feat",
-      "string",
-      "boolean"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IFeatureManager",
+  "member": "MoveToFolder",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IFeatureManager.MoveToFolder",
+ "description": "Moves the selected feature or folder in the Solid Bodies Feature Manager design tree structure to the specified folder in the Solid Bodies Feature Manager design tree structure.",
+ "signature": "System.Boolean MoveToFolder(System.String MoveToFeat, System.String MoveFromFeat, System.Boolean IsFolder)",
+ "parameters": [
+  {
+   "name": "MoveToFeat",
+   "type": "System.String",
+   "description": "Folder to which to move feature"
   },
-  "title": "IFeatureManager.MoveToFolder",
-  "description": "Moves the selected feature or folder in the Solid Bodies Feature Manager design tree structure to the specified folder in the Solid Bodies Feature Manager design tree structure.",
-  "signature": "System.Boolean MoveToFolder( \n   System.String\nMoveToFeat\n,\n   System.String\nMoveFromFeat\n,\n   System.Boolean\nIsFolder\n)",
-  "parameters": [
-    {
-      "name": "MoveToFeat",
-      "type": "System.String",
-      "description": "Folder to which to move feature"
-    },
-    {
-      "name": "MoveFromFeat",
-      "type": "System.String",
-      "description": "Folder from which to move feature"
-    },
-    {
-      "name": "IsFolder",
-      "type": "System.Boolean",
-      "description": "True if feature is a folder, false if a feature"
-    }
-  ],
-  "returns": "True if feature is moved, false if not",
-  "remarks": "This method is specific to the\nSolid Bodies\nfolder only; it does not work for components.",
-  "examples": [],
-  "related": []
+  {
+   "name": "MoveFromFeat",
+   "type": "System.String",
+   "description": "Folder from which to move feature"
+  },
+  {
+   "name": "IsFolder",
+   "type": "System.Boolean",
+   "description": "True if feature is a folder, false if a feature"
+  }
+ ],
+ "returns": "True if feature is moved, false if not",
+ "remarks": "This method is specific to the Solid Bodies folder only; it does not work for components.",
+ "examples": [],
+ "related": []
 }

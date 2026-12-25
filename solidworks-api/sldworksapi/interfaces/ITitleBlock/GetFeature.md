@@ -3,20 +3,10 @@ type: method
 interface: ITitleBlock
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - getfeature
-  - ititleblock
-  - title
-  - block
-  - feature
+since_version: 2009 SP0
+categories: [drawings, features]
 ---
 
 # ITitleBlock.GetFeature
@@ -28,10 +18,11 @@ Gets the feature for this title block.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Feature
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

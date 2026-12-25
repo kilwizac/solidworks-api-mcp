@@ -3,22 +3,10 @@ type: method
 interface: IMidSurface
 member: GetFacePairCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - getfacepaircount
-  - imidsurface
-  - mid
-  - surface
-  - face
-  - pair
-  - count
-  - int32
+categories: [geometry]
 ---
 
 # IMidSurface.GetFacePairCount
@@ -30,10 +18,3 @@ Obsolete. Superseded by IMidSurface2::GetFacePairCount.
 ```csharp
 System.Int32 GetFacePairCount()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

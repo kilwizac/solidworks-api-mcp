@@ -1,35 +1,44 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchRegion",
-    "inherits": null,
-    "description": "Provides access to sketch regions.",
-    "member_count": 8,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "DeSelect",
-      "GetEdges",
-      "GetEdgesCount",
-      "GetFirstLoop",
-      "IGetEdges",
-      "Select",
-      "Select2",
-      "Sketch"
-    ]
-  },
-  "title": "ISketchRegion",
-  "description": "Provides access to sketch regions.",
-  "common_members": [
-    "DeSelect",
-    "GetEdges",
-    "GetEdgesCount",
-    "GetFirstLoop",
-    "IGetEdges",
-    "Select",
-    "Select2",
-    "Sketch"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchRegion",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchRegion",
+ "description": "Provides access to sketch regions.",
+ "remarks": "Sketch regions are white space on a sketch bordered by sketch entities or portions of sketch entities basically forming a face.\n\nA centerline within a sketch creates sketch regions inside that sketch.",
+ "examples": [
+  {
+   "title": "Determine If Sketch Contour or Sketch Region (VBA)",
+   "href": "Determine_if_Sketch_Contour_or_Sketch_Region_Example_VB.htm"
+  },
+  {
+   "title": "Get Sketch Regions (VBA)",
+   "href": "Get_Sketch_Regions_Example_VB.htm"
+  },
+  {
+   "title": "Get Sketch Regions (VB.NET)",
+   "href": "Get_Sketch_Regions_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Sketch Regions (C#)",
+   "href": "Get_Sketch_Regions_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IExtrudeFeatureData2.Contours",
+  "IExtrudeFeatureData2.IGetContours",
+  "IRevolveFeatureData2.Contours",
+  "IRevolveFeatureData2.IGetContours",
+  "ISketch.GetSketchRegions",
+  "ISketch.IGetSketchRegions",
+  "ISplitLineFeatureData.Contours",
+  "ISplitLineFeatureData.IGetContours"
+ ]
 }

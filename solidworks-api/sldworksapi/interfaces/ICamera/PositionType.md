@@ -3,33 +3,11 @@ type: property
 interface: ICamera
 member: PositionType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.GetPosition
-  - ICamera.GetPositionCartesian
-  - ICamera.GetPositionEntity
-  - ICamera.GetPositionSpherical
-  - ICamera.LockCameraPosition
-  - ICamera.SetPositionCartesian
-  - ICamera.SetPositionEntity
-  - ICamera.SetPositionSpherical
-keywords:
-  - positiontype
-  - icamera
-  - camera
-  - position
-  - type
-  - int32
-  - turn
-  - cameras
-  - off
-  - vba
-readonly: null
+since_version: 2007 SP1
+categories: [features]
+readonly: false
 ---
 
 # ICamera.PositionType
@@ -41,17 +19,18 @@ Gets or sets the camera position type.
 ```csharp
 System.Int32 PositionType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Camera position type as defined in swCameraPositionType_e .
+Camera position type as defined in swCameraPositionType_e.
+
+## Availability
+
+SOLIDWORKS 2007 SP1 and later
 
 ## Examples
 
-- Turn Cameras On and Off (VBA) (Turn_Cameras_On_and_Off_Example_VB.htm)
+- [Turn Cameras On and Off (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Turn_Cameras_On_and_Off_Example_VB.htm)
 
 ## See Also
 
@@ -59,7 +38,7 @@ Camera position type as defined in swCameraPositionType_e .
 - `ICamera.GetPositionCartesian`
 - `ICamera.GetPositionEntity`
 - `ICamera.GetPositionSpherical`
-- `ICamera.LockCameraPosition`
 - `ICamera.SetPositionCartesian`
 - `ICamera.SetPositionEntity`
 - `ICamera.SetPositionSpherical`
+- `ICamera.LockCameraPosition`

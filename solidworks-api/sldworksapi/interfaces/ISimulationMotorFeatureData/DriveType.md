@@ -3,25 +3,11 @@ type: property
 interface: ISimulationMotorFeatureData
 member: DriveType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - drivetype
-  - isimulationmotorfeaturedata
-  - simulation
-  - motor
-  - feature
-  - data
-  - drive
-  - type
-  - int32
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationMotorFeatureData.DriveType
@@ -33,10 +19,11 @@ Sets the drive type of this motor feature.
 ```csharp
 System.Int32 DriveType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Drive type as defined in swSimulationMotorDriveType_e
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

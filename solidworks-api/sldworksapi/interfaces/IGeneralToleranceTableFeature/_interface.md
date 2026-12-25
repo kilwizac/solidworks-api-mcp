@@ -1,23 +1,36 @@
 ---
 type: interface
 interface: IGeneralToleranceTableFeature
-inherits: null
-description: Allows access to the general tolerance table feature.
-member_count: 2
 docset: sldworksapi
-categories:
-  - drawings
-  - features
-common_members:
-  - GetFeature
-  - GetTableAnnotations
+deprecated: false
+since_version: 2018 SP0
+categories: [drawings, features]
 ---
 
 # IGeneralToleranceTableFeature
 
 Allows access to the general tolerance table feature.
 
-## Common Members
+## Remarks
 
-- `GetFeature`
-- `GetTableAnnotations`
+You can access this object by calling:
+- ISelectionMgr::GetSelectedObject6 after selecting a general tolerance table feature in the Tables folder of the FeatureManager design tree
+
+- or -
+
+- IGeneralToleranceTableAnnotation::GeneralToleranceTableFeature
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
+## Examples
+
+- [Insert General Tolerance Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_General_Tolerance_Table_Example_VB.htm)
+- [Insert General Tolerance Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_General_Tolerance_Table_Example_VBNET.htm)
+- [Insert General Tolerance Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_General_Tolerance_Table_Example_CSharp.htm)
+
+## See Also
+
+- `IGeneralTableFeature`
+- `IModelDocExtension.InsertGeneralToleranceTableAnnotation`

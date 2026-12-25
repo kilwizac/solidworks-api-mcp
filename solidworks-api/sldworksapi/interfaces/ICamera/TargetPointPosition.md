@@ -3,25 +3,11 @@ type: property
 interface: ICamera
 member: TargetPointPosition
 returns: MathPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.GetTargetPointEntity
-  - ICamera.SetTargetPointEntity
-  - ICamera.TargetPointBySelection
-keywords:
-  - targetpointposition
-  - icamera
-  - camera
-  - target
-  - point
-  - position
-  - math
-readonly: null
+since_version: 2007 SP1
+categories: [features]
+readonly: false
 ---
 
 # ICamera.TargetPointPosition
@@ -33,13 +19,14 @@ Gets or sets the position of the target point.
 ```csharp
 MathPoint TargetPointPosition {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Position of target point
+
+## Availability
+
+SOLIDWORKS 2007 SP1 and later
 
 ## See Also
 

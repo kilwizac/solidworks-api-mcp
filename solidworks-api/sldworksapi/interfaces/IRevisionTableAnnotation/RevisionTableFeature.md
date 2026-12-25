@@ -3,21 +3,10 @@ type: property
 interface: IRevisionTableAnnotation
 member: RevisionTableFeature
 returns: RevisionTableFeature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-related: []
-keywords:
-  - revisiontablefeature
-  - irevisiontableannotation
-  - revision
-  - table
-  - annotation
-  - feature
+since_version: 2004 SP0
+categories: [dimensions, features]
 readonly: true
 ---
 
@@ -30,14 +19,15 @@ Gets the revision table for this revision table annotation.
 ```csharp
 RevisionTableFeature RevisionTableFeature {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Revision table
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- IRevisionTableAnnotation (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRevisionTableAnnotation)
+- [IRevisionTableAnnotation](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRevisionTableAnnotation.html)

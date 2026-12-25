@@ -3,26 +3,10 @@ type: method
 interface: ISketchPatternFeatureData
 member: GetReferencePointType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - ISketchPatternFeatureData.ReferencePoint
-keywords:
-  - getreferencepointtype
-  - isketchpatternfeaturedata
-  - sketch
-  - pattern
-  - feature
-  - data
-  - reference
-  - point
-  - type
-  - int32
+since_version: 2001 SP0
+categories: [features, sketches]
 ---
 
 # ISketchPatternFeatureData.GetReferencePointType
@@ -34,17 +18,22 @@ Gets the type of reference point for this sketch pattern feature.
 ```csharp
 System.Int32 GetReferencePointType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Type of reference point: -1 = centroid 0 = closed curve 1 = sketch point 2 = vertex
+Type of reference point:
+- -1 = centroid
+- 0 = closed curve
+- 1 = sketch point
+- 2 = vertex
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- ISketchPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData)
+- [ISketchPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData.html)
 
 ## See Also
 

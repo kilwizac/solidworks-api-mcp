@@ -3,27 +3,11 @@ type: property
 interface: IConfigurationManager
 member: ShowConfigurationDescriptions
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - descriptions
-  - configurationmanager
-  - tree
-  - showconfigurationdescriptions
-  - iconfigurationmanager
-  - configuration
-  - manager
-  - show
-  - boolean
-  - work
-  - configurations
-  - vba
-readonly: null
+since_version: 2018 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IConfigurationManager.ShowConfigurationDescriptions
@@ -35,9 +19,6 @@ Gets or sets whether to display configuration descriptions in ConfigurationManag
 ```csharp
 System.Boolean ShowConfigurationDescriptions {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,10 +26,12 @@ True to display configuration descriptions, false to not
 
 ## Remarks
 
-If you set this property to false, you cannot set
-IConfigurationManager::ShowConfigurationNames
-to false. Either the name or the description of a configuration must be shown.
+If you set this property to false, you cannot set IConfigurationManager::ShowConfigurationNames to false. Either the name or the description of a configuration must be shown.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- Work With Configurations (VBA) (Work_with_Configurations_Example_VB.htm)
+- [Work With Configurations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Work_with_Configurations_Example_VB.htm)

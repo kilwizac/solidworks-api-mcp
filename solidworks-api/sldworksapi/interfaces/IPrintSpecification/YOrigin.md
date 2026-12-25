@@ -3,21 +3,11 @@ type: property
 interface: IPrintSpecification
 member: YOrigin
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - print
-  - specification
-  - yorigin
-  - iprintspecification
-  - origin
-  - double
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IPrintSpecification.YOrigin
@@ -29,14 +19,15 @@ Gets or sets the Y-coordinate of the print window origin.
 ```csharp
 System.Double YOrigin {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Y-coordinate of the print window origin
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IPrintSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrintSpecification)
+- [IPrintSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IPrintSpecification.html)

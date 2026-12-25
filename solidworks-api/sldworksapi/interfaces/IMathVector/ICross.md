@@ -3,25 +3,10 @@ type: method
 interface: IMathVector
 member: ICross
 returns: MathVector
-parameters:
-  -
-    name: VectorObjIn
-    type: MathVector
-    description: Math vector to use to determine the cross product
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMathVector.Cross
-keywords:
-  - icross
-  - imathvector
-  - math
-  - vector
-  - cross
-  - obj
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IMathVector.ICross
@@ -31,11 +16,9 @@ Gets the cross product between two math vectors.
 ## Signature
 
 ```csharp
-MathVector ICross( 
-   MathVector
-VectorObjIn
-)
+MathVector ICross(MathVector VectorObjIn)
 ```
+
 ## Parameters
 
 - `VectorObjIn` (MathVector): Math vector to use to determine the cross product
@@ -43,6 +26,10 @@ VectorObjIn
 ## Return Value
 
 Newly created math vector
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

@@ -1,35 +1,22 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IClearanceVerificationMgr",
-    "inherits": null,
-    "description": "Allows you to check the clearance between selected components and/or faces in assemblies.",
-    "member_count": 8,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "CalculateClearances",
-      "CheckClearanceBetween",
-      "GetComponentsOrFacesToCheck",
-      "GetMinimumAcceptableClearance",
-      "IgnoreClearanceEqualToSpecifiedValue",
-      "SetComponentsOrFacesToCheck",
-      "SetMinimumAcceptableClearance",
-      "TreatSubAssembliesAsComponents"
-    ]
-  },
-  "title": "IClearanceVerificationMgr",
-  "description": "Allows you to check the clearance between selected components and/or faces in assemblies.",
-  "common_members": [
-    "CalculateClearances",
-    "CheckClearanceBetween",
-    "GetComponentsOrFacesToCheck",
-    "GetMinimumAcceptableClearance",
-    "IgnoreClearanceEqualToSpecifiedValue",
-    "SetComponentsOrFacesToCheck",
-    "SetMinimumAcceptableClearance",
-    "TreatSubAssembliesAsComponents"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IClearanceVerificationMgr",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2024 SP1",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IClearanceVerificationMgr",
+ "description": "Allows you to check the clearance between selected components and/or faces in assemblies.",
+ "remarks": "For more information see SOLIDWORKS online Help > Assemblies > Detecting Problems > Clearance Verification.",
+ "examples": [],
+ "related": [
+  "IClearanceResult"
+ ],
+ "accessors": [
+  "IAssemblyDoc.ClearanceVerificationManager"
+ ]
 }

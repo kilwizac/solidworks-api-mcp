@@ -3,17 +3,10 @@ type: property
 interface: ISketchRegion
 member: Sketch
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - sketch
-  - isketchregion
-  - region
+since_version: 2003 SP0
+categories: [sketches]
 readonly: true
 ---
 
@@ -26,10 +19,11 @@ Gets the sketch for this sketch region.
 ```csharp
 Sketch Sketch {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

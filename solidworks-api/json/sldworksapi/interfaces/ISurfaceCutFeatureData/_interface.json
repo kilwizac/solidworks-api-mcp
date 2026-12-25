@@ -1,35 +1,48 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISurfaceCutFeatureData",
-    "inherits": null,
-    "description": "Allows access to a surface-cut feature.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AutoSelect",
-      "FeatureScope",
-      "FeatureScopeBodies",
-      "Flip",
-      "GetBodyIndexKept",
-      "GetFeatureScopeBodiesCount",
-      "IAccessSelections"
-    ]
-  },
-  "title": "ISurfaceCutFeatureData",
-  "description": "Allows access to a surface-cut feature.",
-  "common_members": [
-    "AccessSelections",
-    "AutoSelect",
-    "FeatureScope",
-    "FeatureScopeBodies",
-    "Flip",
-    "GetBodyIndexKept",
-    "GetFeatureScopeBodiesCount",
-    "IAccessSelections"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISurfaceCutFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ISurfaceCutFeatureData",
+ "description": "Allows access to a surface-cut feature.",
+ "remarks": "To access this interface, you must declare it as SurfCutFeatureData or ISurfCutFeatureData. See the examples for details.",
+ "examples": [
+  {
+   "title": "Insert Surface-cut Feature (C#)",
+   "href": "Insert_Surface-cut_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert Surface-cut Feature (VB.NET)",
+   "href": "Insert_Surface-cut_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Surface-cut Feature (VBA)",
+   "href": "Insert_Surface-cut_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Modify Surface-cut Feature (C#)",
+   "href": "Modify_Surface_Cut_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Modify Surface-cut Feature (VB.NET)",
+   "href": "Modify_Surface_Cut_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Modify Surface-cut Feature (VBA)",
+   "href": "Modify_Surface_Cut_Feature_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertCutSurface"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

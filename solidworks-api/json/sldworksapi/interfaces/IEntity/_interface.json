@@ -1,35 +1,70 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IEntity",
-    "inherits": null,
-    "description": "Allows access to an attribute instance that is stored on an entity.",
-    "member_count": 16,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "FindAttribute",
-      "GetComponent",
-      "GetDistance",
-      "GetDrawingComponent",
-      "GetSafeEntity",
-      "GetType",
-      "IFindAttribute",
-      "IGetComponent"
-    ]
-  },
-  "title": "IEntity",
-  "description": "Allows access to an attribute instance that is stored on an entity.",
-  "common_members": [
-    "FindAttribute",
-    "GetComponent",
-    "GetDistance",
-    "GetDrawingComponent",
-    "GetSafeEntity",
-    "GetType",
-    "IFindAttribute",
-    "IGetComponent"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IEntity",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IEntity",
+ "description": "Allows access to an attribute instance that is stored on an entity.",
+ "remarks": "In Microsoft Visual Studio 2008/MFC 9.0 or later, Microsoft added a new interface called IEntity. Your add-in might not compile if it uses both this interface and the SOLIDWORKS IEntity interface.\n\nPossible errors are:\n- error C3121: cannot change GUID for class 'IEntity'\n- error C2011: 'IEntity': 'struct' type redefinition\n- undefined symbol errors when linking add-ins that do a QueryInterface on IEntity\n\nTo avoid errors, you can:\n- Include the namespace when declaring an IEntity variable:\n\nSldWorks::IEntity ent\n\n- Rename IEntity by adding the rename function to the import of sldworks.tlb:\n  #import \"sldworks.tlb\" rename(\"IEntity\", \"SWEntity\")\n\nand do any of the following:\n- use SWEntity instead of IEntity in your code\n- do a QueryInterface using the GUID constant of the renamed interface:\n\npFace->QueryInterface(IID_SWEntity, (LPVOID*)&entity);\n\n- do a QueryInterface using a GUID lookup of the renamed interface:\n\npFace->QueryInterface(__uuidof(SWEntity), (LPVOID*)&entity);",
+ "examples": [
+  {
+   "title": "Get Offset Surface Data (C#)",
+   "href": "Get_Offset_Surface_Data_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Offset Surface Data (VB.NET)",
+   "href": "Get_Offset_Surface_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Offset Surface Data (VBA)",
+   "href": "Get_Offset_Surface_Data_Example_VB.htm"
+  },
+  {
+   "title": "Select Edges of All Holes on Face (C#)",
+   "href": "Select_Edges_of_All_Holes_on_Face_Example_CSharp.htm"
+  },
+  {
+   "title": "Select Edges of All Holes on Face (VB.NET)",
+   "href": "Select_Edges_of_All_Holes_on_Face_Example_VBNET.htm"
+  },
+  {
+   "title": "Select Edges of All Holes on Face (VBA)",
+   "href": "Select_Edges_of_All_Holes_on_Face_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IAttribute.GetEntity",
+  "IAttribute.IGetEntity2",
+  "IBrokenOutSectionFeatureData.DepthReference",
+  "ICoincidentMateFeatureData.EntitiesToMate",
+  "IComponent2.GetCorrespondingEntity",
+  "IComponent2.IGetCorrespondingEntity",
+  "IDraftFeatureData2.GetDraftedEntities",
+  "IDraftFeatureData2.IGetDraftedEntities",
+  "IEntity.GetSafeEntity",
+  "IFaultEntity.Entity",
+  "IHoleSeriesFeatureData2.GetHoleBottomMateEntity",
+  "IHoleSeriesFeatureData2.IGetHoleBottomMateEntity",
+  "IHoleSeriesFeatureData2.GetHoleTopMateEntity",
+  "IHoleSeriesFeatureData2.IGetHoleTopMateEntity",
+  "IMateReference.ReferenceEntity",
+  "IModelDocExtension.GetCorrespondingEntity",
+  "IMotionPlotAxisFeatureData.Entities",
+  "IPartDoc.GetEntityByName",
+  "IPartDoc.IGetEntityName",
+  "IPartDoc.GetNamedEntities",
+  "IPartDoc.IGetNamedEntities",
+  "ISurfaceOffsetFeatureData.Entities",
+  "ISurfaceOffsetFeatureData.IGetEntities",
+  "IView.GetCorrespondingEntity",
+  "IView.GetVisibleEntities",
+  "IView.IGetVisibleEntities"
+ ]
 }

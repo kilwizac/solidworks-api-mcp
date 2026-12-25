@@ -3,65 +3,10 @@ type: method
 interface: IModelDocExtension
 member: AddDisplayStateSpecificRenderMaterial
 returns: System.Boolean
-parameters:
-  -
-    name: PRenderMaterial
-    type: RenderMaterial
-    description: Appearance to add
-  -
-    name: DisplayStateOption
-    type: System.Int32
-    description: Display states as defined in swDisplayStateOpts_e
-  -
-    name: DisplayStateNames
-    type: System.Object
-    description: Names of display states to which to add the appearance
-  -
-    name: PWMaterialId1
-    type: System.Int32
-    description: First ID of appearance
-  -
-    name: PWMaterialId2
-    type: System.Int32
-    description: Second ID of appearance
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IConfiguration.CreateDisplayState
-  - IModelDocExtension.DeleteDisplayStateSpecificRenderMaterial
-  - IModelDocExtension.IAddDisplayStateSpecificRenderMaterial
-  - IModelDocExtension.IDeleteDisplayStateSpecificRenderMaterial
-  - IRenderMaterial
-keywords:
-  - display
-  - states
-  - material
-  - appearances
-  - add
-  - render
-  - adddisplaystatespecificrendermaterial
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - state
-  - specific
-  - option
-  - int32
-  - names
-  - object
-  - pw
-  - id1
-  - id2
-  - boolean
-  - delete
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.AddDisplayStateSpecificRenderMaterial
@@ -71,23 +16,9 @@ Adds the specified appearance to the specified display states in the active conf
 ## Signature
 
 ```csharp
-System.Boolean AddDisplayStateSpecificRenderMaterial( 
-   RenderMaterial
-PRenderMaterial
-,
-   System.Int32
-DisplayStateOption
-,
-   System.Object
-DisplayStateNames
-,
-   out System.Int32
-PWMaterialId1
-,
-   out System.Int32
-PWMaterialId2
-)
+System.Boolean AddDisplayStateSpecificRenderMaterial(RenderMaterial PRenderMaterial, System.Int32 DisplayStateOption, System.Object DisplayStateNames, out System.Int32 PWMaterialId1, out System.Int32 PWMaterialId2)
 ```
+
 ## Parameters
 
 - `PRenderMaterial` (RenderMaterial): Appearance to add
@@ -100,16 +31,20 @@ PWMaterialId2
 
 True if appearance is added, false if not
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Add and Delete Appearances from Specific Display States (C#) (Add_and_Delete_Materials_from_Specific_Display_States_Example_CSharp.htm)
-- Add and Delete Appearances from Specific Display States (VB.NET) (Add_and_Delete_Materials_from_Specific_Display_States_Example_VBNET.htm)
-- Add and Delete Appearances from Specific Display States (VBA) (Add_and_Delete_Materials_from_Specific_Display_States_Example_VB.htm)
+- [Add and Delete Appearances from Specific Display States (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Delete_Materials_from_Specific_Display_States_Example_CSharp.htm)
+- [Add and Delete Appearances from Specific Display States (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Delete_Materials_from_Specific_Display_States_Example_VBNET.htm)
+- [Add and Delete Appearances from Specific Display States (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Delete_Materials_from_Specific_Display_States_Example_VB.htm)
 
 ## See Also
 
-- `IConfiguration.CreateDisplayState`
 - `IModelDocExtension.DeleteDisplayStateSpecificRenderMaterial`
 - `IModelDocExtension.IAddDisplayStateSpecificRenderMaterial`
 - `IModelDocExtension.IDeleteDisplayStateSpecificRenderMaterial`
+- `IConfiguration.CreateDisplayState`
 - `IRenderMaterial`

@@ -3,21 +3,11 @@ type: property
 interface: IExplodeStep
 member: ExplodeDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - explodedistance
-  - iexplodestep
-  - explode
-  - step
-  - distance
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies]
+readonly: false
 ---
 
 # IExplodeStep.ExplodeDistance
@@ -29,14 +19,15 @@ Gets or sets the distance to move components in this regular or radial explode s
 ```csharp
 System.Double ExplodeDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Distance in meters to move components
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep)
+- [IExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep.html)

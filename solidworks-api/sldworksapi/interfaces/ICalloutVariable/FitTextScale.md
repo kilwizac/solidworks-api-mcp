@@ -3,27 +3,11 @@ type: property
 interface: ICalloutVariable
 member: FitTextScale
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICalloutVariable.HoleFit
-  - ICalloutVariable.ShaftFit
-  - ICalloutVariable.TextScale
-  - ICalloutVariable.UseTextScale
-keywords:
-  - fittextscale
-  - icalloutvariable
-  - callout
-  - variable
-  - fit
-  - text
-  - scale
-  - double
-readonly: null
+since_version: 2016 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # ICalloutVariable.FitTextScale
@@ -35,9 +19,6 @@ Gets or sets the value with which to scale the fit tolerance font in a hole call
 ```csharp
 System.Double FitTextScale {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,13 +27,16 @@ None.
 ## Remarks
 
 This property supports fit and fit-with-tolerance types only.
-Set
-ICalloutVariable::FitUseTextScale
-to true to enable setting this property.
+
+Set ICalloutVariable::FitUseTextScale to true to enable setting this property.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 
-- `ICalloutVariable.HoleFit`
-- `ICalloutVariable.ShaftFit`
 - `ICalloutVariable.TextScale`
 - `ICalloutVariable.UseTextScale`
+- `ICalloutVariable.HoleFit`
+- `ICalloutVariable.ShaftFit`

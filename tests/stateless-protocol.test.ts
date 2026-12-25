@@ -11,8 +11,6 @@ const store: DataStoreLike = {
   root: "",
   index: () => ({ docsets: { sldworksapi: {} } }),
   json_index: () => ({ docsets: { sldworksapi: {} } }),
-  examples_map: () => ({}),
-  progguide_titles: () => ({}),
   resolve_member_path: () => null,
   resolve_interface_path: () => null,
   resolve_enum_path: () => null,

@@ -3,20 +3,10 @@ type: method
 interface: ISketch
 member: GetLineCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getlinecount
-  - isketch
-  - sketch
-  - line
-  - count
-  - int32
+categories: [sketches]
 ---
 
 # ISketch.GetLineCount
@@ -28,10 +18,3 @@ Obsolete. Superseded by ISketch::GetLineCount2.
 ```csharp
 System.Int32 GetLineCount()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

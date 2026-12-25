@@ -1,0 +1,47 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertPart",
+  "member": "InsertDatum",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "IDimXpertPart.InsertDatum",
+ "description": "Inserts a datum for the selected face.",
+ "signature": "System.Boolean InsertDatum(DimXpertDimensionOption Option)",
+ "parameters": [
+  {
+   "name": "Option",
+   "type": "DimXpertDimensionOption",
+   "description": "IDimXpertDimensionOption"
+  }
+ ],
+ "returns": "True if datum is created, false if not",
+ "remarks": "Before calling this method:\n1. Call IDimXpertPart::GetDimOption to get an instance of IDimXpertDimensionOption.\n2. Set IDimXpertDimensionOption::FeatureSelectorOptions.\n3. Populate Option with the instance of IDimXpertDimensionOption.\n4. Select a face to which to attach the datum.",
+ "examples": [
+  {
+   "title": "Get and Set Datum (C#)",
+   "href": "Get_and_Set_Datum_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Set Datum (VB.NET)",
+   "href": "Get_and_Set_Datum_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Datum (VBA)",
+   "href": "Get_and_Set_Datum_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IDimXpertPart.AutoDimensionScheme",
+  "IDimXpertPart.InsertBasicDimension",
+  "IDimXpertPart.InsertLocationDimension",
+  "IDimXpertPart.InsertPattern",
+  "IDimXpertPart.InsertSizeDimension"
+ ]
+}

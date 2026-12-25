@@ -3,26 +3,11 @@ type: property
 interface: IBaseFlangeFeatureData
 member: D2OffsetDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related:
-  - IBaseFlangeFeatureData.D1OffsetDistance
-keywords:
-  - d2offsetdistance
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - d2
-  - offset
-  - distance
-  - double
-readonly: null
+since_version: 2001 SP2
+categories: [features]
+readonly: false
 ---
 
 # IBaseFlangeFeatureData.D2OffsetDistance
@@ -34,13 +19,14 @@ Obsolete. Superseded by IBaseFlangeFeatureData::D2EndConditionDistance.
 ```csharp
 System.Double D2OffsetDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Offset distance value
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: ISurfaceOffsetFeatureData
-inherits: null
-description: Allows access to a surface offset feature.
-member_count: 13
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Distance
-  - Entities
-  - Faces
-  - Flip
-  - GetEntitiesCount
-  - GetFacesCount
-  - IAccessSelections
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ISurfaceOffsetFeatureData
 
 Allows access to a surface offset feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Distance`
-- `Entities`
-- `Faces`
-- `Flip`
-- `GetEntitiesCount`
-- `GetFacesCount`
-- `IAccessSelections`
+- [Get Offset Surface Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Offset_Surface_Data_Example_VB.htm)
+- [Get Offset Surface Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Offset_Surface_Data_Example_VBNET.htm)
+- [Get Offset Surface Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Offset_Surface_Data_Example_CSharp.htm)
+
+## See Also
+
+- `IModelDoc2.InsertOffsetSurface`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

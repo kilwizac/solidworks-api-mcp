@@ -3,29 +3,11 @@ type: property
 interface: INote
 member: TagName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - note
-  - see
-  - also
-  - inote
-  - tag
-  - name
-  - tagname
-  - string
-  - block
-  - information
-  - vba
-  - remove
-  - hyperlink
-  - drawing
-readonly: null
+since_version: 2001Plus SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # INote.TagName
@@ -37,15 +19,16 @@ Gets or sets the tag name for this note.
 ```csharp
 System.String TagName {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Tag name
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Block Information (VBA) (Get_Block_Information_Example_VB.htm)
-- Remove Hyperlink From Note in Drawing (VBA) (Remove_Hyperlink_from_Note_in_Drawing_Example_VB.htm)
+- [Get Block Information (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Block_Information_Example_VB.htm)
+- [Remove Hyperlink From Note in Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Remove_Hyperlink_from_Note_in_Drawing_Example_VB.htm)

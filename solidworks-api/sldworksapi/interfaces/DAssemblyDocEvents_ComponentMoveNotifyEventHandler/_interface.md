@@ -1,19 +1,18 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_ComponentMoveNotifyEventHandler
-inherits: null
-description: Obsolete. Superseded by
-DAssemblyDocEvents_ComponentMoveNotifyEventHandler2
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-common_members: []
+deprecated: true
+since_version: unknown
+categories: [assemblies]
 ---
 
 # DAssemblyDocEvents_ComponentMoveNotifyEventHandler
 
-Obsolete. Superseded by
-DAssemblyDocEvents_ComponentMoveNotifyEventHandler2
-.
+Obsolete. Superseded by DAssemblyDocEvents_ComponentMoveNotifyEventHandler2.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_ComponentMoveNotifyEventHandler()
+```

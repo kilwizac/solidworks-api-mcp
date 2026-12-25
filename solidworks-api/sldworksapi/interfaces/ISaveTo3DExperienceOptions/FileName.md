@@ -3,45 +3,31 @@ type: property
 interface: ISaveTo3DExperienceOptions
 member: FileName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related: []
-keywords:
-  - filename
-  - isaveto3dexperienceoptions
-  - save
-  - to3
-  - experience
-  - options
-  - file
-  - name
-  - string
-  - iplmobjectspecification
-readonly: null
+since_version: 2020 SP3.1
+categories: [documents, file-io]
+readonly: false
 ---
 
 # ISaveTo3DExperienceOptions.FileName
 
-Gets or sets the specified file name when saving a document in SOLIDWORKS Design Augmented.
+Gets or sets the specified file name when saving a document in SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
 
 ## Signature
 
 ```csharp
 System.String FileName {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 File name
 
+## Availability
+
+SOLIDWORKS 2020 SP3.1 and later
+
 ## Examples
 
-- IPLMObjectSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPLMObjectSpecification)
+- [IPLMObjectSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPLMObjectSpecification.html)

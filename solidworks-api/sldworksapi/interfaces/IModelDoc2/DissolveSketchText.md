@@ -3,31 +3,10 @@ type: method
 interface: IModelDoc2
 member: DissolveSketchText
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related:
-  - IModelDoc2.IInsertSketchText
-  - IModelDoc2.InsertSketchText
-  - ISketchText
-keywords:
-  - sketch
-  - see
-  - also
-  - isketch
-  - text
-  - dissolvesketchtext
-  - imodeldoc2
-  - model
-  - doc2
-  - dissolve
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.DissolveSketchText
@@ -39,16 +18,13 @@ Dissolves sketch text.
 ```csharp
 void DissolveSketchText()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IModelDoc2.IInsertSketchText`
 - `IModelDoc2.InsertSketchText`
 - `ISketchText`
+- `IModelDoc2.IInsertSketchText`

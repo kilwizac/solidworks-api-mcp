@@ -1,52 +1,30 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IModelDocExtension",
-    "member": "SaveViewToSolidworks",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "ViewName",
-        "type": "System.String",
-        "description": "Custom view name"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "file-io",
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "named",
-      "view",
-      "saveviewtosolidworks",
-      "imodeldocextension",
-      "model",
-      "doc",
-      "extension",
-      "save",
-      "solidworks",
-      "name",
-      "string",
-      "boolean"
-    ]
-  },
-  "title": "IModelDocExtension.SaveViewToSolidworks",
-  "description": "Saves the specified named view of this model to SOLIDWORKS.",
-  "signature": "System.Boolean SaveViewToSolidworks( \n   System.String\nViewName\n)",
-  "parameters": [
-    {
-      "name": "ViewName",
-      "type": "System.String",
-      "description": "Custom view name"
-    }
-  ],
-  "returns": "True if named view successfully saved, false if not",
-  "remarks": "For more information, read\nSOLIDWORKS Design user-interface help > Detailing and Drawings > Drawings > Standard Drawing Views > Adding Named Views\n.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDocExtension",
+  "member": "SaveViewToSolidworks",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2023 SP0",
+  "categories": [
+   "core",
+   "file-io",
+   "ui"
+  ]
+ },
+ "title": "IModelDocExtension.SaveViewToSolidworks",
+ "description": "Saves the specified named view of this model to SOLIDWORKS.",
+ "signature": "System.Boolean SaveViewToSolidworks(System.String ViewName)",
+ "parameters": [
+  {
+   "name": "ViewName",
+   "type": "System.String",
+   "description": "Custom view name"
+  }
+ ],
+ "returns": "True if named view successfully saved, false if not",
+ "remarks": "For more information, read SOLIDWORKS Design user-interface help > Detailing and Drawings > Drawings > Standard Drawing Views > Adding Named Views.",
+ "examples": [],
+ "related": []
 }

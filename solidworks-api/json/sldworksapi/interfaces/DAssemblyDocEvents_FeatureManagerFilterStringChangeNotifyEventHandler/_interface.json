@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_FeatureManagerFilterStringChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when text is typed in the FeatureManager design tree filter or\nIModelDocExtension::FeatureManagerFilterString\nis called.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_FeatureManagerFilterStringChangeNotifyEventHandler",
-  "description": "Fired when text is typed in the FeatureManager design tree filter or\nIModelDocExtension::FeatureManagerFilterString\nis called.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_FeatureManagerFilterStringChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "assemblies",
+   "features"
+  ]
+ },
+ "title": "DAssemblyDocEvents_FeatureManagerFilterStringChangeNotifyEventHandler",
+ "description": "Fired when text is typed in the FeatureManager design tree filter or IModelDocExtension::FeatureManagerFilterString is called.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_FeatureManagerFilterStringChangeNotifyEventHandler(System.String FilterString)",
+ "parameters": [
+  {
+   "name": "FilterString",
+   "type": "System.String",
+   "description": "String"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyFeatureManagerFilterStringChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

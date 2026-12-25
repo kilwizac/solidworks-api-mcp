@@ -3,32 +3,11 @@ type: property
 interface: IRayTraceRendererOptions
 member: IncludeAnnotationsInRendering
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - ui
-related: []
-keywords:
-  - includeannotationsinrendering
-  - iraytracerendereroptions
-  - ray
-  - trace
-  - renderer
-  - options
-  - include
-  - annotations
-  - rendering
-  - boolean
-  - note
-  - render
-  - file
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2016 SP0
+categories: [dimensions, ui]
+readonly: false
 ---
 
 # IRayTraceRendererOptions.IncludeAnnotationsInRendering
@@ -40,9 +19,6 @@ Gets or sets whether to include annotations and dimensions visible in the model 
 ```csharp
 System.Boolean IncludeAnnotationsInRendering {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,15 +26,16 @@ True to include annotations and dimensions visible in the model when rendering t
 
 ## Remarks
 
-This property is only available when rendering to a file; this property is not available when only
-invoking the final render window
-.
-To render the annotations and dimensions visible in the model to a separate image file, call
-IRayTraceRendererOptions::RenderAnnotationsToSeparateImage
-.
+This property is only available when rendering to a file; this property is not available when only invoking the final render window.
+
+To render the annotations and dimensions visible in the model to a separate image file, call IRayTraceRendererOptions::RenderAnnotationsToSeparateImage.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- Include Note in Render File (C#) (Include_Note_in_Render_File_Example_CSharp.htm)
-- Include Note in Render File (VB.NET) (Include_Note_in_Render_File_Example_VBNET.htm)
-- Include Note in Render File (VBA) (Include_Note_in_Render_File_Example_VB.htm)
+- [Include Note in Render File (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Include_Note_in_Render_File_Example_CSharp.htm)
+- [Include Note in Render File (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Include_Note_in_Render_File_Example_VBNET.htm)
+- [Include Note in Render File (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Include_Note_in_Render_File_Example_VB.htm)

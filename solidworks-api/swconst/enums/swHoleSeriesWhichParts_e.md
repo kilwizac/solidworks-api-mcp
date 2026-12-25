@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHoleSeriesWhichParts_e
-description: Which parts the hole series passes through.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swHoleSeriesWhichParts_e

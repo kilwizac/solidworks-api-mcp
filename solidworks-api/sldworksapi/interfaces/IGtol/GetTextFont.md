@@ -3,32 +3,10 @@ type: method
 interface: IGtol
 member: GetTextFont
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.GetTextAngleAtIndex
-  - IGtol.GetTextAtIndex
-  - IGtol.GetTextCount
-  - IGtol.GetTextHeightAtIndex
-  - IGtol.GetTextInvertAtIndex
-  - IGtol.GetTextPoint
-  - IGtol.GetTextPositionAtIndex
-  - IGtol.GetTextRefPositionAtIndex
-  - IGtol.IGetTextPoint
-  - IGtol.IGetTextPositionAtIndex
-keywords:
-  - text
-  - geometric
-  - tolerancing
-  - gettextfont
-  - igtol
-  - gtol
-  - font
-  - string
+categories: [dimensions]
 ---
 
 # IGtol.GetTextFont
@@ -40,9 +18,6 @@ Gets the font for this GTol.
 ```csharp
 System.String GetTextFont()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWitnessLineVisibility_e
-description: Values for the visibility of extension lines.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swWitnessLineVisibility_e

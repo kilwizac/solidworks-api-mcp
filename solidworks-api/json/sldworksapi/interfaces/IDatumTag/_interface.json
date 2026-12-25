@@ -1,35 +1,42 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDatumTag",
-    "inherits": null,
-    "description": "Allows access to display information for datum tags.",
-    "member_count": 34,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "FilledTriangle",
-      "ForcedShoulder",
-      "GetAnnotation",
-      "GetArcAtIndex",
-      "GetArcCount",
-      "GetArrowHeadAtIndex",
-      "GetArrowHeadCount",
-      "GetDisplayStyle"
-    ]
-  },
-  "title": "IDatumTag",
-  "description": "Allows access to display information for datum tags.",
-  "common_members": [
-    "FilledTriangle",
-    "ForcedShoulder",
-    "GetAnnotation",
-    "GetArcAtIndex",
-    "GetArcCount",
-    "GetArrowHeadAtIndex",
-    "GetArrowHeadCount",
-    "GetDisplayStyle"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDatumTag",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IDatumTag",
+ "description": "Allows access to display information for datum tags.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Set Text in Datum Tags and GTols (C#)",
+   "href": "Set_Text_in_Datum_Tags_and_GTols_Example_CSharp.htm"
+  },
+  {
+   "title": "Set Text in Datum Tags and GTols (VB.NET)",
+   "href": "Set_Text_in_Datum_Tags_and_GTols_Example_VBNET.htm"
+  },
+  {
+   "title": "Set Text in Datum Tags and GTols (VBA)",
+   "href": "Set_Text_in_Datum_Tags_and_GTols_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IAnnotation.GetSpecificAnnotation",
+  "IAnnotation.IGetSpecificAnnotation",
+  "IDatumTag.GetNext",
+  "IDatumTag.IGetNext",
+  "IModelDoc2.InsertDatumTag2",
+  "IModelDoc2.IInsertDatumTag2",
+  "IView.GetFirstDatumTag",
+  "IView.IGetFirstDatumTag",
+  "IView.GetDatumTags",
+  "IView.IGetDatumTags"
+ ]
 }

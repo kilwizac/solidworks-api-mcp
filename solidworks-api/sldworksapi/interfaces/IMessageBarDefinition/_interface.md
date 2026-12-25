@@ -1,34 +1,33 @@
 ---
 type: interface
 interface: IMessageBarDefinition
-inherits: null
-description: Allows access to a message bar in an add-in.
-member_count: 9
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - IncludeDoNotShowAgain
-  - Message
-  - ResponseAText
-  - ResponseAType
-  - ResponseBText
-  - ResponseBType
-  - Severity
-  - Title
+deprecated: false
+since_version: 2022 SP0
+categories: [ui]
 ---
 
 # IMessageBarDefinition
 
 Allows access to a message bar in an add-in.
 
-## Common Members
+## Remarks
 
-- `IncludeDoNotShowAgain`
-- `Message`
-- `ResponseAText`
-- `ResponseAType`
-- `ResponseBText`
-- `ResponseBType`
-- `Severity`
-- `Title`
+A message bar:
+- Allows an add-in to display a message to users.
+- Is a modeless dialog that contains a unique message.
+- Only appears within the context of a document open in its own frame.
+- May be stacked with other message bars in the user interface.
+- Requires an IMessageBarHandler to handle message bar events.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## See Also
+
+- `IUserNotificationDefinition`
+
+## Accessors
+
+- `ISldWorks.DefineMessageBar`

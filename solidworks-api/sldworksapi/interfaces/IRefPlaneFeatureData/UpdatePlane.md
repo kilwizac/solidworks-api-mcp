@@ -3,27 +3,11 @@ type: property
 interface: IRefPlaneFeatureData
 member: UpdatePlane
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - update
-  - reference
-  - plane
-  - updateplane
-  - irefplanefeaturedata
-  - ref
-  - feature
-  - data
-  - boolean
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2016 SP0
+categories: [features]
+readonly: false
 ---
 
 # IRefPlaneFeatureData.UpdatePlane
@@ -35,16 +19,17 @@ Gets or sets whether to update this reference plane so that it is parallel to th
 ```csharp
 System.Boolean UpdatePlane {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to update the reference plane so that it is parallel to the screen, false to not
 
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
 ## Examples
 
-- Update Plane (C#) (Update_Plane_Example_CSharp.htm)
-- Update Plane (VB.NET) (Update_Plane_Example_VBNET.htm)
-- Update Plane (VBA) (Update_Plane_Example_VB.htm)
+- [Update Plane (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Update_Plane_Example_CSharp.htm)
+- [Update Plane (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Update_Plane_Example_VBNET.htm)
+- [Update Plane (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Update_Plane_Example_VB.htm)

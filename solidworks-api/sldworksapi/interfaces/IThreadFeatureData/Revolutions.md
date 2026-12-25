@@ -3,21 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: Revolutions
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - revolutions
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.Revolutions
@@ -29,19 +19,17 @@ Gets or sets the number of revolutions in the helix of this thread feature, taki
 ```csharp
 System.Double Revolutions {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-0.0 < Number of revolutions in the thread helix; default is 10.0 (see Remarks )
+0.0 < Number of revolutions in the thread helix; default is 10.0 (see Remarks)
 
 ## Remarks
 
-This property is valid only if
-IThreadFeatureData::EndCondition
-is set to
-swThreadEndCondition_e
-.swThreadEndCondition_Revolutions.
+This property is valid only if IThreadFeatureData::EndCondition is set to swThreadEndCondition_e.swThreadEndCondition_Revolutions.
+
 Specify either a value or an equation that starts with an equal sign (=).
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later

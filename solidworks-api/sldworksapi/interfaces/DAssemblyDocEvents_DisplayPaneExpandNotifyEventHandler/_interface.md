@@ -1,15 +1,30 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_DisplayPaneExpandNotifyEventHandler
-inherits: null
-description: Fired when the display pane expands in this assembly.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-common_members: []
+deprecated: false
+since_version: 2024 SP2
+categories: [assemblies]
 ---
 
 # DAssemblyDocEvents_DisplayPaneExpandNotifyEventHandler
 
 Fired when the display pane expands in this assembly.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_DisplayPaneExpandNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAssemblyDisplayPaneExpandNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2024 SP2 and later
+
+## Examples
+
+- [Create Task Pane View Add-in (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_TaskPaneView_Add-in_Example_CSharp.htm)

@@ -1,17 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_BackgroundProcessingEndNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when background processing has ended.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_BackgroundProcessingEndNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2013 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_BackgroundProcessingEndNotifyEventHandler",
+ "description": "Notifies the user program when background processing has ended.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_BackgroundProcessingEndNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Drawing file for which background processing has ended"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppBackgroundProcessingEndNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notifications for Background Processing Events (VBA)",
+   "href": "Fire_Notification_for_Background_Processing_Events_Example_VB.htm"
   },
-  "title": "DSldWorksEvents_BackgroundProcessingEndNotifyEventHandler",
-  "description": "Notifies the user program when background processing has ended.",
-  "common_members": []
+  {
+   "title": "Fire Notifications for Background Processing Events (VB.NET)",
+   "href": "Fire_Notification_for_Background_Processing_Events_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notifications for Background Processing Events (C#)",
+   "href": "Fire_Notification_for_Background_Processing_Events_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

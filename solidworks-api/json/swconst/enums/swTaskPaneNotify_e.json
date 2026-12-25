@@ -1,37 +1,37 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swTaskPaneNotify_e",
-    "description": "Task Pane notifications.",
-    "member_count": 4,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swTaskPaneNotify_e",
-  "description": "Task Pane notifications.",
-  "values": [
-    {
-      "member": "swAppTaskPaneActivateNotify",
-      "value": "1",
-      "description": "ActivateNotify"
-    },
-    {
-      "member": "swAppTaskPaneDeactivateNotify",
-      "value": "2",
-      "description": "DeactivateNotify"
-    },
-    {
-      "member": "swAppTaskPaneDestroyNotify",
-      "value": "3",
-      "description": "DestroyNotify"
-    },
-    {
-      "member": "swAppTaskPaneToolbarButtonClicked",
-      "value": "4",
-      "description": "ToolbarButtonClicked"
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swTaskPaneNotify_e",
+  "docset": "swconst",
+  "member_count": 4,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swTaskPaneNotify_e",
+ "description": "Task Pane notifications.",
+ "values": [
+  {
+   "member": "swAppTaskPaneActivateNotify",
+   "value": "1",
+   "description": "ActivateNotify"
+  },
+  {
+   "member": "swAppTaskPaneDeactivateNotify",
+   "value": "2",
+   "description": "DeactivateNotify"
+  },
+  {
+   "member": "swAppTaskPaneDestroyNotify",
+   "value": "3",
+   "description": "DestroyNotify"
+  },
+  {
+   "member": "swAppTaskPaneToolbarButtonClicked",
+   "value": "4",
+   "description": "ToolbarButtonClicked"
+  }
+ ],
+ "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports Task Pane events (e.g., Taskpane.h, include:\n\nDECLARE_REGISTRY_RESOURCEID(IDR_TaskPane)\n\nBEGIN_SINK_MAP(CTaskPane)\n\nSINK_ENTRY_EX(ID_TASKPANE_EVENTS, DIID_DTaskpaneViewEvents, swAppTaskPaneDestroyNotify, DestroyNotify)\n\nSINK_ENTRY_EX(ID_TASKPANE_EVENTS, DIID_DTaskpaneViewEvents, swAppTaskPaneActivateNotify, ActivateNotify)\n\nSINK_ENTRY_EX(ID_TASKPANE_EVENTS, DIID_DTaskpaneViewEvents, swAppTaskPaneDeactivateNotify, DeActivateNotify)\n\nEND_SINK_MAP()\n\nIf developing a C++ application, use these enumerators to register for notifications for the ITaskpaneView events.",
+ "related": []
 }

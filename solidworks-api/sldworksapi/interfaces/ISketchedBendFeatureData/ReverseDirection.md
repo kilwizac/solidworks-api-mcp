@@ -3,28 +3,11 @@ type: property
 interface: ISketchedBendFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - reversedirection
-  - isketchedbendfeaturedata
-  - sketched
-  - bend
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-  - change
-  - radius
-  - vba
-readonly: null
+since_version: 2001 SP2
+categories: [features, sketches]
+readonly: false
 ---
 
 # ISketchedBendFeatureData.ReverseDirection
@@ -36,14 +19,15 @@ Gets or sets whether the direction of the sketched bend angle is reversed.
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to reverse the direction of the bend angle, false to not
 
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
+
 ## Examples
 
-- Change Bend Radius of Sketched Bend (VBA) (Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm)
+- [Change Bend Radius of Sketched Bend (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm)

@@ -3,31 +3,11 @@ type: property
 interface: IIndentFeatureData
 member: TargetBody
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IIndentFeatureData.IsCut
-  - IIndentFeatureData.SelectionState
-  - IIndentFeatureData.ToolBodyRegion
-keywords:
-  - targetbody
-  - iindentfeaturedata
-  - indent
-  - feature
-  - data
-  - target
-  - body
-  - object
-  - insert
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2016 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IIndentFeatureData.TargetBody
@@ -39,19 +19,20 @@ Gets or sets the solid or surface body to indent.
 ```csharp
 System.Object TargetBody {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Solid or surface body to indent
 
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
 ## Examples
 
-- Insert Indent Feature (C#) (Insert_Indent_Feature_Example_CSharp.htm)
-- Insert Indent Feature (VB.NET) (Insert_Indent_Feature_Example_VBNET.htm)
-- Insert Indent Feature (VBA) (Insert_Indent_Feature_Example_VB.htm)
+- [Insert Indent Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Indent_Feature_Example_CSharp.htm)
+- [Insert Indent Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Indent_Feature_Example_VBNET.htm)
+- [Insert Indent Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Indent_Feature_Example_VB.htm)
 
 ## See Also
 

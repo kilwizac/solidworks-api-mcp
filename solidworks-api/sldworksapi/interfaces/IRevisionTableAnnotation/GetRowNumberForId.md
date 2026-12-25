@@ -3,32 +3,10 @@ type: method
 interface: IRevisionTableAnnotation
 member: GetRowNumberForId
 returns: System.Int32
-parameters:
-  -
-    name: RevisionId
-    type: System.Int32
-    description: Revision ID
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IRevisionTableAnnotation.AddRevision
-  - IRevisionTableAnnotation.CurrentRevision
-  - IRevisionTableAnnotation.DeleteRevision
-  - IRevisionTableAnnotation.GetIdForRowNumber
-  - IRevisionTableAnnotation.GetRevisionForId
-keywords:
-  - getrownumberforid
-  - irevisiontableannotation
-  - revision
-  - table
-  - annotation
-  - row
-  - number
-  - id
-  - int32
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # IRevisionTableAnnotation.GetRowNumberForId
@@ -38,11 +16,9 @@ Gets the row number in the table for the specified revision ID.
 ## Signature
 
 ```csharp
-System.Int32 GetRowNumberForId( 
-   System.Int32
-RevisionId
-)
+System.Int32 GetRowNumberForId(System.Int32 RevisionId)
 ```
+
 ## Parameters
 
 - `RevisionId` (System.Int32): Revision ID
@@ -51,10 +27,14 @@ RevisionId
 
 Row number in the table for this revision ID
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
 - `IRevisionTableAnnotation.AddRevision`
-- `IRevisionTableAnnotation.CurrentRevision`
 - `IRevisionTableAnnotation.DeleteRevision`
 - `IRevisionTableAnnotation.GetIdForRowNumber`
 - `IRevisionTableAnnotation.GetRevisionForId`
+- `IRevisionTableAnnotation.CurrentRevision`

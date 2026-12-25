@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_DynamicHighlightNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the application when dynamic highlighting of the selected object changes from on to off, and vice versa.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_DynamicHighlightNotifyEventHandler",
-  "description": "Post-notifies the application when dynamic highlighting of the selected object changes from on to off, and vice versa.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_DynamicHighlightNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_DynamicHighlightNotifyEventHandler",
+ "description": "Post-notifies the application when dynamic highlighting of the selected object changes from on to off, and vice versa.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_DynamicHighlightNotifyEventHandler(System.Boolean bHighlightState)",
+ "parameters": [
+  {
+   "name": "bHighlightState",
+   "type": "System.Boolean",
+   "description": "True if highlighting is on, false if it is off"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyDynamicHighlightNotify to register for this notification.\n\nTo send this notification, specify -1 for the index for any of the ISelectionMgr methods. See Example.",
+ "examples": [],
+ "related": []
 }

@@ -3,24 +3,10 @@ type: property
 interface: IModelView
 member: DynamicMode
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - ui
-related:
-  - IModelView.HlrQuality
-  - IModelView.StartDynamics
-  - IModelView.StopDynamics
-keywords:
-  - dynamicmode
-  - imodelview
-  - model
-  - view
-  - dynamic
-  - mode
-  - int32
+categories: [ui]
 readonly: true
 ---
 
@@ -33,9 +19,6 @@ Gets the dynamic mode.
 ```csharp
 System.Int32 DynamicMode {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,6 +30,6 @@ If there is no geometry in the part or assembly, then this method returns swNoDy
 
 ## See Also
 
-- `IModelView.HlrQuality`
 - `IModelView.StartDynamics`
 - `IModelView.StopDynamics`
+- `IModelView.HlrQuality`

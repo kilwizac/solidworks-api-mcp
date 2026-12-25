@@ -3,22 +3,10 @@ type: property
 interface: IWeldmentCutListAnnotation
 member: WeldmentCutListFeature
 returns: WeldmentCutListFeature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-related: []
-keywords:
-  - weldmentcutlistfeature
-  - iweldmentcutlistannotation
-  - weldment
-  - cut
-  - list
-  - annotation
-  - feature
+since_version: 2007 SP0
+categories: [dimensions, features]
 readonly: true
 ---
 
@@ -31,10 +19,11 @@ Gets the weldment cut list feature for this weldment cut list table annotation.
 ```csharp
 WeldmentCutListFeature WeldmentCutListFeature {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Weldment cut list feature
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

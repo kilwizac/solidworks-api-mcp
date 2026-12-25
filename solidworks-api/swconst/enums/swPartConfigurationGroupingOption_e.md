@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPartConfigurationGroupingOption_e
-description: Part configuration groupings for BOM table display.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPartConfigurationGroupingOption_e

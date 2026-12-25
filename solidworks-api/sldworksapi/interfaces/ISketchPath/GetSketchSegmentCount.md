@@ -3,22 +3,10 @@ type: method
 interface: ISketchPath
 member: GetSketchSegmentCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchPath.GetSketchSegments
-keywords:
-  - getsketchsegmentcount
-  - isketchpath
-  - sketch
-  - path
-  - segment
-  - count
-  - int32
+since_version: 2007 SP4
+categories: [sketches]
 ---
 
 # ISketchPath.GetSketchSegmentCount
@@ -30,9 +18,6 @@ Gets the number of sketch segments in this sketch path.
 ```csharp
 System.Int32 GetSketchSegmentCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,13 +25,15 @@ Number of sketch segments
 
 ## Remarks
 
-Call this method before calling
-ISketch::IGetSketchSegments
-to get the size of the array for that method.
+Call this method before calling ISketch::IGetSketchSegments to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2007 SP4 and later
 
 ## Examples
 
-- ISketchPath (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath)
+- [ISketchPath](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath.html)
 
 ## See Also
 

@@ -3,22 +3,10 @@ type: method
 interface: IBody2
 member: EnumFaces
 returns: EnumFaces2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - enumfaces
-  - ibody2
-  - body2
-  - faces
-  - faces2
-  - enumerate
-  - bodies
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.EnumFaces
@@ -30,22 +18,19 @@ Returns an enumerated list of the faces in a body.
 ```csharp
 EnumFaces2 EnumFaces()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Enumerated list of faces (see Remarks )
+Enumerated list of faces (see Remarks)
 
 ## Remarks
 
-OLE automation applications should use
-IBody2::GetFirstFace
-and
-IFace2::GetNextFace
-.
+OLE automation applications should use IBody2::GetFirstFace and IFace2::GetNextFace.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Enumerate Bodies (C++) (Enumerate_Bodies_Example_CPlusPlus_COM.htm)
+- [Enumerate Bodies (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Enumerate_Bodies_Example_CPlusPlus_COM.htm)

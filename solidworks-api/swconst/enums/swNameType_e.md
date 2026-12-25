@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swNameType_e
-description: Names of types of entities. Bitmask.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swNameType_e

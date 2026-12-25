@@ -1,78 +1,46 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ICustomPropertyManager",
-    "member": "IsCustomPropertyEditable",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "PropertyName",
-        "type": "System.String",
-        "description": "Custom property name"
-      },
-      {
-        "name": "ConfigurationName",
-        "type": "System.String",
-        "description": "Configuration name"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [],
-    "keywords": [
-      "iscustompropertyeditable",
-      "icustompropertymanager",
-      "custom",
-      "manager",
-      "editable",
-      "name",
-      "string",
-      "configuration",
-      "boolean",
-      "properties",
-      "vba",
-      "vb",
-      "net"
-    ],
-    "readonly": null
+ "frontmatter": {
+  "type": "method",
+  "interface": "ICustomPropertyManager",
+  "member": "IsCustomPropertyEditable",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ICustomPropertyManager.IsCustomPropertyEditable",
+ "description": "Gets whether the specified custom property is editable in the specified configuration.",
+ "signature": "System.Boolean IsCustomPropertyEditable(System.String PropertyName, System.String ConfigurationName)",
+ "parameters": [
+  {
+   "name": "PropertyName",
+   "type": "System.String",
+   "description": "Custom property name"
   },
-  "title": "ICustomPropertyManager.IsCustomPropertyEditable",
-  "description": "Gets whether the specified custom property is editable in the specified configuration.",
-  "signature": "System.Boolean IsCustomPropertyEditable( \n   System.String\nPropertyName\n,\n   System.String\nConfigurationName\n)",
-  "parameters": [
-    {
-      "name": "PropertyName",
-      "type": "System.String",
-      "description": "Custom property name"
-    },
-    {
-      "name": "ConfigurationName",
-      "type": "System.String",
-      "description": "Configuration name"
-    }
-  ],
-  "returns": "True if the custom property is editable, false if not",
-  "remarks": "Use\nICustomPropertyManager::GetNames\nto populate PropertyName.",
-  "examples": [
-    {
-      "title": "Get Custom Properties for Configuration (VBA)",
-      "href": "Get_Custom_Properties_for_Configuration_Example_VB.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Get Custom Properties for Configuration (VB.NET)",
-      "href": "Get_Custom_Properties_for_Configuration_Example_VBNET.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Get Custom Properties for Configuration (C#)",
-      "href": "Get_Custom_Properties_for_Configuration_Example_CSharp.htm",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+  {
+   "name": "ConfigurationName",
+   "type": "System.String",
+   "description": "Configuration name"
+  }
+ ],
+ "returns": "True if the custom property is editable, false if not",
+ "remarks": "Use ICustomPropertyManager::GetNames to populate PropertyName.",
+ "examples": [
+  {
+   "title": "Get Custom Properties for Configuration (VBA)",
+   "href": "Get_Custom_Properties_for_Configuration_Example_VB.htm"
+  },
+  {
+   "title": "Get Custom Properties for Configuration (VB.NET)",
+   "href": "Get_Custom_Properties_for_Configuration_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Custom Properties for Configuration (C#)",
+   "href": "Get_Custom_Properties_for_Configuration_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

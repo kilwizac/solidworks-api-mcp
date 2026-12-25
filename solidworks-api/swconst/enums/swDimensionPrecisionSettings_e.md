@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimensionPrecisionSettings_e
-description: Precision settings for dimensions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDimensionPrecisionSettings_e

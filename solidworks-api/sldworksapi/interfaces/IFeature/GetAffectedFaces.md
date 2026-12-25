@@ -3,28 +3,10 @@ type: method
 interface: IFeature
 member: GetAffectedFaces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IFeature.GetAffectedFaceCount
-  - IFeature.IGetAffectedFaces
-keywords:
-  - face
-  - see
-  - also
-  - iface2
-  - feature
-  - getaffectedfaces
-  - ifeature
-  - affected
-  - faces
-  - object
-  - vba
+since_version: 2005 SP0
+categories: [features, geometry]
 ---
 
 # IFeature.GetAffectedFaces
@@ -36,17 +18,18 @@ Gets the faces modified by a feature, such as a draft feature.
 ```csharp
 System.Object GetAffectedFaces()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of the faces modified by a feature
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- Get Faces Affected By Feature (VBA) (Get_Faces_Affected_by_Feature_Example_VB.htm)
+- [Get Faces Affected By Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Faces_Affected_by_Feature_Example_VB.htm)
 
 ## See Also
 

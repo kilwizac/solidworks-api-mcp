@@ -3,32 +3,10 @@ type: method
 interface: ILayerMgr
 member: GetLayer
 returns: System.Object
-parameters:
-  -
-    name: NameIn
-    type: System.String
-    description: Layer name
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - ILayerMgr.IGetLayer
-keywords:
-  - getlayer
-  - ilayermgr
-  - layer
-  - mgr
-  - name
-  - string
-  - object
-  - determine
-  - visible
-  - vba
-  - layers
-  - vb
-  - net
+since_version: 1999
+categories: [drawings]
 ---
 
 # ILayerMgr.GetLayer
@@ -38,11 +16,9 @@ Gets the specified layer in this drawing document.
 ## Signature
 
 ```csharp
-System.Object GetLayer( 
-   System.String
-NameIn
-)
+System.Object GetLayer(System.String NameIn)
 ```
+
 ## Parameters
 
 - `NameIn` (System.String): Layer name
@@ -53,20 +29,18 @@ Layer
 
 ## Remarks
 
-You can get the layer name by calling
-ILayerMgr::GetCurrentLayer
-, create a new layer calling
-ILayerMgr::AddLayer
-, or obtain a list of layer names by calling
-ILayerMgr::GetLayerList
-.
+You can get the layer name by calling ILayerMgr::GetCurrentLayer, create a new layer calling ILayerMgr::AddLayer, or obtain a list of layer names by calling ILayerMgr::GetLayerList.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## Examples
 
-- Determine If Layer Is Visible (VBA) (Determine_if_Layer_is_Visible_Example_VB.htm)
-- Get Layers (C#) (Get_Layers_Example_CSharp.htm)
-- Get Layers (VB.NET) (Get_Layers_Example_VBNET.htm)
-- Get Layers (VBA) (Get_Layers_Example_VB.htm)
+- [Determine If Layer Is Visible (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Determine_if_Layer_is_Visible_Example_VB.htm)
+- [Get Layers (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_CSharp.htm)
+- [Get Layers (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VBNET.htm)
+- [Get Layers (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VB.htm)
 
 ## See Also
 

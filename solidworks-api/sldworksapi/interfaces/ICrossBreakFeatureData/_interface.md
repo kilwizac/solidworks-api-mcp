@@ -1,30 +1,31 @@
 ---
 type: interface
 interface: ICrossBreakFeatureData
-inherits: null
-description: Gets or sets cross break feature data.
-member_count: 6
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BreakAngle
-  - BreakRadius
-  - Face
-  - ReleaseSelectionAccess
-  - ReverseDirection
+deprecated: false
+since_version: 2016 SP0
+categories: [features]
 ---
 
 # ICrossBreakFeatureData
 
 Gets or sets cross break feature data.
 
-## Common Members
+## Availability
 
-- `AccessSelections`
-- `BreakAngle`
-- `BreakRadius`
-- `Face`
-- `ReleaseSelectionAccess`
-- `ReverseDirection`
+SOLIDWORKS 2016 SP0 and later
+
+## Examples
+
+- [Get Cross Break Feature Data in Sheet Metal Part (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Cross_Break_Feature_Data_in_Sheet_Metal_Part_Example_CSharp.htm)
+- [Get Cross Break Feature Data in Sheet Metal Part (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Cross_Break_Feature_Data_in_Sheet_Metal_Part_Example_VBNET.htm)
+- [Get Cross Break Feature Data in Sheet Metal Part (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Cross_Break_Feature_Data_in_Sheet_Metal_Part_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.InsertCrossBreak`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

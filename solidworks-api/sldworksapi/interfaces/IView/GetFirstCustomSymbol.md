@@ -3,22 +3,10 @@ type: method
 interface: IView
 member: GetFirstCustomSymbol
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - getfirstcustomsymbol
-  - iview
-  - view
-  - first
-  - custom
-  - symbol
-  - object
+categories: [drawings, ui]
 ---
 
 # IView.GetFirstCustomSymbol
@@ -30,10 +18,3 @@ Obsolete. Not superseded.
 ```csharp
 System.Object GetFirstCustomSymbol()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

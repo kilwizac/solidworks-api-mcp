@@ -3,22 +3,11 @@ type: property
 interface: IGtol
 member: SeparateRequirement
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - separaterequirement
-  - igtol
-  - gtol
-  - separate
-  - requirement
-  - boolean
-  - igtolframe
-readonly: null
+since_version: 2023 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IGtol.SeparateRequirement
@@ -30,9 +19,6 @@ Gets or sets whether a SEP REQT label is present with the Gtol symbol.
 ```csharp
 System.Boolean SeparateRequirement {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,6 +28,10 @@ True if a SEP REQT label is present, false if not
 
 The Separate Requirement label is present below the Gtol frame.
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- IGtolFrame (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame)
+- [IGtolFrame](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html)

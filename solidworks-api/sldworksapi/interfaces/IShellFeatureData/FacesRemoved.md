@@ -3,29 +3,11 @@ type: property
 interface: IShellFeatureData
 member: FacesRemoved
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IShellFeatureData.FacesRemovedCount
-  - IShellFeatureData.IGetFacesRemoved
-  - IShellFeatureData.ISetFacesRemoved
-keywords:
-  - shell
-  - see
-  - also
-  - ishellfeaturedata
-  - removed
-  - faces
-  - facesremoved
-  - feature
-  - data
-  - object
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IShellFeatureData.FacesRemoved
@@ -37,9 +19,6 @@ Gets the faces removed and sets the faces to remove in this shell feature.
 ```csharp
 System.Object FacesRemoved {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,16 +26,18 @@ Array of removed faces
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- IShellFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShellFeatureData)
+- [IShellFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShellFeatureData.html)
 
 ## See Also
 
-- `IShellFeatureData.FacesRemovedCount`
 - `IShellFeatureData.IGetFacesRemoved`
 - `IShellFeatureData.ISetFacesRemoved`
+- `IShellFeatureData.FacesRemovedCount`

@@ -3,22 +3,10 @@ type: method
 interface: IPageSetup
 member: GetResolution
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IPageSetup.GetUseDefaultResolution
-  - IPageSetup.SetResolution
-keywords:
-  - getresolution
-  - ipagesetup
-  - page
-  - setup
-  - resolution
-  - int32
+since_version: 2004 SP0
+categories: [documents]
 ---
 
 # IPageSetup.GetResolution
@@ -30,13 +18,14 @@ Gets the current printer resolution on documents and drawing sheets.
 ```csharp
 System.Int32 GetResolution()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Current printer resolution
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

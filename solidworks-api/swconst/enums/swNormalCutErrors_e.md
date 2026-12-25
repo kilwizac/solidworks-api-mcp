@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swNormalCutErrors_e
-description: Error codes when creating a sheet metal Normal Cut cut-extrude face group.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swNormalCutErrors_e

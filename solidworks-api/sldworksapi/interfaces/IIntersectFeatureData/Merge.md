@@ -3,21 +3,11 @@ type: property
 interface: IIntersectFeatureData
 member: Merge
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - merge
-  - iintersectfeaturedata
-  - intersect
-  - feature
-  - data
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # IIntersectFeatureData.Merge
@@ -29,14 +19,15 @@ Gets or sets whether to merge included regions into one body.
 ```csharp
 System.Boolean Merge {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to merge included regions into one body, false to create a separate body for each included region
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IIntersectFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IIntersectFeatureData)
+- [IIntersectFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IIntersectFeatureData.html)

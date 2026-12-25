@@ -3,21 +3,10 @@ type: method
 interface: IRevisionCloud
 member: GetAnnotation
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IRevisionCloud.IGetAnnotation
-keywords:
-  - getannotation
-  - irevisioncloud
-  - revision
-  - cloud
-  - annotation
-  - object
+since_version: 2013 SP0
+categories: [dimensions]
 ---
 
 # IRevisionCloud.GetAnnotation
@@ -29,17 +18,18 @@ Gets the annotation object for this revision cloud.
 ```csharp
 System.Object GetAnnotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IAnnotation
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## Examples
 
-- IRevisionCloud (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRevisionCloud)
+- [IRevisionCloud](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRevisionCloud.html)
 
 ## See Also
 

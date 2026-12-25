@@ -1,53 +1,32 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IFeature",
-    "member": "GetCreatedVersion",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IModelDoc2.IVersionHistory",
-      "IModelDoc2.VersionHistory",
-      "ISldWorks.IVersionHistory",
-      "ISldWorks.VersionHistory"
-    ],
-    "keywords": [
-      "version",
-      "number",
-      "solidworks",
-      "getcreatedversion",
-      "ifeature",
-      "feature",
-      "created",
-      "int32",
-      "which",
-      "was",
-      "vba"
-    ]
-  },
-  "title": "IFeature.GetCreatedVersion",
-  "description": "Gets the SOLIDWORKS version number in which the selected feature was created.",
-  "signature": "System.Int32 GetCreatedVersion()",
-  "parameters": [],
-  "returns": "SOLIDWORKS version number in which feature was created (see Remarks )",
-  "remarks": "SOLIDWORKS Release\nVersion Number\nSOLIDWORKS 95\n44\nSOLIDWORKS 96\n243\nSOLIDWORKS 97\n483\nSOLIDWORKS 97Plus\n629\nSOLIDWORKS 98\n822\nSOLIDWORKS 98Plus\n1008\nSOLIDWORKS 99\n1137\nSOLIDWORKS 2000\n1500\nSOLIDWORKS 2001\n1750\nSOLIDWORKS 2001Plus\n1950\nSOLIDWORKS 2003\n2200\nSOLIDWORKS 2004\n2500\nSOLIDWORKS 2005\n2800\nSOLIDWORKS 2006\n3100\nSOLIDWORKS 2007\n3400\nSOLIDWORKS 2008\n3800\nSOLIDWORKS 2009\n4100\nSOLIDWORKS 2010\n4400\nSOLIDWORKS 2011\n4700\nSOLIDWORKS 2012\n5000\nSOLIDWORKS 2013\n6000\nSOLIDWORKS 2014\n7000\nSOLIDWORKS 2015\n8000\nSOLIDWORKS 2016\n9000\nSOLIDWORKS 2017\n10000\nSOLIDWORKS 2018\n11000\nSOLIDWORKS 2019\n12000\nSOLIDWORKS 2020\n13000\nSOLIDWORKS 2021\n14000\nSOLIDWORKS 2022\n15000\nSOLIDWORKS 2023\n16000\nSOLIDWORKS 2024\n17000\nSOLIDWORKS 2025\n18000\nSOLIDWORKS 2026\n19000\nTo get the SOLIDWORKS version number in which the feature was last modified, use\nIFeature::GetModifiedVersion\n.",
-  "examples": [
-    {
-      "title": "Get SOLIDWORKS Version Number in which Feature Was Created (VBA)",
-      "href": "Get_SOLIDWORKS_Version_Number_in_Which_Feature_Was_Created_Example_VB.htm",
-      "code_blocks": []
-    }
-  ],
-  "related": [
-    "IModelDoc2.IVersionHistory",
-    "IModelDoc2.VersionHistory",
-    "ISldWorks.IVersionHistory",
-    "ISldWorks.VersionHistory"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IFeature",
+  "member": "GetCreatedVersion",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IFeature.GetCreatedVersion",
+ "description": "Gets the SOLIDWORKS version number in which the selected feature was created.",
+ "signature": "System.Int32 GetCreatedVersion()",
+ "parameters": [],
+ "returns": "SOLIDWORKS version number in which feature was created (see Remarks)",
+ "remarks": "| SOLIDWORKS Release | Version Number |\n|---|---|\n| SOLIDWORKS 95 | 44 |\n| SOLIDWORKS 96 | 243 |\n| SOLIDWORKS 97 | 483 |\n| SOLIDWORKS 97Plus | 629 |\n| SOLIDWORKS 98 | 822 |\n| SOLIDWORKS 98Plus | 1008 |\n| SOLIDWORKS 99 | 1137 |\n| SOLIDWORKS 2000 | 1500 |\n| SOLIDWORKS 2001 | 1750 |\n| SOLIDWORKS 2001Plus | 1950 |\n| SOLIDWORKS 2003 | 2200 |\n| SOLIDWORKS 2004 | 2500 |\n| SOLIDWORKS 2005 | 2800 |\n| SOLIDWORKS 2006 | 3100 |\n| SOLIDWORKS 2007 | 3400 |\n| SOLIDWORKS 2008 | 3800 |\n| SOLIDWORKS 2009 | 4100 |\n| SOLIDWORKS 2010 | 4400 |\n| SOLIDWORKS 2011 | 4700 |\n| SOLIDWORKS 2012 | 5000 |\n| SOLIDWORKS 2013 | 6000 |\n| SOLIDWORKS 2014 | 7000 |\n| SOLIDWORKS 2015 | 8000 |\n| SOLIDWORKS 2016 | 9000 |\n| SOLIDWORKS 2017 | 10000 |\n| SOLIDWORKS 2018 | 11000 |\n| SOLIDWORKS 2019 | 12000 |\n| SOLIDWORKS 2020 | 13000 |\n| SOLIDWORKS 2021 | 14000 |\n| SOLIDWORKS 2022 | 15000 |\n| SOLIDWORKS 2023 | 16000 |\n| SOLIDWORKS 2024 | 17000 |\n| SOLIDWORKS 2025 | 18000 |\n| SOLIDWORKS 2026 | 19000 |\n\nTo get the SOLIDWORKS version number in which the feature was last modified, use IFeature::GetModifiedVersion.",
+ "examples": [
+  {
+   "title": "Get SOLIDWORKS Version Number in which Feature Was Created (VBA)",
+   "href": "Get_SOLIDWORKS_Version_Number_in_Which_Feature_Was_Created_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.IVersionHistory",
+  "IModelDoc2.VersionHistory",
+  "ISldWorks.IVersionHistory",
+  "ISldWorks.VersionHistory"
+ ]
 }

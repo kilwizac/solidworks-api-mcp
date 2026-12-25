@@ -3,27 +3,10 @@ type: method
 interface: ICircularPatternFeatureData
 member: GetPatternFaceCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ICircularPatternFeatureData.IGetPatternFaceArray
-  - ICircularPatternFeatureData.ISetPatternFaceArray
-  - ICircularPatternFeatureData.PatternFaceArray
-keywords:
-  - getpatternfacecount
-  - icircularpatternfeaturedata
-  - circular
-  - pattern
-  - feature
-  - data
-  - face
-  - count
-  - int32
+since_version: 2001Plus SP0
+categories: [features, geometry]
 ---
 
 # ICircularPatternFeatureData.GetPatternFaceCount
@@ -35,13 +18,14 @@ Gets the number of patterned faces.
 ```csharp
 System.Int32 GetPatternFaceCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of patterned faces
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

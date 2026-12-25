@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAssemblyMode_e
-description: Assembly states.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swAssemblyMode_e

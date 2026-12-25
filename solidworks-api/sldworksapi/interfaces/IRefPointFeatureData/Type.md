@@ -3,22 +3,11 @@ type: property
 interface: IRefPointFeatureData
 member: Type
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - type
-  - irefpointfeaturedata
-  - ref
-  - point
-  - feature
-  - data
-  - int32
-readonly: null
+since_version: 2004 SP0
+categories: [features]
+readonly: false
 ---
 
 # IRefPointFeatureData.Type
@@ -30,14 +19,16 @@ Gets or sets the type of reference point.
 ```csharp
 System.Int32 Type {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of reference point as defined by swRefPointType_e
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- IRefPointFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRefPointFeatureData)
+- [IRefPointFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRefPointFeatureData.html)
+- [Insert Reference Points (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Reference_Points_Example_VB.htm)

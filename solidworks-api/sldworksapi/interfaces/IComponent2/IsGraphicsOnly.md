@@ -3,20 +3,10 @@ type: property
 interface: IComponent2
 member: IsGraphicsOnly
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - isgraphicsonly
-  - icomponent2
-  - component2
-  - graphics
-  - only
-  - boolean
+since_version: 2018 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -29,10 +19,11 @@ Gets whether this component is graphics only.
 ```csharp
 System.Boolean IsGraphicsOnly {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if graphics only, false if not
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later

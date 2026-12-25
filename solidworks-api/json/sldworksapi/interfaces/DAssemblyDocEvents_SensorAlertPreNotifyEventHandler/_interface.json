@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_SensorAlertPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired before a sensor's value deviates from its limits in an assembly document.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_SensorAlertPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP2",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_SensorAlertPreNotifyEventHandler",
+ "description": "Fired before a sensor's value deviates from its limits in an assembly document.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_SensorAlertPreNotifyEventHandler(System.Object SensorIn, System.Int32 SensorAlertType)",
+ "parameters": [
+  {
+   "name": "SensorIn",
+   "type": "System.Object",
+   "description": "Sensor"
   },
-  "title": "DAssemblyDocEvents_SensorAlertPreNotifyEventHandler",
-  "description": "Fired before a sensor's value deviates from its limits in an assembly document.",
-  "common_members": []
+  {
+   "name": "SensorAlertType",
+   "type": "System.Int32",
+   "description": "Type of sensor as defined in swSensorAlertType_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

@@ -3,19 +3,10 @@ type: method
 interface: IFeature
 member: IGetSpecificFeature
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - igetspecificfeature
-  - ifeature
-  - feature
-  - specific
-  - object
+categories: [features]
 ---
 
 # IFeature.IGetSpecificFeature
@@ -27,10 +18,3 @@ Obsolete. Superseded by IFeature::GetSpecificFeature2.
 ```csharp
 System.Object IGetSpecificFeature()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

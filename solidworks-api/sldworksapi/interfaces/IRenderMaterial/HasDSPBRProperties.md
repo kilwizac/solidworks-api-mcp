@@ -3,22 +3,10 @@ type: property
 interface: IRenderMaterial
 member: HasDSPBRProperties
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - hasdspbrproperties
-  - irendermaterial
-  - render
-  - material
-  - has
-  - dspbr
-  - properties
-  - boolean
+since_version: 2026 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -31,9 +19,6 @@ Gets whether this appearance has DSPBR properties.
 ```csharp
 System.Boolean HasDSPBRProperties {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,8 @@ True if this appearance has DSPBR properties, false if not
 
 ## Remarks
 
-If this property is true, use
-IRenderMaterial::GetDSPBRMaterial
-to obtain the DSPBRMaterial object.
+If this property is true, use IRenderMaterial::GetDSPBRMaterial to obtain the DSPBRMaterial object.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

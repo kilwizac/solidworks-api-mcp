@@ -3,53 +3,10 @@ type: method
 interface: IComponent2
 member: GetUnloadedComponentNames
 returns: System.Object
-parameters:
-  -
-    name: UnloadedComponentPathNames
-    type: System.Object
-    description: Array of children components' path names
-  -
-    name: UnloadedComponentReferencedConfigurationNames
-    type: System.Object
-    description: Array of children components' referenced configuration names
-  -
-    name: ReasonForUnloadingComponents
-    type: System.Object
-    description: Array indicating the reason each child component is unloaded as defined by swComponentLoadStatus_e
-  -
-    name: DocTypes
-    type: System.Object
-    description: Array of document types as defined in swDocumentTypes_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IAssemblyDoc.GetUnloadedComponentNames
-  - IAssemblyDoc.HasUnloadedComponents
-  - IComponent2.GetHiddenUnloadedChildrenCount
-  - IComponent2.HasUnloadedComponents
-keywords:
-  - hidden
-  - components
-  - unloaded
-  - see
-  - also
-  - icomponent2
-  - suppressed
-  - getunloadedcomponentnames
-  - component2
-  - component
-  - names
-  - path
-  - object
-  - referenced
-  - configuration
-  - reason
-  - unloading
-  - doc
-  - types
+since_version: 2009 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.GetUnloadedComponentNames
@@ -59,20 +16,9 @@ Gets the component's unloaded children components' path names, referenced config
 ## Signature
 
 ```csharp
-System.Object GetUnloadedComponentNames( 
-   out System.Object
-UnloadedComponentPathNames
-,
-   out System.Object
-UnloadedComponentReferencedConfigurationNames
-,
-   out System.Object
-ReasonForUnloadingComponents
-,
-   out System.Object
-DocTypes
-)
+System.Object GetUnloadedComponentNames(out System.Object UnloadedComponentPathNames, out System.Object UnloadedComponentReferencedConfigurationNames, out System.Object ReasonForUnloadingComponents, out System.Object DocTypes)
 ```
+
 ## Parameters
 
 - `UnloadedComponentPathNames` (System.Object): Array of children components' path names
@@ -86,16 +32,17 @@ Array of children components' names
 
 ## Remarks
 
-This method is useful when the assembly document was opened with
-Quick View/Selective open
-.
-To get whether a component has hidden or suppressed children components, call
-IComponent2::HasUnloadedComponents
-.
+This method is useful when the assembly document was opened with Quick View/Selective open.
+
+To get whether a component has hidden or suppressed children components, call IComponent2::HasUnloadedComponents.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 
-- `IAssemblyDoc.GetUnloadedComponentNames`
-- `IAssemblyDoc.HasUnloadedComponents`
 - `IComponent2.GetHiddenUnloadedChildrenCount`
 - `IComponent2.HasUnloadedComponents`
+- `IAssemblyDoc.GetUnloadedComponentNames`
+- `IAssemblyDoc.HasUnloadedComponents`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConnectionPointType_e
-description: Connection point types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swConnectionPointType_e

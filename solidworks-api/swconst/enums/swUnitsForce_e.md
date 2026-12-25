@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUnitsForce_e
-description: Force units.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swUnitsForce_e

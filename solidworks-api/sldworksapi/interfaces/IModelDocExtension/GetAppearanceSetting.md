@@ -3,22 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetAppearanceSetting
 returns: AppearanceSetting
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - getappearancesetting
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - appearance
-  - setting
+since_version: 2012 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetAppearanceSetting
@@ -30,9 +18,6 @@ Gets the appearance setting for this document.
 ```csharp
 AppearanceSetting GetAppearanceSetting()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,27 +26,13 @@ IAppearanceSetting
 ## Remarks
 
 After calling this method:
-Set the properties in the
-IAppearanceSetting
-object.
-Call
-IModelDocExtension::GetDisplayStateSetting
-to obtain an
-IDisplayStateSetting
-object.
-Call
-IDisplayStateSetting::Names
-or
-IDisplayStateSetting::ISetNames
-to specify the display states.
-Call
-IDisplayStateSetting::Entities
-or
-IDisplayStateSetting::ISetEntities
-to specify the components.
-Call
-IDisplayStateSetting::Option
-to specify the scope of the display state setting.
-Get or set the material properties for the specified display states, components, and scope using
-IModelDocExtension::DisplayStateSpecMaterialPropertyValues
-.
+1. Set the properties in the IAppearanceSetting object.
+2. Call IModelDocExtension::GetDisplayStateSetting to obtain an IDisplayStateSetting object.
+3. Call IDisplayStateSetting::Names or IDisplayStateSetting::ISetNames to specify the display states.
+4. Call IDisplayStateSetting::Entities or IDisplayStateSetting::ISetEntities to specify the components.
+5. Call IDisplayStateSetting::Option to specify the scope of the display state setting.
+6. Get or set the material properties for the specified display states, components, and scope using IModelDocExtension::DisplayStateSpecMaterialPropertyValues.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later

@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSWPropertySheetEvents_HelpNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the Help button is clicked on a property sheet.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSWPropertySheetEvents_HelpNotifyEventHandler",
-  "description": "Fired when the Help button is clicked on a property sheet.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSWPropertySheetEvents_HelpNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSWPropertySheetEvents_HelpNotifyEventHandler",
+ "description": "Fired when the Help button is clicked on a property sheet.",
+ "signature": "public delegate System.Int32 DSWPropertySheetEvents_HelpNotifyEventHandler(System.Int32 PageIndex)",
+ "parameters": [
+  {
+   "name": "PageIndex",
+   "type": "System.Int32",
+   "description": "Page index of the add-in's Help"
+  }
+ ],
+ "returns": "",
+ "remarks": "Your application should only display Help if you have added a Help page.\n\nFor add-ins, if PageIndex is the same as the value returned by ISWPropertySheet::AddActivePage, then the add-in can display its Help.\n\nIf developing a C++ application, use swPropertySheetHelpNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

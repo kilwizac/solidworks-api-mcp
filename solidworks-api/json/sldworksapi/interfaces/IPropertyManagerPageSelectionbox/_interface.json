@@ -1,36 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPropertyManagerPageSelectionbox",
-    "inherits": null,
-    "description": "Allows you to access a\nPropertyManager page\nselection box control.",
-    "member_count": 23,
-    "docset": "sldworksapi",
-    "categories": [
-      "selections",
-      "ui"
-    ],
-    "common_members": [
-      "AddMenuPopupItem",
-      "AllowMultipleSelectOfSameEntity",
-      "AllowSelectInMultipleBoxes",
-      "Callout",
-      "CurrentSelection",
-      "EnableSelectIdenticalComponents",
-      "GetSelectedItems",
-      "GetSelectedItemsCount"
-    ]
-  },
-  "title": "IPropertyManagerPageSelectionbox",
-  "description": "Allows you to access a\nPropertyManager page\nselection box control.",
-  "common_members": [
-    "AddMenuPopupItem",
-    "AllowMultipleSelectOfSameEntity",
-    "AllowSelectInMultipleBoxes",
-    "Callout",
-    "CurrentSelection",
-    "EnableSelectIdenticalComponents",
-    "GetSelectedItems",
-    "GetSelectedItemsCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPropertyManagerPageSelectionbox",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "selections",
+   "ui"
   ]
+ },
+ "title": "IPropertyManagerPageSelectionbox",
+ "description": "Allows you to access a PropertyManager page selection box control.",
+ "remarks": "The behavior of your selection boxes imitates the behavior of SOLIDWORKS selection boxes, including:\n- Filters that you can use to specify which types of objects can be selected for the selection box.\n- Toggled object selection that selects objects on the first click, and clears them on the next click.\n- Clear selections item on the shortcut menu in the model view.\n\nSee Using PropertyManagerPage2 and the Related Objects for more information.",
+ "examples": [
+  {
+   "title": "Show Bubble ToolTip for PropertyManager Page Control (VBA)",
+   "href": "Show_Bubble_ToolTip_for_PropertyManager_Page_Control_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IPropertyManagerPage2.AddControl",
+  "IPropertyManagerPage2.IAddControl"
+ ]
 }

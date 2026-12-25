@@ -3,23 +3,11 @@ type: property
 interface: ISwScene
 member: FloorOffset
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - properties
-  - floor
-  - flooroffset
-  - iswscene
-  - sw
-  - offset
-  - double
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISwScene.FloorOffset
@@ -31,14 +19,15 @@ Gets or sets the height of the model above or below the floor of this scene.
 ```csharp
 System.Double FloorOffset {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Distance between the scene floor and the model
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- ISwScene (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene)
+- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)

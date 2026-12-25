@@ -1,0 +1,21 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Features of Components",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Features of Components",
+ "body": "In SOLIDWORKS 2006 and later, if you want to access a feature of an assembly component:\n1. Get the model document of the assembly component by calling:\n2. - IComponent2::ReferencedConfiguration\n   - IComponent2::GetModelDoc\n   - IModelDoc2::ShowConfiguration\n3. Traverse the FeatureManager design tree to access the feature by calling:\n4. - IModelDoc2::FirstFeature\n   - IFeature::GetNextFeature\n   - IFeature::GetNextSubFeature\n5. Call IFeature::GetTypeName to check the type of the feature.",
+ "members": [
+  "IComponent2.ReferencedConfiguration",
+  "IComponent2.GetModelDoc",
+  "IModelDoc2.ShowConfiguration",
+  "IModelDoc2.FirstFeature",
+  "IFeature.GetNextFeature",
+  "IFeature.GetNextSubFeature",
+  "IFeature.GetTypeName"
+ ],
+ "related": []
+}

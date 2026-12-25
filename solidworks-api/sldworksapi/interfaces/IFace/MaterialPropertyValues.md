@@ -3,21 +3,11 @@ type: property
 interface: IFace
 member: MaterialPropertyValues
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - materialpropertyvalues
-  - iface
-  - face
-  - material
-  - values
-  - object
-readonly: null
+categories: [geometry]
+readonly: false
 ---
 
 # IFace.MaterialPropertyValues
@@ -29,10 +19,3 @@ Obsolete. Superseded by IFace2::MaterialPropertyValues.
 ```csharp
 System.Object MaterialPropertyValues {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

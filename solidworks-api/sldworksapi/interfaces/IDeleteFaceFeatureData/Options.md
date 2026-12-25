@@ -3,29 +3,11 @@ type: property
 interface: IDeleteFaceFeatureData
 member: Options
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - options
-  - ideletefacefeaturedata
-  - delete
-  - face
-  - feature
-  - data
-  - int32
-  - insert
-  - change
-  - deleteface
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2010 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IDeleteFaceFeatureData.Options
@@ -37,9 +19,6 @@ Gets or sets the option for the DeleteFace feature.
 ```csharp
 System.Int32 Options {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,12 +26,14 @@ Option as defined in swFaceDeleteOption_e
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
 
 ## Examples
 
-- Insert and Change DeleteFace Feature (C#) (Insert_and_Change_DeleteFace_Feature_Example_CSharp.htm)
-- Insert and Change DeleteFace Feature (VB.NET) (Insert_and_Change_DeleteFace_Feature_Example_VBNET.htm)
-- Insert and Change DeleteFace Feature (VBA) (Insert_and_Change_DeleteFace_Feature_Example_VB.htm)
+- [Insert and Change DeleteFace Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Change_DeleteFace_Feature_Example_CSharp.htm)
+- [Insert and Change DeleteFace Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Change_DeleteFace_Feature_Example_VBNET.htm)
+- [Insert and Change DeleteFace Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Change_DeleteFace_Feature_Example_VB.htm)

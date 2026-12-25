@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTriadManipulatorControlPoints_e
-description: Triad manipulator control points.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swTriadManipulatorControlPoints_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPartNotify_e
-description: Part notifications.
-member_count: 83
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 85
+categories: [constants]
 ---
 
 # swPartNotify_e
@@ -22,6 +19,7 @@ Part notifications.
 | `swPartActiveDisplayStateChangePreNotify` | 60 | ActiveDisplayStateChangePreNotify |
 | `swPartActiveViewChangeNotify` | 53 | ActiveViewChangeNotify |
 | `swPartAddCustomPropertyNotify` | 21 | AddCustomPropertyNotify |
+| `swPartAddDependencyNotify` | 84 | AddDependencyNotify. The help page says 85; the SOLIDWORKS type library defines 84. |
 | `swPartAddDvePagePreNotify` |  | Not used |
 | `swPartAddItemNotify` | 16 | AddItemNotify |
 | `swPartAutoSaveNotify` | 12 | AutoSaveNotify |
@@ -38,6 +36,7 @@ Part notifications.
 | `swPartConvertToBodiesPostNotify` | 78 | ConvertToBodiesPostNotify |
 | `swPartConvertToBodiesPreNotify` | 77 | ConvertToBodiesPreNotify |
 | `swPartDeleteCustomPropertyNotify` | 23 | DeleteCustomPropertyNotify |
+| `swPartDeleteDependencyNotify` | 85 | DeleteDependencyNotify. The help page says 86; the SOLIDWORKS type library defines 85. |
 | `swPartDeleteItemNotify` | 18 | DeleteItemNotify |
 | `swPartDeleteItemPreNotify` | 41 | DeleteItemPreNotify |
 | `swPartDeleteSelectionPreNotify` | 27 | DeleteSelectionPreNotify |
@@ -100,3 +99,19 @@ Part notifications.
 | `swPartViewNewNotify` |  | Obsolete |
 | `swPartViewNewNotify2` | 14 | ViewNewNotify2 |
 | `swPartWeldmentCutListUpdatePostNotify` | 65 | WeldmentCutListUpdatePostNotify |
+
+## Remarks
+
+To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object. For example:
+
+For example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports part events (e.g., PartDoc.h), include:
+
+BEGIN_SINK_MAP(CSwPart)
+
+SINK_ENTRY_EX(ID_PARTDOC_EVENTS, DIID_DPartDocEvents, swPartDestroyNotify, DestroyNotify)
+
+SINK_ENTRY_EX(ID_PARTDOC_EVENTS, DIID_DPartDocEvents, swPartNewSelectionNotify, NewSelectionNotify)
+
+END_SINK_MAP()
+
+If developing a C++ application, use these enumerators to register for notifications for IPartDoc events.

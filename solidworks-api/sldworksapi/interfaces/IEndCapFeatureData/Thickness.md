@@ -3,24 +3,11 @@ type: property
 interface: IEndCapFeatureData
 member: Thickness
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IEndCapFeatureData.ThicknessRatioForOffset
-  - IEndCapFeatureData.UseThicknessRatioForOffset
-keywords:
-  - thickness
-  - iendcapfeaturedata
-  - end
-  - cap
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IEndCapFeatureData.Thickness
@@ -32,17 +19,18 @@ Gets or sets the thickness for this end-cap feature.
 ```csharp
 System.Double Thickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Thickness
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- IEndCapFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEndCapFeatureData)
+- [IEndCapFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IEndCapFeatureData.html)
 
 ## See Also
 

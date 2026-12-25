@@ -3,35 +3,10 @@ type: method
 interface: IGeneralTableFeature
 member: GetTableAnnotations
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-  - features
-related:
-  - IGeneralTableFeature.GetTableAnnotationCount
-  - IGeneralTableFeature.IGetTableAnnotations
-keywords:
-  - table
-  - annotations
-  - see
-  - also
-  - itableannotation
-  - general
-  - tables
-  - gettableannotations
-  - igeneraltablefeature
-  - feature
-  - object
-  - hide
-  - show
-  - row
-  - vba
-  - vb
-  - net
+since_version: 2006 SP0
+categories: [dimensions, drawings, features]
 ---
 
 # IGeneralTableFeature.GetTableAnnotations
@@ -43,22 +18,23 @@ Gets the table annotations for this general table feature.
 ```csharp
 System.Object GetTableAnnotations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of general table annotations
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Hide and Show Row (VBA) (Hide_and_Show_Row_Example_VB.htm)
-- Get General Table Feature (C#) (Get_General_Table_Feature_Example_CSharp.htm)
-- Get General Table Feature (VB.NET) (Get_General_Table_Feature_Example_VBNET.htm)
-- Get General Table Feature (VBA) (Get_General_Table_Feature_Example_VB.htm)
+- [Hide and Show Row (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Hide_and_Show_Row_Example_VB.htm)
+- [Get General Table Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_General_Table_Feature_Example_CSharp.htm)
+- [Get General Table Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_General_Table_Feature_Example_VBNET.htm)
+- [Get General Table Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_General_Table_Feature_Example_VB.htm)
 
 ## See Also
 
-- `IGeneralTableFeature.GetTableAnnotationCount`
 - `IGeneralTableFeature.IGetTableAnnotations`
+- `IGeneralTableFeature.GetTableAnnotationCount`

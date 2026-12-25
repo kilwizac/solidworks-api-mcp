@@ -3,24 +3,11 @@ type: property
 interface: IDistanceMateFeatureData
 member: MateAlignment
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - matealignment
-  - idistancematefeaturedata
-  - distance
-  - mate
-  - feature
-  - data
-  - alignment
-  - int32
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IDistanceMateFeatureData.MateAlignment
@@ -32,14 +19,15 @@ Gets or sets the alignment of this distance mate.
 ```csharp
 System.Int32 MateAlignment {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Mate alignment as defined in swMateAlign_e
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IDistanceMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData)
+- [IDistanceMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData.html)

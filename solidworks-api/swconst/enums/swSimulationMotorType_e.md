@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSimulationMotorType_e
-description: Simulation motor types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSimulationMotorType_e

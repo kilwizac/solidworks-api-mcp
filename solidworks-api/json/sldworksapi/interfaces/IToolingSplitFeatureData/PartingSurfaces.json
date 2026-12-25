@@ -1,51 +1,33 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IToolingSplitFeatureData",
-    "member": "PartingSurfaces",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "parts"
-    ],
-    "related": [
-      "IToolingSplitFeatureData.GetPartingSurfacesCount",
-      "IToolingSplitFeatureData.IGetPartingSurfaces",
-      "IToolingSplitFeatureData.ISetPartingSurfaces"
-    ],
-    "keywords": [
-      "partingsurfaces",
-      "itoolingsplitfeaturedata",
-      "tooling",
-      "split",
-      "feature",
-      "data",
-      "parting",
-      "surfaces",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "IToolingSplitFeatureData.PartingSurfaces",
-  "description": "Gets or sets the parting surface bodies for this tooling split feature.",
-  "signature": "System.Object PartingSurfaces {get; set;}",
-  "parameters": [],
-  "returns": "Array of parting surface bodies",
-  "remarks": "See\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [
-    {
-      "title": "IToolingSplitFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IToolingSplitFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IToolingSplitFeatureData",
+  "member": "PartingSurfaces",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "features",
+   "parts"
   ],
-  "related": [
-    "IToolingSplitFeatureData.GetPartingSurfacesCount",
-    "IToolingSplitFeatureData.IGetPartingSurfaces",
-    "IToolingSplitFeatureData.ISetPartingSurfaces"
-  ]
+  "readonly": false
+ },
+ "title": "IToolingSplitFeatureData.PartingSurfaces",
+ "description": "Gets or sets the parting surface bodies for this tooling split feature.",
+ "signature": "System.Object PartingSurfaces {get; set;}",
+ "parameters": [],
+ "returns": "Array of parting surface bodies",
+ "remarks": "See Accessing Selections that Define Features for additional details.",
+ "examples": [
+  {
+   "title": "IToolingSplitFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IToolingSplitFeatureData.html"
+  }
+ ],
+ "related": [
+  "IToolingSplitFeatureData.GetPartingSurfacesCount",
+  "IToolingSplitFeatureData.IGetPartingSurfaces",
+  "IToolingSplitFeatureData.ISetPartingSurfaces"
+ ]
 }

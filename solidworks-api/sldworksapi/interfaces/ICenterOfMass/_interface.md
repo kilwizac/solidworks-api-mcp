@@ -1,34 +1,34 @@
 ---
 type: interface
 interface: ICenterOfMass
-inherits: null
-description: Allows access to the centers of mass in a
-drawing view
-.
-member_count: 6
 docset: sldworksapi
-categories:
-  - drawings
-common_members:
-  - GetAnnotation
-  - GetCoordinates
-  - GetNext
-  - IGetAnnotation
-  - IGetCoordinates
-  - IGetNext
+deprecated: false
+since_version: 2013 SP0
+categories: [drawings]
 ---
 
 # ICenterOfMass
 
-Allows access to the centers of mass in a
-drawing view
-.
+Allows access to the centers of mass in a drawing view.
 
-## Common Members
+## Availability
 
-- `GetAnnotation`
-- `GetCoordinates`
-- `GetNext`
-- `IGetAnnotation`
-- `IGetCoordinates`
-- `IGetNext`
+SOLIDWORKS 2013 SP0 and later
+
+## Examples
+
+- [Get Centers of Mass in Drawing Views (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Centers_of_Mass_in_Drawing_Views_Example_VB.htm)
+- [Get Centers of Mass in Drawing Views (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Centers_of_Mass_in_Drawing_Views_Example_VBNET.htm)
+- [Get Centers of Mass in Drawing Views (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Centers_of_Mass_in_Drawing_Views_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertCenterOfMass`
+- `IFeatureManager.InsertCenterOfMassReferencePoint`
+
+## Accessors
+
+- `ICenterOfMass.GetNext`
+- `ICenterOfMass.IGetNext`
+- `IView.GetFirstCenterOfMass`
+- `IView.IGetFirstCenterOfMass`

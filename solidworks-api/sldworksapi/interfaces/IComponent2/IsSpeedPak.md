@@ -3,37 +3,10 @@ type: property
 interface: IComponent2
 member: IsSpeedPak
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IAssemblyDoc.CreateSpeedPak
-  - IAssemblyDoc.SetSpeedPakConfigurations
-  - IAssemblyDoc.SetSpeedPakToParent
-  - IAssemblyDoc.UpdateSpeedPak
-  - IAssemblyDoc.UseSpeedPak
-  - IConfiguration.IsSpeedPak
-keywords:
-  - speedpak
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - components
-  - icomponent2
-  - isspeedpak
-  - component2
-  - speed
-  - pak
-  - boolean
-  - create
-  - subassemblies
-  - vb
-  - net
-  - vba
+since_version: 2017 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -46,19 +19,20 @@ Gets whether the active configuration for this component is SpeedPak.
 ```csharp
 System.Boolean IsSpeedPak {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the active configuration for this component is SpeedPak, false if not
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## Examples
 
-- Create SpeedPak for Subassemblies (C#) (Create_SpeedPak_for_Subassemblies_Example_CSharp.htm)
-- Create SpeedPak for Subassemblies (VB.NET) (Create_SpeedPak_for_Subassemblies_Example_VBNET.htm)
-- Create SpeedPak for Subassemblies (VBA) (Create_SpeedPak_for_Subassemblies_Example_VB.htm)
+- [Create SpeedPak for Subassemblies (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_SpeedPak_for_Subassemblies_Example_CSharp.htm)
+- [Create SpeedPak for Subassemblies (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_SpeedPak_for_Subassemblies_Example_VBNET.htm)
+- [Create SpeedPak for Subassemblies (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_SpeedPak_for_Subassemblies_Example_VB.htm)
 
 ## See Also
 

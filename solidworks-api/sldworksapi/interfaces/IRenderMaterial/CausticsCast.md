@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: CausticsCast
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - causticscast
-  - irendermaterial
-  - render
-  - material
-  - caustics
-  - cast
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.CausticsCast
@@ -30,10 +19,11 @@ Gets or sets whether specular materials reflect caustic photons for illuminating
 ```csharp
 System.Boolean CausticsCast {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if specular materials reflect caustic photons, false if not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

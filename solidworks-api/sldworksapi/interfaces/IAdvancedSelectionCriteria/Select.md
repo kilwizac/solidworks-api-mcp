@@ -3,21 +3,10 @@ type: method
 interface: IAdvancedSelectionCriteria
 member: Select
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - selections
-related: []
-keywords:
-  - select
-  - iadvancedselectioncriteria
-  - advanced
-  - selection
-  - criteria
-  - boolean
+since_version: 2006 SP0
+categories: [assemblies, selections]
 ---
 
 # IAdvancedSelectionCriteria.Select
@@ -29,9 +18,6 @@ Selects the assembly components that satisfy the current advanced selection crit
 ```csharp
 System.Boolean Select()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,16 +26,16 @@ True if the components are selected, false if not
 ## Remarks
 
 Call this method after either:
-Loading
-the criteria from a
-*.xml
-file or a
-*.sqy
-legacy file.
+- Loading the criteria from a *.xml file or a *.sqy legacy file.
+
 - or -
-Adding
-items to the advanced component selection criteria list.
+
+- Adding items to the advanced component selection criteria list.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## Examples
 
-- IAdvancedSelectionCriteria (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedSelectionCriteria)
+- [IAdvancedSelectionCriteria](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedSelectionCriteria.html)

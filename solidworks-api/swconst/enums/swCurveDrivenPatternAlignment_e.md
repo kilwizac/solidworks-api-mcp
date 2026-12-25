@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCurveDrivenPatternAlignment_e
-description: Curve-driven pattern alignments.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCurveDrivenPatternAlignment_e

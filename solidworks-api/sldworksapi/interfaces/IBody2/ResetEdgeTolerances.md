@@ -3,22 +3,10 @@ type: method
 interface: IBody2
 member: ResetEdgeTolerances
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - resetedgetolerances
-  - ibody2
-  - body2
-  - reset
-  - edge
-  - tolerances
-  - void
+since_version: 2007 SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.ResetEdgeTolerances
@@ -30,18 +18,11 @@ Resets the tolerance on all edges of this body.
 ```csharp
 void ResetEdgeTolerances()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-Use this method if
-IBody2::Operations2
-or
-IBody2::IOperations2
-returns a non-manifold error. Then use IBody2::Operations2 or IBody2::IOperations2 again after using this method.
+Use this method if IBody2::Operations2 or IBody2::IOperations2 returns a non-manifold error. Then use IBody2::Operations2 or IBody2::IOperations2 again after using this method.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

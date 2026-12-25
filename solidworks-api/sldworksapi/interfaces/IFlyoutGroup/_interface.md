@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: IFlyoutGroup
-inherits: null
-description: Allows access to a flyout menu.
-member_count: 14
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - AddCommandItem
-  - AddContextMenuFlyout
-  - ButtonCount
-  - CmdID
-  - FlyoutType
-  - IconList
-  - LargeIconList
-  - LargeMainIcon
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IFlyoutGroup
 
 Allows access to a flyout menu.
 
-## Common Members
+## Remarks
 
-- `AddCommandItem`
-- `AddContextMenuFlyout`
-- `ButtonCount`
-- `CmdID`
-- `FlyoutType`
-- `IconList`
-- `LargeIconList`
-- `LargeMainIcon`
+This interface represents a group of flyout commands that appear when a specific entity is selected in a SOLIDWORKS model.
+
+## Examples
+
+- [Create Flyouts in the CommandManager (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Flyouts_in_the_CommandManager_Example_CSharp.htm)
+- [Create Flyouts in the CommandManager (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Flyouts_in_the_CommandManager_Example_VBNET.htm)
+
+## Accessors
+
+- `ICommandManager.CreateFlyoutGroup2`
+- `ICommandManager.GetFlyoutGroup`
+- `ICommandManager.GetFlyoutGroups`

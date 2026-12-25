@@ -3,35 +3,11 @@ type: property
 interface: ISectionViewData
 member: TransparentSection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related:
-  - ISectionViewData.SelectiveSection
-  - ISectionViewData.TransparencyValue
-keywords:
-  - section
-  - views
-  - see
-  - also
-  - idrsection
-  - transparent
-  - sectioning
-  - transparentsection
-  - isectionviewdata
-  - view
-  - data
-  - boolean
-  - selectively
-  - transparently
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2017 SP0
+categories: [documents, ui]
+readonly: false
 ---
 
 # ISectionViewData.TransparentSection
@@ -43,9 +19,6 @@ Gets or sets whether transparent sectioning is enabled in this section view.
 ```csharp
 System.Boolean TransparentSection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -53,22 +26,21 @@ True if transparent sectioning is enabled, false if not
 
 ## Remarks
 
-You can specify which sectioned bodies in multibody parts or which sectioned components in assemblies to transparently section. See
-ISectionViewData::TransparencyList
-and
-ISectionViewData::SectionTransparentItemsTransparent
-.
-ISectionViewData::TransparentSection is only available if
-ISectionViewData::ZonalSection
-is true.
+You can specify which sectioned bodies in multibody parts or which sectioned components in assemblies to transparently section. See ISectionViewData::TransparencyList and ISectionViewData::SectionTransparentItemsTransparent.
+
+ISectionViewData::TransparentSection is only available if ISectionViewData::ZonalSection is true.
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- Selectively and Transparently Section a Section View (C#) (Selectively_and_Transparently_Section_a_Section_View_Example_CSharp.htm)
-- Selectively and Transparently Section a Section View (VB.NET) (Selectively_and_Transparently_Section_a_Section_View_Example_VBNET.htm)
-- Selectively and Transparently Section a Section View (VBA) (Selectively_and_Transparently_Section_a_Section_View_Example_VB.htm)
+- [Selectively and Transparently Section a Section View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Selectively_and_Transparently_Section_a_Section_View_Example_CSharp.htm)
+- [Selectively and Transparently Section a Section View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Selectively_and_Transparently_Section_a_Section_View_Example_VBNET.htm)
+- [Selectively and Transparently Section a Section View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Selectively_and_Transparently_Section_a_Section_View_Example_VB.htm)
 
 ## See Also
 
-- `ISectionViewData.SelectiveSection`
 - `ISectionViewData.TransparencyValue`
+- `ISectionViewData.SelectiveSection`

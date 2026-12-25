@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDatumGbLeaderStyle_e
-description: Orientations of the leader for a round datum feature symbol.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDatumGbLeaderStyle_e

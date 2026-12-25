@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInsertOptions_e
-description: Options for pasting a sheet into a drawing document.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swInsertOptions_e

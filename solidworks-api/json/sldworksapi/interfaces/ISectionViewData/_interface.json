@@ -1,36 +1,61 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISectionViewData",
-    "inherits": null,
-    "description": "Allows you to create and access section views in parts and assemblies.",
-    "member_count": 35,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "ui"
-    ],
-    "common_members": [
-      "ExcludeSelectedItems",
-      "FirstColor",
-      "FirstOffset",
-      "FirstPlane",
-      "FirstReverseDirection",
-      "FirstRotationX",
-      "FirstRotationY",
-      "GetDynamicCenterTransform"
-    ]
-  },
-  "title": "ISectionViewData",
-  "description": "Allows you to create and access section views in parts and assemblies.",
-  "common_members": [
-    "ExcludeSelectedItems",
-    "FirstColor",
-    "FirstOffset",
-    "FirstPlane",
-    "FirstReverseDirection",
-    "FirstRotationX",
-    "FirstRotationY",
-    "GetDynamicCenterTransform"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISectionViewData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents",
+   "ui"
   ]
+ },
+ "title": "ISectionViewData",
+ "description": "Allows you to create and access section views in parts and assemblies.",
+ "remarks": "A section view is defined by multiple planes, colors, offsets, etc.\n\nTo create a section view in a part or assembly:\n1. Use IModelViewManager::CreateSectionViewData to create the ISectionViewData object.\n2. Set the properties of ISectionViewData.\n3. Use IModelViewManager::CreateSectionView to create the section view. IModelViewManager::CreateSectionView returns whether it successfully created the section view; it does not return whether it successfully created valid section bodies. Set ISectionViewData::Redraw to true to have IModelViewManager::CreateSectionView validate and return a status for section bodies instead of section views.",
+ "examples": [
+  {
+   "title": "Create Section View in Model (C#)",
+   "href": "Create_Section_View_in_Model_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Section View in Model (VB.NET)",
+   "href": "Create_Section_View_in_Model_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Section View in Model (VBA)",
+   "href": "Create_Section_View_in_Model_Example_VB.htm"
+  },
+  {
+   "title": "Get Section View Data (C#)",
+   "href": "Get_Section_View_Data_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Section View Data (VB.NET)",
+   "href": "Get_Section_View_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Section View Data (VBA)",
+   "href": "Get_Section_View_Data_Example_VB.htm"
+  },
+  {
+   "title": "Selectively and Transparently Section a Section View (C#)",
+   "href": "Selectively_and_Transparently_Section_a_Section_View_Example_CSharp.htm"
+  },
+  {
+   "title": "Selectively and Transparently Section a Section View (VB.NET)",
+   "href": "Selectively_and_Transparently_Section_a_Section_View_Example_VBNET.htm"
+  },
+  {
+   "title": "Selectively and Transparently Section a Section View (VBA)",
+   "href": "Selectively_and_Transparently_Section_a_Section_View_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IDrSection"
+ ],
+ "accessors": [
+  "IModelViewManager.CreateSectionViewData",
+  "IModelViewManager.GetSectionViewData"
+ ]
 }

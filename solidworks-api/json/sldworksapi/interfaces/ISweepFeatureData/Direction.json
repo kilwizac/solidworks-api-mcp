@@ -1,39 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISweepFeatureData",
-    "member": "Direction",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "direction",
-      "isweepfeaturedata",
-      "sweep",
-      "feature",
-      "data",
-      "int32"
-    ],
-    "readonly": null
-  },
-  "title": "ISweepFeatureData.Direction",
-  "description": "Gets or sets the direction type of this sweep feature.",
-  "signature": "System.Int32 Direction {get; set;}",
-  "parameters": [],
-  "returns": "Sweep path direction type as defined in swSweepDirection_e ; -1 if not valid",
-  "remarks": "This property is valid only if the profile is a\nsketch profile\n, and the\nsweep path\nextends through both sides of the sketch profile.",
-  "examples": [
-    {
-      "title": "ISweepFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISweepFeatureData",
+  "member": "Direction",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2017 SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "ISweepFeatureData.Direction",
+ "description": "Gets or sets the direction type of this sweep feature.",
+ "signature": "System.Int32 Direction {get; set;}",
+ "parameters": [],
+ "returns": "Sweep path direction type as defined in swSweepDirection_e; -1 if not valid",
+ "remarks": "This property is valid only if the profile is a sketch profile, and the sweep path extends through both sides of the sketch profile.",
+ "examples": [
+  {
+   "title": "ISweepFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html"
+  }
+ ],
+ "related": []
 }

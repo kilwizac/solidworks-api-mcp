@@ -3,23 +3,11 @@ type: property
 interface: IUserUnit
 member: PadZero
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related: []
-keywords:
-  - padzero
-  - iuserunit
-  - user
-  - unit
-  - pad
-  - zero
-  - boolean
-readonly: null
+since_version: 2001 SP0
+categories: [documents, ui]
+readonly: false
 ---
 
 # IUserUnit.PadZero
@@ -31,14 +19,15 @@ Gets whether to pad with zeroes.
 ```csharp
 System.Boolean PadZero {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to pad with zeroes, false to not
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- IUserUnit (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit)
+- [IUserUnit](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit.html)

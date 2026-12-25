@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBodyFolderFeatureType_e
-description: Body folder feature types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swBodyFolderFeatureType_e

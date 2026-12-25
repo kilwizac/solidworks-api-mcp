@@ -3,20 +3,10 @@ type: property
 interface: IRenderMaterial
 member: MaterialID
 returns: System.Int32
-parameters: []
 docset: sldworksapi
-deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - materialid
-  - irendermaterial
-  - render
-  - material
-  - id
-  - int32
+deprecated: true
+since_version: 2008 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -29,10 +19,11 @@ Not supported in SOLIDWORKS 2011 and later. Superseded by IRenderMaterial::GetMa
 ```csharp
 System.Int32 MaterialID {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Appearance ID
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

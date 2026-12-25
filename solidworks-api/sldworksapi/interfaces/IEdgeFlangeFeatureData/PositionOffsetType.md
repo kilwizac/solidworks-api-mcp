@@ -3,30 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: PositionOffsetType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.PositionOffsetDistance
-  - IEdgeFlangeFeatureData.PositionOffsetReference
-  - IEdgeFlangeFeatureData.ReversePositionOffset
-  - IEdgeFlangeFeatureData.UsePositionTrimSideBends
-keywords:
-  - positionoffsettype
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - position
-  - offset
-  - type
-  - int32
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.PositionOffsetType
@@ -38,9 +19,6 @@ Gets or sets the flange position offset end condition of this edge flange.
 ```csharp
 System.Int32 PositionOffsetType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,14 +26,17 @@ Flange position offset end condition as defined in swFlangeOffsetTypes_e
 
 ## Remarks
 
-This property is valid only if
-IEdgeFlangeFeatureData::UsePositionOffset
-is set to true.
+This property is valid only if IEdgeFlangeFeatureData::UsePositionOffset is set to true.
+
 The default value of this property is swFlangeOffsetTypes_e.swFlangeOffsetBlind.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
 
 ## See Also
 

@@ -3,28 +3,11 @@ type: property
 interface: ISpring
 member: SectionProfileCenter
 returns: MathPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISpring.BaseProfile
-  - ISpring.GetProfilePoints
-  - ISpring.ProfileParameters
-  - ISpring.ProfileType
-  - ISpring.SectionProfile
-keywords:
-  - sectionprofilecenter
-  - ispring
-  - spring
-  - section
-  - profile
-  - center
-  - math
-  - point
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.SectionProfileCenter
@@ -36,13 +19,14 @@ Gets or sets the center point of the section profile of the spring.
 ```csharp
 MathPoint SectionProfileCenter {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Center point
+
+## Availability
+
+SOLIDWORKS 2005 SP1 and later
 
 ## See Also
 

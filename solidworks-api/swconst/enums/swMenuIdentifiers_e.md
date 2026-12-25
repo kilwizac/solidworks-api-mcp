@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMenuIdentifiers_e
-description: Menu item types.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swMenuIdentifiers_e

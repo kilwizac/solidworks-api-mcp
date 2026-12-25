@@ -3,33 +3,10 @@ type: method
 interface: IModelDoc2
 member: AlignParallelDimensions
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - dimensions
-  - documents
-  - ui
-related:
-  - IModelDoc2.AlignDimensions
-  - IModelDoc2.AlignOrdinate
-  - IModelDoc2.BreakDimensionAlignment
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - align
-  - dimensions
-  - linear
-  - parallel
-  - alignparalleldimensions
-  - imodeldoc2
-  - model
-  - doc2
-  - void
+since_version: 2001Plus SP0
+categories: [core, dimensions, documents, ui]
 ---
 
 # IModelDoc2.AlignParallelDimensions
@@ -41,13 +18,10 @@ Aligns the selected linear dimensions in a parallel fashion.
 ```csharp
 void AlignParallelDimensions()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

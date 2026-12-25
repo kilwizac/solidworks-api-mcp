@@ -3,22 +3,10 @@ type: method
 interface: IDetailCircle
 member: GetTextFormat
 returns: TextFormat
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IDetailCircle.GetUseDocTextFormat
-  - IDetailCircle.SetTextFormat
-keywords:
-  - gettextformat
-  - idetailcircle
-  - detail
-  - circle
-  - text
-  - format
+since_version: 2001 SP0
+categories: [drawings]
 ---
 
 # IDetailCircle.GetTextFormat
@@ -30,15 +18,16 @@ Gets the text format for this detail circle.
 ```csharp
 TextFormat GetTextFormat()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the ITextFormat object
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## See Also
 
-- `IDetailCircle.GetUseDocTextFormat`
 - `IDetailCircle.SetTextFormat`
+- `IDetailCircle.GetUseDocTextFormat`

@@ -3,24 +3,11 @@ type: property
 interface: IEndCapFeatureData
 member: DepthDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - depthdistance
-  - iendcapfeaturedata
-  - end
-  - cap
-  - feature
-  - data
-  - depth
-  - distance
-  - double
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # IEndCapFeatureData.DepthDistance
@@ -32,14 +19,15 @@ Gets or sets the depth distance for this end cap feature.
 ```csharp
 System.Double DepthDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Depth distance
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IEndCapFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEndCapFeatureData)
+- [IEndCapFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IEndCapFeatureData.html)

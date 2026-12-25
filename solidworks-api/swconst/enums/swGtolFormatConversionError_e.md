@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGtolFormatConversionError_e
-description: Gtol format conversion errors.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swGtolFormatConversionError_e

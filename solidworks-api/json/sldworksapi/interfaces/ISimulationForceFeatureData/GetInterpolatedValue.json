@@ -1,55 +1,32 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISimulationForceFeatureData",
-    "member": "GetInterpolatedValue",
-    "returns": "System.Double",
-    "parameters": [
-      {
-        "name": "Time",
-        "type": "System.Double",
-        "description": "Time at which to get the interpolated value"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents",
-      "features"
-    ],
-    "related": [
-      "ISimulationForceFeatureData.FunctionInterpolatedValues",
-      "ISimulationForceFeatureData.InterpolationScheme"
-    ],
-    "keywords": [
-      "getinterpolatedvalue",
-      "isimulationforcefeaturedata",
-      "simulation",
-      "force",
-      "feature",
-      "data",
-      "interpolated",
-      "value",
-      "time",
-      "double"
-    ]
-  },
-  "title": "ISimulationForceFeatureData.GetInterpolatedValue",
-  "description": "Gets the interpolated value at the specified time for this Force feature.",
-  "signature": "System.Double GetInterpolatedValue( \n   System.Double\nTime\n)",
-  "parameters": [
-    {
-      "name": "Time",
-      "type": "System.Double",
-      "description": "Time at which to get the interpolated value"
-    }
-  ],
-  "returns": "Interpolated value",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "ISimulationForceFeatureData.FunctionInterpolatedValues",
-    "ISimulationForceFeatureData.InterpolationScheme"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISimulationForceFeatureData",
+  "member": "GetInterpolatedValue",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "documents",
+   "features"
   ]
+ },
+ "title": "ISimulationForceFeatureData.GetInterpolatedValue",
+ "description": "Gets the interpolated value at the specified time for this Force feature.",
+ "signature": "System.Double GetInterpolatedValue(System.Double Time)",
+ "parameters": [
+  {
+   "name": "Time",
+   "type": "System.Double",
+   "description": "Time at which to get the interpolated value"
+  }
+ ],
+ "returns": "Interpolated value",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "ISimulationForceFeatureData.InterpolationScheme",
+  "ISimulationForceFeatureData.FunctionInterpolatedValues"
+ ]
 }

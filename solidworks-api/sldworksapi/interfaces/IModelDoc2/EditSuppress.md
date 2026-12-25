@@ -3,23 +3,10 @@ type: method
 interface: IModelDoc2
 member: EditSuppress
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - editsuppress
-  - imodeldoc2
-  - model
-  - doc2
-  - edit
-  - suppress
-  - boolean
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.EditSuppress
@@ -31,10 +18,3 @@ Obsolete. Superseded IModelDoc2::EditSuppress2.
 ```csharp
 System.Boolean EditSuppress()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

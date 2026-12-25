@@ -3,27 +3,10 @@ type: method
 interface: IEdgeFlangeFeatureData
 member: GetPositionReferenceType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.PositionType
-  - IEdgeFlangeFeatureData.UsePositionTrimSideBends
-keywords:
-  - getpositionreferencetype
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - position
-  - reference
-  - type
-  - int32
+since_version: 2001 SP2
+categories: [features, geometry]
 ---
 
 # IEdgeFlangeFeatureData.GetPositionReferenceType
@@ -35,13 +18,14 @@ Gets the position reference type from the edge flange.
 ```csharp
 System.Int32 GetPositionReferenceType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Position reference type as defined in swSelectionReferenceTypes_e
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

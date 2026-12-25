@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swViewDisplayMode_e
-description: View display modes.
-member_count: 13
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 13
+categories: [constants]
 ---
 
 # swViewDisplayMode_e

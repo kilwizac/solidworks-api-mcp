@@ -3,22 +3,11 @@ type: property
 interface: ISelectData
 member: Y
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - selections
-related:
-  - ISelectData.X
-  - ISelectData.Z
-keywords:
-  - iselectdata
-  - select
-  - data
-  - double
-readonly: null
+since_version: 2004 SP0
+categories: [documents, selections]
+readonly: false
 ---
 
 # ISelectData.Y
@@ -30,13 +19,14 @@ Gets or sets the Y coordinate for the selection point.
 ```csharp
 System.Double Y {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Y coordinate for the selection point
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

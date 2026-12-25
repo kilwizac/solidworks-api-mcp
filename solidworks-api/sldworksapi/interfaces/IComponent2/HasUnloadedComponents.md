@@ -3,28 +3,10 @@ type: method
 interface: IComponent2
 member: HasUnloadedComponents
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IAssemblyDoc.HasUnloadedComponents
-  - IComponent2.GetHiddenUnloadedChildrenCount
-  - IComponent2.GetUnloadedComponentNames
-keywords:
-  - hidden
-  - components
-  - unloaded
-  - see
-  - also
-  - icomponent2
-  - suppressed
-  - hasunloadedcomponents
-  - component2
-  - has
-  - boolean
+since_version: 2009 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.HasUnloadedComponents
@@ -36,16 +18,17 @@ Gets whether this component has hidden or suppressed unloaded children component
 ```csharp
 System.Boolean HasUnloadedComponents()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this component has hidden or suppressed unloaded children components, false if not
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `IAssemblyDoc.HasUnloadedComponents`
-- `IComponent2.GetHiddenUnloadedChildrenCount`
 - `IComponent2.GetUnloadedComponentNames`
+- `IComponent2.GetHiddenUnloadedChildrenCount`
+- `IAssemblyDoc.HasUnloadedComponents`

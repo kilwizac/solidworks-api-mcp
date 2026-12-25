@@ -3,24 +3,10 @@ type: method
 interface: IDimensionTolerance
 member: GetHoleFitValue
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICalloutVariable.HoleFit
-  - IDimensionTolerance.FitType
-keywords:
-  - getholefitvalue
-  - idimensiontolerance
-  - dimension
-  - tolerance
-  - hole
-  - fit
-  - value
-  - string
+since_version: 2006 SP0
+categories: [dimensions]
 ---
 
 # IDimensionTolerance.GetHoleFitValue
@@ -32,9 +18,6 @@ Gets the tolerance hole fit value.
 ```csharp
 System.String GetHoleFitValue()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,17 +25,15 @@ Tolerance hole fit value
 
 ## Remarks
 
-Depending on the
-type of fit tolerance
-, to:
-get the tolerance shaft fit value, use
-IDimensionTolerance::GetShaftFitValue
-.
-set the tolerance fit values, use
-IDimensionTolerance::SetFitValues
-.
+Depending on the type of fit tolerance, to:
+- get the tolerance shaft fit value, use IDimensionTolerance::GetShaftFitValue.
+- set the tolerance fit values, use IDimensionTolerance::SetFitValues.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 
-- `ICalloutVariable.HoleFit`
 - `IDimensionTolerance.FitType`
+- `ICalloutVariable.HoleFit`

@@ -3,18 +3,10 @@ type: method
 interface: IMathVector
 member: Normalise
 returns: MathVector
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - normalise
-  - imathvector
-  - math
-  - vector
+since_version: 2001Plus SP2
+categories: [documents]
 ---
 
 # IMathVector.Normalise
@@ -26,10 +18,11 @@ Gets the unit-length vector for this math vector.
 ```csharp
 MathVector Normalise()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Unit-length vector
+
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later

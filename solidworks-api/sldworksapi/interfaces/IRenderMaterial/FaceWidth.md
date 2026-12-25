@@ -3,23 +3,11 @@ type: property
 interface: IRenderMaterial
 member: FaceWidth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - ui
-related: []
-keywords:
-  - facewidth
-  - irendermaterial
-  - render
-  - material
-  - face
-  - width
-  - double
-readonly: null
+since_version: 2025 SP0
+categories: [geometry, ui]
+readonly: false
 ---
 
 # IRenderMaterial.FaceWidth
@@ -31,10 +19,11 @@ Gets or sets the face width.
 ```csharp
 System.Double FaceWidth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Face width
+
+## Availability
+
+SOLIDWORKS 2025 SP0 and later

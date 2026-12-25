@@ -3,26 +3,11 @@ type: property
 interface: ISheetMetalFeatureData
 member: UseMaterialSheetMetalParameters
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBaseFlangeFeatureData.Initialize
-keywords:
-  - usematerialsheetmetalparameters
-  - isheetmetalfeaturedata
-  - sheet
-  - metal
-  - feature
-  - data
-  - use
-  - material
-  - parameters
-  - boolean
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISheetMetalFeatureData.UseMaterialSheetMetalParameters
@@ -34,9 +19,6 @@ Gets or sets whether to use the properties of the material applied when creating
 ```csharp
 System.Boolean UseMaterialSheetMetalParameters {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,9 +26,11 @@ True to use the material sheet metal parameters, false to not
 
 ## Remarks
 
-This property is valid only when
-ISheetMetalFeatureData::GetUseGaugeTable
-returns false.
+This property is valid only when ISheetMetalFeatureData::GetUseGaugeTable returns false.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## See Also
 

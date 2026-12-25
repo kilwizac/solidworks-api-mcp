@@ -3,27 +3,10 @@ type: method
 interface: IMidSurface3
 member: GetFacePairCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IMidSurface3.GetFirstFacePair
-  - IMidSurface3.GetNextFacePair
-  - IMidSurface3.IGetFirstFacePair
-  - IMidSurface3.IGetNextFacePair
-keywords:
-  - getfacepaircount
-  - imidsurface3
-  - mid
-  - surface3
-  - face
-  - pair
-  - count
-  - int32
+since_version: 2009 SP0
+categories: [documents, geometry]
 ---
 
 # IMidSurface3.GetFacePairCount
@@ -35,13 +18,14 @@ Gets the number of parallel pairs of faces found in the original part body that 
 ```csharp
 System.Int32 GetFacePairCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of parallel face pairs from the original part body
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

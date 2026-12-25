@@ -3,19 +3,10 @@ type: method
 interface: IComponent
 member: GetBody
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - getbody
-  - icomponent
-  - component
-  - body
-  - object
+categories: [geometry]
 ---
 
 # IComponent.GetBody
@@ -27,10 +18,3 @@ Obsolete. Superseded by IComponent2::GetBody.
 ```csharp
 System.Object GetBody()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

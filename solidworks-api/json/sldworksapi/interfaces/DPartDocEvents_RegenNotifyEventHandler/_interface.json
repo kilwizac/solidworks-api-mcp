@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_RegenNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when a part document is about to be rebuilt.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_RegenNotifyEventHandler",
-  "description": "Pre-notifies the user program when a part document is about to be rebuilt.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_RegenNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_RegenNotifyEventHandler",
+ "description": "Pre-notifies the user program when a part document is about to be rebuilt.",
+ "signature": "public delegate System.Int32 DPartDocEvents_RegenNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "You can also use IModelDoc2::GetUpdateStamp to determine when changes have taken place in this document.\n\nReturn S_FALSE to stop from proceeding with the action that caused the notification.\n\nIf developing a C++ application, use swPartRegenNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

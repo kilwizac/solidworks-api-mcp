@@ -3,22 +3,11 @@ type: property
 interface: IAppearanceSetting
 member: SpecularSpread
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - specularspread
-  - iappearancesetting
-  - appearance
-  - setting
-  - specular
-  - spread
-  - double
-readonly: null
+since_version: 2012 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IAppearanceSetting.SpecularSpread
@@ -30,9 +19,6 @@ Gets or sets the blurriness of reflections on a surface.
 ```csharp
 System.Double SpecularSpread {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,3 +27,7 @@ None.
 ## Remarks
 
 See SOLIDWORKS Help for more information about appearances.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later

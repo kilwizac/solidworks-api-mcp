@@ -3,20 +3,10 @@ type: property
 interface: ISwOLEObject
 member: Clsid
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - clsid
-  - iswoleobject
-  - sw
-  - ole
-  - object
-  - string
+since_version: 2006 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -29,14 +19,15 @@ Gets the class ID of this OLE object.
 ```csharp
 System.String Clsid {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Either an alpha-numeric string or the class ID of the host application
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- ISwOLEObject (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwOLEObject)
+- [ISwOLEObject](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwOLEObject.html)

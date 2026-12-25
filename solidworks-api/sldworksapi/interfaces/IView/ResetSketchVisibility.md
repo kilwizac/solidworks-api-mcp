@@ -3,28 +3,10 @@ type: method
 interface: IView
 member: ResetSketchVisibility
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - sketches
-  - ui
-related: []
-keywords:
-  - resetsketchvisibility
-  - iview
-  - view
-  - reset
-  - sketch
-  - visibility
-  - void
-  - sketches
-  - drawing
-  - vb
-  - net
-  - vba
+since_version: 2011 SP1
+categories: [drawings, sketches, ui]
 ---
 
 # IView.ResetSketchVisibility
@@ -36,16 +18,13 @@ Resets the visibility of the sketches in the drawing view so that the drawing vi
 ```csharp
 void ResetSketchVisibility()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2011 SP1 and later
 
 ## Examples
 
-- Reset Visibility of Sketches in Drawing View (C#) (Reset_Visibility_of_Sketches_in_Drawing_View_Example_CSharp.htm)
-- Reset Visibility of Sketches in Drawing View (VB.NET) (Reset_Visibility_of_Sketches_in_Drawing_View_Example_VBNET.htm)
-- Reset Visibility of Sketches in Drawing View (VBA) (Reset_Visibility_of_Sketches_in_Drawing_View_Example_VB.htm)
+- [Reset Visibility of Sketches in Drawing View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Reset_Visibility_of_Sketches_in_Drawing_View_Example_CSharp.htm)
+- [Reset Visibility of Sketches in Drawing View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Reset_Visibility_of_Sketches_in_Drawing_View_Example_VBNET.htm)
+- [Reset Visibility of Sketches in Drawing View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Reset_Visibility_of_Sketches_in_Drawing_View_Example_VB.htm)

@@ -3,35 +3,10 @@ type: method
 interface: ISecondaryMemberUpToMembersFeatureData
 member: SetPointMemberPairs
 returns: System.Boolean
-parameters:
-  -
-    name: Points
-    type: System.Object
-    description: Array of IVertex es or ISketchPoint s
-  -
-    name: Members
-    type: System.Object
-    description: Array of IStructureSystemMemberFeatureData s
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - setpointmemberpairs
-  - isecondarymemberuptomembersfeaturedata
-  - secondary
-  - member
-  - up
-  - members
-  - feature
-  - data
-  - point
-  - pairs
-  - points
-  - object
-  - boolean
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ISecondaryMemberUpToMembersFeatureData.SetPointMemberPairs
@@ -41,28 +16,20 @@ Sets the point-member pair(s) used to create one or more secondary structure sys
 ## Signature
 
 ```csharp
-System.Boolean SetPointMemberPairs( 
-   System.Object
-Points
-,
-   System.Object
-Members
-)
+System.Boolean SetPointMemberPairs(System.Object Points, System.Object Members)
 ```
+
 ## Parameters
 
-- `Points` (System.Object): Array of IVertex es or ISketchPoint s
-- `Members` (System.Object): Array of IStructureSystemMemberFeatureData s
-
-## Return Value
-
-Unknown.
+- `Points` (System.Object): Array of IVertexes or ISketchPoints
+- `Members` (System.Object): Array of IStructureSystemMemberFeatureDatas
 
 ## Remarks
 
 Points and Members arrays must be ordered to create point-member pairs.
-This method is valid only if
-ISecondaryMemberUpToMembersFeatureData::MemberPointParametersType
-is set to
-swSecondaryMemberUpToMembersMemberPointParameters_e
-.swSecondaryMemberUpToMembersMemberPointParameters_PointMemberPair.
+
+This method is valid only if ISecondaryMemberUpToMembersFeatureData::MemberPointParametersType is set to swSecondaryMemberUpToMembersMemberPointParameters_e.swSecondaryMemberUpToMembersMemberPointParameters_PointMemberPair.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later

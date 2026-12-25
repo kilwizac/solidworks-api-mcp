@@ -3,30 +3,10 @@ type: method
 interface: IFlyoutGroup
 member: RemoveAllCommandItems
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IFlyoutGroup.RemoveCommandItem
-  - IFlyoutGroup.ReplaceCommandItem
-keywords:
-  - removeallcommanditems
-  - iflyoutgroup
-  - flyout
-  - group
-  - remove
-  - all
-  - command
-  - items
-  - void
-  - create
-  - flyouts
-  - commandmanager
-  - vb
-  - net
+since_version: 2011 SP0
+categories: [ui]
 ---
 
 # IFlyoutGroup.RemoveAllCommandItems
@@ -38,18 +18,15 @@ Removes all command items from this flyout.
 ```csharp
 void RemoveAllCommandItems()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2011 SP0 and later
 
 ## Examples
 
-- Create Flyouts in the CommandManager (C#) (Create_Flyouts_in_the_CommandManager_Example_CSharp.htm)
-- Create Flyouts in the CommandManager (VB.NET) (Create_Flyouts_in_the_CommandManager_Example_VBNET.htm)
+- [Create Flyouts in the CommandManager (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Flyouts_in_the_CommandManager_Example_CSharp.htm)
+- [Create Flyouts in the CommandManager (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Flyouts_in_the_CommandManager_Example_VBNET.htm)
 
 ## See Also
 

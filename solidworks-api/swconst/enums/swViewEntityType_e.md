@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swViewEntityType_e
-description: View entity types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swViewEntityType_e

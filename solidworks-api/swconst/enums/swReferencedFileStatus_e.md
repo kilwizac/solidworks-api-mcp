@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swReferencedFileStatus_e
-description: Reference file open error codes.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swReferencedFileStatus_e

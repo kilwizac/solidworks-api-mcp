@@ -3,31 +3,11 @@ type: property
 interface: ISimulationForceFeatureData
 member: ForceFunctionType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationForceFeatureData.FunctionConstantValue
-  - ISimulationForceFeatureData.FunctionExpression
-  - ISimulationForceFeatureData.GetFunctionHarmonicValues
-  - ISimulationForceFeatureData.GetFunctionStepValues
-  - ISimulationForceFeatureData.SetFunctionHarmonicValues
-  - ISimulationForceFeatureData.SetFunctionStepValues
-keywords:
-  - forcefunctiontype
-  - isimulationforcefeaturedata
-  - simulation
-  - force
-  - feature
-  - data
-  - function
-  - type
-  - int32
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationForceFeatureData.ForceFunctionType
@@ -39,19 +19,20 @@ Gets or sets the type of function for this Force feature.
 ```csharp
 System.Int32 ForceFunctionType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of function as defined in swSimulationForceFunctionType_e
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `ISimulationForceFeatureData.FunctionConstantValue`
-- `ISimulationForceFeatureData.FunctionExpression`
 - `ISimulationForceFeatureData.GetFunctionHarmonicValues`
 - `ISimulationForceFeatureData.GetFunctionStepValues`
 - `ISimulationForceFeatureData.SetFunctionHarmonicValues`
 - `ISimulationForceFeatureData.SetFunctionStepValues`
+- `ISimulationForceFeatureData.FunctionConstantValue`
+- `ISimulationForceFeatureData.FunctionExpression`

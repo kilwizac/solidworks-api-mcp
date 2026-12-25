@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swZonalSectionViewZones_e
-description: Intersection zones for section views. Bitmask
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swZonalSectionViewZones_e
@@ -25,3 +22,7 @@ Intersection zones for section views. Bitmask
 | `swZonalSectionViewZones_swZonalSectionViewZone_6` | 32 |  |
 | `swZonalSectionViewZones_swZonalSectionViewZone_7` | 64 |  |
 | `swZonalSectionViewZones_swZonalSectionViewZone_8` | 128 |  |
+
+## Remarks
+
+Descriptions of the intersection zones in relation to the number of sectioning planes appear in ISectionViewData::SectionedZones.

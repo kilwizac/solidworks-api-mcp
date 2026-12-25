@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: SketchAlign
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - sketchalign
-  - imodeldoc
-  - model
-  - doc
-  - sketch
-  - align
-  - void
+categories: [sketches]
 ---
 
 # IModelDoc.SketchAlign
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::SketchAlign.
 ```csharp
 void SketchAlign()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

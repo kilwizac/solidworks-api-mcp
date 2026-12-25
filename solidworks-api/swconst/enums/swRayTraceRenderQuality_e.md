@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRayTraceRenderQuality_e
-description: Ray-trace render quality.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swRayTraceRenderQuality_e

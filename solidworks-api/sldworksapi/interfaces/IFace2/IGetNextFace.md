@@ -3,27 +3,10 @@ type: method
 interface: IFace2
 member: IGetNextFace
 returns: Face2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.GetFirstFace
-  - IBody2.GetFirstSelectedFace
-  - IBody2.IGetFirstFace
-  - IBody2.IGetFirstSelectedFace
-  - IFace2.GetNextFace
-keywords:
-  - igetnextface
-  - iface2
-  - face2
-  - next
-  - face
-  - traverse
-  - bodies
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IFace2.IGetNextFace
@@ -35,22 +18,23 @@ Gets the next face in a body.
 ```csharp
 Face2 IGetNextFace()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the next face in a body
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Traverse Bodies (C++) (Traverse_Bodies_Example_CPlusPlusCLI.htm)
+- [Traverse Bodies (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Bodies_Example_CPlusPlusCLI.htm)
 
 ## See Also
 
+- `IFace2.GetNextFace`
 - `IBody2.GetFirstFace`
 - `IBody2.GetFirstSelectedFace`
 - `IBody2.IGetFirstFace`
 - `IBody2.IGetFirstSelectedFace`
-- `IFace2.GetNextFace`

@@ -3,24 +3,10 @@ type: method
 interface: IDatumTargetSym
 member: GetTriangleCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDatumTargetSym.GetTriangleAtIndex
-  - IDatumTargetSym.IGetTriangleAtIndex
-keywords:
-  - gettrianglecount
-  - idatumtargetsym
-  - datum
-  - target
-  - sym
-  - triangle
-  - count
-  - int32
+categories: [dimensions]
 ---
 
 # IDatumTargetSym.GetTriangleCount
@@ -32,9 +18,6 @@ Gets the number of triangles in this datum target symbol.
 ```csharp
 System.Int32 GetTriangleCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

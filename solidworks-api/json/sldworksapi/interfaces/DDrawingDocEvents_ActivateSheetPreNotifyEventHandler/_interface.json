@@ -1,17 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_ActivateSheetPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program before activating the drawing sheet.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_ActivateSheetPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2013 SP0",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_ActivateSheetPreNotifyEventHandler",
+ "description": "Notifies the user program before activating the drawing sheet.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_ActivateSheetPreNotifyEventHandler(System.String SheetName)",
+ "parameters": [
+  {
+   "name": "SheetName",
+   "type": "System.String",
+   "description": "Name of the drawing sheet"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingActivateSheetPreNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notification When Activating a Sheet (VBA)",
+   "href": "Fire_Notification_When_Sheet_is_Activated_Example_VB.htm"
   },
-  "title": "DDrawingDocEvents_ActivateSheetPreNotifyEventHandler",
-  "description": "Notifies the user program before activating the drawing sheet.",
-  "common_members": []
+  {
+   "title": "Fire Notification When Activating a Sheet (VB.NET)",
+   "href": "Fire_Notification_When_Sheet_Is_Activated_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notification When Activating a Sheet (C#)",
+   "href": "Fire_Notification_When_Sheet_Is_Activated_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

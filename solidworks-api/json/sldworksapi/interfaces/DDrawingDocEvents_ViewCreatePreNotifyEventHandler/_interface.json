@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_ViewCreatePreNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user application when a drawing view is about to be created.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings",
-      "ui"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_ViewCreatePreNotifyEventHandler",
-  "description": "Pre-notifies the user application when a drawing view is about to be created.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_ViewCreatePreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "drawings",
+   "ui"
+  ]
+ },
+ "title": "DDrawingDocEvents_ViewCreatePreNotifyEventHandler",
+ "description": "Pre-notifies the user application when a drawing view is about to be created.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_ViewCreatePreNotifyEventHandler(System.Object modelDocBeingAdded)",
+ "parameters": [
+  {
+   "name": "modelDocBeingAdded",
+   "type": "System.Object",
+   "description": "Model document used to create the drawing view"
+  }
+ ],
+ "returns": "",
+ "remarks": "This notification occurs just before the drawing view is added as a feature to the drawing document. Use IModelDoc2::GetPathName and IConfigurationManager::ActiveConfiguration to get the model document's path, filename, and configuration to use to create the drawing view.\n\nThis notification also gets fired for empty drawing views. Because empty drawing views do not have a model document, the argument ModelDocBeingAdded is NULL or Nothing. Use the event handler to check ModelDocBeingAdded for NULL or Nothing before using this notification.\n\nIf developing a C++ application, then use swDrawingViewCreatePreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAppNotify_e
-description: Application notifications.
-member_count: 46
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 46
+categories: [constants]
 ---
 
 # swAppNotify_e
@@ -36,7 +33,7 @@ Application notifications.
 | `swAppEndTranslationNotify` | 17 | EndTranslationNotify. The help page says 16; the SOLIDWORKS type library defines 17. |
 | `swAppFileCloseNotify` | 32 | FileCloseNotify |
 | `swAppFileNewNotify` | 2 | Obsolete |
-| `swAppFileNewNotify2` | 12 | FileNewNotify2 NOTE: Because it is possible to have a NULL active document when an add-in is notified using swAppFileOpenNotify2, use ISldWorks::IGetOpenDocumentByName2 instead of ISldWorks::IActiveDoc2 . |
+| `swAppFileNewNotify2` | 12 | FileNewNotify2 NOTE: Because it is possible to have a NULL active document when an add-in is notified using swAppFileOpenNotify2, use ISldWorks::IGetOpenDocumentByName2 instead of ISldWorks::IActiveDoc2. |
 | `swAppFileNewPreNotify` | 26 | FileNewPreNotify |
 | `swAppFileOpenNotify` | 1 | Obsolete |
 | `swAppFileOpenNotify2` | 13 | FileOpenNotify2 |
@@ -63,3 +60,23 @@ Application notifications.
 | `swAppTaskPanePinnedNotify` | 39 | TaskPanePinnedNotify |
 | `swAppTaskPaneShowNotify` | 42 | TaskPaneShowNotify |
 | `swAppTaskPaneUnpinnedNotify` | 40 | TaskPaneUnpinnedNotify |
+
+## Remarks
+
+To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.
+
+For example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports SOLIDWORKS events (<ATL_object_name>.h), include:
+
+BEGIN_SINK_MAP(C<ATL_object_name>)
+
+SINK_ENTRY_EX(ID_SLDWORKS_EVENTS, DIID_DSldWorksEvents, swAppDocumentLoadNotify, DocumentLoadNotify)
+
+SINK_ENTRY_EX(ID_SLDWORKS_EVENTS, DIID_DSldWorksEvents, swAppFileNewNotify2, FileNewNotify2)
+
+SINK_ENTRY_EX(ID_SLDWORKS_EVENTS, DIID_DSldWorksEvents, swAppActiveDocChangeNotify, ActiveDocChangeNotify)
+
+SINK_ENTRY_EX(ID_SLDWORKS_EVENTS, DIID_DSldWorksEvents, swAppActiveModelDocChangeNotify, ActiveModelDocChangeNotify)
+
+END_SINK_MAP()
+
+If developing a C++ application, use the enumerators to register for notifications for the ISldWorks events.

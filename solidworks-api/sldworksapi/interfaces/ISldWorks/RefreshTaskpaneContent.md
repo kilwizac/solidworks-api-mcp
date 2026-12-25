@@ -3,33 +3,10 @@ type: method
 interface: ISldWorks
 member: RefreshTaskpaneContent
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.ActivateTaskPane
-  - ISldWorks.CreateTaskpaneView2
-  - ISldWorks.TaskPaneIsPinned
-  - ITaskpaneView
-keywords:
-  - task
-  - pane
-  - see
-  - also
-  - itaskpaneview
-  - refresh
-  - refreshtaskpanecontent
-  - isldworks
-  - sld
-  - works
-  - taskpane
-  - content
-  - void
+since_version: 2007 SP3
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.RefreshTaskpaneContent
@@ -41,13 +18,10 @@ Refreshes the view of the Design Library tab in the Task Pane.
 ```csharp
 void RefreshTaskpaneContent()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2007 SP3 and later
 
 ## See Also
 

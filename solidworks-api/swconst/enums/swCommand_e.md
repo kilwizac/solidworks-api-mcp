@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCommand_e
-description: Dialog or file to display.
-member_count: 12
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 12
+categories: [constants]
 ---
 
 # swCommand_e

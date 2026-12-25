@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: IInterference
-inherits: null
-description: Allows access to the components that interfere when interference detection is calculated.
-member_count: 8
 docset: sldworksapi
-categories:
-  - assemblies
-common_members:
-  - Components
-  - GetComponentCount
-  - GetInterferenceBody
-  - IGetComponents
-  - Ignore
-  - IsFastener
-  - IsPossibleInterference
-  - Volume
+deprecated: false
+since_version: unknown
+categories: [assemblies]
 ---
 
 # IInterference
 
 Allows access to the components that interfere when interference detection is calculated.
 
-## Common Members
+## Examples
 
-- `Components`
-- `GetComponentCount`
-- `GetInterferenceBody`
-- `IGetComponents`
-- `Ignore`
-- `IsFastener`
-- `IsPossibleInterference`
-- `Volume`
+- [Run Interference Detection (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_CSharp.htm)
+- [Run Interference Detection (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VBNET.htm)
+- [Run Interference Detection (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VB.htm)
+
+## See Also
+
+- `IInterferenceDetectionMgr`
+- `ICollision`
+
+## Accessors
+
+- `IInterferenceDetectionMgr.GetInterferences`
+- `IInterferenceDetectionMgr.IGetInterferences`

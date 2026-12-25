@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSaveAsVersion_e
-description: Version of a particular format to save the document.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swSaveAsVersion_e

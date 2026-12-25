@@ -1,51 +1,30 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISheet",
-    "member": "RevisionTable",
-    "returns": "RevisionTableAnnotation",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "drawings"
-    ],
-    "related": [
-      "ISheet.InsertRevisionTable"
-    ],
-    "keywords": [
-      "revision",
-      "tables",
-      "see",
-      "also",
-      "irevisiontableannotation",
-      "irevisiontablefeature",
-      "interfaces",
-      "sheets",
-      "sheet",
-      "isheet",
-      "table",
-      "annotation",
-      "revisiontable",
-      "vba"
-    ],
-    "readonly": true
-  },
-  "title": "ISheet.RevisionTable",
-  "description": "Gets the revision table annotation for this drawing sheet.",
-  "signature": "RevisionTableAnnotation RevisionTable {get;}",
-  "parameters": [],
-  "returns": "Revision table annotation",
-  "remarks": "",
-  "examples": [
-    {
-      "title": "Get Revision Table Annotation (VBA)",
-      "href": "Get_Revision_Table_Example_VB.htm",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISheet",
+  "member": "RevisionTable",
+  "returns": "RevisionTableAnnotation",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP0",
+  "categories": [
+   "drawings"
   ],
-  "related": [
-    "ISheet.InsertRevisionTable"
-  ]
+  "readonly": true
+ },
+ "title": "ISheet.RevisionTable",
+ "description": "Gets the revision table annotation for this drawing sheet.",
+ "signature": "RevisionTableAnnotation RevisionTable {get;}",
+ "parameters": [],
+ "returns": "Revision table annotation",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Revision Table Annotation (VBA)",
+   "href": "Get_Revision_Table_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISheet.InsertRevisionTable"
+ ]
 }

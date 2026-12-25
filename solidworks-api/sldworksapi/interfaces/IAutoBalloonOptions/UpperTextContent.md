@@ -3,24 +3,11 @@ type: property
 interface: IAutoBalloonOptions
 member: UpperTextContent
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - uppertextcontent
-  - iautoballoonoptions
-  - auto
-  - balloon
-  - options
-  - upper
-  - text
-  - content
-  - int32
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IAutoBalloonOptions.UpperTextContent
@@ -32,30 +19,24 @@ Gets and sets the style of the upper text of the balloons.
 ```csharp
 System.Int32 UpperTextContent {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Style of the upper text as defined in swBalloonTextContent_e ; specify -1 to use the document default upper text style (see Remarks )
+Style of the upper text as defined in swBalloonTextContent_e; specify -1 to use the document default upper text style (see Remarks)
 
 ## Remarks
 
-To get or set document default values for UpperTextContent...
-Use...
-Get
-IModelDocExtension::GetUserPreferenceInteger
-(swUserPreferenceIntegerValue_e.swDetailingBOMUpperText, swUserPreferenceOption_e.swDetailingNoOptionSpecified)
-Set
-IModelDocExtension::SetUserPreferenceInteger
-(swUserPreferenceIntegerValue_e.swDetailingBOMUpperText, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swBalloonTextContent_e.<
-Value
->)
-See the SOLIDWORKS Help for additional details about
-autoballoons
-.
+| To get or set document default values for UpperTextContent... | Use... |
+|---|---|
+| Get | IModelDocExtension::GetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBOMUpperText, swUserPreferenceOption_e.swDetailingNoOptionSpecified) |
+| Set | IModelDocExtension::SetUserPreferenceInteger(swUserPreferenceIntegerValue_e.swDetailingBOMUpperText, swUserPreferenceOption_e.swDetailingNoOptionSpecified, swBalloonTextContent_e.<Value>) |
+
+See the SOLIDWORKS Help for additional details about autoballoons.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- IAutoBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAutoBalloonOptions)
+- [IAutoBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IAutoBalloonOptions.html)

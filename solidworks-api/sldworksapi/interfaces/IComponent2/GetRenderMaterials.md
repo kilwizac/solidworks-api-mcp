@@ -3,22 +3,10 @@ type: method
 interface: IComponent2
 member: GetRenderMaterials
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IComponent2.GetRenderMaterialsCount
-  - IComponent2.IGetRenderMaterials
-keywords:
-  - getrendermaterials
-  - icomponent2
-  - component2
-  - render
-  - materials
-  - object
+since_version: 2008 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.GetRenderMaterials
@@ -30,15 +18,16 @@ Obsolete. Superseded by IComponent2::GetRenderMaterials2.
 ```csharp
 System.Object GetRenderMaterials()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of appearances
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
-- `IComponent2.GetRenderMaterialsCount`
 - `IComponent2.IGetRenderMaterials`
+- `IComponent2.GetRenderMaterialsCount`

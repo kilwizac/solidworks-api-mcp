@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSpringType_e
-description: Spring types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSpringType_e

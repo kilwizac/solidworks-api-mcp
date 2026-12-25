@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropMgrPageControlOnResizeOptions_e
-description: PropertyManager page control resize options. Bitmask.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swPropMgrPageControlOnResizeOptions_e

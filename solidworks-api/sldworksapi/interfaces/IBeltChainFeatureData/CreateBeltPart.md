@@ -3,25 +3,11 @@ type: property
 interface: IBeltChainFeatureData
 member: CreateBeltPart
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - createbeltpart
-  - ibeltchainfeaturedata
-  - belt
-  - chain
-  - feature
-  - data
-  - create
-  - part
-  - boolean
-readonly: null
+since_version: 2022 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IBeltChainFeatureData.CreateBeltPart
@@ -33,9 +19,6 @@ Gets and sets whether to create a new part that contains the belt sketch.
 ```csharp
 System.Boolean CreateBeltPart {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,10 +26,12 @@ True to create a belt part, false to not
 
 ## Remarks
 
-If this property is set to true, use
-IBeltChainFeatureData::AccessBeltPart
-to get the belt part.
+If this property is set to true, use IBeltChainFeatureData::AccessBeltPart to get the belt part.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IBeltChainFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData)
+- [IBeltChainFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData.html)

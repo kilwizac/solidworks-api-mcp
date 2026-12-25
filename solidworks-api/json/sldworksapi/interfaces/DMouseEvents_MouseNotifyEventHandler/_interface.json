@@ -1,17 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DMouseEvents_MouseNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired whenever a mouse event occurs.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DMouseEvents_MouseNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DMouseEvents_MouseNotifyEventHandler",
+ "description": "Fired whenever a mouse event occurs.",
+ "signature": "public delegate System.Int32 DMouseEvents_MouseNotifyEventHandler(System.Int32 Message, System.Int32 WParam, System.Int32 LParam)",
+ "parameters": [
+  {
+   "name": "Message",
+   "type": "System.Int32",
+   "description": "Message to be sent"
   },
-  "title": "DMouseEvents_MouseNotifyEventHandler",
-  "description": "Fired whenever a mouse event occurs.",
-  "common_members": []
+  {
+   "name": "WParam",
+   "type": "System.Int32",
+   "description": "Additional message_dependent information"
+  },
+  {
+   "name": "LParam",
+   "type": "System.Int32",
+   "description": "X, Y in a packed long requiring unpacking; see GET_X_LPARAM and GET_Y_LPARAM in MSDN for details on how to unpack LParam"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swMouseNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

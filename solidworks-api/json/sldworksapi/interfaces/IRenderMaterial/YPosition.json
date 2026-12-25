@@ -1,33 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IRenderMaterial",
-    "member": "YPosition",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "yposition",
-      "irendermaterial",
-      "render",
-      "material",
-      "position",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IRenderMaterial.YPosition",
-  "description": "Gets or sets the Y offset direction for the appearance.",
-  "signature": "System.Double YPosition {get; set;}",
-  "parameters": [],
-  "returns": "Y offset direction",
-  "remarks": "This property offsets the appearance from its original position.\nCall\nIRenderMaterial::XPosition\nto set the X coordinate for the appearance.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "IRenderMaterial",
+  "member": "YPosition",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "ui"
+  ],
+  "readonly": false
+ },
+ "title": "IRenderMaterial.YPosition",
+ "description": "Gets or sets the Y offset direction for the appearance.",
+ "signature": "System.Double YPosition {get; set;}",
+ "parameters": [],
+ "returns": "Y offset direction",
+ "remarks": "This property offsets the appearance from its original position.\n\nCall IRenderMaterial::XPosition to set the X coordinate for the appearance.",
+ "examples": [],
+ "related": []
 }

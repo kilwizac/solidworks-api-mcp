@@ -3,18 +3,10 @@ type: method
 interface: IFace
 member: IGetSurface
 returns: Surface
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - igetsurface
-  - iface
-  - face
-  - surface
+categories: [geometry]
 ---
 
 # IFace.IGetSurface
@@ -26,10 +18,3 @@ Obsolete. Superseded by IFace2::IGetSurface.
 ```csharp
 Surface IGetSurface()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

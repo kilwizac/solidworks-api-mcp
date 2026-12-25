@@ -3,26 +3,11 @@ type: property
 interface: ICosmeticThreadFeatureData
 member: Edge
 returns: Edge
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - edge
-  - icosmeticthreadfeaturedata
-  - cosmetic
-  - thread
-  - feature
-  - data
-  - threads
-  - features
-  - part
-  - vba
-readonly: null
+since_version: 2003 SP5
+categories: [features, geometry]
+readonly: false
 ---
 
 # ICosmeticThreadFeatureData.Edge
@@ -34,9 +19,6 @@ Gets or sets the circular edge to which this cosmetic thread is attached.
 ```csharp
 Edge Edge {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,10 +26,12 @@ Circular edge to which this cosmetic thread is attached
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2003 SP5 and later
 
 ## Examples
 
-- Get Cosmetic Threads Features in a Part (VBA) (Get_Cosmetic_Threads_in_a_Part_Document_Example_VB.htm)
+- [Get Cosmetic Threads Features in a Part (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Cosmetic_Threads_in_a_Part_Document_Example_VB.htm)

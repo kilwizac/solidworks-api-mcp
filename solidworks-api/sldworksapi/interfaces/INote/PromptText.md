@@ -3,24 +3,11 @@ type: property
 interface: INote
 member: PromptText
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - note
-  - see
-  - also
-  - inote
-  - prompt
-  - message
-  - prompttext
-  - text
-  - string
-readonly: null
+since_version: 2001Plus SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # INote.PromptText
@@ -32,10 +19,11 @@ Gets and sets the message prompt text.
 ```csharp
 System.String PromptText {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Text to use in prompt message
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

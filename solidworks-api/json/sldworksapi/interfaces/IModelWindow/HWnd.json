@@ -1,54 +1,36 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IModelWindow",
-    "member": "HWnd",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "hwnd",
-      "imodelwindow",
-      "model",
-      "window",
-      "wnd",
-      "int32",
-      "switch",
-      "documents",
-      "vb",
-      "net",
-      "vba"
-    ],
-    "readonly": true
-  },
-  "title": "IModelWindow.HWnd",
-  "description": "Gets the handle to this model window.",
-  "signature": "System.Int32 HWnd {get;}",
-  "parameters": [],
-  "returns": "Handle for this model window",
-  "remarks": "If your application must be x64 compatible, then use\nIModelWindow::HWndx64\n.",
-  "examples": [
-    {
-      "title": "Switch Documents (C#)",
-      "href": "Switch_Documents_Example_CSharp.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Switch Documents (VB.NET)",
-      "href": "Switch_Documents_Example_VBNET.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Switch Documents (VBA)",
-      "href": "Switch_Documents_Example_VB.htm",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IModelWindow",
+  "member": "HWnd",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2007 SP0",
+  "categories": [
+   "ui"
   ],
-  "related": []
+  "readonly": true
+ },
+ "title": "IModelWindow.HWnd",
+ "description": "Obsolete. Superseded by IModelWindow::HWndx64.\n\nThis method is unsafe to use with 64-bit SOLIDWORKS, i.e. all versions since SOLIDWORKS 2016.\n\nThe 32-bit integer returned may be to small to contain the 64-bit window handle/pointer, and will be truncated silently. A critical exception will occur sometime later, when the truncated handle/pointer is used.\n\nGets the handle to this model window.",
+ "signature": "System.Int32 HWnd {get;}",
+ "parameters": [],
+ "returns": "Handle for this model window",
+ "remarks": "All applications are required to be compatible with SOLIDWORKS x64. You must replace all calls to 32-bit only APIs with calls to their 64-bit safe counterparts.\n\nSee Eliminating 32-bit only API use for more information.",
+ "examples": [
+  {
+   "title": "Switch Documents (C#)",
+   "href": "Switch_Documents_Example_CSharp.htm"
+  },
+  {
+   "title": "Switch Documents (VB.NET)",
+   "href": "Switch_Documents_Example_VBNET.htm"
+  },
+  {
+   "title": "Switch Documents (VBA)",
+   "href": "Switch_Documents_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

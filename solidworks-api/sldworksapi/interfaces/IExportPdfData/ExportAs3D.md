@@ -3,23 +3,11 @@ type: property
 interface: IExportPdfData
 member: ExportAs3D
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related: []
-keywords:
-  - pdf
-  - exportas3d
-  - iexportpdfdata
-  - export
-  - data
-  - as3
-  - boolean
-readonly: null
+since_version: 2008 SP1
+categories: [documents, file-io]
+readonly: false
 ---
 
 # IExportPdfData.ExportAs3D
@@ -31,9 +19,6 @@ Gets or sets whether to export this part or drawing document to 3D PDF.
 ```csharp
 System.Boolean ExportAs3D {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,8 @@ True to export this part or drawing document to 3D PDF, false to not
 
 ## Remarks
 
-Call
-IModelDocExtension::SaveAs
-after setting this property.
+Call IModelDocExtension::SaveAs after setting this property.
+
+## Availability
+
+SOLIDWORKS 2008 SP1 and later

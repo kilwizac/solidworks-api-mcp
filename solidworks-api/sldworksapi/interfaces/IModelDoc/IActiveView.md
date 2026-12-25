@@ -3,20 +3,10 @@ type: property
 interface: IModelDoc
 member: IActiveView
 returns: ModelView
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - iactiveview
-  - imodeldoc
-  - model
-  - doc
-  - active
-  - view
+categories: [ui]
 readonly: true
 ---
 
@@ -24,15 +14,10 @@ readonly: true
 
 Obsolete. Superseded by IModelDoc2::IActiveView.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 ModelView IActiveView {get;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

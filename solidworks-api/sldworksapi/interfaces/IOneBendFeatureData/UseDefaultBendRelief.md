@@ -3,32 +3,11 @@ type: property
 interface: IOneBendFeatureData
 member: UseDefaultBendRelief
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IOneBendFeatureData.AutoReliefType
-  - IOneBendFeatureData.ReliefDepth
-  - IOneBendFeatureData.ReliefRatio
-  - IOneBendFeatureData.ReliefWidth
-  - IOneBendFeatureData.UseReliefRatio
-keywords:
-  - bends
-  - reliefs
-  - usedefaultbendrelief
-  - ionebendfeaturedata
-  - one
-  - bend
-  - feature
-  - data
-  - use
-  - default
-  - relief
-  - boolean
-readonly: null
+since_version: 2001
+categories: [features]
+readonly: false
 ---
 
 # IOneBendFeatureData.UseDefaultBendRelief
@@ -40,18 +19,19 @@ Gets or sets whether to use the default bend relief of this bend.
 ```csharp
 System.Boolean UseDefaultBendRelief {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to use the default bend relief, false to not
 
+## Availability
+
+SOLIDWORKS 2001 and later
+
 ## See Also
 
-- `IOneBendFeatureData.AutoReliefType`
 - `IOneBendFeatureData.ReliefDepth`
 - `IOneBendFeatureData.ReliefRatio`
 - `IOneBendFeatureData.ReliefWidth`
 - `IOneBendFeatureData.UseReliefRatio`
+- `IOneBendFeatureData.AutoReliefType`

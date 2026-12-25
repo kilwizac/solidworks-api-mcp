@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerPageMessageExpanded
-description: Expand, compress, or leave the state of the PropertyManage page's message as is.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPropertyManagerPageMessageExpanded

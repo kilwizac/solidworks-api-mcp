@@ -3,23 +3,11 @@ type: property
 interface: ILinearPatternFeatureData
 member: GeometryPattern
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - geometrypattern
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - geometry
-  - boolean
-readonly: null
+since_version: 2001 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILinearPatternFeatureData.GeometryPattern
@@ -31,9 +19,6 @@ Gets or sets whether to create the pattern using only the geometry (faces and ed
 ```csharp
 System.Boolean GeometryPattern {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,16 +26,16 @@ True to use only the geometry of the feature to create the pattern (faster), fal
 
 ## Remarks
 
-This property is valid only if
-ILinearPatternFeatureData::BodyPattern
-is false.
-IIf this property is set to true, you can call
-ILinearPatternFeatureData::SetFeatureScope
-.
-For more information, see the
-Linear Patterns and the Linear Pattern PropertyManager
-topic in the SOLIDWORKS Design user-interface help.
+This property is valid only if ILinearPatternFeatureData::BodyPattern is false.
+
+IIf this property is set to true, you can call ILinearPatternFeatureData::SetFeatureScope.
+
+For more information, see the Linear Patterns and the Linear Pattern PropertyManager topic in the SOLIDWORKS Design user-interface help.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- ILinearPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearPatternFeatureData)
+- [ILinearPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearPatternFeatureData.html)

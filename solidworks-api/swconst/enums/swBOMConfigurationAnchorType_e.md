@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBOMConfigurationAnchorType_e
-description: BOM table configuration anchor types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swBOMConfigurationAnchorType_e

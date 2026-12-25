@@ -3,27 +3,10 @@ type: method
 interface: IFeature
 member: IGetParents
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.GetChildren
-  - IFeature.GetOwnerFeature
-  - IFeature.GetParents
-  - IFeature.IGetChildCount
-  - IFeature.IGetChildren
-keywords:
-  - parents
-  - features
-  - child
-  - parent
-  - relations
-  - igetparents
-  - ifeature
-  - feature
+since_version: 1999
+categories: [features]
 ---
 
 # IFeature.IGetParents
@@ -35,24 +18,27 @@ Gets the parent features for this feature.
 ```csharp
 Feature IGetParents()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-in-process, unmanaged C++: Pointer to an array of features VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- in-process, unmanaged C++: Pointer to an array of features
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+
+See In-process Methods for details about this type of method.
 
 ## Remarks
 
-To determine the size of the array, call
-IFeature::IGetParentCount
-before calling this method.
+To determine the size of the array, call IFeature::IGetParentCount before calling this method.
+
 This method gets only the direct parents of this feature. It does not get parents of parents.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## Examples
 
-- Get Parent Features (C++) (Get_Parent_Features_Example_CPlusPlus_COM.htm)
+- [Get Parent Features (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Parent_Features_Example_CPlusPlus_COM.htm)
 
 ## See Also
 

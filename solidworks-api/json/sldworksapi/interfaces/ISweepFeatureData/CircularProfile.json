@@ -1,45 +1,30 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISweepFeatureData",
-    "member": "CircularProfile",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ISweepFeatureData.GetProfileType"
-    ],
-    "keywords": [
-      "circularprofile",
-      "isweepfeaturedata",
-      "sweep",
-      "feature",
-      "data",
-      "circular",
-      "profile",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "ISweepFeatureData.CircularProfile",
-  "description": "Gets or sets whether to use a circular profile for this sweep feature.",
-  "signature": "System.Boolean CircularProfile {get; set;}",
-  "parameters": [],
-  "returns": "True to use a circular profile, false to use a sketch profile or tool body",
-  "remarks": "If this property is set to false, call\nISweepFeatureData::GetCutSweepOption\nto determine the type of profile.\nTo get or set the diameter of a circular profile, use\nISweepFeatureData::CircularProfileDiameter\n.",
-  "examples": [
-    {
-      "title": "ISweepFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISweepFeatureData",
+  "member": "CircularProfile",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2017 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ISweepFeatureData.GetProfileType"
-  ]
+  "readonly": false
+ },
+ "title": "ISweepFeatureData.CircularProfile",
+ "description": "Gets or sets whether to use a circular profile for this sweep feature.",
+ "signature": "System.Boolean CircularProfile {get; set;}",
+ "parameters": [],
+ "returns": "True to use a circular profile, false to use a sketch profile or tool body",
+ "remarks": "If this property is set to false, call ISweepFeatureData::GetCutSweepOption to determine the type of profile.\n\nTo get or set the diameter of a circular profile, use ISweepFeatureData::CircularProfileDiameter.",
+ "examples": [
+  {
+   "title": "ISweepFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html"
+  }
+ ],
+ "related": [
+  "ISweepFeatureData.GetProfileType"
+ ]
 }

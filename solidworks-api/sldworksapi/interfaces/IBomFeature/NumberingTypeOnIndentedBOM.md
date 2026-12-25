@@ -3,27 +3,11 @@ type: property
 interface: IBomFeature
 member: NumberingTypeOnIndentedBOM
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related:
-  - IView.InsertBomTable4
-keywords:
-  - bill
-  - materials
-  - indented
-  - numberingtypeonindentedbom
-  - ibomfeature
-  - bom
-  - feature
-  - numbering
-  - type
-  - int32
-readonly: null
+since_version: 2013 SP0
+categories: [drawings, features]
+readonly: false
 ---
 
 # IBomFeature.NumberingTypeOnIndentedBOM
@@ -35,17 +19,18 @@ Gets and sets the type of numbering for this indented BOM table.
 ```csharp
 System.Int32 NumberingTypeOnIndentedBOM {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of numbering as defined in swNumberingType_e
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## Examples
 
-- IBomFeature (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBomFeature)
+- [IBomFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBomFeature.html)
 
 ## See Also
 

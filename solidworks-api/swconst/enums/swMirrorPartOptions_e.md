@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMirrorPartOptions_e
-description: Options for creating a mirror part. Bitmask.
-member_count: 17
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 17
+categories: [constants]
 ---
 
 # swMirrorPartOptions_e

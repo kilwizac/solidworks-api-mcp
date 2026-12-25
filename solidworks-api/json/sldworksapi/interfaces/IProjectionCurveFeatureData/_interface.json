@@ -1,35 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IProjectionCurveFeatureData",
-    "inherits": null,
-    "description": "Allows access to a projection curve feature.",
-    "member_count": 11,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "Bidirectional",
-      "FaceArray",
-      "GetFaceArrayCount",
-      "IAccessSelections",
-      "IAccessSelections2",
-      "IGetFaceArray",
-      "ISetFaceArray"
-    ]
-  },
-  "title": "IProjectionCurveFeatureData",
-  "description": "Allows access to a projection curve feature.",
-  "common_members": [
-    "AccessSelections",
-    "Bidirectional",
-    "FaceArray",
-    "GetFaceArrayCount",
-    "IAccessSelections",
-    "IAccessSelections2",
-    "IGetFaceArray",
-    "ISetFaceArray"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IProjectionCurveFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IProjectionCurveFeatureData",
+ "description": "Allows access to a projection curve feature.",
+ "remarks": "To create a projection curve feature:\n1. Use IModelDocExtension::SelectByID2 to pre-select the necessary entities using the following Marks:\n   - target faces on which to project a sketch = 1\n   - sketch to project = 2\n   - target sketch on which to project a sketch = 4\n   - projection direction entity = 8\n2. Call IFeatureManager::CreateDefinition(swFmRefCurve) to access this interface.\n3. Set non-entity properties on this interface.\n4. Call IFeatureManager::CreateFeature to create the projection curve feature.\n\nSee the SOLIDWORKS Help for more information about projection curve features.",
+ "examples": [
+  {
+   "title": "Get Projected Curve (VBA)",
+   "href": "Get_Projected_Curve_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

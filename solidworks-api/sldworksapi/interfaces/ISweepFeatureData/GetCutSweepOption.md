@@ -3,24 +3,10 @@ type: method
 interface: ISweepFeatureData
 member: GetCutSweepOption
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISweepFeatureData.CircularProfile
-  - ISweepFeatureData.Profile
-keywords:
-  - getcutsweepoption
-  - isweepfeaturedata
-  - sweep
-  - feature
-  - data
-  - cut
-  - option
-  - int32
+since_version: 2011 SP0
+categories: [features]
 ---
 
 # ISweepFeatureData.GetCutSweepOption
@@ -32,9 +18,6 @@ Gets the type of this cut sweep feature.
 ```csharp
 System.Int32 GetCutSweepOption()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,13 +25,15 @@ Cut sweep type as defined in swCutSweepOption_e
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## Examples
 
-- ISweepFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData)
+- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)
 
 ## See Also
 

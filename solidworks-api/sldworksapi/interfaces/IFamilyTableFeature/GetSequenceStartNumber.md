@@ -3,24 +3,10 @@ type: method
 interface: IFamilyTableFeature
 member: GetSequenceStartNumber
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - getsequencestartnumber
-  - ifamilytablefeature
-  - family
-  - table
-  - feature
-  - sequence
-  - start
-  - number
-  - int32
+since_version: 2026 SP0
+categories: [drawings, features]
 ---
 
 # IFamilyTableFeature.GetSequenceStartNumber
@@ -32,10 +18,11 @@ Gets the item start number for this family table feature.
 ```csharp
 System.Int32 GetSequenceStartNumber()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Table item start number
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

@@ -3,25 +3,11 @@ type: property
 interface: IConvertSolidFeatureData
 member: KeepBody
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - keepbody
-  - iconvertsolidfeaturedata
-  - convert
-  - solid
-  - feature
-  - data
-  - keep
-  - body
-  - boolean
-readonly: null
+since_version: 2025 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IConvertSolidFeatureData.KeepBody
@@ -33,14 +19,15 @@ Gets or sets whether to keep the original solid body when converting to sheet me
 ```csharp
 System.Boolean KeepBody {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to keep the original solid body, false to let the original body be consumed by the convert solid feature
 
+## Availability
+
+SOLIDWORKS 2025 SP2 and later
+
 ## Examples
 
-- IConvertSolidFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData)
+- [IConvertSolidFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData.html)

@@ -3,31 +3,10 @@ type: method
 interface: IDrawingDoc
 member: EditSelectedGtol
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - drawings
-  - selections
-  - ui
-related:
-  - IDrawingDoc.IEditSelectedGtol
-keywords:
-  - geometric
-  - tolerancing
-  - see
-  - also
-  - igtol
-  - editselectedgtol
-  - idrawingdoc
-  - drawing
-  - doc
-  - edit
-  - selected
-  - gtol
-  - object
+categories: [core, drawings, selections, ui]
 ---
 
 # IDrawingDoc.EditSelectedGtol
@@ -39,9 +18,6 @@ Gets the selected GTol to edit.
 ```csharp
 System.Object EditSelectedGtol()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

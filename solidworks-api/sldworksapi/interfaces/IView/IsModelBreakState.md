@@ -3,31 +3,10 @@ type: method
 interface: IView
 member: IsModelBreakState
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.ShowModelBreakState
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - model
-  - break
-  - view
-  - ismodelbreakstate
-  - state
-  - boolean
-  - display
-  - vba
-  - vb
-  - net
+since_version: 2015 SP0
+categories: [drawings, ui]
 ---
 
 # IView.IsModelBreakState
@@ -39,19 +18,20 @@ Gets whether this drawing view is a Model Break View.
 ```csharp
 System.Boolean IsModelBreakState()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if a Model Break View, false if not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Get and Set Model Break View Display (VBA) (Get_and_Set_Model_Break_View_Display_Example_VB.htm)
-- Get and Set Model Break View Display (VB.NET) (Get_and_Set_Model_Break_View_Display_Example_VBNET.htm)
-- Get and Set Model Break View Display (C#) (Get_and_Set_Model_Break_View_Display_Example_CSharp.htm)
+- [Get and Set Model Break View Display (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Model_Break_View_Display_Example_VB.htm)
+- [Get and Set Model Break View Display (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Model_Break_View_Display_Example_VBNET.htm)
+- [Get and Set Model Break View Display (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Model_Break_View_Display_Example_CSharp.htm)
 
 ## See Also
 

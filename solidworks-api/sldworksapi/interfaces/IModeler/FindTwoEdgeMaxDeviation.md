@@ -3,42 +3,10 @@ type: method
 interface: IModeler
 member: FindTwoEdgeMaxDeviation
 returns: System.Double
-parameters:
-  -
-    name: LpEdge1
-    type: System.Object
-    description: First edge
-  -
-    name: LpEdge2
-    type: System.Object
-    description: Second edge
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IModeler.IFindTwoEdgeMaxDeviation
-keywords:
-  - distance
-  - edges
-  - edge
-  - see
-  - also
-  - iedge
-  - findtwoedgemaxdeviation
-  - imodeler
-  - modeler
-  - find
-  - two
-  - max
-  - deviation
-  - lp
-  - edge1
-  - object
-  - edge2
-  - double
+since_version: 1999
+categories: [documents, geometry]
 ---
 
 # IModeler.FindTwoEdgeMaxDeviation
@@ -48,14 +16,9 @@ Finds the maximum distance between two edges.
 ## Signature
 
 ```csharp
-System.Double FindTwoEdgeMaxDeviation( 
-   System.Object
-LpEdge1
-,
-   System.Object
-LpEdge2
-)
+System.Double FindTwoEdgeMaxDeviation(System.Object LpEdge1, System.Object LpEdge2)
 ```
+
 ## Parameters
 
 - `LpEdge1` (System.Object): First edge
@@ -64,6 +27,10 @@ LpEdge2
 ## Return Value
 
 Maximum distance between the two edges
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 

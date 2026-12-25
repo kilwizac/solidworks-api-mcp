@@ -3,28 +3,10 @@ type: method
 interface: ISweepFeatureData
 member: IsThinFeature
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISweepFeatureData.GetWallThickness
-  - ISweepFeatureData.SetWallThickness
-  - ISweepFeatureData.ThinWallType
-keywords:
-  - thin
-  - features
-  - sweeps
-  - see
-  - also
-  - isweepfeaturedata
-  - feature
-  - isthinfeature
-  - sweep
-  - data
-  - boolean
+since_version: 2001Plus SP0
+categories: [features]
 ---
 
 # ISweepFeatureData.IsThinFeature
@@ -36,9 +18,6 @@ Gets whether this is a thin-walled sweep feature.
 ```csharp
 System.Boolean IsThinFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,20 +25,22 @@ True if a thin-walled sweep feature, false if not
 
 ## Remarks
 
-Note that you can make a sweep feature thin-walled only by setting
-ISweepFeatureData::ThinFeature
-at the time of creation.
+Note that you can make a sweep feature thin-walled only by setting ISweepFeatureData::ThinFeature at the time of creation.
+
 This method is not valid for swept-surface features.
-See
-Accessing Selections that Define Features
-for additional details.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- ISweepFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData)
+- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)
 
 ## See Also
 
-- `ISweepFeatureData.GetWallThickness`
 - `ISweepFeatureData.SetWallThickness`
 - `ISweepFeatureData.ThinWallType`
+- `ISweepFeatureData.GetWallThickness`

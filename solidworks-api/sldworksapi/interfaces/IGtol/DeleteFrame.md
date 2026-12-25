@@ -3,27 +3,10 @@ type: method
 interface: IGtol
 member: DeleteFrame
 returns: System.Boolean
-parameters:
-  -
-    name: FrameNum
-    type: System.Int32
-    description: One-based index of Gtol to delete
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - deleteframe
-  - igtol
-  - gtol
-  - delete
-  - frame
-  - num
-  - int32
-  - boolean
-  - igtolframe
+since_version: 2023 SP0
+categories: [dimensions]
 ---
 
 # IGtol.DeleteFrame
@@ -33,11 +16,9 @@ Deletes the specified frame from this Gtol.
 ## Signature
 
 ```csharp
-System.Boolean DeleteFrame( 
-   System.Int32
-FrameNum
-)
+System.Boolean DeleteFrame(System.Int32 FrameNum)
 ```
+
 ## Parameters
 
 - `FrameNum` (System.Int32): One-based index of Gtol to delete
@@ -50,6 +31,10 @@ True if successfully deleted, false if not
 
 This method is valid only if this Gtol was created in SOLIDWORKS 2022 or later.
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- IGtolFrame (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame)
+- [IGtolFrame](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html)

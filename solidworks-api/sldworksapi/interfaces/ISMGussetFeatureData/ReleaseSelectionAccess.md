@@ -3,25 +3,10 @@ type: method
 interface: ISMGussetFeatureData
 member: ReleaseSelectionAccess
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related: []
-keywords:
-  - releaseselectionaccess
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - release
-  - selection
-  - access
-  - void
+since_version: 2014 SP0
+categories: [features, selections]
 ---
 
 # ISMGussetFeatureData.ReleaseSelectionAccess
@@ -33,22 +18,17 @@ Releases access to the selections that define this sheet metal gusset feature.
 ```csharp
 void ReleaseSelectionAccess()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-ISMGussetFeatureData::AccessSelections
-puts the model in a rollback state to allow access to the selections that define the feature.
-Use this method to restore the rollback state if you did not modify the feature, or use
-IFeature::ModifyDefinition
-if you did modify the feature.
+ISMGussetFeatureData::AccessSelections puts the model in a rollback state to allow access to the selections that define the feature.
+
+Use this method to restore the rollback state if you did not modify the feature, or use IFeature::ModifyDefinition if you did modify the feature.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html)

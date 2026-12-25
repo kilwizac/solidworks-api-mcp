@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerPageMessageVisibility
-description: Visibility states for messages for PropertyManager pages.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPropertyManagerPageMessageVisibility

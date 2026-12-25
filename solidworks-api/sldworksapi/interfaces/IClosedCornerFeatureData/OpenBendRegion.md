@@ -3,31 +3,11 @@ type: property
 interface: IClosedCornerFeatureData
 member: OpenBendRegion
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - file-io
-related: []
-keywords:
-  - openbendregion
-  - iclosedcornerfeaturedata
-  - closed
-  - corner
-  - feature
-  - data
-  - open
-  - bend
-  - region
-  - boolean
-  - create
-  - modify
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2008 SP0
+categories: [features, file-io]
+readonly: false
 ---
 
 # IClosedCornerFeatureData.OpenBendRegion
@@ -39,16 +19,17 @@ Gets or sets whether this closed corner has an open bend region.
 ```csharp
 System.Boolean OpenBendRegion {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if an open bend region, false if not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Create and Modify Closed Corner Feature (C#) (Create_and_Modify_Closed_Corner_Feature_Example_CSharp.htm)
-- Create and Modify Closed Corner Feature (VB.NET) (Create_and_Modify_Closed_Corner_Feature_Example_VBNET.htm)
-- Create and Modify Closed Corner Feature (VBA) (Create_and_Modify_Closed_Corner_Feature_Example_VB.htm)
+- [Create and Modify Closed Corner Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Closed_Corner_Feature_Example_CSharp.htm)
+- [Create and Modify Closed Corner Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Closed_Corner_Feature_Example_VBNET.htm)
+- [Create and Modify Closed Corner Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Closed_Corner_Feature_Example_VB.htm)

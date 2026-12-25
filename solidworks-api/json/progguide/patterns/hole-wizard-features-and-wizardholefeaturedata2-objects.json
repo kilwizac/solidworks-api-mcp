@@ -1,0 +1,19 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Hole Wizard Features and Objects",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Hole Wizard Features and Objects",
+ "body": "Hole Wizard Features and WizardHoleFeatureData2 Objects\n\nYou can create a Hole Wizard feature by:\n- Using an existing WizardHoleFeatureData2 object.\n- Creating a new IWizardHoleFeatureData2 object.\n\n## To create a Hole Wizard feature by using an existing hole wizard feature:\n1. Select an existing hole wizard feature to get its IWizardHoleFeatureData2 object.\n2. Use IFeature::GetDefinition to get the IWizardHoleFeatureData2 object.\n3. Select the reference entities to use to create the hole wizard feature.\n4. Use IFeatureManager::CreateFeature to create the new hole wizard feature.\n\n## To create a new Hole Wizard feature :\n1. Use IFeatureManager::CreateDefinition to create a new WizardHoleFeatureData2 object.\n2. Initialize the feature data object using IWizardHoleFeatureData2::InitializeHole.\n3. Change any default settings using the corresponding WizardHoleFeatureData2 properties.\n4. Select the reference entities to use to create the hole wizard feature.\n5. Use IFeatureManager::CreateFeature to create the new hole wizard feature.",
+ "members": [
+  "IWizardHoleFeatureData2",
+  "IFeature.GetDefinition",
+  "IFeatureManager.CreateFeature",
+  "IFeatureManager.CreateDefinition",
+  "IWizardHoleFeatureData2.InitializeHole"
+ ],
+ "related": []
+}

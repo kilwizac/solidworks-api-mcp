@@ -1,67 +1,41 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IComponent2",
-    "member": "IsVirtual",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "assemblies"
-    ],
-    "related": [
-      "IAssemblyDoc.InsertNewAssembly",
-      "IAssemblyDoc.InsertNewVirtualAssembly",
-      "IComponent2.MakeVirtual",
-      "IComponent2.SaveVirtualComponent"
-    ],
-    "keywords": [
-      "components",
-      "see",
-      "also",
-      "icomponent2",
-      "virtual",
-      "component",
-      "isvirtual",
-      "component2",
-      "boolean",
-      "insert",
-      "new",
-      "vb",
-      "net",
-      "vba"
-    ],
-    "readonly": null
-  },
-  "title": "IComponent2.IsVirtual",
-  "description": "Gets whether this component is a virtual component.",
-  "signature": "System.Boolean IsVirtual {get; set;}",
-  "parameters": [],
-  "returns": "True if the component is a virtual component, false if not",
-  "remarks": "When you create components in the context of an assembly, the software can save them inside the assembly file, and you can immediately begin modeling. Later, you can save the components to external files or delete them. Also, no\nIn-Place\nmate is created, so you can position and constrain the component however you want.",
-  "examples": [
-    {
-      "title": "Insert New Virtual Component (VB.NET)",
-      "href": "Insert_New_Virtual_Component_Example_VBNET.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Insert New Virtual Component (C#)",
-      "href": "Insert_New_Virtual_Component_Example_CSharp.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Insert New Virtual Component (VBA)",
-      "href": "Insert_New_Virtual_Component_Example_VB.htm",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IComponent2",
+  "member": "IsVirtual",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "assemblies"
   ],
-  "related": [
-    "IAssemblyDoc.InsertNewAssembly",
-    "IAssemblyDoc.InsertNewVirtualAssembly",
-    "IComponent2.MakeVirtual",
-    "IComponent2.SaveVirtualComponent"
-  ]
+  "readonly": false
+ },
+ "title": "IComponent2.IsVirtual",
+ "description": "Gets whether this component is a virtual component.\n\nNOTE: This property is a get-only property. Set is not implemented.",
+ "signature": "System.Boolean IsVirtual {get; set;}",
+ "parameters": [],
+ "returns": "True if the component is a virtual component, false if not",
+ "remarks": "When you create components in the context of an assembly, the software can save them inside the assembly file, and you can immediately begin modeling. Later, you can save the components to external files or delete them. Also, no In-Place mate is created, so you can position and constrain the component however you want.",
+ "examples": [
+  {
+   "title": "Insert New Virtual Component (VB.NET)",
+   "href": "Insert_New_Virtual_Component_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert New Virtual Component (C#)",
+   "href": "Insert_New_Virtual_Component_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert New Virtual Component (VBA)",
+   "href": "Insert_New_Virtual_Component_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IAssemblyDoc.InsertNewVirtualAssembly",
+  "IAssemblyDoc.InsertNewAssembly",
+  "IComponent2.SaveVirtualComponent",
+  "IComponent2.MakeVirtual"
+ ]
 }

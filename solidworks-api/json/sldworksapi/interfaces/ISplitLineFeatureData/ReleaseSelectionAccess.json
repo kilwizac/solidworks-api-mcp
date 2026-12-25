@@ -1,43 +1,32 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISplitLineFeatureData",
-    "member": "ReleaseSelectionAccess",
-    "returns": "void",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "selections"
-    ],
-    "related": [],
-    "keywords": [
-      "releaseselectionaccess",
-      "isplitlinefeaturedata",
-      "split",
-      "line",
-      "feature",
-      "data",
-      "release",
-      "selection",
-      "access",
-      "void"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISplitLineFeatureData",
+  "member": "ReleaseSelectionAccess",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "features",
+   "selections"
+  ]
+ },
+ "title": "ISplitLineFeatureData.ReleaseSelectionAccess",
+ "description": "Releases access to the selections that define this split line feature.",
+ "signature": "void ReleaseSelectionAccess()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "ISplitLineFeatureData::AccessSelections puts the model in a rollback state to allow access to the selections that define the feature.\n\nUse this method to restore the rollback state if you did not modify the feature, or use IFeature::ModifyDefinition or IFeature::IModifyDefinition2 if you did modify the feature.",
+ "examples": [
+  {
+   "title": "ISplitLineFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplitLineFeatureData.html"
   },
-  "title": "ISplitLineFeatureData.ReleaseSelectionAccess",
-  "description": "Releases access to the selections that define this split line feature.",
-  "signature": "void ReleaseSelectionAccess()",
-  "parameters": [],
-  "returns": "",
-  "remarks": "ISplitLineFeatureData::AccessSelections\nputs the model in a rollback state to allow access to the selections that define the feature.\nUse this method to restore the rollback state if you did not modify the feature, or use\nIFeature::ModifyDefinition\nor\nIFeature::IModifyDefinition2\nif you did modify the feature.",
-  "examples": [
-    {
-      "title": "ISplitLineFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplitLineFeatureData",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+  {
+   "title": "Get Type of Split Line (VBA)",
+   "href": "Get_Type_of_Split_Line_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

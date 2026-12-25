@@ -3,42 +3,10 @@ type: method
 interface: IExtrudeFeatureData2
 member: SetDraftWhileExtruding
 returns: void
-parameters:
-  -
-    name: Forward
-    type: System.Boolean
-    description: True for forward direction, false for reverse
-  -
-    name: DraftWhileExtrude
-    type: System.Boolean
-    description: True if the feature is drafted while extruding, false if not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IExtrudeFeatureData2.GetDraftAngle
-  - IExtrudeFeatureData2.GetDraftOutward
-  - IExtrudeFeatureData2.GetDraftWhileExtruding
-  - IExtrudeFeatureData2.SetDraftAngle
-  - IExtrudeFeatureData2.SetDraftOutward
-keywords:
-  - drafts
-  - see
-  - also
-  - idraftfeaturedata2
-  - extrude
-  - setdraftwhileextruding
-  - iextrudefeaturedata2
-  - feature
-  - data2
-  - draft
-  - while
-  - extruding
-  - forward
-  - boolean
-  - void
+since_version: 2001Plus SP0
+categories: [features]
 ---
 
 # IExtrudeFeatureData2.SetDraftWhileExtruding
@@ -48,27 +16,22 @@ Sets whether the feature is drafted while extruding in the forward or reverse di
 ## Signature
 
 ```csharp
-void SetDraftWhileExtruding( 
-   System.Boolean
-Forward
-,
-   System.Boolean
-DraftWhileExtrude
-)
+void SetDraftWhileExtruding(System.Boolean Forward, System.Boolean DraftWhileExtrude)
 ```
+
 ## Parameters
 
 - `Forward` (System.Boolean): True for forward direction, false for reverse
 - `DraftWhileExtrude` (System.Boolean): True if the feature is drafted while extruding, false if not
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
+- `IExtrudeFeatureData2.GetDraftWhileExtruding`
 - `IExtrudeFeatureData2.GetDraftAngle`
 - `IExtrudeFeatureData2.GetDraftOutward`
-- `IExtrudeFeatureData2.GetDraftWhileExtruding`
 - `IExtrudeFeatureData2.SetDraftAngle`
 - `IExtrudeFeatureData2.SetDraftOutward`

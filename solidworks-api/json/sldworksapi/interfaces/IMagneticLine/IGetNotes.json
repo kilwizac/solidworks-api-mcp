@@ -1,54 +1,32 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IMagneticLine",
-    "member": "IGetNotes",
-    "returns": "Note",
-    "parameters": [
-      {
-        "name": "Count",
-        "type": "System.Int32",
-        "description": "Number of notes returned by this method (see Remarks )"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [
-      "IMagneticLine.AddNote",
-      "IMagneticLine.GetNotes",
-      "IMagneticLine.RemoveNote"
-    ],
-    "keywords": [
-      "igetnotes",
-      "imagneticline",
-      "magnetic",
-      "line",
-      "notes",
-      "count",
-      "int32",
-      "note"
-    ]
-  },
-  "title": "IMagneticLine.IGetNotes",
-  "description": "Gets the notes attached to this magnetic line.",
-  "signature": "Note IGetNotes( \n   System.Int32\nCount\n)",
-  "parameters": [
-    {
-      "name": "Count",
-      "type": "System.Int32",
-      "description": "Number of notes returned by this method (see Remarks )"
-    }
-  ],
-  "returns": "In-process, unmanaged C++: Pointer to an array of INote s VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
-  "remarks": "Call\nIMagneticLine::GetNotesCount\nto get the value of Count.",
-  "examples": [],
-  "related": [
-    "IMagneticLine.AddNote",
-    "IMagneticLine.GetNotes",
-    "IMagneticLine.RemoveNote"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMagneticLine",
+  "member": "IGetNotes",
+  "returns": "Note",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2012 SP0",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IMagneticLine.IGetNotes",
+ "description": "Gets the notes attached to this magnetic line.",
+ "signature": "Note IGetNotes(System.Int32 Count)",
+ "parameters": [
+  {
+   "name": "Count",
+   "type": "System.Int32",
+   "description": "Number of notes returned by this method (see Remarks)"
+  }
+ ],
+ "returns": "- In-process, unmanaged C++: Pointer to an array of INotes\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "remarks": "Call IMagneticLine::GetNotesCount to get the value of Count.",
+ "examples": [],
+ "related": [
+  "IMagneticLine.GetNotes",
+  "IMagneticLine.AddNote",
+  "IMagneticLine.RemoveNote"
+ ]
 }

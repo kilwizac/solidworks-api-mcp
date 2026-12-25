@@ -1,58 +1,35 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISlicingData",
-    "member": "SetBoundingBoxDirection1",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "Direction",
-        "type": "System.Double",
-        "description": "0.0 < top manipulator < 500.0 (see Remarks )"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [
-      "ISlicingData.GetBoundingBoxDirection1"
-    ],
-    "keywords": [
-      "setboundingboxdirection1",
-      "islicingdata",
-      "slicing",
-      "data",
-      "bounding",
-      "box",
-      "direction1",
-      "direction",
-      "double",
-      "boolean"
-    ]
-  },
-  "title": "ISlicingData.SetBoundingBoxDirection1",
-  "description": "Sets bounding box direction 1 (top manipulator for both linear and radial slicing).",
-  "signature": "System.Boolean SetBoundingBoxDirection1( \n   System.Double\nDirection\n)",
-  "parameters": [
-    {
-      "name": "Direction",
-      "type": "System.Double",
-      "description": "0.0 < top manipulator < 500.0 (see Remarks )"
-    }
-  ],
-  "returns": "True if direction 1 of bounding box successfully set, false if not",
-  "remarks": "Use these methods to adjust the slicing volume to include or exclude geometry for slicing:\nISlicingData::SetBoundingBoxDirection1\nISlicingData::SetBoundingBoxDirection2\nISlicingData::SetBoundingBoxDirection3\nISlicingData::SetBoundingBoxDirection4\nThis method fails when:\nDirection exceeds the specified limits.\nThe bounding box cannot be created because\nISlicingData::PlaneReferences\nhas not been set.",
-  "examples": [
-    {
-      "title": "ISlicingData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISlicingData",
-      "code_blocks": []
-    }
-  ],
-  "related": [
-    "ISlicingData.GetBoundingBoxDirection1"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISlicingData",
+  "member": "SetBoundingBoxDirection1",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2020 SP0",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ISlicingData.SetBoundingBoxDirection1",
+ "description": "Sets bounding box direction 1 (top manipulator for both linear and radial slicing).",
+ "signature": "System.Boolean SetBoundingBoxDirection1(System.Double Direction)",
+ "parameters": [
+  {
+   "name": "Direction",
+   "type": "System.Double",
+   "description": "0.0 < top manipulator < 500.0 (see Remarks)"
+  }
+ ],
+ "returns": "True if direction 1 of bounding box successfully set, false if not",
+ "remarks": "Use these methods to adjust the slicing volume to include or exclude geometry for slicing:\n- ISlicingData::SetBoundingBoxDirection1\n- ISlicingData::SetBoundingBoxDirection2\n- ISlicingData::SetBoundingBoxDirection3\n- ISlicingData::SetBoundingBoxDirection4\n\nThis method fails when:\n- Direction exceeds the specified limits.\n- The bounding box cannot be created because ISlicingData::PlaneReferences has not been set.",
+ "examples": [
+  {
+   "title": "ISlicingData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISlicingData.html"
+  }
+ ],
+ "related": [
+  "ISlicingData.GetBoundingBoxDirection1"
+ ]
 }

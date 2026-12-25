@@ -3,35 +3,10 @@ type: method
 interface: IComponent2
 member: GetModelTexture
 returns: Texture
-parameters:
-  -
-    name: ConfigName
-    type: System.String
-    description: Name of the configuration
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IComponent2.GetTexture
-keywords:
-  - texture
-  - see
-  - also
-  - itexture
-  - components
-  - icomponent2
-  - getmodeltexture
-  - component2
-  - model
-  - config
-  - name
-  - string
-  - textures
-  - vba
-  - vb
-  - net
+since_version: 2011 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.GetModelTexture
@@ -41,11 +16,9 @@ Gets the texture applied to this lightweight component in the specified configur
 ## Signature
 
 ```csharp
-Texture GetModelTexture( 
-   System.String
-ConfigName
-)
+Texture GetModelTexture(System.String ConfigName)
 ```
+
 ## Parameters
 
 - `ConfigName` (System.String): Name of the configuration
@@ -54,11 +27,15 @@ ConfigName
 
 ITexture
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Get Model Textures (VBA) (Get_Model_Texture_Example_VB.htm)
-- Get Model Textures (VB.NET) (Get_Model_Texture_Example_VBNET.htm)
-- Get Model Textures (C#) (Get_Model_Texture_Example_CSharp.htm)
+- [Get Model Textures (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Model_Texture_Example_VB.htm)
+- [Get Model Textures (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Model_Texture_Example_VBNET.htm)
+- [Get Model Textures (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Model_Texture_Example_CSharp.htm)
 
 ## See Also
 

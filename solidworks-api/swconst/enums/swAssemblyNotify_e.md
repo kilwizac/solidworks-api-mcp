@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAssemblyNotify_e
-description: Assembly notifications.
-member_count: 102
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 104
+categories: [constants]
 ---
 
 # swAssemblyNotify_e
@@ -22,6 +19,7 @@ Assembly notifications.
 | `swAssemblyActiveDisplayStateChangePreNotify` | 70 | ActiveDisplayStateChangePreNotify |
 | `swAssemblyActiveViewChangeNotify` | 66 | ActiveViewChangeNotify |
 | `swAssemblyAddCustomPropertyNotify` | 26 | AddCustomPropertyNotify |
+| `swAssemblyAddDependencyNotify` | 103 | AddDependencyNotify |
 | `swAssemblyAddDvePagePreNotify` | 60 | Not used. |
 | `swAssemblyAddItemNotify` | 18 | AddItemNotify |
 | `swAssemblyAddMatePostNotify` | 72 | Obsolete |
@@ -52,6 +50,7 @@ Assembly notifications.
 | `swAssemblyConfigChangePostNotify` | 11 | ActiveConfigChangePostNotify |
 | `swAssemblyConfigurationChangeNotify` | 63 | ConfigurationChangeNotify |
 | `swAssemblyDeleteCustomPropertyNotify` | 28 | DeleteCustomPropertyNotify |
+| `swAssemblyDeleteDependencyNotify` | 104 | DeleteDependencyNotify |
 | `swAssemblyDeleteItemNotify` | 20 | DeleteItemNotify |
 | `swAssemblyDeleteItemPreNotify` | 52 | DeleteItemPreNotify |
 | `swAssemblyDeleteSelectionPreNotify` | 33 | DeleteSelectionPreNotify |
@@ -119,3 +118,19 @@ Assembly notifications.
 | `swAssemblyUserSelectionPreNotify` | 75 | UserSelectionPreNotify |
 | `swAssemblyViewNewNotify` | 4 | Obsolete |
 | `swAssemblyViewNewNotify2` | 16 | ViewNewNotify2 |
+
+## Remarks
+
+To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.
+
+For example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports assembly events (e.g., Assembly.h), include:
+
+BEGIN_SINK_MAP(CSwAssembly)
+
+SINK_ENTRY_EX(ID_ASSEMBLYDOC_EVENTS, DIID_DAssemblyDocEvents, swAssemblyDestroyNotify, DestroyNotify)
+
+SINK_ENTRY_EX(ID_ASSEMBLYDOC_EVENTS, DIID_DAssemblyDocEvents, swAssemblyNewSelectionNotify, NewSelectionNotify)
+
+END_SINK_MAP()
+
+If developing a C++ application, use the enumerators to register for notifications for the IAssemblyDoc events (see the Members list in this topic).

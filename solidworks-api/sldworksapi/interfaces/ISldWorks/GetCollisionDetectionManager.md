@@ -3,24 +3,10 @@ type: method
 interface: ISldWorks
 member: GetCollisionDetectionManager
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - getcollisiondetectionmanager
-  - isldworks
-  - sld
-  - works
-  - collision
-  - detection
-  - manager
-  - object
+since_version: 2019 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetCollisionDetectionManager
@@ -32,10 +18,11 @@ Gets the collision detection manager.
 ```csharp
 System.Object GetCollisionDetectionManager()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 ICollisionDetectionManager
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

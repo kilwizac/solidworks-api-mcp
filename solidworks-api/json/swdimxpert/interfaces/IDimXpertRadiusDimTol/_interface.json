@@ -1,0 +1,42 @@
+{
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDimXpertRadiusDimTol",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IDimXpertRadiusDimTol",
+ "description": "Allows you to access DimXpert radius dimension tolerances.",
+ "remarks": "Use the Dimension Size icon on the DimXpert toolbar to create radius dimensions on non-closed curved faces.\n\nYou can access more general dimension tolerance information using IDimXpertDimensionTolerance.",
+ "examples": [
+  {
+   "title": "Get DimXpert Tolerance2 Example (VBA)",
+   "href": "Get_DimXpert_Tolerance2_Example_VB.htm"
+  },
+  {
+   "title": "Get DimXpert Tolerance2 Example (VB.NET)",
+   "href": "Get_DimXpert_Tolerance2_Example_VBNET.htm"
+  },
+  {
+   "title": "Get DimXpert Features and Annotations in a Model Example (C#)",
+   "href": "Get_DimXpert_Features_and_Annotations_in_a_Model_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IDimXpertDiameterDimTol"
+ ],
+ "accessors": [
+  "IDimXpertAnnotation.GetAppliedAnnotations",
+  "IDimXpertAnnotation.IGetAppliedAnnotations",
+  "IDimXpertPart.GetAnnotations",
+  "IDimXpertPart.IGetAnnotations",
+  "IDimXpertPart.GetAnnotation",
+  "IDimXpertFeature.GetAppliedAnnotations",
+  "IDimXpertFeature.IGetAppliedAnnotations",
+  "IFeature.GetSpecificFeature2"
+ ]
+}

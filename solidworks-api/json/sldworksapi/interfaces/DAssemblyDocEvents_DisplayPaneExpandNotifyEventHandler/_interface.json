@@ -1,17 +1,25 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_DisplayPaneExpandNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the display pane expands in this assembly.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_DisplayPaneExpandNotifyEventHandler",
-  "description": "Fired when the display pane expands in this assembly.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_DisplayPaneExpandNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2024 SP2",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_DisplayPaneExpandNotifyEventHandler",
+ "description": "Fired when the display pane expands in this assembly.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_DisplayPaneExpandNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyDisplayPaneExpandNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Create Task Pane View Add-in (C#)",
+   "href": "Create_TaskPaneView_Add-in_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAddinBrokerBBoxOption_e
-description: Bounding box options. Bitmask.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swAddinBrokerBBoxOption_e
@@ -18,3 +15,7 @@ Bounding box options. Bitmask.
 | Member | Value | Description |
 |---|---|---|
 | `swAddinBrokerBBoxOption_Default` | 0 | Placeholder for future use |
+
+## Remarks
+
+Bitmask

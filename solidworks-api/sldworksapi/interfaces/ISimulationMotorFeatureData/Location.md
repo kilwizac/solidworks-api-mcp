@@ -3,28 +3,11 @@ type: property
 interface: ISimulationMotorFeatureData
 member: Location
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationMotorFeatureData.LoadReferences
-  - ISimulationMotorFeatureData.RelativeComponent
-keywords:
-  - location
-  - isimulationmotorfeaturedata
-  - simulation
-  - motor
-  - feature
-  - data
-  - object
-  - create
-  - linear
-  - vba
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationMotorFeatureData.Location
@@ -36,19 +19,20 @@ Select a face, vertex, or edge on the assembly for the reference origin when set
 ```csharp
 System.Object Location {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Face , vertex , or edge
+Face, vertex, or edge
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- Create Linear Motor Feature (VBA) (Create_Linear_Motor_Feature_Example_VB.htm)
+- [Create Linear Motor Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Linear_Motor_Feature_Example_VB.htm)
 
 ## See Also
 
-- `ISimulationMotorFeatureData.LoadReferences`
 - `ISimulationMotorFeatureData.RelativeComponent`
+- `ISimulationMotorFeatureData.LoadReferences`

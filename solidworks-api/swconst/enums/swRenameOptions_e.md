@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRenameOptions_e
-description: Options for renaming a pasted drawing sheet.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swRenameOptions_e

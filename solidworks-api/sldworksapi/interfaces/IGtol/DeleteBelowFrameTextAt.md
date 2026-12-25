@@ -3,37 +3,10 @@ type: method
 interface: IGtol
 member: DeleteBelowFrameTextAt
 returns: System.Boolean
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: 1-based index of the below frame text line to delete; -1 to delete all of the below frame text lines
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.GetBelowFrameTextAt
-  - IGtol.GetBelowFrameTextLineCount
-  - IGtol.InsertBelowFrameTextAt
-  - IGtol.SetBelowFrameTextAt
-keywords:
-  - frame
-  - see
-  - also
-  - iframe
-  - geometric
-  - tolerancing
-  - deletebelowframetextat
-  - igtol
-  - gtol
-  - delete
-  - below
-  - text
-  - index
-  - int32
-  - boolean
+since_version: 2018 SP0
+categories: [dimensions]
 ---
 
 # IGtol.DeleteBelowFrameTextAt
@@ -43,11 +16,9 @@ Deletes the specified text line in the below frame of this GTol.
 ## Signature
 
 ```csharp
-System.Boolean DeleteBelowFrameTextAt( 
-   System.Int32
-Index
-)
+System.Boolean DeleteBelowFrameTextAt(System.Int32 Index)
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): 1-based index of the below frame text line to delete; -1 to delete all of the below frame text lines
@@ -56,9 +27,13 @@ Index
 
 True if text line successfully deleted, false if not
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IGTol (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtol)
+- [IGTol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtol.html)
 
 ## See Also
 

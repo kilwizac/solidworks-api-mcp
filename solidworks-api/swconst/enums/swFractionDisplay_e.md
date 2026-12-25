@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFractionDisplay_e
-description: Fraction display types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swFractionDisplay_e

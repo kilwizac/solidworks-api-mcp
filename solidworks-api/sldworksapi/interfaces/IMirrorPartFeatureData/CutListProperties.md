@@ -3,32 +3,11 @@ type: property
 interface: IMirrorPartFeatureData
 member: CutListProperties
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IMirrorPartFeatureData.UnlockedProperties
-keywords:
-  - cutlistproperties
-  - imirrorpartfeaturedata
-  - mirror
-  - part
-  - feature
-  - data
-  - cut
-  - list
-  - properties
-  - boolean
-  - sheet
-  - metal
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2014 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IMirrorPartFeatureData.CutListProperties
@@ -40,19 +19,20 @@ Gets or sets whether to import cut-list properties.
 ```csharp
 System.Boolean CutListProperties {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to import cut-list properties, false to not
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- Mirror Sheet-metal Part (C#) (Mirror_Sheet-metal_Part_Example_CSharp.htm)
-- Mirror Sheet-metal Part (VB.NET) (Mirror_Sheet-metal_Part_Example_VBNET.htm)
-- Mirror Sheet-metal Part (VBA) (Mirror_Sheet-metal_Part_Example_VB.htm)
+- [Mirror Sheet-metal Part (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Mirror_Sheet-metal_Part_Example_CSharp.htm)
+- [Mirror Sheet-metal Part (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Mirror_Sheet-metal_Part_Example_VBNET.htm)
+- [Mirror Sheet-metal Part (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Mirror_Sheet-metal_Part_Example_VB.htm)
 
 ## See Also
 

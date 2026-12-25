@@ -1,34 +1,29 @@
 ---
 type: interface
 interface: IChamferFeatureData2
-inherits: null
-description: Allows access to a chamfer feature.
-member_count: 29
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - EdgeChamferAngle
-  - Edges
-  - EqualDistance
-  - Faces
-  - GetEdgeChamferDistance
-  - GetEdgeCount
-  - GetFaceCount
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IChamferFeatureData2
 
 Allows access to a chamfer feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `EdgeChamferAngle`
-- `Edges`
-- `EqualDistance`
-- `Faces`
-- `GetEdgeChamferDistance`
-- `GetEdgeCount`
-- `GetFaceCount`
+- [Get Edge Chamfer Distances (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_CSharp.htm)
+- [Get Edge Chamfer Distances (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_VBNET.htm)
+- [Get Edge Chamfer Distances (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_VB.htm)
+
+## See Also
+
+- `IModelDoc2.FeatureChamfer`
+- `IVariableFilletFeatureData2`
+- `ISimpleFilletFeatureData2`
+- `IFeatureManager.InsertFeatureChamfer`
+
+## Accessors
+
+- `IFeature.GetDefinition`

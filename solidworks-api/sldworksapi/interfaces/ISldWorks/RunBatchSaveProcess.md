@@ -3,27 +3,10 @@ type: method
 interface: ISldWorks
 member: RunBatchSaveProcess
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - file-io
-  - ui
-related: []
-keywords:
-  - 3dexperience
-  - runbatchsaveprocess
-  - isldworks
-  - sld
-  - works
-  - run
-  - batch
-  - save
-  - process
-  - boolean
+since_version: 2022 SP3
+categories: [core, documents, file-io, ui]
 ---
 
 # ISldWorks.RunBatchSaveProcess
@@ -35,9 +18,6 @@ Batch saves files to 3DEXPERIENCE.
 ```csharp
 System.Boolean RunBatchSaveProcess()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,13 +25,12 @@ True if batch save successful, false if not
 
 ## Remarks
 
-This method is valid only for
-SOLIDWORKS Design Augmented
-.
+This method is valid only for SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
+
 Call this method:
-after loading the files to save using
-ISldWorks::ShowBatchSaveTo3DExperienceDlg
-.
-before calling
-ISldWorks::GetBatchUploadedFilesInfo
-.
+- after loading the files to save using ISldWorks::ShowBatchSaveTo3DExperienceDlg.
+- before calling ISldWorks::GetBatchUploadedFilesInfo.
+
+## Availability
+
+SOLIDWORKS 2022 SP3 and later

@@ -3,23 +3,10 @@ type: property
 interface: IMateFeatureData
 member: ErrorStatus
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - errorstatus
-  - imatefeaturedata
-  - mate
-  - feature
-  - data
-  - error
-  - status
-  - int32
+since_version: 2019 SP0
+categories: [assemblies, features]
 readonly: true
 ---
 
@@ -32,10 +19,11 @@ Gets the status of adding or editing this mate.
 ```csharp
 System.Int32 ErrorStatus {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Status of adding or editing this mate as defined in swAddMateError_e
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

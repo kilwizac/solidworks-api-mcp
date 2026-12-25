@@ -1,43 +1,31 @@
 ---
 type: interface
 interface: IFaceHatch
-inherits: null
-description: Represents a cross-hatch, which is automatically added by SOLIDWORKS when you create a
-section view
-, aligned section view, break view, or
-detail view
-.
-member_count: 13
 docset: sldworksapi
-categories:
-  - drawings
-  - geometry
-common_members:
-  - Angle
-  - Color
-  - Definition
-  - Face
-  - HatchScope
-  - HatchType
-  - Layer
-  - Pattern
+deprecated: false
+since_version: unknown
+categories: [drawings, geometry]
 ---
 
 # IFaceHatch
 
-Represents a cross-hatch, which is automatically added by SOLIDWORKS when you create a
-section view
-, aligned section view, break view, or
-detail view
-.
+Represents a cross-hatch, which is automatically added by SOLIDWORKS when you create a section view, aligned section view, break view, or detail view.
 
-## Common Members
+## Remarks
 
-- `Angle`
-- `Color`
-- `Definition`
-- `Face`
-- `HatchScope`
-- `HatchType`
-- `Layer`
-- `Pattern`
+This interface is read-only.
+
+## Examples
+
+- [Get Face Hatch Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Face_Hatch_Data_Example_CSharp.htm)
+- [Get Face Hatch Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Face_Hatch_Data_Example_VBNET.htm)
+- [Get Face Hatch Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Face_Hatch_Data_Example_VB.htm)
+
+## See Also
+
+- `ISketchHatch`
+
+## Accessors
+
+- `IView.GetFaceHatches`
+- `IView.IGetFaceHatches`

@@ -3,21 +3,11 @@ type: property
 interface: IPropertyManagerPageGroup
 member: Expanded
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - expanded
-  - ipropertymanagerpagegroup
-  - manager
-  - page
-  - group
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
+readonly: false
 ---
 
 # IPropertyManagerPageGroup.Expanded
@@ -29,10 +19,11 @@ Gets or sets the group box expansion state.
 ```csharp
 System.Boolean Expanded {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to expand, false to not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

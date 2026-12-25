@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_DeleteSelectionPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when the selection is deleted.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "selections"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_DeleteSelectionPreNotifyEventHandler",
-  "description": "Pre-notifies the user program when the selection is deleted.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_DeleteSelectionPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies",
+   "selections"
+  ]
+ },
+ "title": "DAssemblyDocEvents_DeleteSelectionPreNotifyEventHandler",
+ "description": "Pre-notifies the user program when the selection is deleted.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_DeleteSelectionPreNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyDeleteSelectionPreNotify to register for this notification.\n\nReturning S_false from your notification handler prevents deletion of the selected item.",
+ "examples": [],
+ "related": []
 }

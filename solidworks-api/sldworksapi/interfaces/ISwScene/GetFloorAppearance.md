@@ -3,22 +3,10 @@ type: method
 interface: ISwScene
 member: GetFloorAppearance
 returns: RenderMaterial
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - floor
-  - getfloorappearance
-  - iswscene
-  - sw
-  - appearance
-  - render
-  - material
+since_version: 2025 SP0
+categories: [documents]
 ---
 
 # ISwScene.GetFloorAppearance
@@ -30,10 +18,11 @@ Gets the floor appearance of this scene.
 ```csharp
 RenderMaterial GetFloorAppearance()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IRenderMaterial
+
+## Availability
+
+SOLIDWORKS 2025 SP0 and later

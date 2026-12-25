@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRefPlaneType_e
-description: Reference plane types.
-member_count: 12
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 12
+categories: [constants]
 ---
 
 # swRefPlaneType_e

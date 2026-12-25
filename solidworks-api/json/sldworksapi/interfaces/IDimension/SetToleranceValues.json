@@ -1,59 +1,34 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IDimension",
-    "member": "SetToleranceValues",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "TolMin",
-        "type": "System.Double",
-        "description": ""
-      },
-      {
-        "name": "TolMax",
-        "type": "System.Double",
-        "description": ""
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions",
-      "documents"
-    ],
-    "related": [],
-    "keywords": [
-      "settolerancevalues",
-      "idimension",
-      "dimension",
-      "tolerance",
-      "values",
-      "tol",
-      "min",
-      "double",
-      "max",
-      "boolean"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimension",
+  "member": "SetToleranceValues",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions",
+   "documents"
+  ]
+ },
+ "title": "IDimension.SetToleranceValues",
+ "description": "Obsolete. Superseded by IDimensionTolerance::SetValues.",
+ "signature": "System.Boolean SetToleranceValues(System.Double TolMin, System.Double TolMax)",
+ "parameters": [
+  {
+   "name": "TolMin",
+   "type": "System.Double",
+   "description": ""
   },
-  "title": "IDimension.SetToleranceValues",
-  "description": "Obsolete. Superseded by IDimensionTolerance::SetValues.",
-  "signature": "System.Boolean SetToleranceValues( \n   System.Double\nTolMin\n,\n   System.Double\nTolMax\n)",
-  "parameters": [
-    {
-      "name": "TolMin",
-      "type": "System.Double",
-      "description": ""
-    },
-    {
-      "name": "TolMax",
-      "type": "System.Double",
-      "description": ""
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "TolMax",
+   "type": "System.Double",
+   "description": ""
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

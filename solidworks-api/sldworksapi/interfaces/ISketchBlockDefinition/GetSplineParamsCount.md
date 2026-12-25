@@ -3,45 +3,10 @@ type: method
 interface: ISketchBlockDefinition
 member: GetSplineParamsCount
 returns: System.Int32
-parameters:
-  -
-    name: ArraySize
-    type: System.Int32
-    description: Size of the array needed to hold the spline parameters data
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchBlockDefinition.GetSplineCount
-  - ISketchBlockDefinition.GetSplineInterpolateCount
-  - ISketchBlockDefinition.GetSplineParams
-  - ISketchBlockDefinition.GetSplines2
-  - ISketchBlockDefinition.GetSplinesInterpolate
-  - ISketchBlockDefinition.IGetSplineParams
-  - ISketchBlockDefinition.IGetSplines2
-  - ISketchBlockDefinition.IGetSplinesInterpolate
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - splines
-  - parameters
-  - iparameter
-  - getsplineparamscount
-  - sketch
-  - block
-  - definition
-  - spline
-  - params
-  - count
-  - array
-  - size
-  - int32
+since_version: 2007 SP2
+categories: [sketches]
 ---
 
 # ISketchBlockDefinition.GetSplineParamsCount
@@ -51,11 +16,9 @@ Gets the number of splines in the sketch block definition and the size of array 
 ## Signature
 
 ```csharp
-System.Int32 GetSplineParamsCount( 
-   out System.Int32
-ArraySize
-)
+System.Int32 GetSplineParamsCount(out System.Int32 ArraySize)
 ```
+
 ## Parameters
 
 - `ArraySize` (System.Int32): Size of the array needed to hold the spline parameters data
@@ -66,17 +29,19 @@ Number of splines in this sketch block definition
 
 ## Remarks
 
-The ArraySize value is intended to be used as the input ArraySize argument to
-ISketchBlockDefinition::IGetSplineParams
-.
+The ArraySize value is intended to be used as the input ArraySize argument to ISketchBlockDefinition::IGetSplineParams.
+
+## Availability
+
+SOLIDWORKS 2007 SP2 and later
 
 ## See Also
 
+- `ISketchBlockDefinition.IGetSplineParams`
+- `ISketchBlockDefinition.GetSplineParams`
 - `ISketchBlockDefinition.GetSplineCount`
 - `ISketchBlockDefinition.GetSplineInterpolateCount`
-- `ISketchBlockDefinition.GetSplineParams`
 - `ISketchBlockDefinition.GetSplines2`
 - `ISketchBlockDefinition.GetSplinesInterpolate`
-- `ISketchBlockDefinition.IGetSplineParams`
 - `ISketchBlockDefinition.IGetSplines2`
 - `ISketchBlockDefinition.IGetSplinesInterpolate`

@@ -1,23 +1,40 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICenterLine",
-    "inherits": null,
-    "description": "Allows access to a centerline.",
-    "member_count": 2,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "GetAnnotation",
-      "GetNext"
-    ]
-  },
-  "title": "ICenterLine",
-  "description": "Allows access to a centerline.",
-  "common_members": [
-    "GetAnnotation",
-    "GetNext"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICenterLine",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "ICenterLine",
+ "description": "Allows access to a centerline.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Centerlines in Drawing (C#)",
+   "href": "Get_Centerlines_in_Drawing_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Centerlines in Drawing (VB.NET)",
+   "href": "Get_Centerlines_in_Drawing_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Centerlines in Drawing (VBA)",
+   "href": "Get_Centerlines_in_Drawing_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IAngleMateFeatureData.EntitiesToMate",
+  "ICenterLine.GetNext",
+  "ICoincidentMateFeatureData.EntitiesToMate",
+  "IDrawingDoc.InsertCenterLine2",
+  "IRackPinionMateFeatureData.EntitiesToMate",
+  "IView.GetFirstCenterLine",
+  "IView.GetCenterLines",
+  "IView.IGetCenterLines"
+ ]
 }

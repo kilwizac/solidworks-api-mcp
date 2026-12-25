@@ -3,20 +3,10 @@ type: method
 interface: IConfiguration
 member: GetRepresentationParent
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getrepresentationparent
-  - iconfiguration
-  - configuration
-  - representation
-  - parent
-  - string
+since_version: 2020 SP3.1
+categories: [documents]
 ---
 
 # IConfiguration.GetRepresentationParent
@@ -28,9 +18,6 @@ Gets the Physical Product represented by this configuration.
 ```csharp
 System.String GetRepresentationParent()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,9 +26,12 @@ Physical Product/Family member name
 ## Remarks
 
 This method is valid only:
-For
-SOLIDWORKS Design Augmented
+- For SOLIDWORKS Design connected to the 3DEXPERIENCE platform
+
 - and -
-If
-IConfiguration::Get3DExperienceType
-is not 0
+
+- If IConfiguration::Get3DExperienceType is not 0
+
+## Availability
+
+SOLIDWORKS 2020 SP3.1 and later

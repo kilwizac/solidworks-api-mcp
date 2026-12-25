@@ -3,24 +3,10 @@ type: method
 interface: IBody2
 member: IGetExcessBodyCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.GetExcessBodyArray
-  - IBody2.IGetExcessBodyArray
-keywords:
-  - igetexcessbodycount
-  - ibody2
-  - body2
-  - excess
-  - body
-  - count
-  - int32
+since_version: 2001 SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.IGetExcessBodyCount
@@ -32,13 +18,14 @@ Gets the number of excess bodies.
 ```csharp
 System.Int32 IGetExcessBodyCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of excess bodies
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

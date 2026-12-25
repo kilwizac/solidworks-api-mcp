@@ -1,35 +1,34 @@
 ---
 type: interface
 interface: IPartingSurfaceFeatureData
-inherits: null
-description: Allows access to a parting surface feature.
-member_count: 17
 docset: sldworksapi
-categories:
-  - features
-  - parts
-common_members:
-  - AccessSelections
-  - GetPartingLinesCount
-  - GetPartingLinesType
-  - IGetPartingLines
-  - ISetPartingLines
-  - Knit
-  - OffsetAngle
-  - OffsetDistance
+deprecated: false
+since_version: unknown
+categories: [features, parts]
 ---
 
 # IPartingSurfaceFeatureData
 
 Allows access to a parting surface feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `GetPartingLinesCount`
-- `GetPartingLinesType`
-- `IGetPartingLines`
-- `ISetPartingLines`
-- `Knit`
-- `OffsetAngle`
-- `OffsetDistance`
+- [Get and Set Parting Surface Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Surface_Feature_Data_Example_CSharp.htm)
+- [Get and Set Parting Surface Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Surface_Feature_Data_Example_VBNET.htm)
+- [Get and Set Parting Surface Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Surface_Feature_Data_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.InsertMoldPartingSurface`
+- `ICavityFeatureData`
+- `ICoreFeatureData`
+- `IMoveFaceFeatureData`
+- `IPartingLineFeatureData`
+- `IRuledSurfaceFeatureData`
+- `IShutOffSurfaceFeatureData`
+- `IToolingSplitFeatureData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

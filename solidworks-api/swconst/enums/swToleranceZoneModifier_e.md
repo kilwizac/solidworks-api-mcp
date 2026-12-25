@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swToleranceZoneModifier_e
-description: Tolerance zone modifiers.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swToleranceZoneModifier_e

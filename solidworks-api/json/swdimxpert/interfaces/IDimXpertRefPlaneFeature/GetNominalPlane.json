@@ -1,0 +1,53 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertRefPlaneFeature",
+  "member": "GetNominalPlane",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2026 SP2",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IDimXpertRefPlaneFeature.GetNominalPlane",
+ "description": "Gets the coordinates and vector for this DimXpert reference plane.",
+ "signature": "System.Boolean GetNominalPlane(out System.Double X, out System.Double Y, out System.Double Z, out System.Double I, out System.Double J, out System.Double K)",
+ "parameters": [
+  {
+   "name": "X",
+   "type": "System.Double",
+   "description": "X-coordinate of the planev"
+  },
+  {
+   "name": "Y",
+   "type": "System.Double",
+   "description": "Y-coordinate of the plane"
+  },
+  {
+   "name": "Z",
+   "type": "System.Double",
+   "description": "Z-coordinate of the plane"
+  },
+  {
+   "name": "I",
+   "type": "System.Double",
+   "description": "I component of the direction vector of the plane"
+  },
+  {
+   "name": "J",
+   "type": "System.Double",
+   "description": "J component of the direction vector of the plane"
+  },
+  {
+   "name": "K",
+   "type": "System.Double",
+   "description": "K component of the direction vector of the plane"
+  }
+ ],
+ "returns": "True if method call is successful; false otherwise",
+ "remarks": "",
+ "examples": [],
+ "related": []
+}

@@ -3,24 +3,11 @@ type: property
 interface: IMirrorComponentFeatureData
 member: MirrorType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - mirrortype
-  - imirrorcomponentfeaturedata
-  - mirror
-  - component
-  - feature
-  - data
-  - type
-  - int32
-readonly: null
+since_version: 2020 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IMirrorComponentFeatureData.MirrorType
@@ -32,9 +19,6 @@ Gets or sets the mirror position.
 ```csharp
 System.Int32 MirrorType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,6 +28,10 @@ Type of mirror as defined by swMirrorComponentMirrorType_e
 
 If not explicitly set, this property defaults to swMirrorComponentMirrorType_e.swMirrorType_CenterOfBoundingBox.
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IMirrorComponentFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData)
+- [IMirrorComponentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData.html)

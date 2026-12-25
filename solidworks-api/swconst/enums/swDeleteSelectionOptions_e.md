@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDeleteSelectionOptions_e
-description: Options for deleting features. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDeleteSelectionOptions_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMotionMat_e
-description: Motion Study materials.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swMotionMat_e

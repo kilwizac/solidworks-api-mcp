@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchSlot",
-    "inherits": null,
-    "description": "Accesses a sketch slot.",
-    "member_count": 8,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "CenterArcDirection",
-      "CreationType",
-      "GetCenterPoint",
-      "GetCenterPointHandle",
-      "GetSlotPoints",
-      "Length",
-      "LengthType",
-      "Width"
-    ]
-  },
-  "title": "ISketchSlot",
-  "description": "Accesses a sketch slot.",
-  "common_members": [
-    "CenterArcDirection",
-    "CreationType",
-    "GetCenterPoint",
-    "GetCenterPointHandle",
-    "GetSlotPoints",
-    "Length",
-    "LengthType",
-    "Width"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchSlot",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchSlot",
+ "description": "Accesses a sketch slot.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert and Resize Sketch Slot (C#)",
+   "href": "Insert_and_Resize_Sketch_Slot_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert and Resize Sketch Slot (VB.NET)",
+   "href": "Insert_and_Resize_Sketch_Slot_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert and Resize Sketch Slot (VBA)",
+   "href": "Insert_and_Resize_Sketch_Slot_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ISketch.GetSketchSlots",
+  "ISketch.IGetSketchSlots",
+  "ISketchManager.CreateSketchSlot",
+  "ISketchPoint.GetSketchSlot",
+  "ISketchSegment.GetSketchSlot"
+ ]
 }

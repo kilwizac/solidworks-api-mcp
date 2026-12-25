@@ -1,37 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ICurveDrivenPatternFeatureData",
-    "member": "FeatureScopeBodies",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "featurescopebodies",
-      "icurvedrivenpatternfeaturedata",
-      "curve",
-      "driven",
-      "pattern",
-      "feature",
-      "data",
-      "scope",
-      "bodies",
-      "object"
-    ],
-    "readonly": true
-  },
-  "title": "ICurveDrivenPatternFeatureData.FeatureScopeBodies",
-  "description": "Gets the bodies in this multibody part that are affected by this curve-driven pattern feature.",
-  "signature": "System.Object FeatureScopeBodies {get;}",
-  "parameters": [],
-  "returns": "Array of bodies to be affected",
-  "remarks": "This property is valid only if\nICurveDrivenPatternFeatureData::GeometryPattern\nis true.\nCall\nICurveDrivenPatternFeatureData::SetFeatureScope\nto set this property.\nFor more information, see the\nCurve Driven Patterns and the\nCurve Driven Pattern PropertyManager\ntopic in the SOLIDWORKS Design user-interface help.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "ICurveDrivenPatternFeatureData",
+  "member": "FeatureScopeBodies",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2020 SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": true
+ },
+ "title": "ICurveDrivenPatternFeatureData.FeatureScopeBodies",
+ "description": "Gets the bodies in this multibody part that are affected by this curve-driven pattern feature.",
+ "signature": "System.Object FeatureScopeBodies {get;}",
+ "parameters": [],
+ "returns": "Array of bodies to be affected",
+ "remarks": "This property is valid only if ICurveDrivenPatternFeatureData::GeometryPattern is true.\n\nCall ICurveDrivenPatternFeatureData::SetFeatureScope to set this property.\n\nFor more information, see the Curve Driven Patterns and the Curve Driven Pattern PropertyManager topic in the SOLIDWORKS Design user-interface help.",
+ "examples": [],
+ "related": []
 }

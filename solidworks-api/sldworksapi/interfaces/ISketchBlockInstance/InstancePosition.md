@@ -3,35 +3,11 @@ type: property
 interface: ISketchBlockInstance
 member: InstancePosition
 returns: MathPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchBlockDefinition.InsertionPoint
-  - ISketchBlockInstance.Angle
-  - ISketchBlockInstance.LockAngle
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - position
-  - instanceposition
-  - sketch
-  - block
-  - instance
-  - math
-  - point
-  - data
-  - any
-  - document
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchBlockInstance.InstancePosition
@@ -43,17 +19,18 @@ Gets or sets the position for this block instance.
 ```csharp
 MathPoint InstancePosition {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Position of this block instance
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get and Set Blocks Data in Any Document (VBA) (Get_and_Set_Blocks_Data_in_Any_Document_Example_VB.htm)
+- [Get and Set Blocks Data in Any Document (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Blocks_Data_in_Any_Document_Example_VB.htm)
 
 ## See Also
 

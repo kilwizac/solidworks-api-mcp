@@ -1,35 +1,48 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICircularPatternFeatureData",
-    "inherits": null,
-    "description": "Allows access to a circular pattern feature.",
-    "member_count": 45,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AutoSelect",
-      "Axis",
-      "BodyPattern",
-      "Direction2",
-      "EqualSpacing",
-      "EqualSpacing2",
-      "FeatureScope"
-    ]
-  },
-  "title": "ICircularPatternFeatureData",
-  "description": "Allows access to a circular pattern feature.",
-  "common_members": [
-    "AccessSelections",
-    "AutoSelect",
-    "Axis",
-    "BodyPattern",
-    "Direction2",
-    "EqualSpacing",
-    "EqualSpacing2",
-    "FeatureScope"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICircularPatternFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ICircularPatternFeatureData",
+ "description": "Allows access to a circular pattern feature.",
+ "remarks": "Read Pattern Features and their Feature Data Objects.\n\nBefore calling IFeatureManager::CreateDefinition, you must pre-select the entities needed to create the circular pattern feature.\n\n| If... | Use... |\n|---|---|\n| Using IModelDocExtension::SelectByID2 to select entities | 1 to mark the direction axis; 4 to mark the features to pattern; 256 to mark the bodies to pattern; 134217728 to mark the structure systems to pattern |\n\nYou must call IFeatureManager::CreateFeature after initializing this feature data object in order to successfully create the circular pattern feature.\n\nAfter creating the circular pattern feature, you can:\n- vary the spacing of pattern instances and dimensions by implementing IInstanceToVaryOptions.\n\n- change the structure system to pattern.",
+ "examples": [
+  {
+   "title": "Get Transform for Each Circular Pattern Instance (C#)",
+   "href": "Get_Transform_for_Each_Circular_Pattern_Instance_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Transform for Each Circular Pattern Instance (VB.NET)",
+   "href": "Get_Transform_for_Each_Circular_Pattern_Instance_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Transform for Each Circular Pattern Instance (VBA)",
+   "href": "Get_Transform_for_Each_Circular_Pattern_Instance_Example_VB.htm"
+  },
+  {
+   "title": "Create Bidirectional Circular Pattern Feature (C#)",
+   "href": "Create_Bidirectional_Circular_Pattern_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Bidirectional Circular Pattern Feature (VB.NET)",
+   "href": "Create_Bidirectional_Circular_Pattern_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Bidirectional Circular Pattern Feature (VBA)",
+   "href": "Create_Bidirectional_Circular_Pattern_Feature_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ILocalCircularPatternFeatureData"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

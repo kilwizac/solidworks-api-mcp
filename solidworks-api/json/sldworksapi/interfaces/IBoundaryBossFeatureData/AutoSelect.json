@@ -1,41 +1,26 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IBoundaryBossFeatureData",
-    "member": "AutoSelect",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "selections"
-    ],
-    "related": [
-      "IBoundaryBossFeatureData.FeatureScopeBodiesCount"
-    ],
-    "keywords": [
-      "autoselect",
-      "iboundarybossfeaturedata",
-      "boundary",
-      "boss",
-      "feature",
-      "data",
-      "auto",
-      "select",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "IBoundaryBossFeatureData.AutoSelect",
-  "description": "Gets or sets whether to automatically select all or only specific bodies for the boundary feature to affect in the multibody part.",
-  "signature": "System.Boolean AutoSelect {get; set;}",
-  "parameters": [],
-  "returns": "True to automatically select all bodies, false to select specific bodies",
-  "remarks": "This property is only available when:\nIBoundaryBossFeatureData::FeatureScope\nproperty is true.\ncurves are\nfaces\nor\nedges\n.\nThe boundary feature is expanded along the plane on which the feature is created and selects all or only the specified bodies it intersects.\nSee\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [],
-  "related": [
-    "IBoundaryBossFeatureData.FeatureScopeBodiesCount"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "IBoundaryBossFeatureData",
+  "member": "AutoSelect",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2016 SP0",
+  "categories": [
+   "features",
+   "selections"
+  ],
+  "readonly": false
+ },
+ "title": "IBoundaryBossFeatureData.AutoSelect",
+ "description": "Gets or sets whether to automatically select all or only specific bodies for the boundary feature to affect in the multibody part.",
+ "signature": "System.Boolean AutoSelect {get; set;}",
+ "parameters": [],
+ "returns": "True to automatically select all bodies, false to select specific bodies",
+ "remarks": "This property is only available when:\n- IBoundaryBossFeatureData::FeatureScope property is true.\n- curves are faces or edges.\n\nThe boundary feature is expanded along the plane on which the feature is created and selects all or only the specified bodies it intersects.\n\nSee Accessing Selections that Define Features for additional details.",
+ "examples": [],
+ "related": [
+  "IBoundaryBossFeatureData.FeatureScopeBodiesCount"
+ ]
 }

@@ -3,33 +3,10 @@ type: method
 interface: IView
 member: GetDatumTags
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetDatumTagCount
-  - IView.IGetDatumTags
-keywords:
-  - datum
-  - tags
-  - see
-  - also
-  - idatumtag
-  - annotations
-  - view
-  - iview
-  - annotation
-  - iannotation
-  - getdatumtags
-  - object
-  - arrays
-  - vb
-  - net
-  - vba
+since_version: 2009 SP1
+categories: [drawings, ui]
 ---
 
 # IView.GetDatumTags
@@ -41,9 +18,6 @@ Gets all of the datum tags on this drawing view.
 ```csharp
 System.Object GetDatumTags()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,17 +25,17 @@ Array of datum tags
 
 ## Remarks
 
-Use this method to obtain the array of datum tags all at once instead of calling
-IView::GetFirstDatumTag
-and then repeatedly calling
-IDatumTag::GetNext
-to obtain the remaining datum tags on this drawing view.
+Use this method to obtain the array of datum tags all at once instead of calling IView::GetFirstDatumTag and then repeatedly calling IDatumTag::GetNext to obtain the remaining datum tags on this drawing view.
+
+## Availability
+
+SOLIDWORKS 2009 SP1 and later
 
 ## Examples
 
-- Get Annotations Arrays (VB.NET) (Get_Annotations_Arrays_Example_VBNET.htm)
-- Get Annotations Arrays (C#) (Get_Annotations_Arrays_Example_CSharp.htm)
-- Get Annotations Arrays (VBA) (Get_Annotations_Array_Example_VB.htm)
+- [Get Annotations Arrays (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Arrays_Example_VBNET.htm)
+- [Get Annotations Arrays (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Arrays_Example_CSharp.htm)
+- [Get Annotations Arrays (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Array_Example_VB.htm)
 
 ## See Also
 

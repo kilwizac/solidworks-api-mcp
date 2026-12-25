@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCosmeticConfigOptions_e
-description: Cosmetic thread configuration options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCosmeticConfigOptions_e

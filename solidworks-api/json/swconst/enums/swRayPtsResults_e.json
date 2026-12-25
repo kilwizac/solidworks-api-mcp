@@ -1,52 +1,52 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swRayPtsResults_e",
-    "description": "Types of intersections and whether the rays are entering or exiting the body when they hit. Bitmask.",
-    "member_count": 7,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swRayPtsResults_e",
-  "description": "Types of intersections and whether the rays are entering or exiting the body when they hit. Bitmask.",
-  "values": [
-    {
-      "member": "swRayPtsResultsEDGE",
-      "value": "4",
-      "description": "Edge hit"
-    },
-    {
-      "member": "swRayPtsResultsENTER",
-      "value": "16",
-      "description": "Ray was entering body when it hit (optionally appears when swRayPtsOptsENTRY_EXIT is specified in the options argument to IModelDoc2::RayIntersections )"
-    },
-    {
-      "member": "swRayPtsResultsEXIT",
-      "value": "32",
-      "description": "Ray was exiting body when it hit (optionally appears when swRayPtsOptsENTRY_EXIT is specified in the options argument to IModelDoc2::RayIntersections )"
-    },
-    {
-      "member": "swRayPtsResultsFACE",
-      "value": "1",
-      "description": "Simple face hit"
-    },
-    {
-      "member": "swRayPtsResultsSILHOUETTE",
-      "value": "2",
-      "description": "Grazing face hit"
-    },
-    {
-      "member": "swRayPtsResultsUnknown",
-      "value": "0",
-      "description": "Unknown"
-    },
-    {
-      "member": "swRayPtsResultsVERTEX",
-      "value": "8",
-      "description": "Vertex hit"
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swRayPtsResults_e",
+  "docset": "swconst",
+  "member_count": 7,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swRayPtsResults_e",
+ "description": "Types of intersections and whether the rays are entering or exiting the body when they hit. Bitmask.",
+ "values": [
+  {
+   "member": "swRayPtsResultsEDGE",
+   "value": "4",
+   "description": "Edge hit"
+  },
+  {
+   "member": "swRayPtsResultsENTER",
+   "value": "16",
+   "description": "Ray was entering body when it hit (optionally appears when swRayPtsOptsENTRY_EXIT is specified in the options argument to IModelDoc2::RayIntersections)"
+  },
+  {
+   "member": "swRayPtsResultsEXIT",
+   "value": "32",
+   "description": "Ray was exiting body when it hit (optionally appears when swRayPtsOptsENTRY_EXIT is specified in the options argument to IModelDoc2::RayIntersections)"
+  },
+  {
+   "member": "swRayPtsResultsFACE",
+   "value": "1",
+   "description": "Simple face hit"
+  },
+  {
+   "member": "swRayPtsResultsSILHOUETTE",
+   "value": "2",
+   "description": "Grazing face hit"
+  },
+  {
+   "member": "swRayPtsResultsUnknown",
+   "value": "0",
+   "description": "Unknown"
+  },
+  {
+   "member": "swRayPtsResultsVERTEX",
+   "value": "8",
+   "description": "Vertex hit"
+  }
+ ],
+ "remarks": "",
+ "related": []
 }

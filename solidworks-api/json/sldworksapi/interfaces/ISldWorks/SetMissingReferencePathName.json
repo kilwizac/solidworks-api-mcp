@@ -1,54 +1,30 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISldWorks",
-    "member": "SetMissingReferencePathName",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "FileName",
-        "type": "System.String",
-        "description": "Path and filename of the missing reference"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "documents",
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "external",
-      "references",
-      "file",
-      "management",
-      "setmissingreferencepathname",
-      "isldworks",
-      "sld",
-      "works",
-      "missing",
-      "reference",
-      "path",
-      "name",
-      "string",
-      "void"
-    ]
-  },
-  "title": "ISldWorks.SetMissingReferencePathName",
-  "description": "Sets the missing reference file name. Use with the SOLIDWORKS event ReferenceNotFoundNotify.",
-  "signature": "void SetMissingReferencePathName( \n   System.String\nFileName\n)",
-  "parameters": [
-    {
-      "name": "FileName",
-      "type": "System.String",
-      "description": "Path and filename of the missing reference"
-    }
-  ],
-  "returns": "",
-  "remarks": "Use with the SOLIDWORKS event\nReferenceNotFoundNotify\n.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISldWorks",
+  "member": "SetMissingReferencePathName",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP0",
+  "categories": [
+   "core",
+   "documents",
+   "ui"
+  ]
+ },
+ "title": "ISldWorks.SetMissingReferencePathName",
+ "description": "Sets the missing reference file name. Use with the SOLIDWORKS event ReferenceNotFoundNotify.",
+ "signature": "void SetMissingReferencePathName(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Path and filename of the missing reference"
+  }
+ ],
+ "returns": "",
+ "remarks": "Use with the SOLIDWORKS event ReferenceNotFoundNotify.",
+ "examples": [],
+ "related": []
 }

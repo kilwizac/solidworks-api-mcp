@@ -3,29 +3,10 @@ type: method
 interface: IExplodeStep
 member: GetExplodeDirection
 returns: System.Object
-parameters:
-  -
-    name: ExplDirIndex
-    type: System.Int32
-    description: Explode direction manipulator index as defined in swExplodeDirectionIndex_e ; valid only for regular explode steps
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IExplodeStep.SetExplodeDirection
-keywords:
-  - getexplodedirection
-  - iexplodestep
-  - explode
-  - step
-  - direction
-  - expl
-  - dir
-  - index
-  - int32
-  - object
+since_version: 2018 SP0
+categories: [assemblies]
 ---
 
 # IExplodeStep.GetExplodeDirection
@@ -35,14 +16,12 @@ Gets the explode direction (manipulator index and entity) for this explode step.
 ## Signature
 
 ```csharp
-System.Object GetExplodeDirection( 
-   out System.Int32
-ExplDirIndex
-)
+System.Object GetExplodeDirection(out System.Int32 ExplDirIndex)
 ```
+
 ## Parameters
 
-- `ExplDirIndex` (System.Int32): Explode direction manipulator index as defined in swExplodeDirectionIndex_e ; valid only for regular explode steps
+- `ExplDirIndex` (System.Int32): Explode direction manipulator index as defined in swExplodeDirectionIndex_e; valid only for regular explode steps
 
 ## Return Value
 
@@ -51,6 +30,10 @@ Explode direction entity; Nothing or null if an explode direction entity was not
 ## Remarks
 
 This method is not valid for subassembly explode steps.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## See Also
 

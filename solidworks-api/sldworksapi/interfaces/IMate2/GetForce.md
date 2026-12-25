@@ -3,34 +3,10 @@ type: method
 interface: IMate2
 member: GetForce
 returns: MathVector
-parameters:
-  -
-    name: Magnitude
-    type: System.Double
-    description: Magnitude
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IMate2.GetTorque
-  - IMate2.SetForce
-  - IMate2.SetTorque
-keywords:
-  - force
-  - mates
-  - see
-  - also
-  - imate2
-  - motion
-  - studies
-  - getforce
-  - mate2
-  - magnitude
-  - double
-  - math
-  - vector
+since_version: 2009 SP0
+categories: [assemblies]
 ---
 
 # IMate2.GetForce
@@ -40,11 +16,9 @@ Gets the magnitude and direction of the force applied to this mate.
 ## Signature
 
 ```csharp
-MathVector GetForce( 
-   out System.Double
-Magnitude
-)
+MathVector GetForce(out System.Double Magnitude)
 ```
+
 ## Parameters
 
 - `Magnitude` (System.Double): Magnitude
@@ -53,8 +27,12 @@ Magnitude
 
 Direction
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `IMate2.GetTorque`
 - `IMate2.SetForce`
+- `IMate2.GetTorque`
 - `IMate2.SetTorque`

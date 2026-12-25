@@ -3,44 +3,30 @@ type: property
 interface: ICamera
 member: RotationRollFlipDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.RotationRollAngle
-  - ICamera.RotationRollBySelection
-  - ICamera.RotationRollEntity
-keywords:
-  - rotationrollflipdirection
-  - icamera
-  - camera
-  - rotation
-  - roll
-  - flip
-  - direction
-  - boolean
-readonly: null
+since_version: 2007 SP1
+categories: [features]
+readonly: false
 ---
 
 # ICamera.RotationRollFlipDirection
 
-Gets or sets whether to flip the direction of the camera 180.
+Gets or sets whether to flip the direction of the camera 180°.
 
 ## Signature
 
 ```csharp
 System.Boolean RotationRollFlipDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to flip the direction of the camera 180 begin!kadov{{ }}end!kadov , false to not
+True to flip the direction of the camera 180°, false to not
+
+## Availability
+
+SOLIDWORKS 2007 SP1 and later
 
 ## See Also
 

@@ -3,25 +3,10 @@ type: property
 interface: IRayTraceRenderer
 member: RayTraceRendererOptions
 returns: RayTraceRendererOptions
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - raytracerendereroptions
-  - iraytracerenderer
-  - ray
-  - trace
-  - renderer
-  - options
-  - render
-  - model
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -34,16 +19,17 @@ Gets a ray-trace rendering engine's options.
 ```csharp
 RayTraceRendererOptions RayTraceRendererOptions {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Ray-trace rendering engine's options
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Render Model (C#) (Render_Model_Example_CSharp.htm)
-- Render Model (VB.NET) (Render_Model_Example_VBNET.htm)
-- Render Model (VBA) (Render_Model_Example_VB.htm)
+- [Render Model (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_CSharp.htm)
+- [Render Model (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VBNET.htm)
+- [Render Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VB.htm)

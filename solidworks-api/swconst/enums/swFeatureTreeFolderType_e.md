@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureTreeFolderType_e
-description: Ways to insert feature folders for selected features or components in the FeatureManager design tree.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swFeatureTreeFolderType_e

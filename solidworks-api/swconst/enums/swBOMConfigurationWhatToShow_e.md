@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBOMConfigurationWhatToShow_e
-description: What to show in BOM tables.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swBOMConfigurationWhatToShow_e

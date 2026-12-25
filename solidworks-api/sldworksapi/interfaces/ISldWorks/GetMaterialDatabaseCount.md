@@ -3,27 +3,10 @@ type: method
 interface: ISldWorks
 member: GetMaterialDatabaseCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.GetMaterialDatabases
-  - ISldWorks.IGetMaterialDatabases
-keywords:
-  - database
-  - materials
-  - material
-  - getmaterialdatabasecount
-  - isldworks
-  - sld
-  - works
-  - count
-  - int32
+since_version: 2004 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetMaterialDatabaseCount
@@ -35,15 +18,16 @@ Gets the number of material databases.
 ```csharp
 System.Int32 GetMaterialDatabaseCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of material databases
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
-- `ISldWorks.GetMaterialDatabases`
 - `ISldWorks.IGetMaterialDatabases`
+- `ISldWorks.GetMaterialDatabases`

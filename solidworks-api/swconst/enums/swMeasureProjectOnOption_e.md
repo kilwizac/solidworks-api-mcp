@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMeasureProjectOnOption_e
-description: Distance between selected entities projection when using the Measure tool.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMeasureProjectOnOption_e

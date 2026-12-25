@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_Begin3DInterconnectTranslationNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when the SOLIDWORKS application starts to import or export a third-party native CAD file.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_Begin3DInterconnectTranslationNotifyEventHandler",
-  "description": "Notifies the user program when the SOLIDWORKS application starts to import or export a third-party native CAD file.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_Begin3DInterconnectTranslationNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2020 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_Begin3DInterconnectTranslationNotifyEventHandler",
+ "description": "Notifies the user program when the SOLIDWORKS application starts to import or export a third-party native CAD file.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_Begin3DInterconnectTranslationNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Name of imported or exported third-party native CAD file"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppBegin3DInterconnectTranslationNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "IImport3DInterconnectData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IImport3DInterconnectData.html"
+  }
+ ],
+ "related": []
 }

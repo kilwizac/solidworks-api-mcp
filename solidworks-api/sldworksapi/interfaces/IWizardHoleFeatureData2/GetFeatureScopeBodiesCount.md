@@ -3,32 +3,10 @@ type: method
 interface: IWizardHoleFeatureData2
 member: GetFeatureScopeBodiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWizardHoleFeatureData2.AutoSelect
-  - IWizardHoleFeatureData2.FeatureScopeBodies
-  - IWizardHoleFeatureData2.ISetFeatureScopeBodies
-keywords:
-  - feature
-  - scope
-  - holes
-  - see
-  - also
-  - isimpleholefeaturedata2
-  - iwizardholefeaturedata2
-  - interfaces
-  - getfeaturescopebodiescount
-  - wizard
-  - hole
-  - data2
-  - bodies
-  - count
-  - int32
+since_version: 2006 SP0
+categories: [features]
 ---
 
 # IWizardHoleFeatureData2.GetFeatureScopeBodiesCount
@@ -40,9 +18,6 @@ Gets the number of solid bodies affected by the Hole Wizard feature in a multibo
 ```csharp
 System.Int32 GetFeatureScopeBodiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,15 +25,16 @@ Number of solid bodies affected
 
 ## Remarks
 
-Call this method before calling
-IWizardHoleFeatureData2::IGetFeatureScopeBodies
-.
-If
-IWizardHoleFeatureData2::FeatureScope
-is false, then the return value is 0.
+Call this method before calling IWizardHoleFeatureData2::IGetFeatureScopeBodies.
+
+If IWizardHoleFeatureData2::FeatureScope is false, then the return value is 0.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 
+- `IWizardHoleFeatureData2.ISetFeatureScopeBodies`
 - `IWizardHoleFeatureData2.AutoSelect`
 - `IWizardHoleFeatureData2.FeatureScopeBodies`
-- `IWizardHoleFeatureData2.ISetFeatureScopeBodies`

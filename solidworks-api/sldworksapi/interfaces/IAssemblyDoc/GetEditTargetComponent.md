@@ -3,30 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: GetEditTargetComponent
 returns: Component2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - IAssemblyDoc.GetEditTarget
-  - IAssemblyDoc.IGetEditTarget
-  - IModelDoc2.IsEditingSelf
-keywords:
-  - getedittargetcomponent
-  - iassemblydoc
-  - assembly
-  - doc
-  - edit
-  - target
-  - component
-  - component2
-  - reorganize
-  - components
-  - vba
+since_version: 2006 SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.GetEditTargetComponent
@@ -38,17 +18,18 @@ Gets the component that is currently being edited.
 ```csharp
 Component2 GetEditTargetComponent()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IComponent2 being edited
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Reorganize Components (VBA) (Reorganize_Components_Example_VB.htm)
+- [Reorganize Components (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Reorganize_Components_Example_VB.htm)
 
 ## See Also
 

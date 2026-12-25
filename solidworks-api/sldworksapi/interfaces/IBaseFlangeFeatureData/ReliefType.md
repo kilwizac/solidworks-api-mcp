@@ -3,23 +3,10 @@ type: property
 interface: IBaseFlangeFeatureData
 member: ReliefType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - relieftype
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - relief
-  - type
-  - int32
+since_version: 2022 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -32,9 +19,6 @@ Gets the bend relief type for this base flange feature.
 ```csharp
 System.Int32 ReliefType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ Bend relief type as defined by swSheetMetalReliefTypes_e
 
 ## Remarks
 
-The relief type is set during the
-initialization
-of this base flange and cannot be changed.
+The relief type is set during the initialization of this base flange and cannot be changed.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IBaseFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData)
+- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)

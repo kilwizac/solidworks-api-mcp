@@ -1,20 +1,22 @@
 ---
-type: interface
+type: event
 interface: DDrawingDocEvents_FileSaveAsNotifyEventHandler
-inherits: null
-description: Obsolete. Superseded by
-DDrawingDocEvents_FileSaveAsNotify2EventHandler
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - drawings
-  - file-io
-common_members: []
+deprecated: true
+since_version: unknown
+categories: [drawings, file-io]
 ---
 
 # DDrawingDocEvents_FileSaveAsNotifyEventHandler
 
-Obsolete. Superseded by
-DDrawingDocEvents_FileSaveAsNotify2EventHandler
-.
+Obsolete. Superseded by DDrawingDocEvents_FileSaveAsNotify2EventHandler.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DDrawingDocEvents_FileSaveAsNotifyEventHandler(System.String FileName)
+```
+
+## Parameters
+
+- `FileName` (System.String): Name of the current document

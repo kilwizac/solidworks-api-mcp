@@ -3,34 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetSearchDataCount
 returns: System.Int32
-parameters:
-  -
-    name: AppName
-    type: System.String
-    description: Third-party application name
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.AddOrUpdateSearchData
-  - IModelDocExtension.DeleteSearchData
-  - IModelDocExtension.GetSearchData
-keywords:
-  - getsearchdatacount
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - search
-  - data
-  - count
-  - app
-  - name
-  - string
-  - int32
+since_version: 2008 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetSearchDataCount
@@ -40,11 +16,9 @@ Gets the number of SOLIDWORKS Search keywords for the specified third-party appl
 ## Signature
 
 ```csharp
-System.Int32 GetSearchDataCount( 
-   System.String
-AppName
-)
+System.Int32 GetSearchDataCount(System.String AppName)
 ```
+
 ## Parameters
 
 - `AppName` (System.String): Third-party application name
@@ -55,9 +29,11 @@ Number of keywords for AppName previously added to this model document
 
 ## Remarks
 
-Call this method before calling
-IModelDocExtension::IGetSearchData
-to determine the size of the arrays for that method.
+Call this method before calling IModelDocExtension::IGetSearchData to determine the size of the arrays for that method.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

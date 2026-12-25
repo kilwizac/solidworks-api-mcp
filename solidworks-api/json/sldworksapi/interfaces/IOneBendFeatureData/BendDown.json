@@ -1,55 +1,32 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IOneBendFeatureData",
-    "member": "BendDown",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IOneBendFeatureData.BendAngle",
-      "IOneBendFeatureData.BendDirection",
-      "IOneBendFeatureData.BendOrder",
-      "IOneBendFeatureData.BendRadius",
-      "IOneBendFeatureData.GetCustomBendAllowance",
-      "IOneBendFeatureData.SetCustomBendAllowance",
-      "IOneBendFeatureData.UseDefaultBendAllowance",
-      "IOneBendFeatureData.UseDefaultBendRadius"
-    ],
-    "keywords": [
-      "bends",
-      "state",
-      "benddown",
-      "ionebendfeaturedata",
-      "one",
-      "bend",
-      "feature",
-      "data",
-      "down",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "IOneBendFeatureData.BendDown",
-  "description": "Gets or sets the bend-down state of this bend.",
-  "signature": "System.Boolean BendDown {get; set;}",
-  "parameters": [],
-  "returns": "True to set bend down, false to not",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "IOneBendFeatureData.BendAngle",
-    "IOneBendFeatureData.BendDirection",
-    "IOneBendFeatureData.BendOrder",
-    "IOneBendFeatureData.BendRadius",
-    "IOneBendFeatureData.GetCustomBendAllowance",
-    "IOneBendFeatureData.SetCustomBendAllowance",
-    "IOneBendFeatureData.UseDefaultBendAllowance",
-    "IOneBendFeatureData.UseDefaultBendRadius"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "IOneBendFeatureData",
+  "member": "BendDown",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP1",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "IOneBendFeatureData.BendDown",
+ "description": "Gets or sets the bend-down state of this bend.",
+ "signature": "System.Boolean BendDown {get; set;}",
+ "parameters": [],
+ "returns": "True to set bend down, false to not",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "IOneBendFeatureData.BendAngle",
+  "IOneBendFeatureData.BendOrder",
+  "IOneBendFeatureData.BendRadius",
+  "IOneBendFeatureData.GetCustomBendAllowance",
+  "IOneBendFeatureData.SetCustomBendAllowance",
+  "IOneBendFeatureData.UseDefaultBendAllowance",
+  "IOneBendFeatureData.UseDefaultBendRadius",
+  "IOneBendFeatureData.BendDirection"
+ ]
 }

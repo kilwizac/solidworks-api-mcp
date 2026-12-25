@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_OnIdleNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired after all of the messages have been processed, included posted repaints; therefore, eliminating the need to call\nIModelDoc2::GraphicsRedraw2\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_OnIdleNotifyEventHandler",
-  "description": "Fired after all of the messages have been processed, included posted repaints; therefore, eliminating the need to call\nIModelDoc2::GraphicsRedraw2\n.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_OnIdleNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP4",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_OnIdleNotifyEventHandler",
+ "description": "Fired after all of the messages have been processed, included posted repaints; therefore, eliminating the need to call IModelDoc2::GraphicsRedraw2.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_OnIdleNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppOnIdleNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

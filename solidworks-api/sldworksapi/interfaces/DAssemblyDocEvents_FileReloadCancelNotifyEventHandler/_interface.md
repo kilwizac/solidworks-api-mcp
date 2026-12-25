@@ -1,20 +1,30 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_FileReloadCancelNotifyEventHandler
-inherits: null
-description: Fired if the IAssembly event
-FileReloadNotify
-is canceled.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-  - file-io
-common_members: []
+deprecated: false
+since_version: 2005 SP0
+categories: [assemblies, file-io]
 ---
 
 # DAssemblyDocEvents_FileReloadCancelNotifyEventHandler
 
-Fired if the IAssembly event
-FileReloadNotify
-is canceled.
+Fired if the IAssembly event FileReloadNotify is canceled.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_FileReloadCancelNotifyEventHandler(System.Int32 ErrorCode)
+```
+
+## Parameters
+
+- `ErrorCode` (System.Int32): Error as defined in swComponentReloadError_e
+
+## Remarks
+
+If developing a C++ application, use swAssemblyFileReloadCancelNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

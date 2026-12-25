@@ -1,0 +1,24 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Library Features and Objects",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Library Features and Objects",
+ "body": "## To create a Library feature:\n1. Use IFeatureManager::CreateDefinition to create a new LibraryFeatureData object.\n2. Initialize the library feature data object using ILibraryFeatureData::Initialize and a library feature.\n   NOTE: This method initializes and opens the last active configuration.\n3. If you do not want to apply the library feature to the last active configuration:\n  1. Get all of the configurations using ILibraryFeatureData::GetAllConfigurationNames.\n  2. Set the configuration name using ILibraryFeatureData::ConfigurationName to which to apply the library feature.\n     NOTE: This step re-initializes the library feature data object.\n4. Set whether to link this library feature with the original library feature using ILibraryFeatureData::LinkToLibraryPart.\n5. Get the type of references required using ILibraryFeatureData::GetReferences3.\n6. Get the locating dimension names and values using ILibraryFeatureData::GetDimensions.\n7. Select where to place the library feature using IModelDocExtension::SelectByID2.\n8. Create the library feature using IFeatureManager::CreateFeature.",
+ "members": [
+  "IFeatureManager.CreateDefinition",
+  "ILibraryFeatureData",
+  "ILibraryFeatureData.Initialize",
+  "ILibraryFeatureData.GetAllConfigurationNames",
+  "ILibraryFeatureData.ConfigurationName",
+  "ILibraryFeatureData.LinkToLibraryPart",
+  "ILibraryFeatureData.GetReferences3",
+  "ILibraryFeatureData.GetDimensions",
+  "IModelDocExtension.SelectByID2",
+  "IFeatureManager.CreateFeature"
+ ],
+ "related": []
+}

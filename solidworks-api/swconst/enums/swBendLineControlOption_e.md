@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBendLineControlOption_e
-description: Bend line options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swBendLineControlOption_e

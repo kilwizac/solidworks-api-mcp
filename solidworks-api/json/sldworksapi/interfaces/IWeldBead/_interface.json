@@ -1,25 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IWeldBead",
-    "inherits": null,
-    "description": "Allows access to weld bead annotations.",
-    "member_count": 3,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "GetAnnotation",
-      "GetNext",
-      "SolidFill"
-    ]
-  },
-  "title": "IWeldBead",
-  "description": "Allows access to weld bead annotations.",
-  "common_members": [
-    "GetAnnotation",
-    "GetNext",
-    "SolidFill"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IWeldBead",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IWeldBead",
+ "description": "Allows access to weld bead annotations.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Weld Bead Symbol Data (VBA)",
+   "href": "Get_Weld_Bead_End_Treatment_Symbol_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get Weld Bead Symbol Data (VB.NET)",
+   "href": "Get_Weld_Bead_End_Treatment_Symbol_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Weld Bead Symbol Data (C#)",
+   "href": "Get_Weld_Bead_End_Treatment_Symbol_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IAnnotation",
+  "IWeldmentBeadFeatureData",
+  "IAssemblyDoc.InsertWeld",
+  "IAssemblyDoc.InsertWeld2"
+ ],
+ "accessors": [
+  "IView.GetFirstWeldBead",
+  "IView.GetWeldBeads",
+  "IView.IGetWeldBeads",
+  "IWeldBead.GetNext"
+ ]
 }

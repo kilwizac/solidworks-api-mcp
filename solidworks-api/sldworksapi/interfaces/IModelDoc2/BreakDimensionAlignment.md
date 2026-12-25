@@ -3,30 +3,10 @@ type: method
 interface: IModelDoc2
 member: BreakDimensionAlignment
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - dimensions
-  - documents
-  - ui
-related: []
-keywords:
-  - align
-  - dimensions
-  - dimension
-  - see
-  - also
-  - idimension
-  - breakdimensionalignment
-  - imodeldoc2
-  - model
-  - doc2
-  - break
-  - alignment
-  - void
+since_version: 2001Plus SP0
+categories: [core, dimensions, documents, ui]
 ---
 
 # IModelDoc2.BreakDimensionAlignment
@@ -38,10 +18,7 @@ Breaks the association of any selected dimensions belonging to an alignment grou
 ```csharp
 void BreakDimensionAlignment()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

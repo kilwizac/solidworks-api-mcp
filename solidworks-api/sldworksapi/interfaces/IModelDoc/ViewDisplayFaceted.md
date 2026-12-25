@@ -3,23 +3,10 @@ type: method
 interface: IModelDoc
 member: ViewDisplayFaceted
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-  - ui
-related: []
-keywords:
-  - viewdisplayfaceted
-  - imodeldoc
-  - model
-  - doc
-  - view
-  - display
-  - faceted
-  - void
+categories: [geometry, ui]
 ---
 
 # IModelDoc.ViewDisplayFaceted
@@ -31,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ViewDisplayFaceted.
 ```csharp
 void ViewDisplayFaceted()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

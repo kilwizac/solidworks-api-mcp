@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGeomType_e
-description: Geometry types.
-member_count: 15
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 15
+categories: [constants]
 ---
 
 # swGeomType_e

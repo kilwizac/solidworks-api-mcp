@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: MetallicRoughness
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - metallicroughness
-  - irendermaterial
-  - render
-  - material
-  - metallic
-  - roughness
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.MetallicRoughness
@@ -30,10 +19,11 @@ Gets or sets the size (coarseness) any highlights on the surface for illuminatin
 ```csharp
 System.Double MetallicRoughness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Size of any highlights on the surface
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

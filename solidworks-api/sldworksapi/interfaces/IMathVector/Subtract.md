@@ -3,27 +3,10 @@ type: method
 interface: IMathVector
 member: Subtract
 returns: System.Object
-parameters:
-  -
-    name: VectorObjIn
-    type: System.Object
-    description: Math vector to subtract from this math vector
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMathVector.Add
-  - IMathVector.IAdd
-  - IMathVector.ISubtract
-keywords:
-  - subtract
-  - imathvector
-  - math
-  - vector
-  - obj
-  - object
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IMathVector.Subtract
@@ -33,11 +16,9 @@ Subtracts the specified math vector's magnitude from this math vector and return
 ## Signature
 
 ```csharp
-System.Object Subtract( 
-   System.Object
-VectorObjIn
-)
+System.Object Subtract(System.Object VectorObjIn)
 ```
+
 ## Parameters
 
 - `VectorObjIn` (System.Object): Math vector to subtract from this math vector
@@ -46,8 +27,12 @@ VectorObjIn
 
 Newly created math vector or NULL if the operation fails
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## See Also
 
+- `IMathVector.ISubtract`
 - `IMathVector.Add`
 - `IMathVector.IAdd`
-- `IMathVector.ISubtract`

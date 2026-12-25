@@ -3,29 +3,11 @@ type: property
 interface: IFlatPatternFeatureData
 member: CornerTreatment
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFlatPatternFeatureData.ShowSlitInCornerRelief
-keywords:
-  - break
-  - corners
-  - see
-  - ibreakcornerfeaturedata
-  - corner
-  - cornertreatment
-  - iflatpatternfeaturedata
-  - flat
-  - pattern
-  - feature
-  - data
-  - treatment
-  - boolean
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFlatPatternFeatureData.CornerTreatment
@@ -37,13 +19,14 @@ Gets or sets whether to apply smooth edges in the flat pattern to the Flat-Patte
 ```csharp
 System.Boolean CornerTreatment {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to apply smooth edges, false to not
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

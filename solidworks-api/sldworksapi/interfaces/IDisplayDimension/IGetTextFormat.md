@@ -3,20 +3,10 @@ type: method
 interface: IDisplayDimension
 member: IGetTextFormat
 returns: TextFormat
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - igettextformat
-  - idisplaydimension
-  - display
-  - dimension
-  - text
-  - format
+categories: [dimensions]
 ---
 
 # IDisplayDimension.IGetTextFormat
@@ -28,10 +18,3 @@ Obsolete. Superseded by IAnnotation::IGetTextFormat.
 ```csharp
 TextFormat IGetTextFormat()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

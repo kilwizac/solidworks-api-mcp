@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swIGESPreferredSystem_e
-description: IGES systems.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swIGESPreferredSystem_e

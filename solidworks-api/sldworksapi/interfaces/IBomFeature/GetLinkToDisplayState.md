@@ -3,24 +3,10 @@ type: method
 interface: IBomFeature
 member: GetLinkToDisplayState
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related:
-  - IBomFeature.SetLinkToDisplayState
-keywords:
-  - getlinktodisplaystate
-  - ibomfeature
-  - bom
-  - feature
-  - link
-  - display
-  - state
-  - string
+since_version: 2025 SP1
+categories: [drawings, features]
 ---
 
 # IBomFeature.GetLinkToDisplayState
@@ -32,13 +18,14 @@ Gets the name of the Display State linked to this BOM feature.
 ```csharp
 System.String GetLinkToDisplayState()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of the Display State linked to the BOM
+
+## Availability
+
+SOLIDWORKS 2025 SP1 and later
 
 ## See Also
 

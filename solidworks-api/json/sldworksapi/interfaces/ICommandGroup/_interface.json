@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICommandGroup",
-    "inherits": null,
-    "description": "Allows add-in applications to create toolbars and menu items, including flyout toolbars and submenus, and add them to the\nICommandManager.",
-    "member_count": 25,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Activate",
-      "AddCommandItem",
-      "AddCommandItem2",
-      "AddSpacer",
-      "AddSpacer2",
-      "CommandID",
-      "CustomNames",
-      "DockingState"
-    ]
-  },
-  "title": "ICommandGroup",
-  "description": "Allows add-in applications to create toolbars and menu items, including flyout toolbars and submenus, and add them to the\nICommandManager.",
-  "common_members": [
-    "Activate",
-    "AddCommandItem",
-    "AddCommandItem2",
-    "AddSpacer",
-    "AddSpacer2",
-    "CommandID",
-    "CustomNames",
-    "DockingState"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICommandGroup",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "ICommandGroup",
+ "description": "Allows add-in applications to create toolbars and menu items, including flyout toolbars and submenus, and add them to the ICommandManager.",
+ "remarks": "See CommandManager and CommandGroups to learn how to add and remove CommandGroups.",
+ "examples": [
+  {
+   "title": "Create Flyouts in the CommandManager (C#)",
+   "href": "Create_Flyouts_in_the_CommandManager_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Flyouts in the CommandManager (VB.NET)",
+   "href": "Create_Flyouts_in_the_CommandManager_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Submenus in the CommandManager (C#)",
+   "href": "Create_Submenus_in_the_CommandManager_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ICommandManager.GetCommandGroup",
+  "ICommandManager.GetGroups",
+  "ICommandManager.IGetGroups",
+  "ICommandManager.CreateCommandGroup",
+  "ICommandManager.AddContextMenu"
+ ]
 }

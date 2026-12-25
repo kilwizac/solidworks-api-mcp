@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRuledSurfaceType_e
-description: Ruled surface types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swRuledSurfaceType_e

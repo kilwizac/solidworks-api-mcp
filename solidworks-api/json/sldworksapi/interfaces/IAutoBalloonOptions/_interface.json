@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IAutoBalloonOptions",
-    "inherits": null,
-    "description": "Allows access to auto balloon options.",
-    "member_count": 19,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "CustomSize",
-      "EditBalloonOption",
-      "EditBalloons",
-      "FirstItem",
-      "IgnoreMultiple",
-      "InsertMagneticLine",
-      "ItemNumberIncrement",
-      "ItemNumberStart"
-    ]
-  },
-  "title": "IAutoBalloonOptions",
-  "description": "Allows access to auto balloon options.",
-  "common_members": [
-    "CustomSize",
-    "EditBalloonOption",
-    "EditBalloons",
-    "FirstItem",
-    "IgnoreMultiple",
-    "InsertMagneticLine",
-    "ItemNumberIncrement",
-    "ItemNumberStart"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IAutoBalloonOptions",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IAutoBalloonOptions",
+ "description": "Allows access to auto balloon options.",
+ "remarks": "To automatically create BOM balloons:\n1. Select one or more views or sheets for which to automatically create BOM balloons.\n2. Call IDrawingDoc::CreateAutoBalloonOptions to create IAutoBalloonOptions object.\n3. Set the properties on IAutoBalloonOptions.\n4. Pass IAutoBalloonOptions in a call to IDrawingDoc::AutoBalloon5.",
+ "examples": [
+  {
+   "title": "Add Auto Balloons to Drawing (VBA)",
+   "href": "Add_Autoballoon_to_Face_Example_VB.htm"
+  },
+  {
+   "title": "Add Auto Balloons to Drawing (VB.NET)",
+   "href": "Add_Autoballoon_to_Face_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Auto Balloons to Drawing (C#)",
+   "href": "Add_Autoballoon_to_Face_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IBalloonOptions",
+  "IStackedBalloonOptions"
+ ],
+ "accessors": [
+  "IDrawingDoc.CreateAutoBalloonOptions"
+ ]
 }

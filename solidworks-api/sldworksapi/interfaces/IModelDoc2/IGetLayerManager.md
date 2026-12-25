@@ -3,29 +3,10 @@ type: method
 interface: IModelDoc2
 member: IGetLayerManager
 returns: LayerMgr
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.GetLayerManager
-keywords:
-  - layer
-  - see
-  - also
-  - ilayer
-  - ilayermgr
-  - interfaces
-  - igetlayermanager
-  - imodeldoc2
-  - model
-  - doc2
-  - manager
-  - mgr
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.IGetLayerManager
@@ -37,13 +18,14 @@ Gets the layer manager ofr the current drawing document.
 ```csharp
 LayerMgr IGetLayerManager()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Layer manager
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

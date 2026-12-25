@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLocalCurvePatternCurveMethod_e
-description: Curve methods for local curve-driven patterns.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swLocalCurvePatternCurveMethod_e

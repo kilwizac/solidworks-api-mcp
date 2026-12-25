@@ -3,32 +3,10 @@ type: method
 interface: ISldWorks
 member: GetAddInObject
 returns: System.Object
-parameters:
-  -
-    name: Clsid
-    type: System.String
-    description: GUID or ProgID of the add-in as registered with SOLIDWORKS (see Remarks )
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.LoadAddIn
-  - ISldWorks.UnloadAddIn
-keywords:
-  - add
-  - ins
-  - objects
-  - getaddinobject
-  - isldworks
-  - sld
-  - works
-  - object
-  - clsid
-  - string
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetAddInObject
@@ -38,14 +16,12 @@ Gets an add-in object for the specified SOLIDWORKS add-in.
 ## Signature
 
 ```csharp
-System.Object GetAddInObject( 
-   System.String
-Clsid
-)
+System.Object GetAddInObject(System.String Clsid)
 ```
+
 ## Parameters
 
-- `Clsid` (System.String): GUID or ProgID of the add-in as registered with SOLIDWORKS (see Remarks )
+- `Clsid` (System.String): GUID or ProgID of the add-in as registered with SOLIDWORKS (see Remarks)
 
 ## Return Value
 
@@ -54,12 +30,12 @@ Your add-in object
 ## Remarks
 
 To specify Clsid with:
-a ProgID, read
-Accessing SOLIDWORKS Add-in Objects
-.
-a GUID, use curly brackets as in "{
-GUID
-}", or the string is interpreted as a ProgID.
+- a ProgID, read Accessing SOLIDWORKS Add-in Objects.
+- a GUID, use curly brackets as in "{GUID}", or the string is interpreted as a ProgID.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

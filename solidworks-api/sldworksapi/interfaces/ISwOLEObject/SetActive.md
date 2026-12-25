@@ -3,27 +3,10 @@ type: method
 interface: ISwOLEObject
 member: SetActive
 returns: System.Object
-parameters:
-  -
-    name: Active
-    type: System.Boolean
-    description: True activates the OLE object, false deactivates the OLE object
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - setactive
-  - iswoleobject
-  - sw
-  - ole
-  - object
-  - active
-  - boolean
-  - activate
-  - vba
+since_version: 2006 SP0
+categories: [documents]
 ---
 
 # ISwOLEObject.SetActive
@@ -33,11 +16,9 @@ Activates or deactivates the OLE object.
 ## Signature
 
 ```csharp
-System.Object SetActive( 
-   System.Boolean
-Active
-)
+System.Object SetActive(System.Boolean Active)
 ```
+
 ## Parameters
 
 - `Active` (System.Boolean): True activates the OLE object, false deactivates the OLE object
@@ -46,6 +27,10 @@ Active
 
 True gets the activated OLE object, false returns null
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Activate OLE Object (VBA) (Activate_OLE_Object_Example_VB.htm)
+- [Activate OLE Object (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Activate_OLE_Object_Example_VB.htm)

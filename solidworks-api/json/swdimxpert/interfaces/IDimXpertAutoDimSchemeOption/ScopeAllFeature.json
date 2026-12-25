@@ -1,0 +1,36 @@
+{
+ "frontmatter": {
+  "type": "property",
+  "interface": "IDimXpertAutoDimSchemeOption",
+  "member": "ScopeAllFeature",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "IDimXpertAutoDimSchemeOption.ScopeAllFeature",
+ "description": "Gets and sets whether to dimension all features.",
+ "signature": "System.Boolean ScopeAllFeature {get; set;}",
+ "parameters": [],
+ "returns": "True to dimension all features (default), false to dimension only selected features",
+ "remarks": "If this API is set to false, then you can only dimension manually selected features whose selection marks are greater than 50.\n\nIf this API is set to true, then IDimXpertAutoDimSchemeOption::FeatureFilters is in force.",
+ "examples": [
+  {
+   "title": "Auto Dimension Scheme Example (C#)",
+   "href": "Auto_Dimension_Scheme_Example_CSharp.htm"
+  },
+  {
+   "title": "Auto Dimension Scheme Example (VB.NET)",
+   "href": "Auto_Dimension_Scheme_Example_VBNET.htm"
+  },
+  {
+   "title": "Auto Dimension Scheme Example (VBA)",
+   "href": "Auto_Dimension_Scheme_Example_VB.htm"
+  }
+ ],
+ "related": []
+}

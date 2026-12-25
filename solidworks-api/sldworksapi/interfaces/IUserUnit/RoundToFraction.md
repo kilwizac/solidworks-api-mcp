@@ -3,23 +3,11 @@ type: property
 interface: IUserUnit
 member: RoundToFraction
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related: []
-keywords:
-  - roundtofraction
-  - iuserunit
-  - user
-  - unit
-  - round
-  - fraction
-  - boolean
-readonly: null
+since_version: 2001 SP0
+categories: [documents, ui]
+readonly: false
 ---
 
 # IUserUnit.RoundToFraction
@@ -31,14 +19,15 @@ Gets whether to round to a fraction.
 ```csharp
 System.Boolean RoundToFraction {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to round, false to not
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- IUserUnit (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit)
+- [IUserUnit](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit.html)

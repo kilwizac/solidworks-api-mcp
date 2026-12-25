@@ -3,24 +3,10 @@ type: method
 interface: IPrimaryMemberPathSegmentFeatureData
 member: GetPathSegments
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getpathsegments
-  - iprimarymemberpathsegmentfeaturedata
-  - primary
-  - member
-  - path
-  - segment
-  - feature
-  - data
-  - segments
-  - object
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IPrimaryMemberPathSegmentFeatureData.GetPathSegments
@@ -32,10 +18,11 @@ Gets the path segments, curves, and edges used to create the structure system me
 ```csharp
 System.Object GetPathSegments()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of ISketchSegment s, IReferenceCurve s, and/or IEdge s
+Array of ISketchSegments, IReferenceCurves, and/or IEdges
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

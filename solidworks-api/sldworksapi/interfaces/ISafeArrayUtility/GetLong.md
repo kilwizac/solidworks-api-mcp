@@ -3,33 +3,10 @@ type: method
 interface: ISafeArrayUtility
 member: GetLong
 returns: System.Int32
-parameters:
-  -
-    name: VariantArray
-    type: System.Object
-    description: Variant SafeArray of long values
-  -
-    name: Index
-    type: System.Int32
-    description: Index of a long value
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISafeArrayUtility.PutLong
-keywords:
-  - getlong
-  - isafearrayutility
-  - safe
-  - array
-  - utility
-  - long
-  - variant
-  - object
-  - index
-  - int32
+since_version: 2015 SP0
+categories: [documents]
 ---
 
 # ISafeArrayUtility.GetLong
@@ -39,14 +16,9 @@ Gets the specified long value in a Variant SafeArray of long values.
 ## Signature
 
 ```csharp
-System.Int32 GetLong( 
-   System.Object
-VariantArray
-,
-   System.Int32
-Index
-)
+System.Int32 GetLong(System.Object VariantArray, System.Int32 Index)
 ```
+
 ## Parameters
 
 - `VariantArray` (System.Object): Variant SafeArray of long values
@@ -55,6 +27,10 @@ Index
 ## Return Value
 
 Long value
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGtolGeomCharSymbol_e
-description: GTol geometric character symbols.
-member_count: 19
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 19
+categories: [constants]
 ---
 
 # swGtolGeomCharSymbol_e

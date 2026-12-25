@@ -3,38 +3,10 @@ type: method
 interface: IDrawingDoc
 member: ViewModelEdges
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - geometry
-  - ui
-related:
-  - IDrawingDoc.ViewDisplayHidden
-  - IDrawingDoc.ViewDisplayHiddengreyed
-  - IDrawingDoc.ViewDisplayShaded
-  - IDrawingDoc.ViewDisplayWireframe
-  - IDrawingDoc.ViewHlrQuality
-  - IDrawingDoc.ViewTangentEdges
-keywords:
-  - drawings
-  - see
-  - also
-  - idrawingdoc
-  - display
-  - modes
-  - shaded
-  - mode
-  - viewmodeledges
-  - drawing
-  - doc
-  - view
-  - model
-  - edges
-  - void
+since_version: 2003 SP0
+categories: [core, drawings, geometry, ui]
 ---
 
 # IDrawingDoc.ViewModelEdges
@@ -46,13 +18,10 @@ Toggles the mode for viewing model edges when in shaded mode.
 ```csharp
 void ViewModelEdges()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

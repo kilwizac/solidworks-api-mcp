@@ -3,28 +3,10 @@ type: method
 interface: IRenderMaterial
 member: GetUDirection
 returns: void
-parameters:
-  -
-    name: UDir
-    type: System.Double
-    description: Array of doubles representing the U direction for the texture-based appearance (see Remarks )
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRenderMaterial.SetUDirection
-  - IRenderMaterial.SetVDirection
-keywords:
-  - getudirection
-  - irendermaterial
-  - render
-  - material
-  - direction
-  - dir
-  - double
-  - void
+since_version: 2008 SP0
+categories: [ui]
 ---
 
 # IRenderMaterial.GetUDirection
@@ -34,24 +16,20 @@ Obsolete. Superseded by IRenderMaterial::GetUDirection2.
 ## Signature
 
 ```csharp
-void GetUDirection( 
-   out System.Double
-UDir
-)
+void GetUDirection(out System.Double UDir)
 ```
+
 ## Parameters
 
-- `UDir` (System.Double): Array of doubles representing the U direction for the texture-based appearance (see Remarks )
-
-## Return Value
-
-Unknown.
+- `UDir` (System.Double): Array of doubles representing the U direction for the texture-based appearance (see Remarks)
 
 ## Remarks
 
-Call
-IRenderMaterial::GetVDirection
-to get the V direction of the appearance.
+Call IRenderMaterial::GetVDirection to get the V direction of the appearance.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

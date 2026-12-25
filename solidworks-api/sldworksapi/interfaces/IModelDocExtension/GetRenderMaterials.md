@@ -3,27 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetRenderMaterials
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.CreateRenderMaterial
-  - IModelDocExtension.GetRenderMaterialsCount
-  - IModelDocExtension.IGetRenderMaterials
-  - IModelDocExtension.UpdateRenderMaterialsInSceneGraph
-keywords:
-  - getrendermaterials
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - render
-  - materials
-  - object
+since_version: 2008 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetRenderMaterials
@@ -35,17 +18,18 @@ Obsolete. Superseded by IModelDocExtension::GetRenderMaterials2.
 ```csharp
 System.Object GetRenderMaterials()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of appearances
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
+- `IModelDocExtension.IGetRenderMaterials`
 - `IModelDocExtension.CreateRenderMaterial`
 - `IModelDocExtension.GetRenderMaterialsCount`
-- `IModelDocExtension.IGetRenderMaterials`
 - `IModelDocExtension.UpdateRenderMaterialsInSceneGraph`

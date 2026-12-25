@@ -3,21 +3,11 @@ type: property
 interface: ISketchHatch
 member: Pattern
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchHatch.PatternId
-keywords:
-  - pattern
-  - isketchhatch
-  - sketch
-  - hatch
-  - string
-readonly: null
+since_version: 2000 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchHatch.Pattern
@@ -29,17 +19,18 @@ Gets or sets the hatch pattern (also called type or name) of the sketch hatch (f
 ```csharp
 System.String Pattern {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of the hatch pattern
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## Examples
 
-- ISketchHatch (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchHatch)
+- [ISketchHatch](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchHatch.html)
 
 ## See Also
 

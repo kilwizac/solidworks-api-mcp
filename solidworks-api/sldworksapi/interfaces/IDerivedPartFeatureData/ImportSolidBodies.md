@@ -3,30 +3,11 @@ type: property
 interface: IDerivedPartFeatureData
 member: ImportSolidBodies
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - file-io
-  - parts
-related:
-  - IDerivedPartFeatureData.ImportCustomProperties
-  - IDerivedPartFeatureData.ImportHoleWizardData
-  - IDerivedPartFeatureData.ImportModelDimensions
-keywords:
-  - importsolidbodies
-  - iderivedpartfeaturedata
-  - derived
-  - part
-  - feature
-  - data
-  - import
-  - solid
-  - bodies
-  - boolean
-readonly: null
+since_version: 2020 SP0
+categories: [features, file-io, parts]
+readonly: false
 ---
 
 # IDerivedPartFeatureData.ImportSolidBodies
@@ -38,16 +19,17 @@ Gets or sets whether to import solid bodies with the derived part feature.
 ```csharp
 System.Boolean ImportSolidBodies {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to import its solid bodies, false to not
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## See Also
 
-- `IDerivedPartFeatureData.ImportCustomProperties`
-- `IDerivedPartFeatureData.ImportHoleWizardData`
 - `IDerivedPartFeatureData.ImportModelDimensions`
+- `IDerivedPartFeatureData.ImportHoleWizardData`
+- `IDerivedPartFeatureData.ImportCustomProperties`

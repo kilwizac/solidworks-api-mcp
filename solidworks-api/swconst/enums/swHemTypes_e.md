@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHemTypes_e
-description: Hem types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swHemTypes_e

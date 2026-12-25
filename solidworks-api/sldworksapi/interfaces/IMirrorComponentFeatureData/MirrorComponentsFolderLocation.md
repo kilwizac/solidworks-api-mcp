@@ -3,26 +3,11 @@ type: property
 interface: IMirrorComponentFeatureData
 member: MirrorComponentsFolderLocation
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - mirrorcomponentsfolderlocation
-  - imirrorcomponentfeaturedata
-  - mirror
-  - component
-  - feature
-  - data
-  - components
-  - folder
-  - location
-  - string
-readonly: null
+since_version: 2020 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IMirrorComponentFeatureData.MirrorComponentsFolderLocation
@@ -34,9 +19,6 @@ Gets or sets the existing folder where all opposite-hand versions are saved.
 ```csharp
 System.String MirrorComponentsFolderLocation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,10 +26,12 @@ Existing folder name
 
 ## Remarks
 
-This property is valid only if
-IMirrorComponentFeatureData::PlaceFilesInOneFolder
-is true.
+This property is valid only if IMirrorComponentFeatureData::PlaceFilesInOneFolder is true.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- IMirrorComponentFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData)
+- [IMirrorComponentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData.html)

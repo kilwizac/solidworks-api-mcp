@@ -1,49 +1,31 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IPMIDimensionItem",
-    "member": "MinVariation",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [
-      "IPMIDimensionItem.TolerancePrecision",
-      "IPMIDimensionItem.Unit"
-    ],
-    "keywords": [
-      "minvariation",
-      "ipmidimensionitem",
-      "ipmi",
-      "dimension",
-      "item",
-      "min",
-      "variation",
-      "double",
-      "iannotation",
-      "getpmidata"
-    ],
-    "readonly": null
-  },
-  "title": "IPMIDimensionItem.MinVariation",
-  "description": "Gets the minimum variation of tolerance for this PMI dimension item.",
-  "signature": "System.Double MinVariation {get; set;}",
-  "parameters": [],
-  "returns": "Minimum variation of tolerance",
-  "remarks": "This property is valid only if\nIPMIDimensionItem::TolType\nreturns\nswTolType_e\n:\nswTolBILAT\nswTolLIMIT\nswTolFITWITHTOL\nswTolFITTOLONLY",
-  "examples": [
-    {
-      "title": "IAnnotation::GetPMIData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IPMIDimensionItem",
+  "member": "MinVariation",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "dimensions"
   ],
-  "related": [
-    "IPMIDimensionItem.TolerancePrecision",
-    "IPMIDimensionItem.Unit"
-  ]
+  "readonly": false
+ },
+ "title": "IPMIDimensionItem.MinVariation",
+ "description": "Gets the minimum variation of tolerance for this PMI dimension item.\n\nNOTE: This property is a get-only property. Set is not implemented.",
+ "signature": "System.Double MinVariation {get; set;}",
+ "parameters": [],
+ "returns": "Minimum variation of tolerance",
+ "remarks": "This property is valid only if IPMIDimensionItem::TolType returns swTolType_e:\n- swTolBILAT\n- swTolLIMIT\n- swTolFITWITHTOL\n- swTolFITTOLONLY",
+ "examples": [
+  {
+   "title": "IAnnotation::GetPMIData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html"
+  }
+ ],
+ "related": [
+  "IPMIDimensionItem.Unit",
+  "IPMIDimensionItem.TolerancePrecision"
+ ]
 }

@@ -3,21 +3,10 @@ type: property
 interface: IClearanceResult
 member: ClearanceValue
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - clearancevalue
-  - iclearanceresult
-  - clearance
-  - result
-  - value
-  - double
-  - iclearanceverificationmgr
+since_version: 2024 SP1
+categories: [documents]
 readonly: true
 ---
 
@@ -30,9 +19,6 @@ Gets the clearance value.
 ```csharp
 System.Double ClearanceValue {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,12 +26,12 @@ Clearance value
 
 ## Remarks
 
-This property is valid only if
-IClearanceResult::ClearanceType
-is
-swClearanceType_e
-.swClearanceType_Distance.
+This property is valid only if IClearanceResult::ClearanceType is swClearanceType_e.swClearanceType_Distance.
+
+## Availability
+
+SOLIDWORKS 2024 SP1 and later
 
 ## Examples
 
-- IClearanceVerificationMgr (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr)
+- [IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)

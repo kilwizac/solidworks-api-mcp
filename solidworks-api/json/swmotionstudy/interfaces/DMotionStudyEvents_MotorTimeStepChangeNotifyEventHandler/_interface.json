@@ -1,0 +1,36 @@
+{
+ "frontmatter": {
+  "type": "event",
+  "interface": "DMotionStudyEvents_MotorTimeStepChangeNotifyEventHandler",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP1",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DMotionStudyEvents_MotorTimeStepChangeNotifyEventHandler",
+ "description": "Fired when a motion study is calculated and there are external motors.",
+ "signature": "public delegate System.Int32 DMotionStudyEvents_MotorTimeStepChangeNotifyEventHandler(System.String Motor, System.Double Time, ref System.Double MotorSpeed)",
+ "parameters": [
+  {
+   "name": "Motor",
+   "type": "System.String",
+   "description": "Motor name"
+  },
+  {
+   "name": "Time",
+   "type": "System.Double",
+   "description": "Time"
+  },
+  {
+   "name": "MotorSpeed",
+   "type": "System.Double",
+   "description": "New motor speed"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, then use swMotionStudyMotorTimeStepChangeNotify to register for this notification.\n\nYou can implement any motion law after catching this event. The return value is a double that specifies the new motor speed. This event is called at every major time step from ADAMS.",
+ "examples": [],
+ "related": []
+}

@@ -3,38 +3,11 @@ type: property
 interface: IFeatureManager
 member: ShowFeatureDescription
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.Description
-  - IFeatureManager.ShowComponentConfigurationDescriptions
-  - IFeatureManager.ShowComponentConfigurationNames
-  - IFeatureManager.ShowComponentDescriptions
-  - IFeatureManager.ShowComponentNames
-  - IFeatureManager.ShowDisplayStateNames
-  - IFeatureManager.ShowFeatureName
-keywords:
-  - featuremanager
-  - design
-  - tree
-  - see
-  - also
-  - ifeaturemanager
-  - ifeatmgrview
-  - interfaces
-  - feature
-  - descriptions
-  - ifeature
-  - show
-  - showfeaturedescription
-  - manager
-  - description
-  - boolean
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFeatureManager.ShowFeatureDescription
@@ -46,20 +19,21 @@ Gets or sets whether to show the description of the feature in the FeatureManage
 ```csharp
 System.Boolean ShowFeatureDescription {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True shows the description of the feature, false does not
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## See Also
 
-- `IFeature.Description`
+- `IFeatureManager.ShowFeatureName`
 - `IFeatureManager.ShowComponentConfigurationDescriptions`
 - `IFeatureManager.ShowComponentConfigurationNames`
 - `IFeatureManager.ShowComponentDescriptions`
 - `IFeatureManager.ShowComponentNames`
+- `IFeature.Description`
 - `IFeatureManager.ShowDisplayStateNames`
-- `IFeatureManager.ShowFeatureName`

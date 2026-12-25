@@ -3,25 +3,11 @@ type: property
 interface: IConcentricMateFeatureData
 member: LockRotation
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - lockrotation
-  - iconcentricmatefeaturedata
-  - concentric
-  - mate
-  - feature
-  - data
-  - lock
-  - rotation
-  - boolean
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IConcentricMateFeatureData.LockRotation
@@ -33,14 +19,15 @@ Gets or sets whether to lock the rotation of the entities in this concentric mat
 ```csharp
 System.Boolean LockRotation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to lock rotation, false to not
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IConcentricMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConcentricMateFeatureData)
+- [IConcentricMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConcentricMateFeatureData.html)

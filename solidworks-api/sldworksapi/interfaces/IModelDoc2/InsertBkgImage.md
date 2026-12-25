@@ -3,39 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertBkgImage
 returns: void
-parameters:
-  -
-    name: NewName
-    type: System.String
-    description: Path to image file including file extension
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.DeleteBkgImage
-  - IModelDoc2.GetSceneBkgDIB
-  - IModelDoc2.SceneBkgImageFileName
-  - IModelDoc2.SetSceneBkgDIB
-  - IModelDocExtension.GetSceneBkgDIBx64
-  - IModelDocExtension.SetSceneBkgDIBx64
-keywords:
-  - background
-  - image
-  - scene
-  - insertbkgimage
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - bkg
-  - new
-  - name
-  - string
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.InsertBkgImage
@@ -45,18 +16,16 @@ Inserts the scene background image.
 ## Signature
 
 ```csharp
-void InsertBkgImage( 
-   System.String
-NewName
-)
+void InsertBkgImage(System.String NewName)
 ```
+
 ## Parameters
 
 - `NewName` (System.String): Path to image file including file extension
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
@@ -64,5 +33,5 @@ Unknown.
 - `IModelDoc2.GetSceneBkgDIB`
 - `IModelDoc2.SceneBkgImageFileName`
 - `IModelDoc2.SetSceneBkgDIB`
-- `IModelDocExtension.GetSceneBkgDIBx64`
 - `IModelDocExtension.SetSceneBkgDIBx64`
+- `IModelDocExtension.GetSceneBkgDIBx64`

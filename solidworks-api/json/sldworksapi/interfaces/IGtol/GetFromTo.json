@@ -1,37 +1,27 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IGtol",
-    "member": "GetFromTo",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [],
-    "keywords": [
-      "getfromto",
-      "igtol",
-      "gtol",
-      "boolean",
-      "igtolframe"
-    ]
-  },
-  "title": "IGtol.GetFromTo",
-  "description": "Gets whether the From-To symbol is present in this Gtol.",
-  "signature": "System.Boolean GetFromTo()",
-  "parameters": [],
-  "returns": "True if From-To symbol is present, false if not",
-  "remarks": "The From-To symbol:\nis present below the Gtol frame.\nspecifies that the Gtol value applies from one point or entity to another.\nIf this method returns true, then call\nIGtol::GetFromToText\nand\nIGtol::SetFromToText\nto retrieve and set the From-To labels for this Gtol.",
-  "examples": [
-    {
-      "title": "IGtolFrame",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IGtol",
+  "member": "GetFromTo",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2023 SP0",
+  "categories": [
+   "dimensions"
+  ]
+ },
+ "title": "IGtol.GetFromTo",
+ "description": "Gets whether the From-To symbol is present in this Gtol.",
+ "signature": "System.Boolean GetFromTo()",
+ "parameters": [],
+ "returns": "True if From-To symbol is present, false if not",
+ "remarks": "The From-To symbol:\n- is present below the Gtol frame.\n- specifies that the Gtol value applies from one point or entity to another.\n\nIf this method returns true, then call IGtol::GetFromToText and IGtol::SetFromToText to retrieve and set the From-To labels for this Gtol.",
+ "examples": [
+  {
+   "title": "IGtolFrame",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html"
+  }
+ ],
+ "related": []
 }

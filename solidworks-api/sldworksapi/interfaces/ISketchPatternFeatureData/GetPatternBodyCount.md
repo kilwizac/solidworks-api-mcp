@@ -3,28 +3,10 @@ type: method
 interface: ISketchPatternFeatureData
 member: GetPatternBodyCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-  - sketches
-related:
-  - ISketchPatternFeatureData.IGetPatternBodyArray
-  - ISketchPatternFeatureData.ISetPatternBodyArray
-  - ISketchPatternFeatureData.PatternBodyArray
-keywords:
-  - getpatternbodycount
-  - isketchpatternfeaturedata
-  - sketch
-  - pattern
-  - feature
-  - data
-  - body
-  - count
-  - int32
+since_version: 2003 SP0
+categories: [features, geometry, sketches]
 ---
 
 # ISketchPatternFeatureData.GetPatternBodyCount
@@ -36,20 +18,21 @@ Gets the number of seed bodies in the sketch pattern feature.
 ```csharp
 System.Int32 GetPatternBodyCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of seed bodies
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- ISketchPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData)
+- [ISketchPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData.html)
 
 ## See Also
 
 - `ISketchPatternFeatureData.IGetPatternBodyArray`
-- `ISketchPatternFeatureData.ISetPatternBodyArray`
 - `ISketchPatternFeatureData.PatternBodyArray`
+- `ISketchPatternFeatureData.ISetPatternBodyArray`

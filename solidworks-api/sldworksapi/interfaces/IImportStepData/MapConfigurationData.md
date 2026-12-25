@@ -3,28 +3,11 @@ type: property
 interface: IImportStepData
 member: MapConfigurationData
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related: []
-keywords:
-  - mapconfigurationdata
-  - iimportstepdata
-  - import
-  - step
-  - data
-  - map
-  - configuration
-  - boolean
-  - file
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2008 SP0
+categories: [documents, file-io]
+readonly: false
 ---
 
 # IImportStepData.MapConfigurationData
@@ -36,9 +19,6 @@ Gets or sets whether to import the STEP file configuration data plus geometric d
 ```csharp
 System.Boolean MapConfigurationData {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,12 +26,14 @@ True to import the STEP file configuration data plus geometric data, false to im
 
 ## Remarks
 
-If this property is not set, then the current default environment setting,
-swImportStepConfigData
-, is used. If this property is set, its setting overrides the swImportStepConfigData setting for this import only.
+If this property is not set, then the current default environment setting, swImportStepConfigData, is used. If this property is set, its setting overrides the swImportStepConfigData setting for this import only.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## Examples
 
-- Import STEP File (C#) (Import_STEP_File_Example_CSharp.htm)
-- Import STEP File (VB.NET) (Import_STEP_File_Example_VBNET.htm)
-- Import STEP File (VBA) (Import_STEP_File_Example_VB.htm)
+- [Import STEP File (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Import_STEP_File_Example_CSharp.htm)
+- [Import STEP File (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Import_STEP_File_Example_VBNET.htm)
+- [Import STEP File (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Import_STEP_File_Example_VB.htm)

@@ -3,31 +3,10 @@ type: method
 interface: IPartDoc
 member: InsertBendNotes
 returns: System.Object
-parameters:
-  -
-    name: FlatPatternFeature
-    type: System.Object
-    description: IFeature
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related: []
-keywords:
-  - insertbendnotes
-  - ipartdoc
-  - part
-  - doc
-  - insert
-  - bend
-  - notes
-  - flat
-  - pattern
-  - feature
-  - object
+since_version: 2019 SP0
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.InsertBendNotes
@@ -37,15 +16,17 @@ Inserts bend notes for the specified flat-pattern feature of this sheet metal pa
 ## Signature
 
 ```csharp
-System.Object InsertBendNotes( 
-   System.Object
-FlatPatternFeature
-)
+System.Object InsertBendNotes(System.Object FlatPatternFeature)
 ```
+
 ## Parameters
 
 - `FlatPatternFeature` (System.Object): IFeature
 
 ## Return Value
 
-Array of INote s
+Array of INotes
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

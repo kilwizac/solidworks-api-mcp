@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchChamferType_e
-description: Chamfer types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSketchChamferType_e

@@ -3,33 +3,11 @@ type: property
 interface: IPropertyManagerPageLabel
 member: Underline
 returns: System.Int32
-parameters:
-  -
-    name: StartChar
-    type: System.Int16
-    description: 0-based index value of start character
-  -
-    name: EndChar
-    type: System.Int16
-    description: 0-based index value of end character
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - underline
-  - ipropertymanagerpagelabel
-  - manager
-  - page
-  - label
-  - start
-  - char
-  - int16
-  - end
-  - int32
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IPropertyManagerPageLabel.Underline
@@ -39,14 +17,9 @@ Gets or sets whether to apply the specified underline style to the specified ran
 ## Signature
 
 ```csharp
-System.Int32 Underline( 
-   System.Int16
-StartChar
-,
-   System.Int16
-EndChar
-) {get; set;}
+System.Int32 Underline(System.Int16 StartChar, System.Int16 EndChar) {get; set;}
 ```
+
 ## Parameters
 
 - `StartChar` (System.Int16): 0-based index value of start character
@@ -55,3 +28,7 @@ EndChar
 ## Return Value
 
 Underline style as defined in swPropMgrPageLabelUnderlineStyle_e
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

@@ -3,20 +3,10 @@ type: method
 interface: IVertex
 member: EnumEdgesOriented
 returns: EnumEdges
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - enumedgesoriented
-  - ivertex
-  - vertex
-  - edges
-  - oriented
+categories: [documents, geometry]
 ---
 
 # IVertex.EnumEdgesOriented
@@ -28,9 +18,6 @@ Gets the enumerated edges and orients them per coedge in the direction correspon
 ```csharp
 EnumEdges EnumEdgesOriented()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

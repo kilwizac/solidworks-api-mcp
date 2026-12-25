@@ -3,24 +3,11 @@ type: property
 interface: IIndentFeatureData
 member: SelectionState
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related: []
-keywords:
-  - selectionstate
-  - iindentfeaturedata
-  - indent
-  - feature
-  - data
-  - selection
-  - state
-  - int32
-readonly: null
+since_version: 2016 SP0
+categories: [features, selections]
+readonly: false
 ---
 
 # IIndentFeatureData.SelectionState
@@ -32,9 +19,6 @@ Gets or sets the side of the model to keep or remove.
 ```csharp
 System.Int32 SelectionState {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,6 +26,8 @@ Side of the model to keep or remove as defined in swIndentSelectionState_e
 
 ## Remarks
 
-Setting this property inverts the side of the
-target body
-to indent.
+Setting this property inverts the side of the target body to indent.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later

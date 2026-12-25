@@ -3,29 +3,10 @@ type: property
 interface: IHoleTable
 member: DatumOrigin
 returns: DatumOrigin
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - datum
-  - origins
-  - see
-  - also
-  - idatumorigin
-  - hole
-  - tables
-  - datumorigin
-  - iholetable
-  - table
-  - origin
-  - labels
-  - vb
-  - net
-  - vba
+since_version: 2004 SP0
+categories: [drawings]
 readonly: true
 ---
 
@@ -38,16 +19,17 @@ Gets the datum origin annotation for this hole table.
 ```csharp
 DatumOrigin DatumOrigin {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IDatumOrigin object
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Labels of Datum Origin (C#) (Get_Labels_of_Datum_Origin_Example_CSharp.htm)
-- Get Labels of Datum Origin (VB.NET) (Get_Labels_of_Datum_Origin_Example_VBNET.htm)
-- Get Labels of Datum Origin (VBA) (Get_Labels_of_Datum_Origin_Example_VB.htm)
+- [Get Labels of Datum Origin (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Labels_of_Datum_Origin_Example_CSharp.htm)
+- [Get Labels of Datum Origin (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Labels_of_Datum_Origin_Example_VBNET.htm)
+- [Get Labels of Datum Origin (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Labels_of_Datum_Origin_Example_VB.htm)

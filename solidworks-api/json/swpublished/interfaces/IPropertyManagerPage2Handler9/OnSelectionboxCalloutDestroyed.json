@@ -1,0 +1,36 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPropertyManagerPage2Handler9",
+  "member": "OnSelectionboxCalloutDestroyed",
+  "returns": "void",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2012 SP0",
+  "categories": [
+   "documents",
+   "selections"
+  ]
+ },
+ "title": "IPropertyManagerPage2Handler9.OnSelectionboxCalloutDestroyed",
+ "description": "Performs some processing after the callout for this selection box is destroyed.",
+ "signature": "void OnSelectionboxCalloutDestroyed(System.Int32 Id)",
+ "parameters": [
+  {
+   "name": "Id",
+   "type": "System.Int32",
+   "description": "ID of this selection box"
+  }
+ ],
+ "returns": "",
+ "remarks": "This method is:\n- only called if callouts have been enabled for the selection box as indicated by the Id argument. Use IPropertyManagerPageSelectionbox::SetCalloutLabel to enable callouts.\n- a post-notification. The callout pointed to by IPropertyManagerPageSelectionbox::Callout no longer exists, so do not make any calls to ICallout methods.",
+ "examples": [
+  {
+   "title": "IPropertyManagerPage2Handler9",
+   "href": "SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.IPropertyManagerPage2Handler9.html"
+  }
+ ],
+ "related": [
+  "IPropertyManagerPage2Handler9.OnSelectionboxCalloutCreated"
+ ]
+}

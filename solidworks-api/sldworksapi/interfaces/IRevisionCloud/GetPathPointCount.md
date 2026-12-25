@@ -3,25 +3,10 @@ type: method
 interface: IRevisionCloud
 member: GetPathPointCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IRevisionCloud.GetPathPointAtIndex
-  - IRevisionCloud.IGetPathPointAtIndex
-  - IRevisionCloud.SetPathPointAtIndex
-keywords:
-  - getpathpointcount
-  - irevisioncloud
-  - revision
-  - cloud
-  - path
-  - point
-  - count
-  - int32
+since_version: 2013 SP0
+categories: [dimensions]
 ---
 
 # IRevisionCloud.GetPathPointCount
@@ -33,13 +18,14 @@ Gets the number of points on the path of this revision cloud annotation.
 ```csharp
 System.Int32 GetPathPointCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of points on the path of this revision cloud annotation
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
 
 ## See Also
 

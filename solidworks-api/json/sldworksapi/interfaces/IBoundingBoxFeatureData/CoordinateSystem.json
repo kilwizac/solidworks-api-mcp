@@ -1,0 +1,25 @@
+{
+ "frontmatter": {
+  "type": "property",
+  "interface": "IBoundingBoxFeatureData",
+  "member": "CoordinateSystem",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP1",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "IBoundingBoxFeatureData.CoordinateSystem",
+ "description": "Gets or sets the coordinate system reference for this bounding box feature.",
+ "signature": "System.Object CoordinateSystem {get; set;}",
+ "parameters": [],
+ "returns": "Feature",
+ "remarks": "This property is valid only if IBoundingBoxFeatureData::ReferenceFaceOrPlane is set to swGlobalBoundingBoxFitOptions_e.swBoundingBoxType_CustomCoordSys.\n\nSet this property and IBoundingBoxFeatureData::lwtaDirectionType to define a custom coordinate system for this rectangular or cylindrical bounding box feature.",
+ "examples": [],
+ "related": [
+  "ICoordinateSystemFeatureData"
+ ]
+}

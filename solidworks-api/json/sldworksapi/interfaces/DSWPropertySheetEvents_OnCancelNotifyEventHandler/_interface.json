@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSWPropertySheetEvents_OnCancelNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the Cancel button on the property sheet is clicked. Your add-in can perform clean-up activities in this event.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSWPropertySheetEvents_OnCancelNotifyEventHandler",
-  "description": "Fired when the Cancel button on the property sheet is clicked. Your add-in can perform clean-up activities in this event.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSWPropertySheetEvents_OnCancelNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP4",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSWPropertySheetEvents_OnCancelNotifyEventHandler",
+ "description": "Fired when the Cancel button on the property sheet is clicked. Your add-in can perform clean-up activities in this event.",
+ "signature": "public delegate System.Int32 DSWPropertySheetEvents_OnCancelNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPropertySheetOnCancelNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

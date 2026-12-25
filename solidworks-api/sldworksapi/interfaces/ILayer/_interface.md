@@ -1,34 +1,34 @@
 ---
 type: interface
 interface: ILayer
-inherits: null
-description: Allows access to the properties and items on a layer, including the color, width, name, etc., used to define the layer.
-member_count: 9
 docset: sldworksapi
-categories:
-  - drawings
-common_members:
-  - Color
-  - Description
-  - GetID
-  - GetItems
-  - Name
-  - Printable
-  - Style
-  - Visible
+deprecated: false
+since_version: unknown
+categories: [drawings]
 ---
 
 # ILayer
 
 Allows access to the properties and items on a layer, including the color, width, name, etc., used to define the layer.
 
-## Common Members
+## Remarks
 
-- `Color`
-- `Description`
-- `GetID`
-- `GetItems`
-- `Name`
-- `Printable`
-- `Style`
-- `Visible`
+The ILayer interface is managed and accessible from the ILayerMgr interface. Layers are only supported in SOLIDWORKS drawing documents.
+
+## Examples
+
+- [Get Layers (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_CSharp.htm)
+- [Get Layers (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VBNET.htm)
+- [Get Layers (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VB.htm)
+
+## See Also
+
+- `ILayerMgr`
+- `IDrawingDoc`
+
+## Accessors
+
+- `ILayerMgr.GetLayerById`
+- `ILayerMgr.IGetLayerById`
+- `ILayerMgr.GetLayer`
+- `ILayerMgr.IGetLayer`

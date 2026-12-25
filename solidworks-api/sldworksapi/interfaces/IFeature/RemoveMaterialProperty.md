@@ -1,23 +1,12 @@
 ---
-type: property
+type: method
 interface: IFeature
 member: RemoveMaterialProperty
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - removematerialproperty
-  - ifeature
-  - feature
-  - remove
-  - material
-  - boolean
-readonly: null
+categories: [features]
 ---
 
 # IFeature.RemoveMaterialProperty
@@ -29,10 +18,3 @@ Obsolete. Superseded by IFeature::RemoveMaterialProperty2.
 ```csharp
 System.Boolean RemoveMaterialProperty()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -1,34 +1,25 @@
 ---
 type: interface
 interface: ITabAndSlotGroupData
-inherits: null
-description: Allows access to a tab and slot feature group.
-member_count: 21
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - D1OffsetFromStart
-  - D2OffsetFromEnd
-  - Offset
-  - SelectionEndReferencePoint
-  - SelectionSlotFace
-  - SelectionStartReferencePoint
-  - SelectionTabEdge
-  - SlotClearance
+deprecated: false
+since_version: 2019 SP0
+categories: [features]
 ---
 
 # ITabAndSlotGroupData
 
 Allows access to a tab and slot feature group.
 
-## Common Members
+## Availability
 
-- `D1OffsetFromStart`
-- `D2OffsetFromEnd`
-- `Offset`
-- `SelectionEndReferencePoint`
-- `SelectionSlotFace`
-- `SelectionStartReferencePoint`
-- `SelectionTabEdge`
-- `SlotClearance`
+SOLIDWORKS 2019 SP0 and later
+
+## Examples
+
+- [ITabAndSlotFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITabAndSlotFeatureData.html)
+
+## Accessors
+
+- `ITabAndSlotFeatureData.SelectionAddNewGroup`
+- `ITabAndSlotFeatureData.SelectionGetGroups`

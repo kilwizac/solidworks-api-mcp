@@ -3,32 +3,10 @@ type: method
 interface: IModelView
 member: GetViewPlaneDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - ui
-related:
-  - IModelView.AddPerspective
-  - IModelView.GetEyePoint
-  - IModelView.GetIsoPlaneDistance
-  - IModelView.HasPerspective
-  - IModelView.IGetEyePoint
-  - IModelView.ISetEyePoint
-  - IModelView.RemovePerspective
-  - IModelView.Scale2
-  - IModelView.SetEyePoint
-keywords:
-  - perspective
-  - model
-  - views
-  - getviewplanedistance
-  - imodelview
-  - view
-  - plane
-  - distance
-  - double
+categories: [ui]
 ---
 
 # IModelView.GetViewPlaneDistance
@@ -40,9 +18,6 @@ Gets the model view plane distance for perspective viewing.
 ```csharp
 System.Double GetViewPlaneDistance()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -60,6 +35,6 @@ The value returned is in pixels and represents the distance from the eye point t
 - `IModelView.HasPerspective`
 - `IModelView.IGetEyePoint`
 - `IModelView.ISetEyePoint`
+- `IModelView.SetEyePoint`
 - `IModelView.RemovePerspective`
 - `IModelView.Scale2`
-- `IModelView.SetEyePoint`

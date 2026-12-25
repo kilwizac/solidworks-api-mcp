@@ -3,27 +3,10 @@ type: method
 interface: IFeatureManager
 member: DraftXpertRemove
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.DraftXpertChange
-keywords:
-  - drafts
-  - see
-  - also
-  - idraftfeaturedata2
-  - draftxpert
-  - draftxpertremove
-  - ifeaturemanager
-  - feature
-  - manager
-  - draft
-  - xpert
-  - remove
+since_version: 2007 SP0
+categories: [features]
 ---
 
 # IFeatureManager.DraftXpertRemove
@@ -35,13 +18,14 @@ Deletes the draft on the selected faces. If all the faces of a draft are selecte
 ```csharp
 Feature DraftXpertRemove()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the feature
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

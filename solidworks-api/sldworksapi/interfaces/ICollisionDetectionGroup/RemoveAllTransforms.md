@@ -3,23 +3,10 @@ type: method
 interface: ICollisionDetectionGroup
 member: RemoveAllTransforms
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - removealltransforms
-  - icollisiondetectiongroup
-  - collision
-  - detection
-  - group
-  - remove
-  - all
-  - transforms
-  - void
+since_version: 2019 SP0
+categories: [assemblies]
 ---
 
 # ICollisionDetectionGroup.RemoveAllTransforms
@@ -31,10 +18,7 @@ Removes all collision detection transforms from all components in this collision
 ```csharp
 void RemoveAllTransforms()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2019 SP0 and later

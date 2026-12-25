@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEdgesHiddenEdgeDisplay_e
-description: Hidden edge display types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swEdgesHiddenEdgeDisplay_e

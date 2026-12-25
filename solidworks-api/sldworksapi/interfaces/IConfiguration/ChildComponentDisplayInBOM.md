@@ -3,30 +3,11 @@ type: property
 interface: IConfiguration
 member: ChildComponentDisplayInBOM
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IModelDoc2.AddConfiguration3
-keywords:
-  - childcomponentdisplayinbom
-  - iconfiguration
-  - configuration
-  - child
-  - component
-  - display
-  - bom
-  - int32
-  - add
-  - promote
-  - components
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2013 SP3
+categories: [documents]
+readonly: false
 ---
 
 # IConfiguration.ChildComponentDisplayInBOM
@@ -38,19 +19,20 @@ Gets or sets the child component display option of this configuration in the Bil
 ```csharp
 System.Int32 ChildComponentDisplayInBOM {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Child component display option as defined in swChildComponentInBOMOption_e
 
+## Availability
+
+SOLIDWORKS 2013 SP3 and later
+
 ## Examples
 
-- Add Configuration and Promote Child Components in BOM (C#) (Add_Configuration_and_Promote_Child_Components_in_BOM_Example_CSharp.htm)
-- Add Configuration and Promote Child Components in BOM (VB.NET) (Add_Configuration_and_Promote_Child_Components_in_BOM_Example_VBNET.htm)
-- Add Configuration and Promote Child Components in BOM (VBA) (Add_Configuration_and_Promote_Child_Components_in_BOM_Example_VB.htm)
+- [Add Configuration and Promote Child Components in BOM (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Configuration_and_Promote_Child_Components_in_BOM_Example_CSharp.htm)
+- [Add Configuration and Promote Child Components in BOM (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Configuration_and_Promote_Child_Components_in_BOM_Example_VBNET.htm)
+- [Add Configuration and Promote Child Components in BOM (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Configuration_and_Promote_Child_Components_in_BOM_Example_VB.htm)
 
 ## See Also
 

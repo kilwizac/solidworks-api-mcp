@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swParasolidOutputVersion_e
-description: Parasolid output versions.
-member_count: 34
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 34
+categories: [constants]
 ---
 
 # swParasolidOutputVersion_e

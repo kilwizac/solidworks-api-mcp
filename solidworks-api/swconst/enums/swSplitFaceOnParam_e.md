@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSplitFaceOnParam_e
-description: Split face on parameters.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSplitFaceOnParam_e

@@ -3,20 +3,10 @@ type: method
 interface: IRevisionTableAnnotation
 member: GetSheet
 returns: Sheet
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getsheet
-  - irevisiontableannotation
-  - revision
-  - table
-  - annotation
-  - sheet
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # IRevisionTableAnnotation.GetSheet
@@ -28,10 +18,11 @@ Gets the drawing sheet on which this revision ID exists.
 ```csharp
 Sheet GetSheet()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sheet
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later

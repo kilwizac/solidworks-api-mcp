@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEllipsePts_e
-description: Values for interpreting ellipse data.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swEllipsePts_e

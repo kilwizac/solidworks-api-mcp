@@ -3,38 +3,10 @@ type: method
 interface: IModelDoc2
 member: ViewDispRefaxes
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ViewDispRefPoints
-  - IModelDoc2.ViewDispRefplanes
-  - IModelDoc2.ViewDispTempRefaxes
-  - IRefAxis
-keywords:
-  - display
-  - reference
-  - axes
-  - axis
-  - see
-  - irefaxis
-  - irefaxisfeaturedata
-  - interfaces
-  - show
-  - hide
-  - viewdisprefaxes
-  - imodeldoc2
-  - model
-  - doc2
-  - view
-  - disp
-  - refaxes
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ViewDispRefaxes
@@ -46,17 +18,14 @@ Toggles the display of reference axis on and off.
 ```csharp
 void ViewDispRefaxes()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IModelDoc2.ViewDispRefPoints`
-- `IModelDoc2.ViewDispRefplanes`
-- `IModelDoc2.ViewDispTempRefaxes`
 - `IRefAxis`
+- `IModelDoc2.ViewDispRefplanes`
+- `IModelDoc2.ViewDispRefPoints`
+- `IModelDoc2.ViewDispTempRefaxes`

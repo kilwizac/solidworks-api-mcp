@@ -3,29 +3,10 @@ type: method
 interface: IModelDoc2
 member: AddLoftSection
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - lofts
-  - see
-  - also
-  - iloftfeaturedata
-  - sections
-  - addloftsection
-  - imodeldoc2
-  - model
-  - doc2
-  - add
-  - loft
-  - section
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.AddLoftSection
@@ -37,10 +18,7 @@ Adds a loft section to a blend feature.
 ```csharp
 void AddLoftSection()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

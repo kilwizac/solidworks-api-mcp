@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSunlightInfoType_e
-description: Sunlight information.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSunlightInfoType_e

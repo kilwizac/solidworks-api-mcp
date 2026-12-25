@@ -3,29 +3,10 @@ type: method
 interface: IShutOffSurfaceFeatureData
 member: GetLoopCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IShutOffSurfaceFeatureData.GetLoopEdgeCount
-  - IShutOffSurfaceFeatureData.IGetLoopEdges
-  - IShutOffSurfaceFeatureData.LoopEdges
-  - IShutOffSurfaceFeatureData.LoopPatchType
-  - IShutOffSurfaceFeatureData.SetAllPatchTypes
-keywords:
-  - getloopcount
-  - ishutoffsurfacefeaturedata
-  - shut
-  - off
-  - surface
-  - feature
-  - data
-  - loop
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [features]
 ---
 
 # IShutOffSurfaceFeatureData.GetLoopCount
@@ -37,9 +18,6 @@ Gets the number of closed loops for all of the patches.
 ```csharp
 System.Int32 GetLoopCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,13 +25,15 @@ Number of loops for the patches
 
 ## Remarks
 
-Call this method before calling
-IShutOffSurfaceFeatureData::IGetEdges
-to get the size of the array for that method.
+Call this method before calling IShutOffSurfaceFeatureData::IGetEdges to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- IShutOffSurfaceFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShutOffSurfaceFeatureData)
+- [IShutOffSurfaceFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IShutOffSurfaceFeatureData.html)
 
 ## See Also
 

@@ -3,24 +3,10 @@ type: method
 interface: IDrawingDoc
 member: IMakeCustomSymbol2
 returns: CustomSymbol
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related: []
-keywords:
-  - imakecustomsymbol2
-  - idrawingdoc
-  - drawing
-  - doc
-  - make
-  - custom
-  - symbol2
-  - symbol
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.IMakeCustomSymbol2
@@ -32,10 +18,3 @@ Obsolete. Superseded by ISkethcManager::MakeSketchBlockFromFile, ISketchManager:
 ```csharp
 CustomSymbol IMakeCustomSymbol2()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

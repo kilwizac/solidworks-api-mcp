@@ -1,35 +1,35 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMassProperty",
-    "inherits": null,
-    "description": "Obsolete. Superseded by\nIMassProperty2\n.",
-    "member_count": 32,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "AddBodies",
-      "CenterOfMass",
-      "Density",
-      "GetMomentOfInertia",
-      "IAddBodies",
-      "IGetCenterOfMass",
-      "IGetMomentOfInertia",
-      "IGetPrincipleAxesOfInertia"
-    ]
-  },
-  "title": "IMassProperty",
-  "description": "Obsolete. Superseded by\nIMassProperty2\n.",
-  "common_members": [
-    "AddBodies",
-    "CenterOfMass",
-    "Density",
-    "GetMomentOfInertia",
-    "IAddBodies",
-    "IGetCenterOfMass",
-    "IGetMomentOfInertia",
-    "IGetPrincipleAxesOfInertia"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMassProperty",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IMassProperty",
+ "description": "Obsolete. Superseded by IMassProperty2.",
+ "remarks": "See Mass Properties for more information.",
+ "examples": [
+  {
+   "title": "Get Mass Properties of Multibody Assembly Component (C#)",
+   "href": "Get_Mass_Properties_of_Multibody_Assembly_Component_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Mass Properties of Multibody Assembly Component (VB.NET)",
+   "href": "Get_Mass_Properties_of_Multibody_Assembly_Component_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Mass Properties of Multibody Assembly Component (VBA)",
+   "href": "Get_Mass_Properties_of_Multibody_Assembly_Component_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IModelDocExtension.GetMassProperties2"
+ ],
+ "accessors": [
+  "IModelDocExtension.CreateMassProperty"
+ ]
 }

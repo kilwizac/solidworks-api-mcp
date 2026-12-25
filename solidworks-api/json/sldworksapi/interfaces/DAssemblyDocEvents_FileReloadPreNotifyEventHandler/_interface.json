@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_FileReloadPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when an assembly document is reloaded.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "file-io"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_FileReloadPreNotifyEventHandler",
-  "description": "Pre-notifies the user program when an assembly document is reloaded.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_FileReloadPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies",
+   "file-io"
+  ]
+ },
+ "title": "DAssemblyDocEvents_FileReloadPreNotifyEventHandler",
+ "description": "Pre-notifies the user program when an assembly document is reloaded.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_FileReloadPreNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyFileReloadPreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

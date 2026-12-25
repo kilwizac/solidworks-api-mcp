@@ -3,39 +3,10 @@ type: method
 interface: IPartDoc
 member: GetNamedEntities
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related:
-  - IPartDoc.DeleteEntityName
-  - IPartDoc.GetEntityByName
-  - IPartDoc.GetEntityName
-  - IPartDoc.GetNamedEntitiesCount
-  - IPartDoc.IDeleteEntityName
-  - IPartDoc.IGetEntityByName
-  - IPartDoc.IGetEntityName
-  - IPartDoc.IGetNamedEntities
-  - IPartDoc.SetEntityName
-keywords:
-  - parts
-  - see
-  - also
-  - ipartdoc
-  - entities
-  - name
-  - entity
-  - ientity
-  - getnamedentities
-  - part
-  - doc
-  - named
-  - object
-  - vba
+since_version: 2001Plus SP0
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.GetNamedEntities
@@ -47,17 +18,18 @@ Gets an array of names of named entities (face, edge, vertex, and so on) in this
 ```csharp
 System.Object GetNamedEntities()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of named entities
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Named Entities (VBA) (Get_Named_Entities_Example_VB.htm)
+- [Get Named Entities (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Named_Entities_Example_VB.htm)
 
 ## See Also
 
@@ -65,8 +37,8 @@ Array of named entities
 - `IPartDoc.GetEntityByName`
 - `IPartDoc.GetEntityName`
 - `IPartDoc.GetNamedEntitiesCount`
-- `IPartDoc.IDeleteEntityName`
 - `IPartDoc.IGetEntityByName`
 - `IPartDoc.IGetEntityName`
 - `IPartDoc.IGetNamedEntities`
 - `IPartDoc.SetEntityName`
+- `IPartDoc.IDeleteEntityName`

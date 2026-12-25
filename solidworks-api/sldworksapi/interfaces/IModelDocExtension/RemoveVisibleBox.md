@@ -3,37 +3,10 @@ type: method
 interface: IModelDocExtension
 member: RemoveVisibleBox
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.GetVisibleBox
-keywords:
-  - bounding
-  - box
-  - parts
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - ipartdoc
-  - removevisiblebox
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - remove
-  - visible
-  - void
-  - zoom
-  - fit
-  - vb
-  - net
-  - vba
+since_version: 2007 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.RemoveVisibleBox
@@ -45,19 +18,16 @@ Removes the visible bounding box set by IModelDocExtension::SetVisibleBox and re
 ```csharp
 void RemoveVisibleBox()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Set Visible Bounding Box for Zoom to Fit (C#) (Set_Visible_Bounding_Box_for_Zoom_to_Fit_Example_CSharp.htm)
-- Set Visible Bounding Box for Zoom to Fit (VB.NET) (Set_Visible_Bounding_Box_for_Zoom_to_Fit_Example_VBNET.htm)
-- Set Visible Bounding Box for Zoom to Fit (VBA) (Set_Visible_Bounding_Box_for_Zoom_to_Fit_Example_VB.htm)
+- [Set Visible Bounding Box for Zoom to Fit (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Visible_Bounding_Box_for_Zoom_to_Fit_Example_CSharp.htm)
+- [Set Visible Bounding Box for Zoom to Fit (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Visible_Bounding_Box_for_Zoom_to_Fit_Example_VBNET.htm)
+- [Set Visible Bounding Box for Zoom to Fit (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Visible_Bounding_Box_for_Zoom_to_Fit_Example_VB.htm)
 
 ## See Also
 

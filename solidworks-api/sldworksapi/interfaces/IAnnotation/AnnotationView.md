@@ -3,19 +3,10 @@ type: property
 interface: IAnnotation
 member: AnnotationView
 returns: AnnotationView
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - ui
-related: []
-keywords:
-  - annotationview
-  - iannotation
-  - annotation
-  - view
+since_version: 2008 SP0
+categories: [dimensions, ui]
 readonly: true
 ---
 
@@ -28,10 +19,11 @@ Gets the annotation view for this annotation.
 ```csharp
 AnnotationView AnnotationView {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Annotation view
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

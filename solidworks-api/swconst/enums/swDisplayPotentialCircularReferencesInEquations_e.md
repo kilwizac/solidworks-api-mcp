@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDisplayPotentialCircularReferencesInEquations_e
-description: Display options for potential circular references in equations.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDisplayPotentialCircularReferencesInEquations_e

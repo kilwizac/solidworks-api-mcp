@@ -1,17 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_BackgroundProcessingStartNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when background processing has started.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_BackgroundProcessingStartNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2013 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_BackgroundProcessingStartNotifyEventHandler",
+ "description": "Notifies the user program when background processing has started.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_BackgroundProcessingStartNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Drawing file for which background processing has started"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppBackgroundProcessingStartNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notifications for Background Processing Events (VBA)",
+   "href": "Fire_Notification_for_Background_Processing_Events_Example_VB.htm"
   },
-  "title": "DSldWorksEvents_BackgroundProcessingStartNotifyEventHandler",
-  "description": "Notifies the user program when background processing has started.",
-  "common_members": []
+  {
+   "title": "Fire Notifications for Background Processing Events (VB.NET)",
+   "href": "Fire_Notification_for_Background_Processing_Events_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notifications for Background Processing Events (C#)",
+   "href": "Fire_Notification_for_Background_Processing_Events_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

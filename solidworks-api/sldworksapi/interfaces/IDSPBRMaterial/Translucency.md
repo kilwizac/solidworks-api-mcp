@@ -3,20 +3,11 @@ type: property
 interface: IDSPBRMaterial
 member: Translucency
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - translucency
-  - idspbrmaterial
-  - idspbr
-  - material
-  - double
-readonly: null
+since_version: 2026 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDSPBRMaterial.Translucency
@@ -28,9 +19,6 @@ Gets or sets the degree to which this material is able to filter and diffuse lig
 ```csharp
 System.Double Translucency {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,9 +27,14 @@ None.
 ## Remarks
 
 Increasing translucency gives the material more backlighting.
+
 A light must be behind the model relative to the position of the viewer.
+
 For more information about this property:
-Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Translucency" in the pop up. Click
-Next result
-repeatedly.
-Search for "Translucency in materials science" on the web.
+- Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Translucency" in the pop up. Click Next result repeatedly.
+
+- Search for "Translucency in materials science" on the web.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

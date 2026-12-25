@@ -3,34 +3,10 @@ type: method
 interface: IPartDoc
 member: GetExplodedViewNames
 returns: System.Object
-parameters:
-  -
-    name: ConfigurationName
-    type: System.String
-    description: Name of the configuration
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related:
-  - IPartDoc.GetExplodedViewConfigurationName
-  - IPartDoc.ShowExploded
-keywords:
-  - getexplodedviewnames
-  - ipartdoc
-  - part
-  - doc
-  - exploded
-  - view
-  - names
-  - configuration
-  - name
-  - string
-  - object
-  - ipartexplodestep
+since_version: 2020 SP0
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.GetExplodedViewNames
@@ -40,11 +16,9 @@ Gets the names of all the explode views in the specified configuration of this m
 ## Signature
 
 ```csharp
-System.Object GetExplodedViewNames( 
-   System.String
-ConfigurationName
-)
+System.Object GetExplodedViewNames(System.String ConfigurationName)
 ```
+
 ## Parameters
 
 - `ConfigurationName` (System.String): Name of the configuration
@@ -53,9 +27,13 @@ ConfigurationName
 
 Array of strings of the names of the explode views for ConfigurationName
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IPartExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep)
+- [IPartExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep.html)
 
 ## See Also
 

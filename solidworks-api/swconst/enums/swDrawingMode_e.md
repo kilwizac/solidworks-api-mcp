@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDrawingMode_e
-description: Drawing modes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDrawingMode_e

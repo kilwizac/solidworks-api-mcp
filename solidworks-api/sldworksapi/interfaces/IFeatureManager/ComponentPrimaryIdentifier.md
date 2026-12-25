@@ -3,26 +3,10 @@ type: property
 interface: IFeatureManager
 member: ComponentPrimaryIdentifier
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.SetComponentIdentifiers
-keywords:
-  - 3dexperience
-  - solidworks
-  - connected
-  - componentprimaryidentifier
-  - ifeaturemanager
-  - feature
-  - manager
-  - component
-  - primary
-  - identifier
-  - int32
+since_version: 2022 SP1
+categories: [features]
 readonly: true
 ---
 
@@ -35,9 +19,6 @@ Gets the primary element displayed for the components in the FeatureManager desi
 ```csharp
 System.Int32 ComponentPrimaryIdentifier {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +26,11 @@ Primary identifier as defined by swComponentIdentifier_e
 
 ## Remarks
 
-This property works in both SOLIDWORKS Design and
-SOLIDWORKS Design Augmented
-.
+This property works in both SOLIDWORKS Design and SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
+
+## Availability
+
+SOLIDWORKS 2022 SP1 and later
 
 ## See Also
 

@@ -1,31 +1,34 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ITitleBlock",
-    "inherits": null,
-    "description": "Allows access to the title block in this sheet.",
-    "member_count": 6,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": [
-      "GetExtents",
-      "GetFeature",
-      "GetNoteCount",
-      "GetNotes",
-      "IGetNotes",
-      "SetExtents"
-    ]
-  },
-  "title": "ITitleBlock",
-  "description": "Allows access to the title block in this sheet.",
-  "common_members": [
-    "GetExtents",
-    "GetFeature",
-    "GetNoteCount",
-    "GetNotes",
-    "IGetNotes",
-    "SetExtents"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ITitleBlock",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "drawings"
   ]
+ },
+ "title": "ITitleBlock",
+ "description": "Allows access to the title block in this sheet.",
+ "remarks": "Only one title block feature can exist in a sheet.",
+ "examples": [
+  {
+   "title": "Get Notes from New or Existing Title Block (C#)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Notes from New or Existing Title Block (VB.NET)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Notes from New or Existing Title Block (VBA)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ISheet.InsertTitleBlock",
+  "ISheet.TitleBlock"
+ ]
 }

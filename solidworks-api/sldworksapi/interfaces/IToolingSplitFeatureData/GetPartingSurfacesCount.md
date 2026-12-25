@@ -3,27 +3,10 @@ type: method
 interface: IToolingSplitFeatureData
 member: GetPartingSurfacesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IToolingSplitFeatureData.ISetPartingSurfaces
-  - IToolingSplitFeatureData.PartingSurfaces
-keywords:
-  - getpartingsurfacescount
-  - itoolingsplitfeaturedata
-  - tooling
-  - split
-  - feature
-  - data
-  - parting
-  - surfaces
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [features, parts]
 ---
 
 # IToolingSplitFeatureData.GetPartingSurfacesCount
@@ -35,9 +18,6 @@ Gets the number of parting surface bodies in this tooling split feature.
 ```csharp
 System.Int32 GetPartingSurfacesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,13 +25,15 @@ Number of parting surface bodies
 
 ## Remarks
 
-Call this method before calling
-IToolingSplitFeatureData::IGetPartingSurfaces
-to get the size of the array for that method.
+Call this method before calling IToolingSplitFeatureData::IGetPartingSurfaces to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- IToolingSplitFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IToolingSplitFeatureData)
+- [IToolingSplitFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IToolingSplitFeatureData.html)
 
 ## See Also
 

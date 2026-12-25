@@ -1,43 +1,30 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IDragArrowManipulator",
-    "member": "Length",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [
-      "IDragArrowManipulator.LengthOppositeDirection"
-    ],
-    "keywords": [
-      "length",
-      "idragarrowmanipulator",
-      "drag",
-      "arrow",
-      "manipulator",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IDragArrowManipulator.Length",
-  "description": "Gets or sets the length of the handle.",
-  "signature": "System.Double Length {get; set;}",
-  "parameters": [],
-  "returns": "Length of handle",
-  "remarks": "If you change the length of the handle using this property, then use\nIDragArrowMainpulator::Update\nto display the modified handle in the graphics area.",
-  "examples": [
-    {
-      "title": "IDragArrowManipulator",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDragArrowManipulator",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IDragArrowManipulator",
+  "member": "Length",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "ui"
   ],
-  "related": [
-    "IDragArrowManipulator.LengthOppositeDirection"
-  ]
+  "readonly": false
+ },
+ "title": "IDragArrowManipulator.Length",
+ "description": "Gets or sets the length of the handle.",
+ "signature": "System.Double Length {get; set;}",
+ "parameters": [],
+ "returns": "Length of handle",
+ "remarks": "If you change the length of the handle using this property, then use IDragArrowMainpulator::Update to display the modified handle in the graphics area.",
+ "examples": [
+  {
+   "title": "IDragArrowManipulator",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDragArrowManipulator.html"
+  }
+ ],
+ "related": [
+  "IDragArrowManipulator.LengthOppositeDirection"
+ ]
 }

@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc
 member: SketchConstrainTangent
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - sketchconstraintangent
-  - imodeldoc
-  - model
-  - doc
-  - sketch
-  - constrain
-  - tangent
-  - void
+categories: [sketches]
 ---
 
 # IModelDoc.SketchConstrainTangent
@@ -30,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::SketchConstrainTangent.
 ```csharp
 void SketchConstrainTangent()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

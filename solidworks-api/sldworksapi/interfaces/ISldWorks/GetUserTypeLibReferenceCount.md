@@ -3,31 +3,10 @@ type: method
 interface: ISldWorks
 member: GetUserTypeLibReferenceCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.IRemoveUserTypeLibReferences
-  - ISldWorks.ISetUserTypeLibReferences
-  - ISldWorks.RemoveUserTypeLibReferences
-  - ISldWorks.UserTypeLibReferences
-keywords:
-  - type
-  - libraries
-  - getusertypelibreferencecount
-  - isldworks
-  - sld
-  - works
-  - user
-  - lib
-  - reference
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetUserTypeLibReferenceCount
@@ -39,9 +18,6 @@ Gets the number of user-specified type library references.
 ```csharp
 System.Int32 GetUserTypeLibReferenceCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,16 +25,17 @@ Number of user-specified type library references
 
 ## Remarks
 
-Call this method before calling
-ISldWorks::IGetUserTypeLibReferences
-to get the size of the array for that method.
-See
-Type Libraries
-for details.
+Call this method before calling ISldWorks::IGetUserTypeLibReferences to get the size of the array for that method.
+
+See Type Libraries for details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 
-- `ISldWorks.IRemoveUserTypeLibReferences`
+- `ISldWorks.UserTypeLibReferences`
 - `ISldWorks.ISetUserTypeLibReferences`
 - `ISldWorks.RemoveUserTypeLibReferences`
-- `ISldWorks.UserTypeLibReferences`
+- `ISldWorks.IRemoveUserTypeLibReferences`

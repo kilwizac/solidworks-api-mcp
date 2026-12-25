@@ -3,28 +3,10 @@ type: method
 interface: IComponent2
 member: FeatureByName
 returns: Feature
-parameters:
-  -
-    name: Name
-    type: System.String
-    description: Name of the feature to retrieve
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - feature
-  - see
-  - also
-  - ifeature
-  - name
-  - featurebyname
-  - icomponent2
-  - component2
-  - string
+since_version: 2004 SP0
+categories: [assemblies, features]
 ---
 
 # IComponent2.FeatureByName
@@ -34,11 +16,9 @@ Gets the specified feature for this component.
 ## Signature
 
 ```csharp
-Feature FeatureByName( 
-   System.String
-Name
-)
+Feature FeatureByName(System.String Name)
 ```
+
 ## Parameters
 
 - `Name` (System.String): Name of the feature to retrieve
@@ -46,3 +26,7 @@ Name
 ## Return Value
 
 Pointer to the IFeature object
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later

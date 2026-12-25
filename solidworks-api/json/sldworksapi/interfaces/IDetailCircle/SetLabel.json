@@ -1,55 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IDetailCircle",
-    "member": "SetLabel",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "Label",
-        "type": "System.String",
-        "description": "Label for this detail view"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "drawings"
-    ],
-    "related": [
-      "IDetailCircle.GetLabel",
-      "IDetailCircle.SetLabelPosition",
-      "IDrawingDoc.CreateDetailViewAt3",
-      "IDrawingDoc.ICreateDetailViewAt3"
-    ],
-    "keywords": [
-      "setlabel",
-      "idetailcircle",
-      "detail",
-      "circle",
-      "label",
-      "string",
-      "boolean"
-    ]
-  },
-  "title": "IDetailCircle.SetLabel",
-  "description": "Sets the label for this detail circle.",
-  "signature": "System.Boolean SetLabel( \n   System.String\nLabel\n)",
-  "parameters": [
-    {
-      "name": "Label",
-      "type": "System.String",
-      "description": "Label for this detail view"
-    }
-  ],
-  "returns": "True if label is set, false if not",
-  "remarks": "Setting the detail circle label also updates the detail view label.",
-  "examples": [],
-  "related": [
-    "IDetailCircle.GetLabel",
-    "IDetailCircle.SetLabelPosition",
-    "IDrawingDoc.CreateDetailViewAt3",
-    "IDrawingDoc.ICreateDetailViewAt3"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDetailCircle",
+  "member": "SetLabel",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP1",
+  "categories": [
+   "drawings"
   ]
+ },
+ "title": "IDetailCircle.SetLabel",
+ "description": "Sets the label for this detail circle.",
+ "signature": "System.Boolean SetLabel(System.String Label)",
+ "parameters": [
+  {
+   "name": "Label",
+   "type": "System.String",
+   "description": "Label for this detail view"
+  }
+ ],
+ "returns": "True if label is set, false if not",
+ "remarks": "Setting the detail circle label also updates the detail view label.",
+ "examples": [],
+ "related": [
+  "IDetailCircle.GetLabel",
+  "IDrawingDoc.CreateDetailViewAt3",
+  "IDrawingDoc.ICreateDetailViewAt3",
+  "IDetailCircle.SetLabelPosition"
+ ]
 }

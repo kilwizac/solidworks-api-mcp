@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImageSizeToUse_e
-description: Default image sizes for the current DPI setting of the display device for images that are not based on the SOLIDWORKS icon size setting.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swImageSizeToUse_e

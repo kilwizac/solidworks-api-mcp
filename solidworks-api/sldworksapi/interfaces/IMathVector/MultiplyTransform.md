@@ -3,32 +3,10 @@ type: method
 interface: IMathVector
 member: MultiplyTransform
 returns: System.Object
-parameters:
-  -
-    name: TransformObjIn
-    type: System.Object
-    description: Math transform by which to multiply the math vector
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMathVector.IMultiplyTransform
-keywords:
-  - multiplytransform
-  - imathvector
-  - math
-  - vector
-  - multiply
-  - transform
-  - obj
-  - object
-  - angle
-  - between
-  - plane
-  - line
-  - vba
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IMathVector.MultiplyTransform
@@ -38,11 +16,9 @@ Multiplies this math vector by the specified math transform.
 ## Signature
 
 ```csharp
-System.Object MultiplyTransform( 
-   System.Object
-TransformObjIn
-)
+System.Object MultiplyTransform(System.Object TransformObjIn)
 ```
+
 ## Parameters
 
 - `TransformObjIn` (System.Object): Math transform by which to multiply the math vector
@@ -51,9 +27,13 @@ TransformObjIn
 
 Newly created math vector or NULL if the operation fails
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- Get Angle Between Plane and Line (VBA) (Get_Angle_Between_Plane_and_Line_Example_VB.htm)
+- [Get Angle Between Plane and Line (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Angle_Between_Plane_and_Line_Example_VB.htm)
 
 ## See Also
 

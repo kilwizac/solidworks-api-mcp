@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLinkBomToDisplayStateError_e
-description: Errors when linking a BOM to a Display State.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swLinkBomToDisplayStateError_e
@@ -20,3 +17,7 @@ Errors when linking a BOM to a Display State.
 | `swLinkBomToDisplayState_InvalidDisplayState` | 1 |  |
 | `swLinkBomToDisplayState_MultipleConfigurations` | 2 |  |
 | `swLinkBomToDisplayState_Success` | 0 |  |
+
+## Remarks
+
+This enumeration is used in IBomFeature::GetLinkToDisplayState and IBomFeature::SetLinkToDisplayState.

@@ -3,25 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetPrint3DDialog
 returns: Print3DDialog
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - 3d
-  - printers
-  - print
-  - getprint3ddialog
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - print3
-  - dialog
+since_version: 2007 SP1
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetPrint3DDialog
@@ -33,10 +18,11 @@ Gets the IPrint3DDialog object.
 ```csharp
 Print3DDialog GetPrint3DDialog()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IPrint3DDialog object
+
+## Availability
+
+SOLIDWORKS 2007 SP1 and later

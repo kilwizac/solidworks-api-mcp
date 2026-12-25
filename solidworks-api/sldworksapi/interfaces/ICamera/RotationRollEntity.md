@@ -3,25 +3,11 @@ type: property
 interface: ICamera
 member: RotationRollEntity
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.RotationRollAngle
-  - ICamera.RotationRollBySelection
-  - ICamera.RotationRollFlipDirection
-keywords:
-  - rotationrollentity
-  - icamera
-  - camera
-  - rotation
-  - roll
-  - entity
-  - object
-readonly: null
+since_version: 2007 SP1
+categories: [features]
+readonly: false
 ---
 
 # ICamera.RotationRollEntity
@@ -33,13 +19,14 @@ Gets or sets the entity (line, edge, face, or plane) that defines the camera's r
 ```csharp
 System.Object RotationRollEntity {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the entity (line, edge, face, or plane) that defines the camera's rotation up direction
+
+## Availability
+
+SOLIDWORKS 2007 SP1 and later
 
 ## See Also
 

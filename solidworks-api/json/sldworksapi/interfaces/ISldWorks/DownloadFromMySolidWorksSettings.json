@@ -1,81 +1,42 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISldWorks",
-    "member": "DownloadFromMySolidWorksSettings",
-    "returns": "System.Int32",
-    "parameters": [
-      {
-        "name": "SystemOptions",
-        "type": "System.Boolean",
-        "description": "True to download, false to not"
-      },
-      {
-        "name": "FileLocations",
-        "type": "System.Boolean",
-        "description": "True to download, false to not"
-      },
-      {
-        "name": "Customizations",
-        "type": "System.Boolean",
-        "description": "True to download, false to not"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "documents",
-      "ui"
-    ],
-    "related": [
-      "ISldWorks.UploadToMySolidWorksSettings"
-    ],
-    "keywords": [
-      "3dexperience",
-      "solidworks",
-      "connected",
-      "downloadfrommysolidworkssettings",
-      "isldworks",
-      "sld",
-      "works",
-      "download",
-      "my",
-      "solid",
-      "settings",
-      "options",
-      "boolean",
-      "file",
-      "locations",
-      "customizations",
-      "int32"
-    ]
-  },
-  "title": "ISldWorks.DownloadFromMySolidWorksSettings",
-  "description": "Downloads the specified SOLIDWORKS Design Augmented settings to SOLIDWORKS Design.",
-  "signature": "System.Int32 DownloadFromMySolidWorksSettings( \n   System.Boolean\nSystemOptions\n,\n   System.Boolean\nFileLocations\n,\n   System.Boolean\nCustomizations\n)",
-  "parameters": [
-    {
-      "name": "SystemOptions",
-      "type": "System.Boolean",
-      "description": "True to download, false to not"
-    },
-    {
-      "name": "FileLocations",
-      "type": "System.Boolean",
-      "description": "True to download, false to not"
-    },
-    {
-      "name": "Customizations",
-      "type": "System.Boolean",
-      "description": "True to download, false to not"
-    }
-  ],
-  "returns": "Return code as defined by swConnectedSyncSettingsErrors_e",
-  "remarks": "In order to use this method, you must be logged into SOLIDWORKS Design Augmented.\nTo turn on auto synchronization of settings, call:\nISldWorks::SetUserPreferenceToggle\n(\nswUserPreferenceToggle_e\n.swAutomaticSyncSettings, True)\nand then call one, two, or all three of:\nISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutoSyncSettingsToInclude_SystemOptions, True)\nISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutoSyncSettingsToInclude_FileLocations, True)\nISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutoSyncSettingsToInclude_Customizations, True)\nTo get the timestamp of the last synchronization, call\nISldWorks::GetUserPreferenceStringValue\n(\nswUserPreferenceStringValue_e\n.swLastSynchronizationTimeStamp).",
-  "examples": [],
-  "related": [
-    "ISldWorks.UploadToMySolidWorksSettings"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISldWorks",
+  "member": "DownloadFromMySolidWorksSettings",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2021 SP0",
+  "categories": [
+   "core",
+   "documents",
+   "ui"
   ]
+ },
+ "title": "ISldWorks.DownloadFromMySolidWorksSettings",
+ "description": "Downloads the specified SOLIDWORKS Design connected to the 3DEXPERIENCE platform settings to SOLIDWORKS Design.",
+ "signature": "System.Int32 DownloadFromMySolidWorksSettings(System.Boolean SystemOptions, System.Boolean FileLocations, System.Boolean Customizations)",
+ "parameters": [
+  {
+   "name": "SystemOptions",
+   "type": "System.Boolean",
+   "description": "True to download, false to not"
+  },
+  {
+   "name": "FileLocations",
+   "type": "System.Boolean",
+   "description": "True to download, false to not"
+  },
+  {
+   "name": "Customizations",
+   "type": "System.Boolean",
+   "description": "True to download, false to not"
+  }
+ ],
+ "returns": "Return code as defined by swConnectedSyncSettingsErrors_e",
+ "remarks": "In order to use this method, you must be logged into SOLIDWORKS Design connected to the 3DEXPERIENCE platform.\n\nTo turn on auto synchronization of settings, call:\n- ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutomaticSyncSettings, True)\n\nand then call one, two, or all three of:\n- ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutoSyncSettingsToInclude_SystemOptions, True)\n- ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutoSyncSettingsToInclude_FileLocations, True)\n- ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAutoSyncSettingsToInclude_Customizations, True)\n\nTo get the timestamp of the last synchronization, call ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swLastSynchronizationTimeStamp).",
+ "examples": [],
+ "related": [
+  "ISldWorks.UploadToMySolidWorksSettings"
+ ]
 }

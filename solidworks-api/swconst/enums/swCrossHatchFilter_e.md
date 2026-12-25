@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCrossHatchFilter_e
-description: Cross hatch filters.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swCrossHatchFilter_e

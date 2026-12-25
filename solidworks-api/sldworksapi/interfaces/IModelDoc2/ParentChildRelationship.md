@@ -3,31 +3,10 @@ type: method
 interface: IModelDoc2
 member: ParentChildRelationship
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IFeature.GetChildren
-  - IFeature.GetParents
-  - IFeature.IGetChildCount
-  - IFeature.IGetChildren
-  - IFeature.IGetParents
-keywords:
-  - parents
-  - child
-  - relations
-  - parent
-  - parentchildrelationship
-  - imodeldoc2
-  - model
-  - doc2
-  - relationship
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ParentChildRelationship
@@ -39,18 +18,15 @@ Shows the Parent/Child Relationships dialog for the selected feature.
 ```csharp
 void ParentChildRelationship()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
 - `IFeature.GetChildren`
-- `IFeature.GetParents`
-- `IFeature.IGetChildCount`
 - `IFeature.IGetChildren`
+- `IFeature.IGetChildCount`
 - `IFeature.IGetParents`
+- `IFeature.GetParents`

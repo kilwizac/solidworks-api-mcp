@@ -3,24 +3,11 @@ type: property
 interface: ISimulationLinearSpringFeatureData
 member: SpringConstant
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - springconstant
-  - isimulationlinearspringfeaturedata
-  - simulation
-  - linear
-  - spring
-  - feature
-  - data
-  - constant
-  - double
-readonly: null
+since_version: 2006 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISimulationLinearSpringFeatureData.SpringConstant
@@ -32,10 +19,11 @@ Obsolete. Superseded by ISimulationSpringFeatureData::SpringConstant.
 ```csharp
 System.Double SpringConstant {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Strength
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

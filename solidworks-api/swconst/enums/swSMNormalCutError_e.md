@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSMNormalCutError_e
-description: Status codes when creating a Normal Cut feature.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swSMNormalCutError_e

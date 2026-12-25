@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSceneFloorAlign_e
-description: Scene floor alignment options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSceneFloorAlign_e

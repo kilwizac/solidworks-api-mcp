@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_FeatureManagerTreeRebuildNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when the active document's FeatureManager design tree is being rebuilt.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "features",
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_FeatureManagerTreeRebuildNotifyEventHandler",
-  "description": "Post-notifies the user program when the active document's FeatureManager design tree is being rebuilt.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_FeatureManagerTreeRebuildNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2003 SP3",
+  "categories": [
+   "features",
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_FeatureManagerTreeRebuildNotifyEventHandler",
+ "description": "Post-notifies the user program when the active document's FeatureManager design tree is being rebuilt.",
+ "signature": "public delegate System.Int32 DPartDocEvents_FeatureManagerTreeRebuildNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartFeatureManagerTreeRebuildNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -3,19 +3,10 @@ type: method
 interface: ILoop
 member: GetFace
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - getface
-  - iloop
-  - loop
-  - face
-  - object
+categories: [geometry]
 ---
 
 # ILoop.GetFace
@@ -27,10 +18,3 @@ Obsolete. Superseded by ILoop2::GetFace.
 ```csharp
 System.Object GetFace()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

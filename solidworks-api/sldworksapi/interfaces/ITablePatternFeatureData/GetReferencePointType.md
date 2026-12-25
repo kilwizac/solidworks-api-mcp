@@ -3,28 +3,10 @@ type: method
 interface: ITablePatternFeatureData
 member: GetReferencePointType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ITablePatternFeatureData.ReferencePoint
-keywords:
-  - getreferencepointtype
-  - itablepatternfeaturedata
-  - table
-  - pattern
-  - feature
-  - data
-  - reference
-  - point
-  - type
-  - int32
-  - driven
-  - properties
-  - vba
+since_version: 2001 SP0
+categories: [features]
 ---
 
 # ITablePatternFeatureData.GetReferencePointType
@@ -36,17 +18,21 @@ Gets whether the table-driven pattern's reference point is a closed curve, a ske
 ```csharp
 System.Int32 GetReferencePointType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Type of reference point: 0 = closed curve 1 = sketch point 2 = vertex
+Type of reference point:
+- 0 = closed curve
+- 1 = sketch point
+- 2 = vertex
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- Get Table-driven Pattern Properties (VBA) (Get_Table-driven_Pattern_Properties_Example_VB.htm)
+- [Get Table-driven Pattern Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Table-driven_Pattern_Properties_Example_VB.htm)
 
 ## See Also
 

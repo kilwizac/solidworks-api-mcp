@@ -3,23 +3,11 @@ type: property
 interface: IModelDoc
 member: MaterialIdName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - materialidname
-  - imodeldoc
-  - model
-  - doc
-  - material
-  - id
-  - name
-  - string
-readonly: null
+categories: [documents]
+readonly: false
 ---
 
 # IModelDoc.MaterialIdName
@@ -31,10 +19,3 @@ Obsolete. Superseded by IModelDoc2::MaterialIdName.
 ```csharp
 System.String MaterialIdName {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

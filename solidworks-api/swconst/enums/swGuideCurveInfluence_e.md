@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGuideCurveInfluence_e
-description: Guide curve influence types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swGuideCurveInfluence_e

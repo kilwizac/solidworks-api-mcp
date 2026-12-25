@@ -3,38 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: ResolveAllLightweight
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - IAssemblyDoc.GetLightWeightComponentCount
-  - IAssemblyDoc.LightweightAllResolved
-  - IAssemblyDoc.MakeLightWeight
-  - IAssemblyDoc.ResolveAllLightWeightComponents
-  - IAssemblyDoc.ResolveOutOfDateLightWeightComponents
-  - IAssemblyDoc.SelectiveOpen
-  - IAssemblyDoc.SetComponentState
-  - IAssemblyDoc.SetComponentSuppression
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - resolved
-  - resolve
-  - lightweight
-  - assemblies
-  - iassemblydoc
-  - resolvealllightweight
-  - assembly
-  - doc
-  - all
-  - boolean
+since_version: 2006 SP1
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.ResolveAllLightweight
@@ -46,9 +18,6 @@ Resolves all lightweight child components of the selected components
 ```csharp
 System.Boolean ResolveAllLightweight()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -57,7 +26,12 @@ True if all lightweight child components of the selected components are resolved
 ## Remarks
 
 If no components are selected, then this method is applied to this assembly document.
+
 Suppressed components are ignored.
+
+## Availability
+
+SOLIDWORKS 2006 SP1 and later
 
 ## See Also
 
@@ -66,6 +40,6 @@ Suppressed components are ignored.
 - `IAssemblyDoc.MakeLightWeight`
 - `IAssemblyDoc.ResolveAllLightWeightComponents`
 - `IAssemblyDoc.ResolveOutOfDateLightWeightComponents`
-- `IAssemblyDoc.SelectiveOpen`
 - `IAssemblyDoc.SetComponentState`
 - `IAssemblyDoc.SetComponentSuppression`
+- `IAssemblyDoc.SelectiveOpen`

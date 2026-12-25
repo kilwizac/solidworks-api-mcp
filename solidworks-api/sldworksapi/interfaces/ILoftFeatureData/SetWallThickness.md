@@ -3,36 +3,10 @@ type: method
 interface: ILoftFeatureData
 member: SetWallThickness
 returns: void
-parameters:
-  -
-    name: Forward
-    type: System.Boolean
-    description: True for forward feature direction, false for reverse
-  -
-    name: WallThickness
-    type: System.Double
-    description: Wall thickness
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILoftFeatureData.GetWallThickness
-  - ILoftFeatureData.IsThinFeature
-  - ILoftFeatureData.ThinWallType
-keywords:
-  - setwallthickness
-  - iloftfeaturedata
-  - loft
-  - feature
-  - data
-  - wall
-  - thickness
-  - forward
-  - boolean
-  - double
-  - void
+since_version: 2001Plus SP0
+categories: [features]
 ---
 
 # ILoftFeatureData.SetWallThickness
@@ -42,22 +16,17 @@ Sets the wall thickness for this loft feature in the forward or reverse directio
 ## Signature
 
 ```csharp
-void SetWallThickness( 
-   System.Boolean
-Forward
-,
-   System.Double
-WallThickness
-)
+void SetWallThickness(System.Boolean Forward, System.Double WallThickness)
 ```
+
 ## Parameters
 
 - `Forward` (System.Boolean): True for forward feature direction, false for reverse
 - `WallThickness` (System.Double): Wall thickness
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

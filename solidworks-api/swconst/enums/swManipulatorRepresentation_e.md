@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swManipulatorRepresentation_e
-description: Triad manipulator representations.
-member_count: 16
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 16
+categories: [constants]
 ---
 
 # swManipulatorRepresentation_e

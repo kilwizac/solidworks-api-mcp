@@ -3,20 +3,10 @@ type: method
 interface: ISurface
 member: Identity
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - identity
-  - isurface
-  - surface
-  - int32
-  - type
-  - vba
+categories: [documents]
 ---
 
 # ISurface.Identity
@@ -28,9 +18,6 @@ Gets the type of surface.
 ```csharp
 System.Int32 Identity()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,4 +25,4 @@ Type of surface as defined in swSurfaceTypes_e
 
 ## Examples
 
-- Get Surface Type (VBA) (Get_Surface_Type_Example_VB.htm)
+- [Get Surface Type (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Surface_Type_Example_VB.htm)

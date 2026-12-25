@@ -3,22 +3,10 @@ type: method
 interface: IUserUnit
 member: GetConversionFactor
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related: []
-keywords:
-  - getconversionfactor
-  - iuserunit
-  - user
-  - unit
-  - conversion
-  - factor
-  - double
+since_version: 2001 SP0
+categories: [documents, ui]
 ---
 
 # IUserUnit.GetConversionFactor
@@ -30,14 +18,15 @@ Gets the conversion factor.
 ```csharp
 System.Double GetConversionFactor()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Conversion factor
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- IUserUnit (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit)
+- [IUserUnit](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit.html)

@@ -3,24 +3,11 @@ type: property
 interface: IStackedBalloonOptions
 member: QuantityDenotationText
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - quantitydenotationtext
-  - istackedballoonoptions
-  - stacked
-  - balloon
-  - options
-  - quantity
-  - denotation
-  - text
-  - string
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IStackedBalloonOptions.QuantityDenotationText
@@ -32,9 +19,6 @@ Gets and sets the label of BOM item quantities.
 ```csharp
 System.String QuantityDenotationText {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,6 +28,10 @@ Label of BOM item quantities
 
 See the SOLIDWORKS Help for additional details about stacked balloons.
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- IStackedBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IStackedBalloonOptions)
+- [IStackedBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IStackedBalloonOptions.html)

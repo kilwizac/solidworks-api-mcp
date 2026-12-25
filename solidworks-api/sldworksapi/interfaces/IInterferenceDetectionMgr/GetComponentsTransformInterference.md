@@ -3,60 +3,10 @@ type: method
 interface: IInterferenceDetectionMgr
 member: GetComponentsTransformInterference
 returns: System.Boolean
-parameters:
-  -
-    name: Component
-    type: System.Object
-    description: Array of IComponent2 s with which to detect interference
-  -
-    name: Transform
-    type: System.Object
-    description: IMathTransform
-  -
-    name: InterferingComponent
-    type: System.Object
-    description: Array of interfering IComponent2 s
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IInterferenceDetectionMgr.CreateFastenersFolder
-  - IInterferenceDetectionMgr.GetComponentsTransformInterferenceCount
-  - IInterferenceDetectionMgr.GetInterferenceComponents
-  - IInterferenceDetectionMgr.GetInterferences
-  - IInterferenceDetectionMgr.IGetComponentsTransformInterference
-  - IInterferenceDetectionMgr.IGetInterferenceComponents
-  - IInterferenceDetectionMgr.IGetInterferences
-  - IInterferenceDetectionMgr.IgnoreHiddenBodies
-  - IInterferenceDetectionMgr.IncludeMultibodyPartInterferences
-  - IInterferenceDetectionMgr.MakeInterferingPartsTransparent
-  - IInterferenceDetectionMgr.NonInterferingComponentDisplay
-  - IInterferenceDetectionMgr.ShowIgnoredInterferences
-  - IInterferenceDetectionMgr.TreatCoincidenceAsInterference
-  - IInterferenceDetectionMgr.TreatSubAssembliesAsComponents
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - interfering
-  - getcomponentstransforminterference
-  - iinterferencedetectionmgr
-  - interference
-  - detection
-  - mgr
-  - transform
-  - component
-  - object
-  - boolean
-  - detect
-  - interferences
-  - using
-  - vba
-  - vb
-  - net
+since_version: 2012 SP0
+categories: [assemblies]
 ---
 
 # IInterferenceDetectionMgr.GetComponentsTransformInterference
@@ -66,42 +16,37 @@ Calculates and gets the interfering components for the specified components and 
 ## Signature
 
 ```csharp
-System.Boolean GetComponentsTransformInterference( 
-   System.Object
-Component
-,
-   System.Object
-Transform
-,
-   out System.Object
-InterferingComponent
-)
+System.Boolean GetComponentsTransformInterference(System.Object Component, System.Object Transform, out System.Object InterferingComponent)
 ```
+
 ## Parameters
 
-- `Component` (System.Object): Array of IComponent2 s with which to detect interference
+- `Component` (System.Object): Array of IComponent2s with which to detect interference
 - `Transform` (System.Object): IMathTransform
-- `InterferingComponent` (System.Object): Array of interfering IComponent2 s
+- `InterferingComponent` (System.Object): Array of interfering IComponent2s
 
 ## Return Value
 
 True if successful, false if not
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- Detect Interferences Using a Transform (VBA) (Detect_Interferences_Using_a_Transform_Example_VB.htm)
-- Detect Interferences Using a Transform (VB.NET) (Detect_Interferences_Using_a_Transform_Example_VBNET.htm)
-- Detect Interferences Using a Transform (C#) (Detect_Interferences_Using_a_Transform_Example_CSharp.htm)
+- [Detect Interferences Using a Transform (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Detect_Interferences_Using_a_Transform_Example_VB.htm)
+- [Detect Interferences Using a Transform (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Detect_Interferences_Using_a_Transform_Example_VBNET.htm)
+- [Detect Interferences Using a Transform (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Detect_Interferences_Using_a_Transform_Example_CSharp.htm)
 
 ## See Also
 
-- `IInterferenceDetectionMgr.CreateFastenersFolder`
-- `IInterferenceDetectionMgr.GetComponentsTransformInterferenceCount`
-- `IInterferenceDetectionMgr.GetInterferenceComponents`
-- `IInterferenceDetectionMgr.GetInterferences`
 - `IInterferenceDetectionMgr.IGetComponentsTransformInterference`
+- `IInterferenceDetectionMgr.GetInterferenceComponents`
 - `IInterferenceDetectionMgr.IGetInterferenceComponents`
+- `IInterferenceDetectionMgr.GetInterferences`
 - `IInterferenceDetectionMgr.IGetInterferences`
+- `IInterferenceDetectionMgr.CreateFastenersFolder`
 - `IInterferenceDetectionMgr.IgnoreHiddenBodies`
 - `IInterferenceDetectionMgr.IncludeMultibodyPartInterferences`
 - `IInterferenceDetectionMgr.MakeInterferingPartsTransparent`
@@ -109,3 +54,4 @@ True if successful, false if not
 - `IInterferenceDetectionMgr.ShowIgnoredInterferences`
 - `IInterferenceDetectionMgr.TreatCoincidenceAsInterference`
 - `IInterferenceDetectionMgr.TreatSubAssembliesAsComponents`
+- `IInterferenceDetectionMgr.GetComponentsTransformInterferenceCount`

@@ -1,47 +1,31 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ILoftedBendsFeatureData",
-    "member": "FacetingOption",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [
-      "ILoftedBendsFeatureData.ReferToEndPoint"
-    ],
-    "keywords": [
-      "facetingoption",
-      "iloftedbendsfeaturedata",
-      "lofted",
-      "bends",
-      "feature",
-      "data",
-      "faceting",
-      "option",
-      "int32"
-    ],
-    "readonly": null
-  },
-  "title": "ILoftedBendsFeatureData.FacetingOption",
-  "description": "Gets or sets how facets are created in this lofted bend feature.",
-  "signature": "System.Int32 FacetingOption {get; set;}",
-  "parameters": [],
-  "returns": "Faceting option as defined in swLoftedBendFacetOptions_e",
-  "remarks": "This property is valid only if\nILoftedBendsFeatureData::FormedMethod\nis false.\nAfter setting this property, set\nILoftedBendsFeatureData::FacetValue\n.",
-  "examples": [
-    {
-      "title": "ILoftedBendsFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILoftedBendsFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ILoftedBendsFeatureData",
+  "member": "FacetingOption",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2014 SP0",
+  "categories": [
+   "features",
+   "geometry"
   ],
-  "related": [
-    "ILoftedBendsFeatureData.ReferToEndPoint"
-  ]
+  "readonly": false
+ },
+ "title": "ILoftedBendsFeatureData.FacetingOption",
+ "description": "Gets or sets how facets are created in this lofted bend feature.",
+ "signature": "System.Int32 FacetingOption {get; set;}",
+ "parameters": [],
+ "returns": "Faceting option as defined in swLoftedBendFacetOptions_e",
+ "remarks": "This property is valid only if ILoftedBendsFeatureData::FormedMethod is false.\n\nAfter setting this property, set ILoftedBendsFeatureData::FacetValue.",
+ "examples": [
+  {
+   "title": "ILoftedBendsFeatureData",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ILoftedBendsFeatureData.html"
+  }
+ ],
+ "related": [
+  "ILoftedBendsFeatureData.ReferToEndPoint"
+ ]
 }

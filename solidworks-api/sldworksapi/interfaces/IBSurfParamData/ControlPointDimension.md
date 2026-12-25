@@ -3,33 +3,10 @@ type: property
 interface: IBSurfParamData
 member: ControlPointDimension
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-related:
-  - IBSurfParamData.GetControlPoints
-  - IBSurfParamData.IGetControlPoints
-keywords:
-  - controlpointdimension
-  - ibsurfparamdata
-  - ib
-  - surf
-  - param
-  - data
-  - control
-  - point
-  - dimension
-  - int32
-  - spline
-  - surface
-  - parameterization
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [dimensions, documents]
 readonly: true
 ---
 
@@ -42,19 +19,22 @@ Gets the dimension of the control points.
 ```csharp
 System.Int32 ControlPointDimension {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-3 - non-rational surfaces 4 - rational surfaces
+3 - non-rational surfaces
+
+4 - rational surfaces
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## Examples
 
-- Get B-Spline Surface Parameterization Data (C#) (Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm)
-- Get B-Spline Surface Parameterization Data (VB.NET) (Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm)
-- Get B-Spline Surface Parameterization Data (VBA) (Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm)
+- [Get B-Spline Surface Parameterization Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm)
+- [Get B-Spline Surface Parameterization Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm)
+- [Get B-Spline Surface Parameterization Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm)
 
 ## See Also
 

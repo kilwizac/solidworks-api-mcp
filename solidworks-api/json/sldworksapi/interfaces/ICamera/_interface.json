@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICamera",
-    "inherits": null,
-    "description": "Allows access to the camera feature.",
-    "member_count": 32,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AspectRatio",
-      "DepthOfFieldEnabled",
-      "DepthOfFieldOffset",
-      "FieldOfViewAngle",
-      "FieldOfViewDepth",
-      "FieldOfViewHeight",
-      "GetFocalDistance",
-      "GetPointOfInterestDistance"
-    ]
-  },
-  "title": "ICamera",
-  "description": "Allows access to the camera feature.",
-  "common_members": [
-    "AspectRatio",
-    "DepthOfFieldEnabled",
-    "DepthOfFieldOffset",
-    "FieldOfViewAngle",
-    "FieldOfViewDepth",
-    "FieldOfViewHeight",
-    "GetFocalDistance",
-    "GetPointOfInterestDistance"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICamera",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ICamera",
+ "description": "Allows access to the camera feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert and Rotate Camera (C#)",
+   "href": "Insert_and_Rotate_Camera_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert and Rotate Camera (VB.NET)",
+   "href": "Insert_and_Rotate_Camera_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert and Rotate Camera (VBA)",
+   "href": "Insert_and_Rotate_Camera_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetSpecificFeature2",
+  "IModelDocExtension.GetCameraById",
+  "IModelDocExtension.GetCameraDefinition",
+  "IModelDocExtension.InsertCamera",
+  "IModelView.Camera"
+ ]
 }

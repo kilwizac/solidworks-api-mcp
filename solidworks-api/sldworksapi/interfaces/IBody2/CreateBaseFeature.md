@@ -3,30 +3,10 @@ type: method
 interface: IBody2
 member: CreateBaseFeature
 returns: System.Boolean
-parameters:
-  -
-    name: BodyIn
-    type: System.Object
-    description: Body on which to create base feature
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-  - geometry
-related:
-  - IBody2.ICreateBaseFeature
-keywords:
-  - base
-  - feature
-  - createbasefeature
-  - ibody2
-  - body2
-  - create
-  - body
-  - object
-  - boolean
+since_version: 2001Plus SP0
+categories: [documents, features, geometry]
 ---
 
 # IBody2.CreateBaseFeature
@@ -36,11 +16,9 @@ Creates a base feature for the imported body.
 ## Signature
 
 ```csharp
-System.Boolean CreateBaseFeature( 
-   System.Object
-BodyIn
-)
+System.Boolean CreateBaseFeature(System.Object BodyIn)
 ```
+
 ## Parameters
 
 - `BodyIn` (System.Object): Body on which to create base feature
@@ -48,6 +26,10 @@ BodyIn
 ## Return Value
 
 True if the base feature was created, false if not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

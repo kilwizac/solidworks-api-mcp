@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSheetMetalBendNotesBorderSize_e
-description: Sheet metal bend notes border sizes.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swSheetMetalBendNotesBorderSize_e

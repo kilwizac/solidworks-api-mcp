@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCalloutVariable_e
-description: Types of specific hole callout variables.
-member_count: 90
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 90
+categories: [constants]
 ---
 
 # swCalloutVariable_e

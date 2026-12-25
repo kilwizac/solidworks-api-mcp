@@ -1,17 +1,44 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_CommandCloseNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a command, including a PropertyManager page, is okay'd or canceled by a user.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_CommandCloseNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "DSldWorksEvents_CommandCloseNotifyEventHandler",
+ "description": "Fired when a command, including a PropertyManager page, is okay'd or canceled by a user.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_CommandCloseNotifyEventHandler(System.Int32 Command, System.Int32 reason)",
+ "parameters": [
+  {
+   "name": "Command",
+   "type": "System.Int32",
+   "description": "Command as defined in swCommands_e"
   },
-  "title": "DSldWorksEvents_CommandCloseNotifyEventHandler",
-  "description": "Fired when a command, including a PropertyManager page, is okay'd or canceled by a user.",
-  "common_members": []
+  {
+   "name": "reason",
+   "type": "System.Int32",
+   "description": "Reason as defined by:\n- swCommands_e.swCommands_PmOK or swCommands_e.swCommands_PmCancel (for PropertyManager page closures)\n\n- swCommands_e.swCommands_Exit_Measure (for Measure dialog closures)\n\n- swCommands_Comp_Isolate_Exit (for Isolate dialog closures)"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppCommandCloseNotify to register for this notification.\n\nYou can combine:\n- the IAssemblyDoc FeatureEditPreNotify event or the IPartDoc FeatureEditPreNotify event with the ISldWorks CommandCloseNotify event and swCommands_e.swCommands_EditFeature.\n- the IAssemblyDoc FeatureSketchEditPreNotify event or the IPartDoc FeatureSketchEditPreNotify event with the ISldWorks CommandCloseNotify event and swCommands_e.swCommands_Sketch.\n\nCall CommandOpenPreNotify to fire an event before a command executes or a PropertyManager page opens.",
+ "examples": [
+  {
+   "title": "Fire Events When PropertyManager Page Opened and Canceled (VBA)",
+   "href": "Fire_Events_When_PropertyManager_Page_Opened_and_Canceled_Example_VB.htm"
+  },
+  {
+   "title": "Fire Events When PropertyManager Page Opened and Canceled (VB.NET)",
+   "href": "Fire_Events_When_PropertyManager_Page_Opened_and_Canceled_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Events When PropertyManager Page Opened and Canceled (C#)",
+   "href": "Fire_Events_When_PropertyManager_Page_Opened_and_Canceled_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

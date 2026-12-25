@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMateAlign_e
-description: Mate alignment types.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swMateAlign_e
@@ -23,3 +20,7 @@ Mate alignment types.
 | `swMateAlignALIGNED` | 0 |  |
 | `swMateAlignANTI_ALIGNED` | 1 |  |
 | `swMateAlignCLOSEST` | 2 |  |
+
+## Remarks
+
+These values have been changed to correct improper mate alignment mapping.

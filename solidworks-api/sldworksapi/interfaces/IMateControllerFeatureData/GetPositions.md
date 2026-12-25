@@ -3,22 +3,10 @@ type: method
 interface: IMateControllerFeatureData
 member: GetPositions
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getpositions
-  - imatecontrollerfeaturedata
-  - mate
-  - controller
-  - feature
-  - data
-  - positions
-  - object
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # IMateControllerFeatureData.GetPositions
@@ -30,10 +18,11 @@ Gets all of the mate positions in this mate controller.
 ```csharp
 System.Object GetPositions()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of mate positions
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later

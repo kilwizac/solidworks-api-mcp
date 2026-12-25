@@ -1,37 +1,42 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IAnnotationView",
-    "inherits": null,
-    "description": "Allows access to annotation views in parts and assemblies.",
-    "member_count": 17,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions",
-      "documents",
-      "ui"
-    ],
-    "common_members": [
-      "Activate",
-      "ActivateAndReorient",
-      "Always2D",
-      "AngleMadeWithViewHorizontal",
-      "AnnotationCount",
-      "Annotations",
-      "FlatPatternView",
-      "GetAnnotations2"
-    ]
-  },
-  "title": "IAnnotationView",
-  "description": "Allows access to annotation views in parts and assemblies.",
-  "common_members": [
-    "Activate",
-    "ActivateAndReorient",
-    "Always2D",
-    "AngleMadeWithViewHorizontal",
-    "AnnotationCount",
-    "Annotations",
-    "FlatPatternView",
-    "GetAnnotations2"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IAnnotationView",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions",
+   "documents",
+   "ui"
   ]
+ },
+ "title": "IAnnotationView",
+ "description": "Allows access to annotation views in parts and assemblies.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Move Annotations to Notes Area Annotation View (C#)",
+   "href": "Move_Annotations_to_First_Annotation_View_Example_CSharp.htm"
+  },
+  {
+   "title": "Move Annotations to Notes Area Annotation View (VB.NET)",
+   "href": "Move_Annotations_to_First_Annotation_View_Example_VBNET.htm"
+  },
+  {
+   "title": "Move Annotations to Notes Area Annotation View (VBA)",
+   "href": "Move_Annotations_to_First_Annotation_View_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IAnnotation"
+ ],
+ "accessors": [
+  "IAnnotation.AnnotationView",
+  "IModelDocExtension.AnnotationViews",
+  "IModelDocExtension.GetActiveAnnotationView",
+  "IModelDocExtension.IGetAnnotationViews",
+  "IModelDocExtension.InsertAnnotationView",
+  "IView3D.AnnotationViews"
+ ]
 }

@@ -3,34 +3,10 @@ type: method
 interface: ISldWorks
 member: UnInstallQuickTipGuide
 returns: void
-parameters:
-  -
-    name: PInterface
-    type: System.Object
-    description: Your add-in's Quick Tips
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.InstallQuickTipGuide
-  - ISldWorks.RefreshQuickTipWindow
-keywords:
-  - quick
-  - tips
-  - uninstallquicktipguide
-  - isldworks
-  - sld
-  - works
-  - un
-  - install
-  - tip
-  - guide
-  - object
-  - void
+since_version: 2005 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.UnInstallQuickTipGuide
@@ -40,26 +16,22 @@ Uninstalls your add-in's Quick Tips
 ## Signature
 
 ```csharp
-void UnInstallQuickTipGuide( 
-   System.Object
-PInterface
-)
+void UnInstallQuickTipGuide(System.Object PInterface)
 ```
+
 ## Parameters
 
 - `PInterface` (System.Object): Your add-in's Quick Tips
 
-## Return Value
-
-Unknown.
-
 ## Remarks
 
-See
-Quick Tips and Bubble ToopTips
-for for details.
+See Quick Tips and Bubble ToopTips for for details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 
-- `ISldWorks.InstallQuickTipGuide`
 - `ISldWorks.RefreshQuickTipWindow`
+- `ISldWorks.InstallQuickTipGuide`

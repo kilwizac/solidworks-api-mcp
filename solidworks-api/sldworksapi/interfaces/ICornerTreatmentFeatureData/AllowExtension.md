@@ -3,25 +3,11 @@ type: property
 interface: ICornerTreatmentFeatureData
 member: AllowExtension
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - allowextension
-  - icornertreatmentfeaturedata
-  - corner
-  - treatment
-  - feature
-  - data
-  - allow
-  - extension
-  - boolean
-  - icornermanagementfolder
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICornerTreatmentFeatureData.AllowExtension
@@ -33,14 +19,15 @@ Gets and sets whether to extend structural members.
 ```csharp
 System.Boolean AllowExtension {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to extend structural members, false to not
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

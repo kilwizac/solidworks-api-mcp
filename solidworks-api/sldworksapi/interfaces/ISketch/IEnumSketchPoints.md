@@ -3,31 +3,10 @@ type: method
 interface: ISketch
 member: IEnumSketchPoints
 returns: EnumSketchPoints
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetSketchPoints2
-  - ISketch.GetSketchPointsCount2
-  - ISketch.GetUserPoints2
-  - ISketch.GetUserPointsCount
-  - ISketch.IGetUserPoints2
-keywords:
-  - sketch
-  - points
-  - see
-  - also
-  - isketchpoint
-  - isketch
-  - entities
-  - enumerations
-  - ienumsketchpoints
-  - select
-  - all
-  - segments
+since_version: 1999
+categories: [sketches]
 ---
 
 # ISketch.IEnumSketchPoints
@@ -39,17 +18,18 @@ Gets the sketch points enumeration in this sketch.
 ```csharp
 EnumSketchPoints IEnumSketchPoints()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch points enumeration
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Select All Sketch Segments (C++) (Select_All_Sketch_Segments_Example_CPlusPlus_COM.htm)
+- [Select All Sketch Segments (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Select_All_Sketch_Segments_Example_CPlusPlus_COM.htm)
 
 ## See Also
 

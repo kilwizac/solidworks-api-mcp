@@ -3,40 +3,31 @@ type: property
 interface: IPLMObjectSpecification
 member: PLMID
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - plmid
-  - iplmobjectspecification
-  - iplm
-  - object
-  - specification
-  - string
-readonly: null
+since_version: 2020 SP3.1
+categories: [documents]
+readonly: false
 ---
 
 # IPLMObjectSpecification.PLMID
 
-Gets or sets the ID of a SOLIDWORKS Design Augmented document.
+Gets or sets the ID of a SOLIDWORKS Design connected to the 3DEXPERIENCE platform document.
 
 ## Signature
 
 ```csharp
 System.String PLMID {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Document ID
 
+## Availability
+
+SOLIDWORKS 2020 SP3.1 and later
+
 ## Examples
 
-- IPLMObjectSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPLMObjectSpecification)
+- [IPLMObjectSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPLMObjectSpecification.html)

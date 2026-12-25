@@ -3,21 +3,10 @@ type: method
 interface: ISheet
 member: GetZoneSizeRegion
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - getzonesizeregion
-  - isheet
-  - sheet
-  - zone
-  - size
-  - region
-  - int32
+since_version: 2022 SP0
+categories: [drawings]
 ---
 
 # ISheet.GetZoneSizeRegion
@@ -29,10 +18,11 @@ Gets the type of zone size region.
 ```csharp
 System.Int32 GetZoneSizeRegion()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of zone size region as defined by swRegionType_e
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

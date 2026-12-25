@@ -1,32 +1,12 @@
 ---
-type: property
+type: method
 interface: IPropertyManagerPageListbox
 member: AddItems
 returns: void
-parameters:
-  -
-    name: Texts
-    type: System.Object
-    description: Array of strings of the items
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IPropertyManagerPageListbox.IAddItems
-keywords:
-  - additems
-  - ipropertymanagerpagelistbox
-  - manager
-  - page
-  - listbox
-  - add
-  - items
-  - texts
-  - object
-  - void
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
 ---
 
 # IPropertyManagerPageListbox.AddItems
@@ -36,22 +16,20 @@ Adds items to the attached drop-down list for this list box.
 ## Signature
 
 ```csharp
-void AddItems( 
-   System.Object
-Texts
-)
+void AddItems(System.Object Texts)
 ```
+
 ## Parameters
 
 - `Texts` (System.Object): Array of strings of the items
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- IPropertyManagerPageListbox (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPageListbox)
+- [IPropertyManagerPageListbox](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPageListbox.html)
 
 ## See Also
 

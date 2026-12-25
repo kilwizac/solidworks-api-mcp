@@ -3,25 +3,10 @@ type: method
 interface: IPMIDatumData
 member: GetDatumType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IPMIDatumData.GetDatumFeature
-  - IPMIDatumData.GetDatumTarget
-keywords:
-  - getdatumtype
-  - ipmidatumdata
-  - ipmi
-  - datum
-  - data
-  - type
-  - int32
-  - iannotation
-  - getpmidata
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIDatumData.GetDatumType
@@ -33,17 +18,18 @@ Gets the PMI datum type.
 ```csharp
 System.Int32 GetDatumType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 PMI datum type as defined in swPMIDatumType_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
 
 ## See Also
 

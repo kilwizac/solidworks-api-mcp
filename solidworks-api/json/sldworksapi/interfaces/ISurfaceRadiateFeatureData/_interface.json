@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISurfaceRadiateFeatureData",
-    "inherits": null,
-    "description": "Allows access to a surface radiate feature.",
-    "member_count": 11,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "DirectionReference",
-      "Distance",
-      "Flip",
-      "GetRadiatedEntitiesCount",
-      "IAccessSelections",
-      "IGetRadiatedEntities",
-      "ISetRadiatedEntities"
-    ]
-  },
-  "title": "ISurfaceRadiateFeatureData",
-  "description": "Allows access to a surface radiate feature.",
-  "common_members": [
-    "AccessSelections",
-    "DirectionReference",
-    "Distance",
-    "Flip",
-    "GetRadiatedEntitiesCount",
-    "IAccessSelections",
-    "IGetRadiatedEntities",
-    "ISetRadiatedEntities"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISurfaceRadiateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ISurfaceRadiateFeatureData",
+ "description": "Allows access to a surface radiate feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Radiate Surface Feature (VBA)",
+   "href": "Get_Radiate_Surface_Data_Example_VB.htm"
+  },
+  {
+   "title": "Create Radiate Surface Feature (VB.NET)",
+   "href": "Create_Radiate_Surface_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Radiate Surface Feature (C#)",
+   "href": "Create_Radiate_Surface_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.InsertRadiateSurface"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

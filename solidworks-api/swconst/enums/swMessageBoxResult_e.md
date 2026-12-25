@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMessageBoxResult_e
-description: Message box results.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swMessageBoxResult_e

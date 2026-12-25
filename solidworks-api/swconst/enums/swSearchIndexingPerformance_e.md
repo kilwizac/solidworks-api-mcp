@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSearchIndexingPerformance_e
-description: Options when to perform search indexing.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSearchIndexingPerformance_e

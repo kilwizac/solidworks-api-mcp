@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWrapSketchType_e
-description: Wrap sketch types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swWrapSketchType_e

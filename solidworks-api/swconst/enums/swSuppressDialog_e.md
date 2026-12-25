@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSuppressDialog_e
-description: Task dialog suppression options. For internal use only.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSuppressDialog_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSolidworksWeldmentEndCondOptions_e
-description: Weldment end condition options.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swSolidworksWeldmentEndCondOptions_e

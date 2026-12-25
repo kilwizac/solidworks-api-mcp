@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureModifier_e
-description: Material conditions for PMI Gtol frames.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swFeatureModifier_e

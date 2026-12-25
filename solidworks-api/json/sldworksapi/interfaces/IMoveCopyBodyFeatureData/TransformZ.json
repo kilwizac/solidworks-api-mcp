@@ -1,57 +1,32 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IMoveCopyBodyFeatureData",
-    "member": "TransformZ",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [
-      "IMoveCopyBodyFeatureData.TransformX",
-      "IMoveCopyBodyFeatureData.TransformY"
-    ],
-    "keywords": [
-      "bodies",
-      "see",
-      "also",
-      "ibody2",
-      "move",
-      "copy",
-      "rotate",
-      "transformz",
-      "imovecopybodyfeaturedata",
-      "body",
-      "feature",
-      "data",
-      "transform",
-      "double",
-      "setting",
-      "transforms",
-      "vba"
-    ],
-    "readonly": null
-  },
-  "title": "IMoveCopyBodyFeatureData.TransformZ",
-  "description": "Gets the z coordinate for either moving or rotating the selected bodies.",
-  "signature": "System.Double TransformZ {get; set;}",
-  "parameters": [],
-  "returns": "Meters for moving or radians for rotating",
-  "remarks": "Use\nIMoveCopyBodyFeatureData::TransformType\nto get or set the transform type before setting this property.\nIMoveCopyBodyFeatureData::TransformReferenceEntity\nmust be:\nNULL if moving the selected bodies\n- or -\na vertex if rotating the selected bodies",
-  "examples": [
-    {
-      "title": "Move and Copy Body By Setting Transforms (VBA)",
-      "href": "Move_and_Copy_Body_by_Setting_Transforms_Example_VB.htm",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IMoveCopyBodyFeatureData",
+  "member": "TransformZ",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "features",
+   "geometry"
   ],
-  "related": [
-    "IMoveCopyBodyFeatureData.TransformX",
-    "IMoveCopyBodyFeatureData.TransformY"
-  ]
+  "readonly": false
+ },
+ "title": "IMoveCopyBodyFeatureData.TransformZ",
+ "description": "Gets the z coordinate for either moving or rotating the selected bodies.",
+ "signature": "System.Double TransformZ {get; set;}",
+ "parameters": [],
+ "returns": "Meters for moving or radians for rotating",
+ "remarks": "Use IMoveCopyBodyFeatureData::TransformType to get or set the transform type before setting this property.\n\nIMoveCopyBodyFeatureData::TransformReferenceEntity must be:\n- NULL if moving the selected bodies\n  - or -\n- a vertex if rotating the selected bodies",
+ "examples": [
+  {
+   "title": "Move and Copy Body By Setting Transforms (VBA)",
+   "href": "Move_and_Copy_Body_by_Setting_Transforms_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IMoveCopyBodyFeatureData.TransformX",
+  "IMoveCopyBodyFeatureData.TransformY"
+ ]
 }

@@ -3,24 +3,10 @@ type: method
 interface: IModelDoc
 member: EditSketchOrSingleSketchFeature
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - editsketchorsinglesketchfeature
-  - imodeldoc
-  - model
-  - doc
-  - edit
-  - sketch
-  - single
-  - feature
-  - void
+categories: [features, sketches]
 ---
 
 # IModelDoc.EditSketchOrSingleSketchFeature
@@ -32,10 +18,3 @@ Obsolete. Superseded byIModelDoc2::EditSketchOrSingleSketchFeature.
 ```csharp
 void EditSketchOrSingleSketchFeature()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

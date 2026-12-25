@@ -1,30 +1,21 @@
 ---
 type: interface
 interface: IEnumLoops2
-inherits: null
-description: Allows access to a
-loops
-enumeration.
-member_count: 4
 docset: sldworksapi
-categories:
-  - core
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: false
+since_version: unknown
+categories: [core]
 ---
 
 # IEnumLoops2
 
-Allows access to a
-loops
-enumeration.
+Allows access to a loops enumeration.
 
-## Common Members
+## Remarks
 
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+For use in in-process DLLs only.
+
+## Accessors
+
+- `IEnumLoops2.Clone`
+- `IFace2.EnumLoops`

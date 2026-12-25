@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swExternalReferencesUpdateOutOfDateLinkedDesignTable_e
-description: Out-of-date external references linked design table options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swExternalReferencesUpdateOutOfDateLinkedDesignTable_e

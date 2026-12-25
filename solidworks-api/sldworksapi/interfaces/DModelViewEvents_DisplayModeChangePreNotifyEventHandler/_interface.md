@@ -1,15 +1,28 @@
 ---
-type: interface
+type: event
 interface: DModelViewEvents_DisplayModeChangePreNotifyEventHandler
-inherits: null
-description: Pre-notifies the user program when a model view display mode is about to be changed.
-member_count: 0
 docset: sldworksapi
-categories:
-  - ui
-common_members: []
+deprecated: false
+since_version: 2012 SP0
+categories: [ui]
 ---
 
 # DModelViewEvents_DisplayModeChangePreNotifyEventHandler
 
 Pre-notifies the user program when a model view display mode is about to be changed.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DModelViewEvents_DisplayModeChangePreNotifyEventHandler()
+```
+
+## Remarks
+
+This event occurs when the display mode is about to be changed using IModelDocExtension::DisplayMode.
+
+If developing a C++ application, use swViewDisplayModeChangePreNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later

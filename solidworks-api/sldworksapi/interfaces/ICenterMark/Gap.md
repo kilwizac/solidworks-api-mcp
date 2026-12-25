@@ -3,20 +3,11 @@ type: property
 interface: ICenterMark
 member: Gap
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - gap
-  - icentermark
-  - center
-  - mark
-  - double
-readonly: null
+since_version: 2016 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # ICenterMark.Gap
@@ -28,10 +19,11 @@ Gets or sets the gap between this center mark and extension line.
 ```csharp
 System.Double Gap {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Gap
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later

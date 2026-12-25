@@ -3,32 +3,10 @@ type: method
 interface: INote
 member: SetBalloonPadding
 returns: System.Boolean
-parameters:
-  -
-    name: Padding
-    type: System.Double
-    description: Balloon padding
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - INote.GetBalloonOptions
-  - INote.GetBalloonPadding
-keywords:
-  - balloons
-  - see
-  - also
-  - iballoonstack
-  - notes
-  - note
-  - inote
-  - setballoonpadding
-  - balloon
-  - padding
-  - double
-  - boolean
+since_version: 2018 SP0
+categories: [dimensions]
 ---
 
 # INote.SetBalloonPadding
@@ -38,11 +16,9 @@ Sets the padding for this balloon note.
 ## Signature
 
 ```csharp
-System.Boolean SetBalloonPadding( 
-   System.Double
-Padding
-)
+System.Boolean SetBalloonPadding(System.Double Padding)
 ```
+
 ## Parameters
 
 - `Padding` (System.Double): Balloon padding
@@ -53,13 +29,13 @@ True if padding is successfully set, false if not
 
 ## Remarks
 
-This method is valid only if
-INote::GetBalloonSize
-is set to
-swBalloonFit_e
-.swBF_Tightest.
+This method is valid only if INote::GetBalloonSize is set to swBalloonFit_e.swBF_Tightest.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## See Also
 
-- `INote.GetBalloonOptions`
 - `INote.GetBalloonPadding`
+- `INote.GetBalloonOptions`

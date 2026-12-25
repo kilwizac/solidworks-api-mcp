@@ -3,54 +3,10 @@ type: method
 interface: ISldWorks
 member: INewDocument2
 returns: ModelDoc2
-parameters:
-  -
-    name: TemplateName
-    type: System.String
-    description: Name of the template to use for creating the new document
-  -
-    name: PaperSize
-    type: System.Int32
-    description: Size of paper as defined in swDwgPaperSizes_e
-  -
-    name: Width
-    type: System.Double
-    description: Width of paper; used only when PaperSize is swDwgPapersUserDefined
-  -
-    name: Height
-    type: System.Double
-    description: Height of paper; used only when PaperSize is swDwgPapersUserDefined
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.GetDocumentTemplate
-  - ISldWorks.NewDocument
-keywords:
-  - document
-  - new
-  - inewdocument2
-  - isldworks
-  - sld
-  - works
-  - document2
-  - template
-  - name
-  - string
-  - paper
-  - size
-  - int32
-  - width
-  - double
-  - height
-  - model
-  - doc2
-  - access
-  - assembly
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.INewDocument2
@@ -60,20 +16,9 @@ Creates a new document based on the specified template.
 ## Signature
 
 ```csharp
-ModelDoc2 INewDocument2( 
-   System.String
-TemplateName
-,
-   System.Int32
-PaperSize
-,
-   System.Double
-Width
-,
-   System.Double
-Height
-)
+ModelDoc2 INewDocument2(System.String TemplateName, System.Int32 PaperSize, System.Double Width, System.Double Height)
 ```
+
 ## Parameters
 
 - `TemplateName` (System.String): Name of the template to use for creating the new document
@@ -87,16 +32,18 @@ Newly created document or NULL if the operation fails
 
 ## Remarks
 
-To get the default template filename, use
-ISldWorks::GetUserPreferenceStringValue
-:
-for parts: swDefaultTemplatePart
-for assemblies: swDefaultTemplateAssembly
-for drawings: swDefaultTemplateDrawing
+To get the default template filename, use ISldWorks::GetUserPreferenceStringValue:
+- for parts: swDefaultTemplatePart
+- for assemblies: swDefaultTemplateAssembly
+- for drawings: swDefaultTemplateDrawing
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Access Assembly (C++) (Access_Assembly_Example_CPlusPlus_COM.htm)
+- [Access Assembly (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Access_Assembly_Example_CPlusPlus_COM.htm)
 
 ## See Also
 

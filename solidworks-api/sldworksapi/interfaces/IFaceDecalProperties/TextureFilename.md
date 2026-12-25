@@ -3,25 +3,10 @@ type: property
 interface: IFaceDecalProperties
 member: TextureFilename
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-  - geometry
-  - ui
-related:
-  - IFaceDecalProperties.TextureFilenameID
-keywords:
-  - texturefilename
-  - ifacedecalproperties
-  - face
-  - decal
-  - properties
-  - texture
-  - filename
-  - string
+since_version: 2008 SP0
+categories: [file-io, geometry, ui]
 readonly: true
 ---
 
@@ -34,17 +19,18 @@ Gets the file name of the texture of the decal.
 ```csharp
 System.String TextureFilename {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Fully qualified path and file name of the texture
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- IFaceDecalProperties (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties)
+- [IFaceDecalProperties](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties.html)
 
 ## See Also
 

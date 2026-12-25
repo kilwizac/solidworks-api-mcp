@@ -3,34 +3,11 @@ type: property
 interface: IDisplayDimension
 member: Elevation
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.AutoJogOrdinate
-  - IDisplayDimension.DisplayAsChain
-  - IDisplayDimension.GetOrdinateDimensionArrowSize
-  - IDisplayDimension.GridBubble
-  - IDisplayDimension.Jogged
-  - IDisplayDimension.SetOrdinateDimensionArrowSize
-  - IModelDocExtension.AddOrdinateDimension
-keywords:
-  - ordinate
-  - dimensions
-  - dimension
-  - see
-  - also
-  - idimension
-  - elevation
-  - idisplaydimension
-  - display
-  - boolean
-  - symbol
-  - vba
-readonly: null
+since_version: 2005 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IDisplayDimension.Elevation
@@ -42,24 +19,25 @@ Gets or sets whether to display an elevation symbol, which is controlled by IDis
 ```csharp
 System.Boolean Elevation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to display elevation symbol, false to not
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- Display Elevation Symbol (VBA) (Display_Elevation_Symbol_Example_VB.htm)
+- [Display Elevation Symbol (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Elevation_Symbol_Example_VB.htm)
 
 ## See Also
 
+- `IDisplayDimension.Jogged`
+- `IDisplayDimension.GridBubble`
 - `IDisplayDimension.AutoJogOrdinate`
 - `IDisplayDimension.DisplayAsChain`
-- `IDisplayDimension.GetOrdinateDimensionArrowSize`
-- `IDisplayDimension.GridBubble`
-- `IDisplayDimension.Jogged`
-- `IDisplayDimension.SetOrdinateDimensionArrowSize`
 - `IModelDocExtension.AddOrdinateDimension`
+- `IDisplayDimension.GetOrdinateDimensionArrowSize`
+- `IDisplayDimension.SetOrdinateDimensionArrowSize`

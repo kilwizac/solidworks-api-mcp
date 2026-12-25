@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMITolPerUnitAreaType_e
-description: PMI tolerance per unit area types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swPMITolPerUnitAreaType_e

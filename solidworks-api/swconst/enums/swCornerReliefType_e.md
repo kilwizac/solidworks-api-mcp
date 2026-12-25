@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCornerReliefType_e
-description: Corner reliefs.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swCornerReliefType_e

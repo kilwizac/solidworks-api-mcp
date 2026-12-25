@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDisplayDimensionLeaderText_e
-description: Display dimension leaders and text placement.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swDisplayDimensionLeaderText_e

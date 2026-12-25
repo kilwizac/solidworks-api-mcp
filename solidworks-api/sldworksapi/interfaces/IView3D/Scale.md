@@ -3,20 +3,11 @@ type: property
 interface: IView3D
 member: Scale
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - scale
-  - iview3d
-  - view3
-  - double
-readonly: null
+since_version: 2015 SP0
+categories: [drawings, ui]
+readonly: false
 ---
 
 # IView3D.Scale
@@ -28,14 +19,15 @@ Gets or sets this 3D View's scale.
 ```csharp
 System.Double Scale {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Scale of this 3D View
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IView3D (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IView3D)
+- [IView3D](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IView3D.html)

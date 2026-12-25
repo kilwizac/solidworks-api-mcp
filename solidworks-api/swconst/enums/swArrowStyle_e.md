@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swArrowStyle_e
-description: Arrow styles.
-member_count: 13
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 13
+categories: [constants]
 ---
 
 # swArrowStyle_e

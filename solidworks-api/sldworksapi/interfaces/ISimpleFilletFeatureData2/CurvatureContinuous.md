@@ -3,29 +3,11 @@ type: property
 interface: ISimpleFilletFeatureData2
 member: CurvatureContinuous
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISimpleFilletFeatureData2.GetHoldLineCount
-  - ISimpleFilletFeatureData2.HelpPoint
-  - ISimpleFilletFeatureData2.HoldLines
-  - ISimpleFilletFeatureData2.IGetHoldLines
-  - ISimpleFilletFeatureData2.ISetHoldLines
-keywords:
-  - curvaturecontinuous
-  - isimplefilletfeaturedata2
-  - simple
-  - fillet
-  - feature
-  - data2
-  - curvature
-  - continuous
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ISimpleFilletFeatureData2.CurvatureContinuous
@@ -37,9 +19,6 @@ Gets or sets whether to create a smoother curvature between adjacent surfaces fo
 ```csharp
 System.Boolean CurvatureContinuous {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,18 +26,20 @@ True to make curvatures continuous, false to not
 
 ## Remarks
 
-This property overrides any
-ISimpleFilletFeatureData2::ConicTypeForCrossSectionProfile
-setting. Curvature continuous fillets are smoother than standard fillets because there is no jump in curvature at the boundary.
+This property overrides any ISimpleFilletFeatureData2::ConicTypeForCrossSectionProfile setting. Curvature continuous fillets are smoother than standard fillets because there is no jump in curvature at the boundary.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- ISimpleFilletFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimpleHoleFeatureData2)
+- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)
 
 ## See Also
 
 - `ISimpleFilletFeatureData2.GetHoldLineCount`
-- `ISimpleFilletFeatureData2.HelpPoint`
-- `ISimpleFilletFeatureData2.HoldLines`
 - `ISimpleFilletFeatureData2.IGetHoldLines`
 - `ISimpleFilletFeatureData2.ISetHoldLines`
+- `ISimpleFilletFeatureData2.HelpPoint`
+- `ISimpleFilletFeatureData2.HoldLines`

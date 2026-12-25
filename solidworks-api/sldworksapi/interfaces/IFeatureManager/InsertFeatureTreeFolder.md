@@ -3,22 +3,10 @@ type: method
 interface: IFeatureManager
 member: InsertFeatureTreeFolder
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - insertfeaturetreefolder
-  - ifeaturemanager
-  - feature
-  - manager
-  - insert
-  - tree
-  - folder
-  - boolean
+categories: [features]
 ---
 
 # IFeatureManager.InsertFeatureTreeFolder
@@ -30,10 +18,3 @@ Obsolete. Superseded by IFeatureManager::InsertFeatureTreeFolder2.
 ```csharp
 System.Boolean InsertFeatureTreeFolder()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

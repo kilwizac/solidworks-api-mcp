@@ -3,32 +3,10 @@ type: method
 interface: IModelDoc2
 member: ShowCosmeticThread
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.HideCosmeticThread
-keywords:
-  - cosmetic
-  - threads
-  - see
-  - also
-  - icosmeticthreadfeaturedata
-  - icthread
-  - interfaces
-  - show
-  - hide
-  - showcosmeticthread
-  - imodeldoc2
-  - model
-  - doc2
-  - thread
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ShowCosmeticThread
@@ -40,13 +18,10 @@ Shows the selected cosmetic thread.
 ```csharp
 void ShowCosmeticThread()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

@@ -3,35 +3,10 @@ type: property
 interface: IDrawingDoc
 member: Sheet
 returns: Sheet
-parameters:
-  -
-    name: Name
-    type: System.String
-    description: Name of sheet
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related: []
-keywords:
-  - drawing
-  - sheets
-  - see
-  - also
-  - isheet
-  - drawings
-  - idrawingdoc
-  - sheet
-  - doc
-  - name
-  - string
-  - multi
-  - vb
-  - net
-  - vba
+since_version: 2010 SP0
+categories: [core, drawings, ui]
 readonly: true
 ---
 
@@ -42,11 +17,9 @@ Gets the specified sheet.
 ## Signature
 
 ```csharp
-Sheet Sheet( 
-   System.String
-Name
-) {get;}
+Sheet Sheet(System.String Name) {get;}
 ```
+
 ## Parameters
 
 - `Name` (System.String): Name of sheet
@@ -55,8 +28,12 @@ Name
 
 Sheet
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Get Sheet in Multi-sheet Drawing (C#) (Get_Sheet_in_Multi-sheet_Drawing_Example_CSharp.htm)
-- Get Sheet in Multi-Sheet Drawing (VB.NET) (Get_Sheet_in_Multi-Sheet_Drawing_Example_VBNET.htm)
-- Get Sheet in Multi-sheet Drawing (VBA) (Get_Sheet_in_Multi-sheet_Drawing_Example_VB.htm)
+- [Get Sheet in Multi-sheet Drawing (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sheet_in_Multi-sheet_Drawing_Example_CSharp.htm)
+- [Get Sheet in Multi-Sheet Drawing (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sheet_in_Multi-Sheet_Drawing_Example_VBNET.htm)
+- [Get Sheet in Multi-sheet Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sheet_in_Multi-sheet_Drawing_Example_VB.htm)

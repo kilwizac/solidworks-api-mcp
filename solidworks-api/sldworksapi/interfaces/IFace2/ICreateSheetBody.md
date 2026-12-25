@@ -3,31 +3,10 @@ type: method
 interface: IFace2
 member: ICreateSheetBody
 returns: Body2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.DeleteFacesMakeSheetBodies
-  - IBody2.IDeleteFacesMakeSheetBodies
-  - IBody2.IDeleteFacesMakeSheetBodiesCount
-  - IFace2.CreateSheetBody
-  - IFace2.CreateSheetBodyByFaceExtension
-  - IFace2.ICreateSheetBodyByFaceExtension
-  - IModeler.CreateBodiesFromSheets2
-  - IModeler.ICreateBodiesFromSheets2
-keywords:
-  - sheet
-  - bodies
-  - icreatesheetbody
-  - iface2
-  - face2
-  - create
-  - body
-  - body2
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IFace2.ICreateSheetBody
@@ -39,9 +18,6 @@ Creates a sheet body from this face.
 ```csharp
 Body2 ICreateSheetBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,13 +27,17 @@ New sheet body
 
 A sheet body is a surface body.
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
-- `IBody2.DeleteFacesMakeSheetBodies`
-- `IBody2.IDeleteFacesMakeSheetBodies`
-- `IBody2.IDeleteFacesMakeSheetBodiesCount`
 - `IFace2.CreateSheetBody`
 - `IFace2.CreateSheetBodyByFaceExtension`
 - `IFace2.ICreateSheetBodyByFaceExtension`
+- `IBody2.DeleteFacesMakeSheetBodies`
+- `IBody2.IDeleteFacesMakeSheetBodies`
+- `IBody2.IDeleteFacesMakeSheetBodiesCount`
 - `IModeler.CreateBodiesFromSheets2`
 - `IModeler.ICreateBodiesFromSheets2`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHorizontalAutoSplitPlacementOfSplitTable_e
-description: Options for placement of the split table portion after a horizontal table split.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swHorizontalAutoSplitPlacementOfSplitTable_e

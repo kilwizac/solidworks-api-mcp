@@ -3,23 +3,11 @@ type: property
 interface: IDragOperator
 member: IgnoreComplexSurfaces
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - ignorecomplexsurfaces
-  - idragoperator
-  - drag
-  - operator
-  - ignore
-  - complex
-  - surfaces
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [assemblies]
+readonly: false
 ---
 
 # IDragOperator.IgnoreComplexSurfaces
@@ -31,10 +19,11 @@ Gets or sets whether complex surfaces are ignored.
 ```csharp
 System.Boolean IgnoreComplexSurfaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True ignores complex surfaces, false does not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

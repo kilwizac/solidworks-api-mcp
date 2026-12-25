@@ -3,25 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: FilletGussetEdges
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - filletgussetedges
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - fillet
-  - edges
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ISMGussetFeatureData.FilletGussetEdges
@@ -33,9 +19,6 @@ Gets or sets whether to fillet the edges of this gusset.
 ```csharp
 System.Boolean FilletGussetEdges {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,13 +26,14 @@ True to fillet the edges of this gusset, false to not
 
 ## Remarks
 
-This property is valid only if
-ISMGussetFeatureData::GussetType
-is set to 1.
-After setting this property, set
-ISMGussetFeatureData::EdgeFilletRadius
-.
+This property is valid only if ISMGussetFeatureData::GussetType is set to 1.
+
+After setting this property, set ISMGussetFeatureData::EdgeFilletRadius.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html)

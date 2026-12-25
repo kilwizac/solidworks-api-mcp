@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBBoxDescriptionApplyMethod_e
-description: Weldment bounding box apply to options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swBBoxDescriptionApplyMethod_e

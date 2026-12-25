@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: DensityOfHoles
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - densityofholes
-  - irendermaterial
-  - render
-  - material
-  - density
-  - holes
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.DensityOfHoles
@@ -30,10 +19,11 @@ Gets or sets the density of the holes of the mesh in corroded or eroded material
 ```csharp
 System.Double DensityOfHoles {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Density of the holes of the mesh in corroded or eroded materials
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

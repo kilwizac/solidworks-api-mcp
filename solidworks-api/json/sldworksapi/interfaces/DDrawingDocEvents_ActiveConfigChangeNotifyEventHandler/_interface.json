@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_ActiveConfigChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when the user is about to switch to a different configuration.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_ActiveConfigChangeNotifyEventHandler",
-  "description": "Pre-notifies the user program when the user is about to switch to a different configuration.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_ActiveConfigChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_ActiveConfigChangeNotifyEventHandler",
+ "description": "Pre-notifies the user program when the user is about to switch to a different configuration.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_ActiveConfigChangeNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingConfigChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

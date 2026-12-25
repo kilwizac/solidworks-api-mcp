@@ -3,22 +3,10 @@ type: method
 interface: ISketchPath
 member: GetConstraints
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchPath.GetConstraintsCount
-  - ISketchPath.IGetConstraints
-keywords:
-  - constraints
-  - getconstraints
-  - isketchpath
-  - sketch
-  - path
-  - object
+since_version: 2007 SP4
+categories: [sketches]
 ---
 
 # ISketchPath.GetConstraints
@@ -30,17 +18,18 @@ Gets the names of the constraints in this sketch path.
 ```csharp
 System.Object GetConstraints()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of the names of the sketch constraints
 
+## Availability
+
+SOLIDWORKS 2007 SP4 and later
+
 ## Examples
 
-- ISketchPath (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath)
+- [ISketchPath](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath.html)
 
 ## See Also
 

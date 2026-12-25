@@ -3,26 +3,11 @@ type: property
 interface: ILoftedBendsFeatureData
 member: FacetValue
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ILoftedBendsFeatureData.ReferToEndPoint
-keywords:
-  - facetvalue
-  - iloftedbendsfeaturedata
-  - lofted
-  - bends
-  - feature
-  - data
-  - facet
-  - value
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ILoftedBendsFeatureData.FacetValue
@@ -34,9 +19,6 @@ Gets or sets the value corresponding to ILoftedBendsFeatureData::FacetingOption.
 ```csharp
 System.Double FacetValue {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,13 +26,15 @@ Faceting option value
 
 ## Remarks
 
-This property is valid only if
-ILoftedBendsFeatureData::FormedMethod
-is false.
+This property is valid only if ILoftedBendsFeatureData::FormedMethod is false.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ILoftedBendsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILoftedBendsFeatureData)
+- [ILoftedBendsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ILoftedBendsFeatureData.html)
 
 ## See Also
 

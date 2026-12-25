@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IProjectionArrow",
-    "inherits": null,
-    "description": "Allows access to a projection arrow.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": [
-      "GetCoordinates",
-      "GetLabel",
-      "GetProjectedView",
-      "GetTextFormat",
-      "GetUseDocTextFormat",
-      "GetView",
-      "IGetCoordinates",
-      "IGetProjectedView"
-    ]
-  },
-  "title": "IProjectionArrow",
-  "description": "Allows access to a projection arrow.",
-  "common_members": [
-    "GetCoordinates",
-    "GetLabel",
-    "GetProjectedView",
-    "GetTextFormat",
-    "GetUseDocTextFormat",
-    "GetView",
-    "IGetCoordinates",
-    "IGetProjectedView"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IProjectionArrow",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "drawings"
   ]
+ },
+ "title": "IProjectionArrow",
+ "description": "Allows access to a projection arrow.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Arrow in Projected View (C#)",
+   "href": "Get_Arrow_in_Projected_View_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Arrow in Projected View (VB.NET)",
+   "href": "Get_Arrow_in_Projected_View_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Arrow in Projected View (VBA)",
+   "href": "Get_Arrow_in_Projected_View_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IView.GetProjectionArrow",
+  "IView.IGetProjectionArrow",
+  "IView.GetProjectionLines",
+  "IView.IGetProjectionLines"
+ ]
 }

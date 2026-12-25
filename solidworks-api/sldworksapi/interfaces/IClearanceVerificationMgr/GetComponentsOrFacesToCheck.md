@@ -3,23 +3,10 @@ type: method
 interface: IClearanceVerificationMgr
 member: GetComponentsOrFacesToCheck
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - getcomponentsorfacestocheck
-  - iclearanceverificationmgr
-  - clearance
-  - verification
-  - mgr
-  - components
-  - faces
-  - check
-  - object
+since_version: 2024 SP1
+categories: [geometry]
 ---
 
 # IClearanceVerificationMgr.GetComponentsOrFacesToCheck
@@ -31,14 +18,15 @@ Gets the components and/or faces for which to check clearance.
 ```csharp
 System.Object GetComponentsOrFacesToCheck()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of component s and/or face s
+Array of components and/or faces
+
+## Availability
+
+SOLIDWORKS 2024 SP1 and later
 
 ## Examples
 
-- IClearanceVerificationMgr (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr)
+- [IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)

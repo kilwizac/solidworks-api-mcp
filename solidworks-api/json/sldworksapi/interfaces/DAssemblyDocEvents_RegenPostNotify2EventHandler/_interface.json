@@ -1,17 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_RegenPostNotify2EventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when an assembly document is rebuilt.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_RegenPostNotify2EventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_RegenPostNotify2EventHandler",
+ "description": "Post-notifies the user program when an assembly document is rebuilt.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_RegenPostNotify2EventHandler(System.Object stopFeature)",
+ "parameters": [
+  {
+   "name": "stopFeature",
+   "type": "System.Object",
+   "description": "- If rolled back, the assembly feature below the rollback bar in the FeatureManager design tree\n\n- If rebuilt, Nothing or null"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyRegenPostNotify2 to register for this notification.\n\nUse DAssemblyDocEvents RegenNotifyEventHandler to fire an event before the assembly is about to be rebuilt.\n\nYou can also use IModelDoc2::GetUpdateStamp to determine when changes take place in this document.",
+ "examples": [
+  {
+   "title": "Fire Assembly Rebuild Events (C#)",
+   "href": "Regen_Post_Notify2_Event_Handler_Example_CSharp.htm"
   },
-  "title": "DAssemblyDocEvents_RegenPostNotify2EventHandler",
-  "description": "Post-notifies the user program when an assembly document is rebuilt.",
-  "common_members": []
+  {
+   "title": "Fire Assembly Rebuild Events (VB.NET)",
+   "href": "Regen_Post_Notify2_Event_Handler_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Assembly Rebuild Events (VBA)",
+   "href": "Regen_Post_Notify2_Event_Handler_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

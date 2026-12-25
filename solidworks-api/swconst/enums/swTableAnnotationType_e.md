@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTableAnnotationType_e
-description: Table annotation types.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swTableAnnotationType_e

@@ -1,15 +1,32 @@
 ---
-type: interface
+type: event
 interface: DDrawingDocEvents_DestroyNotify2EventHandler
-inherits: null
-description: Pre-notifies the user program when a drawing document is about to be destroyed.
-member_count: 0
 docset: sldworksapi
-categories:
-  - drawings
-common_members: []
+deprecated: false
+since_version: 2009 SP0
+categories: [drawings]
 ---
 
 # DDrawingDocEvents_DestroyNotify2EventHandler
 
 Pre-notifies the user program when a drawing document is about to be destroyed.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DDrawingDocEvents_DestroyNotify2EventHandler(System.Int32 DestroyType)
+```
+
+## Parameters
+
+- `DestroyType` (System.Int32): Value as defined by swDestroyNotifyType_e
+
+## Remarks
+
+The DestroyType argument indicates whether the drawing is being removed from memory (swDestroyNotifyDestroy) or if it remains open due to an outside reference (swDestroyNotifyHidden).
+
+If developing a C++ application, use swDrawingDestroyNotify2 to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

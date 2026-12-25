@@ -3,27 +3,11 @@ type: property
 interface: ISweptFlangeFeatureData
 member: UseMaterialSheetMetalParameters
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - usematerialsheetmetalparameters
-  - isweptflangefeaturedata
-  - swept
-  - flange
-  - feature
-  - data
-  - use
-  - material
-  - sheet
-  - metal
-  - parameters
-  - boolean
-readonly: null
+since_version: 2021 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISweptFlangeFeatureData.UseMaterialSheetMetalParameters
@@ -35,9 +19,6 @@ Gets or sets whether to use the material sheet metal parameters in this swept fl
 ```csharp
 System.Boolean UseMaterialSheetMetalParameters {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,12 +27,16 @@ True to use the material sheet metal parameters, false to not
 ## Remarks
 
 This property is valid only:
-when not creating the swept flange on an existing sheet metal feature,
+- when not creating the swept flange on an existing sheet metal feature,
+
 - and -
-when
-ISweptFlangeFeatureData::UseGaugeTable
-is false.
+
+- when ISweptFlangeFeatureData::UseGaugeTable is false.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- ISweptFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweptFlangeFeatureData)
+- [ISweptFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweptFlangeFeatureData.html)

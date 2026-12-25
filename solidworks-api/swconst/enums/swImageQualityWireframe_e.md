@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImageQualityWireframe_e
-description: Quality of wireframe display output.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swImageQualityWireframe_e

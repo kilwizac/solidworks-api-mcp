@@ -1,34 +1,32 @@
 ---
 type: interface
 interface: IHoleSeriesFeatureData2
-inherits: null
-description: Allows access to the data that defines a hole series feature.
-member_count: 27
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BoltDiameter
-  - BoltHeadDiameter
-  - EndFace
-  - FastenerBottomHoleType
-  - FastenerDefaultUnits
-  - FastenerHoleCount
-  - FastenerTopHoleType
+deprecated: false
+since_version: 2014 SP0
+categories: [features]
 ---
 
 # IHoleSeriesFeatureData2
 
 Allows access to the data that defines a hole series feature.
 
-## Common Members
+## Availability
 
-- `AccessSelections`
-- `BoltDiameter`
-- `BoltHeadDiameter`
-- `EndFace`
-- `FastenerBottomHoleType`
-- `FastenerDefaultUnits`
-- `FastenerHoleCount`
-- `FastenerTopHoleType`
+SOLIDWORKS 2014 SP0 and later
+
+## Examples
+
+- [Get Hole Series Information (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Hole_Series_Information_Example_VB.htm)
+- [Get Hole Series Information (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Hole_Series_Information_Example_VBNET.htm)
+- [Get Hole Series Information (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Hole_Series_Information_Example_CSharp.htm)
+
+## See Also
+
+- `IFeature.ModifyDefinition`
+- `IFeature.IModifyDefinition2`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

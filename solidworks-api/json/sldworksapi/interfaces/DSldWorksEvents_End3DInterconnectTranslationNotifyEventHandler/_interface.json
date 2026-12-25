@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_End3DInterconnectTranslationNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when the SOLIDWORKS application is finished importing or exporting a third-party native CAD file.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_End3DInterconnectTranslationNotifyEventHandler",
-  "description": "Notifies the user program when the SOLIDWORKS application is finished importing or exporting a third-party native CAD file.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_End3DInterconnectTranslationNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2020 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_End3DInterconnectTranslationNotifyEventHandler",
+ "description": "Notifies the user program when the SOLIDWORKS application is finished importing or exporting a third-party native CAD file.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_End3DInterconnectTranslationNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Name of imported or exported third-party native CAD file"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppEnd3DInterconnectTranslationNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "IImport3DInterconnectData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IImport3DInterconnectData.html"
+  }
+ ],
+ "related": []
 }

@@ -1,59 +1,34 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ICommandManager",
-    "member": "CommandTabs",
-    "returns": "System.Object",
-    "parameters": [
-      {
-        "name": "DocumentType",
-        "type": "System.Int32",
-        "description": "Document type as defined in swDocumentTypes_e"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [
-      "ICommandManager.AddCommandTab",
-      "ICommandManager.GetCommandTab",
-      "ICommandManager.GetCommandTabCount",
-      "ICommandManager.IGetCommandTabs",
-      "ICommandManager.RemoveCommandTab"
-    ],
-    "keywords": [
-      "commandtabs",
-      "icommandmanager",
-      "command",
-      "manager",
-      "tabs",
-      "document",
-      "type",
-      "int32",
-      "object"
-    ]
-  },
-  "title": "ICommandManager.CommandTabs",
-  "description": "Gets all of the add-in CommandManager tabs for the specified document type.",
-  "signature": "System.Object CommandTabs( \n   System.Int32\nDocumentType\n)",
-  "parameters": [
-    {
-      "name": "DocumentType",
-      "type": "System.Int32",
-      "description": "Document type as defined in swDocumentTypes_e"
-    }
-  ],
-  "returns": "Array of CommandManager tabs",
-  "remarks": "To activate and query native SOLIDWORKS CommandManager tabs, call\nIModelDocExtension::GetCommandTabs\n.",
-  "examples": [],
-  "related": [
-    "ICommandManager.AddCommandTab",
-    "ICommandManager.GetCommandTab",
-    "ICommandManager.GetCommandTabCount",
-    "ICommandManager.IGetCommandTabs",
-    "ICommandManager.RemoveCommandTab"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ICommandManager",
+  "member": "CommandTabs",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "ICommandManager.CommandTabs",
+ "description": "Gets all of the add-in CommandManager tabs for the specified document type.",
+ "signature": "System.Object CommandTabs(System.Int32 DocumentType)",
+ "parameters": [
+  {
+   "name": "DocumentType",
+   "type": "System.Int32",
+   "description": "Document type as defined in swDocumentTypes_e"
+  }
+ ],
+ "returns": "Array of CommandManager tabs",
+ "remarks": "To activate and query native SOLIDWORKS CommandManager tabs, call IModelDocExtension::GetCommandTabs.",
+ "examples": [],
+ "related": [
+  "ICommandManager.IGetCommandTabs",
+  "ICommandManager.GetCommandTab",
+  "ICommandManager.AddCommandTab",
+  "ICommandManager.RemoveCommandTab",
+  "ICommandManager.GetCommandTabCount"
+ ]
 }

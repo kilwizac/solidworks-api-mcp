@@ -3,24 +3,11 @@ type: property
 interface: ICosmeticWeldBeadFolder
 member: NumberOfWeldPasses
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - numberofweldpasses
-  - icosmeticweldbeadfolder
-  - cosmetic
-  - weld
-  - bead
-  - folder
-  - number
-  - passes
-  - int32
-readonly: null
+since_version: 2013 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICosmeticWeldBeadFolder.NumberOfWeldPasses
@@ -32,14 +19,15 @@ Gets or sets the number of weld passes required to deposit the correct amount of
 ```csharp
 System.Int32 NumberOfWeldPasses {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of weld passes
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## Examples
 
-- ICosmeticWeldBeadFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFolder)
+- [ICosmeticWeldBeadFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFolder.html)

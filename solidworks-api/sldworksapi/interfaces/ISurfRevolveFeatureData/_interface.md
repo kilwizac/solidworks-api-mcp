@@ -1,32 +1,27 @@
 ---
 type: interface
 interface: ISurfRevolveFeatureData
-inherits: null
-description: Allows access to a surface revolve feature.
-member_count: 7
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - GetRevolutionAngle
-  - IAccessSelections
-  - ReleaseSelectionAccess
-  - ReverseDirection
-  - SetRevolutionAngle
-  - Type
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ISurfRevolveFeatureData
 
 Allows access to a surface revolve feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `GetRevolutionAngle`
-- `IAccessSelections`
-- `ReleaseSelectionAccess`
-- `ReverseDirection`
-- `SetRevolutionAngle`
-- `Type`
+- [Get Data for Surface Revolve Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Surface_Revolve_Feature_Example_VB.htm)
+- [Get Data for Surface Revolve Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Surface_Revolve_Feature_Example_VBNET.htm)
+- [Get Data for Surface Revolve Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Surface_Revolve_Feature_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertRevolvedRefSurface`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

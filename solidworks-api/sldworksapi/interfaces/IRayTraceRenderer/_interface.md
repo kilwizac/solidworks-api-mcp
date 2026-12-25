@@ -1,32 +1,27 @@
 ---
 type: interface
 interface: IRayTraceRenderer
-inherits: null
-description: Allows access to ray-trace rendering engines.
-member_count: 7
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - AbortFinalRender
-  - CloseFinalRenderWindow
-  - CloseRayTraceRender
-  - DisplayPreviewWindow
-  - InvokeFinalRender
-  - RayTraceRendererOptions
-  - RenderToFile
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IRayTraceRenderer
 
 Allows access to ray-trace rendering engines.
 
-## Common Members
+## Examples
 
-- `AbortFinalRender`
-- `CloseFinalRenderWindow`
-- `CloseRayTraceRender`
-- `DisplayPreviewWindow`
-- `InvokeFinalRender`
-- `RayTraceRendererOptions`
-- `RenderToFile`
+- [Render Model (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_CSharp.htm)
+- [Render Model (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VBNET.htm)
+- [Render Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VB.htm)
+
+## See Also
+
+- `IRayTraceRendererOptions`
+
+## Accessors
+
+- `ISldWorks.GetRayTraceRenderer`
+- `ISldWorks.IGetRayTraceRenderer`

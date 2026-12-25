@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPersistReferencedObjectStates_e
-description: Object codes for objects' persistent reference IDs. Bitmask.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPersistReferencedObjectStates_e

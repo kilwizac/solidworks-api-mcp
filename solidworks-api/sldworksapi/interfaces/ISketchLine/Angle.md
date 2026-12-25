@@ -3,23 +3,11 @@ type: property
 interface: ISketchLine
 member: Angle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - angle
-  - isketchline
-  - sketch
-  - line
-  - double
-  - make
-  - infinite
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchLine.Angle
@@ -31,9 +19,6 @@ Gets or sets the angle of the line.
 ```csharp
 System.Double Angle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,6 +28,10 @@ Angle in radians
 
 This property does not support lines in 3D sketches.
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Make Line Infinite (VBA) (Make_Line_Infinite_Example_VB.htm)
+- [Make Line Infinite (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Make_Line_Infinite_Example_VB.htm)

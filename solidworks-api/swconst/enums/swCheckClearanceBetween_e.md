@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCheckClearanceBetween_e
-description: Between options for clearance verification.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCheckClearanceBetween_e

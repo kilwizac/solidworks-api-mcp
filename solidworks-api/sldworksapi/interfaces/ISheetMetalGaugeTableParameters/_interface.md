@@ -1,34 +1,29 @@
 ---
 type: interface
 interface: ISheetMetalGaugeTableParameters
-inherits: null
-description: Allows access to sheet metal gauge table parameters.
-member_count: 16
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - GetAvailableGaugeNumbers
-  - GetAvailableRadii
-  - GetCurrentGaugeNumber
-  - GetCurrentRadius
-  - GetGaugeNumberCount
-  - GetGaugeTablePath
-  - GetRadiiCount
-  - GetThickness
+deprecated: false
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # ISheetMetalGaugeTableParameters
 
 Allows access to sheet metal gauge table parameters.
 
-## Common Members
+## Remarks
 
-- `GetAvailableGaugeNumbers`
-- `GetAvailableRadii`
-- `GetCurrentGaugeNumber`
-- `GetCurrentRadius`
-- `GetGaugeNumberCount`
-- `GetGaugeTablePath`
-- `GetRadiiCount`
-- `GetThickness`
+For more information about sheet metal gauge tables, read the SOLIDWORKS Help > Sheet Metal > Sheet Metal Parts > Sheet Metal Gauge Tables topic.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
+## Examples
+
+- [Create Swept Flange Using Gauge Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Swept_Flange_Using_Gauge_Table_Example_CSharp.htm)
+- [Create Swept Flange Using Gauge Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Swept_Flange_Using_Gauge_Table_Example_VBNET.htm)
+
+## Accessors
+
+- `ISweptFlangeFeatureData.GetGaugeTableParameters`

@@ -3,25 +3,11 @@ type: property
 interface: IFlyoutGroup
 member: SmallIconList
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - ui
-related:
-  - IFlyoutGroup.AddCommandItem
-  - IFlyoutGroup.ReplaceCommandItem
-keywords:
-  - smalliconlist
-  - iflyoutgroup
-  - flyout
-  - group
-  - small
-  - icon
-  - list
-  - string
-readonly: null
+since_version: 2011 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IFlyoutGroup.SmallIconList
@@ -33,13 +19,14 @@ Obsolete. Superseded by IFlyoutGroup::IconList.
 ```csharp
 System.String SmallIconList {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Path to the bitmap or PNG containing all of the small button and separator images for this flyout
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## See Also
 

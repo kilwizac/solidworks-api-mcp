@@ -3,23 +3,10 @@ type: method
 interface: IDisplayData
 member: GetParabolaCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-related:
-  - IDisplayData.GetParabolaAtIndex
-  - IDisplayData.IGetParabolaAtIndex
-keywords:
-  - getparabolacount
-  - idisplaydata
-  - display
-  - data
-  - parabola
-  - count
-  - int32
+categories: [documents]
 ---
 
 # IDisplayData.GetParabolaCount
@@ -31,9 +18,6 @@ Gets the number of parabolas.
 ```csharp
 System.Int32 GetParabolaCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

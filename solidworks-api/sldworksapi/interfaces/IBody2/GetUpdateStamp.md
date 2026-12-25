@@ -3,24 +3,10 @@ type: method
 interface: IBody2
 member: GetUpdateStamp
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - bodies
-  - see
-  - also
-  - ibody2
-  - update
-  - stamp
-  - getupdatestamp
-  - body2
-  - int32
+since_version: 2009 SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.GetUpdateStamp
@@ -32,9 +18,6 @@ Gets the update stamp for the body as of the last rebuild.
 ```csharp
 System.Int32 GetUpdateStamp()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,3 +26,7 @@ Update stamp
 ## Remarks
 
 The update stamp is not changed if the features contributing to the body geometry have not been rebuilt.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

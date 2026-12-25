@@ -3,22 +3,10 @@ type: method
 interface: IProfileGroupFolder
 member: GetSketch
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - getsketch
-  - iprofilegroupfolder
-  - profile
-  - group
-  - folder
-  - sketch
-  - object
+since_version: 2022 SP0
+categories: [features, sketches]
 ---
 
 # IProfileGroupFolder.GetSketch
@@ -30,10 +18,11 @@ Gets the profile sketch.
 ```csharp
 System.Object GetSketch()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 ISketch
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

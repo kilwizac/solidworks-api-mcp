@@ -1,38 +1,28 @@
 ---
 type: interface
 interface: ICommandManager
-inherits: null
-description: Allows add-in applications to add and remove
-CommandGroups
-(menus and toolbars) to the CommandManager.
-member_count: 24
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - AddCommandTab
-  - AddContextMenu
-  - CommandTabs
-  - CreateCommandGroup
-  - CreateCommandGroup2
-  - CreateFlyoutGroup
-  - CreateFlyoutGroup2
-  - GetCommandGroup
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # ICommandManager
 
-Allows add-in applications to add and remove
-CommandGroups
-(menus and toolbars) to the CommandManager.
+Allows add-in applications to add and remove CommandGroups (menus and toolbars) to the CommandManager.
 
-## Common Members
+## Remarks
 
-- `AddCommandTab`
-- `AddContextMenu`
-- `CommandTabs`
-- `CreateCommandGroup`
-- `CreateCommandGroup2`
-- `CreateFlyoutGroup`
-- `CreateFlyoutGroup2`
-- `GetCommandGroup`
+Only one CommandManager can exist in an add-in application.
+
+See CommandManager and CommandGroups to learn how to create a CommandManager and add and remove CommandGroups.
+
+## Examples
+
+- [Create Flyouts in the CommandManager (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Flyouts_in_the_CommandManager_Example_CSharp.htm)
+- [Create Flyouts in the CommandManager (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Flyouts_in_the_CommandManager_Example_VBNET.htm)
+- [Create Submenus in the CommandManager (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Submenus_in_the_CommandManager_Example_CSharp.htm)
+
+## Accessors
+
+- `ISldWorks.GetCommandManager`

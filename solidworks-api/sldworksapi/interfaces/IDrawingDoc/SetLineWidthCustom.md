@@ -3,39 +3,10 @@ type: method
 interface: IDrawingDoc
 member: SetLineWidthCustom
 returns: void
-parameters:
-  -
-    name: Width
-    type: System.Double
-    description: Custom width for the line in meters
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related:
-  - IDrawingDoc.SetLineColor
-  - IDrawingDoc.SetLineStyle
-  - IDrawingDoc.SetLineWidth
-keywords:
-  - lines
-  - drawings
-  - see
-  - also
-  - idrawingdoc
-  - widths
-  - sketch
-  - entities
-  - setlinewidthcustom
-  - drawing
-  - doc
-  - line
-  - width
-  - custom
-  - double
-  - void
+since_version: 2009 SP0
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.SetLineWidthCustom
@@ -45,21 +16,19 @@ Sets the line thickness to the specified custom width for a selected edge or ske
 ## Signature
 
 ```csharp
-void SetLineWidthCustom( 
-   System.Double
-Width
-)
+void SetLineWidthCustom(System.Double Width)
 ```
+
 ## Parameters
 
 - `Width` (System.Double): Custom width for the line in meters
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 
-- `IDrawingDoc.SetLineColor`
 - `IDrawingDoc.SetLineStyle`
 - `IDrawingDoc.SetLineWidth`
+- `IDrawingDoc.SetLineColor`

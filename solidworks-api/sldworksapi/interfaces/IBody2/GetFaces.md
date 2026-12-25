@@ -3,30 +3,10 @@ type: method
 interface: IBody2
 member: GetFaces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.GetFaceCount
-  - IBody2.GetFirstFace
-  - IBody2.IGetFaces
-  - IBody2.IGetFirstFace
-keywords:
-  - face
-  - see
-  - also
-  - iface2
-  - body
-  - bodies
-  - ibody2
-  - faces
-  - getfaces
-  - body2
-  - object
+since_version: 2008 SP1
+categories: [documents, geometry]
 ---
 
 # IBody2.GetFaces
@@ -38,9 +18,6 @@ Gets all of the faces on the body.
 ```csharp
 System.Object GetFaces()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,15 +25,15 @@ Array of faces on the body
 
 ## Remarks
 
-You can use this method instead of using
-IBody2::GetFirstFace
-and
-IFace2::GetNextFace
-to get all of the faces on a body.
+You can use this method instead of using IBody2::GetFirstFace and IFace2::GetNextFace to get all of the faces on a body.
+
+## Availability
+
+SOLIDWORKS 2008 SP1 and later
 
 ## See Also
 
-- `IBody2.GetFaceCount`
-- `IBody2.GetFirstFace`
 - `IBody2.IGetFaces`
+- `IBody2.GetFaceCount`
 - `IBody2.IGetFirstFace`
+- `IBody2.GetFirstFace`

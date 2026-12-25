@@ -3,26 +3,10 @@ type: method
 interface: IColorTable
 member: GetBasicColorCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IColorTable.GetBasicColors
-  - IColorTable.GetCount
-  - IColorTable.GetCustomColorCount
-  - IColorTable.GetStandardCount
-  - IColorTable.IGetBasicColors
-keywords:
-  - getbasiccolorcount
-  - icolortable
-  - color
-  - table
-  - basic
-  - count
-  - int32
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IColorTable.GetBasicColorCount
@@ -34,9 +18,6 @@ Gets the number of basic colors defined in the color table.
 ```csharp
 System.Int32 GetBasicColorCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,14 +25,16 @@ Number of basic colors
 
 ## Remarks
 
-Call this method before calling
-IColorTable::IGetBasicColors
-to determine the size of the array for that method.
+Call this method before calling IColorTable::IGetBasicColors to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 
+- `IColorTable.IGetBasicColors`
 - `IColorTable.GetBasicColors`
 - `IColorTable.GetCount`
 - `IColorTable.GetCustomColorCount`
 - `IColorTable.GetStandardCount`
-- `IColorTable.IGetBasicColors`

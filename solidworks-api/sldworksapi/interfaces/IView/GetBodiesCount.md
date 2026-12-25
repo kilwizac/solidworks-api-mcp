@@ -3,33 +3,10 @@ type: method
 interface: IView
 member: GetBodiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IBody2
-  - IView.Bodies
-  - IView.IGetBodies
-  - IView.ISetBodies
-keywords:
-  - bodies
-  - see
-  - also
-  - ibody2
-  - views
-  - view
-  - iview
-  - getbodiescount
-  - count
-  - int32
-  - body
-  - vb
-  - net
-  - vba
+since_version: 2010 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetBodiesCount
@@ -41,23 +18,24 @@ Gets the number of bodies of a multibody part in the drawing view.
 ```csharp
 System.Int32 GetBodiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of bodies of a multibody part in the view
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Set Body for View (C#) (Set_Body_for_View_Example_CSharp.htm)
-- Set Body for View (VB.NET) (Set_Body_for_View_Example_VBNET.htm)
-- Set Body for View (VBA) (Set_Body_for_View_Example_VB.htm)
+- [Set Body for View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Body_for_View_Example_CSharp.htm)
+- [Set Body for View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Body_for_View_Example_VBNET.htm)
+- [Set Body for View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Body_for_View_Example_VB.htm)
 
 ## See Also
 
 - `IBody2`
-- `IView.Bodies`
 - `IView.IGetBodies`
 - `IView.ISetBodies`
+- `IView.Bodies`

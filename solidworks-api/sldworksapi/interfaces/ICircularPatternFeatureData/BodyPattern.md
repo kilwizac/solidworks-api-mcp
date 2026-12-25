@@ -3,31 +3,11 @@ type: property
 interface: ICircularPatternFeatureData
 member: BodyPattern
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ICircularPatternFeatureData.IGetPatternBodyArray
-  - ICircularPatternFeatureData.IGetPatternFaceArray
-  - ICircularPatternFeatureData.IGetPatternFeatureArray
-  - ICircularPatternFeatureData.ISetPatternBodyArray
-  - ICircularPatternFeatureData.ISetPatternFaceArray
-  - ICircularPatternFeatureData.ISetPatternFeatureArray
-  - ICircularPatternFeatureData.PatternElement
-keywords:
-  - bodypattern
-  - icircularpatternfeaturedata
-  - circular
-  - pattern
-  - feature
-  - data
-  - body
-  - boolean
-readonly: null
+since_version: 2015 SP4
+categories: [features, geometry]
+readonly: false
 ---
 
 # ICircularPatternFeatureData.BodyPattern
@@ -39,9 +19,6 @@ Gets or sets whether to base this circular pattern feature on bodies and structu
 ```csharp
 System.Boolean BodyPattern {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,26 +27,21 @@ True for bodies and structure systems, false for features and faces
 ## Remarks
 
 If this property is:
-True, use
-ICircularPatternFeatureData::PatternBodyArray
-to specify the bodies to pattern and
-ICircularPatternFeatureData::StructureSystemToPatternArray
-to specify the structure systems to pattern.
-False, use
-ICircularPatternFeatureData::PatternFaceArray
-or
-ICircularPatternFeatureData::PatternFeatureArray
-to specify the face or feature to pattern.
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+- True, use ICircularPatternFeatureData::PatternBodyArray to specify the bodies to pattern and ICircularPatternFeatureData::StructureSystemToPatternArray to specify the structure systems to pattern.
+- False, use ICircularPatternFeatureData::PatternFaceArray or ICircularPatternFeatureData::PatternFeatureArray to specify the face or feature to pattern.
+
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2015 SP4 and later
 
 ## See Also
 
+- `ICircularPatternFeatureData.PatternElement`
 - `ICircularPatternFeatureData.IGetPatternBodyArray`
 - `ICircularPatternFeatureData.IGetPatternFaceArray`
 - `ICircularPatternFeatureData.IGetPatternFeatureArray`
 - `ICircularPatternFeatureData.ISetPatternBodyArray`
 - `ICircularPatternFeatureData.ISetPatternFaceArray`
 - `ICircularPatternFeatureData.ISetPatternFeatureArray`
-- `ICircularPatternFeatureData.PatternElement`

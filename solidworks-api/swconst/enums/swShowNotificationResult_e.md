@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swShowNotificationResult_e
-description: User notification display return values.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swShowNotificationResult_e

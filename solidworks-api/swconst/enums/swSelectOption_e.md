@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSelectOption_e
-description: Selection options. Bitmask.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSelectOption_e

@@ -3,20 +3,11 @@ type: property
 interface: IDSPBRMaterial
 member: Specular
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - specular
-  - idspbrmaterial
-  - idspbr
-  - material
-  - double
-readonly: null
+since_version: 2026 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDSPBRMaterial.Specular
@@ -28,9 +19,6 @@ Gets or sets the intensity of the light surface for illuminating the appearance.
 ```csharp
 System.Double Specular {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,8 +27,12 @@ None.
 ## Remarks
 
 This property depends on the position of the light source and the position of the viewer. Increasing specular makes the material appear shinier.
+
 For more information about this property:
-Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Specular" in the pop up. Click
-Next result
-repeatedly.
-Search for "Specular in materials science" on the web.
+- Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Specular" in the pop up. Click Next result repeatedly.
+
+- Search for "Specular in materials science" on the web.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

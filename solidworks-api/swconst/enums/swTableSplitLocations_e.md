@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTableSplitLocations_e
-description: Table split locations.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swTableSplitLocations_e

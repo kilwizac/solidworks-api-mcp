@@ -3,25 +3,11 @@ type: property
 interface: IConvertSolidFeatureData
 member: RipSketches
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - ripsketches
-  - iconvertsolidfeaturedata
-  - convert
-  - solid
-  - feature
-  - data
-  - rip
-  - sketches
-  - object
-readonly: null
+since_version: 2025 SP2
+categories: [features, sketches]
+readonly: false
 ---
 
 # IConvertSolidFeatureData.RipSketches
@@ -33,10 +19,11 @@ Gets or sets the sketches to use to define required rips in this convert solid f
 ```csharp
 System.Object RipSketches {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of rip sketch es
+Array of rip sketches
+
+## Availability
+
+SOLIDWORKS 2025 SP2 and later

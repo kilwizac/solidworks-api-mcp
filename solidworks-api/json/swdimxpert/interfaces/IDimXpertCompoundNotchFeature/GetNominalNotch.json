@@ -1,0 +1,87 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertCompoundNotchFeature",
+  "member": "GetNominalNotch",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IDimXpertCompoundNotchFeature.GetNominalNotch",
+ "description": "Gets various attributes for this DimXpert compound notch.",
+ "signature": "System.Boolean GetNominalNotch(out System.Double Width, out System.Double Length, out System.Double X, out System.Double Y, out System.Double Z, out System.Double I, out System.Double J, out System.Double K, out System.Double LongitudeI, out System.Double LongitudeJ, out System.Double LongitudeK)",
+ "parameters": [
+  {
+   "name": "Width",
+   "type": "System.Double",
+   "description": "Width of the notch"
+  },
+  {
+   "name": "Length",
+   "type": "System.Double",
+   "description": "Length of the notch"
+  },
+  {
+   "name": "X",
+   "type": "System.Double",
+   "description": "X-coordinate of the notch"
+  },
+  {
+   "name": "Y",
+   "type": "System.Double",
+   "description": "Y-coordinate of the notch"
+  },
+  {
+   "name": "Z",
+   "type": "System.Double",
+   "description": "Z-coordinate of the notch"
+  },
+  {
+   "name": "I",
+   "type": "System.Double",
+   "description": "I component of the direction vector of the notch"
+  },
+  {
+   "name": "J",
+   "type": "System.Double",
+   "description": "J component of the direction vector of the notch"
+  },
+  {
+   "name": "K",
+   "type": "System.Double",
+   "description": "K component of the direction vector of the notch"
+  },
+  {
+   "name": "LongitudeI",
+   "type": "System.Double",
+   "description": "I component of the longitudinal unit vector of the notch"
+  },
+  {
+   "name": "LongitudeJ",
+   "type": "System.Double",
+   "description": "J component of the longitudinal unit vector of the notch"
+  },
+  {
+   "name": "LongitudeK",
+   "type": "System.Double",
+   "description": "K component of the longitudinal unit vector of the notch"
+  }
+ ],
+ "returns": "True if method call is successful; false otherwise",
+ "remarks": "The longitudinal i, j, and k component vectors indicate the direction of a notch's length with respect to its part axes. For example, if the length of a notch goes along the y-axis of the part, its longitudinal vector is (0, 1, 0).",
+ "examples": [
+  {
+   "title": "Get More DimXpert Feature Examples (VBA)",
+   "href": "Get_DimXpert_Feature2_Example_VB.htm"
+  },
+  {
+   "title": "Get More DimXpert Feature Examples (VB.NET)",
+   "href": "Get_DimXpert_Feature2_Example_VBNET.htm"
+  }
+ ],
+ "related": []
+}

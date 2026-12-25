@@ -1,47 +1,29 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IEdgeFlangeFeatureData",
-    "member": "ReverseOffset",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [
-      "IEdgeFlangeFeatureData.OffsetDimType",
-      "IEdgeFlangeFeatureData.OffsetDistance",
-      "IEdgeFlangeFeatureData.OffsetReference",
-      "IEdgeFlangeFeatureData.OffsetType"
-    ],
-    "keywords": [
-      "reverseoffset",
-      "iedgeflangefeaturedata",
-      "edge",
-      "flange",
-      "feature",
-      "data",
-      "reverse",
-      "offset",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "IEdgeFlangeFeatureData.ReverseOffset",
-  "description": "Gets or sets whether to flip the flange length for this edge flange.",
-  "signature": "System.Boolean ReverseOffset {get; set;}",
-  "parameters": [],
-  "returns": "True flips the flange length, false does not (default)",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "IEdgeFlangeFeatureData.OffsetDimType",
-    "IEdgeFlangeFeatureData.OffsetDistance",
-    "IEdgeFlangeFeatureData.OffsetReference",
-    "IEdgeFlangeFeatureData.OffsetType"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "IEdgeFlangeFeatureData",
+  "member": "ReverseOffset",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP2",
+  "categories": [
+   "features",
+   "geometry"
+  ],
+  "readonly": false
+ },
+ "title": "IEdgeFlangeFeatureData.ReverseOffset",
+ "description": "Gets or sets whether to flip the flange length for this edge flange.",
+ "signature": "System.Boolean ReverseOffset {get; set;}",
+ "parameters": [],
+ "returns": "True flips the flange length, false does not (default)",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "IEdgeFlangeFeatureData.OffsetDimType",
+  "IEdgeFlangeFeatureData.OffsetDistance",
+  "IEdgeFlangeFeatureData.OffsetReference",
+  "IEdgeFlangeFeatureData.OffsetType"
+ ]
 }

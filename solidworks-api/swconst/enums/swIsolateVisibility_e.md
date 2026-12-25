@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swIsolateVisibility_e
-description: Isolate component options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swIsolateVisibility_e

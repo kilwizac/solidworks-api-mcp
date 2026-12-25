@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimXpertDisplayHoleDimensionType_e
-description: Dimension types for DimXpert holes.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDimXpertDisplayHoleDimensionType_e

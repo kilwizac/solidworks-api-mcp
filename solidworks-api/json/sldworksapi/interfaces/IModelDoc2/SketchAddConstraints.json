@@ -1,97 +1,54 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IModelDoc2",
-    "member": "SketchAddConstraints",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "IdStr",
-        "type": "System.String",
-        "description": "Constraint (see Remarks )"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "documents",
-      "sketches",
-      "ui"
-    ],
-    "related": [
-      "IModelDoc2.SkToolsAutoConstr",
-      "IModelDoc2.SketchConstrainCoincident",
-      "IModelDoc2.SketchConstrainConcentric",
-      "IModelDoc2.SketchConstrainParallel",
-      "IModelDoc2.SketchConstrainPerp",
-      "IModelDoc2.SketchConstrainTangent",
-      "IModelDoc2.SketchConstraintsDel",
-      "IModelDoc2.SketchConstraintsDelAll",
-      "IModelDoc2.ViewConstraint"
-    ],
-    "keywords": [
-      "relations",
-      "constraints",
-      "sketch",
-      "see",
-      "also",
-      "isketch",
-      "entities",
-      "sketchaddconstraints",
-      "imodeldoc2",
-      "model",
-      "doc2",
-      "add",
-      "id",
-      "str",
-      "string",
-      "void",
-      "constrain",
-      "vba",
-      "vb",
-      "net"
-    ]
-  },
-  "title": "IModelDoc2.SketchAddConstraints",
-  "description": "Adds the specified constraint to the selected entities.",
-  "signature": "void SketchAddConstraints( \n   System.String\nIdStr\n)",
-  "parameters": [
-    {
-      "name": "IdStr",
-      "type": "System.String",
-      "description": "Constraint (see Remarks )"
-    }
-  ],
-  "returns": "",
-  "remarks": "SOLIDWORKS 2005 and earlier\nSOLIDWORKS 2006 and later\nsgHORIZONTAL (2D sketch)\nsgHORIZONTAL (3D sketch)\nsgHORIZPOINTS (2D sketch)\nsgHORIZPOINTS (3D sketch)\nsgVERTICAL (2D sketch)\nsgVERTICAL (3D sketch)\nsgVERTPOINTS (2D sketch)\nsgVERTPOINTS (3D sketch)\nsgALONGZPOINTS\nsgALONGZ\nsgCOLINEAR\nsgCORADIAL\nsgPERPENDICULAR\nsgPARALLEL\nsgTANGENT\nsgCONCENTRIC\nsgCOINCIDENT\nsgSYMMETRIC\nsgATMIDDLE\nsgATINTERSECT\nsgATPIERCE\nsgFIXED\nsgANGLE\nsgARCANG180\nsgARCANG270\nsgARCANG90\nsgARCANGBOTTOM\nsgARCANGLEFT\nsgARCANGRIGHT\nsgARCANGTOP\nsgDIAMETER\nsgDISTANCE\nsgSAMELENGTH\nsgOFFSETEDGE\nsgSNAPANGLE\nsgSNAPGRID\nsgSNAPLENGTH\nsgUSEEDGE\nsgHORIZONTAL2D\nsgALONGX3D\nsgHORIZONTALPOINTS2D\nsgALONGXPOINTS3D\nsgVERTICAL2D\nsgALONGY3D\nsgVERTICALPOINTS2D\nsgALONGYPOINTS3D\nsgALONGZPOINTS3D\nsgALONGZ3D\nsgCOLINEAR\nsgCORADIAL\nsgPERPENDICULAR\nsgPARALLEL\nsgTANGENT\nsgCONCENTRIC\nsgCOINCIDENT\nsgSYMMETRIC\nsgATMIDDLE\nsgATINTERSECT\nsgATPIERCE\nsgFIXED\nsgANGLE\nsgARCANG180\nsgARCANG270\nsgARCANG90\nsgARCANGBOTTOM\nsgARCANGLEFT\nsgARCANGRIGHT\nsgARCANGTOP\nsgDIAMETER\nsgDISTANCE\nsgSAMELENGTH\nsgOFFSETEDGE\nsgSNAPANGLE\nsgSNAPGRID\nsgSNAPLENGTH\nsgUSEEDGE\nsgMERGEPOINTS",
-  "examples": [
-    {
-      "title": "Constrain Sketch (VBA)",
-      "href": "Constrain_Sketch_Example_VB.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Constrain Sketch (VB.NET)",
-      "href": "Constrain_Sketch_Example_VBNET.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Constrain Sketch (C#)",
-      "href": "Constrain_Sketch_Example_CSharp.htm",
-      "code_blocks": []
-    }
-  ],
-  "related": [
-    "IModelDoc2.SkToolsAutoConstr",
-    "IModelDoc2.SketchConstrainCoincident",
-    "IModelDoc2.SketchConstrainConcentric",
-    "IModelDoc2.SketchConstrainParallel",
-    "IModelDoc2.SketchConstrainPerp",
-    "IModelDoc2.SketchConstrainTangent",
-    "IModelDoc2.SketchConstraintsDel",
-    "IModelDoc2.SketchConstraintsDelAll",
-    "IModelDoc2.ViewConstraint"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDoc2",
+  "member": "SketchAddConstraints",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "core",
+   "documents",
+   "sketches",
+   "ui"
   ]
+ },
+ "title": "IModelDoc2.SketchAddConstraints",
+ "description": "Adds the specified constraint to the selected entities.",
+ "signature": "void SketchAddConstraints(System.String IdStr)",
+ "parameters": [
+  {
+   "name": "IdStr",
+   "type": "System.String",
+   "description": "Constraint (see Remarks)"
+  }
+ ],
+ "returns": "",
+ "remarks": "| SOLIDWORKS 2005 and earlier | SOLIDWORKS 2006 and later |\n|---|---|\n| sgHORIZONTAL (2D sketch); sgHORIZONTAL (3D sketch); sgHORIZPOINTS (2D sketch); sgHORIZPOINTS (3D sketch); sgVERTICAL (2D sketch); sgVERTICAL (3D sketch); sgVERTPOINTS (2D sketch); sgVERTPOINTS (3D sketch); sgALONGZPOINTS; sgALONGZ; sgCOLINEAR; sgCORADIAL; sgPERPENDICULAR; sgPARALLEL; sgTANGENT; sgCONCENTRIC; sgCOINCIDENT; sgSYMMETRIC; sgATMIDDLE; sgATINTERSECT; sgATPIERCE; sgFIXED; sgANGLE; sgARCANG180; sgARCANG270; sgARCANG90; sgARCANGBOTTOM; sgARCANGLEFT; sgARCANGRIGHT; sgARCANGTOP; sgDIAMETER; sgDISTANCE; sgSAMELENGTH; sgOFFSETEDGE; sgSNAPANGLE; sgSNAPGRID; sgSNAPLENGTH; sgUSEEDGE | sgHORIZONTAL2D; sgALONGX3D; sgHORIZONTALPOINTS2D; sgALONGXPOINTS3D; sgVERTICAL2D; sgALONGY3D; sgVERTICALPOINTS2D; sgALONGYPOINTS3D; sgALONGZPOINTS3D; sgALONGZ3D; sgCOLINEAR; sgCORADIAL; sgPERPENDICULAR; sgPARALLEL; sgTANGENT; sgCONCENTRIC; sgCOINCIDENT; sgSYMMETRIC; sgATMIDDLE; sgATINTERSECT; sgATPIERCE; sgFIXED; sgANGLE; sgARCANG180; sgARCANG270; sgARCANG90; sgARCANGBOTTOM; sgARCANGLEFT; sgARCANGRIGHT; sgARCANGTOP; sgDIAMETER; sgDISTANCE; sgSAMELENGTH; sgOFFSETEDGE; sgSNAPANGLE; sgSNAPGRID; sgSNAPLENGTH; sgUSEEDGE; sgMERGEPOINTS |",
+ "examples": [
+  {
+   "title": "Constrain Sketch (VBA)",
+   "href": "Constrain_Sketch_Example_VB.htm"
+  },
+  {
+   "title": "Constrain Sketch (VB.NET)",
+   "href": "Constrain_Sketch_Example_VBNET.htm"
+  },
+  {
+   "title": "Constrain Sketch (C#)",
+   "href": "Constrain_Sketch_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.SketchConstrainCoincident",
+  "IModelDoc2.SketchConstrainConcentric",
+  "IModelDoc2.SketchConstrainParallel",
+  "IModelDoc2.SketchConstrainPerp",
+  "IModelDoc2.SketchConstrainTangent",
+  "IModelDoc2.SketchConstraintsDel",
+  "IModelDoc2.SketchConstraintsDelAll",
+  "IModelDoc2.ViewConstraint",
+  "IModelDoc2.SkToolsAutoConstr"
+ ]
 }

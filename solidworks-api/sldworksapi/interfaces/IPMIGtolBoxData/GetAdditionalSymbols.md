@@ -3,24 +3,10 @@ type: method
 interface: IPMIGtolBoxData
 member: GetAdditionalSymbols
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IPMIGtolBoxData.MaterialModifier
-keywords:
-  - getadditionalsymbols
-  - ipmigtolboxdata
-  - ipmi
-  - gtol
-  - box
-  - data
-  - additional
-  - symbols
-  - object
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIGtolBoxData.GetAdditionalSymbols
@@ -32,13 +18,14 @@ Gets additional material conditions in this PMI Gtol frame box.
 ```csharp
 System.Object GetAdditionalSymbols()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of material conditions as defined in swAdditionalSymbol_e
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## See Also
 

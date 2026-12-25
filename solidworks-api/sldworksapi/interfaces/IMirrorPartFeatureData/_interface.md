@@ -1,35 +1,32 @@
 ---
 type: interface
 interface: IMirrorPartFeatureData
-inherits: null
-description: Allows access to a mirror part feature.
-member_count: 22
 docset: sldworksapi
-categories:
-  - features
-  - parts
-common_members:
-  - AbsorbedSketches
-  - AccessSelections
-  - Axes
-  - CoordinateSystems
-  - CosmeticThreads
-  - CustomProperties
-  - CutListProperties
-  - DimXpertAnnotations
+deprecated: false
+since_version: 2014 SP0
+categories: [features, parts]
 ---
 
 # IMirrorPartFeatureData
 
 Allows access to a mirror part feature.
 
-## Common Members
+## Availability
 
-- `AbsorbedSketches`
-- `AccessSelections`
-- `Axes`
-- `CoordinateSystems`
-- `CosmeticThreads`
-- `CustomProperties`
-- `CutListProperties`
-- `DimXpertAnnotations`
+SOLIDWORKS 2014 SP0 and later
+
+## Examples
+
+- [Get Mirror Part Information (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Part_Information_Example_VB.htm)
+- [Get Mirror Part Information (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Part_Information_Example_VBNET.htm)
+- [Get Mirror Part Information (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Part_Information_Example_CSharp.htm)
+
+## See Also
+
+- `IPartDoc.MirrorPart2`
+- `IMirrorSolidFeatureData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

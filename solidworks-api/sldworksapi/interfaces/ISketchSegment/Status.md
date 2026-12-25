@@ -3,35 +3,29 @@ type: property
 interface: ISketchSegment
 member: Status
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - status
-  - isketchsegment
-  - sketch
-  - segment
-  - int32
-readonly: null
+since_version: 2006 SP2
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchSegment.Status
 
 Gets the constraint status for this sketch segment.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Int32 Status {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch segment constraint status as defined in swConstrainedStatus_e
+
+## Availability
+
+SOLIDWORKS 2006 SP2 and later

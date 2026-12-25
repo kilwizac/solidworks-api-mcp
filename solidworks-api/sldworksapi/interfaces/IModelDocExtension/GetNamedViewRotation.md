@@ -3,40 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetNamedViewRotation
 returns: System.Object
-parameters:
-  -
-    name: Name
-    type: System.String
-    description: Name of the named view
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDoc2.DeleteNamedView
-  - IModelDoc2.GetStandardViewRotation
-  - IModelDoc2.IGetStandardViewRotation
-  - IModelDoc2.NameView
-  - IModelDoc2.ShowNamedView2
-  - IModelDocExtension.IGetNamedViewRotation
-keywords:
-  - view
-  - see
-  - also
-  - iview
-  - named
-  - views
-  - getnamedviewrotation
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - rotation
-  - name
-  - string
-  - object
+since_version: 2009 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetNamedViewRotation
@@ -46,11 +16,9 @@ Gets the specified named view orientation matrix with respect to the Front view.
 ## Signature
 
 ```csharp
-System.Object GetNamedViewRotation( 
-   System.String
-Name
-)
+System.Object GetNamedViewRotation(System.String Name)
 ```
+
 ## Parameters
 
 - `Name` (System.String): Name of the named view
@@ -63,11 +31,15 @@ Array of 9 doubles describing the view rotation with respect to the Front view
 
 The end-user may have redefined the Front view to be something other than the X-Y plane.
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `IModelDoc2.DeleteNamedView`
+- `IModelDocExtension.IGetNamedViewRotation`
 - `IModelDoc2.GetStandardViewRotation`
 - `IModelDoc2.IGetStandardViewRotation`
+- `IModelDoc2.DeleteNamedView`
 - `IModelDoc2.NameView`
 - `IModelDoc2.ShowNamedView2`
-- `IModelDocExtension.IGetNamedViewRotation`

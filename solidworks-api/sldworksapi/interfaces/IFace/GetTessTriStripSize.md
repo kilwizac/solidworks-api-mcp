@@ -3,22 +3,10 @@ type: method
 interface: IFace
 member: GetTessTriStripSize
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - gettesstristripsize
-  - iface
-  - face
-  - tess
-  - tri
-  - strip
-  - size
-  - int32
+categories: [geometry]
 ---
 
 # IFace.GetTessTriStripSize
@@ -30,10 +18,3 @@ Obsolete. Superseded by IFace2::GetTessTriStripSize.
 ```csharp
 System.Int32 GetTessTriStripSize()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

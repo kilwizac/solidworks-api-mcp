@@ -1,23 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISmartComponentFeatureData",
-    "inherits": null,
-    "description": "Allows access to a Smart Component.",
-    "member_count": 2,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "ReleaseSelectionAccess"
-    ]
-  },
-  "title": "ISmartComponentFeatureData",
-  "description": "Allows access to a Smart Component.",
-  "common_members": [
-    "AccessSelections",
-    "ReleaseSelectionAccess"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISmartComponentFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ISmartComponentFeatureData",
+ "description": "Allows access to a Smart Component.",
+ "remarks": "A Smart Component is defined by:\n- Components\n- Features\n- Feature references\n\nA Smart Component is created in a training assembly. When the Smart Component is saved, it is saved with the training assembly in a SOLIDWORKS part.\n\nWhen the Smart Component is inserted or edited in a target assembly, the training assembly opens in a small preview window, and the PropertyManager page of the Smart Component displays.\n\nSee the SOLIDWORKS Help for more information about Smart Components.\n\n| Use... | To... |\n|---|---|\n| This interface | Gain access to the training assembly of a Smart Component. Gain access to the selection lists on the PropertyManager page of a Smart Component. Insert features and components into a Smart Component. Delete features and components from a Smart Component. |\n| IComponent2::GetSmartComponentData | Get the current features, components, and feature references of a Smart Component. |\n| IComponent2::SetSmartComponentData | Change which features and components to enable in a Smart Component and to insert Smart Features in a target assembly. |",
+ "examples": [
+  {
+   "title": "Delete Smart Feature (VBA)",
+   "href": "Delete_Smart_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Delete Smart Feature (VB.NET)",
+   "href": "Delete_Smart_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Delete Smart Feature (C#)",
+   "href": "Delete_Smart_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IComponent2.IsSmartComponent"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

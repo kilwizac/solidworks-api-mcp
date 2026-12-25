@@ -3,20 +3,10 @@ type: property
 interface: IConfigurationManager
 member: Document
 returns: ModelDoc2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - document
-  - iconfigurationmanager
-  - configuration
-  - manager
-  - model
-  - doc2
+since_version: 2003 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -29,10 +19,11 @@ Gets the related model document.
 ```csharp
 ModelDoc2 Document {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Document to get
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

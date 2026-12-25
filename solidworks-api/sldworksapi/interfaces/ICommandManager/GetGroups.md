@@ -3,24 +3,10 @@ type: method
 interface: ICommandManager
 member: GetGroups
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ICommandManager.GetCommandGroup
-  - ICommandManager.IGetGroups
-  - ICommandManager.NumberOfGroups
-  - ICommandManager.RemoveCommandGroup
-keywords:
-  - getgroups
-  - icommandmanager
-  - command
-  - manager
-  - groups
-  - object
+since_version: 2006 SP0
+categories: [ui]
 ---
 
 # ICommandManager.GetGroups
@@ -32,17 +18,18 @@ Gets the CommandGroups in the CommandManager.
 ```csharp
 System.Object GetGroups()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of the ICommandGroup s in the CommandManager
+Array of the ICommandGroups in the CommandManager
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 
-- `ICommandManager.GetCommandGroup`
 - `ICommandManager.IGetGroups`
-- `ICommandManager.NumberOfGroups`
+- `ICommandManager.GetCommandGroup`
 - `ICommandManager.RemoveCommandGroup`
+- `ICommandManager.NumberOfGroups`

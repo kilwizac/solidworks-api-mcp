@@ -3,24 +3,11 @@ type: property
 interface: IStraightTapElementData
 member: CustomSizing
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - customsizing
-  - istraighttapelementdata
-  - straight
-  - tap
-  - element
-  - data
-  - custom
-  - sizing
-  - int32
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IStraightTapElementData.CustomSizing
@@ -32,14 +19,15 @@ Gets or sets the custom sizing for this straight tap hole element.
 ```csharp
 System.Int32 CustomSizing {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Custom sizing as defined in swStraightTapHoleCustomSizing_e
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IStraightTapElementData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IStraightTapElementData)
+- [IStraightTapElementData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IStraightTapElementData.html)

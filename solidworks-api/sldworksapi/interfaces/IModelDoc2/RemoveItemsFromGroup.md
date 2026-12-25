@@ -3,31 +3,10 @@ type: method
 interface: IModelDoc2
 member: RemoveItemsFromGroup
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IAnnotation
-  - IModelDoc2.CreateGroup
-  - IModelDoc2.RemoveGroups
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - group
-  - removeitemsfromgroup
-  - imodeldoc2
-  - model
-  - doc2
-  - remove
-  - items
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.RemoveItemsFromGroup
@@ -39,16 +18,13 @@ Removes the selected annotations from their annotation groups.
 ```csharp
 void RemoveItemsFromGroup()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IAnnotation`
 - `IModelDoc2.CreateGroup`
 - `IModelDoc2.RemoveGroups`
+- `IAnnotation`

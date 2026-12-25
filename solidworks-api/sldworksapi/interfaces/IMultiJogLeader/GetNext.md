@@ -3,24 +3,10 @@ type: method
 interface: IMultiJogLeader
 member: GetNext
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IMultiJogLeader.IGetNext
-  - IView.GetFirstMultiJogLeader
-  - IView.IGetFirstMultiJogLeader
-keywords:
-  - getnext
-  - imultijogleader
-  - multi
-  - jog
-  - leader
-  - next
-  - object
+since_version: 2001Plus SP0
+categories: [dimensions]
 ---
 
 # IMultiJogLeader.GetNext
@@ -32,16 +18,17 @@ Gets the next leader in the view.
 ```csharp
 System.Object GetNext()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Next leader
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
 - `IMultiJogLeader.IGetNext`
-- `IView.GetFirstMultiJogLeader`
 - `IView.IGetFirstMultiJogLeader`
+- `IView.GetFirstMultiJogLeader`

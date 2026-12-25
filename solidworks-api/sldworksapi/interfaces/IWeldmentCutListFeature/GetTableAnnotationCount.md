@@ -3,26 +3,10 @@ type: method
 interface: IWeldmentCutListFeature
 member: GetTableAnnotationCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-related:
-  - IWeldmentCutListFeature.GetTableAnnotations
-keywords:
-  - gettableannotationcount
-  - iweldmentcutlistfeature
-  - weldment
-  - cut
-  - list
-  - feature
-  - table
-  - annotation
-  - count
-  - int32
+since_version: 2007 SP0
+categories: [dimensions, features]
 ---
 
 # IWeldmentCutListFeature.GetTableAnnotationCount
@@ -34,9 +18,6 @@ Gets the number of weldment cut list annotations for this weldment cut list tabl
 ```csharp
 System.Int32 GetTableAnnotationCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,9 +25,11 @@ Number of weldment cut list annotations for this weldment cut list table
 
 ## Remarks
 
-Call this method before calling
-IWeldmentCutListFeature::IGetTableAnnotations
-to get the size of the array for that method.
+Call this method before calling IWeldmentCutListFeature::IGetTableAnnotations to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

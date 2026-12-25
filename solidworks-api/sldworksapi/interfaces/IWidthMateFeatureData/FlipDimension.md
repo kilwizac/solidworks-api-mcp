@@ -3,26 +3,11 @@ type: property
 interface: IWidthMateFeatureData
 member: FlipDimension
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - dimensions
-  - features
-related: []
-keywords:
-  - flipdimension
-  - iwidthmatefeaturedata
-  - width
-  - mate
-  - feature
-  - data
-  - flip
-  - dimension
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, dimensions, features]
+readonly: false
 ---
 
 # IWidthMateFeatureData.FlipDimension
@@ -34,18 +19,15 @@ Gets or sets whether to move entities to opposite sides of the dimension of this
 ```csharp
 System.Boolean FlipDimension {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to flip the dimension, false to not (see Remarks )
+True to flip the dimension, false to not (see Remarks)
 
 ## Remarks
 
-This property is valid only if
-IWidthMateFeatureData::ConstraintType
-is set to
-swMateWidthOptions_e
-.swMateWidth_Dimension or swMateWidth_Percent.
+This property is valid only if IWidthMateFeatureData::ConstraintType is set to swMateWidthOptions_e.swMateWidth_Dimension or swMateWidth_Percent.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later

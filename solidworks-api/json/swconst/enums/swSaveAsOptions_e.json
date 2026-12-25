@@ -1,82 +1,82 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swSaveAsOptions_e",
-    "description": "Save As options. Bitmask.",
-    "member_count": 13,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swSaveAsOptions_e",
-  "description": "Save As options. Bitmask.",
-  "values": [
-    {
-      "member": "swSaveAsOptions_AvoidRebuildOnSave",
-      "value": "8",
-      "description": ""
-    },
-    {
-      "member": "swSaveAsOptions_Copy",
-      "value": "2",
-      "description": "Save the document as a copy and continue editing"
-    },
-    {
-      "member": "swSaveAsOptions_CopyAndOpen",
-      "value": "512",
-      "description": "Save the document as a copy and open it"
-    },
-    {
-      "member": "swSaveAsOptions_DetachedDrawing",
-      "value": "",
-      "description": "Obsolete ."
-    },
-    {
-      "member": "swSaveAsOptions_ExportTo2DPdfFromInspection",
-      "value": "2048",
-      "description": "Export drawing sheets from Inspection to 2DPdf"
-    },
-    {
-      "member": "swSaveAsOptions_IgnoreBiography",
-      "value": "256",
-      "description": "Prune a SOLIDWORKS file's revision history to just the current file name"
-    },
-    {
-      "member": "swSaveAsOptions_IncludeVirtualSubAsmComps",
-      "value": "1024",
-      "description": "Save regular components in virtual subassemblies"
-    },
-    {
-      "member": "swSaveAsOptions_OverrideSaveEmodel",
-      "value": "32",
-      "description": "Saves eDrawings-related information into a section of the file being saved; specifying this setting overrides the Tools, Options, System Options, General, Save eDrawings data in SOLIDWORKS document setting; not a valid option for IPartDoc::SaveToFile2"
-    },
-    {
-      "member": "swSaveAsOptions_PropagateVisualProperties",
-      "value": "4096",
-      "description": "Export drawing sheets from Inspection to 2DPdf"
-    },
-    {
-      "member": "swSaveAsOptions_SaveEmodelData",
-      "value": "",
-      "description": "Obsolete ."
-    },
-    {
-      "member": "swSaveAsOptions_SaveReferenced",
-      "value": "4",
-      "description": "Supports parts, assemblies, and drawings; this setting indicates to save all components (sub-assemblies and parts) in both assemblies and drawings; if a part has an external reference, then this setting indicates to save the external reference"
-    },
-    {
-      "member": "swSaveAsOptions_Silent",
-      "value": "1",
-      "description": ""
-    },
-    {
-      "member": "swSaveAsOptions_UpdateInactiveViews",
-      "value": "16",
-      "description": "Not a valid option for IPartDoc::SaveToFile2 ; this setting is only applicable for a drawing that has one or more sheets; this setting updates the views on inactive sheets"
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swSaveAsOptions_e",
+  "docset": "swconst",
+  "member_count": 13,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swSaveAsOptions_e",
+ "description": "Save As options. Bitmask.",
+ "values": [
+  {
+   "member": "swSaveAsOptions_AvoidRebuildOnSave",
+   "value": "8",
+   "description": ""
+  },
+  {
+   "member": "swSaveAsOptions_Copy",
+   "value": "2",
+   "description": "Save the document as a copy and continue editing"
+  },
+  {
+   "member": "swSaveAsOptions_CopyAndOpen",
+   "value": "512",
+   "description": "Save the document as a copy and open it"
+  },
+  {
+   "member": "swSaveAsOptions_DetachedDrawing",
+   "value": "",
+   "description": "Obsolete."
+  },
+  {
+   "member": "swSaveAsOptions_ExportTo2DPdfFromInspection",
+   "value": "2048",
+   "description": "Export drawing sheets from Inspection to 2DPdf"
+  },
+  {
+   "member": "swSaveAsOptions_IgnoreBiography",
+   "value": "256",
+   "description": "Prune a SOLIDWORKS file's revision history to just the current file name"
+  },
+  {
+   "member": "swSaveAsOptions_IncludeVirtualSubAsmComps",
+   "value": "1024",
+   "description": "Save regular components in virtual subassemblies"
+  },
+  {
+   "member": "swSaveAsOptions_OverrideSaveEmodel",
+   "value": "32",
+   "description": "Saves eDrawings-related information into a section of the file being saved; specifying this setting overrides the Tools, Options, System Options, General, Save eDrawings data in SOLIDWORKS document setting; not a valid option for IPartDoc::SaveToFile2"
+  },
+  {
+   "member": "swSaveAsOptions_PropagateVisualProperties",
+   "value": "4096",
+   "description": "Export drawing sheets from Inspection to 2DPdf"
+  },
+  {
+   "member": "swSaveAsOptions_SaveEmodelData",
+   "value": "",
+   "description": "Obsolete."
+  },
+  {
+   "member": "swSaveAsOptions_SaveReferenced",
+   "value": "4",
+   "description": "Supports parts, assemblies, and drawings; this setting indicates to save all components (sub-assemblies and parts) in both assemblies and drawings; if a part has an external reference, then this setting indicates to save the external reference"
+  },
+  {
+   "member": "swSaveAsOptions_Silent",
+   "value": "1",
+   "description": ""
+  },
+  {
+   "member": "swSaveAsOptions_UpdateInactiveViews",
+   "value": "16",
+   "description": "Not a valid option for IPartDoc::SaveToFile2; this setting is only applicable for a drawing that has one or more sheets; this setting updates the views on inactive sheets"
+  }
+ ],
+ "remarks": "These options only apply to saving to native SOLIDWORKS file formats. For example, to export a SOLIDWORKS file to a VRML file format, use ISldWorks::GetUserPreferenceToggle and ISldWorks::SetUserPreferenceToggle with swExportVrmlAllComponentsInSingleFile.",
+ "related": []
 }

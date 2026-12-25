@@ -3,27 +3,11 @@ type: property
 interface: ICurveDrivenPatternFeatureData
 member: D2Spacing
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICurveDrivenPatternFeatureData.D1Spacing
-  - ICurveDrivenPatternFeatureData.Dir2Specified
-keywords:
-  - d2spacing
-  - icurvedrivenpatternfeaturedata
-  - curve
-  - driven
-  - pattern
-  - feature
-  - data
-  - d2
-  - spacing
-  - double
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ICurveDrivenPatternFeatureData.D2Spacing
@@ -35,13 +19,14 @@ Gets or sets the spacing of pattern instances in Direction 2 for this bidirectio
 ```csharp
 System.Double D2Spacing {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pattern spacing
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

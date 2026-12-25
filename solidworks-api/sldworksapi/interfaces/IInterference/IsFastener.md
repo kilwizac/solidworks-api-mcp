@@ -3,21 +3,10 @@ type: property
 interface: IInterference
 member: IsFastener
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IInterferenceDetectionMgr.CreateFastenersFolder
-keywords:
-  - fasteners
-  - isfastener
-  - iinterference
-  - interference
-  - fastener
-  - boolean
+since_version: 2007 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -30,13 +19,14 @@ Gets whether this interference includes a fastener or not.
 ```csharp
 System.Boolean IsFastener {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the interference includes a fastener, false if not
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

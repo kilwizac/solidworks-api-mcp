@@ -3,26 +3,10 @@ type: method
 interface: IDisplayDimension
 member: GetUseDocDual
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.Split
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - dual
-  - getusedocdual
-  - idisplaydimension
-  - display
-  - use
-  - doc
-  - boolean
+since_version: 1999
+categories: [dimensions]
 ---
 
 # IDisplayDimension.GetUseDocDual
@@ -34,9 +18,6 @@ Gets whether this display dimension uses the document setting for positioning du
 ```csharp
 System.Boolean GetUseDocDual()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,9 +25,11 @@ True if this display dimension uses its dual dimension's top, bottom, right, or 
 
 ## Remarks
 
-Use
-IDisplayDimension::SetDual
-to set the dual dimension's top, bottom, right, or left setting for this display dimension.
+Use IDisplayDimension::SetDual to set the dual dimension's top, bottom, right, or left setting for this display dimension.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 

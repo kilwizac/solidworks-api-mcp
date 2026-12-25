@@ -3,23 +3,11 @@ type: property
 interface: IStackedBalloonOptions
 member: ShowQuantity
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - showquantity
-  - istackedballoonoptions
-  - stacked
-  - balloon
-  - options
-  - show
-  - quantity
-  - boolean
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IStackedBalloonOptions.ShowQuantity
@@ -31,9 +19,6 @@ Gets and sets whether to display the BOM item quantities.
 ```csharp
 System.Boolean ShowQuantity {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,6 +28,10 @@ True to show BOM item quantities, false to not
 
 See the SOLIDWORKS Help for additional details about stacked balloons.
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- IStackedBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IStackedBalloonOptions)
+- [IStackedBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IStackedBalloonOptions.html)

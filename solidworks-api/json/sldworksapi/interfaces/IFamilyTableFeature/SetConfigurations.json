@@ -1,60 +1,34 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IFamilyTableFeature",
-    "member": "SetConfigurations",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "ConfigArray",
-        "type": "System.Object",
-        "description": "Array of configurations"
-      },
-      {
-        "name": "VisibilityArray",
-        "type": "System.Object",
-        "description": "Array of booleans indicating visiblity, in order, of ConfigArray items; null or Nothing to indicate that all configurations are visible"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "drawings",
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "setconfigurations",
-      "ifamilytablefeature",
-      "family",
-      "table",
-      "feature",
-      "configurations",
-      "config",
-      "array",
-      "object",
-      "visibility",
-      "void"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IFamilyTableFeature",
+  "member": "SetConfigurations",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP0",
+  "categories": [
+   "drawings",
+   "features"
+  ]
+ },
+ "title": "IFamilyTableFeature.SetConfigurations",
+ "description": "Sets the configurations to use for this family table feature.",
+ "signature": "void SetConfigurations(System.Object ConfigArray, System.Object VisibilityArray)",
+ "parameters": [
+  {
+   "name": "ConfigArray",
+   "type": "System.Object",
+   "description": "Array of configurations"
   },
-  "title": "IFamilyTableFeature.SetConfigurations",
-  "description": "Sets the configurations to use for this family table feature.",
-  "signature": "void SetConfigurations( \n   System.Object\nConfigArray\n,\n   System.Object\nVisibilityArray\n)",
-  "parameters": [
-    {
-      "name": "ConfigArray",
-      "type": "System.Object",
-      "description": "Array of configurations"
-    },
-    {
-      "name": "VisibilityArray",
-      "type": "System.Object",
-      "description": "Array of booleans indicating visiblity, in order, of ConfigArray items; null or Nothing to indicate that all configurations are visible"
-    }
-  ],
-  "returns": "",
-  "remarks": "This method is valid only if\nIFamilyTableFeature::GetUseAllConfigurations\nis set to false.",
-  "examples": [],
-  "related": []
+  {
+   "name": "VisibilityArray",
+   "type": "System.Object",
+   "description": "Array of booleans indicating visiblity, in order, of ConfigArray items; null or Nothing to indicate that all configurations are visible"
+  }
+ ],
+ "returns": "",
+ "remarks": "This method is valid only if IFamilyTableFeature::GetUseAllConfigurations is set to false.",
+ "examples": [],
+ "related": []
 }

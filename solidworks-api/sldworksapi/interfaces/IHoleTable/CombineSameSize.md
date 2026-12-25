@@ -3,25 +3,11 @@ type: property
 interface: IHoleTable
 member: CombineSameSize
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IHoleTable.CombineTags
-  - IHoleTable.ShowANSIInchLetterNumberDrillSizes
-keywords:
-  - combinesamesize
-  - iholetable
-  - hole
-  - table
-  - combine
-  - same
-  - size
-  - boolean
-readonly: null
+since_version: 2004 SP0
+categories: [drawings]
+readonly: false
 ---
 
 # IHoleTable.CombineSameSize
@@ -33,9 +19,6 @@ Gets or sets whether to merge cells of the same size in this hole table.
 ```csharp
 System.Boolean CombineSameSize {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,6 +27,10 @@ True to merge cells of the same size, false to not
 ## Remarks
 
 This property appears in the Scheme section of the Hole Table PropertyManager page in SOLIDWORKS.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

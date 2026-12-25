@@ -3,23 +3,11 @@ type: property
 interface: IMBDSTEP242Data
 member: PublishFileName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-related: []
-keywords:
-  - publishfilename
-  - imbdstep242data
-  - imbdstep242
-  - data
-  - publish
-  - file
-  - name
-  - string
-readonly: null
+since_version: 2025 SP3
+categories: [file-io]
+readonly: false
 ---
 
 # IMBDSTEP242Data.PublishFileName
@@ -31,14 +19,15 @@ Gets or sets the path and file name to which to export this SOLIDWORKS MBD STEP 
 ```csharp
 System.String PublishFileName {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pathname of STEP 242 file (*.stp)
 
+## Availability
+
+SOLIDWORKS 2025 SP3 and later
+
 ## Examples
 
-- IMBDSTEP242Data (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBDSTEP242Data)
+- [IMBDSTEP242Data](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBDSTEP242Data.html)

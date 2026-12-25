@@ -3,27 +3,11 @@ type: property
 interface: IHingeMateFeatureData
 member: MinVal
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related:
-  - IHingeMateFeatureData.Angle
-  - IHingeMateFeatureData.MaxVal
-keywords:
-  - minval
-  - ihingematefeaturedata
-  - hinge
-  - mate
-  - feature
-  - data
-  - min
-  - val
-  - double
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IHingeMateFeatureData.MinVal
@@ -35,9 +19,6 @@ Gets or sets the minimum angular rotation between the two components.
 ```csharp
 System.Double MinVal {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,15 +26,17 @@ Minimum angular rotation in radians
 
 ## Remarks
 
-This property is valid only if
-IHingeMateFeatureData::AngleSelection
-is set to true.
+This property is valid only if IHingeMateFeatureData::AngleSelection is set to true.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- IHingeMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHingeMateFeatureData)
+- [IHingeMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHingeMateFeatureData.html)
 
 ## See Also
 
-- `IHingeMateFeatureData.Angle`
 - `IHingeMateFeatureData.MaxVal`
+- `IHingeMateFeatureData.Angle`

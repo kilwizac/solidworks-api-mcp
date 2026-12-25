@@ -1,41 +1,25 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IStructuralMemberFeatureData",
-    "member": "WeldmentProfilePath",
-    "returns": "System.String",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IStructuralMemberFeatureData.LocateProfilePoint"
-    ],
-    "keywords": [
-      "weldmentprofilepath",
-      "istructuralmemberfeaturedata",
-      "structural",
-      "member",
-      "feature",
-      "data",
-      "weldment",
-      "profile",
-      "path",
-      "string"
-    ],
-    "readonly": null
-  },
-  "title": "IStructuralMemberFeatureData.WeldmentProfilePath",
-  "description": "Gets or sets the path for the profile for this structural member.",
-  "signature": "System.String WeldmentProfilePath {get; set;}",
-  "parameters": [],
-  "returns": "Full path and filename for the profile (see Remarks )",
-  "remarks": "Weldment profiles are located in\ninstall_dir\n/lang/\nlang\n/weldment profiles\nsubfolders and are named\nfilename\n.sldflp\n.\nSee\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [],
-  "related": [
-    "IStructuralMemberFeatureData.LocateProfilePoint"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "IStructuralMemberFeatureData",
+  "member": "WeldmentProfilePath",
+  "returns": "System.String",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "IStructuralMemberFeatureData.WeldmentProfilePath",
+ "description": "Gets or sets the path for the profile for this structural member.",
+ "signature": "System.String WeldmentProfilePath {get; set;}",
+ "parameters": [],
+ "returns": "Full path and filename for the profile (see Remarks)",
+ "remarks": "Weldment profiles are located in install_dir/lang/lang/weldment profiles subfolders and are named filename.sldflp.\n\nSee Accessing Selections that Define Features for additional details.",
+ "examples": [],
+ "related": [
+  "IStructuralMemberFeatureData.LocateProfilePoint"
+ ]
 }

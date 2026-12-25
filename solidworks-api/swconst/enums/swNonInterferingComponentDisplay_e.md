@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swNonInterferingComponentDisplay_e
-description: Modes to display non-interfering components.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swNonInterferingComponentDisplay_e

@@ -1,59 +1,36 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IWeldmentTrimExtendFeatureData",
-    "member": "CornerType",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IWeldmentTrimExtendFeatureData.BodiesToBeTrimmed",
-      "IWeldmentTrimExtendFeatureData.GetTrimmingBoundary",
-      "IWeldmentTrimExtendFeatureData.IGetBodiesToBeTrimmed",
-      "IWeldmentTrimExtendFeatureData.IGetTrimmingBoundary",
-      "IWeldmentTrimExtendFeatureData.ISetBodiesToBeTrimmed",
-      "IWeldmentTrimExtendFeatureData.ISetTrimmingBoundary",
-      "IWeldmentTrimExtendFeatureData.SetTrimmingBoundary"
-    ],
-    "keywords": [
-      "cornertype",
-      "iweldmenttrimextendfeaturedata",
-      "weldment",
-      "trim",
-      "extend",
-      "feature",
-      "data",
-      "corner",
-      "type",
-      "int32"
-    ],
-    "readonly": null
-  },
-  "title": "IWeldmentTrimExtendFeatureData.CornerType",
-  "description": "Gets or sets the corner type.",
-  "signature": "System.Int32 CornerType {get; set;}",
-  "parameters": [],
-  "returns": "Type of corner as defined in swSolidworksWeldmentEndCondOptions_e (see Remarks )",
-  "remarks": "You must set the bodies to trim and the trimming boundary when changing the corner type.\nValid values for type are:\nswEndConditionButt1\nswEndConditionButt2\nswEndConditionMiter\nswEndConditionTrim\nThese values are not valid for type:\nswEndConditionNone\nswEndConditionUseDefault\nSee\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [
-    {
-      "title": "IWeldmentTrimExtendFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldmentTrimExtendFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IWeldmentTrimExtendFeatureData",
+  "member": "CornerType",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "IWeldmentTrimExtendFeatureData.BodiesToBeTrimmed",
-    "IWeldmentTrimExtendFeatureData.GetTrimmingBoundary",
-    "IWeldmentTrimExtendFeatureData.IGetBodiesToBeTrimmed",
-    "IWeldmentTrimExtendFeatureData.IGetTrimmingBoundary",
-    "IWeldmentTrimExtendFeatureData.ISetBodiesToBeTrimmed",
-    "IWeldmentTrimExtendFeatureData.ISetTrimmingBoundary",
-    "IWeldmentTrimExtendFeatureData.SetTrimmingBoundary"
-  ]
+  "readonly": false
+ },
+ "title": "IWeldmentTrimExtendFeatureData.CornerType",
+ "description": "Gets or sets the corner type.",
+ "signature": "System.Int32 CornerType {get; set;}",
+ "parameters": [],
+ "returns": "Type of corner as defined in swSolidworksWeldmentEndCondOptions_e (see Remarks)",
+ "remarks": "You must set the bodies to trim and the trimming boundary when changing the corner type.\n\nValid values for type are:\n- swEndConditionButt1\n- swEndConditionButt2\n- swEndConditionMiter\n- swEndConditionTrim\n\nThese values are not valid for type:\n- swEndConditionNone\n- swEndConditionUseDefault\n\nSee Accessing Selections that Define Features for additional details.",
+ "examples": [
+  {
+   "title": "IWeldmentTrimExtendFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldmentTrimExtendFeatureData.html"
+  }
+ ],
+ "related": [
+  "IWeldmentTrimExtendFeatureData.BodiesToBeTrimmed",
+  "IWeldmentTrimExtendFeatureData.ISetBodiesToBeTrimmed",
+  "IWeldmentTrimExtendFeatureData.IGetBodiesToBeTrimmed",
+  "IWeldmentTrimExtendFeatureData.GetTrimmingBoundary",
+  "IWeldmentTrimExtendFeatureData.IGetTrimmingBoundary",
+  "IWeldmentTrimExtendFeatureData.ISetTrimmingBoundary",
+  "IWeldmentTrimExtendFeatureData.SetTrimmingBoundary"
+ ]
 }

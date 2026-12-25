@@ -3,43 +3,10 @@ type: method
 interface: IPartDoc
 member: SetCosmosWorksMaterial
 returns: void
-parameters:
-  -
-    name: ConfigName
-    type: System.String
-    description: Name of the configuration
-  -
-    name: Type
-    type: System.Int32
-    description: Type of material to assign as defined by swCosmosWorksMat
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related:
-  - IComponent2.SetCosmosWorksMaterial
-keywords:
-  - analysis
-  - materials
-  - material
-  - parts
-  - see
-  - also
-  - ipartdoc
-  - setcosmosworksmaterial
-  - part
-  - doc
-  - cosmos
-  - works
-  - config
-  - name
-  - string
-  - type
-  - int32
-  - void
+since_version: 2009 SP0
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.SetCosmosWorksMaterial
@@ -49,14 +16,9 @@ Assigns the material to use during analysis to this part.
 ## Signature
 
 ```csharp
-void SetCosmosWorksMaterial( 
-   System.String
-ConfigName
-,
-   System.Int32
-Type
-)
+void SetCosmosWorksMaterial(System.String ConfigName, System.Int32 Type)
 ```
+
 ## Parameters
 
 - `ConfigName` (System.String): Name of the configuration
@@ -65,6 +27,10 @@ Type
 ## Return Value
 
 True if the material is assigned, false if not
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

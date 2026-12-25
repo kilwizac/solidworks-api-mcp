@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSaveWithReferencesOptions_e
-description: Options for saving references while getting the IAdvancedSaveAsOptions object; used by the Options parameter of IModelDocExtension::GetAdvancedSaveAsOptions. Bitmask.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSaveWithReferencesOptions_e

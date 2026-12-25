@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swElectricalSubType_e
-description: Electrical route sub types for connection points.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swElectricalSubType_e

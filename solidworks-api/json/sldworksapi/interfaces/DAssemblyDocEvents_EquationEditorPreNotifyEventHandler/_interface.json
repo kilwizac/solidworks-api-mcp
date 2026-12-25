@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_EquationEditorPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies your application that the equation editor has been constructed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_EquationEditorPreNotifyEventHandler",
-  "description": "Notifies your application that the equation editor has been constructed.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_EquationEditorPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP4",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_EquationEditorPreNotifyEventHandler",
+ "description": "Notifies your application that the equation editor has been constructed.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_EquationEditorPreNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "The IAssemblyDoc event EquationEditorPostNotify notifies your application that is being destroyed.\n\nIf developing a C++ application, use swAssemblyEquationEditorPretNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

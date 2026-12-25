@@ -3,55 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetAdvancedSpotLightProperties
 returns: void
-parameters:
-  -
-    name: Name
-    type: System.String
-    description: SOLIDWORKS light source name
-  -
-    name: Exponent
-    type: System.Double
-    description: Attenuation exponent
-  -
-    name: AttenuationConst
-    type: System.Double
-    description: Constant attenuation factor
-  -
-    name: AttenuationLinear
-    type: System.Double
-    description: Linear attenuation factor
-  -
-    name: AttenuationQuad
-    type: System.Double
-    description: Quadratic attenuation factor
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - spot
-  - lights
-  - getadvancedspotlightproperties
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - advanced
-  - light
-  - properties
-  - name
-  - string
-  - exponent
-  - double
-  - attenuation
-  - const
-  - linear
-  - quad
-  - void
-  - vba
+since_version: 2008 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetAdvancedSpotLightProperties
@@ -61,23 +16,9 @@ Gets the attenuation-related, advanced properties for the specified SOLIDWORKS s
 ## Signature
 
 ```csharp
-void GetAdvancedSpotLightProperties( 
-   System.String
-Name
-,
-   out System.Double
-Exponent
-,
-   out System.Double
-AttenuationConst
-,
-   out System.Double
-AttenuationLinear
-,
-   out System.Double
-AttenuationQuad
-)
+void GetAdvancedSpotLightProperties(System.String Name, out System.Double Exponent, out System.Double AttenuationConst, out System.Double AttenuationLinear, out System.Double AttenuationQuad)
 ```
+
 ## Parameters
 
 - `Name` (System.String): SOLIDWORKS light source name
@@ -86,14 +27,14 @@ AttenuationQuad
 - `AttenuationLinear` (System.Double): Linear attenuation factor
 - `AttenuationQuad` (System.Double): Quadratic attenuation factor
 
-## Return Value
-
-Unknown.
-
 ## Remarks
 
 See the SOLIDWORKS Help for more information about the advanced properties of spot lights.
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Get Advanced Properties of Spot Light (VBA) (Get_Advanced_Properties_of_Spot_Light_Example_VB.htm)
+- [Get Advanced Properties of Spot Light (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Advanced_Properties_of_Spot_Light_Example_VB.htm)

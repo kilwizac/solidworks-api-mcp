@@ -3,21 +3,10 @@ type: method
 interface: IUserUnit
 member: IsMetric
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related: []
-keywords:
-  - ismetric
-  - iuserunit
-  - user
-  - unit
-  - metric
-  - boolean
+since_version: 2001 SP0
+categories: [documents, ui]
 ---
 
 # IUserUnit.IsMetric
@@ -29,14 +18,15 @@ Gets whether the unit is metric.
 ```csharp
 System.Boolean IsMetric()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the unit is metric, false if not
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- IUserUnit (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit)
+- [IUserUnit](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit.html)

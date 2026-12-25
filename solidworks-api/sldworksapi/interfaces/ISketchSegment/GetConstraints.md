@@ -3,27 +3,10 @@ type: method
 interface: ISketchSegment
 member: GetConstraints
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - IModelDoc2.SketchConstraintsDelAll
-  - ISketchSegment.IGetConstraints
-  - ISketchSegment.IGetConstraintsCount
-keywords:
-  - constraints
-  - sketch
-  - see
-  - also
-  - isketch
-  - getconstraints
-  - isketchsegment
-  - segment
-  - object
-  - vba
+since_version: 2001Plus SP0
+categories: [sketches]
 ---
 
 # ISketchSegment.GetConstraints
@@ -35,57 +18,62 @@ Gets the constraints for this sketch segment.
 ```csharp
 System.Object GetConstraints()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of sketch segment constraints (see Remarks )
+Array of sketch segment constraints (see Remarks)
 
 ## Remarks
 
 The available constraint values are as follows:
-sgHORIZONTAL
-sgHORIZPOINTS
-sgVERTICAL
-sgVERTPOINTS
-sgCOLINEAR
-sgCORADIAL
-sgPERPENDICULAR
-sgPARALLEL
-sgTANGENT
-sgCONCENTRIC
-sgCOINCIDENT
-sgSYMMETRIC
-sgATMIDDLE
-sgATINTERSECT
-sgATPIERCE
-sgFIXED
-sgANGLE
-sgARCANG180
-sgARCANG270
-sgARCANG90
-sgARCANGBOTTOM
-sgARCANGLEFT
-sgARCANGRIGHT
-sgARCANGTOP
-sgDIAMETER
-sgDISTANCE
-sgSAMELENGTH
-sgOFFSETEDGE
-sgSNAPANGLE
-sgSNAPGRID
-sgSNAPLENGTH
-sgUSEEDGE
-sgMERGEPOINTS
+
+- sgHORIZONTAL
+- sgHORIZPOINTS
+- sgVERTICAL
+- sgVERTPOINTS
+- sgCOLINEAR
+- sgCORADIAL
+- sgPERPENDICULAR
+- sgPARALLEL
+- sgTANGENT
+- sgCONCENTRIC
+- sgCOINCIDENT
+
+- sgSYMMETRIC
+- sgATMIDDLE
+- sgATINTERSECT
+- sgATPIERCE
+- sgFIXED
+
+- sgANGLE
+- sgARCANG180
+- sgARCANG270
+- sgARCANG90
+- sgARCANGBOTTOM
+- sgARCANGLEFT
+
+- sgARCANGRIGHT
+- sgARCANGTOP
+- sgDIAMETER
+- sgDISTANCE
+- sgSAMELENGTH
+- sgOFFSETEDGE
+- sgSNAPANGLE
+- sgSNAPGRID
+- sgSNAPLENGTH
+- sgUSEEDGE
+- sgMERGEPOINTS
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Get Sketch Constraints (VBA) (Get_Sketch_Constraints_Example_VB.htm)
+- [Get Sketch Constraints (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Constraints_Example_VB.htm)
 
 ## See Also
 
-- `IModelDoc2.SketchConstraintsDelAll`
 - `ISketchSegment.IGetConstraints`
 - `ISketchSegment.IGetConstraintsCount`
+- `IModelDoc2.SketchConstraintsDelAll`

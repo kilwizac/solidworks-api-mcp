@@ -3,25 +3,10 @@ type: method
 interface: IFoldsFeatureData
 member: IGetBendsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFoldsFeatureData.Bends
-  - IFoldsFeatureData.IGetBends
-  - IFoldsFeatureData.ISetBends
-keywords:
-  - bends
-  - folds
-  - feature
-  - igetbendscount
-  - ifoldsfeaturedata
-  - data
-  - count
-  - int32
+since_version: 2001 SP2
+categories: [features]
 ---
 
 # IFoldsFeatureData.IGetBendsCount
@@ -33,16 +18,17 @@ Gets the number of bend features in this fold feature.
 ```csharp
 System.Int32 IGetBendsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of bend features in this fold feature
 
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
+
 ## See Also
 
-- `IFoldsFeatureData.Bends`
 - `IFoldsFeatureData.IGetBends`
 - `IFoldsFeatureData.ISetBends`
+- `IFoldsFeatureData.Bends`

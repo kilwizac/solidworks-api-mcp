@@ -3,35 +3,10 @@ type: method
 interface: ICustomPropertyManager
 member: GetNames
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ICustomPropertyManager.Get5
-  - ICustomPropertyManager.GetAll2
-  - ICustomPropertyManager.IGetNames
-  - ICustomPropertyManager.IsCustomPropertyEditable
-keywords:
-  - getnames
-  - icustompropertymanager
-  - custom
-  - manager
-  - names
-  - object
-  - add
-  - properties
-  - vba
-  - cut
-  - list
-  - item
-  - solid
-  - bodies
-  - folders
-  - vb
-  - net
+since_version: 2004 SP0
+categories: [documents]
 ---
 
 # ICustomPropertyManager.GetNames
@@ -43,25 +18,26 @@ Gets the names of the custom properties.
 ```csharp
 System.Object GetNames()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Names of the custom properties
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Add and Get Custom Properties (VBA) (Add_and_Get_Custom_Properties_Example_VB.htm)
-- Get Custom Properties for Cut-list Item (VBA) (Get_Custom_Properties_for_Cut-list_Item_Example_VB.htm)
-- Get Solid Bodies from Cut-list Folders and Get Custom Properties (C#) (Get_Solid_Bodies_from_Cut-list_Folders_and_Get_Custom_Properties_Example_CSharp.htm)
-- Get Solid Bodies from Cut-list Folders and Get Custom Properties (VB.NET) (Get_Solid_Bodies_from_Cut-list_Folders_and_Get_Custom_Properties_Example_VBNET.htm)
-- Get Solid Bodies from Cut-list Folders and Get Custom Properties (VBA) (Get_Solid_Bodies_from_Cut-list_Folders_and_Get_Custom_Properties_Example_VB.htm)
+- [Add and Get Custom Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_and_Get_Custom_Properties_Example_VB.htm)
+- [Get Custom Properties for Cut-list Item (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Custom_Properties_for_Cut-list_Item_Example_VB.htm)
+- [Get Solid Bodies from Cut-list Folders and Get Custom Properties (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Solid_Bodies_from_Cut-list_Folders_and_Get_Custom_Properties_Example_CSharp.htm)
+- [Get Solid Bodies from Cut-list Folders and Get Custom Properties (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Solid_Bodies_from_Cut-list_Folders_and_Get_Custom_Properties_Example_VBNET.htm)
+- [Get Solid Bodies from Cut-list Folders and Get Custom Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Solid_Bodies_from_Cut-list_Folders_and_Get_Custom_Properties_Example_VB.htm)
 
 ## See Also
 
+- `ICustomPropertyManager.IGetNames`
 - `ICustomPropertyManager.Get5`
 - `ICustomPropertyManager.GetAll2`
-- `ICustomPropertyManager.IGetNames`
 - `ICustomPropertyManager.IsCustomPropertyEditable`

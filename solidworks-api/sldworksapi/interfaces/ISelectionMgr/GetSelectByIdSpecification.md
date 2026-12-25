@@ -3,62 +3,10 @@ type: method
 interface: ISelectionMgr
 member: GetSelectByIdSpecification
 returns: System.Boolean
-parameters:
-  -
-    name: Object
-    type: System.Object
-    description: Object for which to get the selection specification
-  -
-    name: SelectByString
-    type: System.String
-    description: Feature name of Object; "" if Object is not a feature
-  -
-    name: ObjectType
-    type: System.String
-    description: Type of Object
-  -
-    name: Type
-    type: System.Int32
-    description: Type of Object as defined in swSelectType_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - selections
-related:
-  - IFeature.GetNameForSelection
-  - IModelDocExtension.SelectByID2
-  - ISelectionMgr.DeSelect2
-  - ISelectionMgr.GetSelectedObject6
-  - ISelectionMgr.GetSelectedObjectLoop2
-  - ISelectionMgr.GetSelectedObjectMark
-  - ISelectionMgr.GetSelectedObjectType3
-  - ISelectionMgr.GetSelectedObjectsComponent4
-  - ISelectionMgr.GetSelectedObjectsDrawingView2
-  - ISelectionMgr.GetSelectionPoint2
-  - ISelectionMgr.GetSelectionPointInSketchSpace2
-  - ISelectionMgr.GetSelectionSpecification
-  - ISelectionMgr.SetSelectionPoint2
-keywords:
-  - objects
-  - select
-  - selection
-  - see
-  - also
-  - iselectionmgr
-  - getselectbyidspecification
-  - mgr
-  - id
-  - specification
-  - object
-  - string
-  - type
-  - int32
-  - boolean
-  - vba
-  - vb
-  - net
+since_version: 2015 SP0
+categories: [documents, selections]
 ---
 
 # ISelectionMgr.GetSelectByIdSpecification
@@ -68,20 +16,9 @@ Gets the selection specification for the specified object.
 ## Signature
 
 ```csharp
-System.Boolean GetSelectByIdSpecification( 
-   System.Object
-Object
-,
-   out System.String
-SelectByString
-,
-   out System.String
-ObjectType
-,
-   out System.Int32
-Type
-)
+System.Boolean GetSelectByIdSpecification(System.Object Object, out System.String SelectByString, out System.String ObjectType, out System.Int32 Type)
 ```
+
 ## Parameters
 
 - `Object` (System.Object): Object for which to get the selection specification
@@ -93,24 +30,28 @@ Type
 
 True if successful, false if not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Get Selection Specification (VBA) (Get_Selection_Specification_Example_VB.htm)
-- Get Selection Specification (VB.NET) (Get_Selection_Specification_Example_VBNET.htm)
-- Get Selection Specification (C#) (Get_Selection_Specification_Example_CSharp.htm)
+- [Get Selection Specification (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Selection_Specification_Example_VB.htm)
+- [Get Selection Specification (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Selection_Specification_Example_VBNET.htm)
+- [Get Selection Specification (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Selection_Specification_Example_CSharp.htm)
 
 ## See Also
 
-- `IFeature.GetNameForSelection`
-- `IModelDocExtension.SelectByID2`
-- `ISelectionMgr.DeSelect2`
+- `ISelectionMgr.GetSelectionSpecification`
 - `ISelectionMgr.GetSelectedObject6`
+- `IModelDocExtension.SelectByID2`
+- `IFeature.GetNameForSelection`
 - `ISelectionMgr.GetSelectedObjectLoop2`
 - `ISelectionMgr.GetSelectedObjectMark`
-- `ISelectionMgr.GetSelectedObjectType3`
 - `ISelectionMgr.GetSelectedObjectsComponent4`
 - `ISelectionMgr.GetSelectedObjectsDrawingView2`
+- `ISelectionMgr.GetSelectedObjectType3`
 - `ISelectionMgr.GetSelectionPoint2`
 - `ISelectionMgr.GetSelectionPointInSketchSpace2`
-- `ISelectionMgr.GetSelectionSpecification`
+- `ISelectionMgr.DeSelect2`
 - `ISelectionMgr.SetSelectionPoint2`

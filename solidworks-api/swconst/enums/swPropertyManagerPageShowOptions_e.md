@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerPageShowOptions_e
-description: Options for showing PropertyManager pages. Bitmask.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swPropertyManagerPageShowOptions_e

@@ -3,27 +3,10 @@ type: method
 interface: ISheetMetalGaugeTableParameters
 member: GetCurrentGaugeNumber
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISheetMetalGaugeTableParameters.GetAvailableGaugeNumbers
-  - ISheetMetalGaugeTableParameters.GetGaugeNumberCount
-  - ISheetMetalGaugeTableParameters.SetCurrentGaugeNumber
-keywords:
-  - getcurrentgaugenumber
-  - isheetmetalgaugetableparameters
-  - sheet
-  - metal
-  - gauge
-  - table
-  - parameters
-  - current
-  - number
-  - string
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # ISheetMetalGaugeTableParameters.GetCurrentGaugeNumber
@@ -35,17 +18,18 @@ Gets the gauge number currently selected from this gauge table.
 ```csharp
 System.String GetCurrentGaugeNumber()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Currently selected gauge number
 
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
 ## Examples
 
-- ISheetMetalGaugeTableParameters (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters)
+- [ISheetMetalGaugeTableParameters](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html)
 
 ## See Also
 

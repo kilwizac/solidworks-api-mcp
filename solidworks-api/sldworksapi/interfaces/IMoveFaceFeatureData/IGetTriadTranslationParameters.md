@@ -3,27 +3,10 @@ type: method
 interface: IMoveFaceFeatureData
 member: IGetTriadTranslationParameters
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IMoveFaceFeatureData.ISetTriadTranslationParameters
-  - IMoveFaceFeatureData.TriadTranslationParameters
-keywords:
-  - igettriadtranslationparameters
-  - imovefacefeaturedata
-  - move
-  - face
-  - feature
-  - data
-  - triad
-  - translation
-  - parameters
-  - double
+since_version: 2010 SP0
+categories: [features, geometry]
 ---
 
 # IMoveFaceFeatureData.IGetTriadTranslationParameters
@@ -35,13 +18,18 @@ Gets the translation parameters for this Move Face feature.
 ```csharp
 System.Double IGetTriadTranslationParameters()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-in-process, unmanaged C++: Pointer to an array of three doubles that are the X, Y, and Z translation parameters VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- in-process, unmanaged C++: Pointer to an array of three doubles that are the X, Y, and Z translation parameters
+
+VBA, VB.NET, C#, and C++/CLI: Not supported
+
+See In-process Methods for details about this type of method.
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
 
 ## See Also
 

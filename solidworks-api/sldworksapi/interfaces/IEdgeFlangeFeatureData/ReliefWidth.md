@@ -3,29 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: ReliefWidth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.PositionType
-  - IEdgeFlangeFeatureData.ReliefDepth
-  - IEdgeFlangeFeatureData.ReliefRatio
-  - IEdgeFlangeFeatureData.ReliefTearType
-keywords:
-  - reliefwidth
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - relief
-  - width
-  - double
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.ReliefWidth
@@ -37,9 +19,6 @@ Gets or sets the width of the relief for this edge flange.
 ```csharp
 System.Double ReliefWidth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,19 +27,24 @@ Relief width; default value is 0.0003683 m
 ## Remarks
 
 This property is valid only if:
-IEdgeFlangeFeatureData::UseDefaultBendRelief
-is set to false,
+- IEdgeFlangeFeatureData::UseDefaultBendRelief is set to false,
+
 - and -
-IEdgeFlangeFeatureData::UseReliefRatio
-is true.
+
+- IEdgeFlangeFeatureData::UseReliefRatio is true.
+
 - and -
-IEdgeFlangeFeatureData::AutoReliefType
-is set to
-swSheetMetalReliefTypes_e
-.:
-swSheetMetalReliefObround
+
+- IEdgeFlangeFeatureData::AutoReliefType is set to swSheetMetalReliefTypes_e.:
+  - swSheetMetalReliefObround
+
 - or -
-swSheetMetalReliefRectangle.
+
+- swSheetMetalReliefRectangle.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

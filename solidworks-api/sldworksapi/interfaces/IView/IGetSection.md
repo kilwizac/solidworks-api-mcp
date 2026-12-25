@@ -3,33 +3,10 @@ type: method
 interface: IView
 member: IGetSection
 returns: DrSection
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.EnumSectionLines
-  - IView.GetSection
-  - IView.GetSectionLineCount2
-  - IView.GetSectionLineInfo2
-  - IView.GetSectionLineStrings
-  - IView.IGetSectionLineInfo2
-  - IView.IGetSectionLineStrings
-  - IView.IGetSectionLines
-keywords:
-  - section
-  - views
-  - see
-  - also
-  - idrsection
-  - drawing
-  - iview
-  - view
-  - igetsection
-  - dr
+since_version: 2000 SP0
+categories: [drawings, ui]
 ---
 
 # IView.IGetSection
@@ -41,13 +18,14 @@ Gets the section for this section view.
 ```csharp
 DrSection IGetSection()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Section for this section view
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 
@@ -57,5 +35,5 @@ Section for this section view
 - `IView.GetSectionLineInfo2`
 - `IView.GetSectionLineStrings`
 - `IView.IGetSectionLineInfo2`
-- `IView.IGetSectionLineStrings`
 - `IView.IGetSectionLines`
+- `IView.IGetSectionLineStrings`

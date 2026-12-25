@@ -1,0 +1,29 @@
+---
+type: property
+interface: IDimXpertCompoundNotchFeature
+member: Blind
+returns: System.Boolean
+docset: swdimxpert
+deprecated: false
+since_version: 2010 SP0
+categories: [features]
+readonly: true
+---
+
+# IDimXpertCompoundNotchFeature.Blind
+
+Gets whether the DimXpert compound notch is blind or through all.
+
+## Signature
+
+```csharp
+System.Boolean Blind {get;}
+```
+
+## Return Value
+
+True if blind; false if through all
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later

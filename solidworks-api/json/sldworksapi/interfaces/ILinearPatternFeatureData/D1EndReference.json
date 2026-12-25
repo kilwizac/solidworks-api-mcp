@@ -1,37 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ILinearPatternFeatureData",
-    "member": "D1EndReference",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "d1endreference",
-      "ilinearpatternfeaturedata",
-      "linear",
-      "pattern",
-      "feature",
-      "data",
-      "d1",
-      "end",
-      "reference",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "ILinearPatternFeatureData.D1EndReference",
-  "description": "Gets or sets the up-to reference geometry in Direction 1 for this linear pattern feature.",
-  "signature": "System.Object D1EndReference {get; set;}",
-  "parameters": [],
-  "returns": "Pattern's up-to reference geometry ( vertex , edge , face , or plane ) in Direction 1",
-  "remarks": "This property is valid only if\nILinearPatternFeatureData::D1EndCondition\nis set to\nswPatternEndCondition_e\n.swPatternEndCondition_UpToReference.\nTo control the pattern in Direction 1, also set:\nILinearPatternFeatureData::D1Axis\nILinearPatternFeatureData::D1EndRefOffset\nILinearPatternFeatureData::D1EndRefReverseOffset\nILinearPatternFeatureData::D1EndUseSeedReference\nILinearPatternFeatureData::D1EndSeedReference (if D1EndUseSeedReference is true)\nILinearPatternFeatureData::D1EndUseSpacing\nILinearPatternFeatureData::D1Spacing (if D1EndUseSpacing is true)\nILinearPatternFeatureData::D1TotalInstances (if D1EndUseSpacing is false)\nFor more information, see the\nLinear Patterns and the Linear Pattern PropertyManager\ntopic in the SOLIDWORKS Design user-interface help.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "ILinearPatternFeatureData",
+  "member": "D1EndReference",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "ILinearPatternFeatureData.D1EndReference",
+ "description": "Gets or sets the up-to reference geometry in Direction 1 for this linear pattern feature.",
+ "signature": "System.Object D1EndReference {get; set;}",
+ "parameters": [],
+ "returns": "Pattern's up-to reference geometry (vertex, edge, face, or plane) in Direction 1",
+ "remarks": "This property is valid only if ILinearPatternFeatureData::D1EndCondition is set to swPatternEndCondition_e.swPatternEndCondition_UpToReference.\n\nTo control the pattern in Direction 1, also set:\n- ILinearPatternFeatureData::D1Axis\n- ILinearPatternFeatureData::D1EndRefOffset\n- ILinearPatternFeatureData::D1EndRefReverseOffset\n- ILinearPatternFeatureData::D1EndUseSeedReference\n  - ILinearPatternFeatureData::D1EndSeedReference (if D1EndUseSeedReference is true)\n- ILinearPatternFeatureData::D1EndUseSpacing\n  - ILinearPatternFeatureData::D1Spacing (if D1EndUseSpacing is true)\n  - ILinearPatternFeatureData::D1TotalInstances (if D1EndUseSpacing is false)\n\nFor more information, see the Linear Patterns and the Linear Pattern PropertyManager topic in the SOLIDWORKS Design user-interface help.",
+ "examples": [],
+ "related": []
 }

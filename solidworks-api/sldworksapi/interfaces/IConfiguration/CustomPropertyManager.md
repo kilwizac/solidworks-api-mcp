@@ -3,23 +3,10 @@ type: property
 interface: IConfiguration
 member: CustomPropertyManager
 returns: CustomPropertyManager
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IFeature.CustomPropertyManager
-  - IModelDocExtension.CustomPropertyManager
-keywords:
-  - custompropertymanager
-  - iconfiguration
-  - configuration
-  - custom
-  - manager
-  - properties
-  - vba
+since_version: 2007 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -32,17 +19,18 @@ Gets the custom property information for this configuration.
 ```csharp
 CustomPropertyManager CustomPropertyManager {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to ICustomPropertyManager object
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get Custom Properties for Configuration (VBA) (Get_Custom_Properties_for_Configuration_Example_VB.htm)
+- [Get Custom Properties for Configuration (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Custom_Properties_for_Configuration_Example_VB.htm)
 
 ## See Also
 

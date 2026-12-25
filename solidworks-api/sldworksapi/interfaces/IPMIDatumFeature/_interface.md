@@ -1,29 +1,24 @@
 ---
 type: interface
 interface: IPMIDatumFeature
-inherits: null
-description: Allows access to a Product and Manufacturing Information (PMI) datum feature.
-member_count: 5
 docset: sldworksapi
-categories:
-  - dimensions
-  - features
-common_members:
-  - Label
-  - LeaderAnchorStyle
-  - LeaderBendLength
-  - Shape
-  - Text
+deprecated: false
+since_version: unknown
+categories: [dimensions, features]
 ---
 
 # IPMIDatumFeature
 
 Allows access to a Product and Manufacturing Information (PMI) datum feature.
 
-## Common Members
+## Remarks
 
-- `Label`
-- `LeaderAnchorStyle`
-- `LeaderBendLength`
-- `Shape`
-- `Text`
+A PMI datum consists of a label in a square or round symbol. Leader and text are optional.
+
+## Examples
+
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
+
+## Accessors
+
+- `IPMIDatumData.GetDatumFeature`

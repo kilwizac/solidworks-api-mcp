@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swExportToDWG_e
-description: Options for the Action parameter of IPartDoc::ExportToDWG2.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swExportToDWG_e

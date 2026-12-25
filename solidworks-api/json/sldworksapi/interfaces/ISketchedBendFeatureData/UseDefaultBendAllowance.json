@@ -1,51 +1,40 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISketchedBendFeatureData",
-    "member": "UseDefaultBendAllowance",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "sketches"
-    ],
-    "related": [
-      "ISketchedBendFeatureData.GetCustomBendAllowance",
-      "ISketchedBendFeatureData.SetCustomBendAllowance"
-    ],
-    "keywords": [
-      "bends",
-      "default",
-      "bend",
-      "allowance",
-      "usedefaultbendallowance",
-      "isketchedbendfeaturedata",
-      "sketched",
-      "feature",
-      "data",
-      "use",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "ISketchedBendFeatureData.UseDefaultBendAllowance",
-  "description": "Gets or sets whether to use the default bend allowance for this sketched bend.",
-  "signature": "System.Boolean UseDefaultBendAllowance {get; set;}",
-  "parameters": [],
-  "returns": "True uses the default bend allowance, false does not",
-  "remarks": "",
-  "examples": [
-    {
-      "title": "ISketchedBendFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISketchedBendFeatureData",
+  "member": "UseDefaultBendAllowance",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2003 SP0",
+  "categories": [
+   "features",
+   "sketches"
   ],
-  "related": [
-    "ISketchedBendFeatureData.GetCustomBendAllowance",
-    "ISketchedBendFeatureData.SetCustomBendAllowance"
-  ]
+  "readonly": false
+ },
+ "title": "ISketchedBendFeatureData.UseDefaultBendAllowance",
+ "description": "Gets or sets whether to use the default bend allowance for this sketched bend.",
+ "signature": "System.Boolean UseDefaultBendAllowance {get; set;}",
+ "parameters": [],
+ "returns": "True uses the default bend allowance, false does not",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "ISketchedBendFeatureData",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISketchedBendFeatureData.html"
+  },
+  {
+   "title": "Change Bend Radius of Sketched Bend (VBA)",
+   "href": "Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm"
+  },
+  {
+   "title": "Set Custom Bend Deduction (VBA)",
+   "href": "Set_Custom_Bend_Deduction_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISketchedBendFeatureData.GetCustomBendAllowance",
+  "ISketchedBendFeatureData.SetCustomBendAllowance"
+ ]
 }

@@ -3,20 +3,10 @@ type: property
 interface: ITexture
 member: VDir
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ITexture.UDir
-keywords:
-  - vdir
-  - itexture
-  - texture
-  - dir
-  - double
+since_version: 2016 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -29,13 +19,14 @@ Gets the V value of the texture-based appearance.
 ```csharp
 System.Double VDir {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 V value of the texture-based appearance
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

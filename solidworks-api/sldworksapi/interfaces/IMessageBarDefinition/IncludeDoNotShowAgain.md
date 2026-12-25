@@ -3,26 +3,11 @@ type: property
 interface: IMessageBarDefinition
 member: IncludeDoNotShowAgain
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - includedonotshowagain
-  - imessagebardefinition
-  - message
-  - bar
-  - definition
-  - include
-  - do
-  - not
-  - show
-  - again
-  - boolean
-readonly: null
+since_version: 2022 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IMessageBarDefinition.IncludeDoNotShowAgain
@@ -34,10 +19,11 @@ Gets or sets whether to display the "Do not show again" check box for this messa
 ```csharp
 System.Boolean IncludeDoNotShowAgain {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True (default) to display the check box, false to not.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

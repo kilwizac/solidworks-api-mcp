@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_BeginTranslationNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when the SOLIDWORKS application starts to import a file.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_BeginTranslationNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP3",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_BeginTranslationNotifyEventHandler",
+ "description": "Notifies the user program when the SOLIDWORKS application starts to import a file.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_BeginTranslationNotifyEventHandler(System.String FileName, System.Int32 Options)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Name of imported file"
   },
-  "title": "DSldWorksEvents_BeginTranslationNotifyEventHandler",
-  "description": "Notifies the user program when the SOLIDWORKS application starts to import a file.",
-  "common_members": []
+  {
+   "name": "Options",
+   "type": "System.Int32",
+   "description": "Option as defined in swTranslationNotifyOptions_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppBeginTranslationNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

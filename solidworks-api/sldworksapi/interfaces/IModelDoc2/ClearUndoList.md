@@ -3,28 +3,10 @@ type: method
 interface: IModelDoc2
 member: ClearUndoList
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.EditRedo2
-  - IModelDoc2.SketchUndo
-  - IModelDocExtension.FinishRecordingUndoObject
-  - IModelDocExtension.StartRecordingUndoObject
-keywords:
-  - undo
-  - clearundolist
-  - imodeldoc2
-  - model
-  - doc2
-  - clear
-  - list
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ClearUndoList
@@ -36,17 +18,14 @@ Clears the undo list for this model document.
 ```csharp
 void ClearUndoList()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
 - `IModelDoc2.EditRedo2`
-- `IModelDoc2.SketchUndo`
 - `IModelDocExtension.FinishRecordingUndoObject`
 - `IModelDocExtension.StartRecordingUndoObject`
+- `IModelDoc2.SketchUndo`

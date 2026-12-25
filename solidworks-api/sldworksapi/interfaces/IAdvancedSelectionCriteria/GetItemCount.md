@@ -3,23 +3,10 @@ type: method
 interface: IAdvancedSelectionCriteria
 member: GetItemCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - selections
-related: []
-keywords:
-  - getitemcount
-  - iadvancedselectioncriteria
-  - advanced
-  - selection
-  - criteria
-  - item
-  - count
-  - int32
+since_version: 2006 SP0
+categories: [assemblies, selections]
 ---
 
 # IAdvancedSelectionCriteria.GetItemCount
@@ -31,9 +18,6 @@ Gets the number of criteria in the advanced component selection criteria list.
 ```csharp
 System.Int32 GetItemCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,12 +25,12 @@ Number of criteria in the advanced component selection criteria list
 
 ## Remarks
 
-Call this method before calling
-IAdvancedSelectionCriteriaClass::GetItem
-and
-IAdvancedSelectionCriteriaClass::DeleteItem
-to get the number of criteria in the advanced component selection criteria list.
+Call this method before calling IAdvancedSelectionCriteriaClass::GetItem and IAdvancedSelectionCriteriaClass::DeleteItem to get the number of criteria in the advanced component selection criteria list.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## Examples
 
-- IAdvancedSelectionCriteria (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedSelectionCriteria)
+- [IAdvancedSelectionCriteria](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedSelectionCriteria.html)

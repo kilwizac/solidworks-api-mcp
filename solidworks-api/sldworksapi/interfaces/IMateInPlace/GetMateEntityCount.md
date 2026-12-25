@@ -3,33 +3,10 @@ type: method
 interface: IMateInPlace
 member: GetMateEntityCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - inplace
-  - mates
-  - getmateentitycount
-  - imateinplace
-  - mate
-  - place
-  - entity
-  - count
-  - int32
-  - component
-  - names
-  - types
-  - vba
-  - vb
-  - net
+since_version: 2004 SP0
+categories: [assemblies]
 ---
 
 # IMateInPlace.GetMateEntityCount
@@ -41,17 +18,18 @@ Gets the number of Inplace mated entities in this assembly.
 ```csharp
 System.Int32 GetMateEntityCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of Inplace mated entities
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Component Names and Types for Inplace Mate (VBA) (Get_Component_Names_and_Types_for_Inplace_Mate_Example_VB.htm)
-- Get Mates (C#) (Get_Mates_Example_CSharp.htm)
-- Get Mates (VB.NET) (Get_Mates_Example_VBNET.htm)
-- Get Mates (VBA) (Get_Mates_Example_VB.htm)
+- [Get Component Names and Types for Inplace Mate (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Component_Names_and_Types_for_Inplace_Mate_Example_VB.htm)
+- [Get Mates (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mates_Example_CSharp.htm)
+- [Get Mates (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mates_Example_VBNET.htm)
+- [Get Mates (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mates_Example_VB.htm)

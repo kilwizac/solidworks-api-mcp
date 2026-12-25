@@ -3,25 +3,10 @@ type: method
 interface: IGtol
 member: GetArcCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.GetArcAtIndex
-  - IGtol.IGetArcAtIndex
-keywords:
-  - arcs
-  - geometric
-  - tolerancing
-  - getarccount
-  - igtol
-  - gtol
-  - arc
-  - count
-  - int32
+categories: [dimensions]
 ---
 
 # IGtol.GetArcCount
@@ -33,9 +18,6 @@ Gets the number of arcs in this GTol.
 ```csharp
 System.Int32 GetArcCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

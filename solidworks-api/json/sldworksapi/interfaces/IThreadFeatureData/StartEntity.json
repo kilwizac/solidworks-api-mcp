@@ -1,35 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IThreadFeatureData",
-    "member": "StartEntity",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "startentity",
-      "ithreadfeaturedata",
-      "thread",
-      "feature",
-      "data",
-      "start",
-      "entity",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "IThreadFeatureData.StartEntity",
-  "description": "Gets or sets the starting entity for the helix of this thread feature.",
-  "signature": "System.Object StartEntity {get; set;}",
-  "parameters": [],
-  "returns": "Vertex , edge , plane , or planar surface (see Remarks )",
-  "remarks": "Use\nIModelDocExtension::SelectByRay\nwith Mark = 2 to select the start entity.\nThis property is optional, but required if\nIThreadFeatureData::Edge\nis not a planar circular\nedge\n.\nSee\nAccessing Selections that Define Features\nfor additional details on using this method.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "IThreadFeatureData",
+  "member": "StartEntity",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "IThreadFeatureData.StartEntity",
+ "description": "Gets or sets the starting entity for the helix of this thread feature.",
+ "signature": "System.Object StartEntity {get; set;}",
+ "parameters": [],
+ "returns": "Vertex, edge, plane, or planar surface (see Remarks)",
+ "remarks": "Use IModelDocExtension::SelectByRay with Mark = 2 to select the start entity.\n\nThis property is optional, but required if IThreadFeatureData::Edge is not a planar circular edge.\n\nSee Accessing Selections that Define Features for additional details on using this method.",
+ "examples": [],
+ "related": []
 }

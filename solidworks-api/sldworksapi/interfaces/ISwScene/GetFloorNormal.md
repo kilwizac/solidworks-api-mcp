@@ -3,32 +3,10 @@ type: method
 interface: ISwScene
 member: GetFloorNormal
 returns: void
-parameters:
-  -
-    name: Point
-    type: MathPoint
-    description: IMathPoint
-  -
-    name: Normal
-    type: MathVector
-    description: IMathVector
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - floor
-  - getfloornormal
-  - iswscene
-  - sw
-  - normal
-  - point
-  - math
-  - vector
-  - void
+since_version: 2015 SP0
+categories: [documents]
 ---
 
 # ISwScene.GetFloorNormal
@@ -38,23 +16,18 @@ Gets the normal to the floor of this scene.
 ## Signature
 
 ```csharp
-void GetFloorNormal( 
-   out MathPoint
-Point
-,
-   out MathVector
-Normal
-)
+void GetFloorNormal(out MathPoint Point, out MathVector Normal)
 ```
+
 ## Parameters
 
 - `Point` (MathPoint): IMathPoint
 - `Normal` (MathVector): IMathVector
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- ISwScene (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene)
+- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)

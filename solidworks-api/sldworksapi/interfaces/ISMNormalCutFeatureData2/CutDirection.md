@@ -3,24 +3,11 @@ type: property
 interface: ISMNormalCutFeatureData2
 member: CutDirection
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - cutdirection
-  - ismnormalcutfeaturedata2
-  - ism
-  - normal
-  - cut
-  - feature
-  - data2
-  - direction
-  - object
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMNormalCutFeatureData2.CutDirection
@@ -32,14 +19,15 @@ Gets or sets the edge, linear curve, or planar face that defines the direction o
 ```csharp
 System.Object CutDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Edge , curve , or face that defines the direction of the Normal Cut
+Edge, curve, or face that defines the direction of the Normal Cut
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- ISMNormalCutFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMNormalCutFeatureData2)
+- [ISMNormalCutFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMNormalCutFeatureData2.html)

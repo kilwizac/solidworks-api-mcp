@@ -1,38 +1,12 @@
 ---
 type: interface
 interface: IFace
-inherits: null
-description: Obsolete. Superseded by
-IFace2
-.
-member_count: 80
 docset: sldworksapi
-categories:
-  - geometry
-common_members:
-  - AddPropertyExtension
-  - CreateSheetBody
-  - CreateSheetBodyByFaceExtension
-  - EnumEdges
-  - EnumLoops
-  - FaceInSurfaceSense
-  - GetArea
-  - GetBody
+deprecated: true
+since_version: unknown
+categories: [geometry]
 ---
 
 # IFace
 
-Obsolete. Superseded by
-IFace2
-.
-
-## Common Members
-
-- `AddPropertyExtension`
-- `CreateSheetBody`
-- `CreateSheetBodyByFaceExtension`
-- `EnumEdges`
-- `EnumLoops`
-- `FaceInSurfaceSense`
-- `GetArea`
-- `GetBody`
+Obsolete. Superseded by IFace2.

@@ -1,0 +1,33 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMotionStudyResults",
+  "member": "GetTorqueFromMate",
+  "returns": "System.Object",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IMotionStudyResults.GetTorqueFromMate",
+ "description": "Gets the torque about the specified mate at the specified time.",
+ "signature": "System.Object GetTorqueFromMate(System.Double Time, System.Object Mate)",
+ "parameters": [
+  {
+   "name": "Time",
+   "type": "System.Double",
+   "description": "Time"
+  },
+  {
+   "name": "Mate",
+   "type": "System.Object",
+   "description": "Mate"
+  }
+ ],
+ "returns": "Torgue about the mate (see Remarks)",
+ "remarks": "If the mate is purely linear, then the return value is [0. 0. 0].",
+ "examples": [],
+ "related": []
+}

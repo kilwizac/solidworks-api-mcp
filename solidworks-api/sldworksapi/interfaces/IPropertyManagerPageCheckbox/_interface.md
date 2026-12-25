@@ -1,28 +1,25 @@
 ---
 type: interface
 interface: IPropertyManagerPageCheckbox
-inherits: null
-description: Allows you to access a
-PropertyManager page
-check box.
-member_count: 3
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - Caption
-  - Checked
-  - State
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IPropertyManagerPageCheckbox
 
-Allows you to access a
-PropertyManager page
-check box.
+Allows you to access a PropertyManager page check box.
 
-## Common Members
+## Remarks
 
-- `Caption`
-- `Checked`
-- `State`
+See Using PropertyManagerPage2 and the Related Objects for more information.
+
+## Examples
+
+- [Set Focus on PropertyManager Page Control (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Focus_on_PropertyManager_Page_Control_Example_VB.htm)
+
+## Accessors
+
+- `IPropertyManagerPage2.AddControl`
+- `IPropertyManagerPage2.IAddControl`

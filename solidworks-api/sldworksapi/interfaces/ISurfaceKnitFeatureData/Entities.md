@@ -3,26 +3,11 @@ type: property
 interface: ISurfaceKnitFeatureData
 member: Entities
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfaceKnitFeatureData.GetEntitiesCount
-  - ISurfaceKnitFeatureData.IGetEntities
-  - ISurfaceKnitFeatureData.ISetEntities
-keywords:
-  - entities
-  - isurfaceknitfeaturedata
-  - surface
-  - knit
-  - feature
-  - data
-  - object
-  - vba
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # ISurfaceKnitFeatureData.Entities
@@ -34,23 +19,22 @@ Gets or sets the knitted faces and surfaces.
 ```csharp
 System.Object Entities {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of knit entities ( faces and surfaces )
+Array of knit entities (faces and surfaces)
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- Get Knit Surface Data (VBA) (Get_Knit_Surface_Data_Example_VB.htm)
+- [Get Knit Surface Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Knit_Surface_Data_Example_VB.htm)
 
 ## See Also
 

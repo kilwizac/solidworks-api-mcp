@@ -3,26 +3,10 @@ type: property
 interface: IMate2
 member: HasTreatInterferenceAsShrinkFit
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - mates
-  - see
-  - also
-  - imate2
-  - interference
-  - hastreatinterferenceasshrinkfit
-  - mate2
-  - has
-  - treat
-  - shrink
-  - fit
-  - boolean
+since_version: 2009 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -35,10 +19,11 @@ Gets whether interference in this mate is treated as shrink/press fit.
 ```csharp
 System.Boolean HasTreatInterferenceAsShrinkFit {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if interference is treated as shrink/press fit, false if not
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

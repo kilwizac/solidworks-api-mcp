@@ -3,32 +3,11 @@ type: property
 interface: IImportIgesData
 member: IncludeSurfaces
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related:
-  - IImportIgesData.ProcessByLevel
-keywords:
-  - includesurfaces
-  - iimportigesdata
-  - import
-  - iges
-  - data
-  - include
-  - surfaces
-  - boolean
-  - specify
-  - levels
-  - values
-  - file
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2005 SP3
+categories: [documents, file-io]
+readonly: false
 ---
 
 # IImportIgesData.IncludeSurfaces
@@ -40,9 +19,6 @@ Gets or sets whether to import surfaces.
 ```csharp
 System.Boolean IncludeSurfaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,17 +26,17 @@ True to import surfaces, false to not
 
 ## Remarks
 
-To import curves, use
-IImportIgesData::IncludeCurves
-and
-IImportIgesData::CurvesAsSketches
-.
+To import curves, use IImportIgesData::IncludeCurves and IImportIgesData::CurvesAsSketches.
+
+## Availability
+
+SOLIDWORKS 2005 SP3 and later
 
 ## Examples
 
-- Specify IGES Levels and Values, Then Import IGES File (C#) (Specify_IGES_Levels_and_Values_Then_Import_IGES_File_Example_CSharp.htm)
-- Specify IGES Levels and Values, Then Import IGES File (VB.NET) (Specify_IGES_Levels_and_Values_Then_Import_IGES_File_Example_VBNET.htm)
-- Specify IGES Levels and Values, Then Import IGES File (VBA) (Specify_IGES_Levels_and_Values,_Then_Import_IGES_File_Example_VB.htm)
+- [Specify IGES Levels and Values, Then Import IGES File (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Specify_IGES_Levels_and_Values_Then_Import_IGES_File_Example_CSharp.htm)
+- [Specify IGES Levels and Values, Then Import IGES File (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Specify_IGES_Levels_and_Values_Then_Import_IGES_File_Example_VBNET.htm)
+- [Specify IGES Levels and Values, Then Import IGES File (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Specify_IGES_Levels_and_Values,_Then_Import_IGES_File_Example_VB.htm)
 
 ## See Also
 

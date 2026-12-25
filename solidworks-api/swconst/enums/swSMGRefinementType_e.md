@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSMGRefinementType_e
-description: SMG export refinement types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSMGRefinementType_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swParamType_e
-description: Parameter data types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swParamType_e

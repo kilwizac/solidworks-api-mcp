@@ -3,37 +3,11 @@ type: property
 interface: IRayTraceRendererOptions
 member: HasCartoonEdges
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - ui
-related:
-  - IRayTraceRendererOptions.ContourLineColor
-  - IRayTraceRendererOptions.ContourLineThickness
-keywords:
-  - hascartoonedges
-  - iraytracerendereroptions
-  - ray
-  - trace
-  - renderer
-  - options
-  - has
-  - cartoon
-  - edges
-  - boolean
-  - update
-  - graphics
-  - area
-  - after
-  - changing
-  - render
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2016 SP0
+categories: [geometry, ui]
+readonly: false
 ---
 
 # IRayTraceRendererOptions.HasCartoonEdges
@@ -45,9 +19,6 @@ Gets or sets whether to render with cartoon edges.
 ```csharp
 System.Boolean HasCartoonEdges {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -55,31 +26,23 @@ True to render with cartoon edges, false to not
 
 ## Remarks
 
-This property is only available when
-IRayTraceRendererOptions::ContourCartoonRenderingEnabled
-is true and
-IRayTraceRendererOptions::RenderType
-is swRayTraceRenderingType_e.swRayTraceCartoon.
-To set cartoon...
-Set IRayTraceRendererOptions::HasCartoonEdges to...
-Set
-IRayTraceRendererOptions::HasCartoonShading
-to...
-Edges
-True
-False
-Shading
-False
-True
-Edges and shading
-True
-True
+This property is only available when IRayTraceRendererOptions::ContourCartoonRenderingEnabled is true and IRayTraceRendererOptions::RenderType is swRayTraceRenderingType_e.swRayTraceCartoon.
+
+| To set cartoon... | Set IRayTraceRendererOptions::HasCartoonEdges to... | Set IRayTraceRendererOptions::HasCartoonShading to... |
+|---|---|---|
+| Edges | True | False |
+| Shading | False | True |
+| Edges and shading | True | True |
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- Update Graphics Area After Changing Render Options (C#) (Update_Graphics_After_Changing_Render_Options_Example_CSharp.htm)
-- Update Graphics Area After Changing Render Options (VB.NET) (Update_Graphics_After_Changing_Render_Options_Example_VBNET.htm)
-- Update Graphics Area After Changing Render Options (VBA) (Update_Graphics_After_Changing_Render_Options_Example_VB.htm)
+- [Update Graphics Area After Changing Render Options (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Update_Graphics_After_Changing_Render_Options_Example_CSharp.htm)
+- [Update Graphics Area After Changing Render Options (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Update_Graphics_After_Changing_Render_Options_Example_VBNET.htm)
+- [Update Graphics Area After Changing Render Options (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Update_Graphics_After_Changing_Render_Options_Example_VB.htm)
 
 ## See Also
 

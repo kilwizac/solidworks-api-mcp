@@ -3,41 +3,11 @@ type: property
 interface: ILoftFeatureData
 member: StartTangentLength
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILoftFeatureData.EndConstraintApplyToAll
-  - ILoftFeatureData.EndConstraintDraftAngle
-  - ILoftFeatureData.EndConstraintDraftAngleDirection
-  - ILoftFeatureData.EndTangencyType
-  - ILoftFeatureData.EndTangentLength
-  - ILoftFeatureData.GetGuideTangencyType
-  - ILoftFeatureData.MaintainTangency
-  - ILoftFeatureData.ReverseEndTangentDirection
-  - ILoftFeatureData.ReverseStartTangentDirection
-  - ILoftFeatureData.SetGuideTangencyType
-  - ILoftFeatureData.StartConstraintApplyToAll
-  - ILoftFeatureData.StartConstraintDraftAngle
-  - ILoftFeatureData.StartConstraintDraftAngleDirection
-  - ILoftFeatureData.StartTangencyType
-keywords:
-  - tangent
-  - lofts
-  - see
-  - also
-  - iloftfeaturedata
-  - starttangentlength
-  - loft
-  - feature
-  - data
-  - start
-  - length
-  - double
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ILoftFeatureData.StartTangentLength
@@ -49,26 +19,27 @@ Gets or sets the start tangent length for this loft feature.
 ```csharp
 System.Double StartTangentLength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Start tangent length
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
+- `ILoftFeatureData.GetGuideTangencyType`
+- `ILoftFeatureData.SetGuideTangencyType`
 - `ILoftFeatureData.EndConstraintApplyToAll`
 - `ILoftFeatureData.EndConstraintDraftAngle`
 - `ILoftFeatureData.EndConstraintDraftAngleDirection`
 - `ILoftFeatureData.EndTangencyType`
 - `ILoftFeatureData.EndTangentLength`
-- `ILoftFeatureData.GetGuideTangencyType`
 - `ILoftFeatureData.MaintainTangency`
 - `ILoftFeatureData.ReverseEndTangentDirection`
 - `ILoftFeatureData.ReverseStartTangentDirection`
-- `ILoftFeatureData.SetGuideTangencyType`
 - `ILoftFeatureData.StartConstraintApplyToAll`
 - `ILoftFeatureData.StartConstraintDraftAngle`
 - `ILoftFeatureData.StartConstraintDraftAngleDirection`

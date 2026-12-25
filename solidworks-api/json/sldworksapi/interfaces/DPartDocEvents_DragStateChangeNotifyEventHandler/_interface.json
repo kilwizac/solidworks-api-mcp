@@ -1,17 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_DragStateChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when starting or stopping the dragging of an Instant3D manipulator.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_DragStateChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_DragStateChangeNotifyEventHandler",
+ "description": "Fired when starting or stopping the dragging of an Instant3D manipulator.",
+ "signature": "public delegate System.Int32 DPartDocEvents_DragStateChangeNotifyEventHandler(System.Boolean State)",
+ "parameters": [
+  {
+   "name": "State",
+   "type": "System.Boolean",
+   "description": "True if dragging of the Instant3D manipulator has started; false if dragging of the Instant3D manipulator has stopped"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartDragStateChangeNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Events When Dragging Instant3D Manipulator in a Part (C#)",
+   "href": "Fire_Events_When_Dragging_Instant3D_Manipulator_in_a_Part_Example_CSharp.htm"
   },
-  "title": "DPartDocEvents_DragStateChangeNotifyEventHandler",
-  "description": "Fired when starting or stopping the dragging of an Instant3D manipulator.",
-  "common_members": []
+  {
+   "title": "Fire Events When Dragging Instant3D Manipulator in a Part (VB.NET)",
+   "href": "Fire_Events_When_Dragging_Instant3D_Manipulator_in_a_Part_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Events When Dragging Instant3D Manipulator in a Part (VBA)",
+   "href": "Fire_Events_When_Dragging_Instant3D_Manipulator_in_a_Part_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

@@ -3,27 +3,10 @@ type: method
 interface: ISketchSpline
 member: GetPointCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchSpline.DeletePoint
-  - ISketchSpline.GetPoints2
-  - ISketchSpline.IEnumPoints
-  - ISketchSpline.InsertPoint
-  - ISketchSpline.ShowInflectionPoints
-  - ISplineHandle.SplinePointNumber
-keywords:
-  - getpointcount
-  - isketchspline
-  - sketch
-  - spline
-  - point
-  - count
-  - int32
+since_version: 2000 SP0
+categories: [sketches]
 ---
 
 # ISketchSpline.GetPointCount
@@ -35,13 +18,14 @@ Gets the number of points in this sketch spline segment.
 ```csharp
 System.Int32 GetPointCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of points in this sketch spline segment
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 
@@ -49,5 +33,5 @@ Number of points in this sketch spline segment
 - `ISketchSpline.GetPoints2`
 - `ISketchSpline.IEnumPoints`
 - `ISketchSpline.InsertPoint`
-- `ISketchSpline.ShowInflectionPoints`
 - `ISplineHandle.SplinePointNumber`
+- `ISketchSpline.ShowInflectionPoints`

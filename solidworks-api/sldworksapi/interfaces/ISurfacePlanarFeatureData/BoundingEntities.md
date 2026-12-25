@@ -3,27 +3,11 @@ type: property
 interface: ISurfacePlanarFeatureData
 member: BoundingEntities
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfacePlanarFeatureData.GetBoundingEntitiesCount
-  - ISurfacePlanarFeatureData.IGetBoundingEntities
-  - ISurfacePlanarFeatureData.ISetBoundingEntities
-keywords:
-  - boundingentities
-  - isurfaceplanarfeaturedata
-  - surface
-  - planar
-  - feature
-  - data
-  - bounding
-  - entities
-  - object
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # ISurfacePlanarFeatureData.BoundingEntities
@@ -35,9 +19,6 @@ Gets or sets the bounding entities for this planar surface feature.
 ```csharp
 System.Object BoundingEntities {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,13 +26,15 @@ Array of bounding entities
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- ISurfacePlanarFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfacePlanarFeatureData)
+- [ISurfacePlanarFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfacePlanarFeatureData.html)
 
 ## See Also
 

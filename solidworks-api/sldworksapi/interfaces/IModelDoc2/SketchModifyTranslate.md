@@ -3,53 +3,10 @@ type: method
 interface: IModelDoc2
 member: SketchModifyTranslate
 returns: void
-parameters:
-  -
-    name: StartX
-    type: System.Double
-    description: X sketch value defining the from-position
-  -
-    name: StartY
-    type: System.Double
-    description: Y sketch value defining the from-position
-  -
-    name: EndX
-    type: System.Double
-    description: X sketch value defining the to-position
-  -
-    name: EndY
-    type: System.Double
-    description: Y sketch value defining the to-position
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related:
-  - IModelDoc2.ToolsSketchTranslate
-keywords:
-  - coordinate
-  - sketch
-  - see
-  - also
-  - isketch
-  - translate
-  - origin
-  - sketchmodifytranslate
-  - imodeldoc2
-  - model
-  - doc2
-  - modify
-  - start
-  - double
-  - end
-  - void
-  - vba
-  - vb
-  - net
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.SketchModifyTranslate
@@ -59,20 +16,9 @@ Translates the coordinate system of the active or selected sketch.
 ## Signature
 
 ```csharp
-void SketchModifyTranslate( 
-   System.Double
-StartX
-,
-   System.Double
-StartY
-,
-   System.Double
-EndX
-,
-   System.Double
-EndY
-)
+void SketchModifyTranslate(System.Double StartX, System.Double StartY, System.Double EndX, System.Double EndY)
 ```
+
 ## Parameters
 
 - `StartX` (System.Double): X sketch value defining the from-position
@@ -84,11 +30,15 @@ EndY
 
 The sketch is translated from the XY start point position to the XY end point position.
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Translate Sketch (VBA) (Translate_Sketch_Example_VB.htm)
-- Translate Sketch (VB.NET) (Translate_Sketch_Example_VBNET.htm)
-- Translate Sketch (C#) (Translate_Sketch_Example_CSharp.htm)
+- [Translate Sketch (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Translate_Sketch_Example_VB.htm)
+- [Translate Sketch (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Translate_Sketch_Example_VBNET.htm)
+- [Translate Sketch (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Translate_Sketch_Example_CSharp.htm)
 
 ## See Also
 

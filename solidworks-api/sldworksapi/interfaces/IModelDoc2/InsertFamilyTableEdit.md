@@ -3,39 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertFamilyTableEdit
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IDesignTable
-  - IModelDoc2.CloseFamilyTable
-  - IModelDoc2.DeleteDesignTable
-  - IModelDoc2.GetDesignTable
-  - IModelDoc2.IGetDesignTable
-  - IModelDoc2.InsertFamilyTableNew
-  - IModelDoc2.InsertFamilyTableOpen
-  - IModelDocExtension.HasDesignTable
-keywords:
-  - design
-  - tables
-  - see
-  - also
-  - idesigntable
-  - excel
-  - table
-  - insertfamilytableedit
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - family
-  - edit
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.InsertFamilyTableEdit
@@ -47,21 +18,18 @@ Edits an open design table from Microsoft Excel.
 ```csharp
 void InsertFamilyTableEdit()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IDesignTable`
-- `IModelDoc2.CloseFamilyTable`
 - `IModelDoc2.DeleteDesignTable`
 - `IModelDoc2.GetDesignTable`
 - `IModelDoc2.IGetDesignTable`
 - `IModelDoc2.InsertFamilyTableNew`
 - `IModelDoc2.InsertFamilyTableOpen`
+- `IModelDoc2.CloseFamilyTable`
 - `IModelDocExtension.HasDesignTable`
+- `IDesignTable`

@@ -3,31 +3,10 @@ type: method
 interface: IDisplayDimension
 member: IsReferenceDim
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDimension.IsReference
-  - IDrawingDoc.InsertRefDim
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - reference
-  - dimensions
-  - isreferencedim
-  - idisplaydimension
-  - display
-  - dim
-  - boolean
-  - add
-  - vb
-  - net
-  - vba
+since_version: 2015 SP0
+categories: [dimensions]
 ---
 
 # IDisplayDimension.IsReferenceDim
@@ -39,19 +18,20 @@ Gets whether this display dimension is a reference dimension.
 ```csharp
 System.Boolean IsReferenceDim()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this display dimension is a reference dimension, false if not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Add Reference Dimension (C#) (Add_Reference_Dimension_Example_CSharp.htm)
-- Add Reference Dimension (VB.NET) (Add_Reference_Dimension_Example_VBNET.htm)
-- Add Reference Dimension (VBA) (Add_Reference_Dimension_Example_VB.htm)
+- [Add Reference Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Reference_Dimension_Example_CSharp.htm)
+- [Add Reference Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Reference_Dimension_Example_VBNET.htm)
+- [Add Reference Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Reference_Dimension_Example_VB.htm)
 
 ## See Also
 

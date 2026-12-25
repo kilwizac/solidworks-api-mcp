@@ -1,31 +1,41 @@
 ---
 type: interface
 interface: ISlotMateFeatureData
-inherits: null
-description: Allows access to a slot mate feature.
-member_count: 6
 docset: sldworksapi
-categories:
-  - assemblies
-  - features
-common_members:
-  - Constraint
-  - Distance
-  - EntitiesToMate
-  - FlipDirection
-  - MateAlignment
-  - Percent
+deprecated: false
+since_version: 2019 SP0
+categories: [assemblies, features]
 ---
 
 # ISlotMateFeatureData
 
 Allows access to a slot mate feature.
 
-## Common Members
+## Remarks
 
-- `Constraint`
-- `Distance`
-- `EntitiesToMate`
-- `FlipDirection`
-- `MateAlignment`
-- `Percent`
+A slot mate is a mate between:
+- A bolt and either a straight slot or an arced slot.
+- Two slots, straight or arced
+
+IMateFeatureData is the parent of this mate interface.
+
+To create a slot mate:
+1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.
+2. Specify ISlotMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities using Mark = 1.
+3. Specify other properties of the SlotMateFeatureData object. as required.
+
+To edit a slot mate:
+1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.
+2. Cast the MateFeatureData object to a SlotMateFeatureData object.
+3. Modify the SlotMateFeatureData object.
+4. Call IFeature::ModifyDefinition.
+
+To delete this slot mate, use IModelDocExtension::DeleteSelection2.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
+## Examples
+
+- [Create Slot Mate (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Slot_Mate_Example_CSharp.htm)

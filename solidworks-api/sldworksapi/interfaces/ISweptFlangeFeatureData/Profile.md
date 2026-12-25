@@ -3,25 +3,11 @@ type: property
 interface: ISweptFlangeFeatureData
 member: Profile
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISweptFlangeFeatureData.FlattenAlongPath
-  - ISweptFlangeFeatureData.MaterialInside
-keywords:
-  - profile
-  - isweptflangefeaturedata
-  - swept
-  - flange
-  - feature
-  - data
-  - object
-  - isheetmetalgaugetableparameters
-readonly: null
+since_version: 2021 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISweptFlangeFeatureData.Profile
@@ -33,22 +19,23 @@ Gets or sets the sweep profile of this swept flange feature.
 ```csharp
 System.Object Profile {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Sketch consisting of lines and arcs (see Remarks )
+Sketch consisting of lines and arcs (see Remarks)
 
 ## Remarks
 
 Splines are not supported in sweep profile sketches.
 
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
 ## Examples
 
-- ISweptFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweptFlangeFeatureData)
-- ISheetMetalGaugeTableParameters (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters)
+- [ISweptFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweptFlangeFeatureData.html)
+- [ISheetMetalGaugeTableParameters](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html)
 
 ## See Also
 

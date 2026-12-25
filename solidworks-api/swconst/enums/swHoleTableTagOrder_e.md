@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHoleTableTagOrder_e
-description: Method by which to assign tag numbers to holes of the same size.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swHoleTableTagOrder_e

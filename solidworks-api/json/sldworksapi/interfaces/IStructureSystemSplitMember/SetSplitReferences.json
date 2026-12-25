@@ -1,53 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IStructureSystemSplitMember",
-    "member": "SetSplitReferences",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "References",
-        "type": "System.Object",
-        "description": "Array of split member references, e.g.: Face2 IRefPlane Member"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "setsplitreferences",
-      "istructuresystemsplitmember",
-      "structure",
-      "split",
-      "member",
-      "references",
-      "object",
-      "boolean",
-      "iprimarymemberpathsegmentfeaturedata"
-    ]
-  },
-  "title": "IStructureSystemSplitMember.SetSplitReferences",
-  "description": "Sets the split member references.",
-  "signature": "System.Boolean SetSplitReferences( \n   System.Object\nReferences\n)",
-  "parameters": [
-    {
-      "name": "References",
-      "type": "System.Object",
-      "description": "Array of split member references, e.g.: Face2 IRefPlane Member"
-    }
-  ],
-  "returns": "True if split member references successfully set, false if not",
-  "remarks": "This method is valid only if\nIStructureSystemSplitMember::MemberType\nis set to\nswStructureSplitMemberType_e\n.swStructureSplitMember_Reference.",
-  "examples": [
-    {
-      "title": "IPrimaryMemberPathSegmentFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IStructureSystemSplitMember",
+  "member": "SetSplitReferences",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IStructureSystemSplitMember.SetSplitReferences",
+ "description": "Sets the split member references.",
+ "signature": "System.Boolean SetSplitReferences(System.Object References)",
+ "parameters": [
+  {
+   "name": "References",
+   "type": "System.Object",
+   "description": "Array of split member references, e.g.:\n- Face2\n- IRefPlane\n- Member"
+  }
+ ],
+ "returns": "True if split member references successfully set, false if not",
+ "remarks": "This method is valid only if IStructureSystemSplitMember::MemberType is set to swStructureSplitMemberType_e.swStructureSplitMember_Reference.",
+ "examples": [
+  {
+   "title": "IPrimaryMemberPathSegmentFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData.html"
+  }
+ ],
+ "related": []
 }

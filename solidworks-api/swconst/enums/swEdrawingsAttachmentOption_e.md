@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEdrawingsAttachmentOption_e
-description: Configuration options for creating and attaching STEP files when publishing a part or assembly to eDrawings.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swEdrawingsAttachmentOption_e

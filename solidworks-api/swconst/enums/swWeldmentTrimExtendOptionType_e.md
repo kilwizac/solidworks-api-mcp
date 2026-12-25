@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWeldmentTrimExtendOptionType_e
-description: Options for weldment trim extensions. Bitmask
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swWeldmentTrimExtendOptionType_e

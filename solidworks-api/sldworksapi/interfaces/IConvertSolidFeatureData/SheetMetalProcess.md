@@ -3,24 +3,10 @@ type: property
 interface: IConvertSolidFeatureData
 member: SheetMetalProcess
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - sheetmetalprocess
-  - iconvertsolidfeaturedata
-  - convert
-  - solid
-  - feature
-  - data
-  - sheet
-  - metal
-  - process
-  - string
+since_version: 2025 SP3
+categories: [features]
 readonly: true
 ---
 
@@ -33,10 +19,11 @@ Gets the sheet metal process name for this convert solid feature.
 ```csharp
 System.String SheetMetalProcess {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of sheet metal process
+
+## Availability
+
+SOLIDWORKS 2025 SP3 and later

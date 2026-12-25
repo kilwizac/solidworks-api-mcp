@@ -1,30 +1,12 @@
 ---
 type: interface
 interface: IEnumComponents
-inherits: null
-description: Obsolete. Superseded by
-IEnumComponents2
-.
-member_count: 4
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: true
+since_version: unknown
+categories: [documents]
 ---
 
 # IEnumComponents
 
-Obsolete. Superseded by
-IEnumComponents2
-.
-
-## Common Members
-
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+Obsolete. Superseded by IEnumComponents2.

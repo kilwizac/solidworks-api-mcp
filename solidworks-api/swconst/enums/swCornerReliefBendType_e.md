@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCornerReliefBendType_e
-description: Sheet metal corner relief bend types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCornerReliefBendType_e

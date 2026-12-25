@@ -3,23 +3,11 @@ type: property
 interface: ISurfaceRadiateFeatureData
 member: Flip
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfaceRadiateFeatureData.DirectionReference
-keywords:
-  - flip
-  - isurfaceradiatefeaturedata
-  - surface
-  - radiate
-  - feature
-  - data
-  - boolean
-readonly: null
+since_version: 2001Plus SP2
+categories: [features]
+readonly: false
 ---
 
 # ISurfaceRadiateFeatureData.Flip
@@ -31,9 +19,6 @@ Gets or sets whether to flip the direction of this surface radiate feature.
 ```csharp
 System.Boolean Flip {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,13 +26,15 @@ True flips the radiate direction, false does not
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
 
 ## Examples
 
-- ISurfaceRadiateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData)
+- [ISurfaceRadiateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData.html)
 
 ## See Also
 

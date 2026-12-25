@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: IRipFeatureData
-inherits: null
-description: Allows access to a rip feature.
-member_count: 10
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Edges
-  - Gap
-  - GetDirection
-  - GetEdgesCount
-  - IAccessSelections
-  - IGetEdges
-  - ISetEdges
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IRipFeatureData
 
 Allows access to a rip feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Edges`
-- `Gap`
-- `GetDirection`
-- `GetEdgesCount`
-- `IAccessSelections`
-- `IGetEdges`
-- `ISetEdges`
+- [Access Edges on Rip Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Access_and_Release_Access_to_Edges_Example_VB.htm)
+- [Access Edges on Rip Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Access_and_Release_Access_to_Edges_Example_VBNET.htm)
+- [Access Edges on Rip Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Access_and_Release_Access_to_Edges_Example_CSharp.htm)
+
+## See Also
+
+- `IModelDoc2.InsertRip`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

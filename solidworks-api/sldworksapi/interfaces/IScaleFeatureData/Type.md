@@ -3,21 +3,11 @@ type: property
 interface: IScaleFeatureData
 member: Type
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - type
-  - iscalefeaturedata
-  - scale
-  - feature
-  - data
-  - int32
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IScaleFeatureData.Type
@@ -29,14 +19,15 @@ Gets or sets the scale type.
 ```csharp
 System.Int32 Type {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of scale as defined in swScaleType_e
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- IScaleFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IScaleFeatureData)
+- [IScaleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IScaleFeatureData.html)

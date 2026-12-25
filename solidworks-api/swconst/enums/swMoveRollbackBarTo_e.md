@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMoveRollbackBarTo_e
-description: Position to move rollback bar.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swMoveRollbackBarTo_e

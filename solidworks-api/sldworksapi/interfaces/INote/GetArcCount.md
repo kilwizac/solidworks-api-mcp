@@ -3,22 +3,10 @@ type: method
 interface: INote
 member: GetArcCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - INote.GetArcAtIndex
-  - INote.IGetArcAtIndex
-keywords:
-  - getarccount
-  - inote
-  - note
-  - arc
-  - count
-  - int32
+categories: [dimensions]
 ---
 
 # INote.GetArcCount
@@ -30,9 +18,6 @@ Gets the number of arcs in the note.
 ```csharp
 System.Int32 GetArcCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

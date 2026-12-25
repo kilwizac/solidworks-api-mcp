@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DModelViewEvents_GraphicsRenderPostNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired after all SOLIDWORKS graphics are drawn, including SOLIDWORKS model, sketch, dimension, and annotation graphics.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": []
-  },
-  "title": "DModelViewEvents_GraphicsRenderPostNotifyEventHandler",
-  "description": "Fired after all SOLIDWORKS graphics are drawn, including SOLIDWORKS model, sketch, dimension, and annotation graphics.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DModelViewEvents_GraphicsRenderPostNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "DModelViewEvents_GraphicsRenderPostNotifyEventHandler",
+ "description": "Fired after all SOLIDWORKS graphics are drawn, including SOLIDWORKS model, sketch, dimension, and annotation graphics.",
+ "signature": "public delegate System.Int32 DModelViewEvents_GraphicsRenderPostNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "This event:\n- is always fired after rendering to Layer2. Depending on optimization:\n  - RenderLayer0Notify is fired when SOLIDWORKS renders to Layer0.\n  - BufferSwapNotify is fired after rendering to Layer0.\n- allows third-party applications to draw graphics in the SOLIDWORKS model window without worrying about SOLIDWORKS graphics being drawn over them.\n- does not support depth buffering.\n\nIf developing a C++ application, use swViewGraphicsRenderPostNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

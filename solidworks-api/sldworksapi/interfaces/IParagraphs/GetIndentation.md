@@ -3,36 +3,10 @@ type: method
 interface: IParagraphs
 member: GetIndentation
 returns: System.Boolean
-parameters:
-  -
-    name: FirstlineIndent
-    type: System.Double
-    description: Indentation of first line
-  -
-    name: Indent
-    type: System.Double
-    description: Indentation of lines other than the first line
-  -
-    name: IndentIncrement
-    type: System.Double
-    description: Amount by which to increment the current indents
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IParagraphs.SetIndentation
-keywords:
-  - getindentation
-  - iparagraphs
-  - paragraphs
-  - indentation
-  - firstline
-  - indent
-  - double
-  - increment
-  - boolean
+since_version: 2016 SP0
+categories: [dimensions]
 ---
 
 # IParagraphs.GetIndentation
@@ -42,17 +16,9 @@ Gets the indentation of the current paragraph.
 ## Signature
 
 ```csharp
-System.Boolean GetIndentation( 
-   out System.Double
-FirstlineIndent
-,
-   out System.Double
-Indent
-,
-   out System.Double
-IndentIncrement
-)
+System.Boolean GetIndentation(out System.Double FirstlineIndent, out System.Double Indent, out System.Double IndentIncrement)
 ```
+
 ## Parameters
 
 - `FirstlineIndent` (System.Double): Indentation of first line
@@ -65,9 +31,11 @@ True if successful, false if not
 
 ## Remarks
 
-Before calling this method, set the current paragraph using
-IParagraphs::CurrentParagraph
-.
+Before calling this method, set the current paragraph using IParagraphs::CurrentParagraph.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

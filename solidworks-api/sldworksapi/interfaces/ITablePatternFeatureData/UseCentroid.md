@@ -3,24 +3,11 @@ type: property
 interface: ITablePatternFeatureData
 member: UseCentroid
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - centroid
-  - usecentroid
-  - itablepatternfeaturedata
-  - table
-  - pattern
-  - feature
-  - data
-  - use
-  - boolean
-readonly: null
+since_version: 2001 SP0
+categories: [features]
+readonly: false
 ---
 
 # ITablePatternFeatureData.UseCentroid
@@ -32,9 +19,6 @@ Gets or sets whether to set the reference point to the centroid of the seed feat
 ```csharp
 System.Boolean UseCentroid {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ True to use the seed feature's centroid as the reference point, false to not
 
 ## Remarks
 
-If this property is set to false, then you must specify
-ITablePatternFeatureData::ReferencePoint
-.
+If this property is set to false, then you must specify ITablePatternFeatureData::ReferencePoint.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- ITablePatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITablePatternFeatureData)
+- [ITablePatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITablePatternFeatureData.html)

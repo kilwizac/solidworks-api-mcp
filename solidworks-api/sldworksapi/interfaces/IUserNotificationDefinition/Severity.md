@@ -3,22 +3,11 @@ type: property
 interface: IUserNotificationDefinition
 member: Severity
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - severity
-  - iusernotificationdefinition
-  - user
-  - notification
-  - definition
-  - int32
-  - iusernotificationhandler
-readonly: null
+since_version: 2022 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IUserNotificationDefinition.Severity
@@ -30,14 +19,11 @@ Gets or sets the severity level of this user notification.
 ```csharp
 System.Int32 Severity {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Severity level as defined by swUserNotificationSeverity_e
 
-## Examples
+## Availability
 
-- IUserNotificationHandler (ms-its:swpublishedapi.chm::/SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.IUserNotificationHandler.html)
+SOLIDWORKS 2022 SP0 and later

@@ -1,0 +1,87 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertCompoundClosedSlot3DFeature",
+  "member": "GetNominalClosedSlot",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IDimXpertCompoundClosedSlot3DFeature.GetNominalClosedSlot",
+ "description": "Gets various attributes for this DimXpert compound closed slot.",
+ "signature": "System.Boolean GetNominalClosedSlot(out System.Double Width, out System.Double Length, out System.Double X, out System.Double Y, out System.Double Z, out System.Double I, out System.Double J, out System.Double K, out System.Double LongitudeI, out System.Double LongitudeJ, out System.Double LongitudeK)",
+ "parameters": [
+  {
+   "name": "Width",
+   "type": "System.Double",
+   "description": "Width of the closed slot"
+  },
+  {
+   "name": "Length",
+   "type": "System.Double",
+   "description": "Length of the closed slot"
+  },
+  {
+   "name": "X",
+   "type": "System.Double",
+   "description": "X-coordinate of the closed slot origin"
+  },
+  {
+   "name": "Y",
+   "type": "System.Double",
+   "description": "Y-coordinate of the closed slot origin"
+  },
+  {
+   "name": "Z",
+   "type": "System.Double",
+   "description": "Z-coordinate of the closed slot origin"
+  },
+  {
+   "name": "I",
+   "type": "System.Double",
+   "description": "I component of the direction vector of the closed slot"
+  },
+  {
+   "name": "J",
+   "type": "System.Double",
+   "description": "J component of the direction vector of the closed slot"
+  },
+  {
+   "name": "K",
+   "type": "System.Double",
+   "description": "K component of the direction vector of the closed slot"
+  },
+  {
+   "name": "LongitudeI",
+   "type": "System.Double",
+   "description": "I component of the longitudinal unit vector of the closed slot"
+  },
+  {
+   "name": "LongitudeJ",
+   "type": "System.Double",
+   "description": "J component of the longitudinal unit vector of the closed slot"
+  },
+  {
+   "name": "LongitudeK",
+   "type": "System.Double",
+   "description": "K component of the longitudinal unit vector of the closed slot"
+  }
+ ],
+ "returns": "True if method call is successful; false otherwise",
+ "remarks": "The i, j, and k components of the longitudinal vector indicate the direction of a feature's length with respect to its part axes. For example, if the length of a feature goes along the y-axis of the part, its longitudinal vector is (0, 1, 0).",
+ "examples": [
+  {
+   "title": "Get DimXpert Feature Example (VBA)",
+   "href": "Get_DimXpert_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Get DimXpert Feature Example (VB.NET)",
+   "href": "Get_DimXpert_Feature_Example_VBNET.htm"
+  }
+ ],
+ "related": []
+}

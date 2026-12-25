@@ -1,27 +1,35 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISnapShot",
-    "inherits": null,
-    "description": "Allows access to the snapshot of the graphics area of an assembly opened in Large Design Review mode.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Activate",
-      "Comment",
-      "Name",
-      "ViewId"
-    ]
-  },
-  "title": "ISnapShot",
-  "description": "Allows access to the snapshot of the graphics area of an assembly opened in Large Design Review mode.",
-  "common_members": [
-    "Activate",
-    "Comment",
-    "Name",
-    "ViewId"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISnapShot",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "ISnapShot",
+ "description": "Allows access to the snapshot of the graphics area of an assembly opened in Large Design Review mode.",
+ "remarks": "To open an assembly in Large Design Review mode:\n1. Call ISldWorks::GetOpenDocSpec to create an instance of IDocumentSpecification.\n2. Set IDocumentSpecification::ViewOnly to true.\n3. Call ISldWorks::OpenDoc7, passing it the instance of IDocumentSpecification.\n\n- or -\n\nCall ISldWorks::OpenDoc6 with the Options parameter set to swOpenDocOptions_e.swOpenDocOptions_ViewOnly.",
+ "examples": [
+  {
+   "title": "Open Assembly in Large Design Review Mode (VBA)",
+   "href": "Open_Assembly_in_Large_Design_Review_Mode_Example_VB.htm"
+  },
+  {
+   "title": "Open Assembly in Large Design Review Mode (VB.NET)",
+   "href": "Open_Assembly_in_Large_Design_Review_Mode_Example_VBNET.htm"
+  },
+  {
+   "title": "Open Assembly in Large Design Review Mode (C#)",
+   "href": "Open_Assembly_in_Large_Design_Review_Mode_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IModelViewManager.AddSnapShot",
+  "IModelViewManager.GetSnapShot",
+  "IModelViewManager.GetSnapShots"
+ ]
 }

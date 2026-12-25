@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCreateCommandGroupErrors
-description: Error codes for creating CommandGroups.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCreateCommandGroupErrors

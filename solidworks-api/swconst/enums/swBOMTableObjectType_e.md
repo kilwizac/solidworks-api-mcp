@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBOMTableObjectType_e
-description: Types of BOM table items to expand and collapse.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swBOMTableObjectType_e

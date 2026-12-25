@@ -3,30 +3,11 @@ type: property
 interface: ISectionViewData
 member: KeepCapColor
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related: []
-keywords:
-  - keepcapcolor
-  - isectionviewdata
-  - section
-  - view
-  - data
-  - keep
-  - cap
-  - color
-  - boolean
-  - create
-  - model
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2012 SP0
+categories: [documents, ui]
+readonly: false
 ---
 
 # ISectionViewData.KeepCapColor
@@ -38,24 +19,21 @@ Gets or sets whether to color the caps of section views.
 ```csharp
 System.Boolean KeepCapColor {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to color the caps of section views, false to not (see Remarks )
+True to color the caps of section views, false to not (see Remarks)
 
 ## Remarks
 
-This property is valid only if
-ISectionViewData::ShowSectionCap
-is true and
-ISectionViewData::GraphicsOnlySection
-is false.
+This property is valid only if ISectionViewData::ShowSectionCap is true and ISectionViewData::GraphicsOnlySection is false.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- Create Section View in Model (VBA) (Create_Section_View_in_Model_Example_VB.htm)
-- Create Section View in Model (VB.NET) (Create_Section_View_in_Model_Example_VBNET.htm)
-- Create Section View in Model (C#) (Create_Section_View_in_Model_Example_CSharp.htm)
+- [Create Section View in Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Section_View_in_Model_Example_VB.htm)
+- [Create Section View in Model (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Section_View_in_Model_Example_VBNET.htm)
+- [Create Section View in Model (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Section_View_in_Model_Example_CSharp.htm)

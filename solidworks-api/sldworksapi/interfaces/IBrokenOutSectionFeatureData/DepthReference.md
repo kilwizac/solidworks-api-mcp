@@ -3,29 +3,11 @@ type: property
 interface: IBrokenOutSectionFeatureData
 member: DepthReference
 returns: Entity
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBrokenOutSectionFeatureData.Depth
-keywords:
-  - depthreference
-  - ibrokenoutsectionfeaturedata
-  - broken
-  - out
-  - section
-  - feature
-  - data
-  - depth
-  - reference
-  - entity
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2012 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBrokenOutSectionFeatureData.DepthReference
@@ -37,31 +19,31 @@ Gets or sets the geometry reference that defines the depth of exposure of inner 
 ```csharp
 Entity DepthReference {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-IEntity (see Remarks )
+IEntity (see Remarks)
 
 ## Remarks
 
-Before setting this property, you must set
-IBrokenOutSectionFeatureData::EditSketch
-to false.
+Before setting this property, you must set IBrokenOutSectionFeatureData::EditSketch to false.
+
 To set the depth reference you can either:
-Set this property to an
-IEntity
-object.
+- Set this property to an IEntity object.
+
 -or-
-Set this property to null and select the depth geometry in the drawing view.
+
+- Set this property to null and select the depth geometry in the drawing view.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- Get Broken-Out Section Feature Data (VBA) (Get_Broken_Out_Section_Feature_Data_Example_VB.htm)
-- Get Broken-Out Section Feature Data (VB.NET) (Get_Broken_Out_Section_Feature_Data_Example_VBNET.htm)
-- Get Broken-Out Section Feature Data (C#) (Get_Broken_Out_Section_Feature_Data_Example_CSharp.htm)
+- [Get Broken-Out Section Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Broken_Out_Section_Feature_Data_Example_VB.htm)
+- [Get Broken-Out Section Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Broken_Out_Section_Feature_Data_Example_VBNET.htm)
+- [Get Broken-Out Section Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Broken_Out_Section_Feature_Data_Example_CSharp.htm)
 
 ## See Also
 

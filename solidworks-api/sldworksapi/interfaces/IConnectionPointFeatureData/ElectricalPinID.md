@@ -3,28 +3,11 @@ type: property
 interface: IConnectionPointFeatureData
 member: ElectricalPinID
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - electrical
-  - pin
-  - id
-  - connection
-  - point
-  - electricalpinid
-  - iconnectionpointfeaturedata
-  - feature
-  - data
-  - string
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2010 SP1
+categories: [features]
+readonly: false
 ---
 
 # IConnectionPointFeatureData.ElectricalPinID
@@ -36,16 +19,17 @@ Gets and sets the electrical pin ID of this connection point feature.
 ```csharp
 System.String ElectricalPinID {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Electrical pin ID
 
+## Availability
+
+SOLIDWORKS 2010 SP1 and later
+
 ## Examples
 
-- Get and Set Connection Point Feature Data (VBA) (Get_and_Set_Connection_Point_Feature_Data_Example_VB.htm)
-- Get and Set Connection Point Feature Data (VB.NET) (Get_and_Set_Connection_Point_Feature_Data_Example_VBNET.htm)
-- Get and Set Connection Point Feature Data (C#) (Get_and_Set_Connection_Point_Feature_Data_Example_CSharp.htm)
+- [Get and Set Connection Point Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_VB.htm)
+- [Get and Set Connection Point Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_VBNET.htm)
+- [Get and Set Connection Point Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_CSharp.htm)

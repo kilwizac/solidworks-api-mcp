@@ -3,22 +3,10 @@ type: method
 interface: ICollisionDetectionManager
 member: GetAssembly
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - ICollisionDetectionManager.SetAssembly
-keywords:
-  - getassembly
-  - icollisiondetectionmanager
-  - collision
-  - detection
-  - manager
-  - assembly
-  - object
+since_version: 2019 SP0
+categories: [assemblies]
 ---
 
 # ICollisionDetectionManager.GetAssembly
@@ -30,13 +18,14 @@ Gets the active assembly for this collision detection manager.
 ```csharp
 System.Object GetAssembly()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IAssemblyDoc
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## See Also
 

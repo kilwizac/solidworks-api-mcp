@@ -3,39 +3,21 @@ type: property
 interface: IWizardHoleFeatureData
 member: FastenerSize
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - fastenersize
-  - iwizardholefeaturedata
-  - wizard
-  - hole
-  - feature
-  - data
-  - fastener
-  - size
-  - string
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData.FastenerSize
 
 Obsolete. Superseded by IWizardHoleFeatureData2::FastenerSize.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.String FastenerSize {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

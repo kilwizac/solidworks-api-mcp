@@ -3,31 +3,10 @@ type: method
 interface: IBody2
 member: HideBody
 returns: void
-parameters:
-  -
-    name: BHide
-    type: System.Boolean
-    description: True to hide the body, false to show the body
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IFeatureManager.ShowBodies
-keywords:
-  - bodies
-  - see
-  - also
-  - ibody2
-  - hide
-  - show
-  - hidebody
-  - body2
-  - body
-  - boolean
-  - void
+since_version: 2003 SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.HideBody
@@ -37,18 +16,16 @@ Hides or shows this body.
 ## Signature
 
 ```csharp
-void HideBody( 
-   System.Boolean
-BHide
-)
+void HideBody(System.Boolean BHide)
 ```
+
 ## Parameters
 
 - `BHide` (System.Boolean): True to hide the body, false to show the body
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

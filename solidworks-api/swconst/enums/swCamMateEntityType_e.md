@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCamMateEntityType_e
-description: Cam-follower mate entity types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCamMateEntityType_e

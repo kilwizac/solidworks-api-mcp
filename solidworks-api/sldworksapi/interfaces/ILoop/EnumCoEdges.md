@@ -3,19 +3,10 @@ type: method
 interface: ILoop
 member: EnumCoEdges
 returns: EnumCoEdges
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - enumcoedges
-  - iloop
-  - loop
-  - co
-  - edges
+categories: [geometry]
 ---
 
 # ILoop.EnumCoEdges
@@ -27,10 +18,3 @@ Obsolete. Superseded by ILoop2::EnumCoEdges.
 ```csharp
 EnumCoEdges EnumCoEdges()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

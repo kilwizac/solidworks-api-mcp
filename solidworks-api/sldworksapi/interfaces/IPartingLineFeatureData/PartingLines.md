@@ -3,27 +3,11 @@ type: property
 interface: IPartingLineFeatureData
 member: PartingLines
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IPartingLineFeatureData.GetPartingLinesCount
-  - IPartingLineFeatureData.IGetPartingLines
-  - IPartingLineFeatureData.ISetPartingLines
-keywords:
-  - partinglines
-  - ipartinglinefeaturedata
-  - parting
-  - line
-  - feature
-  - data
-  - lines
-  - object
-readonly: null
+since_version: 2005 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IPartingLineFeatureData.PartingLines
@@ -35,9 +19,6 @@ Gets and sets the edges for the parting lines.
 ```csharp
 System.Object PartingLines {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,12 +26,14 @@ Array of edges
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 
-- `IPartingLineFeatureData.GetPartingLinesCount`
 - `IPartingLineFeatureData.IGetPartingLines`
 - `IPartingLineFeatureData.ISetPartingLines`
+- `IPartingLineFeatureData.GetPartingLinesCount`

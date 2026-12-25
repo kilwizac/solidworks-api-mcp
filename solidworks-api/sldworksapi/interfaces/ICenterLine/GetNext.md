@@ -3,26 +3,10 @@ type: method
 interface: ICenterLine
 member: GetNext
 returns: Centerline
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IView.GetFirstCenterLine
-keywords:
-  - getnext
-  - icenterline
-  - center
-  - line
-  - next
-  - centerline
-  - centerlines
-  - drawing
-  - vb
-  - net
-  - vba
+since_version: 2003 SP1
+categories: [dimensions]
 ---
 
 # ICenterLine.GetNext
@@ -34,19 +18,20 @@ Gets the next centerline in this drawing view.
 ```csharp
 Centerline GetNext()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Next centerline in this drawing view
 
+## Availability
+
+SOLIDWORKS 2003 SP1 and later
+
 ## Examples
 
-- Get Centerlines in Drawing (C#) (Get_Centerlines_in_Drawing_Example_CSharp.htm)
-- Get Centerlines in Drawing (VB.NET) (Get_Centerlines_in_Drawing_Example_VBNET.htm)
-- Get Centerlines in Drawing (VBA) (Get_Centerlines_in_Drawing_Example_VB.htm)
+- [Get Centerlines in Drawing (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Centerlines_in_Drawing_Example_CSharp.htm)
+- [Get Centerlines in Drawing (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Centerlines_in_Drawing_Example_VBNET.htm)
+- [Get Centerlines in Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Centerlines_in_Drawing_Example_VB.htm)
 
 ## See Also
 

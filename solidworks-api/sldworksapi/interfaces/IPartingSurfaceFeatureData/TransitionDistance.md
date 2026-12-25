@@ -3,25 +3,11 @@ type: property
 interface: IPartingSurfaceFeatureData
 member: TransitionDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - transitiondistance
-  - ipartingsurfacefeaturedata
-  - parting
-  - surface
-  - feature
-  - data
-  - transition
-  - distance
-  - double
-readonly: null
+since_version: 2005 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IPartingSurfaceFeatureData.TransitionDistance
@@ -33,9 +19,6 @@ Gets or sets the distance to set between adjacent edges for this parting surface
 ```csharp
 System.Double TransitionDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,6 +26,8 @@ Distance
 
 ## Remarks
 
-This property is only available when
-IPartingSurfaceFeatureData::TransitionType
-is set to swPartingSurfaceSmoothngType_e.swPartingSurfaceSmooth.
+This property is only available when IPartingSurfaceFeatureData::TransitionType is set to swPartingSurfaceSmoothngType_e.swPartingSurfaceSmooth.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

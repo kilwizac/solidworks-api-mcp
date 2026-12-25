@@ -3,24 +3,10 @@ type: method
 interface: IHoleSeriesFeatureData
 member: GetComponents
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData.GetComponentsCount
-  - IHoleSeriesFeatureData.IGetComponents
-keywords:
-  - getcomponents
-  - iholeseriesfeaturedata
-  - hole
-  - series
-  - feature
-  - data
-  - components
-  - object
+since_version: 2008 SP0
+categories: [features]
 ---
 
 # IHoleSeriesFeatureData.GetComponents
@@ -32,15 +18,16 @@ Obsolete. Superseded by IHoleSeriesFeatureData2::GetComponents.
 ```csharp
 System.Object GetComponents()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of components in this hole series
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
-- `IHoleSeriesFeatureData.GetComponentsCount`
 - `IHoleSeriesFeatureData.IGetComponents`
+- `IHoleSeriesFeatureData.GetComponentsCount`

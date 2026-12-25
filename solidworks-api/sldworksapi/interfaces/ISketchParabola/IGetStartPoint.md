@@ -3,21 +3,10 @@ type: method
 interface: ISketchParabola
 member: IGetStartPoint
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - igetstartpoint
-  - isketchparabola
-  - sketch
-  - parabola
-  - start
-  - point
-  - double
+categories: [sketches]
 ---
 
 # ISketchParabola.IGetStartPoint
@@ -29,10 +18,3 @@ Obsolete. Superseded by ISketchParabola::GetStartPoint2 and ISketchParabola::IGe
 ```csharp
 System.Double IGetStartPoint()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

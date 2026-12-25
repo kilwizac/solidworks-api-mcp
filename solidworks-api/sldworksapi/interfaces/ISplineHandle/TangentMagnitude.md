@@ -3,32 +3,11 @@ type: property
 interface: ISplineHandle
 member: TangentMagnitude
 returns: System.Double
-parameters:
-  -
-    name: WhichDirection
-    type: System.Int32
-    description: Direction as defined in swTangentMagnitudeDirection_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISplineHandle.TangentDriving
-  - ISplineHandle.TangentPolarDirection
-  - ISplineHandle.TangentRadialDirection
-keywords:
-  - tangentmagnitude
-  - isplinehandle
-  - spline
-  - handle
-  - tangent
-  - magnitude
-  - which
-  - direction
-  - int32
-  - double
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISplineHandle.TangentMagnitude
@@ -38,11 +17,9 @@ Gets or sets the weight for the tangency magnitude in the specified direction fo
 ## Signature
 
 ```csharp
-System.Double TangentMagnitude( 
-   System.Int32
-WhichDirection
-) {get; set;}
+System.Double TangentMagnitude(System.Int32 WhichDirection) {get; set;}
 ```
+
 ## Parameters
 
 - `WhichDirection` (System.Int32): Direction as defined in swTangentMagnitudeDirection_e
@@ -51,9 +28,13 @@ WhichDirection
 
 Weight for the tangency magnitude in the specified direction
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- ISplineHandle (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplineHandle)
+- [ISplineHandle](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplineHandle.html)
 
 ## See Also
 

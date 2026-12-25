@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: IDatumOrigin
-inherits: null
-description: Allows access to datum origin annotations.
-member_count: 12
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - GetAnnotation
-  - GetAxisPoints
-  - GetAxisPoints2
-  - GetNext
-  - IGetAxisPoints
-  - IGetAxisPoints2
-  - ISetAxisPoints
-  - Reattach
+deprecated: false
+since_version: unknown
+categories: [dimensions]
 ---
 
 # IDatumOrigin
 
 Allows access to datum origin annotations.
 
-## Common Members
+## Examples
 
-- `GetAnnotation`
-- `GetAxisPoints`
-- `GetAxisPoints2`
-- `GetNext`
-- `IGetAxisPoints`
-- `IGetAxisPoints2`
-- `ISetAxisPoints`
-- `Reattach`
+- [Get Labels of Datum Origin (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Labels_of_Datum_Origin_Example_CSharp.htm)
+- [Get Labels of Datum Origin (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Labels_of_Datum_Origin_Example_VBNET.htm)
+- [Get Labels of Datum Origin (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Labels_of_Datum_Origin_Example_VB.htm)
+
+## Accessors
+
+- `IAnnotation.GetSpecificAnnotation`
+- `IAnnotation.IGetSpecificAnnotation`
+- `IDatumOrigin.GetNext`
+- `IHoleTable.DatumOrigin`
+- `IView.GetFirstDatumOrigin`
+- `IView.GetDatumOrigins`
+- `IView.IGetDatumOrigins`

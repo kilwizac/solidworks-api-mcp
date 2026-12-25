@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureManagerDisplayWarnings_e
-description: FeatureManager design tree display warnings.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swFeatureManagerDisplayWarnings_e

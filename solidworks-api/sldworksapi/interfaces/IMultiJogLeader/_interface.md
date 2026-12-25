@@ -1,34 +1,33 @@
 ---
 type: interface
 interface: IMultiJogLeader
-inherits: null
-description: Allows access to display information for multi-jog leaders.
-member_count: 12
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - GetAnnotation
-  - GetArrowHeadAtIndex
-  - GetArrowHeadCount
-  - GetDisplayData
-  - GetLineAtIndex
-  - GetLineCount
-  - GetNext
-  - IGetAnnotation
+deprecated: false
+since_version: unknown
+categories: [dimensions]
 ---
 
 # IMultiJogLeader
 
 Allows access to display information for multi-jog leaders.
 
-## Common Members
+## Examples
 
-- `GetAnnotation`
-- `GetArrowHeadAtIndex`
-- `GetArrowHeadCount`
-- `GetDisplayData`
-- `GetLineAtIndex`
-- `GetLineCount`
-- `GetNext`
-- `IGetAnnotation`
+- [Get Multi-jog Leader Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Multi-jog_Leader_Data_Example_CSharp.htm)
+- [Get Multi-jog Leader Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Multi-jog_Leader_Data_Example_VBNET.htm)
+- [Get Multi-jog Leader Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Multi-jog_Leader_Data_Example_VB.htm)
+
+## See Also
+
+- `IAnnotation`
+
+## Accessors
+
+- `IDrawingDoc.InsertMultiJogLeader3`
+- `IDrawingDoc.IInsertMultiJogLeader3`
+- `IMultiJogLeader.GetNext`
+- `IMultiJogLeader.IGetNext`
+- `IView.GetFirstMultiJogLeader`
+- `IView.IGetFirstMultiJogLeader`
+- `IView.GetMultiJogLeaders`
+- `IView.IGetMultiJogLeaders`

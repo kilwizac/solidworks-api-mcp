@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConnectedSegmentsOption_e
-description: Types of structural weldment segment connections.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swConnectedSegmentsOption_e

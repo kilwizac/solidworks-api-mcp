@@ -1,34 +1,32 @@
 ---
 type: interface
 interface: IInstanceToVaryOptions
-inherits: null
-description: Allows access to options for varying the dimensions and locations of instances in patterns for parts.
-member_count: 13
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - D1SpacingIncrement
-  - D2SpacingIncrement
-  - GetD1IncrementDimensions
-  - GetD1ModifiedSpacingValue
-  - GetD2IncrementDimensions
-  - GetD2ModifiedSpacingValue
-  - GetModifiedDimensions
-  - GetModifiedInstances
+deprecated: false
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # IInstanceToVaryOptions
 
 Allows access to options for varying the dimensions and locations of instances in patterns for parts.
 
-## Common Members
+## Remarks
 
-- `D1SpacingIncrement`
-- `D2SpacingIncrement`
-- `GetD1IncrementDimensions`
-- `GetD1ModifiedSpacingValue`
-- `GetD2IncrementDimensions`
-- `GetD2ModifiedSpacingValue`
-- `GetModifiedDimensions`
-- `GetModifiedInstances`
+This interface is valid only if ILinearPatternFeatureData::InstancesToVary or ICircularPatternFeatureData::InstancesToVary is true.
+
+For more information about the Instance to Vary option, see the SOLIDWORKS Help > Parts and Features > Features > Patterns and Mirroring > Control and Modify Patterns > Varying Dimension Patterns topic.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
+## Examples
+
+- [Vary Linear Pattern Instances (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Vary_Linear_Pattern_Instances_Example_VBNET.htm)
+- [Vary Linear Pattern Instances (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Vary_Linear_Pattern_Instances_Example_CSharp.htm)
+
+## Accessors
+
+- `ICircularPatternFeatureData.GetInstanceToVaryOptions`
+- `ILinearPatternFeatureData.GetInstanceToVaryOptions`

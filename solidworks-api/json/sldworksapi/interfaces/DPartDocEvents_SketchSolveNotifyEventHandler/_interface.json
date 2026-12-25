@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_SketchSolveNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired whenever the sketch is solved; for example, when dragging a sketch entity, adding or editing relations, changing dimensions, and so on. This event returns the name of the sketch feature being updated.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts",
-      "sketches"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_SketchSolveNotifyEventHandler",
-  "description": "Fired whenever the sketch is solved; for example, when dragging a sketch entity, adding or editing relations, changing dimensions, and so on. This event returns the name of the sketch feature being updated.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_SketchSolveNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "parts",
+   "sketches"
+  ]
+ },
+ "title": "DPartDocEvents_SketchSolveNotifyEventHandler",
+ "description": "Fired whenever the sketch is solved; for example, when dragging a sketch entity, adding or editing relations, changing dimensions, and so on. This event returns the name of the sketch feature being updated.",
+ "signature": "public delegate System.Int32 DPartDocEvents_SketchSolveNotifyEventHandler(System.String featName)",
+ "parameters": [
+  {
+   "name": "featName",
+   "type": "System.String",
+   "description": "Name of sketch feature being updated"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartSketchSolveNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

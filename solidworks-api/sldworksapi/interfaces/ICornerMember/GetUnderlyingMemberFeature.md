@@ -3,22 +3,10 @@ type: method
 interface: ICornerMember
 member: GetUnderlyingMemberFeature
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getunderlyingmemberfeature
-  - icornermember
-  - corner
-  - member
-  - underlying
-  - feature
-  - object
-  - icornermanagementfolder
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ICornerMember.GetUnderlyingMemberFeature
@@ -30,9 +18,6 @@ Gets the feature for this corner member.
 ```csharp
 System.Object GetUnderlyingMemberFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,12 +25,12 @@ IFeature
 
 ## Remarks
 
-After calling this method to get the IFeature, use
-IFeature::GetSpecificFeature2
-to get an
-ISructureSystemMemberFeatureData
-.
+After calling this method to get the IFeature, use IFeature::GetSpecificFeature2 to get an ISructureSystemMemberFeatureData.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

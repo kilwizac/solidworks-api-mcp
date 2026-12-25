@@ -3,22 +3,10 @@ type: property
 interface: IHoleDataTable
 member: FastenerID
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - fastenerid
-  - iholedatatable
-  - hole
-  - data
-  - table
-  - fastener
-  - id
-  - int32
+since_version: 2019 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -31,14 +19,15 @@ Gets the ID of the fastener associated with this Hole Wizard fastener table.
 ```csharp
 System.Int32 FastenerID {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Fastener ID
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IHoleDataTable (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleDataTable)
+- [IHoleDataTable](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleDataTable.html)

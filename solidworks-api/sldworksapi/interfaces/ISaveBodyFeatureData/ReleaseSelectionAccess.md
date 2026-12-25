@@ -3,30 +3,10 @@ type: method
 interface: ISaveBodyFeatureData
 member: ReleaseSelectionAccess
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - file-io
-  - geometry
-  - selections
-related: []
-keywords:
-  - releaseselectionaccess
-  - isavebodyfeaturedata
-  - save
-  - body
-  - feature
-  - data
-  - release
-  - selection
-  - access
-  - void
-  - number
-  - bodies
-  - vba
+since_version: 2009 SP0
+categories: [features, file-io, geometry, selections]
 ---
 
 # ISaveBodyFeatureData.ReleaseSelectionAccess
@@ -38,24 +18,17 @@ Releases access to the selections that define this Save Bodies feature.
 ```csharp
 void ReleaseSelectionAccess()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-ISaveBodiesFeatureData::AccessSelections
-puts the model in a rollback state to allow access to the selections that define the feature.
-Use this method to restore the rollback state if you did not modify the feature, or use
-IFeature::ModifyDefinition
-or
-IFeature::IModifyDefinition2
-if you did modify the feature.
+ISaveBodiesFeatureData::AccessSelections puts the model in a rollback state to allow access to the selections that define the feature.
+
+Use this method to restore the rollback state if you did not modify the feature, or use IFeature::ModifyDefinition or IFeature::IModifyDefinition2 if you did modify the feature.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- Get Number of Bodies in Save Bodies Feature (VBA) (Get_Number_of_Bodies_in_Save_Bodies_Feature_Example_VB.htm)
+- [Get Number of Bodies in Save Bodies Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Number_of_Bodies_in_Save_Bodies_Feature_Example_VB.htm)

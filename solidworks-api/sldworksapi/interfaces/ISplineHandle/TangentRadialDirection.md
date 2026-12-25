@@ -3,26 +3,11 @@ type: property
 interface: ISplineHandle
 member: TangentRadialDirection
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISplineHandle.TangentDriving
-  - ISplineHandle.TangentMagnitude
-  - ISplineHandle.TangentPolarDirection
-keywords:
-  - tangentradialdirection
-  - isplinehandle
-  - spline
-  - handle
-  - tangent
-  - radial
-  - direction
-  - double
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISplineHandle.TangentRadialDirection
@@ -34,17 +19,18 @@ Gets or sets the tangent radial direction, which controls the tangency direction
 ```csharp
 System.Double TangentRadialDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Tangent radial direction
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- ISplineHandle (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplineHandle)
+- [ISplineHandle](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplineHandle.html)
 
 ## See Also
 

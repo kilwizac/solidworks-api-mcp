@@ -3,27 +3,11 @@ type: property
 interface: IDisplayDimension
 member: SolidLeader
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.GetBrokenLeader2
-  - IDisplayDimension.GetUseDocBrokenLeader
-  - IDisplayDimension.SetBrokenLeader2
-keywords:
-  - leaders
-  - dimensions
-  - solidleader
-  - idisplaydimension
-  - display
-  - dimension
-  - solid
-  - leader
-  - boolean
-readonly: null
+since_version: 1999
+categories: [dimensions]
+readonly: false
 ---
 
 # IDisplayDimension.SolidLeader
@@ -35,9 +19,6 @@ Gets or sets whether this display dimension is displayed with a solid leader for
 ```csharp
 System.Boolean SolidLeader {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,12 +26,14 @@ True displays a solid leader, false does not
 
 ## Remarks
 
-After using this property, use
-IModelDoc2::GraphicsRedraw2
-to redraw the graphics window to see your changes.
+After using this property, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window to see your changes.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 
-- `IDisplayDimension.GetBrokenLeader2`
-- `IDisplayDimension.GetUseDocBrokenLeader`
 - `IDisplayDimension.SetBrokenLeader2`
+- `IDisplayDimension.GetUseDocBrokenLeader`
+- `IDisplayDimension.GetBrokenLeader2`

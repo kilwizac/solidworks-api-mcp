@@ -3,24 +3,10 @@ type: method
 interface: IMagneticLine
 member: GetNotes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IMagneticLine.AddNote
-  - IMagneticLine.GetNotesCount
-  - IMagneticLine.IGetNotes
-  - IMagneticLine.RemoveNote
-keywords:
-  - getnotes
-  - imagneticline
-  - magnetic
-  - line
-  - notes
-  - object
+since_version: 2012 SP0
+categories: [dimensions]
 ---
 
 # IMagneticLine.GetNotes
@@ -32,17 +18,18 @@ Gets the notes attached to this magnetic line.
 ```csharp
 System.Object GetNotes()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of attached INote s
+Array of attached INotes
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## See Also
 
-- `IMagneticLine.AddNote`
 - `IMagneticLine.GetNotesCount`
 - `IMagneticLine.IGetNotes`
+- `IMagneticLine.AddNote`
 - `IMagneticLine.RemoveNote`

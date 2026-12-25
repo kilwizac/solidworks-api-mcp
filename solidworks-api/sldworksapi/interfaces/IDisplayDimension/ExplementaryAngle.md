@@ -3,27 +3,10 @@ type: method
 interface: IDisplayDimension
 member: ExplementaryAngle
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.VerticallyOppositeAngle
-keywords:
-  - explementaryangle
-  - idisplaydimension
-  - display
-  - dimension
-  - explementary
-  - angle
-  - boolean
-  - create
-  - angular
-  - vba
-  - vb
-  - net
+since_version: 2015 SP0
+categories: [dimensions]
 ---
 
 # IDisplayDimension.ExplementaryAngle
@@ -35,19 +18,20 @@ Flips an angular dimension to its explementary angle.
 ```csharp
 System.Boolean ExplementaryAngle()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if successful, false if not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Create Angular Dimension (VBA) (Create_Angular_Dimension_Example_VB.htm)
-- Create Angular Dimension (VB.NET) (Create_Angular_Dimension_Example_VBNET.htm)
-- Create Angular Dimension (C#) (Create_Angular_Dimension_Example_CSharp.htm)
+- [Create Angular Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Angular_Dimension_Example_VB.htm)
+- [Create Angular Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Angular_Dimension_Example_VBNET.htm)
+- [Create Angular Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Angular_Dimension_Example_CSharp.htm)
 
 ## See Also
 

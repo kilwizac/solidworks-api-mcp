@@ -3,42 +3,11 @@ type: property
 interface: IFeatureManager
 member: ShowComponentConfigurationNames
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.ShowComponentConfigurationDescriptions
-  - IFeatureManager.ShowComponentDescriptions
-  - IFeatureManager.ShowComponentNames
-  - IFeatureManager.ShowDisplayStateNames
-  - IFeatureManager.ShowFeatureDescription
-  - IFeatureManager.ShowFeatureName
-keywords:
-  - featuremanager
-  - design
-  - tree
-  - see
-  - also
-  - ifeaturemanager
-  - ifeatmgrview
-  - interfaces
-  - component
-  - configurations
-  - components
-  - icomponent2
-  - showcomponentconfigurationnames
-  - feature
-  - manager
-  - show
-  - configuration
-  - names
-  - boolean
-  - descriptions
-  - vba
-readonly: null
+since_version: 2007 SP3
+categories: [features]
+readonly: false
 ---
 
 # IFeatureManager.ShowComponentConfigurationNames
@@ -50,23 +19,24 @@ Gets or sets whether to show the active configuration's component configuration 
 ```csharp
 System.Boolean ShowComponentConfigurationNames {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True shows the active configuration's component configuration names, false does not
 
+## Availability
+
+SOLIDWORKS 2007 SP3 and later
+
 ## Examples
 
-- Show Components and Component Configurations Names and Descriptions (VBA) (Show_Components_and_Component_Configurations_Names_and_Descriptions_Example_VB.htm)
+- [Show Components and Component Configurations Names and Descriptions (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Show_Components_and_Component_Configurations_Names_and_Descriptions_Example_VB.htm)
 
 ## See Also
 
 - `IFeatureManager.ShowComponentConfigurationDescriptions`
 - `IFeatureManager.ShowComponentDescriptions`
 - `IFeatureManager.ShowComponentNames`
-- `IFeatureManager.ShowDisplayStateNames`
 - `IFeatureManager.ShowFeatureDescription`
 - `IFeatureManager.ShowFeatureName`
+- `IFeatureManager.ShowDisplayStateNames`

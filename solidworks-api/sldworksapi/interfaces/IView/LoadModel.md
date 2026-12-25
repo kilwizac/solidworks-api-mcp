@@ -3,32 +3,10 @@ type: method
 interface: IView
 member: LoadModel
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.IsModelLoaded
-  - IView.IsModelOutOfDate
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - models
-  - model
-  - documents
-  - imodeldoc2
-  - imodeldocextension
-  - interfaces
-  - view
-  - loadmodel
-  - load
-  - int32
+since_version: 2000 SP0
+categories: [drawings, ui]
 ---
 
 # IView.LoadModel
@@ -40,13 +18,14 @@ Loads the model if the model has not already been loaded for this drawing view.
 ```csharp
 System.Int32 LoadModel()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 0 if the model was loaded, -1 if not
+
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
 
 ## See Also
 

@@ -3,26 +3,11 @@ type: property
 interface: IBomFeature
 member: KeepMissingItems
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related:
-  - IBomFeature.KeepReplacedCompOption
-  - IBomFeature.StrikeoutMissingItems
-keywords:
-  - keepmissingitems
-  - ibomfeature
-  - bom
-  - feature
-  - keep
-  - missing
-  - items
-  - boolean
-readonly: null
+since_version: 2004 SP0
+categories: [drawings, features]
+readonly: false
 ---
 
 # IBomFeature.KeepMissingItems
@@ -34,9 +19,6 @@ Gets and sets the Keep Missing Items option for this BOM feature.
 ```csharp
 System.Boolean KeepMissingItems {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,11 +28,15 @@ True to keep suppressed components, false to not
 
 Missing items are suppressed components.
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- IBomFeature (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBomFeature)
+- [IBomFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBomFeature.html)
 
 ## See Also
 
-- `IBomFeature.KeepReplacedCompOption`
 - `IBomFeature.StrikeoutMissingItems`
+- `IBomFeature.KeepReplacedCompOption`

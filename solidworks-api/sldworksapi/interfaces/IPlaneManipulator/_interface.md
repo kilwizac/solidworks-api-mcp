@@ -1,34 +1,26 @@
 ---
 type: interface
 interface: IPlaneManipulator
-inherits: null
-description: Allows access to a plane that has a manipulator.
-member_count: 9
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - Color
-  - Distance
-  - Height
-  - Normal
-  - Origin
-  - Update
-  - Width
-  - XAngle
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IPlaneManipulator
 
 Allows access to a plane that has a manipulator.
 
-## Common Members
+## Remarks
 
-- `Color`
-- `Distance`
-- `Height`
-- `Normal`
-- `Origin`
-- `Update`
-- `Width`
-- `XAngle`
+An add-in application must create the handler for the manipulator. See ISwManipulatorHandler2 and Manipulators for details.
+
+## Examples
+
+- [Insert and Use Plane with Manipulator (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Use_Plane_with_Manipulator_Example_VB.htm)
+- [Insert and Use Plane with Manipulator (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Use_Plane_with_Manipulator_Example_CSharp.htm)
+- [Insert and Use Plane with Manipulator (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Use_Plane_with_Manipulator_Example_VBNET.htm)
+
+## Accessors
+
+- `IManipulator.GetSpecificManipulator`

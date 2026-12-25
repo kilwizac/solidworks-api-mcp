@@ -3,23 +3,11 @@ type: property
 interface: IClearanceVerificationMgr
 member: CheckClearanceBetween
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - checkclearancebetween
-  - iclearanceverificationmgr
-  - clearance
-  - verification
-  - mgr
-  - check
-  - between
-  - int32
-readonly: null
+since_version: 2024 SP1
+categories: [documents]
+readonly: false
 ---
 
 # IClearanceVerificationMgr.CheckClearanceBetween
@@ -31,14 +19,15 @@ Gets or sets the type of clearance check: between selected items or between sele
 ```csharp
 System.Int32 CheckClearanceBetween {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of clearance check as defined by swCheckClearanceBetween_e
 
+## Availability
+
+SOLIDWORKS 2024 SP1 and later
+
 ## Examples
 
-- IClearanceVerificationMgr (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr)
+- [IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)

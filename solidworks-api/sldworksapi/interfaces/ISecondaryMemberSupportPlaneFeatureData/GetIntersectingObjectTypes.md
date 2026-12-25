@@ -3,25 +3,10 @@ type: method
 interface: ISecondaryMemberSupportPlaneFeatureData
 member: GetIntersectingObjectTypes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getintersectingobjecttypes
-  - isecondarymembersupportplanefeaturedata
-  - secondary
-  - member
-  - support
-  - plane
-  - feature
-  - data
-  - intersecting
-  - object
-  - types
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # ISecondaryMemberSupportPlaneFeatureData.GetIntersectingObjectTypes
@@ -33,10 +18,14 @@ Gets the types of support plane entities used to create this secondary structure
 ```csharp
 System.Object GetIntersectingObjectTypes()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of entities as defined by swSelectType_e: swSelFACES swSelREFFACES swSelDATUMPLANES
+Array of entities as defined by swSelectType_e:
+- swSelFACES
+- swSelREFFACES
+- swSelDATUMPLANES
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

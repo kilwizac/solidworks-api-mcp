@@ -3,30 +3,11 @@ type: property
 interface: IModelDoc2
 member: PrintSetup
 returns: System.Int16
-parameters:
-  -
-    name: SetupType
-    type: System.Int32
-    description: 
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - printsetup
-  - imodeldoc2
-  - model
-  - doc2
-  - print
-  - setup
-  - type
-  - int32
-  - int16
-readonly: null
+categories: [core, documents, ui]
+readonly: false
 ---
 
 # IModelDoc2.PrintSetup
@@ -36,15 +17,9 @@ Obsolete. See IModelDo2::SetUserPreferenceDoubleValue, IModelDoc2::SetUserPrefer
 ## Signature
 
 ```csharp
-System.Int16 PrintSetup( 
-   System.Int32
-SetupType
-) {get; set;}
+System.Int16 PrintSetup(System.Int32 SetupType) {get; set;}
 ```
+
 ## Parameters
 
-- `SetupType` (System.Int32): 
-
-## Return Value
-
-Unknown.
+- `SetupType` (System.Int32)

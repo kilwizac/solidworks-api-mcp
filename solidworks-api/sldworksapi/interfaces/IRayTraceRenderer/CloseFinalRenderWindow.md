@@ -3,25 +3,10 @@ type: method
 interface: IRayTraceRenderer
 member: CloseFinalRenderWindow
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRayTraceRenderer.CloseRayTraceRender
-keywords:
-  - closefinalrenderwindow
-  - iraytracerenderer
-  - ray
-  - trace
-  - renderer
-  - close
-  - final
-  - render
-  - window
-  - boolean
+since_version: 2011 SP0
+categories: [ui]
 ---
 
 # IRayTraceRenderer.CloseFinalRenderWindow
@@ -33,13 +18,14 @@ Closes the final render window, but leaves the preview window open.
 ```csharp
 System.Boolean CloseFinalRenderWindow()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the final render window closed, false if it did not
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## See Also
 

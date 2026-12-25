@@ -3,28 +3,10 @@ type: method
 interface: IConfigurationManager
 member: RemoveMarkForAllConfigurations
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IConfigurationManager.AddRebuildSaveMark
-keywords:
-  - configuration
-  - see
-  - also
-  - iconfiguration
-  - rebuild
-  - removemarkforallconfigurations
-  - iconfigurationmanager
-  - manager
-  - remove
-  - mark
-  - all
-  - configurations
-  - boolean
+since_version: 2018 SP0
+categories: [documents]
 ---
 
 # IConfigurationManager.RemoveMarkForAllConfigurations
@@ -36,13 +18,14 @@ Remove all marks indicating whether configurations need to be rebuilt and their 
 ```csharp
 System.Boolean RemoveMarkForAllConfigurations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if marks removed successfully, false if not
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## See Also
 

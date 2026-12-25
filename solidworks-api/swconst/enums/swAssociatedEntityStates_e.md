@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAssociatedEntityStates_e
-description: Associated entity states for attributes.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swAssociatedEntityStates_e

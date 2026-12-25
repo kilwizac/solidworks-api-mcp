@@ -1,35 +1,12 @@
 ---
-type: property
+type: method
 interface: IMassProperty2
 member: GetMomentOfInertia
 returns: System.Object
-parameters:
-  -
-    name: WhereTaken
-    type: System.Int32
-    description: Coordinate system as defined in swMassPropertyMoment_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMassProperty2.PrincipalAxesOfInertia
-  - IMassProperty2.PrincipalMomentsOfInertia
-  - IMassPropertyOverrideOptions.GetOverrideMomentsOfInertiaValue
-  - IMassPropertyOverrideOptions.SetOverrideMomentsOfInertiaValue
-keywords:
-  - getmomentofinertia
-  - imassproperty2
-  - mass
-  - property2
-  - moment
-  - inertia
-  - where
-  - taken
-  - int32
-  - object
-readonly: null
+since_version: 2020 SP0
+categories: [documents]
 ---
 
 # IMassProperty2.GetMomentOfInertia
@@ -39,33 +16,34 @@ Gets the moment of inertia at the specified coordinate system for the selected b
 ## Signature
 
 ```csharp
-System.Object GetMomentOfInertia( 
-   System.Int32
-WhereTaken
-)
+System.Object GetMomentOfInertia(System.Int32 WhereTaken)
 ```
+
 ## Parameters
 
 - `WhereTaken` (System.Int32): Coordinate system as defined in swMassPropertyMoment_e
 
 ## Return Value
 
-Array containing the moment of inertia calculations (see Remarks )
+Array containing the moment of inertia calculations (see Remarks)
 
 ## Remarks
 
 The return value is a 0-based array of nine doubles:
-[
-Lxx, Lxy, Lxz, Lyx, Lyy, Lyz, Lzx, Lzy, Lzz
-]
+
+[ Lxx, Lxy, Lxz, Lyx, Lyy, Lyz, Lzx, Lzy, Lzz ]
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- IMassProperty2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMassProperty2)
+- [IMassProperty2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMassProperty2.html)
 
 ## See Also
 
 - `IMassProperty2.PrincipalAxesOfInertia`
 - `IMassProperty2.PrincipalMomentsOfInertia`
-- `IMassPropertyOverrideOptions.GetOverrideMomentsOfInertiaValue`
 - `IMassPropertyOverrideOptions.SetOverrideMomentsOfInertiaValue`
+- `IMassPropertyOverrideOptions.GetOverrideMomentsOfInertiaValue`

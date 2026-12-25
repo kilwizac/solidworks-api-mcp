@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRoutingFlattenConnectorOptions_e
-description: Flattened route connector display options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swRoutingFlattenConnectorOptions_e

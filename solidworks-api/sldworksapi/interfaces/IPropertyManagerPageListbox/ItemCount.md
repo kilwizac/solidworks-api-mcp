@@ -3,22 +3,10 @@ type: property
 interface: IPropertyManagerPageListbox
 member: ItemCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - itemcount
-  - ipropertymanagerpagelistbox
-  - manager
-  - page
-  - listbox
-  - item
-  - count
-  - int32
+since_version: 2007 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -31,10 +19,11 @@ Gets the number of items in the attached drop-down list for this list box.
 ```csharp
 System.Int32 ItemCount {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of items in the attached drop-down list for this list box
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

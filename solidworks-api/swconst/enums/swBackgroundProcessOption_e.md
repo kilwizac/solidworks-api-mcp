@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBackgroundProcessOption_e
-description: Background processing options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swBackgroundProcessOption_e

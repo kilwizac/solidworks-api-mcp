@@ -3,24 +3,10 @@ type: property
 interface: IFaceDecalProperties
 member: TextureMapID
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - ui
-related: []
-keywords:
-  - texturemapid
-  - ifacedecalproperties
-  - face
-  - decal
-  - properties
-  - texture
-  - map
-  - id
-  - int32
+since_version: 2008 SP0
+categories: [geometry, ui]
 readonly: true
 ---
 
@@ -33,14 +19,15 @@ Gets the map ID of the texture of the decal.
 ```csharp
 System.Int32 TextureMapID {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Map ID of the texture of the decal
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- IFaceDecalProperties (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties)
+- [IFaceDecalProperties](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties.html)

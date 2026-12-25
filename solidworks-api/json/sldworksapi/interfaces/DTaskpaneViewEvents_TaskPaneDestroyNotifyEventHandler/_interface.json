@@ -1,17 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DTaskpaneViewEvents_TaskPaneDestroyNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when an application-level Task Pane view is about to be destroyed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DTaskpaneViewEvents_TaskPaneDestroyNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "DTaskpaneViewEvents_TaskPaneDestroyNotifyEventHandler",
+ "description": "Pre-notifies the user program when an application-level Task Pane view is about to be destroyed.",
+ "signature": "public delegate System.Int32 DTaskpaneViewEvents_TaskPaneDestroyNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppTaskPaneDestroyNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Add Buttons to Task Pane (VBA)",
+   "href": "Add_Buttons_to_Task_Pane_Example_VB.htm"
   },
-  "title": "DTaskpaneViewEvents_TaskPaneDestroyNotifyEventHandler",
-  "description": "Pre-notifies the user program when an application-level Task Pane view is about to be destroyed.",
-  "common_members": []
+  {
+   "title": "Add Buttons to Task Pane (VB.NET)",
+   "href": "Add_Buttons_to_Task_Pane_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Buttons to Task Pane (C#)",
+   "href": "Add_Buttons_to_Task_Pane_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

@@ -3,31 +3,10 @@ type: method
 interface: IModelDoc2
 member: HideCosmeticThread
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ShowCosmeticThread
-keywords:
-  - cosmetic
-  - threads
-  - see
-  - also
-  - icosmeticthreadfeaturedata
-  - icthread
-  - interfaces
-  - hide
-  - hidecosmeticthread
-  - imodeldoc2
-  - model
-  - doc2
-  - thread
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.HideCosmeticThread
@@ -39,13 +18,10 @@ Hides the selected cosmetic thread.
 ```csharp
 void HideCosmeticThread()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

@@ -3,33 +3,11 @@ type: property
 interface: IFlatPatternFeatureData
 member: UseRatioToThickness
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFlatPatternFeatureData.CornerTrimRatioToThickness
-  - IFlatPatternFeatureData.CornerTrimReliefDistance
-  - IFlatPatternFeatureData.CornerTrimReliefType
-  - IFlatPatternFeatureData.GetAddCornerTrim
-  - IFlatPatternFeatureData.SetAddCornerTrim
-  - IFlatPatternFeatureData.ShowSlitInCornerRelief
-keywords:
-  - corner
-  - trim
-  - useratiotothickness
-  - iflatpatternfeaturedata
-  - flat
-  - pattern
-  - feature
-  - data
-  - use
-  - ratio
-  - thickness
-  - boolean
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFlatPatternFeatureData.UseRatioToThickness
@@ -41,19 +19,20 @@ Gets or sets whether to use the ratio to thickness setting for the corner trim f
 ```csharp
 System.Boolean UseRatioToThickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to use the ratio to thickness setting, false to not
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## See Also
 
+- `IFlatPatternFeatureData.GetAddCornerTrim`
+- `IFlatPatternFeatureData.SetAddCornerTrim`
 - `IFlatPatternFeatureData.CornerTrimRatioToThickness`
 - `IFlatPatternFeatureData.CornerTrimReliefDistance`
 - `IFlatPatternFeatureData.CornerTrimReliefType`
-- `IFlatPatternFeatureData.GetAddCornerTrim`
-- `IFlatPatternFeatureData.SetAddCornerTrim`
 - `IFlatPatternFeatureData.ShowSlitInCornerRelief`

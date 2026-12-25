@@ -3,26 +3,10 @@ type: method
 interface: ISketchText
 member: GetTextFormat
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchText.GetUseDocTextFormat
-  - ISketchText.IGetTextFormat
-  - ISketchText.Text
-keywords:
-  - gettextformat
-  - isketchtext
-  - sketch
-  - text
-  - format
-  - object
-  - all
-  - elements
-  - vba
+since_version: 2001Plus SP0
+categories: [sketches]
 ---
 
 # ISketchText.GetTextFormat
@@ -34,9 +18,6 @@ Gets the text format for this sketch text.
 ```csharp
 System.Object GetTextFormat()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,18 +25,15 @@ Text format
 
 ## Remarks
 
-To change the text format of an existing sketch text, get the
-ITextFormat
-object using this method, next use its APIs to set the text format properties to what you want the sketch text to look like. Then use
-ISketchText::SetTextFormat
-or
-ISketchText::ISetTextFormat
-to change how the sketch text looks.
-To make the sketch text use the default model text format, use ISketchText:SetTextFormat and ISketchText::ISetTextFormat with the UseDoc argument set to True.
+To change the text format of an existing sketch text, get the ITextFormat object using this method, next use its APIs to set the text format properties to what you want the sketch text to look like. Then use ISketchText::SetTextFormat or ISketchText::ISetTextFormat to change how the sketch text looks. To make the sketch text use the default model text format, use ISketchText:SetTextFormat and ISketchText::ISetTextFormat with the UseDoc argument set to True.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Get All Elements (VBA) (Get_All_Elements_of_Sketch_Example_VB.htm)
+- [Get All Elements (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Elements_of_Sketch_Example_VB.htm)
 
 ## See Also
 

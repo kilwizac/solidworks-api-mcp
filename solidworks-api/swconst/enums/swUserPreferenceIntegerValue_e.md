@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserPreferenceIntegerValue_e
-description: User-preference enumerators for system options and document properties.
-member_count: 625
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 627
+categories: [constants]
 ---
 
 # swUserPreferenceIntegerValue_e
@@ -246,6 +243,7 @@ User-preference enumerators for system options and document properties.
 | `swDrawingSheetCustomPropSheetNo` |  | See System Options and Document Properties. |
 | `swDrawingSheetsZonesLetterLayout` |  | See System Options and Document Properties. |
 | `swDrawingSheetsZonesOrigin` |  | See System Options and Document Properties. |
+| `swDxfGeomExportOption` |  | See System Options and Document Properties. |
 | `swDxfMappingFileIndex` |  | See System Options and Document Properties. |
 | `swDxfMultiSheetOption` |  | See System Options and Document Properties. |
 | `swDxfOutputFonts` |  | See System Options and Document Properties. |
@@ -448,7 +446,7 @@ User-preference enumerators for system options and document properties.
 | `swPropertyManagerColorEditBox` |  | See System Options and Document Properties. |
 | `swPropertyManagerColorEditText` |  | See System Options and Document Properties. |
 | `swPropertyManagerColorImportantMessage` |  | See System Options and Document Properties. |
-| `swPropertyManagerColorInnerBorder` |  | See System Options and Document Properties. . |
+| `swPropertyManagerColorInnerBorder` |  | See System Options and Document Properties.. |
 | `swPropertyManagerColorLabelAndIcon` |  | See System Options and Document Properties. |
 | `swPropertyManagerColorOuterBorder` |  | See System Options and Document Properties. |
 | `swPropertyManagerColorTitle` |  | See System Options and Document Properties. |
@@ -471,6 +469,7 @@ User-preference enumerators for system options and document properties.
 | `swSaveReminderAutoDismissInterval` |  | See System Options and Document Properties. |
 | `swSaveReminderInterval` |  | See System Options and Document Properties. |
 | `swSaveReminderIntervalMode` |  | See System Options and Document Properties. |
+| `swSaveToVersion` |  | See System Options and Document Properties. |
 | `swSearchDissectionDailyStartTime` |  | See System Options and Document Properties. |
 | `swSearchDissectionDailyStopTime` |  | See System Options and Document Properties. |
 | `swSearchIndexingPerformance` |  | See System Options and Document Properties. |
@@ -642,3 +641,11 @@ User-preference enumerators for system options and document properties.
 | `swViewRotationMouseSpeed` |  | See System Options and Document Properties. |
 | `swZoneLineColor` |  | See System Options and Document Properties. |
 | `swZoomLevelOnOpen` |  | See System Options and Document Properties. |
+
+## See Also
+
+- `swUserPreferenceDoubleValue_e`
+- `swUserPreferenceStringListValue_e`
+- `swUserPreferenceStringValue_e`
+- `swUserPreferenceTextFormat_e`
+- `swUserPreferenceToggle_e`

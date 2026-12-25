@@ -3,26 +3,10 @@ type: method
 interface: IDrawingDoc
 member: BreakLineZigZagCut
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related: []
-keywords:
-  - breaklinezigzagcut
-  - idrawingdoc
-  - drawing
-  - doc
-  - break
-  - line
-  - zig
-  - zag
-  - cut
-  - void
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.BreakLineZigZagCut
@@ -34,10 +18,3 @@ Obsolete. Superseded by IBreakLine::Style.
 ```csharp
 void BreakLineZigZagCut()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

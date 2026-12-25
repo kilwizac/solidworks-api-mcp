@@ -3,30 +3,10 @@ type: method
 interface: IModelDoc2
 member: IGetActiveSketch2
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related:
-  - IModelDoc2.GetActiveSketch2
-keywords:
-  - sketch
-  - see
-  - also
-  - isketch
-  - active
-  - igetactivesketch2
-  - imodeldoc2
-  - model
-  - doc2
-  - sketch2
-  - create
-  - cylinder
+since_version: 2007 SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.IGetActiveSketch2
@@ -38,9 +18,6 @@ Gets the active sketch.
 ```csharp
 Sketch IGetActiveSketch2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,18 +25,17 @@ Active sketch
 
 ## Remarks
 
-Before you can use this method, you must select and activate a sketch. You can use
-IModelDocExtension::SelectByID2
-to select a sketch and
-ISketchManager::InsertSketch
-to make the sketch active.
-For an example of getting a sketch through feature traversal, see
-Get Sketches (C++)
-.
+Before you can use this method, you must select and activate a sketch. You can use IModelDocExtension::SelectByID2 to select a sketch and ISketchManager::InsertSketch to make the sketch active.
+
+For an example of getting a sketch through feature traversal, see Get Sketches (C++).
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Create Cylinder (C++) (Create_Cylinder_Example_CPlusPlus_COM.htm)
+- [Create Cylinder (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Cylinder_Example_CPlusPlus_COM.htm)
 
 ## See Also
 

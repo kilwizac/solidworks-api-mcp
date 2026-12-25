@@ -3,30 +3,10 @@ type: method
 interface: ISketch
 member: GetSketchBlockInstances
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetSketchBlockInstanceCount
-  - ISketch.IGetSketchBlockInstances
-  - ISketchBlockDefinition
-  - ISketchBlockInstance
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - instances
-  - sketch
-  - isketch
-  - block
-  - getsketchblockinstances
-  - object
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketch.GetSketchBlockInstances
@@ -38,9 +18,6 @@ Gets the block instances in this sketch (i.e., the sketch under which the block 
 ```csharp
 System.Object GetSketchBlockInstances()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,13 +25,15 @@ Array containing the block instances in this sketch
 
 ## Remarks
 
-See
-Block Definitions and Block Instances
-for details.
+See Block Definitions and Block Instances for details.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 
 - `ISketch.GetSketchBlockInstanceCount`
 - `ISketch.IGetSketchBlockInstances`
-- `ISketchBlockDefinition`
 - `ISketchBlockInstance`
+- `ISketchBlockDefinition`

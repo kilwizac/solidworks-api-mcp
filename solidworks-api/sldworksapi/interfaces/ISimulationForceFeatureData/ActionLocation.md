@@ -3,30 +3,11 @@ type: property
 interface: ISimulationForceFeatureData
 member: ActionLocation
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationForceFeatureData.ActionDirection
-  - ISimulationForceFeatureData.ActionType
-  - ISimulationForceFeatureData.ReactionLocation
-keywords:
-  - actionlocation
-  - isimulationforcefeaturedata
-  - simulation
-  - force
-  - feature
-  - data
-  - action
-  - location
-  - object
-  - create
-  - vba
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationForceFeatureData.ActionLocation
@@ -38,17 +19,18 @@ Gets or sets the location at which to apply the force for an action-only force.
 ```csharp
 System.Object ActionLocation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Vertex, circular edge, or linear edge to define the points at which the moment is applied
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Create Force Feature (VBA) (Create_Force_Feature_Example_VB.htm)
+- [Create Force Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Force_Feature_Example_VB.htm)
 
 ## See Also
 

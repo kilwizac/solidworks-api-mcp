@@ -1,0 +1,39 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwComFeature",
+  "member": "Security",
+  "returns": "System.Object",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2003 SP0",
+  "categories": [
+   "documents",
+   "features"
+  ]
+ },
+ "title": "ISwComFeature.Security",
+ "description": "Allows you to specify whether instances of the macro feature created using COM can be rolled back, edited, suppressed, replaced, or deleted from the model.",
+ "signature": "System.Object Security(System.Object app, System.Object modelDoc, System.Object feature)",
+ "parameters": [
+  {
+   "name": "app",
+   "type": "System.Object",
+   "description": "SOLIDWORKS application"
+  },
+  {
+   "name": "modelDoc",
+   "type": "System.Object",
+   "description": "SOLIDWORKS document in which the macro feature appears"
+  },
+  {
+   "name": "feature",
+   "type": "System.Object",
+   "description": "Macro feature whose security you want to set"
+  }
+ ],
+ "returns": "Value or combination of values as defined by swMacroFeatureSecurityOptions_e",
+ "remarks": "This method also allows you to display a note associated with the macro feature to the end user. This method is required for COM-based macro features. See Overview of Macro Features for more information.",
+ "examples": [],
+ "related": []
+}

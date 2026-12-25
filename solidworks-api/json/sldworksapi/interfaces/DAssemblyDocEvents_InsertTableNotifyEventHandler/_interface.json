@@ -1,17 +1,49 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_InsertTableNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies your program when a table has been inserted in an assembly.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_InsertTableNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_InsertTableNotifyEventHandler",
+ "description": "Notifies your program when a table has been inserted in an assembly.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_InsertTableNotifyEventHandler(TableAnnotation TableAnnotation, System.String TableType, System.String TemplatePath)",
+ "parameters": [
+  {
+   "name": "TableAnnotation",
+   "type": "TableAnnotation",
+   "description": "ITableAnnotation"
   },
-  "title": "DAssemblyDocEvents_InsertTableNotifyEventHandler",
-  "description": "Notifies your program when a table has been inserted in an assembly.",
-  "common_members": []
+  {
+   "name": "TableType",
+   "type": "System.String",
+   "description": "Type of table as defined in swTableAnnotationType_e"
+  },
+  {
+   "name": "TemplatePath",
+   "type": "System.String",
+   "description": "Full path of template used to create this table"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyInsertTableNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notification When Inserting a Table in an Assembly Document (C#)",
+   "href": "Fire_Notification_When_Inserting_a_Table_in_an_Assembly_Document_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Notification When Inserting a Table in an Assembly Document (VB.NET)",
+   "href": "Fire_Notification_When_Inserting_a_Table_in_an_Assembly_Document_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notification When Inserting a Table in an Assembly Document (VBA)",
+   "href": "Fire_Notification_When_Inserting_a_Table_in_an_Assembly_Document_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

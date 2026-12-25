@@ -3,20 +3,11 @@ type: property
 interface: IInterference
 member: Ignore
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IInterferenceDetectionMgr.ShowIgnoredInterferences
-keywords:
-  - ignore
-  - iinterference
-  - interference
-  - boolean
-readonly: null
+since_version: 2007 SP0
+categories: [assemblies]
+readonly: false
 ---
 
 # IInterference.Ignore
@@ -28,13 +19,14 @@ Gets or sets whether to ignore this interference.
 ```csharp
 System.Boolean Ignore {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to ignore this interference, false to not
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

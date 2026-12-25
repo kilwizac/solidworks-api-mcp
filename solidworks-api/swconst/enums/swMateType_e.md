@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMateType_e
-description: Assembly mate types.
-member_count: 26
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 26
+categories: [constants]
 ---
 
 # swMateType_e

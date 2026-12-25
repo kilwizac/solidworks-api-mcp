@@ -3,18 +3,10 @@ type: method
 interface: IAnimation
 member: Pause
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - pause
-  - ianimation
-  - animation
-  - boolean
+since_version: 2006 SP0
+categories: [documents]
 ---
 
 # IAnimation.Pause
@@ -26,10 +18,12 @@ Obsolete. Not superseded.
 ```csharp
 System.Boolean Pause()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True if the animation is paused at its current position, false if the animation controller is not running
+True if the animation is paused at its current position, false if the animation controller
+is not running
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

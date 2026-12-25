@@ -3,22 +3,10 @@ type: method
 interface: IDimension
 member: GetToleranceFitValues
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-  - documents
-related: []
-keywords:
-  - gettolerancefitvalues
-  - idimension
-  - dimension
-  - tolerance
-  - fit
-  - values
-  - string
+categories: [dimensions, documents]
 ---
 
 # IDimension.GetToleranceFitValues
@@ -30,10 +18,3 @@ Obsolete. Superseded by IDimensionTolerance::GetHoleFitValue and IDimensionToler
 ```csharp
 System.String GetToleranceFitValues()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,22 +3,10 @@ type: method
 interface: ISheet
 member: GetTemplateSketch
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - sketches
-related:
-  - ISheet.GetTemplateName
-  - ISheet.SetTemplateName
-keywords:
-  - gettemplatesketch
-  - isheet
-  - sheet
-  - template
-  - sketch
+since_version: 2004 SP0
+categories: [drawings, sketches]
 ---
 
 # ISheet.GetTemplateSketch
@@ -30,13 +18,14 @@ Gets the sheet format sketch for this drawing sheet.
 ```csharp
 Sketch GetTemplateSketch()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

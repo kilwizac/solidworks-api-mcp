@@ -3,24 +3,10 @@ type: method
 interface: ICommandTab
 member: GetCommandTabBoxCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ICommandTab.AddCommandTabBox
-  - ICommandTab.CommandTabBoxes
-  - ICommandTab.RemoveCommandTabBox
-keywords:
-  - getcommandtabboxcount
-  - icommandtab
-  - command
-  - tab
-  - box
-  - count
-  - int32
+since_version: 2008 SP0
+categories: [ui]
 ---
 
 # ICommandTab.GetCommandTabBoxCount
@@ -32,9 +18,6 @@ Gets the number of tab boxes on this CommandManager tab.
 ```csharp
 System.Int32 GetCommandTabBoxCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,9 +25,11 @@ Number of CommandManager tab boxes on this CommandManager tab
 
 ## Remarks
 
-Call this method before calling
-ICommandTab::IGetCommandTabBoxes
-to get the size of the array for that method.
+Call this method before calling ICommandTab::IGetCommandTabBoxes to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

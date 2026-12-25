@@ -3,19 +3,10 @@ type: method
 interface: ICollision
 member: GetTransforms
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - gettransforms
-  - icollision
-  - collision
-  - transforms
-  - object
+since_version: 2019 SP0
+categories: [assemblies]
 ---
 
 # ICollision.GetTransforms
@@ -27,10 +18,11 @@ Gets the current transforms of the components involved in this collision.
 ```csharp
 System.Object GetTransforms()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of IMathTransform
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

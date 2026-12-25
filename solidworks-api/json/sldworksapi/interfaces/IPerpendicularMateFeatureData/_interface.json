@@ -1,24 +1,28 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPerpendicularMateFeatureData",
-    "inherits": null,
-    "description": "Allows access to a perpendicular mate feature.",
-    "member_count": 2,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": [
-      "EntitiesToMate",
-      "PickPoints"
-    ]
-  },
-  "title": "IPerpendicularMateFeatureData",
-  "description": "Allows access to a perpendicular mate feature.",
-  "common_members": [
-    "EntitiesToMate",
-    "PickPoints"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPerpendicularMateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "assemblies",
+   "features"
   ]
+ },
+ "title": "IPerpendicularMateFeatureData",
+ "description": "Allows access to a perpendicular mate feature.",
+ "remarks": "A perpendicular mate places selected items at a 90⁰ angle.\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create a perpendicular mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify IPerpendicularMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 1.\n3. Specify other properties of the PerpendicularMateFeatureData object.\n\nTo edit a perpendicular mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a PerpendicularMateFeatureData object.\n3. Modify the PerpendicularMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete this perpendicular mate, use IModelDocExtension::DeleteSelection2.",
+ "examples": [
+  {
+   "title": "Create Standard Mates (VBA)",
+   "href": "Create_Standard_Mates_Example_VB.htm"
+  },
+  {
+   "title": "Create Standard Mates (C#)",
+   "href": "Create_Standard_Mates_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

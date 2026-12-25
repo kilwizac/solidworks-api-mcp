@@ -1,38 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IPrimaryMemberPointLengthFeatureData",
-    "member": "DirectionReference",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "directionreference",
-      "iprimarymemberpointlengthfeaturedata",
-      "primary",
-      "member",
-      "point",
-      "length",
-      "feature",
-      "data",
-      "direction",
-      "reference",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "IPrimaryMemberPointLengthFeatureData.DirectionReference",
-  "description": "Gets and sets the reference indicating the direction of this member.",
-  "signature": "System.Object DirectionReference {get; set;}",
-  "parameters": [],
-  "returns": "IEdge or ISketchSegment",
-  "remarks": "This property is:\nrequired for 3D sketches.\nvalid only when\nIPrimaryMemberPointLengthFeatureData::EndCondition\nis\nswPrimaryMemberPointLengthEndCondition_e\n:\nswPrimaryMemberPointLengthEndCondition_UpToPlane\nswPrimaryMemberPointLengthEndCondition_Length",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "IPrimaryMemberPointLengthFeatureData",
+  "member": "DirectionReference",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "IPrimaryMemberPointLengthFeatureData.DirectionReference",
+ "description": "Gets and sets the reference indicating the direction of this member.",
+ "signature": "System.Object DirectionReference {get; set;}",
+ "parameters": [],
+ "returns": "IEdge or ISketchSegment",
+ "remarks": "This property is:\n- required for 3D sketches.\n- valid only when IPrimaryMemberPointLengthFeatureData::EndCondition is swPrimaryMemberPointLengthEndCondition_e:\n  - swPrimaryMemberPointLengthEndCondition_UpToPlane\n  - swPrimaryMemberPointLengthEndCondition_Length",
+ "examples": [],
+ "related": []
 }

@@ -3,21 +3,10 @@ type: method
 interface: IGtol
 member: AddFrame
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - addframe
-  - igtol
-  - gtol
-  - add
-  - frame
-  - boolean
-  - igtolframe
+since_version: 2023 SP0
+categories: [dimensions]
 ---
 
 # IGtol.AddFrame
@@ -29,9 +18,6 @@ Adds a frame at the end of the list of this Gtol's frames.
 ```csharp
 System.Boolean AddFrame()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +27,10 @@ True if frame successfully added, false if not
 
 This method is valid only if this Gtol was created in SOLIDWORKS 2022 or later.
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- IGtolFrame (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame)
+- [IGtolFrame](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html)

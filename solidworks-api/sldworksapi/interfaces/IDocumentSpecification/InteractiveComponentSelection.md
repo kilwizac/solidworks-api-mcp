@@ -3,33 +3,11 @@ type: property
 interface: IDocumentSpecification
 member: InteractiveComponentSelection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - selections
-related:
-  - IDocumentSpecification.Selective
-keywords:
-  - selective
-  - open
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - components
-  - icomponent2
-  - interactivecomponentselection
-  - idocumentspecification
-  - document
-  - specification
-  - interactive
-  - component
-  - selection
-  - boolean
-readonly: null
+since_version: 2009 SP0
+categories: [documents, selections]
+readonly: false
 ---
 
 # IDocumentSpecification.InteractiveComponentSelection
@@ -41,9 +19,6 @@ Gets whether to display the Selective Open dialog, which allows the interactive 
 ```csharp
 System.Boolean InteractiveComponentSelection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,14 +26,13 @@ True to display the Selective Open dialog to the interactive user, false to not 
 
 ## Remarks
 
-This property is not valid for opening
-3D
-EXPERIENCE files using
-SOLIDWORKS Design Augmented
-.
-If this property is set to true, than any components added to the components list by
-IDocumentSpecification::ComponentList
-are ignored.
+This property is not valid for opening 3DEXPERIENCE files using SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
+
+If this property is set to true, than any components added to the components list by IDocumentSpecification::ComponentList are ignored.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

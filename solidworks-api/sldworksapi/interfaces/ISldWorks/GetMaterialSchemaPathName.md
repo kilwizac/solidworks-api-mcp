@@ -3,35 +3,10 @@ type: method
 interface: ISldWorks
 member: GetMaterialSchemaPathName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.GetMaterialDatabaseCount
-  - ISldWorks.GetMaterialDatabases
-  - ISldWorks.IGetMaterialDatabases
-keywords:
-  - getmaterialschemapathname
-  - isldworks
-  - sld
-  - works
-  - material
-  - schema
-  - path
-  - name
-  - string
-  - database
-  - xml
-  - file
-  - names
-  - vba
-  - vb
-  - net
+since_version: 2004 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetMaterialSchemaPathName
@@ -43,23 +18,24 @@ Gets the path for the XML material schema file.
 ```csharp
 System.String GetMaterialSchemaPathName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Path for the XML material schema file
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Material Database and XML Schema File Names (VBA) (Get_Material_Database_and_XML_Schema_File_Names_Example_VB.htm)
-- Set Material (C#) (Set_Material_Example_CSharp.htm)
-- Set Material (VB.NET) (Set_Material_Example_VBNET.htm)
-- Set Material (VBA) (Set_Material_Example_VB.htm)
+- [Get Material Database and XML Schema File Names (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Material_Database_and_XML_Schema_File_Names_Example_VB.htm)
+- [Set Material (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Material_Example_CSharp.htm)
+- [Set Material (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Material_Example_VBNET.htm)
+- [Set Material (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Material_Example_VB.htm)
 
 ## See Also
 
-- `ISldWorks.GetMaterialDatabaseCount`
-- `ISldWorks.GetMaterialDatabases`
 - `ISldWorks.IGetMaterialDatabases`
+- `ISldWorks.GetMaterialDatabases`
+- `ISldWorks.GetMaterialDatabaseCount`

@@ -3,29 +3,11 @@ type: property
 interface: IPropertyManagerPageNumberbox
 member: Value
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IPropertyManagerPageNumberbox.DisplayedUnit
-keywords:
-  - value
-  - ipropertymanagerpagenumberbox
-  - manager
-  - page
-  - numberbox
-  - double
-  - cut
-  - body
-  - half
-  - using
-  - macro
-  - feature
-  - vba
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
+readonly: false
 ---
 
 # IPropertyManagerPageNumberbox.Value
@@ -37,17 +19,18 @@ Gets and sets the value that appears in the number box.
 ```csharp
 System.Double Value {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Value in number box
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Cut Body in Half Using Macro Feature (VBA) (Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
+- [Cut Body in Half Using Macro Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
 
 ## See Also
 

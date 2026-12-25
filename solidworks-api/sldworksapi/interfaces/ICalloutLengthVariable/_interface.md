@@ -1,24 +1,35 @@
 ---
 type: interface
 interface: ICalloutLengthVariable
-inherits: null
-description: Allows access to a length variable in a hole callout.
-member_count: 3
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - Length
-  - Precision
-  - TolerancePrecision
+deprecated: false
+since_version: 2016 SP0
+categories: [dimensions]
 ---
 
 # ICalloutLengthVariable
 
 Allows access to a length variable in a hole callout.
 
-## Common Members
+## Remarks
 
-- `Length`
-- `Precision`
-- `TolerancePrecision`
+To access a CalloutLengthVariable object:
+1. Call IDisplayDimension::GetHoleCalloutVariables.
+2. Iterate through the CalloutVariable objects returned by IDisplayDimension::GetHoleCalloutVariables and call ICalloutVariable::Type.
+
+If the type of hole callout equals swCalloutVariableType_e.swCalloutVariable_Length, then that object is a CalloutLengthVariable object.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
+## Examples
+
+- [Get and Set Hole Callout Variables (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_CSharp.htm)
+- [Get and Set Hole Callout Variables (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_VBNET.htm)
+- [Get and Set Hole Callout Variables (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Hole_Callout_Variables_Example_VB.htm)
+
+## See Also
+
+- `ICalloutAngleVariable`
+- `ICalloutStringVariable`

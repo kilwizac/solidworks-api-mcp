@@ -3,25 +3,10 @@ type: method
 interface: ILocalLinearPatternFeatureData
 member: GetModifiedInstances
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILocalLinearPatternFeatureData.GetModifiedInstance
-keywords:
-  - getmodifiedinstances
-  - ilocallinearpatternfeaturedata
-  - local
-  - linear
-  - pattern
-  - feature
-  - data
-  - modified
-  - instances
-  - object
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # ILocalLinearPatternFeatureData.GetModifiedInstances
@@ -33,13 +18,14 @@ Gets the instance numbers of all modified instances in this linear component pat
 ```csharp
 System.Object GetModifiedInstances()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of modified pattern instance numbers
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
 
 ## See Also
 

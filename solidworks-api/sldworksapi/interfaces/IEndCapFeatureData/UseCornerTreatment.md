@@ -3,25 +3,11 @@ type: property
 interface: IEndCapFeatureData
 member: UseCornerTreatment
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - usecornertreatment
-  - iendcapfeaturedata
-  - end
-  - cap
-  - feature
-  - data
-  - use
-  - corner
-  - treatment
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # IEndCapFeatureData.UseCornerTreatment
@@ -33,14 +19,15 @@ Gets or sets whether to apply a corner treatment to this end cap feature.
 ```csharp
 System.Boolean UseCornerTreatment {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to apply a corner treatment, false to not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IEndCapFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEndCapFeatureData)
+- [IEndCapFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IEndCapFeatureData.html)

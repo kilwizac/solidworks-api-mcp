@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCheckInterferenceOption_e
-description: Check interference options. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCheckInterferenceOption_e

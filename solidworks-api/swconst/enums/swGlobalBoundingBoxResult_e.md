@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGlobalBoundingBoxResult_e
-description: Global bounding box insertion results.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swGlobalBoundingBoxResult_e

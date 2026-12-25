@@ -3,22 +3,10 @@ type: method
 interface: IFeatureManager
 member: GetFeatureTreeRootItem
 returns: TreeControlItem
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getfeaturetreerootitem
-  - ifeaturemanager
-  - feature
-  - manager
-  - tree
-  - root
-  - item
-  - control
+since_version: 2008 SP2
+categories: [features]
 ---
 
 # IFeatureManager.GetFeatureTreeRootItem
@@ -30,10 +18,11 @@ Obsolete. Superseded by IFeatureManager::GetFeatureTreeRootItem2.
 ```csharp
 TreeControlItem GetFeatureTreeRootItem()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Root item in the FeatureManager design tree
+
+## Availability
+
+SOLIDWORKS 2008 SP2 and later

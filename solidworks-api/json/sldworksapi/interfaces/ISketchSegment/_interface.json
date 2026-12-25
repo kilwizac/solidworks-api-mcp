@@ -1,35 +1,98 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchSegment",
-    "inherits": null,
-    "description": "Provides access to functions that are common among sketch entities.",
-    "member_count": 37,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "Color",
-      "ConstructionGeometry",
-      "CreateWireBody",
-      "DeSelect",
-      "EqualSegment",
-      "GetConstraints",
-      "GetCurve",
-      "GetID"
-    ]
-  },
-  "title": "ISketchSegment",
-  "description": "Provides access to functions that are common among sketch entities.",
-  "common_members": [
-    "Color",
-    "ConstructionGeometry",
-    "CreateWireBody",
-    "DeSelect",
-    "EqualSegment",
-    "GetConstraints",
-    "GetCurve",
-    "GetID"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchSegment",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchSegment",
+ "description": "Provides access to functions that are common among sketch entities.",
+ "remarks": "A SketchSegment can represent a sketch arc, line, ellipse, parabola or spline.\n\nISketchSegment provides functions that are generic to every type of sketch segment. For example, every sketch segment has an ID and can be programmatically selected. Therefore, the ISketchSegment interface provides functions to obtain the ID and to select the item. (For access to sketched points, see the ISketchPoint object)",
+ "examples": [
+  {
+   "title": "Get Sketch Segment Length (C++)",
+   "href": "Get_Sketch_Segment_Length_Example_CPlusPlus_COM.htm"
+  },
+  {
+   "title": "Get Sketch Segment Length (VBA)",
+   "href": "Get_Sketch_Segment_Length_Example_VB.htm"
+  },
+  {
+   "title": "Get Spline's Parameters (C#)",
+   "href": "Get_Spline's_Parameters_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Spline's Parameters (VB.NET)",
+   "href": "Get_Spline's_Parameters_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Spline's Parameters (VBA)",
+   "href": "Get_Spline's_Parameters_Example_VB.htm"
+  },
+  {
+   "title": "Select Chain of Entities Attached to a Sketch Segment (C#)",
+   "href": "Select_Chain_of_Entities_Example_CSharp.htm"
+  },
+  {
+   "title": "Select Chain of Entities Attached to a Sketch Segment (VB.NET)",
+   "href": "Select_Chain_of_Entities_Example_VBNET.htm"
+  },
+  {
+   "title": "Select Chain of Entities Attached to a Sketch Segment (VBA)",
+   "href": "Select_Chain_of_Entities_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IBrokenOutSectionFeatureData.SketchSegment",
+  "IBrokenOutSectionFeatureData.IGetSketchSegment",
+  "IDetailCircle.GetProfileItems",
+  "IDetailCircle.IGetProfileItems",
+  "IEnumSketchSegments.Next",
+  "ILayer.GetItems",
+  "IMirrorComponentFeatureData.AlignmentReferences",
+  "IModelDoc2.CreateArc2",
+  "IModelDoc2.ICreateArc2",
+  "IModelDoc2.CreateCircle2",
+  "IModelDoc2.ICreateCircle2",
+  "IModelDoc2.CreateCircleByRadius2",
+  "IModelDoc2.ICreateCircleByRadius2",
+  "IModelDoc2.CreateEllipse2",
+  "IModelDoc2.ICreateEllipse2",
+  "IModelDoc2.CreateEllipticalArc2",
+  "IModelDoc2.ICreateEllipticalArc2",
+  "IModelDoc2.CreateLine2",
+  "IModelDoc2.ICreateLine2",
+  "IModelDoc2.CreateSpline",
+  "IModelDoc2.ICreateSpline",
+  "IModelDoc2.CreateSplinesByEqnParams",
+  "IModelDoc2.ICreateSplinesByEqnParams",
+  "IOneBendFeatureData.FlatPatternSketchSegments",
+  "IOneBendFeatureData.IFlatPatternSketchSegments",
+  "IPrimaryMemberPathSegmentFeatureData.GetPathSegments",
+  "IPrimaryMemberPointLengthFeatureData.DirectionReference",
+  "IRevolveFeatureData2.Axis",
+  "ISketch.GetSketchSegments",
+  "ISketch.GetSketchTextSegments",
+  "ISketchContour.GetSketchSegments",
+  "ISketchContour.IGetSketchSegments",
+  "ISketchManager.CreateFillet",
+  "ISketchManager.CreateSpline3",
+  "ISketchManager.CreateSplinesByEqnParams2",
+  "ISketchPath.GetSketchSegments",
+  "ISketchPath.IGetSketchSegments",
+  "ISMGussetFeatureData.ReferenceLine",
+  "IStructuralMemberFeatureData.GetPathSegmentAt",
+  "IStructuralMemberFeatureData.GetSketchSegments",
+  "IStructuralMemberFeatureData.IGetPathSegments",
+  "IStructuralMemberFeatureData.PathSegments",
+  "IStructureSystemMemberProfile.ProfileAlignmentObject",
+  "IView.GetBendLines",
+  "IView.IGetBendLines",
+  "IWrapSketchFeatureData.PullDirection"
+ ]
 }

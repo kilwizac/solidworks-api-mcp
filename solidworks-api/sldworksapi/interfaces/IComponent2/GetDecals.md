@@ -3,26 +3,10 @@ type: method
 interface: IComponent2
 member: GetDecals
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IComponent2.GetDecalsCount
-  - IComponent2.IGetDecals
-keywords:
-  - decal
-  - see
-  - also
-  - idecal
-  - components
-  - getdecals
-  - icomponent2
-  - component2
-  - decals
-  - object
+since_version: 2008 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.GetDecals
@@ -34,13 +18,14 @@ Gets the decals applied to this component.
 ```csharp
 System.Object GetDecals()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of decals
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

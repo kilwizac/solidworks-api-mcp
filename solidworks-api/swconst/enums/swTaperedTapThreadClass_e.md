@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTaperedTapThreadClass_e
-description: Thread classes for tapered tap hole elements of the Advanced Hole.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swTaperedTapThreadClass_e

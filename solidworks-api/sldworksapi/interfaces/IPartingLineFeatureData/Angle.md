@@ -3,28 +3,11 @@ type: property
 interface: IPartingLineFeatureData
 member: Angle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IPartingLineFeatureData.DraftAnalysis
-keywords:
-  - angle
-  - ipartinglinefeaturedata
-  - parting
-  - line
-  - feature
-  - data
-  - double
-  - options
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2005 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IPartingLineFeatureData.Angle
@@ -36,20 +19,21 @@ Gets or sets the draft angle for the parting line.
 ```csharp
 System.Double Angle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Draft angle in radians
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- Set Options for Parting Line (VBA) (Set_Split_Faces_Option_for_Parting_Line_Example_VB.htm)
-- Get and Set Parting Line Feature Data (C#) (Get_and_Set_Parting_Line_Feature_Data_Example_CSharp.htm)
-- Get and Set Parting Line Feature Data (VB.NET) (Get_and_Set_Parting_Line_Feature_Data_Example_VBNET.htm)
-- Get and Set Parting Line Feature Data (VBA) (Get_and_Set_Parting_Line_Feature_Data_Example_VB.htm)
+- [Set Options for Parting Line (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Split_Faces_Option_for_Parting_Line_Example_VB.htm)
+- [Get and Set Parting Line Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Line_Feature_Data_Example_CSharp.htm)
+- [Get and Set Parting Line Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Line_Feature_Data_Example_VBNET.htm)
+- [Get and Set Parting Line Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Line_Feature_Data_Example_VB.htm)
 
 ## See Also
 

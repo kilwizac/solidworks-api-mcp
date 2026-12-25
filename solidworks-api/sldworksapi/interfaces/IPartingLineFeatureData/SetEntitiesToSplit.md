@@ -3,36 +3,10 @@ type: method
 interface: IPartingLineFeatureData
 member: SetEntitiesToSplit
 returns: void
-parameters:
-  -
-    name: PVar
-    type: System.Object
-    description: Array of vertices or sketch segments
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IPartingLineFeatureData.GetEntitiesToSplit
-  - IPartingLineFeatureData.GetEntitiesToSplitCount
-  - IPartingLineFeatureData.IGetEntitiesToSplit
-  - IPartingLineFeatureData.ISetEntitiesToSplit
-  - IPartingLineFeatureData.SplitFaces
-  - IPartingLineFeatureData.SplitFacesOption
-keywords:
-  - setentitiestosplit
-  - ipartinglinefeaturedata
-  - parting
-  - line
-  - feature
-  - data
-  - entities
-  - split
-  - var
-  - object
-  - void
+since_version: 2005 SP0
+categories: [features, parts]
 ---
 
 # IPartingLineFeatureData.SetEntitiesToSplit
@@ -42,31 +16,28 @@ Sets the entities to use to split a face and add edges to the parting line featu
 ## Signature
 
 ```csharp
-void SetEntitiesToSplit( 
-   System.Object
-PVar
-)
+void SetEntitiesToSplit(System.Object PVar)
 ```
+
 ## Parameters
 
 - `PVar` (System.Object): Array of vertices or sketch segments
 
-## Return Value
-
-Unknown.
-
 ## Remarks
 
 If sketch segments and vertices are specified, then a pair of vertices appear together; for example, segment1, vtx11, vtx12, segment2, vtx21, vtx22, vtx31, vtx32, and so on.
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 
+- `IPartingLineFeatureData.ISetEntitiesToSplit`
 - `IPartingLineFeatureData.GetEntitiesToSplit`
 - `IPartingLineFeatureData.GetEntitiesToSplitCount`
 - `IPartingLineFeatureData.IGetEntitiesToSplit`
-- `IPartingLineFeatureData.ISetEntitiesToSplit`
 - `IPartingLineFeatureData.SplitFaces`
 - `IPartingLineFeatureData.SplitFacesOption`

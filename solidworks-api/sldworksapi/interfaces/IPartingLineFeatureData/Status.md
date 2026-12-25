@@ -3,25 +3,10 @@ type: method
 interface: IPartingLineFeatureData
 member: Status
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - status
-  - ipartinglinefeaturedata
-  - parting
-  - line
-  - feature
-  - data
-  - int32
-  - vb
-  - net
-  - vba
+since_version: 2005 SP0
+categories: [features, parts]
 ---
 
 # IPartingLineFeatureData.Status
@@ -33,9 +18,6 @@ Gets the status of this parting line feature.
 ```csharp
 System.Int32 Status()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,8 +27,12 @@ Status of parting line feature as defined in swPartingLineFeatureStatus_e
 
 Call this method after specifying the settings and options for this feature to find out the status of the feature.
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- Get and Set Parting Line Feature Data (C#) (Get_and_Set_Parting_Line_Feature_Data_Example_CSharp.htm)
-- Get and Set Parting Line Feature Data (VB.NET) (Get_and_Set_Parting_Line_Feature_Data_Example_VBNET.htm)
-- Get and Set Parting Line Feature Data (VBA) (Get_and_Set_Parting_Line_Feature_Data_Example_VB.htm)
+- [Get and Set Parting Line Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Line_Feature_Data_Example_CSharp.htm)
+- [Get and Set Parting Line Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Line_Feature_Data_Example_VBNET.htm)
+- [Get and Set Parting Line Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Parting_Line_Feature_Data_Example_VB.htm)

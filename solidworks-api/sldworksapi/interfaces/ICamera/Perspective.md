@@ -3,50 +3,38 @@ type: property
 interface: ICamera
 member: Perspective
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.FieldOfViewAngle
-  - ICamera.FieldOfViewDepth
-  - ICamera.FieldOfViewHeight
-keywords:
-  - perspective
-  - icamera
-  - camera
-  - boolean
-  - insert
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2006 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICamera.Perspective
 
 Gets whether the camera is in perspective mode or not.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Boolean Perspective {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if camera is in perspective mode, false if not
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Insert Camera (C#) (Insert_Cavity_Example_CSharp.htm)
-- Insert Camera (VB.NET) (Insert_Camera_Example_VBNET.htm)
-- Insert Camera (VBA) (Insert_Camera_Example_VB.htm)
+- [Insert Camera (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Cavity_Example_CSharp.htm)
+- [Insert Camera (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_VBNET.htm)
+- [Insert Camera (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Camera_Example_VB.htm)
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCustomInfoType_e
-description: Custom property types.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swCustomInfoType_e

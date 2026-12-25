@@ -3,20 +3,11 @@ type: property
 interface: IDimension
 member: Value
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-  - documents
-related: []
-keywords:
-  - value
-  - idimension
-  - dimension
-  - double
-readonly: null
+categories: [dimensions, documents]
+readonly: false
 ---
 
 # IDimension.Value
@@ -28,10 +19,3 @@ Obsolete. Superseded by IDimension::GetValue3, IDimension::IGetValue3, IDimensio
 ```csharp
 System.Double Value {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

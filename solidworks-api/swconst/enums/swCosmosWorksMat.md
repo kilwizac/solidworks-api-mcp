@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCosmosWorksMat
-description: SOLIDWORKS Simulation (formerly called COSMOSWorks) materials.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swCosmosWorksMat

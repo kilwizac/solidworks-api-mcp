@@ -3,23 +3,10 @@ type: method
 interface: IModelDoc
 member: ShowFeatureDimensions
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-  - features
-related: []
-keywords:
-  - showfeaturedimensions
-  - imodeldoc
-  - model
-  - doc
-  - show
-  - feature
-  - dimensions
-  - void
+categories: [dimensions, features]
 ---
 
 # IModelDoc.ShowFeatureDimensions
@@ -31,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ShowFeatureDimensions.
 ```csharp
 void ShowFeatureDimensions()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

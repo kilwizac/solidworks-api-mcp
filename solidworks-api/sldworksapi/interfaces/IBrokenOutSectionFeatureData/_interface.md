@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: IBrokenOutSectionFeatureData
-inherits: null
-description: Allows access to the broken-out section feature data of a drawing view.
-member_count: 9
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Depth
-  - DepthReference
-  - EditSketch
-  - GetSketchSegmentCount
-  - IAccessSelections
-  - IGetSketchSegment
-  - ReleaseSelectionAccess
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IBrokenOutSectionFeatureData
 
 Allows access to the broken-out section feature data of a drawing view.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Depth`
-- `DepthReference`
-- `EditSketch`
-- `GetSketchSegmentCount`
-- `IAccessSelections`
-- `IGetSketchSegment`
-- `ReleaseSelectionAccess`
+- [Get Broken-Out Section Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Broken_Out_Section_Feature_Data_Example_VB.htm)
+- [Get Broken-Out Section Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Broken_Out_Section_Feature_Data_Example_VBNET.htm)
+- [Get Broken-Out Section Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Broken_Out_Section_Feature_Data_Example_CSharp.htm)
+
+## See Also
+
+- `IView.GetBreakOutSections`
+- `IView.IGetBreakOutSections`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

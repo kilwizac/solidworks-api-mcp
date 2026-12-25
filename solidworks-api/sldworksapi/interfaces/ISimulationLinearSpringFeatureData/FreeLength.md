@@ -3,25 +3,11 @@ type: property
 interface: ISimulationLinearSpringFeatureData
 member: FreeLength
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - freelength
-  - isimulationlinearspringfeaturedata
-  - simulation
-  - linear
-  - spring
-  - feature
-  - data
-  - free
-  - length
-  - double
-readonly: null
+since_version: 2006 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISimulationLinearSpringFeatureData.FreeLength
@@ -33,10 +19,11 @@ Obsolete. Superseded by ISimulationSpringFeatureData::FreeLength.
 ```csharp
 System.Double FreeLength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Length
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

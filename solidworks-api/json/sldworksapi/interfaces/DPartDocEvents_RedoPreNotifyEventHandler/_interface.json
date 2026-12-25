@@ -1,17 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_RedoPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired before a Redo operation occurs in a part document.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_RedoPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_RedoPreNotifyEventHandler",
+ "description": "Fired before a Redo operation occurs in a part document.",
+ "signature": "public delegate System.Int32 DPartDocEvents_RedoPreNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartRedoPreNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Undo and Redo Pre- and Post-notifications in Part Document (C#)",
+   "href": "Fire_Undo_and_Redo_Pre-_and_Post-notifications_in_Part_Document_Example_CSharp.htm"
   },
-  "title": "DPartDocEvents_RedoPreNotifyEventHandler",
-  "description": "Fired before a Redo operation occurs in a part document.",
-  "common_members": []
+  {
+   "title": "Fire Undo and Redo Pre- and Post-notifications in Part Document (VB.NET)",
+   "href": "Fire_Undo_and_Redo_Pre_and_Post-notifications_in_Part_Document_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Undo and Redo Pre- and Post-notifications in Part Document (VBA)",
+   "href": "Fire_Undo_and_Redo_Pre_and_Post-notifications_in_Part_Document_Example_VB6.htm"
+  }
+ ],
+ "related": []
 }

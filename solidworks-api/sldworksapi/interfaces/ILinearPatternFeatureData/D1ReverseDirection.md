@@ -3,29 +3,11 @@ type: property
 interface: ILinearPatternFeatureData
 member: D1ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILinearPatternFeatureData.D1Axis
-  - ILinearPatternFeatureData.D1Spacing
-  - ILinearPatternFeatureData.D1TotalInstances
-  - ILinearPatternFeatureData.GetD1AxisType
-keywords:
-  - d1reversedirection
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - d1
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2001 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILinearPatternFeatureData.D1ReverseDirection
@@ -37,9 +19,6 @@ Gets whether to reverse Direction 1 in this linear pattern feature.
 ```csharp
 System.Boolean D1ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,19 +26,19 @@ True to reverse Direction 1, false to not
 
 ## Remarks
 
-This property is valid only if
-ILinearPatternFeatureData::D1EndCondition
-is set to
-swPatternEndCondition_e
-.swPatternEndCondition_SpacingAndInstances.
+This property is valid only if ILinearPatternFeatureData::D1EndCondition is set to swPatternEndCondition_e.swPatternEndCondition_SpacingAndInstances.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- ILinearPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearPatternFeatureData)
+- [ILinearPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearPatternFeatureData.html)
 
 ## See Also
 
+- `ILinearPatternFeatureData.GetD1AxisType`
 - `ILinearPatternFeatureData.D1Axis`
 - `ILinearPatternFeatureData.D1Spacing`
 - `ILinearPatternFeatureData.D1TotalInstances`
-- `ILinearPatternFeatureData.GetD1AxisType`

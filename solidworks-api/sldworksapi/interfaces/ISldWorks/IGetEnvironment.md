@@ -3,22 +3,10 @@ type: method
 interface: ISldWorks
 member: IGetEnvironment
 returns: Environment
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.GetEnvironment
-keywords:
-  - igetenvironment
-  - isldworks
-  - sld
-  - works
-  - environment
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.IGetEnvironment
@@ -30,9 +18,6 @@ Gets the IEnvironment object.
 ```csharp
 Environment IGetEnvironment()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

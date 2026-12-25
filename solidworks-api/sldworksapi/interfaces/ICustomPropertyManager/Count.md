@@ -3,25 +3,10 @@ type: property
 interface: ICustomPropertyManager
 member: Count
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - count
-  - icustompropertymanager
-  - custom
-  - manager
-  - int32
-  - properties
-  - configuration
-  - vba
-  - cut
-  - list
-  - item
+since_version: 2004 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -34,9 +19,6 @@ Gets the number of custom properties.
 ```csharp
 System.Int32 Count {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,11 +26,13 @@ None.
 
 ## Remarks
 
-Call this method before calling
-ICustomPropertyManager::IGetNames
-.
+Call this method before calling ICustomPropertyManager::IGetNames.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- Get Custom Properties for Configuration (VBA) (Get_Custom_Properties_for_Configuration_Example_VB.htm)
-- Get Custom Properties for Cut-list Item (VBA) (Get_Custom_Properties_for_Cut-list_Item_Example_VB.htm)
+- [Get Custom Properties for Configuration (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Custom_Properties_for_Configuration_Example_VB.htm)
+- [Get Custom Properties for Cut-list Item (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Custom_Properties_for_Cut-list_Item_Example_VB.htm)

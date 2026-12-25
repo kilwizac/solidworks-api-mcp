@@ -3,22 +3,11 @@ type: property
 interface: IMessageBarDefinition
 member: Title
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - title
-  - imessagebardefinition
-  - message
-  - bar
-  - definition
-  - string
-  - imessagebarhandler
-readonly: null
+since_version: 2022 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IMessageBarDefinition.Title
@@ -30,9 +19,6 @@ Gets or sets the title of this message bar.
 ```csharp
 System.String Title {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,6 +28,6 @@ Non-empty title string
 
 This property must be set.
 
-## Examples
+## Availability
 
-- IMessageBarHandler (ms-its:swpublishedapi.chm::/SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.IMessageBarHandler.html)
+SOLIDWORKS 2022 SP0 and later

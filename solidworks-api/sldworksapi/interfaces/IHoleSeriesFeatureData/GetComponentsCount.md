@@ -3,24 +3,10 @@ type: method
 interface: IHoleSeriesFeatureData
 member: GetComponentsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData.GetComponents
-keywords:
-  - getcomponentscount
-  - iholeseriesfeaturedata
-  - hole
-  - series
-  - feature
-  - data
-  - components
-  - count
-  - int32
+since_version: 2008 SP0
+categories: [features]
 ---
 
 # IHoleSeriesFeatureData.GetComponentsCount
@@ -32,9 +18,6 @@ Obsolete. Superseded by IHoleSeriesFeatureData2::GetComponentsCount.
 ```csharp
 System.Int32 GetComponentsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,9 +25,11 @@ Number of components in this hole series
 
 ## Remarks
 
-Call this method before calling
-IHoleSeriesFeatureData::IGetComponents
-to get the size of the array for that method.
+Call this method before calling IHoleSeriesFeatureData::IGetComponents to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

@@ -3,41 +3,11 @@ type: property
 interface: IModelDocExtension
 member: ActiveCommandTab
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.ActiveCommandTabIndex
-  - IModelDocExtension.CommandTabVisible
-  - IModelDocExtension.GetCommandTabs
-keywords:
-  - command
-  - manager
-  - see
-  - also
-  - icommandmanager
-  - tabs
-  - commandtab
-  - icommandtab
-  - activecommandtab
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - active
-  - tab
-  - string
-  - activate
-  - solidworks
-  - commandmanager
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2014 SP0
+categories: [core, ui]
+readonly: false
 ---
 
 # IModelDocExtension.ActiveCommandTab
@@ -49,22 +19,23 @@ Gets and sets the active SOLIDWORKS CommandManager tab.
 ```csharp
 System.String ActiveCommandTab {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Active tab name
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- Activate SOLIDWORKS CommandManager Tab (VBA) (Activate_SOLIDWORKS_CommandManager_Tab_Example_VB.htm)
-- Activate SOLIDWORKS CommandManager Tab (VB.NET) (Activate_SOLIDWORKS_CommandManager_Tab_Example_VBNET.htm)
-- Activate SOLIDWORKS CommandManager Tab (C#) (Activate_SOLIDWORKS_CommandManager_Tab_Example_CSharp.htm)
+- [Activate SOLIDWORKS CommandManager Tab (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Activate_SOLIDWORKS_CommandManager_Tab_Example_VB.htm)
+- [Activate SOLIDWORKS CommandManager Tab (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Activate_SOLIDWORKS_CommandManager_Tab_Example_VBNET.htm)
+- [Activate SOLIDWORKS CommandManager Tab (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Activate_SOLIDWORKS_CommandManager_Tab_Example_CSharp.htm)
 
 ## See Also
 
+- `IModelDocExtension.GetCommandTabs`
 - `IModelDocExtension.ActiveCommandTabIndex`
 - `IModelDocExtension.CommandTabVisible`
-- `IModelDocExtension.GetCommandTabs`

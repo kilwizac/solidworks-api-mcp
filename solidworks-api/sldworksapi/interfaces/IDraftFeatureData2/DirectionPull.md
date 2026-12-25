@@ -3,23 +3,11 @@ type: property
 interface: IDraftFeatureData2
 member: DirectionPull
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - directionpull
-  - idraftfeaturedata2
-  - draft
-  - feature
-  - data2
-  - direction
-  - pull
-  - object
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IDraftFeatureData2.DirectionPull
@@ -31,9 +19,6 @@ Gets or sets the direction in which to pull this draft feature.
 ```csharp
 System.Object DirectionPull {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,8 @@ Face from which to pull this draft feature
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

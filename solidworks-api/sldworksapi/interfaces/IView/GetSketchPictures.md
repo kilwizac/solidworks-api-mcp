@@ -3,29 +3,10 @@ type: method
 interface: IView
 member: GetSketchPictures
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - sketches
-  - ui
-related:
-  - IView.GetSketchPictureCount
-  - IView.IGetSketchPictures
-keywords:
-  - view
-  - see
-  - also
-  - iview
-  - sketch
-  - pictures
-  - drawing
-  - views
-  - isketch
-  - getsketchpictures
-  - object
+since_version: 2010 SP0
+categories: [drawings, sketches, ui]
 ---
 
 # IView.GetSketchPictures
@@ -37,9 +18,6 @@ Gets all of the sketch pictures imported to this view when a drawing is created 
 ```csharp
 System.Object GetSketchPictures()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,7 +27,11 @@ Array of ISketchPictures
 
 Only sketch pictures orthogonal to this view are returned.
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## See Also
 
-- `IView.GetSketchPictureCount`
 - `IView.IGetSketchPictures`
+- `IView.GetSketchPictureCount`

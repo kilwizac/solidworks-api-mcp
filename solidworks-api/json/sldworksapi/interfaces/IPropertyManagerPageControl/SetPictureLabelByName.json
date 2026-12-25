@@ -1,61 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IPropertyManagerPageControl",
-    "member": "SetPictureLabelByName",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "ColorBitmap",
-        "type": "System.String",
-        "description": "Fully qualified path to the location of the bitmap (i.e., the graphic to use) on disk"
-      },
-      {
-        "name": "MaskBitmap",
-        "type": "System.String",
-        "description": "Fully qualified path to the location of the alpha mask bitmap on disk"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "setpicturelabelbyname",
-      "ipropertymanagerpagecontrol",
-      "manager",
-      "page",
-      "control",
-      "picture",
-      "label",
-      "name",
-      "color",
-      "bitmap",
-      "string",
-      "mask",
-      "boolean"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPropertyManagerPageControl",
+  "member": "SetPictureLabelByName",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "IPropertyManagerPageControl.SetPictureLabelByName",
+ "description": "Sets the bitmap label for this control on a PropertyManager page.",
+ "signature": "System.Boolean SetPictureLabelByName(System.String ColorBitmap, System.String MaskBitmap)",
+ "parameters": [
+  {
+   "name": "ColorBitmap",
+   "type": "System.String",
+   "description": "Fully qualified path to the location of the bitmap (i.e., the graphic to use) on disk"
   },
-  "title": "IPropertyManagerPageControl.SetPictureLabelByName",
-  "description": "Sets the bitmap label for this control on a PropertyManager page.",
-  "signature": "System.Boolean SetPictureLabelByName( \n   System.String\nColorBitmap\n,\n   System.String\nMaskBitmap\n)",
-  "parameters": [
-    {
-      "name": "ColorBitmap",
-      "type": "System.String",
-      "description": "Fully qualified path to the location of the bitmap (i.e., the graphic to use) on disk"
-    },
-    {
-      "name": "MaskBitmap",
-      "type": "System.String",
-      "description": "Fully qualified path to the location of the alpha mask bitmap on disk"
-    }
-  ],
-  "returns": "True if successful, false if not",
-  "remarks": "The image format for the two bitmaps is 18 x 18 pixels x 256 colors.\nThe pixels in MaskBitmap specify transparency through shades of grey with boundaries of black pixels = 100% opaque and white pixels = 100% transparent.\nYou can only use this method on a PropertyManager page before the page is displayed, while it is displayed, or when it is closed.",
-  "examples": [],
-  "related": []
+  {
+   "name": "MaskBitmap",
+   "type": "System.String",
+   "description": "Fully qualified path to the location of the alpha mask bitmap on disk"
+  }
+ ],
+ "returns": "True if successful, false if not",
+ "remarks": "The image format for the two bitmaps is 18 x 18 pixels x 256 colors. The pixels in MaskBitmap specify transparency through shades of grey with boundaries of black pixels = 100% opaque and white pixels = 100% transparent.\n\nYou can only use this method on a PropertyManager page before the page is displayed, while it is displayed, or when it is closed.",
+ "examples": [],
+ "related": []
 }

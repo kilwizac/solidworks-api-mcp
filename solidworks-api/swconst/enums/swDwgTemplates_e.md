@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDwgTemplates_e
-description: Drawing templates.
-member_count: 14
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 14
+categories: [constants]
 ---
 
 # swDwgTemplates_e

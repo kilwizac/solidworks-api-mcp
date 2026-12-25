@@ -3,24 +3,10 @@ type: method
 interface: IWizardHoleFeatureData2
 member: RestoreDefaultValues
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - restoredefaultvalues
-  - iwizardholefeaturedata2
-  - wizard
-  - hole
-  - feature
-  - data2
-  - restore
-  - default
-  - values
-  - void
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IWizardHoleFeatureData2.RestoreDefaultValues
@@ -32,14 +18,11 @@ Restores default values for this Hole Wizard hole or slot.
 ```csharp
 void RestoreDefaultValues()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 This method is not valid for legacy hole types.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

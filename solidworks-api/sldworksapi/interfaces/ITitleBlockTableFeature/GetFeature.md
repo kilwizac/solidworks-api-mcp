@@ -3,25 +3,10 @@ type: method
 interface: ITitleBlockTableFeature
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - getfeature
-  - ititleblocktablefeature
-  - title
-  - block
-  - table
-  - feature
-  - tables
-  - vba
-  - vb
-  - net
+since_version: 2010 SP0
+categories: [drawings, features]
 ---
 
 # ITitleBlockTableFeature.GetFeature
@@ -33,16 +18,17 @@ Provides access to the feature associated with this title block table.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Feature
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Get Title Block Tables (VBA) (Get_Title_Block_Tables_Example_VB6.htm)
-- Get Title Block Tables (VB.NET) (Get_Title_Block_Tables_Example_VBNET.htm)
-- Get Title Block Tables (C#) (Get_Title_Block_Tables_Example_CSharp.htm)
+- [Get Title Block Tables (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Title_Block_Tables_Example_VB6.htm)
+- [Get Title Block Tables (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Title_Block_Tables_Example_VBNET.htm)
+- [Get Title Block Tables (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Title_Block_Tables_Example_CSharp.htm)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLoadDetachedModelRules_e
-description: Detached model load options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swLoadDetachedModelRules_e

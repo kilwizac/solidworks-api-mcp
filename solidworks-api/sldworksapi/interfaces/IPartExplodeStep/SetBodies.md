@@ -3,28 +3,10 @@ type: method
 interface: IPartExplodeStep
 member: SetBodies
 returns: void
-parameters:
-  -
-    name: Bodies
-    type: System.Object
-    description: Array of solid bodies
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - parts
-related:
-  - IPartExplodeStep.GetBodies
-keywords:
-  - setbodies
-  - ipartexplodestep
-  - part
-  - explode
-  - step
-  - bodies
-  - object
-  - void
+since_version: 2020 SP0
+categories: [documents, parts]
 ---
 
 # IPartExplodeStep.SetBodies
@@ -34,18 +16,16 @@ Sets the bodies of this explode step.
 ## Signature
 
 ```csharp
-void SetBodies( 
-   System.Object
-Bodies
-)
+void SetBodies(System.Object Bodies)
 ```
+
 ## Parameters
 
 - `Bodies` (System.Object): Array of solid bodies
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2020 SP0 and later
 
 ## See Also
 

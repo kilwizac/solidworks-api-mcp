@@ -3,23 +3,10 @@ type: property
 interface: IDrawingComponent
 member: View
 returns: View
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - view
-  - idrawingcomponent
-  - component
+since_version: 2004 SP0
+categories: [drawings, ui]
 readonly: true
 ---
 
@@ -32,10 +19,11 @@ Gets the drawing view on which this component resides.
 ```csharp
 View View {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IView object on which this component resides
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later

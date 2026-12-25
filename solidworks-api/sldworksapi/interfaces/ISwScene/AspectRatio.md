@@ -3,23 +3,10 @@ type: property
 interface: ISwScene
 member: AspectRatio
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - floor
-  - properties
-  - aspectratio
-  - iswscene
-  - sw
-  - aspect
-  - ratio
-  - double
+since_version: 2015 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -32,9 +19,6 @@ Gets the aspect ratio of the scene floor.
 ```csharp
 System.Double AspectRatio {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,8 +26,10 @@ Aspect ratio
 
 ## Remarks
 
-To change the aspect ratio, set
-ISwScene::FixedAspectRatio
-to false and specify:
-ISwScene::FloorDepth
-ISwScene::FloorWidth
+To change the aspect ratio, set ISwScene::FixedAspectRatio to false and specify:
+- ISwScene::FloorDepth
+- ISwScene::FloorWidth
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

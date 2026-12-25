@@ -3,31 +3,10 @@ type: method
 interface: ISweepFeatureData
 member: GetGuideCurvesType
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISweepFeatureData.GetGuideCurvesCount
-  - ISweepFeatureData.IGetGuideCurves
-  - ISweepFeatureData.IGetGuideCurvesType
-  - ISweepFeatureData.ISetGuideCurves
-  - ISweepFeatureData.MergeSmoothFaces
-keywords:
-  - sweeps
-  - see
-  - also
-  - isweepfeaturedata
-  - guide
-  - curves
-  - getguidecurvestype
-  - sweep
-  - feature
-  - data
-  - type
-  - object
+since_version: 2001Plus SP3
+categories: [features]
 ---
 
 # ISweepFeatureData.GetGuideCurvesType
@@ -39,9 +18,6 @@ Gets the type of guide curves in this sweep feature.
 ```csharp
 System.Object GetGuideCurvesType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,22 +26,21 @@ Array of longs or integers representing the types of guide curves as defined in 
 ## Remarks
 
 This method is not valid if:
-ISweepFeatureData::Direction
-is set to
-swSweepDirection_e
-.swSweepBiDirectional.
+- ISweepFeatureData::Direction is set to swSweepDirection_e.swSweepBiDirectional.
+
 - or -
-ISweepFeatureData::TwistControlType
-is set to
-swTwistControlType_e
-.swTwistControlConstantTwistAlongPath.
-See
-Accessing Selections that Define Features
-for additional details.
+
+- ISweepFeatureData::TwistControlType is set to swTwistControlType_e.swTwistControlConstantTwistAlongPath.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP3 and later
 
 ## Examples
 
-- ISweepFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData)
+- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)
 
 ## See Also
 

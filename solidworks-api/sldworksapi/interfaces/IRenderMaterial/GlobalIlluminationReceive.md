@@ -3,23 +3,11 @@ type: property
 interface: IRenderMaterial
 member: GlobalIlluminationReceive
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - globalilluminationreceive
-  - irendermaterial
-  - render
-  - material
-  - global
-  - illumination
-  - receive
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.GlobalIlluminationReceive
@@ -31,10 +19,11 @@ Gets or sets whether diffuse materials absorb photons for illuminating this appe
 ```csharp
 System.Boolean GlobalIlluminationReceive {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if diffuse materials absorb photons, false if not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

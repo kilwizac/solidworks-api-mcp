@@ -3,26 +3,10 @@ type: method
 interface: IView
 member: GetRevisionCloudCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetFirstRevisionCloud
-  - IView.GetRevisionClouds
-  - IView.IGetFirstRevisionCloud
-  - IView.IGetRevisionClouds
-keywords:
-  - getrevisioncloudcount
-  - iview
-  - view
-  - revision
-  - cloud
-  - count
-  - int32
+since_version: 2013 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetRevisionCloudCount
@@ -34,17 +18,18 @@ Gets the number of revision cloud annotations in this view.
 ```csharp
 System.Int32 GetRevisionCloudCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of revision cloud annotations in this view
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## See Also
 
 - `IView.GetFirstRevisionCloud`
-- `IView.GetRevisionClouds`
 - `IView.IGetFirstRevisionCloud`
+- `IView.GetRevisionClouds`
 - `IView.IGetRevisionClouds`

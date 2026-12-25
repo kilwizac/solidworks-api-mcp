@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swZoneSizeDistribution_e
-description: Zone size distribution types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swZoneSizeDistribution_e

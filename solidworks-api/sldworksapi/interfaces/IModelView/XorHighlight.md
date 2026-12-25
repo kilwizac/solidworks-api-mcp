@@ -3,22 +3,11 @@ type: property
 interface: IModelView
 member: XorHighlight
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - highlight
-  - xor
-  - xorhighlight
-  - imodelview
-  - model
-  - view
-  - boolean
-readonly: null
+since_version: 2001 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IModelView.XorHighlight
@@ -30,10 +19,11 @@ Gets or sets the Xor highlight state.
 ```csharp
 System.Boolean XorHighlight {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to Xor the hightlight state, false to not
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later

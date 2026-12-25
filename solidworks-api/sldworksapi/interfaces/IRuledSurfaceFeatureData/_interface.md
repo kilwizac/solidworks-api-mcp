@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: IRuledSurfaceFeatureData
-inherits: null
-description: Allows access to a ruled-surface feature.
-member_count: 16
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Angle
-  - Connect
-  - DirectionVector
-  - Distance
-  - GetDirectionReference
-  - GetEdges
-  - GetEdgesCount
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IRuledSurfaceFeatureData
 
 Allows access to a ruled-surface feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Angle`
-- `Connect`
-- `DirectionVector`
-- `Distance`
-- `GetDirectionReference`
-- `GetEdges`
-- `GetEdgesCount`
+- [Get Ruled-Surface Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Ruled_Surface_Feature_Data_Example_VB.htm)
+- [Get Ruled-Surface Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Ruled_Surface_Feature_Data_Example_VBNET.htm)
+- [Get Ruled-Surface Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Ruled_Surface_Feature_Data_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertRuledSurfaceFromEdge2`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

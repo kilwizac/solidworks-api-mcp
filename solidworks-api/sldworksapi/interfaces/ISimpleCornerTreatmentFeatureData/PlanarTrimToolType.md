@@ -3,28 +3,11 @@ type: property
 interface: ISimpleCornerTreatmentFeatureData
 member: PlanarTrimToolType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - planartrimtooltype
-  - isimplecornertreatmentfeaturedata
-  - simple
-  - corner
-  - treatment
-  - feature
-  - data
-  - planar
-  - trim
-  - tool
-  - type
-  - int32
-  - icornermanagementfolder
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISimpleCornerTreatmentFeatureData.PlanarTrimToolType
@@ -36,14 +19,15 @@ Gets and sets the planar trim tool type for this simple corner treatment feature
 ```csharp
 System.Int32 PlanarTrimToolType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Planar trim tool type as defined by swCornerTreatmentPlanarTrimToolType_e
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDisplayMode_e
-description: Display modes of drawing views.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swDisplayMode_e
@@ -27,3 +24,7 @@ Display modes of drawing views.
 | `swSHADED` | 3 |  |
 | `swSHADED_EDGES` | 7 |  |
 | `swWIREFRAME` | 0 |  |
+
+## Remarks
+
+A faceted display mode is draft quality.

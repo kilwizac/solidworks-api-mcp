@@ -3,32 +3,10 @@ type: method
 interface: IAdvancedHoleFeatureData
 member: SetNearSideElements
 returns: void
-parameters:
-  -
-    name: ElmArray
-    type: System.Object
-    description: Array of near side hole elements
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IAdvancedHoleFeatureData.GetNearSideElements
-keywords:
-  - setnearsideelements
-  - iadvancedholefeaturedata
-  - advanced
-  - hole
-  - feature
-  - data
-  - near
-  - side
-  - elements
-  - elm
-  - array
-  - object
-  - void
+since_version: 2018 SP0
+categories: [features]
 ---
 
 # IAdvancedHoleFeatureData.SetNearSideElements
@@ -38,28 +16,24 @@ Sets the near side hole elements in this Advanced Hole.
 ## Signature
 
 ```csharp
-void SetNearSideElements( 
-   System.Object
-ElmArray
-)
+void SetNearSideElements(System.Object ElmArray)
 ```
+
 ## Parameters
 
 - `ElmArray` (System.Object): Array of near side hole elements
 
-## Return Value
-
-Unknown.
-
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IAdvancedHoleFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleFeatureData)
+- [IAdvancedHoleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleFeatureData.html)
 
 ## See Also
 

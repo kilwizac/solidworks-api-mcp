@@ -3,37 +3,10 @@ type: method
 interface: ISketchManager
 member: GetSketchBlockDefinitions
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchManager.GetSketchBlockDefinitionCount
-  - ISketchManager.IGetSketchBlockDefinitions
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - definitions
-  - sketch
-  - isketch
-  - getsketchblockdefinitions
-  - isketchmanager
-  - manager
-  - block
-  - object
-  - data
-  - any
-  - document
-  - vba
-  - part
-  - assembly
-  - information
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchManager.GetSketchBlockDefinitions
@@ -45,9 +18,6 @@ Gets all of the block definitions.
 ```csharp
 System.Object GetSketchBlockDefinitions()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -55,15 +25,17 @@ Block definitions
 
 ## Remarks
 
-See
-Block Definitions and Block Instances
-for details.
+See Block Definitions and Block Instances for details.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Get and Set Blocks Data in Any Document (VBA) (Get_and_Set_Blocks_Data_in_Any_Document_Example_VB.htm)
-- Get Block Definitions in Part or Assembly (VBA) (Get_Block_Definitions_in_Part_or_Assembly_Example_VB.htm)
-- Get Block Information (VBA) (Get_Block_Information_Example_VB.htm)
+- [Get and Set Blocks Data in Any Document (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Blocks_Data_in_Any_Document_Example_VB.htm)
+- [Get Block Definitions in Part or Assembly (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Block_Definitions_in_Part_or_Assembly_Example_VB.htm)
+- [Get Block Information (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Block_Information_Example_VB.htm)
 
 ## See Also
 

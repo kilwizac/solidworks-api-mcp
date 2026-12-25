@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWzdHoleThreadEndCondition_e
-description: Hole Wizard thread end conditions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swWzdHoleThreadEndCondition_e

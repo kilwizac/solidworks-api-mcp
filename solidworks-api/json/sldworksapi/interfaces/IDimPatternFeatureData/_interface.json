@@ -1,35 +1,60 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDimPatternFeatureData",
-    "inherits": null,
-    "description": "Allows access to a variable pattern feature, which uses a table to store the dimensions and values of the pattern instances.",
-    "member_count": 21,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AddDimension",
-      "AddInstanceAt",
-      "DeleteDimension",
-      "DeleteInstanceAt",
-      "ExportToExcel",
-      "GetControllingDimensionCount",
-      "GetControllingDimensionName"
-    ]
-  },
-  "title": "IDimPatternFeatureData",
-  "description": "Allows access to a variable pattern feature, which uses a table to store the dimensions and values of the pattern instances.",
-  "common_members": [
-    "AccessSelections",
-    "AddDimension",
-    "AddInstanceAt",
-    "DeleteDimension",
-    "DeleteInstanceAt",
-    "ExportToExcel",
-    "GetControllingDimensionCount",
-    "GetControllingDimensionName"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDimPatternFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2015 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IDimPatternFeatureData",
+ "description": "Allows access to a variable pattern feature, which uses a table to store the dimensions and values of the pattern instances.",
+ "remarks": "Read Pattern Features and their Feature Data Objects.\n\nThe variable pattern feature uses a table to store the dimensions and values of pattern instances.\n\nYou can import tables and export tables using this interface.\n\nBefore calling IFeatureManager::CreateDefinition, you must pre-select the entities needed to create the derived pattern feature. Use IModelDocExtension::SelectByID2 to select the reference geometry to drive the seed fature and the feature to pattern in any order using Marks:\n- reference geometry to drive seed feature = 1048576\n- feature to pattern = 4\n\nYou must call IFeatureManager::CreateFeature after initializing this feature data object in order to successfully create the derived pattern feature.",
+ "examples": [
+  {
+   "title": "Insert Variable Pattern Feature (C#)",
+   "href": "Insert_Advanced_Variable_Pattern_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert Variable Pattern Feature (VB.NET)",
+   "href": "Insert_Advanced_Variable_Pattern_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Variable Pattern Feature (VBA)",
+   "href": "Insert_Advanced_Variable_Pattern_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Delete Instances and Dimensions in Variable Pattern Feature (C#)",
+   "href": "Delete_Instances_and_Dimensions_in_Variable_Pattern_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Delete Instances and Dimensions in Variable Pattern Feature (VB.NET)",
+   "href": "Delete_Instances_and_Dimensions_in_Variable_Pattern_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Delete Instances and Dimensions in Variable Pattern Feature (VBA)",
+   "href": "Delete_Instances_and_Dimensions_in_Variable_Pattern_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Delete and Insert Instances in Variable Pattern Feature (C#)",
+   "href": "Delete_and_Insert_Instances_in_Variable_Pattern_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Delete and Insert Instances in Variable Pattern Feature (VB.NET)",
+   "href": "Delete_and_Insert_Instances_in_Variable_Pattern_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Delete and Insert Instances in Variable Pattern Feature (VBA)",
+   "href": "Delete_and_Insert_Instances_in_Variable_Pattern_Feature_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.FeatureAdvancedTableDrivenPattern"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

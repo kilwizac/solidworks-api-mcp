@@ -3,40 +3,11 @@ type: property
 interface: IModelDocExtension
 member: ShowPartRebuildIndicators
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related:
-  - IFeature.HasFrozenUpdatePending
-  - IModelDocExtension.NeedsRebuild2
-keywords:
-  - rebuild
-  - featuremanager
-  - design
-  - tree
-  - frozen
-  - features
-  - showpartrebuildindicators
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - show
-  - part
-  - indicators
-  - boolean
-  - move
-  - freeze
-  - bar
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2015 SP0
+categories: [core, parts, ui]
+readonly: false
 ---
 
 # IModelDocExtension.ShowPartRebuildIndicators
@@ -48,21 +19,22 @@ Gets or sets whether to display rebuild indicators on parts that have out-of-dat
 ```csharp
 System.Boolean ShowPartRebuildIndicators {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to display rebuild indicators, false to not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Move Freeze Bar (VBA) (Move_Freeze_Bar_Example_VB.htm)
-- Move Freeze Bar (VB.NET) (Move_Freeze_Bar_Example_VBNET.htm)
-- Move Freeze Bar (C#) (Move_Freeze_Bar_Example_CSharp.htm)
+- [Move Freeze Bar (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Freeze_Bar_Example_VB.htm)
+- [Move Freeze Bar (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Freeze_Bar_Example_VBNET.htm)
+- [Move Freeze Bar (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Move_Freeze_Bar_Example_CSharp.htm)
 
 ## See Also
 
-- `IFeature.HasFrozenUpdatePending`
 - `IModelDocExtension.NeedsRebuild2`
+- `IFeature.HasFrozenUpdatePending`

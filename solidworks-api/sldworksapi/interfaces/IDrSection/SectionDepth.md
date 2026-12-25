@@ -3,21 +3,11 @@ type: property
 interface: IDrSection
 member: SectionDepth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - sectiondepth
-  - idrsection
-  - dr
-  - section
-  - depth
-  - double
-readonly: null
+since_version: 2010 SP0
+categories: [drawings]
+readonly: false
 ---
 
 # IDrSection.SectionDepth
@@ -29,14 +19,15 @@ Gets or sets the distance from the section line of the section view.
 ```csharp
 System.Double SectionDepth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Distance from the section line of the section view
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- IDrSection (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDrSection)
+- [IDrSection](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDrSection.html)

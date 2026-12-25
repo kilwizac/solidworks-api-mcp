@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMateWidthOptions_e
-description: Assembly mate width options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swMateWidthOptions_e

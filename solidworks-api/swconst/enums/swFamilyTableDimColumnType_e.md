@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFamilyTableDimColumnType_e
-description: Family table dimension column types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swFamilyTableDimColumnType_e

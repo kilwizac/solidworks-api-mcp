@@ -1,0 +1,32 @@
+{
+ "frontmatter": {
+  "type": "enum",
+  "name": "swMotionIntegratorType_e",
+  "docset": "swmotionstudy",
+  "member_count": 3,
+  "categories": [
+   "constants"
+  ]
+ },
+ "title": "swMotionIntegratorType_e",
+ "description": "Integration methods for solving numerically stiff systems.",
+ "values": [
+  {
+   "member": "swMotionIntegrator_GSTIFF",
+   "value": "1",
+   "description": "Default integration method for fast and accurate computation of displacements; variable order and step size; coefficients are calculated assuming a constant step size"
+  },
+  {
+   "member": "swMotionIntegrator_SI2_GSTIFF",
+   "value": "3",
+   "description": "Stabilized Index-2 integration method that provides better error control over the velocity and acceleration terms in equations of motion; provided motion is sufficiently smooth, velocity and acceleration results are more accurate than those computed with GSTIFF or WSTIFF; significantly slower"
+  },
+  {
+   "member": "swMotionIntegrator_WSTIFF",
+   "value": "2",
+   "description": "Variable order and step size integration method; coefficients are calculated as a function of the step size; handles sudden step size changes as a result of discontinuities or abrupt events without error or loss of accuracy"
+  }
+ ],
+ "remarks": "",
+ "related": []
+}

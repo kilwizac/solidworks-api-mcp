@@ -1,31 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IBendTable",
-    "inherits": null,
-    "description": "Allows access to a bend table feature.",
-    "member_count": 6,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": [
-      "GetFeature",
-      "GetTableAnnotationCount",
-      "GetTableAnnotations",
-      "IGetTableAnnotations",
-      "StartingValue",
-      "TagStyle"
-    ]
-  },
-  "title": "IBendTable",
-  "description": "Allows access to a bend table feature.",
-  "common_members": [
-    "GetFeature",
-    "GetTableAnnotationCount",
-    "GetTableAnnotations",
-    "IGetTableAnnotations",
-    "StartingValue",
-    "TagStyle"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IBendTable",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "drawings"
   ]
+ },
+ "title": "IBendTable",
+ "description": "Allows access to a bend table feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert Bend Table (VBA)",
+   "href": "Insert_Bend_Table_Example_VB.htm"
+  },
+  {
+   "title": "Insert Bend Table (VB.NET)",
+   "href": "Insert_Bend_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Bend Table (C#)",
+   "href": "Insert_Bend_Table_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.InsertBendTableEdit",
+  "IModelDoc2.InsertBendTableNew",
+  "IModelDoc2.InsertBendTableOpen"
+ ],
+ "accessors": [
+  "IBendTableAnnotation.BendTable"
+ ]
 }

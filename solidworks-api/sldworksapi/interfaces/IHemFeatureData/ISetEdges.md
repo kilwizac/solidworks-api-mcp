@@ -3,37 +3,10 @@ type: method
 interface: IHemFeatureData
 member: ISetEdges
 returns: void
-parameters:
-  -
-    name: EdgeCount
-    type: System.Int32
-    description: Number of edges
-  -
-    name: EdgeArr
-    type: System.Object
-    description: in-process, unmanaged C++: Pointer to an array of edges of size EdgeCount VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IHemFeatureData.Edges
-  - IHemFeatureData.IGetEdges
-keywords:
-  - isetedges
-  - ihemfeaturedata
-  - hem
-  - feature
-  - data
-  - edges
-  - edge
-  - count
-  - int32
-  - arr
-  - object
-  - void
+since_version: 2001Plus SP1
+categories: [features, geometry]
 ---
 
 # IHemFeatureData.ISetEdges
@@ -43,30 +16,29 @@ Sets the edges for this hem feature.
 ## Signature
 
 ```csharp
-void ISetEdges( 
-   System.Int32
-EdgeCount
-,
-   ref System.Object
-EdgeArr
-)
+void ISetEdges(System.Int32 EdgeCount, ref System.Object EdgeArr)
 ```
+
 ## Parameters
 
 - `EdgeCount` (System.Int32): Number of edges
-- `EdgeArr` (System.Object): in-process, unmanaged C++: Pointer to an array of edges of size EdgeCount VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- `EdgeArr` (System.Object):
 
-## Return Value
+  - in-process, unmanaged C++: Pointer to an array of edges of size EdgeCount
 
-Unknown.
+  VBA, VB.NET, C#, and C++/CLI: Not supported
+
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## See Also
 
-- `IHemFeatureData.Edges`
 - `IHemFeatureData.IGetEdges`
+- `IHemFeatureData.Edges`

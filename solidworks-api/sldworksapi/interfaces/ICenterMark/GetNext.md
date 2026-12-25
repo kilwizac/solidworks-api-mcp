@@ -3,29 +3,10 @@ type: method
 interface: ICenterMark
 member: GetNext
 returns: CenterMark
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IView.GetCenterMarks
-  - IView.GetFirstCenterMark
-keywords:
-  - getnext
-  - icentermark
-  - center
-  - mark
-  - next
-  - list
-  - marks
-  - drawing
-  - vba
-  - select
-  - all
-  - vb
-  - net
+since_version: 2003 SP0
+categories: [dimensions]
 ---
 
 # ICenterMark.GetNext
@@ -37,20 +18,21 @@ Gets the next center mark.
 ```csharp
 CenterMark GetNext()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Next center mark
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- List Center Marks in Drawing (VBA) (List_Center_Marks_in_Drawing_Example_VB.htm)
-- Select All Center Marks (C#) (Select_All_Center_Marks_Example_CSharp.htm)
-- Select All Center Marks (VB.NET) (Select_All_Center_Marks_Example_VBNET.htm)
-- Select All Center Marks (VBA) (Select_All_Center_Marks_Example_VB.htm)
+- [List Center Marks in Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/List_Center_Marks_in_Drawing_Example_VB.htm)
+- [Select All Center Marks (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Select_All_Center_Marks_Example_CSharp.htm)
+- [Select All Center Marks (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Select_All_Center_Marks_Example_VBNET.htm)
+- [Select All Center Marks (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Select_All_Center_Marks_Example_VB.htm)
 
 ## See Also
 

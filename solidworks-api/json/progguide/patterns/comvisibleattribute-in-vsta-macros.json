@@ -1,0 +1,23 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "ComVisibleAttribute in VB.NET and C# Macros and Add-ins",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ComVisibleAttribute in VB.NET and C# Macros and Add-ins",
+ "body": "VB.NET and C# macros and add-ins must specify a runtime class attribute, ComVisibleAttribute, when implementing SolidWorks.Interop.swpublished interfaces.\n\nFor example, when defining an object that implements any of the interfaces in SolidWorks.Interop.swpublished, specify the System.Runtime.InteropServices.ComVisibleAttribute class attribute on the line before the implementing class. Note the underscore character at the end of the first line of the VB.NET example.\n\n## VB.NET\n\n<System.Runtime.InteropServices.ComVisibleAttribute(True)> _\n\nPublic Class clsPropMgr\n\nImplements PropertyManagerPage2Handler7\n\n{\n\n## C#\n\n[System.Runtime.InteropServices.ComVisibleAttribute(true)]\n\npublic class clsPropMgr: PropertyManagerPage2Handler7\n\n{\n\nUse ComVisibleAttribute in VB.NET and C# macros and add-ins that implement these interfaces:\n- IPropertyManagerPage2Handler7\n- ISwAddin\n- ISwAddinBroker\n- ISwCalloutHandler\n- ISwColorContour\n- ISwComFeature\n- ISwManipulatorHandler2\n- ISwQuicktip\n- ISwUndoAPIHandler",
+ "members": [
+  "IPropertyManagerPage2Handler7",
+  "ISwAddin",
+  "ISwAddinBroker",
+  "ISwCalloutHandler",
+  "ISwColorContour",
+  "ISwComFeature",
+  "ISwManipulatorHandler2",
+  "ISwQuickTip",
+  "ISwUndoAPIHandler"
+ ],
+ "related": []
+}

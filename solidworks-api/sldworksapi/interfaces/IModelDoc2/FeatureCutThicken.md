@@ -3,43 +3,10 @@ type: method
 interface: IModelDoc2
 member: FeatureCutThicken
 returns: void
-parameters:
-  -
-    name: Thickness
-    type: System.Double
-    description: 
-  -
-    name: Direction
-    type: System.Int32
-    description: 
-  -
-    name: FaceIndex
-    type: System.Int32
-    description: 
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - documents
-  - features
-  - ui
-related: []
-keywords:
-  - featurecutthicken
-  - imodeldoc2
-  - model
-  - doc2
-  - feature
-  - cut
-  - thicken
-  - thickness
-  - double
-  - direction
-  - int32
-  - face
-  - index
-  - void
+categories: [core, documents, features, ui]
 ---
 
 # IModelDoc2.FeatureCutThicken
@@ -49,23 +16,11 @@ Obsolete. Superseded by IFeatureManager::FeatureCutThicken.
 ## Signature
 
 ```csharp
-void FeatureCutThicken( 
-   System.Double
-Thickness
-,
-   System.Int32
-Direction
-,
-   System.Int32
-FaceIndex
-)
+void FeatureCutThicken(System.Double Thickness, System.Int32 Direction, System.Int32 FaceIndex)
 ```
+
 ## Parameters
 
-- `Thickness` (System.Double): 
-- `Direction` (System.Int32): 
-- `FaceIndex` (System.Int32): 
-
-## Return Value
-
-Unknown.
+- `Thickness` (System.Double)
+- `Direction` (System.Int32)
+- `FaceIndex` (System.Int32)

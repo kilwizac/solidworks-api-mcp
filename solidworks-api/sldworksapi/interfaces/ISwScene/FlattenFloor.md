@@ -3,23 +3,11 @@ type: property
 interface: ISwScene
 member: FlattenFloor
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - floor
-  - properties
-  - flattenfloor
-  - iswscene
-  - sw
-  - flatten
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISwScene.FlattenFloor
@@ -31,9 +19,6 @@ Get or sets whether to flatten the floor of a spherical environment to improve t
 ```csharp
 System.Boolean FlattenFloor {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,12 +26,12 @@ True to flatten the floor, false to not
 
 ## Remarks
 
-This property is valid only if
-ISwScene::BackgroundType
-is
-swSceneBackgroundType_e
-.swBackgroundType_UseEnvironment.
+This property is valid only if ISwScene::BackgroundType is swSceneBackgroundType_e.swBackgroundType_UseEnvironment.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- ISwScene (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene)
+- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)

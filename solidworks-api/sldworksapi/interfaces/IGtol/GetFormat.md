@@ -3,20 +3,10 @@ type: method
 interface: IGtol
 member: GetFormat
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getformat
-  - igtol
-  - gtol
-  - format
-  - int32
-  - igtolframe
+since_version: 2023 SP0
+categories: [dimensions]
 ---
 
 # IGtol.GetFormat
@@ -28,14 +18,15 @@ Gets the format type of this Gtol.
 ```csharp
 System.Int32 GetFormat()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of Gtol format as defined by swGtolFormatType_e
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- IGtolFrame (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame)
+- [IGtolFrame](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html)

@@ -3,23 +3,10 @@ type: property
 interface: ICommandGroup
 member: NumberOfGroupItems
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ICommandGroup.AddCommandItem2
-  - ICommandGroup.CommandID
-keywords:
-  - numberofgroupitems
-  - icommandgroup
-  - command
-  - group
-  - number
-  - items
-  - int32
+since_version: 2006 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -32,13 +19,14 @@ Gets the number of items in the CommandGroup.
 ```csharp
 System.Int32 NumberOfGroupItems {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of items in the CommandGroup
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

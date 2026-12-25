@@ -3,26 +3,11 @@ type: property
 interface: ISecondaryMemberBetweenPointsFeatureData
 member: DistanceMember1
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - distancemember1
-  - isecondarymemberbetweenpointsfeaturedata
-  - secondary
-  - member
-  - between
-  - points
-  - feature
-  - data
-  - distance
-  - member1
-  - double
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISecondaryMemberBetweenPointsFeatureData.DistanceMember1
@@ -34,9 +19,6 @@ Gets and sets the offset from the end of the first member of the primary structu
 ```csharp
 System.Double DistanceMember1 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,12 +26,12 @@ None.
 
 ## Remarks
 
-This property is valid only if
-ISecondaryMemberBetweenPointsFeatureData::SecondaryMemberOffsetType
-is set to
-swSecondaryMemberBetweenPointsDistanceFromEndType_e
-.swSecondaryMemberBetweenPointsDistanceFromEndType_Distance.
+This property is valid only if ISecondaryMemberBetweenPointsFeatureData::SecondaryMemberOffsetType is set to swSecondaryMemberBetweenPointsDistanceFromEndType_e.swSecondaryMemberBetweenPointsDistanceFromEndType_Distance.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- ISecondaryMemberBetweenPointsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData)
+- [ISecondaryMemberBetweenPointsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html)

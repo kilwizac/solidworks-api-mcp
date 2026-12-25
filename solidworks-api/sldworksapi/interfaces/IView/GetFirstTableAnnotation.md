@@ -3,25 +3,10 @@ type: method
 interface: IView
 member: GetFirstTableAnnotation
 returns: TableAnnotation
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-  - ui
-related:
-  - ITableAnnotation.GetNext
-  - IView.GetTableAnnotations
-  - IView.IGetTableAnnotations
-keywords:
-  - getfirsttableannotation
-  - iview
-  - view
-  - first
-  - table
-  - annotation
+since_version: 2004 SP0
+categories: [dimensions, drawings, ui]
 ---
 
 # IView.GetFirstTableAnnotation
@@ -33,13 +18,14 @@ Obsolete. Superseded by IView::GetFirstTableAnnotation2.
 ```csharp
 TableAnnotation GetFirstTableAnnotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 First table annotation
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

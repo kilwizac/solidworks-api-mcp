@@ -1,34 +1,29 @@
 ---
 type: interface
 interface: IThickenFeatureData
-inherits: null
-description: Allows access to a thicken feature.
-member_count: 15
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - AutoSelect
-  - FeatureScope
-  - FeatureScopeBodies
-  - FillVolume
-  - GetFeatureScopeBodiesCount
-  - IAccessSelections
-  - IGetFeatureScopeBodies
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IThickenFeatureData
 
 Allows access to a thicken feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `AutoSelect`
-- `FeatureScope`
-- `FeatureScopeBodies`
-- `FillVolume`
-- `GetFeatureScopeBodiesCount`
-- `IAccessSelections`
-- `IGetFeatureScopeBodies`
+- [Create Thicken Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Thicken_Feature_Example_VB.htm)
+- [Thicken Surface and Generate Boss (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Thicken_Surface_and_Generate_Boss_Example_VB.htm)
+- [Thicken Surface and Generate Boss (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Thicken_Surface_and_Generate_Boss_Example_VBNET.htm)
+- [Thicken Surface and Generate Boss (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Thicken_Surface_and_Generate_Boss_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.FeatureBossThicken`
+- `IFeatureManager.FeatureCutThicken`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

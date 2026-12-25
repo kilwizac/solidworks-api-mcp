@@ -1,15 +1,32 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_WeldmentCutListUpdatePostNotifyEventHandler
-inherits: null
-description: Post-notifies the user program when the weldment cut list in this part is updated.
-member_count: 0
 docset: sldworksapi
-categories:
-  - parts
-common_members: []
+deprecated: false
+since_version: 2010 SP0
+categories: [parts]
 ---
 
 # DPartDocEvents_WeldmentCutListUpdatePostNotifyEventHandler
 
 Post-notifies the user program when the weldment cut list in this part is updated.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_WeldmentCutListUpdatePostNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swPartWeldmentCutListUpdatePostNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
+## Examples
+
+- [Update Weldment Cut List and Fire Post-Notify Event (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Update_Weldment_Cut_List_and_Fire_Post-Notify_Event_Example_VB.htm)
+- [Update Weldment Cut List and Fire Post-Notify Event (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Update_Weldment_Cut_List_and_Fire_Post-Notify_Event_Example_VBNET.htm)
+- [Update Weldment Cut List and Fire Post-Notify Event (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Update_Weldment_Cut_List_and_Fire_Post-Notify_Event_Example_CSharp.htm)

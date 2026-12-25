@@ -3,28 +3,10 @@ type: method
 interface: ISimpleFilletFeatureData2
 member: Initialize
 returns: System.Boolean
-parameters:
-  -
-    name: FilletType
-    type: System.Int32
-    description: Simple fillet type as defined in swSimpleFilletType_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - initialize
-  - isimplefilletfeaturedata2
-  - simple
-  - fillet
-  - feature
-  - data2
-  - type
-  - int32
-  - boolean
-  - ipartialedgefilletdata
+since_version: 2020 SP0
+categories: [features]
 ---
 
 # ISimpleFilletFeatureData2.Initialize
@@ -34,11 +16,9 @@ Initializes this simple fillet feature to the specified type.
 ## Signature
 
 ```csharp
-System.Boolean Initialize( 
-   System.Int32
-FilletType
-)
+System.Boolean Initialize(System.Int32 FilletType)
 ```
+
 ## Parameters
 
 - `FilletType` (System.Int32): Simple fillet type as defined in swSimpleFilletType_e
@@ -49,11 +29,13 @@ True if the simple fillet feature is initialized, false if not
 
 ## Remarks
 
-After you initialize this data object with a fillet type, you need to narrow the fillet type by specifying
-ISimpleFilletFeatureData2::ConicTypeForCrossSectionProfile
-.
+After you initialize this data object with a fillet type, you need to narrow the fillet type by specifying ISimpleFilletFeatureData2::ConicTypeForCrossSectionProfile.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- IPartialEdgeFilletData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartialEdgeFilletData)
-- ISimpleFilletFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimpleFilletFeatureData2)
+- [IPartialEdgeFilletData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartialEdgeFilletData.html)
+- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimpleFilletFeatureData2.html)

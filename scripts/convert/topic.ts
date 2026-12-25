@@ -1,0 +1,183 @@
+import type { CheerioAPI } from "cheerio";
+import type { AnyNode, Element } from "domhandler";
+
+import type { Topic } from "../fetch_help";
+import { cleanText, parse, toMarkdown } from "./prose";
+
+/** Reads one page of the published reference help into its parts. */
+
+export interface Parameter {
+  name: string;
+  type: string;
+  description: string;
+}
+
+export interface ReferenceTopic {
+  /** "Method", "Property", "Interface", "Enumeration" or "Delegate", from the title. */
+  kind: string;
+  description: string;
+  signature: string;
+  isReadOnly: boolean;
+  isWriteOnly: boolean;
+  parameters: Parameter[];
+  returnType: string;
+  returns: string;
+  remarks: string;
+  examples: Array<{ title: string; href: string }>;
+  accessors: string[];
+  seeAlso: string[];
+  since: string;
+  /** Enum members with their description, which begins with the number where the help states it. */
+  values: Array<{ member: string; description: string }>;
+}
+
+const SYSTEM_TYPES: Record<string, string> = {
+  bool: "Boolean", decimal: "Decimal", double: "Double", float: "Single", int: "Int32", int16: "Int16", int64: "Int64",
+  long: "Int64", object: "Object", short: "Int16", single: "Single", string: "String", void: "Void",
+};
+
+/** C# keywords as the help spells them (`System.bool`) -> the .NET type names. */
+function normalizeTypes(signature: string): string {
+  return signature
+    .replace(/\bSystem\.(\w+)\b/g, (type, name: string) => {
+      const mapped = SYSTEM_TYPES[name.toLowerCase()];
+      return mapped ? `System.${mapped}` : type;
+    })
+    .replace(/\bSystem\.Void\b/g, "void");
+}
+
+/** A link to a reference page -> `IModelDoc2`, `IModelDoc2.GetTitle` or `swDocumentTypes_e`. */
+export function idFromHref(href: string): string | undefined {
+  const page = decodeURIComponent(href.split(/[?#]/)[0] ?? "").split("/").at(-1) ?? "";
+  const [, type, member] = /^SolidWorks\.Interop\.\w+~SolidWorks\.Interop\.\w+\.(\w+)(?:~(\w+))?\.html?$/i.exec(page) ?? [];
+  if (!type || (!member && /_(?:members|methods|properties|events|namespace)$/i.test(type))) {
+    return undefined;
+  }
+  return member ? `${type}.${member}` : type;
+}
+
+function linkedIds($: CheerioAPI, section: Element | undefined): string[] {
+  const ids = (section ? $(section).find("a[href]").toArray() : [])
+    .flatMap((link) => idFromHref($(link).attr("href") ?? "") ?? []);
+  return [...new Set(ids)];
+}
+
+function section($: CheerioAPI, id: string): Element | undefined {
+  return $(`#${id}`).get(0) as Element | undefined;
+}
+
+/** What follows the heading `label` inside the syntax section or right after it, up to the next heading. */
+function afterHeading($: CheerioAPI, label: RegExp): AnyNode[] {
+  const heading = $("h4")
+    .toArray()
+    .find((element) => label.test(cleanText($(element).text())));
+  const nodes: AnyNode[] = [];
+  for (let node = heading?.next ?? null; node; node = node.next) {
+    if (node.type === "tag" && /^h[1-6]$/.test(node.name)) {
+      break;
+    }
+    nodes.push(node);
+  }
+  return nodes;
+}
+
+function readParameters($: CheerioAPI, signature: string): Parameter[] {
+  const list = /\(([\s\S]*)\)/.exec(signature)?.[1] ?? "";
+  const described = new Map<string, string>();
+  for (const node of afterHeading($, /^Parameters$/i)) {
+    if (node.type !== "tag" || node.name !== "dl") {
+      continue;
+    }
+    let name = "";
+    for (const child of node.children) {
+      if (child.type === "tag" && child.name === "dt") {
+        name = cleanText($(child).text());
+      } else if (child.type === "tag" && child.name === "dd" && name) {
+        described.set(name.toLowerCase(), toMarkdown($, child.children));
+      }
+    }
+  }
+  return list
+    .split(",")
+    .map((entry) => cleanText(entry))
+    .filter(Boolean)
+    .map((entry) => {
+      const words = entry.split(" ");
+      const name = words.at(-1) ?? "";
+      const type = words.slice(0, -1).join(" ").replace(/^(?:ref|out|in)\s+/, "");
+      return { name, type, description: described.get(name.toLowerCase()) ?? "" };
+    });
+}
+
+const EARLY_REVISIONS: Record<number, string> = { 8: "2000", 9: "2001", 10: "2001Plus" };
+
+/**
+ * "SOLIDWORKS 2024 SP0, Revision Number 32" -> "2024 SP0". The pages spell this in dozens of
+ * ways, a few with a typo in the year; FCS, the first customer ship, is SP0, and before 2000
+ * years have two digits.
+ */
+export function parseAvailability(text: string): string {
+  const [, written, plus] = /\b((?:19|20)\d\d|9\d)(?!\d|\.)\s*(Pl?us)?/i.exec(text.replace(/\bRev[\s\S]*$/i, "")) ?? [];
+  const revision = Number(/\bRev\w*\s*(?:\w+\s*)?(\d+)/i.exec(text)?.[1] ?? 0);
+  // Revision 11 is SOLIDWORKS 2003, and one more followed every year.
+  const byRevision = revision >= 11 ? String(1992 + revision) : (EARLY_REVISIONS[revision] ?? "");
+  const year = written ? (written.length === 2 ? `19${written}` : written) : byRevision;
+  if (!year) {
+    return "";
+  }
+  const pack = /\bSP\s*(\d+(?:\.\d+)?)/i.exec(text)?.[1];
+  const release = `${year}${plus ? "Plus" : ""}`;
+  return pack ? `${release} SP${Number(pack)}` : /FCS/i.test(text) ? `${release} SP0` : release;
+}
+
+function readValues($: CheerioAPI): ReferenceTopic["values"] {
+  return $("#enummembersSection table.FilteredItemListTable tr")
+    .toArray()
+    .flatMap((row) => {
+      const cells = $(row).children("td").toArray();
+      if (cells.length < 2) {
+        return [];
+      }
+      const member = cleanText($(cells[0] as Element).text());
+      return member ? [{ member, description: toMarkdown($, (cells[1] as Element).children) }] : [];
+    });
+}
+
+export function readReferenceTopic(topic: Topic): ReferenceTopic {
+  const $ = parse(topic.html);
+  const kind = /\b(Method|Property|Interface|Enumeration|Delegate|Event)\b(?=[^A-Za-z]*(?:\(|$))/.exec(topic.title)?.[1] ?? "";
+  const body = $("#mainbody").last().get(0) as Element | undefined;
+  const intro: AnyNode[] = [];
+  for (const node of body?.children ?? []) {
+    if (node.type === "tag" && node.name === "h1") {
+      break;
+    }
+    intro.push(node);
+  }
+  const syntax = (language: string): string =>
+    $(`#Syntax_${language} pre`).first().text().replaceAll("\u00a0", " ").replace(/\s+/g, " ").trim();
+  const signature = normalizeTypes(syntax("CS")).replace(/\( /g, "(").replace(/ ([,)])/g, "$1");
+  const vb = syntax("VB");
+  const text = (id: string): string => toMarkdown($, section($, id)?.children ?? []);
+  const returns = toMarkdown($, afterHeading($, /^(?:Return|Property) Value$/i));
+  return {
+    kind,
+    description: toMarkdown($, intro),
+    signature: kind === "Method" || kind === "Property" || kind === "Delegate" || kind === "Event" ? signature : "",
+    isReadOnly: /\bReadOnly\b/i.test(vb),
+    isWriteOnly: /\bWriteOnly\b/i.test(vb),
+    parameters: kind === "Method" || kind === "Property" || kind === "Delegate" ? readParameters($, signature) : [],
+    returnType:
+      /^(?:public delegate )?(.+?) \w+\s*[({]/.exec(signature)?.[1] ?? "",
+    returns,
+    remarks: text("remarksSection"),
+    examples: $("#exampleSection a[href]")
+      .toArray()
+      .map((link) => ({ title: cleanText($(link).text()), href: $(link).attr("href") ?? "" }))
+      .filter(({ title, href }) => title !== "" && href !== ""),
+    accessors: linkedIds($, section($, "accessorsSection")),
+    seeAlso: linkedIds($, section($, "seealsoSection")),
+    since: parseAvailability(cleanText(text("availabilitySection"))),
+    values: kind === "Enumeration" ? readValues($) : [],
+  };
+}

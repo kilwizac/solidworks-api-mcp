@@ -1,0 +1,19 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Macro Features, Configurations, and Dimensions",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Macro Features, Configurations, and Dimensions",
+ "body": "Macro Features and Configurations\n\nWhen working with configurable dimensions and a macro feature, only your edit definition function should take into consideration configurations. In your edit definition function, you can use IDimension::SetSystemValue3 or IDimension::ISetSystemValue3 to modify dimensions values as per the user’s changes. This is similar to how it works in the SOLIDWORKS Design user-interface when modifying feature dimensions across configurations.\n\nYour rebuild function should not attempt to modify dimensions across configurations.",
+ "members": [
+  "IDimension.SetSystemValue3",
+  "IDimension.ISetSystemValue3"
+ ],
+ "related": [
+  "Macro Feature Functions: Edit Definition Function",
+  "Macro Feature Functions: Rebuild Function"
+ ]
+}

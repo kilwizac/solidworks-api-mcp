@@ -1,38 +1,16 @@
 ---
 type: interface
 interface: IVariableFilletFeatureData
-inherits: null
-description: Obsolete. Superseded by
-IVariableFilletFeatureData2
-.
-member_count: 14
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - DefaultRadius
-  - FilletEdgeCount
-  - GetFilletEdgeAtIndex
-  - GetRadius
-  - IAccessSelections
-  - IGetFilletEdgeAtIndex
-  - IGetRadius
+deprecated: true
+since_version: unknown
+categories: [features]
 ---
 
 # IVariableFilletFeatureData
 
-Obsolete. Superseded by
-IVariableFilletFeatureData2
-.
+Obsolete. Superseded by IVariableFilletFeatureData2.
 
-## Common Members
+## Accessors
 
-- `AccessSelections`
-- `DefaultRadius`
-- `FilletEdgeCount`
-- `GetFilletEdgeAtIndex`
-- `GetRadius`
-- `IAccessSelections`
-- `IGetFilletEdgeAtIndex`
-- `IGetRadius`
+- `IFeature.IGetDefinition`

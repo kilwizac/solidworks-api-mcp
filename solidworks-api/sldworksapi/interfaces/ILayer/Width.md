@@ -3,24 +3,11 @@ type: property
 interface: ILayer
 member: Width
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - ILayer.Style
-keywords:
-  - width
-  - ilayer
-  - layer
-  - int32
-  - layers
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 1999
+categories: [drawings]
+readonly: false
 ---
 
 # ILayer.Width
@@ -32,19 +19,20 @@ Gets and sets the line width for this layer.
 ```csharp
 System.Int32 Width {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Line width as defined in swLineWeights_e
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Get Layers (C#) (Get_Layers_Example_CSharp.htm)
-- Get Layers (VB.NET) (Get_Layers_Example_VBNET.htm)
-- Get Layers (VBA) (Get_Layers_Example_VB.htm)
+- [Get Layers (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_CSharp.htm)
+- [Get Layers (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VBNET.htm)
+- [Get Layers (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VB.htm)
 
 ## See Also
 

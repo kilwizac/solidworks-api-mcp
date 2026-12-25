@@ -3,38 +3,10 @@ type: method
 interface: IModelDoc2
 member: WindowRedraw
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.GraphicsRedraw2
-  - IModelView.DrawHighlightedItems
-  - IModelView.DrawTransparentFeatureTree
-  - IModelView.SuppressWaitCursorDuringRedraw
-keywords:
-  - windows
-  - redraw
-  - window
-  - windowredraw
-  - imodeldoc2
-  - model
-  - doc2
-  - void
-  - insert
-  - note
-  - vba
-  - running
-  - attaching
-  - solidworks
-  - session
-  - anchor
-  - vb
-  - net
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.WindowRedraw
@@ -46,25 +18,22 @@ Redraws the current window.
 ```csharp
 void WindowRedraw()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 The current window includes the FeatureManager design tree view and the graphics area or graphics areas if you are using the window splitter.
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Insert a Note (VBA) (Insert_a_Note_Example_VB.htm)
-- Running or Attaching to a SOLIDWORKS Session (VBA) (SOLIDWORKS_Visible_or_BackGround_Example_VB.htm)
-- Anchor a Note (C#) (Anchor_a_Note_Example_CSharp.htm)
-- Anchor a Note (VB.NET) (Anchor_a_Note_Example_VBNET.htm)
-- Anchor a Note (VBA) (Anchor_a_Note_Example_VB.htm)
+- [Insert a Note (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_a_Note_Example_VB.htm)
+- [Running or Attaching to a SOLIDWORKS Session (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS_Visible_or_BackGround_Example_VB.htm)
+- [Anchor a Note (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Anchor_a_Note_Example_CSharp.htm)
+- [Anchor a Note (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Anchor_a_Note_Example_VBNET.htm)
+- [Anchor a Note (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Anchor_a_Note_Example_VB.htm)
 
 ## See Also
 

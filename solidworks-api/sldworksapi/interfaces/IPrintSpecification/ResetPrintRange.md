@@ -3,23 +3,10 @@ type: method
 interface: IPrintSpecification
 member: ResetPrintRange
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IPrintSpecification.AddPrintRange
-  - IPrintSpecification.PrintRange
-keywords:
-  - print
-  - specification
-  - resetprintrange
-  - iprintspecification
-  - reset
-  - range
-  - void
+since_version: 2015 SP0
+categories: [documents]
 ---
 
 # IPrintSpecification.ResetPrintRange
@@ -31,17 +18,14 @@ Resets the print range to the default.
 ```csharp
 void ResetPrintRange()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- IPrintSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrintSpecification)
+- [IPrintSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IPrintSpecification.html)
 
 ## See Also
 

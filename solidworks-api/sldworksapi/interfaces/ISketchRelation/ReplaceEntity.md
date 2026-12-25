@@ -3,33 +3,10 @@ type: method
 interface: ISketchRelation
 member: ReplaceEntity
 returns: System.Boolean
-parameters:
-  -
-    name: OldEntity
-    type: System.Object
-    description: Entity to replace
-  -
-    name: NewEntity
-    type: System.Object
-    description: Replacement entity
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - replaceentity
-  - isketchrelation
-  - sketch
-  - relation
-  - replace
-  - entity
-  - old
-  - object
-  - new
-  - boolean
-  - vba
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchRelation.ReplaceEntity
@@ -39,14 +16,9 @@ Replaces an entity in this sketch relation.
 ## Signature
 
 ```csharp
-System.Boolean ReplaceEntity( 
-   System.Object
-OldEntity
-,
-   System.Object
-NewEntity
-)
+System.Boolean ReplaceEntity(System.Object OldEntity, System.Object NewEntity)
 ```
+
 ## Parameters
 
 - `OldEntity` (System.Object): Entity to replace
@@ -60,6 +32,10 @@ True if OldEntity is replaced by NewEntity, false if not
 
 This method requires that the sketch be in edit mode.
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Replace Sketch Relation (VBA) (Replace_Sketch_Relation_Example_VB.htm)
+- [Replace Sketch Relation (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Replace_Sketch_Relation_Example_VB.htm)

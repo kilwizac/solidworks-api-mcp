@@ -3,30 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: OffsetDimType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IEdgeFlangeFeatureData.OffsetDistance
-  - IEdgeFlangeFeatureData.OffsetType
-  - IEdgeFlangeFeatureData.ReverseOffset
-  - IEdgeFlangeFeatureData.UsePositionOffset
-keywords:
-  - offsetdimtype
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - offset
-  - dim
-  - type
-  - int32
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.OffsetDimType
@@ -38,9 +19,6 @@ Gets or sets the flange length origin type for dimensioning this edge flange.
 ```csharp
 System.Int32 OffsetDimType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,20 +26,21 @@ Dimensioning origin type as defined in swFlangeDimTypes_e
 
 ## Remarks
 
-This property is valid only if
-IEdgeFlangeFeatureData::OffsetType
-is not set to
-swFlangeOffsetTypes_e
-.swFlangeOffsetUpToVertex.
+This property is valid only if IEdgeFlangeFeatureData::OffsetType is not set to swFlangeOffsetTypes_e.swFlangeOffsetUpToVertex.
+
 The default value of this property is swFlangeDimTypes_e.swFlangeDimTypeInnerVirtualSharp.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
 
 ## See Also
 
 - `IEdgeFlangeFeatureData.OffsetDistance`
+- `IEdgeFlangeFeatureData.UsePositionOffset`
 - `IEdgeFlangeFeatureData.OffsetType`
 - `IEdgeFlangeFeatureData.ReverseOffset`
-- `IEdgeFlangeFeatureData.UsePositionOffset`

@@ -3,27 +3,11 @@ type: property
 interface: IFillPatternFeatureData
 member: CreateSeedCutPolygonSides
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - createseedcutpolygonsides
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - create
-  - seed
-  - cut
-  - polygon
-  - sides
-  - int32
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFillPatternFeatureData.CreateSeedCutPolygonSides
@@ -35,9 +19,6 @@ Gets or sets the number of sides in a polygon-cut seed instance of this fill pat
 ```csharp
 System.Int32 CreateSeedCutPolygonSides {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,15 +27,13 @@ Number of sides in a polygon-cut seed instance
 ## Remarks
 
 This property is valid only if both are true:
-IFillPatternFeatureData::FeaturesToPatternType
-=
-swFeaturesToPatternType_e
-.swFeaturesToPatternCreateSeedCut
-IFillPatternFeatureData::CreateSeedCutType
-=
-swCreateSeedCutType_e
-.swCreateSeedCutPolygon
+- IFillPatternFeatureData::FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut
+- IFillPatternFeatureData::CreateSeedCutType = swCreateSeedCutType_e.swCreateSeedCutPolygon
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- IFillPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData)
+- [IFillPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html)

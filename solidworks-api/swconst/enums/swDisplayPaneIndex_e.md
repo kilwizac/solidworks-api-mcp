@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDisplayPaneIndex_e
-description: Active display panes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swDisplayPaneIndex_e
@@ -17,6 +14,7 @@ Active display panes.
 
 | Member | Value | Description |
 |---|---|---|
+| `swDisplayPaneAIContentTab` | 3 |  |
 | `swDisplayPaneLifeCycleTab` | 1 |  |
 | `swDisplayPaneNone` | 0 | Display pane is hidden |
 | `swDisplayPaneTab` | 2 |  |

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRelativeViewCreationDirection_e
-description: Relative view creation directions.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swRelativeViewCreationDirection_e

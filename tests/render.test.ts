@@ -4,87 +4,64 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { currentReplacements, isObsolete } from "../server/obsolete";
-import { decodeEntities, helpUrl, joinProse, renderJsonPage, renderPage } from "../server/render";
+import { helpUrl, renderJsonPage, renderPage, splitSections } from "../server/render";
 import { DataStore, SolidWorksTools, resolve_data_root } from "../server/solidworks_mcp_server";
 import type { SearchDocument } from "../server/types";
 
-describe("joinProse", () => {
-  it("puts links back into their sentences", () => {
-    expect(joinProse("To get\nIFace2\n,\nIEdge\nor\nIVertex\nobjects by name, use\nIPartDoc::GetEntityByName\n.")).toBe(
-      "To get IFace2, IEdge or IVertex objects by name, use IPartDoc::GetEntityByName.",
-    );
-    expect(joinProse("the File &gt; Save As dialog")).toBe("the File > Save As dialog");
-    expect(joinProse("set to\nswEndConditions_e\n.swEndCondBlind")).toBe("set to swEndConditions_e.swEndCondBlind");
-  });
-
-  it("keeps lists and paragraphs apart", () => {
-    const list = "Valid for these objects:\nIAnnotation\nIComponent2\nThe others are ignored.";
-    expect(joinProse(list)).toBe(list);
-    const fields = "The array holds:\ncolor\nlineType\nstartPt[3]";
-    expect(joinProse(fields)).toBe(fields);
-    expect(joinProse("First sentence.\nsecond, in lowercase")).toBe("First sentence.\nsecond, in lowercase");
-  });
-
-  it("removes stray spaces but not the dot of a file extension", () => {
-    expect(joinProse("Array ( see Remarks ) of .dll files .")).toBe("Array (see Remarks) of .dll files.");
-  });
-});
-
 describe("renderPage", () => {
-  const page = [
-    "---", "type: method", "keywords:", "  - noise", "---", "",
-    "# IFoo.Bar", "", "Gets the", "IBar", "object.", "",
-    "## Signature", "", "```csharp", "void Bar( ", "   System.String", "Name", ")", "```",
-    "## Parameters", "", "- `Name` (System.String): ", "",
-    "## Return Value", "", "Unknown.", "",
-    "## Remarks", "", "Call", "IFoo::Baz", ".", "",
-    "## Examples", "", "- Do It (VBA) (Do_It_Example_VB.htm)", "- IFoo (ms-xhelp:///?id=IFoo)", "",
-  ].join("\n");
-
-  it("drops front matter and placeholders, joins sentences and links examples", () => {
-    expect(renderPage(page)).toBe(
-      [
-        "# IFoo.Bar", "", "Gets the IBar object.", "",
-        "## Signature", "", "```csharp", "void Bar(System.String Name)", "```", "",
-        "## Parameters", "", "- `Name` (System.String)", "",
-        "## Remarks", "", "Call IFoo::Baz.", "",
-        "## Examples", "",
-        "- [Do It (VBA)](https://help.solidworks.com/2025/english/api/sldworksapi/Do_It_Example_VB.htm)", "",
-      ].join("\n"),
-    );
+  it("drops the front matter and leaves the rest alone", () => {
+    const body = "# Guide\n\n## Code\n\n```vb\nIf a _\n  .b Then ( c )\n```\n";
+    expect(renderPage(`---\ntype: pattern\ntitle: Guide\n---\n\n${body}`)).toBe(body);
+    expect(renderPage(`---\r\ntype: pattern\r\n---\r\n\r\n${body.replaceAll("\n", "\r\n")}`)).toBe(body);
   });
 
-  it("leaves code alone", () => {
-    const code = "# Guide\n\n## Code\n\n```vb\nIf a _\n  .b Then ( c )\n```\n";
-    expect(renderPage(code)).toBe(code);
+  it("splits pages at their headings, not at comments in code", () => {
+    const { intro, sections } = splitSections("# Foo\n\nText.\n\n## Remarks\n\n```\n## not a heading\n```\n\n## See Also\n\n- `IBar`\n");
+    expect(intro).toBe("# Foo\n\nText.");
+    expect([...sections]).toEqual([
+      ["Remarks", "```\n## not a heading\n```"],
+      ["See Also", "- `IBar`"],
+    ]);
   });
 
   it("reduces JSON front matter to what the body doesn't say", () => {
-    const rendered = renderJsonPage({
-      frontmatter: { type: "method", deprecated: true, returns: "void", keywords: ["noise"], since_version: "unknown" },
-      title: "IFoo.Bar",
-      remarks: "Call\nIFoo::Baz\n.",
-    });
+    const rendered = renderJsonPage(
+      {
+        frontmatter: { type: "method", deprecated: true, returns: "void", docset: "sldworksapi", since_version: "unknown" },
+        title: "IFoo.Bar",
+        examples: [{ title: "Do It (VBA)", href: "Do_It_Example_VB.htm" }, { title: "IFoo", href: "ms-xhelp:///?id=IFoo" }],
+      },
+      "2026",
+    );
     expect(rendered).toEqual({
       type: "method",
       obsolete: true,
       title: "IFoo.Bar",
       return_type: "void",
-      remarks: "Call IFoo::Baz.",
+      examples: [
+        { title: "Do It (VBA)", url: "https://help.solidworks.com/2026/english/api/sldworksapi/Do_It_Example_VB.htm" },
+      ],
     });
   });
 });
 
 describe("helpUrl", () => {
-  it("builds the address of a page, and none for guides", () => {
-    const base = "https://help.solidworks.com/2025/english/api/";
-    expect(helpUrl({ id: "ISketch.GetArcs", type: "method", docset: "sldworksapi" })).toBe(
+  it("builds the address of a page in its release", () => {
+    const base = "https://help.solidworks.com/2026/english/api/";
+    const url = (doc: Record<string, unknown>) => helpUrl(doc, "2026");
+    expect(url({ id: "ISketch.GetArcs", type: "method", docset: "sldworksapi" })).toBe(
       `${base}sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketch~GetArcs.html`,
     );
-    expect(helpUrl({ id: "swSelectType_e", type: "enum", docset: "swconst" })).toBe(
+    expect(url({ id: "swSelectType_e", type: "enum", docset: "swconst" })).toBe(
       `${base}swconst/SolidWorks.Interop.swconst~SolidWorks.Interop.swconst.swSelectType_e.html`,
     );
-    expect(helpUrl({ id: "Macro Best Practices", type: "pattern", docset: "progguide" })).toBeUndefined();
+    expect(url({ id: "ISwAddin", type: "interface", docset: "swpublished" })).toBe(
+      `${base}swpublishedapi/SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.ISwAddin.html`,
+    );
+    expect(url({ id: "Units", type: "pattern", page: "2026/english/api/sldworksapiprogguide/Overview/Units.htm" })).toBe(
+      `${base}sldworksapiprogguide/Overview/Units.htm`,
+    );
+    expect(url({ id: "My Notes", type: "pattern", docset: "progguide" })).toBeUndefined();
   });
 });
 
@@ -127,15 +104,15 @@ describe.skipIf(!fs.existsSync(root))("pages of the corpus", () => {
   const store = new DataStore(root);
   const tools = new SolidWorksTools(store);
 
-  it("lose no text when joined, and leave no sentence broken at a link", () => {
-    const directory = path.join(root, "json", "sldworksapi", "interfaces");
+  it("have no sentence broken at a link and no leftover markup", () => {
     const damaged: string[] = [];
-    for (const name of fs.readdirSync(directory)) {
-      for (const file of fs.readdirSync(path.join(directory, name))) {
-        const { remarks = "", description } = JSON.parse(fs.readFileSync(path.join(directory, name, file), "utf8"));
-        for (const text of [remarks, description] as string[]) {
-          const joined = joinProse(text);
-          if (joined.replace(/\s/g, "") !== decodeEntities(text).replace(/\s/g, "") || /\n[,.;)]/.test(joined)) {
+    for (const docset of ["sldworksapi", "swpublished"]) {
+      const directory = path.join(root, "json", docset, "interfaces");
+      for (const name of fs.readdirSync(directory)) {
+        for (const file of fs.readdirSync(path.join(directory, name))) {
+          const { remarks = "", description } = JSON.parse(fs.readFileSync(path.join(directory, name, file), "utf8"));
+          const text = `${description}\n\n${remarks}`.replace(/```[\s\S]*?```/g, "");
+          if (/[^.]\n[,;)]|\w [,;](?:\s|$)|&(?:nbsp|amp|lt|gt|quot);|<\/|ms-xhelp|Copy Code/.test(text)) {
             damaged.push(`${name}/${file}`);
           }
         }
@@ -158,7 +135,7 @@ describe.skipIf(!fs.existsSync(root))("pages of the corpus", () => {
   });
 
   it("carry no front matter", () => {
-    for (const id of ["ISketch", "ISketch.GetArcs", "swSelectType_e", "API Getting Started"]) {
+    for (const id of ["ISketch", "ISketch.GetArcs", "swSelectType_e", "Units"]) {
       expect(String(tools.get_page({ id }).content)).toMatch(/^# /);
     }
   });

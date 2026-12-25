@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDrawingSheetsZonesOrigin_e
-description: Options for the origins of drawing sheet zones.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swDrawingSheetsZonesOrigin_e

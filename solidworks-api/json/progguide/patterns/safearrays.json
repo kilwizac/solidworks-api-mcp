@@ -1,0 +1,17 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Passing SafeArrays in C++",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Passing SafeArrays in C++",
+ "body": "Be careful when managing SafeArray memory. If you receive a SafeArray from SOLIDWORKS, you are responsible for destroying it. Also, if you pass a SafeArray to SOLIDWORKS, then SOLIDWORKS does not destroy the SafeArray. You are responsible for destroying the SafeArray.\n\nSee:\n- Return Values for information and examples of handling SafeArray and Variant return values.\n- STL Container Classes and Smart Pointers for information about using smart pointers with container classes.\n- ISafeArrayUtility Interface Overview for an overview of this interface.",
+ "members": [],
+ "related": [
+  "Return Values",
+  "STL Container Classes and Smart Pointers",
+  "ISafeArrayUtility Interface Overview"
+ ]
+}

@@ -3,23 +3,10 @@ type: property
 interface: IFaceDecalProperties
 member: TextureMirrored
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - ui
-related: []
-keywords:
-  - texturemirrored
-  - ifacedecalproperties
-  - face
-  - decal
-  - properties
-  - texture
-  - mirrored
-  - boolean
+since_version: 2008 SP0
+categories: [geometry, ui]
 readonly: true
 ---
 
@@ -32,14 +19,15 @@ Gets whether the texture of the decal is mirrored.
 ```csharp
 System.Boolean TextureMirrored {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the texture of the decal is mirrored, false if not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- IFaceDecalProperties (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties)
+- [IFaceDecalProperties](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties.html)

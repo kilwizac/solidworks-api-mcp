@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCosmeticEndConditions_e
-description: Cosmetic thread end conditions.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swCosmeticEndConditions_e

@@ -3,22 +3,11 @@ type: property
 interface: IRenderMaterial
 member: BumpStrength
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - bumpstrength
-  - irendermaterial
-  - render
-  - material
-  - bump
-  - strength
-  - double
-readonly: null
+since_version: 2025 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.BumpStrength
@@ -30,10 +19,11 @@ Gets or sets the amplitude of the surface layer for this appearance.
 ```csharp
 System.Double BumpStrength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Amplitude
+
+## Availability
+
+SOLIDWORKS 2025 SP0 and later

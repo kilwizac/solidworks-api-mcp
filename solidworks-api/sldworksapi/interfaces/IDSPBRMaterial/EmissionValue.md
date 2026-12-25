@@ -3,22 +3,11 @@ type: property
 interface: IDSPBRMaterial
 member: EmissionValue
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - emissionvalue
-  - idspbrmaterial
-  - idspbr
-  - material
-  - emission
-  - value
-  - double
-readonly: null
+since_version: 2026 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDSPBRMaterial.EmissionValue
@@ -30,9 +19,6 @@ Gets or sets the amount of light projected from this appearance.
 ```csharp
 System.Double EmissionValue {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,11 +26,13 @@ None.
 
 ## Remarks
 
-The
-IDSPBRMaterial::EmissionMode
-determines the units of this property's value.
+The IDSPBRMaterial::EmissionMode determines the units of this property's value.
+
 For more information about this property:
-Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Emission value" in the pop up. Click
-Next result
-repeatedly.
-Search for "emissivity in materials" on the web.
+- Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Emission value" in the pop up. Click Next result repeatedly.
+
+- Search for "emissivity in materials" on the web.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

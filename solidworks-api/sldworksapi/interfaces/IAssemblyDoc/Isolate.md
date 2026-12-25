@@ -3,32 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: Isolate
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - IAssemblyDoc.ExitIsolate
-  - IAssemblyDoc.SaveIsolate
-  - IAssemblyDoc.SetIsolateVisibility
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - isolate
-  - iassemblydoc
-  - assembly
-  - doc
-  - boolean
-  - component
-  - vb
-  - net
-  - vba
+since_version: 2017 SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.Isolate
@@ -40,19 +18,20 @@ Isolates the selected components.
 ```csharp
 System.Boolean Isolate()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the selected components are isolated, false if not
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## Examples
 
-- Isolate Component (C#) (Isolate_Component_Example_CSharp.htm)
-- Isolate Component (VB.NET) (Isolate_Component_Example_VBNET.htm)
-- Isolate Component (VBA) (Isolate_Component_Example_VB.htm)
+- [Isolate Component (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Isolate_Component_Example_CSharp.htm)
+- [Isolate Component (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Isolate_Component_Example_VBNET.htm)
+- [Isolate Component (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Isolate_Component_Example_VB.htm)
 
 ## See Also
 

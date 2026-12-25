@@ -3,23 +3,11 @@ type: property
 interface: ISwScene
 member: FloorDepth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - floor
-  - properties
-  - floordepth
-  - iswscene
-  - sw
-  - depth
-  - double
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISwScene.FloorDepth
@@ -31,9 +19,6 @@ Gets or sets the depth of the scene floor.
 ```csharp
 System.Double FloorDepth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,8 @@ Depth of the scene floor
 
 ## Remarks
 
-The setting of this property is valid only if
-ISwScene::FloorAutoSize
-is false.
+The setting of this property is valid only if ISwScene::FloorAutoSize is false.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

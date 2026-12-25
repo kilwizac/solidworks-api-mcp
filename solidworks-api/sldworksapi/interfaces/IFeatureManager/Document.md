@@ -3,22 +3,10 @@ type: property
 interface: IFeatureManager
 member: Document
 returns: ModelDoc2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IModelDocExtension.Document
-  - IModelViewManager.Document
-keywords:
-  - document
-  - ifeaturemanager
-  - feature
-  - manager
-  - model
-  - doc2
+since_version: 2003 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -31,13 +19,14 @@ Gets the specified document.
 ```csharp
 ModelDoc2 Document {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Document to get
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

@@ -3,26 +3,10 @@ type: method
 interface: ITwoMemberCornerTreatmentFeatureData
 member: SwapMembers
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - swapmembers
-  - itwomembercornertreatmentfeaturedata
-  - two
-  - member
-  - corner
-  - treatment
-  - feature
-  - data
-  - swap
-  - members
-  - void
-  - icornermanagementfolder
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ITwoMemberCornerTreatmentFeatureData.SwapMembers
@@ -34,26 +18,22 @@ Assigns the trim tool functionality to the other member of this two member corne
 ```csharp
 void SwapMembers()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 The first member appearing in the corner group members list in the user interface is assigned the trim tool function. Use this method to re-assign the trim tool function to the second member.
-This method is valid only if
-ITwoMemberCornerTreatmentFeatureData::CornerTreatmentTrimType
-is set to
-swCornerTreatmentTrimType_e
-.:
-swCornerTreatmentTrim_BodyTrim
+
+This method is valid only if ITwoMemberCornerTreatmentFeatureData::CornerTreatmentTrimType is set to swCornerTreatmentTrimType_e.:
+- swCornerTreatmentTrim_BodyTrim
+
 - or -
-swCornerTreatmentTrim_PlanarTrim
+
+- swCornerTreatmentTrim_PlanarTrim
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

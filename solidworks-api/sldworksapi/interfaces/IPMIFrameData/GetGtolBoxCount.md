@@ -3,25 +3,10 @@ type: method
 interface: IPMIFrameData
 member: GetGtolBoxCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getgtolboxcount
-  - ipmiframedata
-  - ipmi
-  - frame
-  - data
-  - gtol
-  - box
-  - count
-  - int32
-  - iannotation
-  - getpmidata
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIFrameData.GetGtolBoxCount
@@ -33,14 +18,15 @@ Gets the number of tolerance boxes in this Gtol frame.
 ```csharp
 System.Int32 GetGtolBoxCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of Gtol tolerance boxes
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

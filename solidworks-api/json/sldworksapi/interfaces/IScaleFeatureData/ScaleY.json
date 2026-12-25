@@ -1,45 +1,31 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IScaleFeatureData",
-    "member": "ScaleY",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IScaleFeatureData.ScaleX",
-      "IScaleFeatureData.ScaleZ"
-    ],
-    "keywords": [
-      "scaley",
-      "iscalefeaturedata",
-      "scale",
-      "feature",
-      "data",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IScaleFeatureData.ScaleY",
-  "description": "Gets or sets the scaling factor in the Y direction when uniform scaling is disabled.",
-  "signature": "System.Double ScaleY {get; set;}",
-  "parameters": [],
-  "returns": "Y-direction scale factor",
-  "remarks": "To get or set...\nUse...\nUniform scaling\nIScaleFeatureData::IsUniform\nAll scale-related values in the same call\nIScaleFeatureData::GetScale\nor\nIScaleFeatureData::SetScale\nNOTE:\nTo get or set the scaling factor when uniform scaling is enabled, use\nIScaleFeatureData::ScaleUniform\n.",
-  "examples": [
-    {
-      "title": "IScaleFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IScaleFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IScaleFeatureData",
+  "member": "ScaleY",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "IScaleFeatureData.ScaleX",
-    "IScaleFeatureData.ScaleZ"
-  ]
+  "readonly": false
+ },
+ "title": "IScaleFeatureData.ScaleY",
+ "description": "Gets or sets the scaling factor in the Y direction when uniform scaling is disabled.",
+ "signature": "System.Double ScaleY {get; set;}",
+ "parameters": [],
+ "returns": "Y-direction scale factor",
+ "remarks": "| To get or set... | Use... |\n|---|---|\n| Uniform scaling | IScaleFeatureData::IsUniform |\n| All scale-related values in the same call | IScaleFeatureData::GetScale or IScaleFeatureData::SetScale |\n\nNOTE: To get or set the scaling factor when uniform scaling is enabled, use IScaleFeatureData::ScaleUniform.",
+ "examples": [
+  {
+   "title": "IScaleFeatureData",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IScaleFeatureData.html"
+  }
+ ],
+ "related": [
+  "IScaleFeatureData.ScaleX",
+  "IScaleFeatureData.ScaleZ"
+ ]
 }

@@ -1,36 +1,29 @@
 ---
 type: interface
 interface: IWeldmentCutListAnnotation
-inherits: null
-description: Allows access to the annotations in a
-weldment cut list
-table.
-member_count: 7
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - GetAllCustomProperties
-  - GetAllCustomPropertiesCount
-  - GetColumnCustomProperty
-  - IGetAllCustomProperties
-  - SetColumnCustomProperty
-  - Sort
-  - WeldmentCutListFeature
+deprecated: false
+since_version: unknown
+categories: [dimensions]
 ---
 
 # IWeldmentCutListAnnotation
 
-Allows access to the annotations in a
-weldment cut list
-table.
+Allows access to the annotations in a weldment cut list table.
 
-## Common Members
+## Examples
 
-- `GetAllCustomProperties`
-- `GetAllCustomPropertiesCount`
-- `GetColumnCustomProperty`
-- `IGetAllCustomProperties`
-- `SetColumnCustomProperty`
-- `Sort`
-- `WeldmentCutListFeature`
+- [Sort Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_CSharp.htm)
+- [Sort Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_VBNET.htm)
+- [Sort Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_VB.htm)
+
+## See Also
+
+- `IWeldmentCutListFeature`
+- `ITableAnnotation`
+
+## Accessors
+
+- `IView.InsertWeldmentTable`
+- `IWeldmentCutListFeature.GetTableAnnotations`
+- `IWeldmentCutListFeature.IGetTableAnnotations`

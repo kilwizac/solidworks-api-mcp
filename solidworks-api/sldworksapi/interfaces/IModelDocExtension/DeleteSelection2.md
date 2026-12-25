@@ -3,49 +3,10 @@ type: method
 interface: IModelDocExtension
 member: DeleteSelection2
 returns: System.Boolean
-parameters:
-  -
-    name: DeleteOptions
-    type: System.Int32
-    description: Options as defined in swDeleteSelectionOptions_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - selections
-  - ui
-related:
-  - IAssemblyDoc.DeleteSelections
-  - IModelDoc2.EditDelete
-keywords:
-  - selection
-  - see
-  - also
-  - iselectionmgr
-  - delete
-  - selected
-  - items
-  - deleteselection2
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - selection2
-  - options
-  - int32
-  - boolean
-  - create
-  - extruded
-  - thin
-  - feature
-  - vba
-  - undo
-  - fire
-  - post
-  - notify
-  - vb
-  - net
+since_version: 2006 SP1
+categories: [core, selections, ui]
 ---
 
 # IModelDocExtension.DeleteSelection2
@@ -55,11 +16,9 @@ Deletes the selected items, with the option to delete absorbed features, child f
 ## Signature
 
 ```csharp
-System.Boolean DeleteSelection2( 
-   System.Int32
-DeleteOptions
-)
+System.Boolean DeleteSelection2(System.Int32 DeleteOptions)
 ```
+
 ## Parameters
 
 - `DeleteOptions` (System.Int32): Options as defined in swDeleteSelectionOptions_e
@@ -72,13 +31,17 @@ True if the selected item is deleted, false if not
 
 This method does not ask the user to confirm the deletion.
 
+## Availability
+
+SOLIDWORKS 2006 SP1 and later
+
 ## Examples
 
-- Create Extruded Thin Feature (VBA) (Create_Extruded_Thin_Feature_Example_VB.htm)
-- Delete Selected Feature (VBA) (Delete_Selected_Feature_Example_VB.htm)
-- Undo Feature and Fire Undo Post-Notify Event (VBA) (Undo_Feature_and_Fire_Undo_Post-Notify_Event_Example_VB.htm)
-- Undo Feature and Fire Undo Post Notify Event (VB.NET) (Undo_Feature_and_Fire_Undo_Post-Notify_Event_Example_VBNET.htm)
-- Undo Feature and Fire Undo Post-Notify Event (C#) (Undo_Feature_and_Fire_Undo_Post-Notify_Event_Example_CSharp.htm)
+- [Create Extruded Thin Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Extruded_Thin_Feature_Example_VB.htm)
+- [Delete Selected Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Delete_Selected_Feature_Example_VB.htm)
+- [Undo Feature and Fire Undo Post-Notify Event (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Undo_Feature_and_Fire_Undo_Post-Notify_Event_Example_VB.htm)
+- [Undo Feature and Fire Undo Post Notify Event (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Undo_Feature_and_Fire_Undo_Post-Notify_Event_Example_VBNET.htm)
+- [Undo Feature and Fire Undo Post-Notify Event (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Undo_Feature_and_Fire_Undo_Post-Notify_Event_Example_CSharp.htm)
 
 ## See Also
 

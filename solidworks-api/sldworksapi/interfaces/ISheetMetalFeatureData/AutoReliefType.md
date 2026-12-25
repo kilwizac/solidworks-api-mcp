@@ -3,31 +3,11 @@ type: property
 interface: ISheetMetalFeatureData
 member: AutoReliefType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBaseFlangeFeatureData.Initialize
-  - ISheetMetalFeatureData.ReliefRatio
-  - ISheetMetalFeatureData.UseAutoRelief
-keywords:
-  - auto
-  - reliefs
-  - sheet
-  - metal
-  - see
-  - also
-  - isheetmetalfeaturedata
-  - autorelieftype
-  - feature
-  - data
-  - relief
-  - type
-  - int32
-readonly: null
+since_version: 2001 SP1
+categories: [features]
+readonly: false
 ---
 
 # ISheetMetalFeatureData.AutoReliefType
@@ -39,16 +19,17 @@ Gets or sets the sheet metal bend relief type.
 ```csharp
 System.Int32 AutoReliefType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Bend relief type as defined in swSheetMetalReliefTypes_e
 
+## Availability
+
+SOLIDWORKS 2001 SP1 and later
+
 ## See Also
 
-- `IBaseFlangeFeatureData.Initialize`
 - `ISheetMetalFeatureData.ReliefRatio`
 - `ISheetMetalFeatureData.UseAutoRelief`
+- `IBaseFlangeFeatureData.Initialize`

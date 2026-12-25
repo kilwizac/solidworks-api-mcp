@@ -3,26 +3,10 @@ type: method
 interface: ISketchSpline
 member: GetControlVertexWeights
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - sketches
-related:
-  - ISketchSpline.SetControlVertexWeights
-keywords:
-  - getcontrolvertexweights
-  - isketchspline
-  - sketch
-  - spline
-  - control
-  - vertex
-  - weights
-  - object
-  - edit
-  - vba
+since_version: 2019 SP0
+categories: [geometry, sketches]
 ---
 
 # ISketchSpline.GetControlVertexWeights
@@ -34,9 +18,6 @@ Gets the weights of the control vetexes of this rational spline.
 ```csharp
 System.Object GetControlVertexWeights()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,14 +26,16 @@ Array of control vertex weights
 ## Remarks
 
 This method:
-is valid only if
-ISketchSpline::IsRationalCurve
-is true.
-returns an empty array if the spline is non-rational.
+- is valid only if ISketchSpline::IsRationalCurve is true.
+- returns an empty array if the spline is non-rational.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- Edit Spline (VBA) (Edit_Spline_Example_VB.htm)
+- [Edit Spline (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Edit_Spline_Example_VB.htm)
 
 ## See Also
 

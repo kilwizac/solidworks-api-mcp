@@ -3,36 +3,10 @@ type: method
 interface: IDimensionTolerance
 member: SetFitValues
 returns: System.Boolean
-parameters:
-  -
-    name: HoleFit
-    type: System.String
-    description: Tolerance hole fit value
-  -
-    name: ShaftFit
-    type: System.String
-    description: Tolerance shaft fit value
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICalloutVariable.HoleFit
-  - ICalloutVariable.ShaftFit
-  - IDimensionTolerance.FitType
-keywords:
-  - fit
-  - tolerances
-  - setfitvalues
-  - idimensiontolerance
-  - dimension
-  - tolerance
-  - values
-  - hole
-  - string
-  - shaft
-  - boolean
+since_version: 2006 SP0
+categories: [dimensions]
 ---
 
 # IDimensionTolerance.SetFitValues
@@ -42,14 +16,9 @@ Sets the tolerance hole fit and shaft fit values.
 ## Signature
 
 ```csharp
-System.Boolean SetFitValues( 
-   System.String
-HoleFit
-,
-   System.String
-ShaftFit
-)
+System.Boolean SetFitValues(System.String HoleFit, System.String ShaftFit)
 ```
+
 ## Parameters
 
 - `HoleFit` (System.String): Tolerance hole fit value
@@ -61,18 +30,19 @@ True if the setting of the fit values is successful, false if not
 
 ## Remarks
 
-To get tolerance...
-Use...
-Hole fit value
-IDimensionTolerance::GetHoleFitValue
-Shaft fit value
-IDimensionTolerance::GetShaftFitValue
-To see the effects of changing the tolerance fit values, use
-IModelDoc2::GraphicsRedraw2
-.
+| To get tolerance... | Use... |
+|---|---|
+| Hole fit value | IDimensionTolerance::GetHoleFitValue |
+| Shaft fit value | IDimensionTolerance::GetShaftFitValue |
+
+To see the effects of changing the tolerance fit values, use IModelDoc2::GraphicsRedraw2.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 
+- `IDimensionTolerance.FitType`
 - `ICalloutVariable.HoleFit`
 - `ICalloutVariable.ShaftFit`
-- `IDimensionTolerance.FitType`

@@ -3,22 +3,10 @@ type: method
 interface: ISketchEllipse
 member: GetMajorPoint2
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchEllipse.IGetMajorPoint2
-keywords:
-  - getmajorpoint2
-  - isketchellipse
-  - sketch
-  - ellipse
-  - major
-  - point2
-  - object
+since_version: 2000 SP0
+categories: [sketches]
 ---
 
 # ISketchEllipse.GetMajorPoint2
@@ -30,17 +18,18 @@ Gets the sketch point for the major point of the ellipse.
 ```csharp
 System.Object GetMajorPoint2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Major sketch point or null if the operation fails
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## Examples
 
-- ISketchEllipse (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchEllipse)
+- [ISketchEllipse](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchEllipse.html)
 
 ## See Also
 

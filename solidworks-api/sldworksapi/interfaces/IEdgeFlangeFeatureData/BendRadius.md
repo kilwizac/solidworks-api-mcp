@@ -3,26 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: BendRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - bends
-  - radius
-  - bendradius
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - bend
-  - double
-readonly: null
+since_version: 2001 SP2
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.BendRadius
@@ -34,9 +19,6 @@ Gets or sets the bend radius of the edge flange.
 ```csharp
 System.Double BendRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,10 +26,15 @@ Value of the bend radius; default value is 0.00073666 m
 
 ## Remarks
 
-The setter of this property is valid only if
-IEdgeFlangeFeatureData::UseDefaultBendRadius
-is set to false.
+The setter of this property is valid only if IEdgeFlangeFeatureData::UseDefaultBendRadius is set to false.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
+- [Get All Sheet Metal Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VB.htm)
+- [Get All Sheet Metal Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm)
+- [Get All Sheet Metal Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm)

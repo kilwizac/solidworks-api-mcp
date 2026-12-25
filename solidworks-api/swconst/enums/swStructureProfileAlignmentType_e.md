@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStructureProfileAlignmentType_e
-description: Structure system profile alignment types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swStructureProfileAlignmentType_e

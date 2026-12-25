@@ -3,55 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetSearchData
 returns: System.Int32
-parameters:
-  -
-    name: AppName
-    type: System.String
-    description: Third-party application name whose keywords to get
-  -
-    name: AppNames
-    type: System.Object
-    description: Array of strings of the third-party application name
-  -
-    name: NodeNames
-    type: System.Object
-    description: Array of strings of the third-party application name's keywords
-  -
-    name: NodeValues
-    type: System.Object
-    description: Array of strings of the third-party application name's keyword values
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.AddOrUpdateSearchData
-  - IModelDocExtension.DeleteSearchData
-  - IModelDocExtension.GetSearchDataCount
-  - IModelDocExtension.IGetSearchData
-keywords:
-  - search
-  - solidworks
-  - getsearchdata
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - data
-  - app
-  - name
-  - string
-  - names
-  - object
-  - node
-  - values
-  - int32
-  - third
-  - party
-  - keywords
-  - vba
+since_version: 2008 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetSearchData
@@ -61,20 +16,9 @@ Gets the SOLIDWORKS Search, third-party, application keywords from the model doc
 ## Signature
 
 ```csharp
-System.Int32 GetSearchData( 
-   System.String
-AppName
-,
-   out System.Object
-AppNames
-,
-   out System.Object
-NodeNames
-,
-   out System.Object
-NodeValues
-)
+System.Int32 GetSearchData(System.String AppName, out System.Object AppNames, out System.Object NodeNames, out System.Object NodeValues)
 ```
+
 ## Parameters
 
 - `AppName` (System.String): Third-party application name whose keywords to get
@@ -86,13 +30,17 @@ NodeValues
 
 Number of third-party application name's keywords
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Get SOLIDWORKS Search Third-party Keywords (VBA) (Get_SOLIDWORKS_Search_Third-party_Keywords_Example_VB.htm)
+- [Get SOLIDWORKS Search Third-party Keywords (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_SOLIDWORKS_Search_Third-party_Keywords_Example_VB.htm)
 
 ## See Also
 
+- `IModelDocExtension.IGetSearchData`
 - `IModelDocExtension.AddOrUpdateSearchData`
 - `IModelDocExtension.DeleteSearchData`
 - `IModelDocExtension.GetSearchDataCount`
-- `IModelDocExtension.IGetSearchData`

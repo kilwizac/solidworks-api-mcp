@@ -3,20 +3,10 @@ type: method
 interface: IFacet
 member: GetBody
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - getbody
-  - ifacet
-  - facet
-  - body
-  - object
+since_version: 2022 SP0
+categories: [documents, geometry]
 ---
 
 # IFacet.GetBody
@@ -28,14 +18,15 @@ Gets the body associated with this facet.
 ```csharp
 System.Object GetBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IBody2
 
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
 ## Examples
 
-- IFacet (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet)
+- [IFacet](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet.html)

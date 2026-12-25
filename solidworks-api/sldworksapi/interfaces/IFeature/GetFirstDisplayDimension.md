@@ -3,32 +3,10 @@ type: method
 interface: IFeature
 member: GetFirstDisplayDimension
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-related:
-  - IFeature.GetDisplayDimension
-keywords:
-  - traverse
-  - display
-  - dimensions
-  - see
-  - also
-  - idisplaydimension
-  - feature
-  - getfirstdisplaydimension
-  - ifeature
-  - first
-  - dimension
-  - object
-  - annotations
-  - vb
-  - net
-  - vba
+since_version: 1998Plus
+categories: [dimensions, features]
 ---
 
 # IFeature.GetFirstDisplayDimension
@@ -40,9 +18,6 @@ Provides access to the dimensions that belong to this feature by returning the f
 ```csharp
 System.Object GetFirstDisplayDimension()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,25 +25,25 @@ First IDisplayDimension object for this feature, or Nothing or null if there are
 
 ## Remarks
 
-Before you can get a feature's IDisplayDimension, use
-IModelDoc2::SetUserPreferenceToggle
-and swDisplayFeatureDimensions to display them.
-All dimensions on this feature its sub-features are returned by either IFeature::GetFirstDisplayDimension and
-IFeature::GetNextDisplayDimension
-or
-IFeature::EnumDisplayDimensions
-. In the user-interface, this is equivalent to double-clicking a feature in the FeatureManager design tree to display all of the feature and sub-feature dimensions.
+Before you can get a feature's IDisplayDimension, use IModelDoc2::SetUserPreferenceToggle and swDisplayFeatureDimensions to display them.
+
+All dimensions on this feature its sub-features are returned by either IFeature::GetFirstDisplayDimension and IFeature::GetNextDisplayDimension or IFeature::EnumDisplayDimensions. In the user-interface, this is equivalent to double-clicking a feature in the FeatureManager design tree to display all of the feature and sub-feature dimensions.
+
 If you call this method from a sub-feature (for example, the sketch of a boss-extrude), then the IDisplayDimension object returned by IFeature::GetFirstDisplayDimension and IFeature::GetNextDisplayDimension contain only the dimensions found in the sketch.
-Do not use
-IAnnotation::Visible
-property to modify this method's return value.
+
+Do not use IAnnotation::Visible property to modify this method's return value.
+
 This method might not return the same display dimension every time it is called.
+
+## Availability
+
+SOLIDWORKS 1998Plus and later
 
 ## Examples
 
-- Traverse Annotations (C#) (Traverse_Annotations_Example_CSharp.htm)
-- Traverse Annotations (VB.NET) (Traverse_Annotations_Example_VBNET.htm)
-- Traverse Annotations (VBA) (Traverse_Annotations_Example_VB.htm)
+- [Traverse Annotations (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Annotations_Example_CSharp.htm)
+- [Traverse Annotations (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Annotations_Example_VBNET.htm)
+- [Traverse Annotations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Annotations_Example_VB.htm)
 
 ## See Also
 

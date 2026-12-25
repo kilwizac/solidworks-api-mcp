@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swApiHoleWizardItemImportStatus_e
-description: Return codes for Advanced Hole Wizard item import.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swApiHoleWizardItemImportStatus_e

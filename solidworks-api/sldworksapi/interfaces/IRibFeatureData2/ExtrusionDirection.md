@@ -3,23 +3,11 @@ type: property
 interface: IRibFeatureData2
 member: ExtrusionDirection
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - extrusiondirection
-  - iribfeaturedata2
-  - rib
-  - feature
-  - data2
-  - extrusion
-  - direction
-  - int32
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IRibFeatureData2.ExtrusionDirection
@@ -31,14 +19,15 @@ Gets or sets the direction in which to extrude the rib.
 ```csharp
 System.Int32 ExtrusionDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Direction as defined in swRibExtrusionDirection_e
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- IRibFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2)
+- [IRibFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2.html)

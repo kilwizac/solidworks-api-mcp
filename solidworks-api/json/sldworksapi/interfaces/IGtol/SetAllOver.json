@@ -1,0 +1,32 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IGtol",
+  "member": "SetAllOver",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP2",
+  "categories": [
+   "dimensions"
+  ]
+ },
+ "title": "IGtol.SetAllOver",
+ "description": "Sets whether this Gtol uses an All Over leader.",
+ "signature": "void SetAllOver(System.Boolean AllOver)",
+ "parameters": [
+  {
+   "name": "AllOver",
+   "type": "System.Boolean",
+   "description": "True to use an All Over leader, false to not"
+  }
+ ],
+ "returns": "",
+ "remarks": "This property is valid only for bent, perpendicular, and multi-jog leaders.\n\nUse:\n- IGtol::IsAttached to determine whether this symbol is currently using a leader.\n- IGtol::HasExtraLeader to determine whether this symbol is using a bent leader.\n- IGtol::GetLeaderSide to determine where the leader is attached to the symbol.\n- IGtol::SetLeader to set the characteristics of the leader on this symbol.",
+ "examples": [],
+ "related": [
+  "IGtol.GetAllOver",
+  "IGtol.SetAllAroundThisSide",
+  "IGtol.SetAllOverThisSide"
+ ]
+}

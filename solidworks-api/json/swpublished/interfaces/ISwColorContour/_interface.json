@@ -1,0 +1,18 @@
+{
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISwColorContour",
+  "docset": "swpublished",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwColorContour",
+ "description": "Obsolete. Superseded by ISwColorContour1.",
+ "remarks": "This SwColorContour object and its methods let your implemented interface:\n- Render the model using colors that are application-defined at specific locations for criteria like temperature, thickness, stress, and so on.\n- Display values associated with the colors at the cursor location.\n\nTo use SwColorContour:\n1. Implement the SOLIDWORKS SwColorContour interface.\n2. Install your implemented interface in the SOLIDWORKS software using IModelDocExtension::InstallModelColorizer.\n3. Remove your implemented interface from the SOLIDWORKS software using IModelDocExtension::RemoveModelColorizer when you want to stop your implemented interface.\n\nNOTE: Only one color and display interface can be active at any one time. The last color and display interface installed is the active one. If you remove that color and display interface, then the color and display interface installed before it becomes the active color and display interface.\n\nSee SOLIDWORKS Help for details about SOLIDWORKS Curvature Display.\n\nTo use this interface in a SOLIDWORKS VB.NET or C# macro or add-in, see ComVisibleAttribute in VB.NET and C# Macros and Add-ins.",
+ "examples": [],
+ "related": [],
+ "accessors": []
+}

@@ -3,42 +3,10 @@ type: method
 interface: IConfigurationManager
 member: GetConfigurationParamsCount
 returns: System.Int32
-parameters:
-  -
-    name: ConfigName
-    type: System.String
-    description: Name of the configuration
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IConfiguration.GetParameterCount
-  - IConfiguration.GetParameters
-  - IConfiguration.IGetParameters
-  - IConfiguration.ISetParameters
-  - IConfiguration.SetParameters
-  - IConfigurationManager.ActiveConfiguration
-  - IConfigurationManager.GetConfigurationParams
-  - IConfigurationManager.ISetConfigurationParams
-  - IConfigurationManager.SetConfigurationParams
-keywords:
-  - parameters
-  - see
-  - also
-  - iparameter
-  - configurations
-  - getconfigurationparamscount
-  - iconfigurationmanager
-  - configuration
-  - manager
-  - params
-  - count
-  - config
-  - name
-  - string
-  - int32
+since_version: 2003 SP0
+categories: [documents]
 ---
 
 # IConfigurationManager.GetConfigurationParamsCount
@@ -48,11 +16,9 @@ Gets the number of parameters for this configuration.
 ## Signature
 
 ```csharp
-System.Int32 GetConfigurationParamsCount( 
-   System.String
-ConfigName
-)
+System.Int32 GetConfigurationParamsCount(System.String ConfigName)
 ```
+
 ## Parameters
 
 - `ConfigName` (System.String): Name of the configuration
@@ -63,22 +29,24 @@ Number of parameters in this configuration
 
 ## Remarks
 
-Call this method before calling
-IConfigurationManager::IGetConfigurationParams
-.
+Call this method before calling IConfigurationManager::IGetConfigurationParams.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- Get Configuration Parameters (C++) (Get_Configuration_Parameters_Example_CPlusPlus_COM.htm)
+- [Get Configuration Parameters (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Configuration_Parameters_Example_CPlusPlus_COM.htm)
 
 ## See Also
 
+- `IConfigurationManager.GetConfigurationParams`
+- `IConfigurationManager.ISetConfigurationParams`
+- `IConfigurationManager.SetConfigurationParams`
+- `IConfigurationManager.ActiveConfiguration`
 - `IConfiguration.GetParameterCount`
 - `IConfiguration.GetParameters`
 - `IConfiguration.IGetParameters`
 - `IConfiguration.ISetParameters`
 - `IConfiguration.SetParameters`
-- `IConfigurationManager.ActiveConfiguration`
-- `IConfigurationManager.GetConfigurationParams`
-- `IConfigurationManager.ISetConfigurationParams`
-- `IConfigurationManager.SetConfigurationParams`

@@ -3,24 +3,11 @@ type: property
 interface: IBeltChainFeatureData
 member: DrivingLength
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - drivinglength
-  - ibeltchainfeaturedata
-  - belt
-  - chain
-  - feature
-  - data
-  - driving
-  - length
-  - boolean
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # IBeltChainFeatureData.DrivingLength
@@ -32,9 +19,6 @@ Gets and sets whether belt length can be changed.
 ```csharp
 System.Boolean DrivingLength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ True to allow belt length changes, false to not
 
 ## Remarks
 
-If this property is true, then use
-IBeltChainFeatureData::BeltLength
-to set the belt length. Pulley positions adjust if at least one pulley has an appropriate degree of freedom.
+If this property is true, then use IBeltChainFeatureData::BeltLength to set the belt length. Pulley positions adjust if at least one pulley has an appropriate degree of freedom.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IBeltChainFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData)
+- [IBeltChainFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData.html)

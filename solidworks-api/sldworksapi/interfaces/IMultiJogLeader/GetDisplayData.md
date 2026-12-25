@@ -3,23 +3,10 @@ type: method
 interface: IMultiJogLeader
 member: GetDisplayData
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IMultiJogLeader.IGetDisplayData
-keywords:
-  - getdisplaydata
-  - imultijogleader
-  - multi
-  - jog
-  - leader
-  - display
-  - data
-  - object
+since_version: 2001Plus SP0
+categories: [dimensions]
 ---
 
 # IMultiJogLeader.GetDisplayData
@@ -31,13 +18,14 @@ Gets the display data for this multi-jog leader.
 ```csharp
 System.Object GetDisplayData()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Display data for this multi-jog leader
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

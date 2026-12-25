@@ -3,26 +3,11 @@ type: property
 interface: ICenterMark
 member: CenterLineFont
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - centerlinefont
-  - icentermark
-  - center
-  - mark
-  - line
-  - font
-  - boolean
-  - list
-  - marks
-  - drawing
-  - vba
-readonly: null
+since_version: 2003 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # ICenterMark.CenterLineFont
@@ -34,14 +19,15 @@ Gets or sets whether the centerline font is used for the lines in this center ma
 ```csharp
 System.Boolean CenterLineFont {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if centerline font is used for the lines in center marks, false if not
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- List Center Marks in Drawing (VBA) (List_Center_Marks_in_Drawing_Example_VB.htm)
+- [List Center Marks in Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/List_Center_Marks_in_Drawing_Example_VB.htm)

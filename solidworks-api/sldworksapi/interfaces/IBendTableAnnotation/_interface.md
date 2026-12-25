@@ -1,20 +1,23 @@
 ---
 type: interface
 interface: IBendTableAnnotation
-inherits: null
-description: Allows access to a bend table annotation.
-member_count: 1
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - BendTable
+deprecated: false
+since_version: unknown
+categories: [dimensions]
 ---
 
 # IBendTableAnnotation
 
 Allows access to a bend table annotation.
 
-## Common Members
+## Examples
 
-- `BendTable`
+- [Insert Bend Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Bend_Table_Example_CSharp.htm)
+- [Insert Bend Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Bend_Table_Example_VBNET.htm)
+- [Insert Bend Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Bend_Table_Example_VB.htm)
+
+## Accessors
+
+- `IPartDoc.InsertBendTable`
+- `IView.InsertBendTable`

@@ -1,537 +1,576 @@
 ---
 type: pattern
 title: Functional Categories
-keywords:
-  - functional
-  - categories
-  - interfaces
-  - grouping
-categories:
-  - documents
-related: []
+categories: [documents]
 ---
 
 # Functional Categories
 
-## Annotation Interfaces
+This topic lists the SOLIDWORKS interfaces categorized by functionality.
 
-- `IAnnotation`
-- `IAutoBalloonOptions`
-- `IBalloonOptions`
-- `IBalloonStack`
-- `IBendTableAnnotation`
-- `IBomTableAnnotation`
-- `ICThread`
-- `ICalloutAngleVariable`
-- `ICalloutLengthVariable`
-- `ICalloutStringVariable`
-- `ICalloutVariable`
-- `ICenterLine`
-- `ICenterMark`
-- `IDatumOrigin`
-- `IDatumTag`
-- `IDatumTargetSym`
-- `IDimensionTolerance`
-- `IDisplayDimension`
-- `IDowelSymbol`
-- `IFamilyTableAnnotation`
-- `IGeneralTableAnnotation`
-- `IGeneralToleranceTableAnnotation`
-- `IGtol`
-- `IGtolFrame`
-- `IHoleTableAnnotation`
-- `IMagneticLine`
-- `IMultiJogLeader`
-- `INote`
-- `IPMIDatumData`
-- `IPMIDatumFeature`
-- `IPMIDatumTarget`
-- `IPMIDimensionData`
-- `IPMIDimensionItem`
-- `IPMIFrameData`
-- `IPMIGtolBoxData`
-- `IPMIGtolData`
-- `IPMIGtolFrameDatum`
-- `IParagraphs`
-- `IPunchTableAnnotation`
-- `IRevisionCloud`
-- `IRevisionTableAnnotation`
-- `ISFSymbol`
-- `ISketchBlockDefinition`
-- `ISketchBlockInstance`
-- `IStackedBalloonOptions`
-- `ITableAnnotation`
-- `ITitleBlockTableAnnotation`
-- `IWeldBead`
-- `IWeldSymbol`
-- `IWeldmentCutListAnnotation`
+- Application Interfaces
+- Annotation Interfaces
+- Assembly Interfaces
+- Drawing Interfaces
+- Configuration Interfaces
+- DimXpert Interfaces
+- Enumeration Interfaces
+- Feature Interfaces
+- Model Interfaces
+- Motion Studies Interfaces
+- Sketch Interfaces
+- Utility Interfaces
+- User-interface Interfaces
+- Custom Interfaces
+
+NOTE: Interfaces and delegates appear in alphabetical order on the Contents tab in their respective interop assembly namespace book.
 
 ## Application Interfaces
 
-- `IAssemblyDoc`
-- `IDrawingDoc`
-- `IModelDoc2`
-- `IModelDocExtension`
-- `IPartDoc`
-- `ISldWorks`
+- IAssemblyDoc
+- IDrawingDoc
+- IModelDoc2
+- IModelDocExtension
+- IPartDoc
+- ISldWorks
+
+## Annotation Interfaces
+
+- IAnnotation
+- IAutoBalloonOptions
+- IBalloonOptions
+- IBalloonStack
+- ICenterLine
+- ICenterMark
+- ICThread
+- IDatumOrigin
+- IDatumTag
+- IDatumTargetSym
+- IDimensionTolerance
+- IDisplayDimension
+  - ICalloutAngleVariable
+  - ICalloutLengthVariable
+  - ICalloutStringVariable
+  - ICalloutVariable
+- IDowelSymbol
+- IGtol
+- IGtolFrame
+- IMagneticLine
+- IMultiJogLeader
+- INote
+- IParagraphs
+- IPMIDatumData
+- IPMIDatumFeature
+- IPMIDatumTarget
+- IPMIDimensionData
+- IPMIDimensionItem
+- IPMIFrameData
+- IPMIGtolBoxData
+- IPMIGtolData
+- IPMIGtolFrameDatum
+- IRevisionCloud
+- ISFSymbol
+- ISketchBlockDefinition
+- ISketchBlockInstance
+- IStackedBalloonOptions
+- Table Annotations
+  - IBendTableAnnotation
+  - IBomTableAnnotation
+  - IFamilyTableAnnotation
+  - IGeneralTableAnnotation
+  - IGeneralToleranceTableAnnotation
+  - IHoleTableAnnotation
+  - IPunchTableAnnotation
+  - IRevisionTableAnnotation
+  - ITableAnnotation
+  - ITitleBlockTableAnnotation
+  - IWeldmentCutListAnnotation
+  - IWeldBead
+  - IWeldSymbol
 
 ## Assembly Interfaces
 
-- `IAdvancedSelectionCriteria`
-- `IAngleMateFeatureData`
-- `ICamFollowerMateFeatureData`
-- `ICoincidentMateFeatureData`
-- `ICollision`
-- `ICollisionDetectionGroup`
-- `ICollisionDetectionManager`
-- `IComponent2`
-- `IConcentricMateFeatureData`
-- `IDistanceMateFeatureData`
-- `IDragOperator`
-- `IExplodeStep`
-- `IGearMateFeatureData`
-- `IGroundPlaneFeatureData`
-- `IHingeMateFeatureData`
-- `IInterference`
-- `IInterferenceDetectionMgr`
-- `ILinearCouplerMateFeatureData`
-- `ILockMateFeatureData`
-- `IMate2`
-- `IMateEntity2`
-- `IMateFeatureData`
-- `IMateInPlace`
-- `IMateLoadReference`
-- `IMateReference`
-- `IMirrorComponentFeatureData`
-- `IParallelMateFeatureData`
-- `IPerpendicularMateFeatureData`
-- `IProfileCenterMateFeatureData`
-- `IRackPinionMateFeatureData`
-- `IScrewMateFeatureData`
-- `ISlotMateFeatureData`
-- `ISymmetricMateFeatureData`
-- `ITangentMateFeatureData`
-- `IUniversalJointMateFeatureData`
-- `IWidthMateFeatureData`
-
-## Configuration Interfaces
-
-- `IConfiguration`
-- `IConfigurationManager`
-- `IDesignTable`
-- `IPartExplodeStep`
-
-## Custom Interfaces
-
-- `IMessageBarHandler`
-- `IPropertyManagerPage2Handler9`
-- `ISW3DPrinter`
-- `ISwAddin`
-- `ISwAddinBroker`
-- `ISwColorContour1`
-- `ISwComFeature`
-- `ISwManipulatorHandler2`
-- `ISwPEClassFactory`
-- `ISwPEManager`
-- `ISwPEToken`
-- `ISwQuickTip`
-- `ISwScene`
-- `ISwUndoAPIHandler`
-- `IUserNotificationHandler`
-- `IswCalloutHandler`
+- IAdvancedSelectionCriteria
+- ICollision
+- ICollisionDetectionGroup
+- ICollisionDetectionManager
+- IComponent2
+- IDragOperator
+- IExplodeStep
+- IGroundPlaneFeatureData
+- IInterference
+- IInterferenceDetectionMgr
+- IMirrorComponentFeatureData
+- Mates
+  - IAngleMateFeatureData
+  - ICamFollowerMateFeatureData
+  - ICoincidentMateFeatureData
+  - IConcentricMateFeatureData
+  - IDistanceMateFeatureData
+  - IGearMateFeatureData
+  - IHingeMateFeatureData
+  - ILinearCouplerMateFeatureData
+  - ILockMateFeatureData
+  - IMate2
+  - IMateEntity2
+  - IMateFeatureData
+  - IMateInPlace
+  - IMateLoadReference
+  - IMateReference
+  - IParallelMateFeatureData
+  - IPerpendicularMateFeatureData
+  - IProfileCenterMateFeatureData
+  - IRackPinionMateFeatureData
+  - IScrewMateFeatureData
+  - ISlotMateFeatureData
+  - ISymmetricMateFeatureData
+  - ITangentMateFeatureData
+  - IUniversalJointMateFeatureData
+  - IWidthMateFeatureData
 
 ## Drawing Interfaces
 
-- `IBendTable`
-- `IBomFeature`
-- `IBomTable`
-- `IBreakLine`
-- `ICenterOfMass`
-- `IDetailCircle`
-- `IDrSection`
-- `IDrawingComponent`
-- `IFaceHatch`
-- `IFamilyTableFeature`
-- `IGeneralTableFeature`
-- `IGeneralToleranceTableFeature`
-- `IHoleTable`
-- `ILayer`
-- `ILayerMgr`
-- `IProjectionArrow`
-- `IPunchTable`
-- `IRevisionTableFeature`
-- `ISheet`
-- `ISilhouetteEdge`
-- `ITableAnchor`
-- `ITitleBlock`
-- `ITitleBlockTableFeature`
-- `IView`
-- `IView3D`
+- IBreakLine
+- ICenterOfMass
+- IDetailCircle
+- IDrawingComponent
+- IDrSection
+- IFaceHatch
+- Layers
+  - ILayer
+  - ILayerMgr
+- IProjectionArrow
+- ISheet
+- ISilhouetteEdge
+- Tables
+  - IBendTable
+  - IBomFeature
+  - IBomTable
+  - IFamilyTableFeature
+  - IGeneralTableFeature
+  - IGeneralToleranceTableFeature
+  - IHoleTable
+  - IPunchTable
+  - IRevisionTableFeature
+  - ITitleBlockTableFeature
+  - ITableAnchor
+- ITitleBlock
+- IView
+- IView3D
+
+## Configuration Interfaces
+
+- IConfiguration
+- IConfigurationManager
+- IDesignTable
+- IPartExplodeStep
 
 ## Enumeration Interfaces
 
-- `IEnumBodies2`
-- `IEnumCoEdges`
-- `IEnumComponents2`
-- `IEnumDisplayDimensions`
-- `IEnumDocuments2`
-- `IEnumDrSections`
-- `IEnumEdges`
-- `IEnumFaces2`
-- `IEnumLoops2`
-- `IEnumModelViews`
-- `IEnumSketchHatches`
-- `IEnumSketchPoints`
-- `IEnumSketchSegments`
+- IEnumBodies2
+
+- IEnumCoEdges
+- IEnumComponents2
+- IEnumDisplayDimensions
+- IEnumDocuments2
+- IEnumDrSections
+- IEnumEdges
+- IEnumFaces2
+- IEnumLoops2
+- IEnumModelViews
+- IEnumSketchHatches
+- IEnumSketchPoints
+- IEnumSketchSegments
 
 ## Feature Interfaces
 
-- `IAdvancedHoleElementData`
-- `IAdvancedHoleFeatureData`
-- `IBaseFlangeFeaturedata`
-- `IBeltChainFeatureData`
-- `IBendsFeatureData`
-- `IBodyFolder`
-- `IBoundaryBossFeatureData`
-- `IBoundingBoxFeatureData`
-- `IBreakCornerFeatureData`
-- `IBrokenOutSectionFeatureData`
-- `ICamera`
-- `ICavityFeatureData`
-- `IChainPatternFeatureData`
-- `IChamferFeatureData2`
-- `ICircularPatternFeatureData`
-- `IClosedCornerFeatureData`
-- `ICombineBodiesFeatureData`
-- `IComment`
-- `ICommentFolder`
-- `IComplexCornerTreatmentFeatureData`
-- `ICompositeCurveFeatureData`
-- `IConvertSolidFeatureData`
-- `ICoordinateSystemElement`
-- `ICoordinateSystemFeatureData`
-- `ICoreFeatureData`
-- `ICornerManagementFolder`
-- `ICornerMember`
-- `ICornerReliefFeatureData`
-- `ICornerTreatmentFeatureData`
-- `ICornerTreatmentGroupFolder`
-- `ICosmeticThreadFeatureData`
-- `ICosmeticWeldBeadFeatureData`
-- `ICosmeticWeldBeadFolder`
-- `ICounterboreElementData`
-- `ICountersinkElementData`
-- `ICrossBreakFeatureData`
-- `ICurveDrivenPatternFeatureData`
-- `ICustomBendAllowance`
-- `IDeleteBodyFeatureData`
-- `IDeleteFaceFeatureData`
-- `IDerivedPartFeatureData`
-- `IDerivedPatternFeatureData`
-- `IDimPatternFeatureData`
-- `IDomeFeatureData2`
-- `IDraftFeatureData2`
-- `IEdgeFlangeFeatureData`
-- `IEndCapFeatureData`
-- `IExtrudeFeatureData2`
-- `IFeature`
-- `IFeatureFolder`
-- `IFeatureManager`
-- `IFeatureStatistics`
-- `IFillPatternFeatureData`
-- `IFillSurfaceFeatureData`
-- `IFlatPatternFeatureData`
-- `IFlatPatternFolder`
-- `IFoldsFeatureData`
-- `IFreePointCurveFeatureData`
-- `IGussetFeatureData`
-- `IHealEdgesFeatureData`
-- `IHelixFeatureData`
-- `IHemFeatureData`
-- `IHoleSeriesFeatureData2`
-- `IImportedCurveFeatureData`
-- `IIndentFeatureData`
-- `IInstanceToVaryOptions`
-- `IIntersectFeatureData`
-- `IJogFeatureData`
-- `IJoinFeatureData`
-- `ILibraryFeatureData`
-- `ILibraryFormToolFeatureData`
-- `ILight`
-- `ILinearPatternFeatureData`
-- `ILocalCircularPatternFeatureData`
-- `ILocalCurvePatternFeatureData`
-- `ILocalLinearPatternFeatureData`
-- `ILocalSketchPatternFeatureData`
-- `ILoftFeatureData`
-- `ILoftedBendsFeatureData`
-- `IMacroFeatureData`
-- `IMirrorPartFeatureData`
-- `IMirrorPatternFeatureData`
-- `IMirrorSolidFeatureData`
-- `IMiterFlangeFeatureData`
-- `IMoveCopyBodyFeatureData`
-- `IMoveFaceFeatureData`
-- `IOneBendFeatureData`
-- `IPartialEdgeFilletData`
-- `IPartingLineFeatureData`
-- `IPartingSurfaceFeatureData`
-- `IPrimaryMemberFacePlaneIntersectionFeatureData`
-- `IPrimaryMemberPathSegmentFeatureData`
-- `IPrimaryMemberPointLengthFeatureData`
-- `IPrimaryMemberRefPlaneFeatureData`
-- `IPrimaryStructuralMemberFeatureData`
-- `IProfileGroupFolder`
-- `IProjectionCurveFeatureData`
-- `IRefAxis`
-- `IRefAxisFeatureData`
-- `IRefPlane`
-- `IRefPlaneFeatureData`
-- `IRefPoint`
-- `IRefPointFeatureData`
-- `IReferenceCurve`
-- `IReferencePointCurveFeatureData`
-- `IReplaceFaceFeatureData`
-- `IRevolveFeatureData2`
-- `IRibFeatureData2`
-- `IRipFeatureData`
-- `IRuledSurfaceFeatureData`
-- `ISMCornerReliefData`
-- `ISMGussetFeatureData`
-- `ISMNormalCutFeatureData2`
-- `ISMNormalCutGroupData`
-- `ISaveBodyFeatureData`
-- `IScaleFeatureData`
-- `ISecondaryMemberBetweenPointsFeatureData`
-- `ISecondaryMemberSupportPlaneFeatureData`
-- `ISecondaryMemberUpToMembersFeatureData`
-- `ISecondaryStructuralMemberFeatureData`
-- `ISheetMetalFeatureData`
-- `ISheetMetalFolder`
-- `ISheetMetalGaugeTableParameters`
-- `IShellFeatureData`
-- `IShutOffSurfaceFeatureData`
-- `ISimpleCornerTreatmentFeatureData`
-- `ISimpleFilletFeatureData2`
-- `ISimpleHoleFeatureData2`
-- `ISketchPatternFeatureData`
-- `ISketchPicture`
-- `ISketchedBendFeatureData`
-- `ISmartComponentFeatureData`
-- `ISplitBodyFeatureData`
-- `ISplitLineFeatureData`
-- `IStraightElementData`
-- `IStraightTapElementData`
-- `IStructuralMemberFeatureData`
-- `IStructuralMemberGroup`
-- `IStructureSystemFolder`
-- `IStructureSystemMemberFeatureData`
-- `IStructureSystemMemberProfile`
-- `IStructureSystemSplitMember`
-- `ISurfExtrudeFeatureData`
-- `ISurfRevolveFeatureData`
-- `ISurfaceCutFeatureData`
-- `ISurfaceExtendFeatureData`
-- `ISurfaceFlattenFeatureData`
-- `ISurfaceKnitFeatureData`
-- `ISurfaceOffsetFeatureData`
-- `ISurfacePlanarFeatureData`
-- `ISurfaceRadiateFeatureData`
-- `ISurfaceTrimFeatureData`
-- `ISweepFeatureData`
-- `ISweptFlangeFeatureData`
-- `ITabAndSlotFeatureData`
-- `ITabAndSlotGroupData`
-- `ITablePatternFeatureData`
-- `ITaperedTapElementData`
-- `IThickenFeatureData`
-- `IThreadFeatureData`
-- `IToolingSplitFeatureData`
-- `ITwoMemberCornerTreatmentFeatureData`
-- `IVariableFilletFeatureData2`
-- `IWeldmentBeadFeatureData`
-- `IWeldmentCutListFeature`
-- `IWeldmentTrimExtendFeatureData`
-- `IWizardHoleFeatureData2`
-- `IWrapSketchFeatureData`
+- IBeltChainFeatureData
+- IFeature
+- IFeatureManager
+- Fillets
+  - IChamferFeatureData2
+  - IPartialEdgeFilletData
+  - ISimpleFilletFeatureData2
+  - IVariableFilletFeatureData2
+- Folders
+  - IBodyFolder
+  - IComment
+  - ICommentFolder
+  - ICosmeticWeldBeadFolder
+  - IFeatureFolder
+  - IFlatPatternFolder
+  - ISheetMetalFolder
+- Holes
+  - IAdvancedHoleElementData
+  - IAdvancedHoleFeatureData
+  - ICounterboreElementData
+  - ICountersinkElementData
+  - IHoleSeriesFeatureData2
+  - ISimpleHoleFeatureData2
+  - IStraightElementData
+  - IStraightTapElementData
+  - ITaperedTapElementData
+  - IWizardHoleFeatureData2
+- Lights and Cameras
+  - ICamera
+  - ILight
+- Mold Tools
+  - ICavityFeatureData
+  - ICoreFeatureData
+  - IMoveFaceFeatureData
+  - IPartingLineFeatureData
+  - IPartingSurfaceFeatureData
+  - IRuledSurfaceFeatureData
+  - IShutOffSurfaceFeatureData
+  - IToolingSplitFeatureData
+- Patterns and Mirroring
+  - IChainPatternFeatureData
+  - ICircularPatternFeatureData
+  - ICurveDrivenPatternFeatureData
+  - IDerivedPatternFeatureData
+  - IDimPatternFeatureData
+  - IFillPatternFeatureData
+  - IInstanceToVaryOptions
+  - ILinearPatternFeatureData
+  - ILocalCircularPatternFeatureData
+  - ILocalCurvePatternFeatureData
+  - ILocalLinearPatternFeatureData
+  - ILocalSketchPatternFeatureData
+  - IMirrorPartFeatureData
+  - IMirrorPatternFeatureData
+  - IMirrorSolidFeatureData
+  - ISketchPatternFeatureData
+  - ITablePatternFeatureData
+- Reference Geometry
+  - IBoundingBoxFeatureData
+  - ICompositeCurveFeatureData
+  - IFreePointCurveFeatureData
+  - IHelixFeatureData
+  - IImportedCurveFeatureData
+  - IProjectionCurveFeatureData
+  - IRefAxis
+  - IRefAxisFeatureData
+  - IReferenceCurve
+  - IReferencePointCurveFeatureData
+  - IRefPlane
+  - IRefPlaneFeatureData
+  - IRefPoint
+  - IRefPointFeatureData
+  - ISplitLineFeatureData
+- Sheet Metal
+  - IBaseFlangeFeaturedata
+  - IBendsFeatureData
+  - IBreakCornerFeatureData
+  - IClosedCornerFeatureData
+  - IConvertSolidFeatureData
+  - ICornerReliefFeatureData
+  - ICrossBreakFeatureData
+  - ICustomBendAllowance
+  - IEdgeFlangeFeatureData
+  - IFlatPatternFeatureData
+  - IFoldsFeatureData
+  - IHemFeatureData
+  - IJogFeatureData
+  - ILoftedBendsFeatureData
+  - IMiterFlangeFeatureData
+  - IOneBendFeatureData
+  - IRipFeatureData
+  - ISheetMetalFeatureData
+  - ISheetMetalGaugeTableParameters
+  - ISketchedBendFeatureData
+  - ISMCornerReliefData
+  - ISMGussetFeatureData
+  - ISMNormalCutFeatureData2
+  - ISMNormalCutGroupData
+  - ISweptFlangeFeatureData
+- Smart Components
+  - ISmartComponentFeatureData
+- Structure Systems
+  - IComplexCornerTreatmentFeatureData
+  - ICornerManagementFolder
+  - ICornerMember
+  - ICornerTreatmentFeatureData
+  - ICornerTreatmentGroupFolder
+  - IPrimaryMemberFacePlaneIntersectionFeatureData
+  - IPrimaryMemberPathSegmentFeatureData
+  - IPrimaryMemberPointLengthFeatureData
+  - IPrimaryMemberRefPlaneFeatureData
+  - IPrimaryStructuralMemberFeatureData
+  - IProfileGroupFolder
+  - ISecondaryMemberBetweenPointsFeatureData
+  - ISecondaryMemberSupportPlaneFeatureData
+  - ISecondaryMemberUpToMembersFeatureData
+  - ISecondaryStructuralMemberFeatureData
+  - ISimpleCornerTreatmentFeatureData
+  - IStructureSystemFolder
+  - IStructureSystemMemberFeatureData
+  - IStructureSystemMemberProfile
+  - IStructureSystemSplitMember
+  - ITwoMemberCornerTreatmentFeatureData
+- Surfaces
+  - IDeleteFaceFeatureData
+  - IFillSurfaceFeatureData
+  - IReplaceFaceFeatureData
+  - ISurfaceCutFeatureData
+  - ISurfaceExtendFeatureData
+  - ISurfaceFlattenFeatureData
+  - ISurfaceKnitFeatureData
+  - ISurfaceOffsetFeatureData
+  - ISurfacePlanarFeatureData
+  - ISurfaceRadiateFeatureData
+  - ISurfaceTrimFeatureData
+  - ISurfExtrudeFeatureData
+  - ISurfRevolveFeatureData
+  - IThickenFeatureData
+- Threads
+  - IThreadFeatureData
+- Views
+  - IBrokenOutSectionFeatureData
+- Weldments
+  - IEndCapFeatureData
+  - IGussetFeatureData
+  - IStructuralMemberFeatureData
+  - IStructuralMemberGroup
+  - IWeldmentBeadFeatureData
+  - IWeldmentCutListFeature
+  - IWeldmentTrimExtendFeatureData
+- Others
+  - IBoundaryBossFeatureData
+  - ICombineBodiesFeatureData
+  - ICoordinateSystemElement
+  - ICoordinateSystemFeatureData
+  - ICosmeticThreadFeatureData
+  - ICosmeticWeldBeadFeatureData
+  - IDeleteBodyFeatureData
+  - IDerivedPartFeatureData
+  - IDomeFeatureData2
+  - IDraftFeatureData2
+  - IExtrudeFeatureData2
+  - IFeatureStatistics
+  - IHealEdgesFeatureData
+  - IIndentFeatureData
+  - IIntersectFeatureData
+  - IJoinFeatureData
+  - ILibraryFeatureData
+  - ILibraryFormToolFeatureData
+  - ILoftFeatureData
+  - IMacroFeatureData
+  - IMoveCopyBodyFeatureData
+  - IRevolveFeatureData2
+  - IRibFeatureData2
+  - ISaveBodyFeatureData
+  - IScaleFeatureData
+  - IShellFeatureData
+  - ISketchPicture
+  - ISplitBodyFeatureData
+  - ISweepFeatureData
+  - ITabAndSlotFeatureData
+  - ITabAndSlotGroupData
+  - IWrapSketchFeatureData
 
 ## Model Interfaces
 
-- `IAnnotationView`
-- `IAttribute`
-- `IAttributeDef`
-- `IBody2`
-- `ICoEdge`
-- `ICurve`
-- `IDimension`
-- `IEdge`
-- `IEdgePoint`
-- `IEntity`
-- `IFace2`
-- `IFacet`
-- `IGraphicsBody`
-- `ILoop2`
-- `IMeshBody`
-- `IMidSurface3`
-- `IModeler`
-- `IParameter`
-- `ISectionViewData`
-- `ISpring`
-- `ISurface`
-- `IVertex`
+- IAnnotationView
+- IAttribute
+- IAttributeDef
+- IBody2
+- ICoEdge
+- ICurve
+- IDimension
+- IEdge
+- IEdgePoint
+- IEntity
+- IFace2
+- IFacet
+- IGraphicsBody
+- ILoop2
+- IMeshBody
+- IMidSurface3
+- IModeler
+- IParameter
+- ISectionViewData
+- ISpring
+- ISurface
+- IVertex
 
 ## Motion Studies
 
-- `IAVIParameter`
-- `ICosmosMotionStudyProperties`
-- `ICosmosMotionStudyResults`
-- `IMotionPlotAxisFeatureData`
-- `IMotionPlotFeatureData`
-- `IMotionPlotFeatureOutput`
-- `IMotionStudy`
-- `IMotionStudyManager`
-- `IMotionStudyProperties`
-- `IMotionStudyResults`
-- `IPhysicalSimulationMotionStudyProperties`
-- `ISimulation3DContactFeatureData`
-- `ISimulationDamperFeatureData`
-- `ISimulationForceFeatureData`
-- `ISimulationGravityFeatureData`
-- `ISimulationMotorFeatureData`
-- `ISimulationSpringFeatureData`
+- IAVIParameter
+- ICosmosMotionStudyProperties
+- ICosmosMotionStudyResults
+- IMotionPlotAxisFeatureData
+- IMotionPlotFeatureData
+- IMotionPlotFeatureOutput
+- IMotionStudy
+- IMotionStudyManager
+- IMotionStudyProperties
+- IMotionStudyResults
+- IPhysicalSimulationMotionStudyProperties
+- ISimulation3DContactFeatureData
+- ISimulationDamperFeatureData
+- ISimulationForceFeatureData
+- ISimulationGravityFeatureData
+- ISimulationMotorFeatureData
+- ISimulationSpringFeatureData
 
 ## Sketch
 
-- `ISketch`
-- `ISketchArc`
-- `ISketchBlockDefinition`
-- `ISketchBlockInstance`
-- `ISketchContour`
-- `ISketchEllipse`
-- `ISketchHatch`
-- `ISketchLine`
-- `ISketchManager`
-- `ISketchParabola`
-- `ISketchPath`
-- `ISketchPoint`
-- `ISketchRegion`
-- `ISketchRelation`
-- `ISketchRelationManager`
-- `ISketchSegment`
-- `ISketchSlot`
-- `ISketchSpline`
-- `ISketchText`
-- `ISplineHandle`
-
-## User-interface Interfaces
-
-- `IAppearanceSetting`
-- `ICallout`
-- `ICommandGroup`
-- `ICommandManager`
-- `ICommandTab`
-- `ICommandTabBox`
-- `IDSPBRMaterial`
-- `IDecal`
-- `IDimensionSensorData`
-- `IDisplayStateSetting`
-- `IDragArrowManipulator`
-- `IFaceDecalProperties`
-- `IFeatMgrView`
-- `IFlyoutGroup`
-- `IFrame`
-- `ILightDialog`
-- `IMBD3DPdfData`
-- `IMaterialVisualPropertiesData`
-- `IMessageBarDefinition`
-- `IModelView`
-- `IModelViewManager`
-- `IModelWindow`
-- `IMouse`
-- `IPackAndGo`
-- `IPlaneManipulator`
-- `IPrint3DDialog`
-- `IPropertyManagerPage2`
-- `IPropertyManagerPageActiveX`
-- `IPropertyManagerPageBitmap`
-- `IPropertyManagerPageBitmapButton`
-- `IPropertyManagerPageButton`
-- `IPropertyManagerPageCheckbox`
-- `IPropertyManagerPageComboBox`
-- `IPropertyManagerPageControl`
-- `IPropertyManagerPageGroup`
-- `IPropertyManagerPageLabel`
-- `IPropertyManagerPageListbox`
-- `IPropertyManagerPageNumberbox`
-- `IPropertyManagerPageOption`
-- `IPropertyManagerPageSelectionbox`
-- `IPropertyManagerPageSlider`
-- `IPropertyManagerPageTab`
-- `IPropertyManagerPageTextbox`
-- `IPropertyManagerPageWindowFromHandle`
-- `IRayTraceRenderer`
-- `IRayTraceRendererOptions`
-- `IRenamedDocumentReferences`
-- `IRenderMaterial`
-- `ISWPropertySheet`
-- `ISelectionSet`
-- `ISelectionSetFolder`
-- `ISelectionSetItem`
-- `ISensor`
-- `ISnapShot`
-- `IStatusBarPane`
-- `ISwHtmlInterface`
-- `ITaskpaneView`
-- `ITextAndCustomProperty`
-- `ITreeControlItem`
-- `ITriadManipulator`
-- `IUserNotificationDefinition`
-- `IUserProgressBar`
+- ISketch
+- ISketchArc
+- ISketchBlockDefinition
+- ISketchBlockInstance
+- ISketchContour
+- ISketchEllipse
+- ISketchHatch
+- ISketchLine
+- ISketchManager
+- ISketchParabola
+- ISketchPath
+- ISketchPoint
+- ISketchRegion
+- ISketchRelation
+- ISketchRelationManager
+- ISketchSegment
+- ISketchSlot
+- ISketchSpline
+- ISketchText
+- ISplineHandle
 
 ## Utility Interfaces
 
-- `IBSurfParamData`
-- `IBomTableSortData`
-- `IColorTable`
-- `ICurveParamData`
-- `ICustomPropertyManager`
-- `ICutListItem`
-- `ICutListSortOptions`
-- `IDiagnoseResult`
-- `IDisplayData`
-- `IDocumentSpecification`
-- `IEnvironment`
-- `IEquationMgr`
-- `IExportPdfData`
-- `IFaultEntity`
-- `IHoleDataTable`
-- `IHoleStandardsData`
-- `IImport3DInterconnectData`
-- `IImportDxfDwgData`
-- `IImportIgesData`
-- `IImportStepData`
-- `IManipulator`
-- `IMassProperty2`
-- `IMassPropertyOverrideOptions`
-- `IMathPoint`
-- `IMathTransform`
-- `IMathUtility`
-- `IMathVector`
-- `IMeasure`
-- `IPLMObjectSpecification`
-- `IPageSetup`
-- `IPrintSpecification`
-- `ISOLIDWORKS Design Checker`
-- `ISafeArrayUtility`
-- `ISaveTo3DExperienceOptions`
-- `IScanto3D`
-- `ISelectData`
-- `ISelectionMgr`
-- `ISlicingData`
-- `ISplineParamData`
-- `ISurfaceParameterizationData`
-- `ISwOLEObject`
-- `ITessellation`
-- `ITextFormat`
-- `ITexture`
-- `IUserUnit`
+- IBomTableSortData
+- IBSurfParamData
+- IColorTable
+- ICurveParamData
+- ICustomPropertyManager
+- ICutListItem
+- ICutListSortOptions
+- IDiagnoseResult
+- IDisplayData
+- IDocumentSpecification
+- IEnvironment
+- IEquationMgr
+- IExportPdfData
+- IFaultEntity
+- IHoleDataTable
+- IHoleStandardsData
+- IImport3DInterconnectData
+- IImportDxfDwgData
+- IImportIgesData
+- IImportStepData
+- IManipulator
+- IMassProperty2
+- IMassPropertyOverrideOptions
+- IMathPoint
+- IMathTransform
+- IMathUtility
+- IMathVector
+- IMeasure
+- IPageSetup
+- IPLMObjectSpecification
+- IPrintSpecification
+- ISafeArrayUtility
+- ISaveTo3DExperienceOptions
+- IScanto3D
+- ISelectData
+- ISelectionMgr
+- ISlicingData
+- ISOLIDWORKS Design Checker
+- ISplineParamData
+- ISurfaceParameterizationData
+- ISwOLEObject
+- ITessellation
+- ITextFormat
+- ITexture
+- IUserUnit
+
+## User-interface Interfaces
+
+- Appearances and Decals
+  - IAppearanceSetting
+  - IDecal
+  - IDSPBRMaterial
+  - IFaceDecalProperties
+  - IRayTraceRenderer
+  - IRayTraceRendererOptions
+  - IRenderMaterial
+
+- ICallout
+- CommandManager
+  - ICommandGroup
+  - ICommandManager
+  - ICommandTab
+  - ICommandTabBox
+  - IFlyoutGroup
+- IDisplayStateSetting
+- IDragArrowManipulator
+- IFeatMgrView
+- IFrame
+- ILightDialog
+- IMaterialVisualPropertiesData
+- IMessageBarDefinition
+- IModelView
+- IModelViewManager
+- IModelWindow
+- IMouse
+- IPackAndGo
+- IPlaneManipulator
+- IPrint3DDialog
+- PropertyManager
+  - IPropertyManagerPage2
+  - IPropertyManagerPageActiveX
+  - IPropertyManagerPageBitmap
+  - IPropertyManagerPageBitmapButton
+  - IPropertyManagerPageButton
+  - IPropertyManagerPageCheckbox
+  - IPropertyManagerPageComboBox
+  - IPropertyManagerPageControl
+  - IPropertyManagerPageGroup
+  - IPropertyManagerPageLabel
+  - IPropertyManagerPageListbox
+  - IPropertyManagerPageNumberbox
+  - IPropertyManagerPageOption
+  - IPropertyManagerPageSelectionbox
+  - IPropertyManagerPageSlider
+  - IPropertyManagerPageTab
+  - IPropertyManagerPageTextbox
+  - IPropertyManagerPageWindowFromHandle
+- IRenamedDocumentReferences
+- Selection Sets
+  - ISelectionSet
+  - ISelectionSetFolder
+  - ISelectionSetItem
+- Sensors
+  - IDimensionSensorData
+  - ISensor
+- ISnapShot
+- SOLIDWORKS MBD 3D PDF
+  - IMBD3DPdfData
+  - ITextAndCustomProperty
+- IStatusBarPane
+- ISwHtmlInterface
+- ISWPropertySheet
+- ITaskpaneView
+- ITreeControlItem
+- ITriadManipulator
+- IUserNotificationDefinition
+- IUserProgressBar
+
+## Custom Interfaces
+
+- IMessageBarHandler
+- IPropertyManagerPage2Handler9
+- ISW3DPrinter
+- IswCalloutHandler
+- ISwAddin
+- ISwAddinBroker
+- ISwColorContour1
+- ISwComFeature
+- ISwManipulatorHandler2
+- ISwPEClassFactory
+- ISwPEManager
+- ISwPEToken
+- ISwQuickTip
+- ISwScene
+- ISwUndoAPIHandler
+- IUserNotificationHandler

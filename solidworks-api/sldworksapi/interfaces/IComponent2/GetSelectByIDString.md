@@ -3,37 +3,10 @@ type: method
 interface: IComponent2
 member: GetSelectByIDString
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - selections
-related:
-  - IAssemblyDoc.GetComponentByName
-  - IAssemblyDoc.GetUnloadedComponentNames
-  - IComponent2.Name2
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - names
-  - name
-  - selective
-  - open
-  - getselectbyidstring
-  - component2
-  - select
-  - id
-  - string
-  - component
-  - selected
-  - entity
-  - vb
-  - net
-  - vba
+since_version: 2010 SP0
+categories: [assemblies, selections]
 ---
 
 # IComponent2.GetSelectByIDString
@@ -45,22 +18,23 @@ Gets the name of the component for possible use with IModelDocExtension::SelectB
 ```csharp
 System.String GetSelectByIDString()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of component
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Get Component Name from Selected Entity (VB.NET) (Get_Component_Name_From_Selected_Entity_Example_VBNET.htm)
-- Get Component Name From Selected Entity (VBA) (Get_Component_Name_From_Selected_Entity_Example_VB.htm)
-- Get Component Name from Selected Entity (C#) (Get_Component_Name_From_Selected_Entity_Example_CSharp.htm)
+- [Get Component Name from Selected Entity (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Component_Name_From_Selected_Entity_Example_VBNET.htm)
+- [Get Component Name From Selected Entity (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Component_Name_From_Selected_Entity_Example_VB.htm)
+- [Get Component Name from Selected Entity (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Component_Name_From_Selected_Entity_Example_CSharp.htm)
 
 ## See Also
 
 - `IAssemblyDoc.GetComponentByName`
-- `IAssemblyDoc.GetUnloadedComponentNames`
 - `IComponent2.Name2`
+- `IAssemblyDoc.GetUnloadedComponentNames`

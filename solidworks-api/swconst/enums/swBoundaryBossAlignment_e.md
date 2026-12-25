@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBoundaryBossAlignment_e
-description: Boundary feature alignments.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swBoundaryBossAlignment_e

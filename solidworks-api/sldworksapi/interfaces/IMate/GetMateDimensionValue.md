@@ -3,20 +3,10 @@ type: method
 interface: IMate
 member: GetMateDimensionValue
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getmatedimensionvalue
-  - imate
-  - mate
-  - dimension
-  - value
-  - object
+categories: [dimensions]
 ---
 
 # IMate.GetMateDimensionValue
@@ -28,10 +18,3 @@ Obsolete. Superseded by IMate2::DisplayDimension2.
 ```csharp
 System.Object GetMateDimensionValue()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

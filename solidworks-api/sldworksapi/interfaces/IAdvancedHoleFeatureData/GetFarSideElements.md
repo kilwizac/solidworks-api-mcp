@@ -3,25 +3,10 @@ type: method
 interface: IAdvancedHoleFeatureData
 member: GetFarSideElements
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IAdvancedHoleFeatureData.SetFarSideElements
-keywords:
-  - getfarsideelements
-  - iadvancedholefeaturedata
-  - advanced
-  - hole
-  - feature
-  - data
-  - far
-  - side
-  - elements
-  - object
+since_version: 2018 SP0
+categories: [features]
 ---
 
 # IAdvancedHoleFeatureData.GetFarSideElements
@@ -33,9 +18,6 @@ Gets the far side hole elements in this Advanced Hole.
 ```csharp
 System.Object GetFarSideElements()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,13 +25,15 @@ Array of far side hole elements
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IAdvancedHoleFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleFeatureData)
+- [IAdvancedHoleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleFeatureData.html)
 
 ## See Also
 

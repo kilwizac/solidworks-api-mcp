@@ -3,24 +3,11 @@ type: property
 interface: IFillPatternFeatureData
 member: PropagateVisualProperty
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - propagatevisualproperty
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - propagate
-  - visual
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFillPatternFeatureData.PropagateVisualProperty
@@ -32,10 +19,11 @@ Gets or sets whether to propagate visual properties (e.g., colors, textures, cos
 ```csharp
 System.Boolean PropagateVisualProperty {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to propagate visual properties, false to not
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

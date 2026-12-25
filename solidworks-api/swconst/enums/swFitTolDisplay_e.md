@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFitTolDisplay_e
-description: Fit tolerance display styles.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swFitTolDisplay_e

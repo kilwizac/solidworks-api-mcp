@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSummInfoField_e
-description: Summary information fields. Read-only.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swSummInfoField_e

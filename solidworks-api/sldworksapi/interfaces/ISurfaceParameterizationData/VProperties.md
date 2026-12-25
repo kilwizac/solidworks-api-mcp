@@ -3,26 +3,10 @@ type: property
 interface: ISurfaceParameterizationData
 member: VProperties
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISurfaceParameterizationData.VPropertyNumber
-keywords:
-  - vproperties
-  - isurfaceparameterizationdata
-  - surface
-  - parameterization
-  - data
-  - properties
-  - object
-  - spline
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -35,19 +19,20 @@ Gets the V parameterization properties.
 ```csharp
 System.Object VProperties {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of properties as defined in swParameterizationPropertyType_e
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Get B-Spline Surface Parameterization Data (C#) (Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm)
-- Get B-Spline Surface Parameterization Data (VB.NET) (Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm)
-- Get B-Spline Surface Parameterization Data (VBA) (Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm)
+- [Get B-Spline Surface Parameterization Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm)
+- [Get B-Spline Surface Parameterization Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm)
+- [Get B-Spline Surface Parameterization Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm)
 
 ## See Also
 

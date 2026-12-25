@@ -1,34 +1,31 @@
 ---
 type: interface
 interface: ISketchRelationManager
-inherits: null
-description: Provides access to all sketch relations.
-member_count: 10
 docset: sldworksapi
-categories:
-  - sketches
-common_members:
-  - AddRelation
-  - DeleteAllRelations
-  - DeleteRelation
-  - GetAllowedRelations
-  - GetRelations
-  - GetRelationsCount
-  - IAddRelation
-  - IGetAllowedRelations
+deprecated: false
+since_version: unknown
+categories: [sketches]
 ---
 
 # ISketchRelationManager
 
 Provides access to all sketch relations.
 
-## Common Members
+## Remarks
 
-- `AddRelation`
-- `DeleteAllRelations`
-- `DeleteRelation`
-- `GetAllowedRelations`
-- `GetRelations`
-- `GetRelationsCount`
-- `IAddRelation`
-- `IGetAllowedRelations`
+You can get the associated entities for each sketch relation and vice versa.
+
+## Examples
+
+- [Replace Sketch Relation (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Replace_Sketch_Relation_Example_VB.htm)
+- [Get Sketch Relations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Relations_Example_VB.htm)
+- [Get Sketch Relations (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Relations_Example_VBNET.htm)
+- [Get Sketch Relations (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Relations_Example_CSharp.htm)
+
+## See Also
+
+- `ISketchRelation`
+
+## Accessors
+
+- `ISketch.RelationManager`

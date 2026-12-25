@@ -3,23 +3,11 @@ type: property
 interface: IMathVector
 member: IArrayData
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMathVector.ArrayData
-keywords:
-  - iarraydata
-  - imathvector
-  - math
-  - vector
-  - array
-  - data
-  - double
-readonly: null
+since_version: 2001Plus SP0
+categories: [documents]
+readonly: false
 ---
 
 # IMathVector.IArrayData
@@ -31,13 +19,16 @@ Gets or sets the array of three doubles for this vector.
 ```csharp
 System.Double IArrayData {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-in-process, unmanaged C++: Pointerto an array of three doubles VBA, VB.NET, C#, and C++/CLI: Not supported
+- in-process, unmanaged C++: Pointerto an array of three doubles
+
+VBA, VB.NET, C#, and C++/CLI: Not supported
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

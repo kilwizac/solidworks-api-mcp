@@ -1,33 +1,22 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IStructureSystemSplitMember",
-    "member": "GetSplitReferences",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "getsplitreferences",
-      "istructuresystemsplitmember",
-      "structure",
-      "split",
-      "member",
-      "references",
-      "object"
-    ]
-  },
-  "title": "IStructureSystemSplitMember.GetSplitReferences",
-  "description": "Gets the entities used to split this structure system split member.",
-  "signature": "System.Object GetSplitReferences()",
-  "parameters": [],
-  "returns": "Array of one or more references, e.g.: IFace2 IRefPlane IFeature (i.e., another structure system member)",
-  "remarks": "This method is valid only if\nIStructureSystemSplitMember::MemberType\nis set to\nswStructureSplitMemberType_e\n.swStructureSplitMember_Reference.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IStructureSystemSplitMember",
+  "member": "GetSplitReferences",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IStructureSystemSplitMember.GetSplitReferences",
+ "description": "Gets the entities used to split this structure system split member.",
+ "signature": "System.Object GetSplitReferences()",
+ "parameters": [],
+ "returns": "Array of one or more references, e.g.:\n- IFace2\n- IRefPlane\n- IFeature (i.e., another structure system member)",
+ "remarks": "This method is valid only if IStructureSystemSplitMember::MemberType is set to swStructureSplitMemberType_e.swStructureSplitMember_Reference.",
+ "examples": [],
+ "related": []
 }

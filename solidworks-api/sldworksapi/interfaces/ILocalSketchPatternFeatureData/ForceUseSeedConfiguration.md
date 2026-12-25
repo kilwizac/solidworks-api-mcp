@@ -3,28 +3,11 @@ type: property
 interface: ILocalSketchPatternFeatureData
 member: ForceUseSeedConfiguration
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - forceuseseedconfiguration
-  - ilocalsketchpatternfeaturedata
-  - local
-  - sketch
-  - pattern
-  - feature
-  - data
-  - force
-  - use
-  - seed
-  - configuration
-  - boolean
-readonly: null
+since_version: 2021 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # ILocalSketchPatternFeatureData.ForceUseSeedConfiguration
@@ -36,10 +19,11 @@ Gets or sets whether to synchronize the configuration of pattern components with
 ```csharp
 System.Boolean ForceUseSeedConfiguration {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to use the seed component configuration for all pattern components, false to not
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later

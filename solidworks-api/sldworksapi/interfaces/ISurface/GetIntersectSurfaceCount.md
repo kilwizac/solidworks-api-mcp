@@ -3,27 +3,10 @@ type: method
 interface: ISurface
 member: GetIntersectSurfaceCount
 returns: System.Int32
-parameters:
-  -
-    name: OtherSurface
-    type: Surface
-    description: Other surface
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISurface.IIntersectSurface
-  - ISurface.IntersectSurface
-keywords:
-  - getintersectsurfacecount
-  - isurface
-  - surface
-  - intersect
-  - count
-  - other
-  - int32
+since_version: 2001Plus SP0
+categories: [documents]
 ---
 
 # ISurface.GetIntersectSurfaceCount
@@ -33,11 +16,9 @@ Gets the number of curves for a surface-surface intersection.
 ## Signature
 
 ```csharp
-System.Int32 GetIntersectSurfaceCount( 
-   Surface
-OtherSurface
-)
+System.Int32 GetIntersectSurfaceCount(Surface OtherSurface)
 ```
+
 ## Parameters
 
 - `OtherSurface` (Surface): Other surface
@@ -46,7 +27,11 @@ OtherSurface
 
 Number of curves
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
-- `ISurface.IIntersectSurface`
 - `ISurface.IntersectSurface`
+- `ISurface.IIntersectSurface`

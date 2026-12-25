@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swExcludeFromBOMError_e
-description: Result codes when setting whether to exclude a component from a bill of materials.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swExcludeFromBOMError_e

@@ -3,20 +3,10 @@ type: method
 interface: IEnumModelViews
 member: Reset
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - reset
-  - ienummodelviews
-  - model
-  - views
-  - void
+categories: [core, ui]
 ---
 
 # IEnumModelViews.Reset
@@ -28,13 +18,6 @@ Resets the sequence to the beginning of the model views enumeration.
 ```csharp
 void Reset()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 

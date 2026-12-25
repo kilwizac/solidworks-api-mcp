@@ -3,23 +3,10 @@ type: property
 interface: ICosmeticWeldBeadFolder
 member: TotalCost
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - totalcost
-  - icosmeticweldbeadfolder
-  - cosmetic
-  - weld
-  - bead
-  - folder
-  - total
-  - cost
-  - double
+since_version: 2013 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -32,14 +19,15 @@ Gets the total welding cost.
 ```csharp
 System.Double TotalCost {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Total welding cost
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## Examples
 
-- ICosmeticWeldBeadFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICosmeticWeldBeadFolder)
+- [ICosmeticWeldBeadFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFolder.html)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserPreferenceOption_e
-description: User-preference enumerators for customizing document-level annotation, dimension, table, and view-label drafting standards.
-member_count: 35
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 35
+categories: [constants]
 ---
 
 # swUserPreferenceOption_e
@@ -52,3 +49,12 @@ User-preference enumerators for customizing document-level annotation, dimension
 | `swDetailingTableAnnotation` |  | See System Options and Document Properties. |
 | `swDetailingWeldSymbol` |  | See System Options and Document Properties. |
 | `swDetailingWeldTable` |  | See System Options and Document Properties. |
+
+## Remarks
+
+Use with:
+- IModelDocExtension::GetUserPreferenceDouble and IModelDocExtension::SetUserPreferenceDouble
+- IModelDocExtension::GetUserPreferenceInteger and IModelDocExtension::SetUserPreferenceInteger
+- IModelDocExtension::GetUserPreferenceString and IModelDocExtension::SetUserPreferenceString
+- IModelDocExtension::GetUserPreferenceTextFormat and IModelDocExtension::SetUserPreferenceTextFormat
+- IModelDocExtension::GetUserPreferenceToggle and IModelDocExtension::SetUserPreferenceToggle

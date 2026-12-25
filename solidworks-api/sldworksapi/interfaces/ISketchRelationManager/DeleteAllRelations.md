@@ -3,24 +3,10 @@ type: method
 interface: ISketchRelationManager
 member: DeleteAllRelations
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchRelationManager.DeleteRelation
-keywords:
-  - relations
-  - deleteallrelations
-  - isketchrelationmanager
-  - sketch
-  - relation
-  - manager
-  - delete
-  - all
-  - boolean
+since_version: 2004 SP0
+categories: [sketches]
 ---
 
 # ISketchRelationManager.DeleteAllRelations
@@ -32,13 +18,14 @@ Deletes all of the logical sketch relations in the sketch.
 ```csharp
 System.Boolean DeleteAllRelations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if all of the logical sketch relations are deleted, false if not
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

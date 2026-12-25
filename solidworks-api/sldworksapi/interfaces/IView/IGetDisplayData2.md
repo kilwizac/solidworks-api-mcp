@@ -3,21 +3,10 @@ type: method
 interface: IView
 member: IGetDisplayData2
 returns: DisplayData
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - igetdisplaydata2
-  - iview
-  - view
-  - display
-  - data2
-  - data
+categories: [drawings, ui]
 ---
 
 # IView.IGetDisplayData2
@@ -29,10 +18,3 @@ Obsolete. Superseded by IView::GetDisplayData3 and IView::IGetDisplayData3.
 ```csharp
 DisplayData IGetDisplayData2()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

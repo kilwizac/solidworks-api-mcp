@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSystemColorsEnvelopes_e
-description: System envelope colors.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSystemColorsEnvelopes_e

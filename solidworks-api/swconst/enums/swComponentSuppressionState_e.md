@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swComponentSuppressionState_e
-description: States for component suppression.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swComponentSuppressionState_e

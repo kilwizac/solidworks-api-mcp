@@ -3,29 +3,11 @@ type: property
 interface: ISnapShot
 member: Name
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - name
-  - isnapshot
-  - snap
-  - shot
-  - string
-  - open
-  - assembly
-  - large
-  - design
-  - review
-  - mode
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2012 SP0
+categories: [ui]
+readonly: false
 ---
 
 # ISnapShot.Name
@@ -37,16 +19,25 @@ Gets or sets the name of this snapshot.
 ```csharp
 System.String Name {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Name of the snapshot - or - "" to give a default name of "Snap n " - or - "?" to open the Name Snapshot dialog box
+- Name of the snapshot
+
+- or -
+
+- "" to give a default name of "Snapn"
+
+- or -
+
+- "?" to open the Name Snapshot dialog box
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- Open Assembly in Large Design Review Mode (C#) (Open_Assembly_in_Large_Design_Review_Mode_Example_CSharp.htm)
-- Open Assembly in Large Design Review Mode (VB.NET) (Open_Assembly_in_Large_Design_Review_Mode_Example_VBNET.htm)
-- Open Assembly in Large Design Review Mode (VBA) (Open_Assembly_in_Large_Design_Review_Mode_Example_VB.htm)
+- [Open Assembly in Large Design Review Mode (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Open_Assembly_in_Large_Design_Review_Mode_Example_CSharp.htm)
+- [Open Assembly in Large Design Review Mode (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Open_Assembly_in_Large_Design_Review_Mode_Example_VBNET.htm)
+- [Open Assembly in Large Design Review Mode (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Open_Assembly_in_Large_Design_Review_Mode_Example_VB.htm)

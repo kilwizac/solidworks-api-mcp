@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTangentMagnitudeDirection_e
-description: Tangent magnitude directions.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swTangentMagnitudeDirection_e

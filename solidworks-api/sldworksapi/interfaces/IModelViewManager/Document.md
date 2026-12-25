@@ -3,25 +3,10 @@ type: property
 interface: IModelViewManager
 member: Document
 returns: ModelDoc2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - document
-  - model
-  - views
-  - see
-  - also
-  - imodelview
-  - imodelviewmanager
-  - interfaces
-  - view
-  - manager
-  - doc2
+since_version: 2003 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -34,10 +19,11 @@ Gets the document to which this model view belongs.
 ```csharp
 ModelDoc2 Document {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Document
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

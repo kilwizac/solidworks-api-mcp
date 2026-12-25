@@ -3,23 +3,11 @@ type: property
 interface: IUserUnit
 member: SignificantDigits
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related: []
-keywords:
-  - significantdigits
-  - iuserunit
-  - user
-  - unit
-  - significant
-  - digits
-  - int32
-readonly: null
+since_version: 2001 SP0
+categories: [documents, ui]
+readonly: false
 ---
 
 # IUserUnit.SignificantDigits
@@ -31,14 +19,15 @@ Gets the number of significant digits.
 ```csharp
 System.Int32 SignificantDigits {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of significant digits
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- IUserUnit (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit)
+- [IUserUnit](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit.html)

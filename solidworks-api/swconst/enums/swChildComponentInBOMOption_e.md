@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swChildComponentInBOMOption_e
-description: Child component display options in Bills of Materials (BOM) for assemblies and for parts that have weldment/sheet metal cut lists.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swChildComponentInBOMOption_e

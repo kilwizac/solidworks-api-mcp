@@ -3,27 +3,11 @@ type: property
 interface: IMirrorComponentFeatureData
 member: ComponentOrientationsAlignToSelection
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-  - selections
-related: []
-keywords:
-  - componentorientationsaligntoselection
-  - imirrorcomponentfeaturedata
-  - mirror
-  - component
-  - feature
-  - data
-  - orientations
-  - align
-  - selection
-  - object
-readonly: null
+since_version: 2020 SP0
+categories: [assemblies, features, selections]
+readonly: false
 ---
 
 # IMirrorComponentFeatureData.ComponentOrientationsAlignToSelection
@@ -35,9 +19,6 @@ Gets or sets the array of orientations for the components whose axes align to a 
 ```csharp
 System.Object ComponentOrientationsAlignToSelection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,10 +26,12 @@ Array of swMirrorComponentOrientation2_e values
 
 ## Remarks
 
-There is a one-to-one mapping between this array and
-IMirrorComponentFeatureData::ComponentsToInstanceAlignToSelection
-. If there are fewer elements in this array than are in IMirrorComponentFeatureData::ComponentsToInstanceAlignToSelection, then missing orientations default to swMirrorComponentOrientation2_e.swOrientation_MirroredX_MirroredY.
+There is a one-to-one mapping between this array and IMirrorComponentFeatureData::ComponentsToInstanceAlignToSelection. If there are fewer elements in this array than are in IMirrorComponentFeatureData::ComponentsToInstanceAlignToSelection, then missing orientations default to swMirrorComponentOrientation2_e.swOrientation_MirroredX_MirroredY.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- IMirrorComponentFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData)
+- [IMirrorComponentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData.html)

@@ -3,26 +3,10 @@ type: method
 interface: IModelDoc2
 member: GetAddToDB
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.SetAddToDB
-keywords:
-  - database
-  - solidworks
-  - getaddtodb
-  - imodeldoc2
-  - model
-  - doc2
-  - add
-  - db
-  - boolean
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.GetAddToDB
@@ -34,13 +18,14 @@ Gets whether entities are added directly to the SOLIDWORKS database.
 ```csharp
 System.Boolean GetAddToDB()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if currently adding items directly to the database, false otherwise
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

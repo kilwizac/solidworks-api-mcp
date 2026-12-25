@@ -3,30 +3,10 @@ type: method
 interface: IModelDocExtension
 member: DeleteDraftingStandard
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.CopyDraftingStandard
-  - IModelDocExtension.GetDraftingStandardNames
-  - IModelDocExtension.LoadDraftingStandard
-  - IModelDocExtension.RenameDraftingStandard
-  - IModelDocExtension.SaveDraftingStandard
-keywords:
-  - drafting
-  - standards
-  - deletedraftingstandard
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - delete
-  - standard
-  - boolean
+since_version: 2009 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.DeleteDraftingStandard
@@ -38,13 +18,14 @@ Delete the current custom drafting standard.
 ```csharp
 System.Boolean DeleteDraftingStandard()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the current custom drfting standard is deleted, false if not
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

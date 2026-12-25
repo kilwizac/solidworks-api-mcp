@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IThreadFeatureData",
-    "inherits": null,
-    "description": "Allows access to a thread feature.",
-    "member_count": 35,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "BlindDepth",
-      "Diameter",
-      "DiameterOverride",
-      "Edge",
-      "EndCondition",
-      "EndConditionOffset",
-      "EndConditionOffsetDistance"
-    ]
-  },
-  "title": "IThreadFeatureData",
-  "description": "Allows access to a thread feature.",
-  "common_members": [
-    "AccessSelections",
-    "BlindDepth",
-    "Diameter",
-    "DiameterOverride",
-    "Edge",
-    "EndCondition",
-    "EndConditionOffset",
-    "EndConditionOffsetDistance"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IThreadFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IThreadFeatureData",
+ "description": "Allows access to a thread feature.",
+ "remarks": "This interface:\n- Accesses the feature data for a thread created either inside a cylindrical hole or around a cylindrical rod.\n- Is functionally similar to the Thread PropertyManager in the SOLIDWORKS Design user interface.\n\nTo create a Thread feature, see Thread Features and ThreadFeatureData Objects.\n\nFor more information, see the Thread PropertyManager topic in the SOLIDWORKS Design user-interface help.",
+ "examples": [
+  {
+   "title": "Create a Thread Feature (VBA)",
+   "href": "Create_a_Thread_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Create a Thread Feature (VB.NET)",
+   "href": "Create_a_Thread_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create a Thread Feature (C#)",
+   "href": "Create_a_Thread_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.CreateFeature"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

@@ -3,29 +3,11 @@ type: property
 interface: IStructuralMemberGroup
 member: MergeArcSegmentBodies
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - mergearcsegmentbodies
-  - istructuralmembergroup
-  - structural
-  - member
-  - group
-  - merge
-  - arc
-  - segment
-  - bodies
-  - boolean
-  - adjacent
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2016 SP0
+categories: [features]
+readonly: false
 ---
 
 # IStructuralMemberGroup.MergeArcSegmentBodies
@@ -37,9 +19,6 @@ Gets or sets whether to merge arc segment bodies with adjacent bodies in this st
 ```csharp
 System.Boolean MergeArcSegmentBodies {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,8 +28,12 @@ True to merge arc segment bodies with adjacent bodies, false to not
 
 This property is valid for curved entities only. The arc segment and adjacent bodies must be tangent to merge.
 
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
 ## Examples
 
-- Merge Arc Segment Bodies With Adjacent Bodies (C#) (Merge_Arc_Segment_Bodies_With_Adjacent_Bodies_Example_CSharp.htm)
-- Merge Arc Segment Bodies With Adjacent Bodies (VB.NET) (Merge_Arc_Segment_Bodies_With_Adjacent_Bodies_Example_VBNET.htm)
-- Merge Arc Segment Bodies With Adjacent Bodies (VBA) (Merge_Arc_Segment_Bodies_With_Adjacent_Bodies_Example_VB.htm)
+- [Merge Arc Segment Bodies With Adjacent Bodies (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Merge_Arc_Segment_Bodies_With_Adjacent_Bodies_Example_CSharp.htm)
+- [Merge Arc Segment Bodies With Adjacent Bodies (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Merge_Arc_Segment_Bodies_With_Adjacent_Bodies_Example_VBNET.htm)
+- [Merge Arc Segment Bodies With Adjacent Bodies (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Merge_Arc_Segment_Bodies_With_Adjacent_Bodies_Example_VB.htm)

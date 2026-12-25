@@ -1,34 +1,34 @@
 ---
 type: interface
 interface: IHelixFeatureData
-inherits: null
-description: Allows access to a helix feature.
-member_count: 17
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AddLastRecord
-  - Clockwise
-  - DefinedBy
-  - DeleteRecord
-  - GetRegionParameterAtIndex
-  - Height
-  - InsertRecord
-  - Pitch
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IHelixFeatureData
 
 Allows access to a helix feature.
 
-## Common Members
+## Examples
 
-- `AddLastRecord`
-- `Clockwise`
-- `DefinedBy`
-- `DeleteRecord`
-- `GetRegionParameterAtIndex`
-- `Height`
-- `InsertRecord`
-- `Pitch`
+- [Change Pitch of Helix (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Pitch_of_Helix_Example_CSharp.htm)
+- [Change Pitch of Helix (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Pitch_of_Helix_Example_VBNET.htm)
+- [Change Pitch of Helix (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Pitch_of_Helix_Example_VB.htm)
+- [Create and Modify Variable-pitch Helix (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Variable-pitch_Helix_Example_CSharp.htm)
+- [Create and Modify Variable-pitch Helix (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Variable-pitch_Helix_Example_VBNET.htm)
+- [Create and Modify Variable-pitch Helix (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Variable-pitch_Helix_Example_VB.htm)
+
+## See Also
+
+- `IModelDoc2.InsertHelix`
+- `IFeatureManager.InsertVariablePitchHelix`
+- `IFeatureManager.AddVariablePitchHelixFirstPitchAndDiameter`
+- `IFeatureManager.AddVariablePitchHelixSegment`
+- `IFeatureManager.EndVariablePitchHelix`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

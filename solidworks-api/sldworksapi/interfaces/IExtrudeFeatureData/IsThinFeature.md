@@ -3,21 +3,10 @@ type: method
 interface: IExtrudeFeatureData
 member: IsThinFeature
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - isthinfeature
-  - iextrudefeaturedata
-  - extrude
-  - feature
-  - data
-  - thin
-  - boolean
+categories: [features]
 ---
 
 # IExtrudeFeatureData.IsThinFeature
@@ -29,10 +18,3 @@ Obsolete. Superseded by IExtrudeFeatureData2::IsThinFeature.
 ```csharp
 System.Boolean IsThinFeature()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

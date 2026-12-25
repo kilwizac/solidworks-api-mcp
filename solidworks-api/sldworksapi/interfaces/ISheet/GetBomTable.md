@@ -3,20 +3,10 @@ type: method
 interface: ISheet
 member: GetBomTable
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - getbomtable
-  - isheet
-  - sheet
-  - bom
-  - table
-  - object
+categories: [drawings]
 ---
 
 # ISheet.GetBomTable
@@ -28,10 +18,3 @@ Obsolete. Superseded by IView::GetBOMTable.
 ```csharp
 System.Object GetBomTable()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

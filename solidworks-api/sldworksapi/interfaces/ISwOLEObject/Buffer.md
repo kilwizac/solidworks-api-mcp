@@ -3,21 +3,10 @@ type: property
 interface: ISwOLEObject
 member: Buffer
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISwOLEObject.BufferSize
-  - ISwOLEObject.IGetBuffer
-keywords:
-  - buffer
-  - iswoleobject
-  - sw
-  - ole
-  - object
+since_version: 2006 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -30,15 +19,16 @@ Gets the data for this OLE object.
 ```csharp
 System.Object Buffer {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of buffer data
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## See Also
 
-- `ISwOLEObject.BufferSize`
 - `ISwOLEObject.IGetBuffer`
+- `ISwOLEObject.BufferSize`

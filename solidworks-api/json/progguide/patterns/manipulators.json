@@ -1,0 +1,18 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Manipulators",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Manipulators",
+ "body": "You can create a manipulator to use in your part and assembly documents.\n\nTypically to create a manipulator:\n1. Create the handler interface, ISwManipulatorHandler2, which your add-in application must implement. Your add-in application:\n  - Governs the behavior of the manipulator using the ISwManipulatorHandler2 methods.\n  - Provides any temporary graphics associated with the manipulator.\n  - Applies transforms.\n\n2. Create the IManipulator object using IModelViewManager::CreateManipulator.\n3. Use the IManipulator methods and properties to:\n  - Remove, show, and control the visibility of the manipulator in part or assembly documents.\n  - Create a specific manipulator using IManipulator::GetSpecificManipulator.\n\n4. Customize the size and appearance of the specific manipulator using the specific manipulator's methods and properties.",
+ "members": [
+  "ISwManipulatorHandler2",
+  "IManipulator",
+  "IModelViewManager.CreateManipulator",
+  "IManipulator.GetSpecificManipulator"
+ ],
+ "related": []
+}

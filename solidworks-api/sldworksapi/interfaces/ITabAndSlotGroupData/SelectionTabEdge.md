@@ -3,28 +3,11 @@ type: property
 interface: ITabAndSlotGroupData
 member: SelectionTabEdge
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-  - selections
-related:
-  - ITabAndSlotGroupData.TabFace
-  - ITabAndSlotGroupData.TabThickness
-keywords:
-  - selectiontabedge
-  - itabandslotgroupdata
-  - tab
-  - slot
-  - group
-  - data
-  - selection
-  - edge
-  - object
-readonly: null
+since_version: 2019 SP0
+categories: [features, geometry, selections]
+readonly: false
 ---
 
 # ITabAndSlotGroupData.SelectionTabEdge
@@ -36,13 +19,14 @@ Gets or sets the tab edge of this Tab and Slot group.
 ```csharp
 System.Object SelectionTabEdge {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IEdge
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## See Also
 

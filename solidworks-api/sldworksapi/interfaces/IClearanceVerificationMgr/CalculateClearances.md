@@ -3,22 +3,10 @@ type: method
 interface: IClearanceVerificationMgr
 member: CalculateClearances
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - calculateclearances
-  - iclearanceverificationmgr
-  - clearance
-  - verification
-  - mgr
-  - calculate
-  - clearances
-  - object
+since_version: 2024 SP1
+categories: [documents]
 ---
 
 # IClearanceVerificationMgr.CalculateClearances
@@ -30,14 +18,15 @@ Runs a clearance check of selected assembly components and/or faces.
 ```csharp
 System.Object CalculateClearances()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IClearanceResult s
+Array of IClearanceResults
+
+## Availability
+
+SOLIDWORKS 2024 SP1 and later
 
 ## Examples
 
-- IClearanceVerificationMgr (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr)
+- [IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)

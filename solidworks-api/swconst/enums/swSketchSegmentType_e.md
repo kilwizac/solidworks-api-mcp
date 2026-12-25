@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchSegmentType_e
-description: ISketchSegment::EqualSegment divide types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSketchSegmentType_e

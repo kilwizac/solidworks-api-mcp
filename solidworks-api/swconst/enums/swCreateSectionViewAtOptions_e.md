@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCreateSectionViewAtOptions_e
-description: Options that affect the section view that is created. Bitmask.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swCreateSectionViewAtOptions_e

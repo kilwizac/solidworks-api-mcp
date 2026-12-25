@@ -3,24 +3,11 @@ type: property
 interface: ISurfaceExtendFeatureData
 member: Vertex
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ISurfaceExtendFeatureData.IVertex
-keywords:
-  - vertex
-  - isurfaceextendfeaturedata
-  - surface
-  - extend
-  - feature
-  - data
-  - object
-readonly: null
+since_version: 2001Plus SP1
+categories: [features, geometry]
+readonly: false
 ---
 
 # ISurfaceExtendFeatureData.Vertex
@@ -32,9 +19,6 @@ Gets and sets the vertex for the end condition of this surface-extend feature.
 ```csharp
 System.Object Vertex {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,9 +26,11 @@ End-condition vertex
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## See Also
 

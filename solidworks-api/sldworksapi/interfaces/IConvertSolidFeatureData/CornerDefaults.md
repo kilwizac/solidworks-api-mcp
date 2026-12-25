@@ -3,24 +3,11 @@ type: property
 interface: IConvertSolidFeatureData
 member: CornerDefaults
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - cornerdefaults
-  - iconvertsolidfeaturedata
-  - convert
-  - solid
-  - feature
-  - data
-  - corner
-  - defaults
-  - int32
-readonly: null
+since_version: 2025 SP2
+categories: [features]
+readonly: false
 ---
 
 # IConvertSolidFeatureData.CornerDefaults
@@ -32,14 +19,15 @@ Gets or sets the sheet metal corner type in this convert solid feature.
 ```csharp
 System.Int32 CornerDefaults {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sheet metal corner type as defined by swSheetMetalOverlapTypes_e
 
+## Availability
+
+SOLIDWORKS 2025 SP2 and later
+
 ## Examples
 
-- IConvertSolidFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData)
+- [IConvertSolidFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData.html)

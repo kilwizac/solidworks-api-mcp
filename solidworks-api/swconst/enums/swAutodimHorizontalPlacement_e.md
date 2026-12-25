@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAutodimHorizontalPlacement_e
-description: Placements for the horizontal dimensions created by ISketch::AutoDimension2 and IDrawingDoc::AutoDimension.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swAutodimHorizontalPlacement_e

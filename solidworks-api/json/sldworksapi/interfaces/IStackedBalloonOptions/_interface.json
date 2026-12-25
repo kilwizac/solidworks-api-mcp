@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IStackedBalloonOptions",
-    "inherits": null,
-    "description": "Allows access to stacked balloon options.",
-    "member_count": 18,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "BalloonsPerLine",
-      "CustomSize",
-      "ItemNumberIncrement",
-      "ItemNumberStart",
-      "ItemOrder",
-      "Layername",
-      "LowerText",
-      "LowerTextContent"
-    ]
-  },
-  "title": "IStackedBalloonOptions",
-  "description": "Allows access to stacked balloon options.",
-  "common_members": [
-    "BalloonsPerLine",
-    "CustomSize",
-    "ItemNumberIncrement",
-    "ItemNumberStart",
-    "ItemOrder",
-    "Layername",
-    "LowerText",
-    "LowerTextContent"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IStackedBalloonOptions",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IStackedBalloonOptions",
+ "description": "Allows access to stacked balloon options.",
+ "remarks": "To create a stack of balloons:\n1. Select an item to create the first balloon in the stack.\n2. Call IModelDocExtension::CreateStackedBalloonOptions to create an IStackedBalloonOptions object.\n3. Set the properties on the IStackedBalloonOptions object.\n4. Pass the IStackedBalloonOptions object in a call to IModelDocExtension::InsertStackedBalloon2.\n5. Select one or more items to add to the stack.",
+ "examples": [
+  {
+   "title": "Insert BOM Table and Stacked Balloon (C#)",
+   "href": "Insert_BOM_Table_and_Stacked_Balloon_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert BOM Table and Stacked Balloon (VB.NET)",
+   "href": "Insert_BOM_Table_and_Stacked_Balloon_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert BOM Table and Stacked Balloon (VBA)",
+   "href": "Insert_BOM_Table_and_Stacked_Balloon_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IAutoBalloonOptions",
+  "IBalloonOptions",
+  "INote.MakeStackedBalloon"
+ ],
+ "accessors": [
+  "IModelDocExtension.CreateStackedBalloonOptions"
+ ]
 }

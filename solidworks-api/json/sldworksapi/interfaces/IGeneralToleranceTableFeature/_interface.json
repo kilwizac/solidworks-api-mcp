@@ -1,24 +1,35 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IGeneralToleranceTableFeature",
-    "inherits": null,
-    "description": "Allows access to the general tolerance table feature.",
-    "member_count": 2,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings",
-      "features"
-    ],
-    "common_members": [
-      "GetFeature",
-      "GetTableAnnotations"
-    ]
-  },
-  "title": "IGeneralToleranceTableFeature",
-  "description": "Allows access to the general tolerance table feature.",
-  "common_members": [
-    "GetFeature",
-    "GetTableAnnotations"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IGeneralToleranceTableFeature",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "drawings",
+   "features"
   ]
+ },
+ "title": "IGeneralToleranceTableFeature",
+ "description": "Allows access to the general tolerance table feature.",
+ "remarks": "You can access this object by calling:\n- ISelectionMgr::GetSelectedObject6 after selecting a general tolerance table feature in the Tables folder of the FeatureManager design tree\n\n- or -\n\n- IGeneralToleranceTableAnnotation::GeneralToleranceTableFeature",
+ "examples": [
+  {
+   "title": "Insert General Tolerance Table (VBA)",
+   "href": "Insert_General_Tolerance_Table_Example_VB.htm"
+  },
+  {
+   "title": "Insert General Tolerance Table (VB.NET)",
+   "href": "Insert_General_Tolerance_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert General Tolerance Table (C#)",
+   "href": "Insert_General_Tolerance_Table_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IGeneralTableFeature",
+  "IModelDocExtension.InsertGeneralToleranceTableAnnotation"
+ ],
+ "accessors": []
 }

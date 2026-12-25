@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerPageCursors_e
-description: PropertyManager page's cursor after a user makes a selection in the SOLIDWORKS graphics area.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPropertyManagerPageCursors_e

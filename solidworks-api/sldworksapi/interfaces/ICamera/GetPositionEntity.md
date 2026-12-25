@@ -3,40 +3,10 @@ type: method
 interface: ICamera
 member: GetPositionEntity
 returns: System.Object
-parameters:
-  -
-    name: Point
-    type: MathPoint
-    description: IMathPoint object indicating the camera position
-  -
-    name: PercentPosition
-    type: System.Double
-    description: Camera point distance along the entity
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.GetPosition
-  - ICamera.GetPositionCartesian
-  - ICamera.GetPositionSpherical
-  - ICamera.LockCameraPosition
-  - ICamera.PositionType
-  - ICamera.SetPositionCartesian
-  - ICamera.SetPositionEntity
-  - ICamera.SetPositionSpherical
-keywords:
-  - getpositionentity
-  - icamera
-  - camera
-  - position
-  - entity
-  - point
-  - math
-  - percent
-  - double
-  - object
+since_version: 2007 SP1
+categories: [features]
 ---
 
 # ICamera.GetPositionEntity
@@ -46,14 +16,9 @@ Gets the entity to which the camera is attached.
 ## Signature
 
 ```csharp
-System.Object GetPositionEntity( 
-   out MathPoint
-Point
-,
-   out System.Double
-PercentPosition
-)
+System.Object GetPositionEntity(out MathPoint Point, out System.Double PercentPosition)
 ```
+
 ## Parameters
 
 - `Point` (MathPoint): IMathPoint object indicating the camera position
@@ -62,6 +27,10 @@ PercentPosition
 ## Return Value
 
 Entity for the camera position
+
+## Availability
+
+SOLIDWORKS 2007 SP1 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swExplodeDirectionIndex_e
-description: Explode direction manipulator options when creating or editing an explode step.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swExplodeDirectionIndex_e

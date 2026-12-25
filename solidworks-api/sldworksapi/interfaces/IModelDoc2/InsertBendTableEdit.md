@@ -3,31 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertBendTableEdit
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.DeleteBendTable
-  - IModelDoc2.InsertBendTableNew
-  - IModelDoc2.InsertBendTableOpen
-keywords:
-  - bend
-  - table
-  - bends
-  - text
-  - file
-  - insertbendtableedit
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - edit
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.InsertBendTableEdit
@@ -39,16 +18,13 @@ Inserts a bend table and puts the bend table into its edit state.
 ```csharp
 void InsertBendTableEdit()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IModelDoc2.DeleteBendTable`
 - `IModelDoc2.InsertBendTableNew`
 - `IModelDoc2.InsertBendTableOpen`
+- `IModelDoc2.DeleteBendTable`

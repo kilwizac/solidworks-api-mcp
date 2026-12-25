@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBalloonStyle_e
-description: Balloon styles.
-member_count: 21
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 21
+categories: [constants]
 ---
 
 # swBalloonStyle_e

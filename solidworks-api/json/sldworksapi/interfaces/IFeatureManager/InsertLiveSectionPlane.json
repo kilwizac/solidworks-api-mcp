@@ -1,56 +1,30 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IFeatureManager",
-    "member": "InsertLiveSectionPlane",
-    "returns": "Feature",
-    "parameters": [
-      {
-        "name": "Type",
-        "type": "System.Int16",
-        "description": "Not used. Specify any integer value."
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IFeatureManager.MoveRotateLiveSectionPlane"
-    ],
-    "keywords": [
-      "live",
-      "section",
-      "planes",
-      "see",
-      "also",
-      "irefplane",
-      "insertlivesectionplane",
-      "ifeaturemanager",
-      "feature",
-      "manager",
-      "insert",
-      "plane",
-      "type",
-      "int16"
-    ]
-  },
-  "title": "IFeatureManager.InsertLiveSectionPlane",
-  "description": "Inserts a Live Section Plane using the selected plane or planar face.",
-  "signature": "Feature InsertLiveSectionPlane( \n   System.Int16\nType\n)",
-  "parameters": [
-    {
-      "name": "Type",
-      "type": "System.Int16",
-      "description": "Not used. Specify any integer value."
-    }
-  ],
+ "frontmatter": {
+  "type": "method",
+  "interface": "IFeatureManager",
+  "member": "InsertLiveSectionPlane",
   "returns": "Feature",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "IFeatureManager.MoveRotateLiveSectionPlane"
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IFeatureManager.InsertLiveSectionPlane",
+ "description": "Inserts a Live Section Plane using the selected plane or planar face.",
+ "signature": "Feature InsertLiveSectionPlane(System.Int16 Type)",
+ "parameters": [
+  {
+   "name": "Type",
+   "type": "System.Int16",
+   "description": "Not used. Specify any integer value."
+  }
+ ],
+ "returns": "Feature",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "IFeatureManager.MoveRotateLiveSectionPlane"
+ ]
 }

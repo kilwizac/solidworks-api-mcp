@@ -3,23 +3,10 @@ type: method
 interface: IPMIDatumData
 member: GetDatumTarget
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getdatumtarget
-  - ipmidatumdata
-  - ipmi
-  - datum
-  - data
-  - target
-  - object
-  - iannotation
-  - getpmidata
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIDatumData.GetDatumTarget
@@ -31,9 +18,6 @@ Gets the PMI datum target.
 ```csharp
 System.Object GetDatumTarget()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,12 +25,12 @@ IPMIDatumTarget
 
 ## Remarks
 
-This method is valid only if
-IPMIDatumData::GetDatumType
-returns
-swPMIDatumType_e
-.swPMIDatumType_DatumTarget.
+This method is valid only if IPMIDatumData::GetDatumType returns swPMIDatumType_e.swPMIDatumType_DatumTarget.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

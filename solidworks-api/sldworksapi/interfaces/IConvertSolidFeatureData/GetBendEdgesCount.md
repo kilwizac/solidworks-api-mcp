@@ -3,26 +3,10 @@ type: method
 interface: IConvertSolidFeatureData
 member: GetBendEdgesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IConvertSolidFeatureData.BendEdges
-keywords:
-  - getbendedgescount
-  - iconvertsolidfeaturedata
-  - convert
-  - solid
-  - feature
-  - data
-  - bend
-  - edges
-  - count
-  - int32
+since_version: 2025 SP2
+categories: [features, geometry]
 ---
 
 # IConvertSolidFeatureData.GetBendEdgesCount
@@ -34,17 +18,18 @@ Gets the number of bend edges in this convert solid feature.
 ```csharp
 System.Int32 GetBendEdgesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of bend edges
 
+## Availability
+
+SOLIDWORKS 2025 SP2 and later
+
 ## Examples
 
-- IConvertSolidFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData)
+- [IConvertSolidFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData.html)
 
 ## See Also
 

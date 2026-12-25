@@ -3,20 +3,10 @@ type: property
 interface: IAdvancedSaveAsOptions
 member: Description
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-related: []
-keywords:
-  - description
-  - iadvancedsaveasoptions
-  - advanced
-  - save
-  - options
-  - string
+since_version: 2020 SP2
+categories: [file-io]
 readonly: false
 ---
 
@@ -29,10 +19,11 @@ Adds a desciption of the save.
 ```csharp
 System.String Description {set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Description
+
+## Availability
+
+SOLIDWORKS 2020 SP2 and later

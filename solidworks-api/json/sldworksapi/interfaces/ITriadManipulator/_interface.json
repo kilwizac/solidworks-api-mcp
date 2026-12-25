@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ITriadManipulator",
-    "inherits": null,
-    "description": "Allows access to triad manipulators, which are:\nSimilar to the SOLIDWORKS triad.\nUsed to move and rotate assembly components, move/copy bodies, and so on.",
-    "member_count": 10,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Cursor",
-      "DoNotShow",
-      "Origin",
-      "PreviousDragPoint",
-      "SetColorRefAtIndex",
-      "UpdatePosition",
-      "UpdateScale",
-      "XAxis"
-    ]
-  },
-  "title": "ITriadManipulator",
-  "description": "Allows access to triad manipulators, which are:\nSimilar to the SOLIDWORKS triad.\nUsed to move and rotate assembly components, move/copy bodies, and so on.",
-  "common_members": [
-    "Cursor",
-    "DoNotShow",
-    "Origin",
-    "PreviousDragPoint",
-    "SetColorRefAtIndex",
-    "UpdatePosition",
-    "UpdateScale",
-    "XAxis"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ITriadManipulator",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "ITriadManipulator",
+ "description": "Allows access to triad manipulators, which are:\n- Similar to the SOLIDWORKS triad.\n- Used to move and rotate assembly components, move/copy bodies, and so on.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Triad Manipulator (VBA)",
+   "href": "Create_Triad_Manipulator_Example_VB.htm"
+  },
+  {
+   "title": "Create Triad Manipulator (VB.NET)",
+   "href": "Create_Triad_Manipulator_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Triad Manipulator (C#)",
+   "href": "Create_Triad_Manipulator_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IManipulator",
+  "IDragArrowManipulator"
+ ],
+ "accessors": [
+  "IManipulator.GetSpecificManipulator"
+ ]
 }

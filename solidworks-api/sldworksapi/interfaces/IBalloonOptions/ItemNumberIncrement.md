@@ -3,23 +3,11 @@ type: property
 interface: IBalloonOptions
 member: ItemNumberIncrement
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - itemnumberincrement
-  - iballoonoptions
-  - balloon
-  - options
-  - item
-  - number
-  - increment
-  - int32
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IBalloonOptions.ItemNumberIncrement
@@ -31,9 +19,6 @@ Gets and sets the item number increment.
 ```csharp
 System.Int32 ItemNumberIncrement {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,6 +28,10 @@ Item number increment
 
 See the SOLIDWORKS Help for additional details about balloons.
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- IBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBalloonOptions)
+- [IBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBalloonOptions.html)

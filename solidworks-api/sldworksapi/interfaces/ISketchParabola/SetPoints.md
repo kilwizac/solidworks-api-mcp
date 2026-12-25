@@ -3,74 +3,10 @@ type: method
 interface: ISketchParabola
 member: SetPoints
 returns: System.Boolean
-parameters:
-  -
-    name: CenterX
-    type: System.Double
-    description: x coordinate of center (focal) sketch point
-  -
-    name: CenterY
-    type: System.Double
-    description: y coordinate of center (focal) sketch point
-  -
-    name: CenterZ
-    type: System.Double
-    description: z coordinate of center (focal) sketch point
-  -
-    name: ApexX
-    type: System.Double
-    description: x coordinate of apex sketch point
-  -
-    name: ApexY
-    type: System.Double
-    description: y coordinate of apex sketch point
-  -
-    name: ApexZ
-    type: System.Double
-    description: z coordinate of apex sketch point
-  -
-    name: StartX
-    type: System.Double
-    description: x coordinate of start sketch point
-  -
-    name: StartY
-    type: System.Double
-    description: y coordinate of start sketch point
-  -
-    name: StartZ
-    type: System.Double
-    description: z coordinate of start sketch point
-  -
-    name: EndX
-    type: System.Double
-    description: x coordinate of end sketch point
-  -
-    name: EndY
-    type: System.Double
-    description: y coordinate of end sketch point
-  -
-    name: EndZ
-    type: System.Double
-    description: z coordinate of end sketch point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - points
-  - parabolas
-  - setpoints
-  - isketchparabola
-  - sketch
-  - parabola
-  - center
-  - double
-  - apex
-  - start
-  - end
-  - boolean
+since_version: 2007 SP5
+categories: [sketches]
 ---
 
 # ISketchParabola.SetPoints
@@ -80,44 +16,9 @@ Sets all four sketch points for a parabola.
 ## Signature
 
 ```csharp
-System.Boolean SetPoints( 
-   System.Double
-CenterX
-,
-   System.Double
-CenterY
-,
-   System.Double
-CenterZ
-,
-   System.Double
-ApexX
-,
-   System.Double
-ApexY
-,
-   System.Double
-ApexZ
-,
-   System.Double
-StartX
-,
-   System.Double
-StartY
-,
-   System.Double
-StartZ
-,
-   System.Double
-EndX
-,
-   System.Double
-EndY
-,
-   System.Double
-EndZ
-)
+System.Boolean SetPoints(System.Double CenterX, System.Double CenterY, System.Double CenterZ, System.Double ApexX, System.Double ApexY, System.Double ApexZ, System.Double StartX, System.Double StartY, System.Double StartZ, System.Double EndX, System.Double EndY, System.Double EndZ)
 ```
+
 ## Parameters
 
 - `CenterX` (System.Double): x coordinate of center (focal) sketch point
@@ -136,3 +37,7 @@ EndZ
 ## Return Value
 
 True if all four sketch points are set, false if not
+
+## Availability
+
+SOLIDWORKS 2007 SP5 and later

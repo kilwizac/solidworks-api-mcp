@@ -3,31 +3,11 @@ type: property
 interface: IStructuralMemberGroup
 member: ApplyCornerTreatment
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IStructuralMemberGroup.CornerTreatmentType
-  - IStructuralMemberGroup.MiterMergeCondition
-keywords:
-  - applycornertreatment
-  - istructuralmembergroup
-  - structural
-  - member
-  - group
-  - apply
-  - corner
-  - treatment
-  - boolean
-  - insert
-  - weldment
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2011 SP0
+categories: [features]
+readonly: false
 ---
 
 # IStructuralMemberGroup.ApplyCornerTreatment
@@ -39,19 +19,20 @@ Gets and sets whether or not to apply a corner treatment to this structural-memb
 ```csharp
 System.Boolean ApplyCornerTreatment {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to apply corner treatment, false to not
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Insert Structural Weldment (C#) (Insert_Structural_Weldment_Example_CSharp.htm)
-- Insert Structural Weldment (VB.NET) (Insert_Structural_Weldment_Example_VBNET.htm)
-- Insert Structural Weldment (VBA) (Insert_Structural_Weldment_Example_VB.htm)
+- [Insert Structural Weldment (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Structural_Weldment_Example_CSharp.htm)
+- [Insert Structural Weldment (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Structural_Weldment_Example_VBNET.htm)
+- [Insert Structural Weldment (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Structural_Weldment_Example_VB.htm)
 
 ## See Also
 

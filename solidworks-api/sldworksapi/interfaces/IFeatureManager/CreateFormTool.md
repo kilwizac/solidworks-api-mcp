@@ -3,21 +3,10 @@ type: method
 interface: IFeatureManager
 member: CreateFormTool
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - createformtool
-  - ifeaturemanager
-  - feature
-  - manager
-  - create
-  - form
-  - tool
+since_version: 2006 SP0
+categories: [features]
 ---
 
 # IFeatureManager.CreateFormTool
@@ -29,9 +18,6 @@ Obsolete. Superseded by IFeatureManager::CreateFormTool2.
 ```csharp
 Feature CreateFormTool()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,6 +25,8 @@ Pointer to the IFeature object
 
 ## Remarks
 
-To insert a forming tool from the Design Library, call
-IFeatureManager::InsertFormToolFeature
-.
+To insert a forming tool from the Design Library, call IFeatureManager::InsertFormToolFeature.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

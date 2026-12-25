@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSFLaySym_e
-description: Values for direction of lay types.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swSFLaySym_e

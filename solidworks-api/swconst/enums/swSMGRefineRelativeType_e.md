@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSMGRefineRelativeType_e
-description: SMG export relative refinement types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSMGRefineRelativeType_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFaceCoincidentResult_e
-description: Face coincidence results.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swFaceCoincidentResult_e

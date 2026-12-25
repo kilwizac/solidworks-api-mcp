@@ -3,44 +3,11 @@ type: property
 interface: IModelViewManager
 member: ActiveFeatureManagerTabIndex
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - ui
-related:
-  - DAssemblyDocEvents_FeatureManagerTabActivatedNotifyEventHandler
-  - DAssemblyDocEvents_FeatureManagerTabActivatedPreNotifyEventHandler
-  - DDrawingDocEvents_FeatureManagerTabActivatedNotifyEventHandler
-  - DDrawingDocEvents_FeatureManagerTabActivatedPreNotifyEventHandler
-  - DPartDocEvents_FeatureManagerTabActivatedNotifyEventHandler
-  - DPartDocEvents_FeatureManagerTabActivatedPreNotifyEventHandler
-  - IModelViewManager.FeatureManagerTabsVisible
-  - IModelViewManager.GetConfigurationManagerTabIndex
-  - IModelViewManager.GetDimXpertManagerTabIndex
-  - IModelViewManager.GetDisplayManagerTabIndex
-  - IModelViewManager.GetFeatureManagerTabs
-  - IModelViewManager.GetFeatureManagerTreeTabIndex
-  - IModelViewManager.GetPropertyManagerTabIndex
-keywords:
-  - manager
-  - pane
-  - activefeaturemanagertabindex
-  - imodelviewmanager
-  - model
-  - view
-  - active
-  - feature
-  - tab
-  - index
-  - int32
-  - change
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2017 SP0
+categories: [features, ui]
+readonly: false
 ---
 
 # IModelViewManager.ActiveFeatureManagerTabIndex
@@ -52,28 +19,23 @@ Gets or sets the index of the active tab in the Manager Pane.
 ```csharp
 System.Int32 ActiveFeatureManagerTabIndex {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Index of the active tab in the Manager Pane
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## Examples
 
-- Change Active Tab in Manager Pane (C#) (Change_Active_Tab_in_Manager_Pane_Example_CSharp.htm)
-- Change Active Tab in Manager Pane (VB.NET) (Change_Active_Tab_in_Manager_Pane_Example_VBNET.htm)
-- Change Active Tab in Manager Pane (VBA) (Change_Active_Tab_in_Manager_Pane_Example_VB.htm)
+- [Change Active Tab in Manager Pane (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Active_Tab_in_Manager_Pane_Example_CSharp.htm)
+- [Change Active Tab in Manager Pane (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Active_Tab_in_Manager_Pane_Example_VBNET.htm)
+- [Change Active Tab in Manager Pane (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Active_Tab_in_Manager_Pane_Example_VB.htm)
 
 ## See Also
 
-- `DAssemblyDocEvents_FeatureManagerTabActivatedNotifyEventHandler`
-- `DAssemblyDocEvents_FeatureManagerTabActivatedPreNotifyEventHandler`
-- `DDrawingDocEvents_FeatureManagerTabActivatedNotifyEventHandler`
-- `DDrawingDocEvents_FeatureManagerTabActivatedPreNotifyEventHandler`
-- `DPartDocEvents_FeatureManagerTabActivatedNotifyEventHandler`
-- `DPartDocEvents_FeatureManagerTabActivatedPreNotifyEventHandler`
 - `IModelViewManager.FeatureManagerTabsVisible`
 - `IModelViewManager.GetConfigurationManagerTabIndex`
 - `IModelViewManager.GetDimXpertManagerTabIndex`
@@ -81,3 +43,9 @@ Index of the active tab in the Manager Pane
 - `IModelViewManager.GetFeatureManagerTabs`
 - `IModelViewManager.GetFeatureManagerTreeTabIndex`
 - `IModelViewManager.GetPropertyManagerTabIndex`
+- `DAssemblyDocEvents_FeatureManagerTabActivatedNotifyEventHandler`
+- `DAssemblyDocEvents_FeatureManagerTabActivatedPreNotifyEventHandler`
+- `DDrawingDocEvents_FeatureManagerTabActivatedNotifyEventHandler`
+- `DDrawingDocEvents_FeatureManagerTabActivatedPreNotifyEventHandler`
+- `DPartDocEvents_FeatureManagerTabActivatedNotifyEventHandler`
+- `DPartDocEvents_FeatureManagerTabActivatedPreNotifyEventHandler`

@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMiterFlangeFeatureData",
-    "inherits": null,
-    "description": "Allows access to a miter flange feature.",
-    "member_count": 24,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "BendRadius",
-      "Edges",
-      "EndOffset",
-      "GapDistance",
-      "GetCustomBendAllowance",
-      "IAccessSelections",
-      "IAccessSelections2"
-    ]
-  },
-  "title": "IMiterFlangeFeatureData",
-  "description": "Allows access to a miter flange feature.",
-  "common_members": [
-    "AccessSelections",
-    "BendRadius",
-    "Edges",
-    "EndOffset",
-    "GapDistance",
-    "GetCustomBendAllowance",
-    "IAccessSelections",
-    "IAccessSelections2"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMiterFlangeFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IMiterFlangeFeatureData",
+ "description": "Allows access to a miter flange feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get All Sheet Metal Feature Data (VBA)",
+   "href": "Get_All_Sheet_Metal_Feature_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get All Sheet Metal Feature Data (VB.NET)",
+   "href": "Get_All_Sheet_Metal_Feature_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get All Sheet Metal Feature Data (C#)",
+   "href": "Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertSheetMetalMiterFlange",
+  "ISheetMetalFeatureData"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

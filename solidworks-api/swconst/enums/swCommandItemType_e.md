@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCommandItemType_e
-description: Types of command items. Bitmask.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCommandItemType_e

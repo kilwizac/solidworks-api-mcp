@@ -3,19 +3,10 @@ type: method
 interface: ISketch
 member: GetPolylines
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getpolylines
-  - isketch
-  - sketch
-  - polylines
-  - object
+categories: [sketches]
 ---
 
 # ISketch.GetPolylines
@@ -27,10 +18,3 @@ Not implemented.
 ```csharp
 System.Object GetPolylines()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

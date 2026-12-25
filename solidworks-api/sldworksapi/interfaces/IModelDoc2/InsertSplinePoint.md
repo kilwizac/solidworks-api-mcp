@@ -3,43 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertSplinePoint
 returns: void
-parameters:
-  -
-    name: X
-    type: System.Double
-    description: X coordinate of spline point
-  -
-    name: Y
-    type: System.Double
-    description: Y coordinate of spline point
-  -
-    name: Z
-    type: System.Double
-    description: Z coordinate of spline point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.CreateSpline
-keywords:
-  - points
-  - spline
-  - splines
-  - insertsplinepoint
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - point
-  - double
-  - void
-  - vba
-  - vb
-  - net
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.InsertSplinePoint
@@ -49,32 +16,24 @@ Inserts a spline point.
 ## Signature
 
 ```csharp
-void InsertSplinePoint( 
-   System.Double
-X
-,
-   System.Double
-Y
-,
-   System.Double
-Z
-)
+void InsertSplinePoint(System.Double X, System.Double Y, System.Double Z)
 ```
+
 ## Parameters
 
 - `X` (System.Double): X coordinate of spline point
 - `Y` (System.Double): Y coordinate of spline point
 - `Z` (System.Double): Z coordinate of spline point
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Insert Spline Point (VBA) (Insert_Spline_Point_Example_VB.htm)
-- Insert Spline Point (VB.NET) (Insert_Spline_Point_Example_VBNET.htm)
-- Insert Spline Point (C#) (Insert_Spline_Point_Example_CSharp.htm)
+- [Insert Spline Point (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Spline_Point_Example_VB.htm)
+- [Insert Spline Point (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Spline_Point_Example_VBNET.htm)
+- [Insert Spline Point (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Spline_Point_Example_CSharp.htm)
 
 ## See Also
 

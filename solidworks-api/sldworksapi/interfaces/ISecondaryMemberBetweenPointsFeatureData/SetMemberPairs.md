@@ -3,29 +3,10 @@ type: method
 interface: ISecondaryMemberBetweenPointsFeatureData
 member: SetMemberPairs
 returns: System.Boolean
-parameters:
-  -
-    name: Pairs
-    type: System.Object
-    description: Array of IStructureSystemMemberFeatureData s
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - setmemberpairs
-  - isecondarymemberbetweenpointsfeaturedata
-  - secondary
-  - member
-  - between
-  - points
-  - feature
-  - data
-  - pairs
-  - object
-  - boolean
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # ISecondaryMemberBetweenPointsFeatureData.SetMemberPairs
@@ -35,14 +16,12 @@ Sets the primary structure system members that pair together to create this seco
 ## Signature
 
 ```csharp
-System.Boolean SetMemberPairs( 
-   System.Object
-Pairs
-)
+System.Boolean SetMemberPairs(System.Object Pairs)
 ```
+
 ## Parameters
 
-- `Pairs` (System.Object): Array of IStructureSystemMemberFeatureData s
+- `Pairs` (System.Object): Array of IStructureSystemMemberFeatureDatas
 
 ## Return Value
 
@@ -52,6 +31,10 @@ True if member pairs successfully set, false if not
 
 During editing, Pairs can contain only two objects.
 
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
 ## Examples
 
-- ISecondaryMemberBetweenPointsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData)
+- [ISecondaryMemberBetweenPointsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html)

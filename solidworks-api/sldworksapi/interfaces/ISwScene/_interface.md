@@ -1,34 +1,30 @@
 ---
 type: interface
 interface: ISwScene
-inherits: null
-description: Allows access to the scene of a model.
-member_count: 35
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - AccurateEnvLighting
-  - AddOrEditFloorAppearance
-  - AspectRatio
-  - BackgroundBottomGradientColor
-  - BackgroundBrightness
-  - BackgroundEnvImage
-  - BackgroundImage
-  - BackgroundTopGradientColor
+deprecated: false
+since_version: 2015 SP0
+categories: [documents]
 ---
 
 # ISwScene
 
 Allows access to the scene of a model.
 
-## Common Members
+## Remarks
 
-- `AccurateEnvLighting`
-- `AddOrEditFloorAppearance`
-- `AspectRatio`
-- `BackgroundBottomGradientColor`
-- `BackgroundBrightness`
-- `BackgroundEnvImage`
-- `BackgroundImage`
-- `BackgroundTopGradientColor`
+Call IModelView::GraphicsRedraw to repaint the graphics area after changing any scene.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
+## Examples
+
+- [Get and Set Scene Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Scene_Properties_Example_VB.htm)
+- [Get and Set Scene Properties (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Scene_Properties_Example_VBNET.htm)
+- [Get and Set Scene Properties (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Scene_Properties_Example_CSharp.htm)
+
+## Accessors
+
+- `IConfiguration.GetScene`

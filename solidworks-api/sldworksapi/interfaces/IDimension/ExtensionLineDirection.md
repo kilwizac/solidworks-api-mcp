@@ -3,29 +3,11 @@ type: property
 interface: IDimension
 member: ExtensionLineDirection
 returns: MathVector
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-related:
-  - IDimension.DimensionLineDirection
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - extension
-  - lines
-  - extensionlinedirection
-  - line
-  - direction
-  - math
-  - vector
-  - vba
-readonly: null
+since_version: 2004 SP0
+categories: [dimensions, documents]
+readonly: false
 ---
 
 # IDimension.ExtensionLineDirection
@@ -37,9 +19,6 @@ Gets or sets the direction of the extension line.
 ```csharp
 MathVector ExtensionLineDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,13 +26,15 @@ Pointer to the IMathVector object
 
 ## Remarks
 
-This method only supports feature dimensions. Additionally, it returns non-0 vector for feature dimensions (
-IDimension::GetFeatureOwner
-) and 0 vector for radial and chamfer dimensions.
+This method only supports feature dimensions. Additionally, it returns non-0 vector for feature dimensions (IDimension::GetFeatureOwner) and 0 vector for radial and chamfer dimensions.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- Get Extension Line Direction (VBA) (Get_Extension_Line_Direction_Example_VB.htm)
+- [Get Extension Line Direction (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Extension_Line_Direction_Example_VB.htm)
 
 ## See Also
 

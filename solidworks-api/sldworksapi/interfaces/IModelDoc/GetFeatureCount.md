@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: GetFeatureCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getfeaturecount
-  - imodeldoc
-  - model
-  - doc
-  - feature
-  - count
-  - int32
+categories: [features]
 ---
 
 # IModelDoc.GetFeatureCount
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::GetFeatureCount.
 ```csharp
 System.Int32 GetFeatureCount()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

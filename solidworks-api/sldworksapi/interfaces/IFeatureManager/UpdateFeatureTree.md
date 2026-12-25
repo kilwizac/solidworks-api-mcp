@@ -3,37 +3,10 @@ type: method
 interface: IFeatureManager
 member: UpdateFeatureTree
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeatureManager.EnableFeatureTree
-  - IFeatureManager.EnableFeatureTreeWindow
-keywords:
-  - featuremanager
-  - design
-  - tree
-  - see
-  - also
-  - ifeaturemanager
-  - ifeatmgrview
-  - interfaces
-  - update
-  - rebuild
-  - updatefeaturetree
-  - feature
-  - manager
-  - void
-  - turn
-  - lights
-  - vba
-  - comments
-  - folder
-  - vb
-  - net
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IFeatureManager.UpdateFeatureTree
@@ -45,21 +18,18 @@ Updates the FeatureManager design tree.
 ```csharp
 void UpdateFeatureTree()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- Turn Lights On (VBA) (Turn_Lights_On_Example_VB.htm)
-- Update FeatureManager Design Tree (VBA) (Update_FeatureManager_Design_Tree_Example_VB.htm)
-- Get Comments in Comments Folder (C#) (Get_Comments_in_Comments_Folder_Example_CSharp.htm)
-- Get Comments in Comments Folder (VB.NET) (Get_Comments_in_Comments_Folder_Example_VBNET.htm)
-- Get Comments in Comments Folder (VBA) (Get_Comments_in_Comments_Folder_Example_VB.htm)
+- [Turn Lights On (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Turn_Lights_On_Example_VB.htm)
+- [Update FeatureManager Design Tree (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Update_FeatureManager_Design_Tree_Example_VB.htm)
+- [Get Comments in Comments Folder (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Comments_in_Comments_Folder_Example_CSharp.htm)
+- [Get Comments in Comments Folder (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Comments_in_Comments_Folder_Example_VBNET.htm)
+- [Get Comments in Comments Folder (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Comments_in_Comments_Folder_Example_VB.htm)
 
 ## See Also
 

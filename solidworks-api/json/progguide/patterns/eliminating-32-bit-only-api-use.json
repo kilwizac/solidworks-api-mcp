@@ -1,0 +1,33 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Eliminating 32-bit only API use",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Eliminating 32-bit only API use",
+ "body": "Several older SOLIDWORKS APIs were implemented to pass 32-bit pointers and handles. These APIs can no longer be used safely with 64-bit editions of SOLIDWORKS. Since SOLIDWORKS has only been available as a 64-bit application since SOLODWORKS 2016, any use of these APIs in current applications is inherently unsafe.\n\nSince these APIs are passing 64-bit pointers and handles as 32-bit integers, there is a risk that the pointer/handle will be truncated silently. This may not cause an immediate exception, however, an exception may occur unexpectedly sometime later when the truncated pointer/handle is used. Such exceptions are notoriously difficult to reproduce and diagnose.\n\nAll application authors should review their source code to replace calls to the following 32-bit only APIs with their 64-bit safe counterparts.\n\n## Obsolete 32-bit only APIs and their 64-bit safe counterparts\n\n| Obsolete 32-bit API | 64-bit safe API |\n|---|---|\n| IFeatMgrView::GetFeatMgrViewWnd | IFeatMgrView::GetFeatMgrViewWndx64 |\n| IFrame::GetHWnd | IFrame::GetHWndx64 |\n| IFrame::GetMenu | IFrame::GetMenux64 |\n| IModelDoc2::InsertSketchPictureData | IModelDoc2::InsertSketchPictureDatax64 |\n| IModelDoc/IModelDoc2::ActivateFeatureMgrView | IModelDocExtension::ActivateFeatureMgrViewx64 |\n| IModelDoc/IModelDoc2::AddFeatureMgrView; IModelDoc/IModelDoc2::AddFeatureMgrView2; IModelDoc/IModelDoc2::AddFeatureMgrView3 | IModelDocExtension::AddFeatureMgrView3 |\n| IModelDoc/IModelDoc2::DeActivateFeatureMgrView | IModelDocExtension::DeActivateFeatureMgrViewx64 |\n| IModelDoc/IModelDoc2::DeleteFeatureMgrView | IModelDocExtension::DeleteFeatureMgrViewx64 |\n| IModelDoc2::GetSceneBkgDIB | IModelDocExtension::GetSceneBkgDIBx64 |\n| IModelDoc2::SetSceneBkgDIB | IModelDocExtension::SetSceneBkgDIBx64 |\n| IModelView::GetViewDIB | IModelView::GetViewDIBx64 |\n| IModelView::GetViewHWnd | IModelView::GetViewHWndx64 |\n| IModelViewManager::CreateFeatureMgrWindowFromHandle | IModelViewManager::CreateFeatureMgrWindowFromHandlex64 |\n| IModelViewManager::DisplayWindowFromHandle | IModelViewManager::DisplayWindowFromHandlex64 |\n| IModelViewManager::GetFeatureMgrViewHWnd | IModelViewManager::GetFeatureMgrViewHWndx64 |\n| IModelWindow::HWnd | IModelWindow::HWndx64 |\n| IPropertyManagerPage2::SetTitleBitmap | IPropertyManagerPage2::SetTitleBitmapx64 |\n| IPropertyManagerPageBitmapButton::SetBitmaps | IPropertyManagerPageBitmapButton::SetBitmapsx64 |\n| IPropertyManagerPageWindowFromHandle::SetWindowHandle | IPropertyManagerPageWindowFromHandle::SetWindowHandlex64 |\n| ISldWorks::PostMessageToApplication | ISldWorks::PostMessageToApplicationx64 |\n| ISldWorks::PreviewDoc | ISldWorks::PreviewDocx64 |\n| ISWPropertySheet::AddPage | ISWPropertySheet::AddPage |\n| ITaskPaneView::DisplayWindowFromHandle | ITaskPaneView::DisplayWindowFromHandle |",
+ "members": [
+  "IFeatMgrView.GetFeatMgrViewWndx64",
+  "IFrame.GetMenux64",
+  "IModelDocExtension.ActivateFeatureMgrViewx64",
+  "IModelDocExtension.AddFeatureMgrView3x64",
+  "IModelDocExtension.DeleteFeatureMgrViewx64",
+  "IModelDocExtension.GetSceneBkgDIBx64",
+  "IModelDocExtension.SetSceneBkgDIBx64",
+  "IModelView.GetViewHWndx64",
+  "IModelViewManager.CreateFeatureMgrWindowFromHandlex64",
+  "IModelViewManager.DisplayWindowFromHandlex64",
+  "IModelViewManager.GetFeatureMgrViewHWndx64",
+  "IModelWindow.HWndx64",
+  "IPropertyManagerPage2.SetTitleBitmapx64",
+  "IPropertyManagerPageBitmapButton.SetBitmapsx64",
+  "IPropertyManagerPageWindowFromHandle.SetWindowHandlex64",
+  "ISldWorks.PostMessageToApplicationx64",
+  "ISldWorks.PreviewDocx64",
+  "ISWPropertySheet.AddPagex64",
+  "ITaskpaneView.DisplayWindowFromHandlex64"
+ ],
+ "related": []
+}

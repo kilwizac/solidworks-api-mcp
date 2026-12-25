@@ -3,23 +3,11 @@ type: property
 interface: IMate2
 member: Flipped
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IMate2.CanBeFlipped
-  - IMate2.Type
-keywords:
-  - flip
-  - mates
-  - flipped
-  - imate2
-  - mate2
-  - boolean
-readonly: null
+since_version: 2004 SP4
+categories: [assemblies]
+readonly: false
 ---
 
 # IMate2.Flipped
@@ -31,13 +19,14 @@ Gets or sets whether to flip the distance or angle mate.
 ```csharp
 System.Boolean Flipped {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to flip the mate, false to not
+
+## Availability
+
+SOLIDWORKS 2004 SP4 and later
 
 ## See Also
 

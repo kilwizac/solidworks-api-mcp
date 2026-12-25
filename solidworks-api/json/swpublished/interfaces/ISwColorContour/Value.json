@@ -1,0 +1,43 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwColorContour",
+  "member": "Value",
+  "returns": "System.Int32",
+  "docset": "swpublished",
+  "deprecated": true,
+  "since_version": "2004 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwColorContour.Value",
+ "description": "Obsolete. Superseded by ISwColorContour1::Value.",
+ "signature": "System.Int32 Value(System.Object face, ref System.Single vertexCoords, ref System.Single normalCoords, out System.Double Value)",
+ "parameters": [
+  {
+   "name": "face",
+   "type": "System.Object",
+   "description": "Face on the model"
+  },
+  {
+   "name": "vertexCoords",
+   "type": "System.Single",
+   "description": "Array of vertex coordinates (x, y, z) to which to color"
+  },
+  {
+   "name": "normalCoords",
+   "type": "System.Single",
+   "description": "Array of normal coordinates (x, y, z) to which to color"
+  },
+  {
+   "name": "Value",
+   "type": "System.Double",
+   "description": "Value defined by the add-in to display"
+  }
+ ],
+ "returns": "COLORREF value that represents value",
+ "remarks": "",
+ "examples": [],
+ "related": []
+}

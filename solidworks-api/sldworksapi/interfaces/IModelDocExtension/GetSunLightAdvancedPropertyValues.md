@@ -1,63 +1,12 @@
 ---
-type: property
+type: method
 interface: IModelDocExtension
 member: GetSunLightAdvancedPropertyValues
 returns: System.Boolean
-parameters:
-  -
-    name: Haze
-    type: System.Double
-    description: 0.0 <= Haze setting < = 1.0
-  -
-    name: SunDiameter
-    type: System.Double
-    description: 0.01 < = sun diameter visible in the scene <= 21474836.47
-  -
-    name: GroundAlbedo
-    type: System.Int32
-    description: RGB color reflected from the ground upwards
-  -
-    name: SkyGamma
-    type: System.Double
-    description: 0.1 <= visible sky Output Gamma <= 100.0
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.GetSunLightSourcePropertyValues
-  - IModelDocExtension.SetSunLightAdvancedPropertyValues
-  - IModelDocExtension.SunLightInformation
-  - IModelDocExtension.UpdateSunLight
-keywords:
-  - lighting
-  - advanced
-  - properties
-  - getsunlightadvancedpropertyvalues
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - sun
-  - light
-  - values
-  - haze
-  - double
-  - diameter
-  - ground
-  - albedo
-  - int32
-  - sky
-  - gamma
-  - boolean
-  - sunlight
-  - source
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2015 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetSunLightAdvancedPropertyValues
@@ -67,20 +16,9 @@ Gets the specified sunlight advanced properties.
 ## Signature
 
 ```csharp
-System.Boolean GetSunLightAdvancedPropertyValues( 
-   out System.Double
-Haze
-,
-   out System.Double
-SunDiameter
-,
-   out System.Int32
-GroundAlbedo
-,
-   out System.Double
-SkyGamma
-)
+System.Boolean GetSunLightAdvancedPropertyValues(out System.Double Haze, out System.Double SunDiameter, out System.Int32 GroundAlbedo, out System.Double SkyGamma)
 ```
+
 ## Parameters
 
 - `Haze` (System.Double): 0.0 <= Haze setting < = 1.0
@@ -92,15 +30,19 @@ SkyGamma
 
 True if successful, false if not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Get and Set Sunlight Source Property Values (VBA) (Get_and_Set_Sunlight_Source_Property_Values_Example_VB.htm)
-- Get and Set Sunlight Source Property Values (VB.NET) (Get_and_Set_Sunlight_Source_Property_Values_Example_VBNET.htm)
-- Get and Set Sunlight Source Property Values (C#) (Get_and_Set_Sunlight_Source_Property_Values_Example_CSharp.htm)
+- [Get and Set Sunlight Source Property Values (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sunlight_Source_Property_Values_Example_VB.htm)
+- [Get and Set Sunlight Source Property Values (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sunlight_Source_Property_Values_Example_VBNET.htm)
+- [Get and Set Sunlight Source Property Values (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sunlight_Source_Property_Values_Example_CSharp.htm)
 
 ## See Also
 
-- `IModelDocExtension.GetSunLightSourcePropertyValues`
 - `IModelDocExtension.SetSunLightAdvancedPropertyValues`
-- `IModelDocExtension.SunLightInformation`
 - `IModelDocExtension.UpdateSunLight`
+- `IModelDocExtension.GetSunLightSourcePropertyValues`
+- `IModelDocExtension.SunLightInformation`

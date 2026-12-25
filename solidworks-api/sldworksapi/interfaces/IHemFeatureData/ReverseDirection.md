@@ -3,23 +3,11 @@ type: property
 interface: IHemFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reversedirection
-  - ihemfeaturedata
-  - hem
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # IHemFeatureData.ReverseDirection
@@ -31,10 +19,11 @@ Gets or sets the reverse direction for this hem feature.
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True reverses the direction of the hem, false does not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

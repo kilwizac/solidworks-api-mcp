@@ -1,0 +1,34 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertPart",
+  "member": "ImportScheme",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "file-io",
+   "parts"
+  ]
+ },
+ "title": "IDimXpertPart.ImportScheme",
+ "description": "Imports the tolerance scheme of the specified file to the specified configuration of this open model.",
+ "signature": "System.Boolean ImportScheme(System.String Filename, System.String ConfigurationName)",
+ "parameters": [
+  {
+   "name": "Filename",
+   "type": "System.String",
+   "description": "Full path name of the file whose tolerance scheme to import to ConfigurationName"
+  },
+  {
+   "name": "ConfigurationName",
+   "type": "System.String",
+   "description": "Name of the configuration in the open model document to which to import the tolerance scheme"
+  }
+ ],
+ "returns": "True if tolerance scheme successfully imported, false if not",
+ "remarks": "",
+ "examples": [],
+ "related": []
+}

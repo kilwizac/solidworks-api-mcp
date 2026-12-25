@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUnitsDecimalRounding_e
-description: Rounding options for decimal units.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swUnitsDecimalRounding_e

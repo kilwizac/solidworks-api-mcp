@@ -1,59 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IBody",
-    "member": "IDeleteBlends",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "NumOfFaces",
-        "type": "System.Int32",
-        "description": ""
-      },
-      {
-        "name": "FaceList",
-        "type": "Face",
-        "description": ""
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "geometry"
-    ],
-    "related": [],
-    "keywords": [
-      "ideleteblends",
-      "ibody",
-      "body",
-      "delete",
-      "blends",
-      "num",
-      "faces",
-      "int32",
-      "face",
-      "list",
-      "boolean"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IBody",
+  "member": "IDeleteBlends",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "geometry"
+  ]
+ },
+ "title": "IBody.IDeleteBlends",
+ "description": "Obsolete. Superseded by IBody2::IDeleteBlends2.",
+ "signature": "System.Boolean IDeleteBlends(System.Int32 NumOfFaces, ref Face FaceList)",
+ "parameters": [
+  {
+   "name": "NumOfFaces",
+   "type": "System.Int32",
+   "description": ""
   },
-  "title": "IBody.IDeleteBlends",
-  "description": "Obsolete. Superseded by IBody2::IDeleteBlends2.",
-  "signature": "System.Boolean IDeleteBlends( \n   System.Int32\nNumOfFaces\n,\n   ref Face\nFaceList\n)",
-  "parameters": [
-    {
-      "name": "NumOfFaces",
-      "type": "System.Int32",
-      "description": ""
-    },
-    {
-      "name": "FaceList",
-      "type": "Face",
-      "description": ""
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "FaceList",
+   "type": "Face",
+   "description": ""
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

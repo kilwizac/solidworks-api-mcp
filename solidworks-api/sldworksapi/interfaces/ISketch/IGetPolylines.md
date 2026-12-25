@@ -3,19 +3,10 @@ type: method
 interface: ISketch
 member: IGetPolylines
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - igetpolylines
-  - isketch
-  - sketch
-  - polylines
-  - double
+categories: [sketches]
 ---
 
 # ISketch.IGetPolylines
@@ -27,10 +18,3 @@ Not implemented.
 ```csharp
 System.Double IGetPolylines()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

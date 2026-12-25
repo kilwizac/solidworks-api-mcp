@@ -3,28 +3,10 @@ type: method
 interface: ICurveDrivenPatternFeatureData
 member: GetPatternFaceCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ICurveDrivenPatternFeatureData.IGetPatternFaceArray
-  - ICurveDrivenPatternFeatureData.ISetPatternFaceArray
-  - ICurveDrivenPatternFeatureData.PatternFaceArray
-keywords:
-  - getpatternfacecount
-  - icurvedrivenpatternfeaturedata
-  - curve
-  - driven
-  - pattern
-  - feature
-  - data
-  - face
-  - count
-  - int32
+since_version: 2001Plus SP0
+categories: [features, geometry]
 ---
 
 # ICurveDrivenPatternFeatureData.GetPatternFaceCount
@@ -36,13 +18,14 @@ Gets a list of pattern faces for this curve-driven pattern feature.
 ```csharp
 System.Int32 GetPatternFaceCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of faces
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

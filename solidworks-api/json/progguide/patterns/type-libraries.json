@@ -1,0 +1,21 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Type Libraries",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Type Libraries",
+ "body": "This topic describes how to reference:\n- SOLIDWORKS type libraries\n- User-specified type libraries\n\n## SOLIDWORKS Type Libraries\n\nTo reference the SOLIDWORKS type libraries, sldworks.tlb and swconst.tlb:\n\n| If programming in... | Then... |\n|---|---|\n| Microsoft C++ 6.0 and Microsoft C++/CLI | In the precompiled header file, include: #import \"path_and_filename\"; for each SOLIDWORKS type library that you are referencing. Path and filenames for each SOLIDWORKS type library are: disk:\\install_dir\\sldworks.tlb; disk:\\install_dir\\swconst.tlb |\n| Microsoft VBA | If you recorded a SOLIDWORKS macro, the SOLIDWORKS type libraries are automatically referenced. or -; To include the SOLIDWORKS type libraries manually: In an open project in VBA, click Tools, References. Select:   - SldWorks version Type Library;   - SOLIDWORKS version Constant type library;     (Substitute the actual SOLIDWORKS version number for version.); Click OK. If a VBA macro created in an earlier version of SOLIDWORKS will not run after upgrading to a new version of SOLIDWORKS, see VBA Macros, Type Libraries, and SOLIDWORKS Upgrades for help. |\n| Microsoft Visual Basic for Applications (VBA) | In an open project in Visual Basic, click Project, References. Select SOLIDWORKS version Constant type library. Click OK. |\n\n## User-specified Type Libraries\n\nYou can also add and remove references to user-specified type libraries.\n\n- A user-specified type library first appears on the list of available references only after adding it and only after recording a macro.\n- User-specified type library references are not persistent across SOLIDWORKS sessions.\n- Only macros created after adding a user-specified type library reference can reference that type library.\n\nSee these topics for details about adding and removing references to user-specified type libraries:\n- ISldWorks::GetUserTypeLibReferenceCount\n- ISldWorks::IGetUserTypeLibReferences\n- ISldWorks::ISetUserTypeLibReferences\n- ISldWorks::RemoveUserTypeLibReferences\n- ISldWorks::UserTypeLibReferences",
+ "members": [
+  "ISldWorks.GetUserTypeLibReferenceCount",
+  "ISldWorks.IGetUserTypeLibReferences",
+  "ISldWorks.ISetUserTypeLibReferences",
+  "ISldWorks.RemoveUserTypeLibReferences",
+  "ISldWorks.UserTypeLibReferences"
+ ],
+ "related": [
+  "VBA Macros, Type Libraries, and SOLIDWORKS Upgrade"
+ ]
+}

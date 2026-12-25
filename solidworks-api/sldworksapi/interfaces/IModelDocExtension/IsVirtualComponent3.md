@@ -3,50 +3,10 @@ type: method
 interface: IModelDocExtension
 member: IsVirtualComponent3
 returns: System.Boolean
-parameters:
-  -
-    name: PathChain
-    type: System.Object
-    description: Array of fully qualified paths to parent assembly components, up to and including the first non-virtual parent assembly component, if the model is a virtual component
-  -
-    name: TitleChain
-    type: System.Object
-    description: Array of document titles; each document title corresponds to a fully qualified path in PathChain
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IAssemblyDoc.InsertNewVirtualAssembly
-  - IComponent2.IsVirtual
-  - IComponent2.MakeVirtual
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - virtual
-  - component
-  - isvirtualcomponent3
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - component3
-  - path
-  - chain
-  - object
-  - title
-  - boolean
-  - paths
-  - titles
-  - parent
-  - virutal
-  - vb
-  - net
-  - vba
+since_version: 2008 SP4
+categories: [core, ui]
 ---
 
 # IModelDocExtension.IsVirtualComponent3
@@ -56,14 +16,9 @@ Gets the paths to parent assembly components, up to and including the first non-
 ## Signature
 
 ```csharp
-System.Boolean IsVirtualComponent3( 
-   out System.Object
-PathChain
-,
-   out System.Object
-TitleChain
-)
+System.Boolean IsVirtualComponent3(out System.Object PathChain, out System.Object TitleChain)
 ```
+
 ## Parameters
 
 - `PathChain` (System.Object): Array of fully qualified paths to parent assembly components, up to and including the first non-virtual parent assembly component, if the model is a virtual component
@@ -73,14 +28,18 @@ TitleChain
 
 True if the component is virtual, false if not
 
+## Availability
+
+SOLIDWORKS 2008 SP4 and later
+
 ## Examples
 
-- Get Paths and Titles of Parent of Virtual Component (C#) (Get_Paths_and_Titles_of_Parents_of_Virtual_Component_Example_CSharp.htm)
-- Get Paths and Titles of Parent of Virutal Component (VB.NET) (Get_Paths_and_Titles_of_Parents_of_Virtual_Component_Example_VBNET.htm)
-- Get Paths and Titles of Parent of Virtual Component (VBA) (Get_Paths_and_Titles_of_Parents_of_Virtual_Component_Example_VB.htm)
+- [Get Paths and Titles of Parent of Virtual Component (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Paths_and_Titles_of_Parents_of_Virtual_Component_Example_CSharp.htm)
+- [Get Paths and Titles of Parent of Virutal Component (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Paths_and_Titles_of_Parents_of_Virtual_Component_Example_VBNET.htm)
+- [Get Paths and Titles of Parent of Virtual Component (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Paths_and_Titles_of_Parents_of_Virtual_Component_Example_VB.htm)
 
 ## See Also
 
-- `IAssemblyDoc.InsertNewVirtualAssembly`
 - `IComponent2.IsVirtual`
+- `IAssemblyDoc.InsertNewVirtualAssembly`
 - `IComponent2.MakeVirtual`

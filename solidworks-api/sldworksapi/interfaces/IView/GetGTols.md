@@ -3,36 +3,10 @@ type: method
 interface: IView
 member: GetGTols
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetGTolCount
-  - IView.IGetGTols
-keywords:
-  - gtol
-  - see
-  - also
-  - igtol
-  - drawing
-  - views
-  - annotation
-  - iannotation
-  - view
-  - iview
-  - gtols
-  - getgtols
-  - tols
-  - object
-  - annotations
-  - arrays
-  - vba
-  - vb
-  - net
+since_version: 2009 SP1
+categories: [drawings, ui]
 ---
 
 # IView.GetGTols
@@ -44,9 +18,6 @@ Gets all of the geometric tolerances on this drawing view.
 ```csharp
 System.Object GetGTols()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -54,17 +25,17 @@ Array of geometric tolerances
 
 ## Remarks
 
-Use this method to obtain the array of geometric tolerances all at once instead of calling
-IView::GetFirstGTOL
-and then repeatedly calling
-IGtol::GetNextGTOL
-to obtain the remaining geometric tolerances in the drawing view.
+Use this method to obtain the array of geometric tolerances all at once instead of calling IView::GetFirstGTOL and then repeatedly calling IGtol::GetNextGTOL to obtain the remaining geometric tolerances in the drawing view.
+
+## Availability
+
+SOLIDWORKS 2009 SP1 and later
 
 ## Examples
 
-- Get Annotations Arrays (VBA) (Get_Annotations_Array_Example_VB.htm)
-- Get Annotations Arrays (VB.NET) (Get_Annotations_Arrays_Example_VBNET.htm)
-- Get Annotations Arrays (C#) (Get_Annotations_Arrays_Example_CSharp.htm)
+- [Get Annotations Arrays (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Array_Example_VB.htm)
+- [Get Annotations Arrays (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Arrays_Example_VBNET.htm)
+- [Get Annotations Arrays (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotations_Arrays_Example_CSharp.htm)
 
 ## See Also
 

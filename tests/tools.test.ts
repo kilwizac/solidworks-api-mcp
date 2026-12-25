@@ -121,7 +121,7 @@ describe.skipIf(!fs.existsSync(dataRoot))("tools on the real corpus", () => {
       });
       expect(result.member).toBe("IModelDocExtension.SelectByID2");
       expect((result.examples as unknown[]).length).toBe(1);
-      expect((result.related_examples as unknown[]).length).toBeLessThanOrEqual(1);
+      expect((result.guides as unknown[]).length).toBeLessThanOrEqual(1);
 
       expect(
         tools.get_examples({ interface: "IModelDocExtension", member: "SelectByID2", docset: "nope" })

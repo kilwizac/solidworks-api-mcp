@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropMgrPageListBoxStyle_e
-description: PropertyManager page list box styles. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPropMgrPageListBoxStyle_e

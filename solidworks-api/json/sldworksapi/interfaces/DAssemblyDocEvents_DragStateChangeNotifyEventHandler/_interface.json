@@ -1,17 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_DragStateChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when starting or stopping the dragging of an Instant3D manipulator.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_DragStateChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_DragStateChangeNotifyEventHandler",
+ "description": "Fired when starting or stopping the dragging of an Instant3D manipulator.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_DragStateChangeNotifyEventHandler(System.Boolean State)",
+ "parameters": [
+  {
+   "name": "State",
+   "type": "System.Boolean",
+   "description": "True if dragging of the Instant3D manipulator has started, false if dragging of the Instant3D manipulator has stopped"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyDragStateChangeNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Events When Dragging Instant3D Manipulator in an Assembly (C#)",
+   "href": "Fire_Events_When_Dragging_Instant3D_Manipulator_in_an_Assembly_Example_CSharp.htm"
   },
-  "title": "DAssemblyDocEvents_DragStateChangeNotifyEventHandler",
-  "description": "Fired when starting or stopping the dragging of an Instant3D manipulator.",
-  "common_members": []
+  {
+   "title": "Fire Events When Dragging Instant3D Manipulator in an Assembly (VB.NET)",
+   "href": "Fire_Events_When_Dragging_Instant3D_Manipulator_in_an_Assembly_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Events When Dragging Instant3D Manipulator in an Assembly (VBA)",
+   "href": "Fire_Events_When_Dragging_Instant3D_Manipulator_in_an_Assembly_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

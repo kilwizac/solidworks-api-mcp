@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCreatePartExplodeStepError_e
-description: Result codes when creating explode steps for multibody parts.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swCreatePartExplodeStepError_e

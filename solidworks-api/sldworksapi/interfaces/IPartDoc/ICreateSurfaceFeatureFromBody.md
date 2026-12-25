@@ -3,34 +3,10 @@ type: method
 interface: IPartDoc
 member: ICreateSurfaceFeatureFromBody
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - features
-  - geometry
-  - parts
-  - ui
-related:
-  - IPartDoc.CreateFeatureFromBody3
-  - IPartDoc.CreateSurfaceFeatureFromBody
-  - IPartDoc.ICreateFeatureFromBody4
-  - IPartDoc.ICreateSurfaceFeatureFromBodyCount2
-keywords:
-  - feature
-  - see
-  - also
-  - ifeature
-  - surface
-  - isurface
-  - icreatesurfacefeaturefrombody
-  - ipartdoc
-  - part
-  - doc
-  - create
-  - body
+since_version: 2001 SP0
+categories: [core, features, geometry, parts, ui]
 ---
 
 # IPartDoc.ICreateSurfaceFeatureFromBody
@@ -42,17 +18,18 @@ Creates a surface feature from a body.
 ```csharp
 Feature ICreateSurfaceFeatureFromBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Surface feature array
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## See Also
 
-- `IPartDoc.CreateFeatureFromBody3`
 - `IPartDoc.CreateSurfaceFeatureFromBody`
+- `IPartDoc.CreateFeatureFromBody3`
 - `IPartDoc.ICreateFeatureFromBody4`
 - `IPartDoc.ICreateSurfaceFeatureFromBodyCount2`

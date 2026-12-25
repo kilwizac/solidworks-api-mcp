@@ -3,49 +3,38 @@ type: property
 interface: IPMIDimensionItem
 member: Value
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IPMIDimensionItem.Unit
-  - IPMIDimensionItem.ValuePrecision
-keywords:
-  - value
-  - ipmidimensionitem
-  - ipmi
-  - dimension
-  - item
-  - double
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIDimensionItem.Value
 
 Gets the primary value of this PMI dimension item.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Double Value {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Primary value of this PMI dimension item
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
 
 ## See Also
 
-- `IPMIDimensionItem.Unit`
 - `IPMIDimensionItem.ValuePrecision`
+- `IPMIDimensionItem.Unit`

@@ -1,15 +1,26 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_ActiveConfigChangeNotifyEventHandler
-inherits: null
-description: Fired when the user switches to a different configuration.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-common_members: []
+deprecated: false
+since_version: 2001Plus SP1
+categories: [assemblies]
 ---
 
 # DAssemblyDocEvents_ActiveConfigChangeNotifyEventHandler
 
 Fired when the user switches to a different configuration.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_ActiveConfigChangeNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAssemblyActiveConfigChangeNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

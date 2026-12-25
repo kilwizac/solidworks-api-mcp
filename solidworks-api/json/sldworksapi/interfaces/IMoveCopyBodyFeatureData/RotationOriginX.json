@@ -1,46 +1,27 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IMoveCopyBodyFeatureData",
-    "member": "RotationOriginX",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [
-      "IMoveCopyBodyFeatureData.RotationOriginY",
-      "IMoveCopyBodyFeatureData.RotationOriginZ"
-    ],
-    "keywords": [
-      "rotate",
-      "bodies",
-      "rotationoriginx",
-      "imovecopybodyfeaturedata",
-      "move",
-      "copy",
-      "body",
-      "feature",
-      "data",
-      "rotation",
-      "origin",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IMoveCopyBodyFeatureData.RotationOriginX",
-  "description": "Gets or sets the x coordinate for the origin about which to rotate the selected bodies.",
-  "signature": "System.Double RotationOriginX {get; set;}",
-  "parameters": [],
-  "returns": "x coordinate",
-  "remarks": "IMoveCopyBodyFeatureData::TransformReferenceEntity\nmust be NULL.\nSee\nAccessing Selections that Define Features\nfor additional details on using this method.",
-  "examples": [],
-  "related": [
-    "IMoveCopyBodyFeatureData.RotationOriginY",
-    "IMoveCopyBodyFeatureData.RotationOriginZ"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "IMoveCopyBodyFeatureData",
+  "member": "RotationOriginX",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "features",
+   "geometry"
+  ],
+  "readonly": false
+ },
+ "title": "IMoveCopyBodyFeatureData.RotationOriginX",
+ "description": "Gets or sets the x coordinate for the origin about which to rotate the selected bodies.",
+ "signature": "System.Double RotationOriginX {get; set;}",
+ "parameters": [],
+ "returns": "x coordinate",
+ "remarks": "IMoveCopyBodyFeatureData::TransformReferenceEntity must be NULL.\n\nSee Accessing Selections that Define Features for additional details on using this method.",
+ "examples": [],
+ "related": [
+  "IMoveCopyBodyFeatureData.RotationOriginY",
+  "IMoveCopyBodyFeatureData.RotationOriginZ"
+ ]
 }

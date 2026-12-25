@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_ConvertToBodiesPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired before the Convert to Bodies dialog opens.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_ConvertToBodiesPreNotifyEventHandler",
-  "description": "Fired before the Convert to Bodies dialog opens.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_ConvertToBodiesPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_ConvertToBodiesPreNotifyEventHandler",
+ "description": "Fired before the Convert to Bodies dialog opens.",
+ "signature": "public delegate System.Int32 DPartDocEvents_ConvertToBodiesPreNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "File name of the part to convert to a body"
+  }
+ ],
+ "returns": "",
+ "remarks": "This event is triggered before the Convert to Bodies dialog displays.\n\nIf developing a C++ application, use swPartConvertToBodiesPreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCellEquationStatus_e
-description: Cell equation error codes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCellEquationStatus_e

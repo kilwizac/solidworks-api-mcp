@@ -3,26 +3,10 @@ type: method
 interface: ILinearPatternFeatureData
 member: GetInstanceToVaryOptions
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILinearPatternFeatureData.SetInstanceToVaryOptions
-keywords:
-  - getinstancetovaryoptions
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - instance
-  - vary
-  - options
-  - object
-  - iinstancetovaryoptions
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # ILinearPatternFeatureData.GetInstanceToVaryOptions
@@ -34,9 +18,6 @@ Gets the options for varying the spacing of pattern instances in this linear pat
 ```csharp
 System.Object GetInstanceToVaryOptions()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,13 +25,15 @@ IInstanceToVaryOptions
 
 ## Remarks
 
-This method is valid only if
-ILinearPatternFeatureData::InstancesToVary
-is true.
+This method is valid only if ILinearPatternFeatureData::InstancesToVary is true.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- IInstanceToVaryOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IInstanceToVaryOptions)
+- [IInstanceToVaryOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IInstanceToVaryOptions.html)
 
 ## See Also
 

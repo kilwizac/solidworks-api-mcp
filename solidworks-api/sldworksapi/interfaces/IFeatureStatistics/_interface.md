@@ -1,34 +1,22 @@
 ---
 type: interface
 interface: IFeatureStatistics
-inherits: null
-description: Allows access to the feature statistics in a part document.
-member_count: 11
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - FeatureCount
-  - FeatureNames
-  - FeatureTypes
-  - FeatureUpdatePercentageTimes
-  - FeatureUpdateTimes
-  - Features
-  - PartName
-  - Refresh
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IFeatureStatistics
 
 Allows access to the feature statistics in a part document.
 
-## Common Members
+## Examples
 
-- `FeatureCount`
-- `FeatureNames`
-- `FeatureTypes`
-- `FeatureUpdatePercentageTimes`
-- `FeatureUpdateTimes`
-- `Features`
-- `PartName`
-- `Refresh`
+- [Get Part's Feature Statisitics (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Part's_Feature_Statistics_Example_VBNET.htm)
+- [Get Part's Feature Statistics (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Part's_Feature_Statistics_Example_VB.htm)
+- [Get Part's Feature Statisitics (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Part's_Feature_Statistics_Example_CSharp.htm)
+
+## Accessors
+
+- `IFeatureManager.FeatureStatistics`

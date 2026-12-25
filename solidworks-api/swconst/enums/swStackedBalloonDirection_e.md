@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStackedBalloonDirection_e
-description: Balloon stacking directions.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swStackedBalloonDirection_e

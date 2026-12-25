@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swClosedCornerTypes_e
-description: Closed corner types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swClosedCornerTypes_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swReverseEndPointTangentResult_e
-description: Result codes for ISketchManager::ReverseEndPointTangent.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swReverseEndPointTangentResult_e

@@ -3,20 +3,10 @@ type: method
 interface: IWeldSymbol
 member: GetSymmetric
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getsymmetric
-  - iweldsymbol
-  - weld
-  - symbol
-  - symmetric
-  - int32
+since_version: 1999
+categories: [dimensions]
 ---
 
 # IWeldSymbol.GetSymmetric
@@ -28,9 +18,6 @@ Gets whether this weld symbol is a symmetric weld.
 ```csharp
 System.Int32 GetSymmetric()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,10 +25,12 @@ Value indicating whether this is a symmetric weld, and if not, whether the dashe
 
 ## Remarks
 
-To set a weld symbol to a symmetric weld, use
-IWeldSymbol::SetSymmetric
-.
+To set a weld symbol to a symmetric weld, use IWeldSymbol::SetSymmetric.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## Examples
 
-- IWeldSymbol (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol)
+- [IWeldSymbol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol.html)

@@ -1,17 +1,14 @@
 ---
 type: enum
 name: swFeatureManagerTreeViewCADFamily_e
-description: SOLIDWORKS Design Augmented only. Tools &gt; System Options &gt; FeatureManager &gt; Select a configuration view for the FeatureManager Tree Area.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swFeatureManagerTreeViewCADFamily_e
 
-SOLIDWORKS Design Augmented only. Tools &gt; System Options &gt; FeatureManager &gt; Select a configuration view for the FeatureManager Tree Area.
+SOLIDWORKS Design connected to the 3DEXPERIENCE platform only. Tools > System Options > FeatureManager > Select a configuration view for the FeatureManager Tree Area.
 
 ## Values
 

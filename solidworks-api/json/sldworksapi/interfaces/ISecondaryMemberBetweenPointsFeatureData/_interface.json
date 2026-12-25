@@ -1,35 +1,30 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISecondaryMemberBetweenPointsFeatureData",
-    "inherits": null,
-    "description": "Allows access to a secondary structure system member that is created between the end points on primary structure system member pairs.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "DistanceMember1",
-      "DistanceMember2",
-      "GetMemberPairs",
-      "LengthRatioMember1",
-      "LengthRatioMember2",
-      "RevDirectionDistanceMember1",
-      "RevDirectionDistanceMember2",
-      "RevDirectionLengthRatioMember1"
-    ]
-  },
-  "title": "ISecondaryMemberBetweenPointsFeatureData",
-  "description": "Allows access to a secondary structure system member that is created between the end points on primary structure system member pairs.",
-  "common_members": [
-    "DistanceMember1",
-    "DistanceMember2",
-    "GetMemberPairs",
-    "LengthRatioMember1",
-    "LengthRatioMember2",
-    "RevDirectionDistanceMember1",
-    "RevDirectionDistanceMember2",
-    "RevDirectionLengthRatioMember1"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISecondaryMemberBetweenPointsFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ISecondaryMemberBetweenPointsFeatureData",
+ "description": "Allows access to a secondary structure system member that is created between the end points on primary structure system member pairs.",
+ "remarks": "See the IStructureSystemFolder Remarks.\n\nFor more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Secondary Member PropertyManager topic.",
+ "examples": [
+  {
+   "title": "Create Secondary Structure System Members (VB.NET)",
+   "href": "Create_Secondary_SSMembers_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Secondary Structure System Members (C#)",
+   "href": "Create_Secondary_SSMembers_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ISecondaryStructuralMemberFeatureData",
+  "IStructureSystemMemberFeatureData"
+ ]
 }

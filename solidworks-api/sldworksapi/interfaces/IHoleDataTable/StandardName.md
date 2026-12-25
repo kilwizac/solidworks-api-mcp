@@ -3,22 +3,10 @@ type: property
 interface: IHoleDataTable
 member: StandardName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - standardname
-  - iholedatatable
-  - hole
-  - data
-  - table
-  - standard
-  - name
-  - string
+since_version: 2019 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -31,14 +19,15 @@ Gets the name of the Hole Wizard standard associated with this Hole Wizard faste
 ```csharp
 System.String StandardName {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Hole Wizard standard
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IHoleDataTable (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleDataTable)
+- [IHoleDataTable](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleDataTable.html)

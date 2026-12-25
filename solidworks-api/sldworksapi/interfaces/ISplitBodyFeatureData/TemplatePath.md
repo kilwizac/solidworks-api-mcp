@@ -3,25 +3,11 @@ type: property
 interface: ISplitBodyFeatureData
 member: TemplatePath
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - templatepath
-  - isplitbodyfeaturedata
-  - split
-  - body
-  - feature
-  - data
-  - template
-  - path
-  - string
-readonly: null
+since_version: 2018 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ISplitBodyFeatureData.TemplatePath
@@ -33,9 +19,6 @@ Gets or sets the template to use to make this Split feature.
 ```csharp
 System.String TemplatePath {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,6 +26,8 @@ Path and file name of the template
 
 ## Remarks
 
-Set this property only if
-ISplitBodyFeatureData::OverrideDefaultTemplateSettings
-is set to true.
+Set this property only if ISplitBodyFeatureData::OverrideDefaultTemplateSettings is set to true.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later

@@ -3,30 +3,10 @@ type: method
 interface: ICornerReliefFeatureData
 member: SetBodyScope
 returns: System.Int32
-parameters:
-  -
-    name: SheetBody
-    type: System.Object
-    description: IBody2 sheet metal body
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - setbodyscope
-  - icornerrelieffeaturedata
-  - corner
-  - relief
-  - feature
-  - data
-  - body
-  - scope
-  - sheet
-  - object
-  - int32
+since_version: 2022 SP0
+categories: [features, geometry]
 ---
 
 # ICornerReliefFeatureData.SetBodyScope
@@ -36,11 +16,9 @@ Sets the sheet metal body to which this corner relief feature is applied.
 ## Signature
 
 ```csharp
-System.Int32 SetBodyScope( 
-   System.Object
-SheetBody
-)
+System.Int32 SetBodyScope(System.Object SheetBody)
 ```
+
 ## Parameters
 
 - `SheetBody` (System.Object): IBody2 sheet metal body
@@ -49,6 +27,10 @@ SheetBody
 
 Error code as defined by swCornerReliefError_e
 
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
 ## Examples
 
-- ICornerReliefFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerReliefFeatureData)
+- [ICornerReliefFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerReliefFeatureData.html)

@@ -1,0 +1,31 @@
+{
+ "frontmatter": {
+  "type": "event",
+  "interface": "DMotionStudyEvents_SpecialMotionEventNotifyEventHandler",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DMotionStudyEvents_SpecialMotionEventNotifyEventHandler",
+ "description": "Fired for motion-related special events, such as contacts.",
+ "signature": "public delegate System.Int32 DMotionStudyEvents_SpecialMotionEventNotifyEventHandler(System.Double Time, System.Int32 EventType)",
+ "parameters": [
+  {
+   "name": "Time",
+   "type": "System.Double",
+   "description": "Time"
+  },
+  {
+   "name": "EventType",
+   "type": "System.Int32",
+   "description": "Motion-related special event as defined in swSpecialMotionEventType_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, then use swMotionStudySpecialEventNotify to register for this notification.",
+ "examples": [],
+ "related": []
+}

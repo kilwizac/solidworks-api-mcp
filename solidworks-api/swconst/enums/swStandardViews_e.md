@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStandardViews_e
-description: Standard view types.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swStandardViews_e

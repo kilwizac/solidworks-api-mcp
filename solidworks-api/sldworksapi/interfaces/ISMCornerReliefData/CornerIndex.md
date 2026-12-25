@@ -3,23 +3,10 @@ type: property
 interface: ISMCornerReliefData
 member: CornerIndex
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - cornerindex
-  - ismcornerreliefdata
-  - ism
-  - corner
-  - relief
-  - data
-  - index
-  - int32
-  - icornerrelieffeaturedata
+since_version: 2022 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -32,14 +19,15 @@ Gets the index of this corner in the corner relief feature.
 ```csharp
 System.Int32 CornerIndex {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 One-based index of this corner
 
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
 ## Examples
 
-- ICornerReliefFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerReliefFeatureData)
+- [ICornerReliefFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerReliefFeatureData.html)

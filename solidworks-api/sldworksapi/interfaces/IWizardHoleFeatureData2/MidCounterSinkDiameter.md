@@ -3,46 +3,11 @@ type: property
 interface: IWizardHoleFeatureData2
 member: MidCounterSinkDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWizardHoleFeatureData2.CounterSinkAngle
-  - IWizardHoleFeatureData2.CounterSinkDiameter
-  - IWizardHoleFeatureData2.FarCounterSinkAngle
-  - IWizardHoleFeatureData2.FarCounterSinkDiameter
-  - IWizardHoleFeatureData2.FarSideCounterSink
-  - IWizardHoleFeatureData2.MidCounterSinkAngle
-  - IWizardHoleFeatureData2.NearCounterSinkAngle
-  - IWizardHoleFeatureData2.NearCounterSinkDiameter
-  - IWizardHoleFeatureData2.NearSideCounterSink
-keywords:
-  - holes
-  - see
-  - also
-  - isimpleholefeaturedata2
-  - iwizardholefeaturedata2
-  - interfaces
-  - countersunk
-  - midcountersinkdiameter
-  - wizard
-  - hole
-  - feature
-  - data2
-  - mid
-  - counter
-  - sink
-  - diameter
-  - double
-  - create
-  - using
-  - sketch
-  - points
-  - vba
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData2.MidCounterSinkDiameter
@@ -54,9 +19,6 @@ Gets or sets the diameter of the Hole Wizard middle countersink feature.
 ```csharp
 System.Double MidCounterSinkDiameter {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -65,13 +27,16 @@ Middle countersink diameter
 ## Remarks
 
 This property is relevant only for swCounterSunk and swCounterSunkDrilled holes.
-See
-Accessing Selections that Define Features
-for additional details.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Create Holes Using Hole Wizard and Sketch Points (VBA) (Create_Holes_using_Hole_Wizard_and_Sketch_Points_Example_VB.htm)
+- [Create Holes Using Hole Wizard and Sketch Points (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Holes_using_Hole_Wizard_and_Sketch_Points_Example_VB.htm)
 
 ## See Also
 
@@ -79,8 +44,8 @@ for additional details.
 - `IWizardHoleFeatureData2.CounterSinkDiameter`
 - `IWizardHoleFeatureData2.FarCounterSinkAngle`
 - `IWizardHoleFeatureData2.FarCounterSinkDiameter`
-- `IWizardHoleFeatureData2.FarSideCounterSink`
 - `IWizardHoleFeatureData2.MidCounterSinkAngle`
 - `IWizardHoleFeatureData2.NearCounterSinkAngle`
 - `IWizardHoleFeatureData2.NearCounterSinkDiameter`
+- `IWizardHoleFeatureData2.FarSideCounterSink`
 - `IWizardHoleFeatureData2.NearSideCounterSink`

@@ -3,26 +3,10 @@ type: method
 interface: ISketchedBendFeatureData
 member: GetCustomBendAllowance
 returns: CustomBendAllowance
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - ISketchedBendFeatureData.SetCustomBendAllowance
-  - ISketchedBendFeatureData.UseDefaultBendAllowance
-keywords:
-  - bends
-  - custom
-  - bend
-  - allowance
-  - getcustombendallowance
-  - isketchedbendfeaturedata
-  - sketched
-  - feature
-  - data
+since_version: 2003 SP0
+categories: [features, sketches]
 ---
 
 # ISketchedBendFeatureData.GetCustomBendAllowance
@@ -34,9 +18,6 @@ Gets the custom bend allowance for this sketched bend.
 ```csharp
 CustomBendAllowance GetCustomBendAllowance()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,13 +25,17 @@ Custom bend allowance
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- ISketchedBendFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData)
+- [ISketchedBendFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISketchedBendFeatureData.html)
+- [Change Bend Radius of Sketched Bend (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm)
+- [Set Custom Bend Deduction (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Custom_Bend_Deduction_Example_VB.htm)
 
 ## See Also
 

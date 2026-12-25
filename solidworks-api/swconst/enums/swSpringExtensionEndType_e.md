@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSpringExtensionEndType_e
-description: Spring extension types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSpringExtensionEndType_e

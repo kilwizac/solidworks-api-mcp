@@ -1,47 +1,31 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IBomFeature",
-    "member": "KeepReplacedCompOption",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "drawings",
-      "features"
-    ],
-    "related": [
-      "IBomFeature.StrikeoutMissingItems"
-    ],
-    "keywords": [
-      "keepreplacedcompoption",
-      "ibomfeature",
-      "bom",
-      "feature",
-      "keep",
-      "replaced",
-      "comp",
-      "option",
-      "int32"
-    ],
-    "readonly": null
-  },
-  "title": "IBomFeature.KeepReplacedCompOption",
-  "description": "Gets or sets how to replace components when keeping missing items.",
-  "signature": "System.Int32 KeepReplacedCompOption {get; set;}",
-  "parameters": [],
-  "returns": "Option for replacing components as defined in swKeepReplacedCompOption_e",
-  "remarks": "This property is valid only if\nIBomFeature::KeepMissingItems\nis set to true.",
-  "examples": [
-    {
-      "title": "IBomFeature",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBomFeature",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IBomFeature",
+  "member": "KeepReplacedCompOption",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2015 SP0",
+  "categories": [
+   "drawings",
+   "features"
   ],
-  "related": [
-    "IBomFeature.StrikeoutMissingItems"
-  ]
+  "readonly": false
+ },
+ "title": "IBomFeature.KeepReplacedCompOption",
+ "description": "Gets or sets how to replace components when keeping missing items.",
+ "signature": "System.Int32 KeepReplacedCompOption {get; set;}",
+ "parameters": [],
+ "returns": "Option for replacing components as defined in swKeepReplacedCompOption_e",
+ "remarks": "This property is valid only if IBomFeature::KeepMissingItems is set to true.",
+ "examples": [
+  {
+   "title": "IBomFeature",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBomFeature.html"
+  }
+ ],
+ "related": [
+  "IBomFeature.StrikeoutMissingItems"
+ ]
 }

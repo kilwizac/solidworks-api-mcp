@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStraightTapHoleCustomSizing_e
-description: Custom sizing options for straight tap elements of the Advanced Hole.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swStraightTapHoleCustomSizing_e

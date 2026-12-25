@@ -3,24 +3,10 @@ type: method
 interface: IWeldSymbol
 member: SetStagger
 returns: System.Boolean
-parameters:
-  -
-    name: Stagger
-    type: System.Boolean
-    description: True if this is a stagger weld, false if not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - setstagger
-  - iweldsymbol
-  - weld
-  - symbol
-  - stagger
-  - boolean
+since_version: 1999
+categories: [dimensions]
 ---
 
 # IWeldSymbol.SetStagger
@@ -30,11 +16,9 @@ Sets the stagger property of this weld symbol.
 ## Signature
 
 ```csharp
-System.Boolean SetStagger( 
-   System.Boolean
-Stagger
-)
+System.Boolean SetStagger(System.Boolean Stagger)
 ```
+
 ## Parameters
 
 - `Stagger` (System.Boolean): True if this is a stagger weld, false if not
@@ -45,10 +29,12 @@ True if the stagger weld setting is set successfully, false if not
 
 ## Remarks
 
-To retrieve the stagger property of a weld symbol, use
-IWeldSymbol::GetStagger
-.
+To retrieve the stagger property of a weld symbol, use IWeldSymbol::GetStagger.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## Examples
 
-- IWeldSymbol (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol)
+- [IWeldSymbol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol.html)

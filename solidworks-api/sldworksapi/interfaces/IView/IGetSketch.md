@@ -3,26 +3,10 @@ type: method
 interface: IView
 member: IGetSketch
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - drawings
-  - sketches
-  - ui
-related:
-  - IView.GetSketch
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - sketch
-  - view
-  - isketch
-  - igetsketch
+categories: [drawings, sketches, ui]
 ---
 
 # IView.IGetSketch
@@ -34,9 +18,6 @@ Gets the sketch used by this view.
 ```csharp
 Sketch IGetSketch()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

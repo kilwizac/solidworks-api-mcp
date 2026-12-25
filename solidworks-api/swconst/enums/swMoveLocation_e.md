@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMoveLocation_e
-description: Options for moving features in parts and assemblies.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swMoveLocation_e

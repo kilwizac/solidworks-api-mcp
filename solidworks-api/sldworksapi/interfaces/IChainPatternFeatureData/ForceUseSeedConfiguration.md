@@ -3,26 +3,11 @@ type: property
 interface: IChainPatternFeatureData
 member: ForceUseSeedConfiguration
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - forceuseseedconfiguration
-  - ichainpatternfeaturedata
-  - chain
-  - pattern
-  - feature
-  - data
-  - force
-  - use
-  - seed
-  - configuration
-  - boolean
-readonly: null
+since_version: 2021 SP0
+categories: [features]
+readonly: false
 ---
 
 # IChainPatternFeatureData.ForceUseSeedConfiguration
@@ -34,9 +19,6 @@ Gets or sets whether to synchronize the configuration of pattern components with
 ```csharp
 System.Boolean ForceUseSeedConfiguration {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,8 +26,8 @@ True to use the seed component configuration for all pattern components, false t
 
 ## Remarks
 
-If this property is set to true, the
-Referenced configuration
-section of the Component Properties dialog is disabled, and you cannot use
-IComponent2::ReferencedConfiguration
-to change the pattern instance configuration.
+If this property is set to true, the Referenced configuration section of the Component Properties dialog is disabled, and you cannot use IComponent2::ReferencedConfiguration to change the pattern instance configuration.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later

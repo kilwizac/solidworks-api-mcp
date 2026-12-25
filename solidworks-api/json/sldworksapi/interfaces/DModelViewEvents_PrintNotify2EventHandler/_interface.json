@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DModelViewEvents_PrintNotify2EventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when a document is printed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DModelViewEvents_PrintNotify2EventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2014 SP0",
+  "categories": [
+   "ui"
+  ]
+ },
+ "title": "DModelViewEvents_PrintNotify2EventHandler",
+ "description": "Notifies the user program when a document is printed.",
+ "signature": "public delegate System.Int32 DModelViewEvents_PrintNotify2EventHandler(System.Int64 pDC, System.Boolean bPreview)",
+ "parameters": [
+  {
+   "name": "pDC",
+   "type": "System.Int64",
+   "description": "Pointer to the printer device context used to print the document (see Remarks)"
   },
-  "title": "DModelViewEvents_PrintNotify2EventHandler",
-  "description": "Notifies the user program when a document is printed.",
-  "common_members": []
+  {
+   "name": "bPreview",
+   "type": "System.Boolean",
+   "description": "True to preview the document, false to not"
+  }
+ ],
+ "returns": "",
+ "remarks": "Always return S_OK in the swViewPrintNotify2 event handler.\n\nIf developing a C++ application, use swViewPrintNotify2 to register for this notification.\n\npDC is the address of an MFC CDC instance, and it can be cast to a CDC*. C++ applications wanting to use this CDC* need to dynamically link to the MFC DLLs and use the same version of the Visual C++ compiler that SOLIDWORKS uses.",
+ "examples": [],
+ "related": []
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImportNeutralKnitOption_e
-description: Neutral import knit options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swImportNeutralKnitOption_e

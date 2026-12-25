@@ -3,24 +3,11 @@ type: property
 interface: IFillPatternFeatureData
 member: StaggerAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - staggerangle
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - stagger
-  - angle
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFillPatternFeatureData.StaggerAngle
@@ -32,9 +19,6 @@ Gets or sets the angle by which to stagger the rows of pattern instances in the 
 ```csharp
 System.Double StaggerAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,12 +26,12 @@ Stagger angle for perforation layout
 
 ## Remarks
 
-This property is valid only if
-IFillPatternFeatureData::PatternLayoutType
-=
-swPatternLayoutType_e
-.swPatternLayoutPerforation
+This property is valid only if IFillPatternFeatureData::PatternLayoutType = swPatternLayoutType_e.swPatternLayoutPerforation
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- IFillPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData)
+- [IFillPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html)

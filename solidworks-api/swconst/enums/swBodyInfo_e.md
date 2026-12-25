@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBodyInfo_e
-description: Type of body.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swBodyInfo_e

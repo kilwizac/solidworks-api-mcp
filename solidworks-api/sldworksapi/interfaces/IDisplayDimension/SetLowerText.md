@@ -3,38 +3,10 @@ type: method
 interface: IDisplayDimension
 member: SetLowerText
 returns: void
-parameters:
-  -
-    name: Text
-    type: System.String
-    description: Text to create below the dimension line
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.GetLowerText
-  - IDisplayDimension.GetText
-  - IDisplayDimension.SetText
-  - IModelDocExtension.EditDimensionProperties
-  - IModelDocExtension.IEditDimensionProperties
-keywords:
-  - display
-  - dimensions
-  - see
-  - also
-  - idisplaydimension
-  - text
-  - setlowertext
-  - dimension
-  - lower
-  - string
-  - void
-  - chamfer
-  - vb
-  - net
-  - vba
+since_version: 2014 SP0
+categories: [dimensions]
 ---
 
 # IDisplayDimension.SetLowerText
@@ -44,29 +16,27 @@ Sets the text below the dimension line in a display dimension.
 ## Signature
 
 ```csharp
-void SetLowerText( 
-   System.String
-Text
-)
+void SetLowerText(System.String Text)
 ```
+
 ## Parameters
 
 - `Text` (System.String): Text to create below the dimension line
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- Get Chamfer Display Dimension (C#) (Get_Chamfer_Display_Dimension_Example_CSharp.htm)
-- Get Chamfer Display Dimension (VB.NET) (Get_Chamfer_Display_Dimension_Example_VBNET.htm)
-- Get Chamfer Display Dimension (VBA) (Get_Chamfer_Display_Dimension_Example_VB.htm)
+- [Get Chamfer Display Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Display_Dimension_Example_CSharp.htm)
+- [Get Chamfer Display Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Display_Dimension_Example_VBNET.htm)
+- [Get Chamfer Display Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Display_Dimension_Example_VB.htm)
 
 ## See Also
 
 - `IDisplayDimension.GetLowerText`
-- `IDisplayDimension.GetText`
-- `IDisplayDimension.SetText`
 - `IModelDocExtension.EditDimensionProperties`
 - `IModelDocExtension.IEditDimensionProperties`
+- `IDisplayDimension.GetText`
+- `IDisplayDimension.SetText`

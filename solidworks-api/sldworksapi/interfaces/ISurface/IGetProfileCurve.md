@@ -3,20 +3,10 @@ type: method
 interface: ISurface
 member: IGetProfileCurve
 returns: Curve
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-related:
-  - ISurface.GetProfileCurve
-keywords:
-  - igetprofilecurve
-  - isurface
-  - surface
-  - profile
-  - curve
+categories: [documents]
 ---
 
 # ISurface.IGetProfileCurve
@@ -28,9 +18,6 @@ Gets the curve used to create the surface of revolution or extrusion surface and
 ```csharp
 Curve IGetProfileCurve()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

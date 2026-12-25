@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAngularEquationUnits_e
-description: Angular units used in equations.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swAngularEquationUnits_e

@@ -1,34 +1,43 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISimulationDamperFeatureData",
-    "inherits": null,
-    "description": "Allows access to a damper feature in SOLIDWORKS Motion studies.",
-    "member_count": 7,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "features"
-    ],
-    "common_members": [
-      "BaseComponent",
-      "DampingConstant",
-      "ExponentOfDamperForceExpression",
-      "GetEndPoints",
-      "LoadReferences",
-      "SetEndPoints",
-      "Type"
-    ]
-  },
-  "title": "ISimulationDamperFeatureData",
-  "description": "Allows access to a damper feature in SOLIDWORKS Motion studies.",
-  "common_members": [
-    "BaseComponent",
-    "DampingConstant",
-    "ExponentOfDamperForceExpression",
-    "GetEndPoints",
-    "LoadReferences",
-    "SetEndPoints",
-    "Type"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISimulationDamperFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents",
+   "features"
   ]
+ },
+ "title": "ISimulationDamperFeatureData",
+ "description": "Allows access to a damper feature in SOLIDWORKS Motion studies.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Add Damper to Motion Study (VBA)",
+   "href": "Add_Damper_to_Motion_Study_Example_VB.htm"
+  },
+  {
+   "title": "Add Damper to Motion Study (VB.NET)",
+   "href": "Add_Damper_to_Motion_Study_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Damper to Motion Study (C#)",
+   "href": "Add_Damper_to_Motion_Study_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ISimulation3DContactFeatureData",
+  "ISimulationForceFeatureData",
+  "ISimulationGravityFeatureData",
+  "ISimulationLinearSpringFeatureData",
+  "ISimulationMotorFeatureData",
+  "ISimulationSpringFeatureData"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition",
+  "IMotionStudy.CreateFeature"
+ ]
 }

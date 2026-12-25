@@ -1,44 +1,27 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IEdgeFlangeFeatureData",
-    "member": "PositionOffsetReference",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [
-      "IEdgeFlangeFeatureData.PositionOffsetDistance",
-      "IEdgeFlangeFeatureData.ReversePositionOffset"
-    ],
-    "keywords": [
-      "positionoffsetreference",
-      "iedgeflangefeaturedata",
-      "edge",
-      "flange",
-      "feature",
-      "data",
-      "position",
-      "offset",
-      "reference",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "IEdgeFlangeFeatureData.PositionOffsetReference",
-  "description": "Gets or sets the flange position offset reference for this edge flange.",
-  "signature": "System.Object PositionOffsetReference {get; set;}",
-  "parameters": [],
-  "returns": "Flange position offset reference for this edge flange",
-  "remarks": "This property is valid only if:\nIEdgeFlangeFeatureData::UsePositionOffset\nis set to true,\n- and -\nIEdgeFlangeFeatureData::PositionOffsetType\nis set to\nswFlangeOffsetTypes_e\n.:\nswFlangeOffsetUpToVertex\nswFlangeOffsetUpToSurface\nswFlangeOffsetFromSurface",
-  "examples": [],
-  "related": [
-    "IEdgeFlangeFeatureData.PositionOffsetDistance",
-    "IEdgeFlangeFeatureData.ReversePositionOffset"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "IEdgeFlangeFeatureData",
+  "member": "PositionOffsetReference",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP2",
+  "categories": [
+   "features",
+   "geometry"
+  ],
+  "readonly": false
+ },
+ "title": "IEdgeFlangeFeatureData.PositionOffsetReference",
+ "description": "Gets or sets the flange position offset reference for this edge flange.",
+ "signature": "System.Object PositionOffsetReference {get; set;}",
+ "parameters": [],
+ "returns": "Flange position offset reference for this edge flange",
+ "remarks": "This property is valid only if:\n- IEdgeFlangeFeatureData::UsePositionOffset is set to true,\n\n- and -\n\n- IEdgeFlangeFeatureData::PositionOffsetType is set to swFlangeOffsetTypes_e.:\n  - swFlangeOffsetUpToVertex\n  - swFlangeOffsetUpToSurface\n  - swFlangeOffsetFromSurface",
+ "examples": [],
+ "related": [
+  "IEdgeFlangeFeatureData.PositionOffsetDistance",
+  "IEdgeFlangeFeatureData.ReversePositionOffset"
+ ]
 }

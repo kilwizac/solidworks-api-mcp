@@ -3,27 +3,11 @@ type: property
 interface: ISplitLineFeatureData
 member: SplitAll
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISplitLineFeatureData.GetSplitTargetsCount
-  - ISplitLineFeatureData.IGetSplitTargets
-  - ISplitLineFeatureData.ISetSplitTargets
-  - ISplitLineFeatureData.SplitTargets
-keywords:
-  - splitall
-  - isplitlinefeaturedata
-  - split
-  - line
-  - feature
-  - data
-  - all
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISplitLineFeatureData.SplitAll
@@ -35,13 +19,14 @@ Gets or sets whether to split all targets.
 ```csharp
 System.Boolean SplitAll {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to split all targets, false to not
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

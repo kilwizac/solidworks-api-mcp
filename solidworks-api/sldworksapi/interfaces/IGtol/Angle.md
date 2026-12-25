@@ -3,19 +3,11 @@ type: property
 interface: IGtol
 member: Angle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - angle
-  - igtol
-  - gtol
-  - double
-readonly: null
+since_version: 2011 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IGtol.Angle
@@ -27,10 +19,11 @@ Gets or sets the rotation angle of this Gtol symbol.
 ```csharp
 System.Double Angle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Rotation angle in radians
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later

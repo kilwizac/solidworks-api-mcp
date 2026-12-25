@@ -3,32 +3,11 @@ type: property
 interface: IFlatPatternFeatureData
 member: CornerTrimRatioToThickness
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFlatPatternFeatureData.CornerTrimReliefDistance
-  - IFlatPatternFeatureData.CornerTrimReliefType
-  - IFlatPatternFeatureData.GetAddCornerTrim
-  - IFlatPatternFeatureData.SetAddCornerTrim
-  - IFlatPatternFeatureData.ShowSlitInCornerRelief
-  - IFlatPatternFeatureData.UseRatioToThickness
-keywords:
-  - corner
-  - trim
-  - cornertrimratiotothickness
-  - iflatpatternfeaturedata
-  - flat
-  - pattern
-  - feature
-  - data
-  - ratio
-  - thickness
-  - double
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFlatPatternFeatureData.CornerTrimRatioToThickness
@@ -40,19 +19,20 @@ Gets or sets the ratio of the relief thickness of the corner trim for the Flat-P
 ```csharp
 System.Double CornerTrimRatioToThickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Ratio
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## See Also
 
-- `IFlatPatternFeatureData.CornerTrimReliefDistance`
-- `IFlatPatternFeatureData.CornerTrimReliefType`
 - `IFlatPatternFeatureData.GetAddCornerTrim`
 - `IFlatPatternFeatureData.SetAddCornerTrim`
-- `IFlatPatternFeatureData.ShowSlitInCornerRelief`
+- `IFlatPatternFeatureData.CornerTrimReliefDistance`
+- `IFlatPatternFeatureData.CornerTrimReliefType`
 - `IFlatPatternFeatureData.UseRatioToThickness`
+- `IFlatPatternFeatureData.ShowSlitInCornerRelief`

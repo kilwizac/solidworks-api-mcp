@@ -3,25 +3,10 @@ type: method
 interface: IExtrudeFeatureData2
 member: IsBossFeature
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.IsBase2
-keywords:
-  - boss
-  - extrude
-  - see
-  - also
-  - iextrudefeaturedata2
-  - base
-  - isbossfeature
-  - feature
-  - data2
-  - boolean
+since_version: 2001Plus SP0
+categories: [features]
 ---
 
 # IExtrudeFeatureData2.IsBossFeature
@@ -33,13 +18,14 @@ Gets whether the extrusion is a boss feature.
 ```csharp
 System.Boolean IsBossFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this extrusion is a boss feature, false if not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

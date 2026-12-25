@@ -3,31 +3,11 @@ type: property
 interface: ICircularPatternFeatureData
 member: Direction2
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICircularPatternFeatureData.EqualSpacing2
-  - ICircularPatternFeatureData.Spacing2
-  - ICircularPatternFeatureData.Symmetric
-  - ICircularPatternFeatureData.TotalInstances2
-keywords:
-  - direction2
-  - icircularpatternfeaturedata
-  - circular
-  - pattern
-  - feature
-  - data
-  - boolean
-  - create
-  - bidirectional
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2017 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICircularPatternFeatureData.Direction2
@@ -39,9 +19,6 @@ Gets or sets whether to create a bidirectional circular pattern feature.
 ```csharp
 System.Boolean Direction2 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,15 +26,17 @@ True to create a bidirectional circular pattern feature, false to not
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- Create Bidirectional Circular Pattern Feature (C#) (Create_Bidirectional_Circular_Pattern_Feature_Example_CSharp.htm)
-- Create Bidirectional Circular Pattern Feature (VB.NET) (Create_Bidirectional_Circular_Pattern_Feature_Example_VBNET.htm)
-- Create Bidirectional Circular Pattern Feature (VBA) (Create_Bidirectional_Circular_Pattern_Feature_Example_VB.htm)
+- [Create Bidirectional Circular Pattern Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Bidirectional_Circular_Pattern_Feature_Example_CSharp.htm)
+- [Create Bidirectional Circular Pattern Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Bidirectional_Circular_Pattern_Feature_Example_VBNET.htm)
+- [Create Bidirectional Circular Pattern Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Bidirectional_Circular_Pattern_Feature_Example_VB.htm)
 
 ## See Also
 

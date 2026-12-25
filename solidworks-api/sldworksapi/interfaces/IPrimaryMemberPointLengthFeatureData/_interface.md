@@ -1,34 +1,32 @@
 ---
 type: interface
 interface: IPrimaryMemberPointLengthFeatureData
-inherits: null
-description: Allows access to a structure system member originating at a point and extending to a specified end condition.
-member_count: 10
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - DirectionReference
-  - EndCondition
-  - EndPlane
-  - EndPoint
-  - GetPoints
-  - GetPointsTypes
-  - Length
-  - ReverseDirection
+deprecated: false
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IPrimaryMemberPointLengthFeatureData
 
 Allows access to a structure system member originating at a point and extending to a specified end condition.
 
-## Common Members
+## Remarks
 
-- `DirectionReference`
-- `EndCondition`
-- `EndPlane`
-- `EndPoint`
-- `GetPoints`
-- `GetPointsTypes`
-- `Length`
-- `ReverseDirection`
+See the IStructureSystemFolder Remarks.
+
+For more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > PrimaryMember PropertyManager topic.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [Create Point Length Structure System Member (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Point_Length_SSMember_Example_VBNET.htm)
+- [Create Point Length Structure System Member (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Point_Length_SSMember_Example_CSharp.htm)
+
+## Accessors
+
+- `IPrimaryStructuralMemberFeatureData`
+- `IStructureSystemMemberFeatureData`

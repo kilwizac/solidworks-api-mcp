@@ -3,25 +3,10 @@ type: method
 interface: IHoleTable
 member: GetHoleLocationUseDocPrecision
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IHoleTable.GetHoleLocationPrecision
-  - IHoleTable.SetHoleLocationPrecision
-keywords:
-  - getholelocationusedocprecision
-  - iholetable
-  - hole
-  - table
-  - location
-  - use
-  - doc
-  - precision
-  - boolean
+since_version: 2004 SP0
+categories: [drawings]
 ---
 
 # IHoleTable.GetHoleLocationUseDocPrecision
@@ -33,13 +18,14 @@ Gets whether to display the location of this hole table using the document's loc
 ```csharp
 System.Boolean GetHoleLocationUseDocPrecision()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to display the location of this hole table using the document's location precision, false to not
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

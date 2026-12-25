@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAdditionalSymbol_e
-description: Additional symbols in Gtol frame boxes.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swAdditionalSymbol_e

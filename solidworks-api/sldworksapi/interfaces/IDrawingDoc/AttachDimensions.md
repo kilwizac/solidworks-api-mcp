@@ -3,28 +3,10 @@ type: method
 interface: IDrawingDoc
 member: AttachDimensions
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - dimensions
-  - drawings
-  - ui
-related:
-  - IDrawingDoc.Dimensions
-  - IDrawingDoc.InsertBaseDim
-  - IDrawingDoc.InsertModelAnnotations3
-  - IDrawingDoc.InsertModelDimensions
-keywords:
-  - attach
-  - dimensions
-  - attachdimensions
-  - idrawingdoc
-  - drawing
-  - doc
-  - void
+categories: [core, dimensions, drawings, ui]
 ---
 
 # IDrawingDoc.AttachDimensions
@@ -36,13 +18,6 @@ Attaches unattached dimensions.
 ```csharp
 void AttachDimensions()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 

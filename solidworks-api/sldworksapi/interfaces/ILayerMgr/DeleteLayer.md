@@ -3,27 +3,10 @@ type: method
 interface: ILayerMgr
 member: DeleteLayer
 returns: System.Boolean
-parameters:
-  -
-    name: Name
-    type: System.String
-    description: Name of the layer to delete
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - ILayerMgr.GetCurrentLayer
-keywords:
-  - deletelayer
-  - ilayermgr
-  - layer
-  - mgr
-  - delete
-  - name
-  - string
-  - boolean
+since_version: 2001 SP0
+categories: [drawings]
 ---
 
 # ILayerMgr.DeleteLayer
@@ -33,11 +16,9 @@ Deletes the specified layer in this drawing document.
 ## Signature
 
 ```csharp
-System.Boolean DeleteLayer( 
-   System.String
-Name
-)
+System.Boolean DeleteLayer(System.String Name)
 ```
+
 ## Parameters
 
 - `Name` (System.String): Name of the layer to delete
@@ -45,6 +26,10 @@ Name
 ## Return Value
 
 True if the layer was successfully deleted, false if not
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

@@ -3,37 +3,10 @@ type: method
 interface: IExtrudeFeatureData2
 member: GetDraftWhileExtruding
 returns: System.Boolean
-parameters:
-  -
-    name: Forward
-    type: System.Boolean
-    description: True for forward direction, false for reverse
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IExtrudeFeatureData2.GetDraftAngle
-  - IExtrudeFeatureData2.GetDraftOutward
-  - IExtrudeFeatureData2.SetDraftAngle
-  - IExtrudeFeatureData2.SetDraftOutward
-  - IExtrudeFeatureData2.SetDraftWhileExtruding
-keywords:
-  - drafts
-  - see
-  - also
-  - idraftfeaturedata2
-  - extrude
-  - getdraftwhileextruding
-  - iextrudefeaturedata2
-  - feature
-  - data2
-  - draft
-  - while
-  - extruding
-  - forward
-  - boolean
+since_version: 2001Plus SP0
+categories: [features]
 ---
 
 # IExtrudeFeatureData2.GetDraftWhileExtruding
@@ -43,11 +16,9 @@ Gets whether the feature is drafted while extruding in the forward or reverse di
 ## Signature
 
 ```csharp
-System.Boolean GetDraftWhileExtruding( 
-   System.Boolean
-Forward
-)
+System.Boolean GetDraftWhileExtruding(System.Boolean Forward)
 ```
+
 ## Parameters
 
 - `Forward` (System.Boolean): True for forward direction, false for reverse
@@ -55,6 +26,10 @@ Forward
 ## Return Value
 
 True if feature is drafted while extruding, false if not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

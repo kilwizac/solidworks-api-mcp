@@ -1,0 +1,45 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Block Definitions and Block Instances",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Block Definitions and Block Instances",
+ "body": "The ISketchBlockDefinition and ISketchBlockInstance interfaces replace the now obsolete IBlockDefinition and IBlockInstance interfaces.\n\nBlocks have definitions and instances. You can use block definitions and block instances in:\n- parts and assemblies for laying out key design components in 2D, analyzing kinematic motion in 2D, analyzing tolerance stack-ups between mating parts or features, etc.\n- drawings for items that you use often, such as standard notes, title blocks, label positions, etc.\n\nIn parts and assemblies only, block instances appear in the FeatureManager design tree under sketch features. In drawings only, block definitions appear as features in the FeatureManager design tree.\n\nEdits to block definitions apply to all block instances of the same block definition, but changes to block instances apply only to the selected block instance.\n\nThe ISketchManager interface includes methods for creating, inserting, getting, and editing block definitions and block instances.\n\n## Block definitions\n\n| To... | Use... | Instead of using the now obsolete... |\n|---|---|---|\n| Create block definitions and compound notes | ISketchManager::MakeSketchBlockFromFile; or -; ISketchManager::MakeSketchBlockFromSelected; or -; ISketchManager::MakeSketchBlockFromSketch | IDrawingDoc::MakeBlockDefinition and IDrawingDoc::CreateCompoundNote |\n| Edit block definitions | ISketchManager::EditSketchBlock and ISketchManager::EndEditSketchBlock | IDrawingDoc::GetEditBlock |\n| Explode block definitions | ISketchManager::ExplodeSketchBlockInstance | IDrawingDoc::ExplodeBlockInstance |\n| Get block definitions in parts or assemblies | ISketchManager::GetSketchBlockDefinitions; or -; Traverse the FeatureManager design tree to get the sketch under which the block instance appears, get the block instance from the sketch using ISketch::GetSketchBlockInstances, and from the block instance get its block definition using ISketchBlockInstance::Definition | None |\n| Get block definitions in drawings | ISketchManager::GetSketchBlockDefinitions; or -; Traverse the FeatureManager design tree to get the block and then use IFeature::GetSpecificFeature2 | IDrawingDoc::GetBlockDefinition and IDrawingDoc::GetBlockDefinitions |\n| Get notes in block definitions | ISketchBlockDefinition::GetNotes | IBlockDefinition::GetNotes |\n| Get sketch and sketch entities in block definitions | ISketchBlockDefinition::GetArcs, ISketchBlockDefinition::GetEllipses, ISketchBlockDefinition::GetLines, ISketchBlockDefinition::GetParabolas, ISketchBlockDefinition::GetSketch, ISketchBlockDefinition::GetSplines2, and ISketchBlockDefinition::GetUserPoints | IBlockDefinition::GetSketch |\n| Identify sketch block definitions | ISketchBlockDefinition::GetFeature and IFeature::GetTypeName2; For example, in VBA: Dim swFeature as SldWorks.Feature; Set swFeature = swSketchBlockDefinition.GetFeature; Debug.Print swFeature.Name & [\" & swFeature.GetTypeName2 & \"]\"; swFeature.GetTypeName2 returns SketchBlockDef. | None |\n| Link block definitions to files | ISketchBlockDefinition::FileName and ISketchBlockDefinition::LinkToFile | IBlockDefinition::GetExternalFileName, IBlockDefinition::GetUseExternalFile, IBlockDefinition::SetExternalFileName, and IBlockDefinition::SetUseExternalFile |\n| Save block definitions to files | ISketchBlockDefinition::Save | IDrawingDoc::SaveBlock |\n\n## Block instances\n\n| To... | Use... | Instead of using the now obsolete... |\n|---|---|---|\n| Edit block instances | ISketchBlockInstance::SetAttributeValue | IBlockInstance::SetAttributeValue |\n| Explode block instances | ISketchManager::ExplodeSketchBlockInstance | IDrawingDoc::ExplodeBlockInstance |\n| Get attributes and set attribute values for block instances | ISketchBlockInstance::GetAttributes, ISketchBlockInstance::GetAttributeValue, and ISketchBlockInstance::SetAttributeValue | IBlockInstance::GetAttributes, IBlockInstance::GetAttributeValue, and IBlockInstance::SetAttributeValue |\n| Get block instances | ISketchBlockDefinition::GetInstances | IBlockDefinition::GetBlockInstances |\n| Insert block instances | ISketchManager::InsertSketchBlockInstance | IDrawingDoc::InsertBlock; or -; IBlockDefinition::InsertInstance |\n\nExamine ISketchManager, ISketchBlockDefinition, and ISketchBlockInstance to see all of the methods and properties available for blocks. See the SOLIDWORKS Help for additional details about blocks.",
+ "members": [
+  "ISketchBlockDefinition",
+  "ISketchBlockInstance",
+  "ISketchManager",
+  "ISketchManager.MakeSketchBlockFromFile",
+  "ISketchManager.MakeSketchBlockFromSelected",
+  "ISketchManager.MakeSketchBlockFromSketch",
+  "ISketchManager.EditSketchBlock",
+  "ISketchManager.EndEditSketchBlock",
+  "ISketchManager.ExplodeSketchBlockInstance",
+  "ISketchManager.GetSketchBlockDefinitions",
+  "ISketch.GetSketchBlockInstances",
+  "ISketchBlockInstance.Definition",
+  "IFeature.GetSpecificFeature2",
+  "ISketchBlockDefinition.GetNotes",
+  "ISketchBlockDefinition.GetArcs",
+  "ISketchBlockDefinition.GetEllipses",
+  "ISketchBlockDefinition.GetLines",
+  "ISketchBlockDefinition.GetParabolas",
+  "ISketchBlockDefinition.GetSketch",
+  "ISketchBlockDefinition.GetSplines2",
+  "ISketchBlockDefinition.GetUserPoints",
+  "ISketchBlockDefinition.GetFeature",
+  "IFeature.GetTypeName2",
+  "ISketchBlockDefinition.FileName",
+  "ISketchBlockDefinition.LinkToFile",
+  "ISketchBlockDefinition.Save",
+  "ISketchBlockInstance.SetAttributeValue",
+  "ISketchBlockInstance.GetAttributes",
+  "ISketchBlockInstance.GetAttributeValue",
+  "ISketchBlockDefinition.GetInstances",
+  "ISketchManager.InsertSketchBlockInstance"
+ ],
+ "related": []
+}

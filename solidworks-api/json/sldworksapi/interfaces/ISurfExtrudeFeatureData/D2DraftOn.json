@@ -1,52 +1,33 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISurfExtrudeFeatureData",
-    "member": "D2DraftOn",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ISurfExtrudeFeatureData.D1DraftOn",
-      "ISurfExtrudeFeatureData.D2CapEnd",
-      "ISurfExtrudeFeatureData.D2DraftAngle",
-      "ISurfExtrudeFeatureData.D2DraftOutward"
-    ],
-    "keywords": [
-      "d2drafton",
-      "isurfextrudefeaturedata",
-      "surf",
-      "extrude",
-      "feature",
-      "data",
-      "d2",
-      "draft",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "ISurfExtrudeFeatureData.D2DraftOn",
-  "description": "Gets or sets whether to draft the extruded surface in Direction 2.",
-  "signature": "System.Boolean D2DraftOn {get; set;}",
-  "parameters": [],
-  "returns": "True to draft the extruded surface in Direction 2, false to not (see Remarks )",
-  "remarks": "This property is only available if\nISurfExtrudeFeatureData::BothDirections\n= true.\nSee\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [
-    {
-      "title": "ISurfExtrudeFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISurfExtrudeFeatureData",
+  "member": "D2DraftOn",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2017 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ISurfExtrudeFeatureData.D1DraftOn",
-    "ISurfExtrudeFeatureData.D2CapEnd",
-    "ISurfExtrudeFeatureData.D2DraftAngle",
-    "ISurfExtrudeFeatureData.D2DraftOutward"
-  ]
+  "readonly": false
+ },
+ "title": "ISurfExtrudeFeatureData.D2DraftOn",
+ "description": "Gets or sets whether to draft the extruded surface in Direction 2.",
+ "signature": "System.Boolean D2DraftOn {get; set;}",
+ "parameters": [],
+ "returns": "True to draft the extruded surface in Direction 2, false to not (see Remarks)",
+ "remarks": "This property is only available if ISurfExtrudeFeatureData::BothDirections = true.\n\nSee Accessing Selections that Define Features for additional details.",
+ "examples": [
+  {
+   "title": "ISurfExtrudeFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData.html"
+  }
+ ],
+ "related": [
+  "ISurfExtrudeFeatureData.D2DraftAngle",
+  "ISurfExtrudeFeatureData.D2DraftOutward",
+  "ISurfExtrudeFeatureData.D2CapEnd",
+  "ISurfExtrudeFeatureData.D1DraftOn"
+ ]
 }

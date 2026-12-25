@@ -3,23 +3,10 @@ type: method
 interface: ICornerTreatmentGroupFolder
 member: GetCornerTreatments
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getcornertreatments
-  - icornertreatmentgroupfolder
-  - corner
-  - treatment
-  - group
-  - folder
-  - treatments
-  - object
-  - icornermanagementfolder
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ICornerTreatmentGroupFolder.GetCornerTreatments
@@ -31,22 +18,19 @@ Gets the corner treatments in this corner treatment group folder.
 ```csharp
 System.Object GetCornerTreatments()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IFeature s
+Array of IFeatures
 
 ## Remarks
 
-Cast the returned features to
-ICornerTreatmentFeatureData
-or call
-IFeature::GetDefinition
-.
+Cast the returned features to ICornerTreatmentFeatureData or call IFeature::GetDefinition.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

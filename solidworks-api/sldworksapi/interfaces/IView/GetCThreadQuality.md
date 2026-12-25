@@ -3,23 +3,10 @@ type: method
 interface: IView
 member: GetCThreadQuality
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.SetDisplayMode4
-keywords:
-  - getcthreadquality
-  - iview
-  - view
-  - thread
-  - quality
-  - boolean
-  - setdisplaymode4
+since_version: 2021 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetCThreadQuality
@@ -31,17 +18,18 @@ Gets the cosmetic thread display quality in this view.
 ```csharp
 System.Boolean GetCThreadQuality()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if precision quality, false if draft quality
 
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
 ## Examples
 
-- IView::SetDisplayMode4 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IView~SetDisplayMode4)
+- [IView::SetDisplayMode4](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IView~SetDisplayMode4.html)
 
 ## See Also
 

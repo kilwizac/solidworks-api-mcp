@@ -3,28 +3,11 @@ type: property
 interface: ISimulationForceFeatureData
 member: ReactionLocation
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationForceFeatureData.ActionDirection
-  - ISimulationForceFeatureData.ActionLocation
-  - ISimulationForceFeatureData.ActionType
-keywords:
-  - reactionlocation
-  - isimulationforcefeaturedata
-  - simulation
-  - force
-  - feature
-  - data
-  - reaction
-  - location
-  - object
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationForceFeatureData.ReactionLocation
@@ -36,16 +19,17 @@ Gets or sets the location at which to apply the force for an action/reaction for
 ```csharp
 System.Object ReactionLocation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Vertex, circle/sphere/torus center, or edge midpoint
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
+- `ISimulationForceFeatureData.ActionType`
 - `ISimulationForceFeatureData.ActionDirection`
 - `ISimulationForceFeatureData.ActionLocation`
-- `ISimulationForceFeatureData.ActionType`

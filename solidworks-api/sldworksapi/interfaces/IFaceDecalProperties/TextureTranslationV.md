@@ -3,27 +3,10 @@ type: property
 interface: IFaceDecalProperties
 member: TextureTranslationV
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - ui
-related:
-  - IFaceDecalProperties.TextureAngleUV
-  - IFaceDecalProperties.TextureTranslationU
-  - IFaceDecalProperties.TextureUScale
-  - IFaceDecalProperties.TextureVScale
-keywords:
-  - texturetranslationv
-  - ifacedecalproperties
-  - face
-  - decal
-  - properties
-  - texture
-  - translation
-  - double
+since_version: 2008 SP0
+categories: [geometry, ui]
 readonly: true
 ---
 
@@ -36,17 +19,18 @@ Gets the translation of the decal texture in the V direction.
 ```csharp
 System.Double TextureTranslationV {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Translation of the decal texture in the V direction
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- IFaceDecalProperties (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties)
+- [IFaceDecalProperties](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties.html)
 
 ## See Also
 

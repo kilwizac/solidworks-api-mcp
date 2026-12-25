@@ -1,35 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchArc",
-    "inherits": null,
-    "description": "Provides access to properties and methods for sketched arc entities.",
-    "member_count": 18,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "GetCenterPoint",
-      "GetCenterPoint2",
-      "GetEndPoint",
-      "GetEndPoint2",
-      "GetNormalVector",
-      "GetRadius",
-      "GetRotationDir",
-      "GetStartPoint"
-    ]
-  },
-  "title": "ISketchArc",
-  "description": "Provides access to properties and methods for sketched arc entities.",
-  "common_members": [
-    "GetCenterPoint",
-    "GetCenterPoint2",
-    "GetEndPoint",
-    "GetEndPoint2",
-    "GetNormalVector",
-    "GetRadius",
-    "GetRotationDir",
-    "GetStartPoint"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchArc",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchArc",
+ "description": "Provides access to properties and methods for sketched arc entities.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Sketch Arc Data (VBA)",
+   "href": "Get_Sketch_Arc_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get Sketch Arc Data (VB.NET)",
+   "href": "Get_Sketch_Arc_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Sketch Arc Data (C#)",
+   "href": "Get_Sketch_Arc_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.SketchArc"
+ ],
+ "accessors": [
+  "IRackPinionMateFeatureData.EntitiesToMate",
+  "ISketchManager.CreateArc",
+  "ISketchManager.PerimeterCircle",
+  "ISweepFeatureData.GuideCurves"
+ ]
 }

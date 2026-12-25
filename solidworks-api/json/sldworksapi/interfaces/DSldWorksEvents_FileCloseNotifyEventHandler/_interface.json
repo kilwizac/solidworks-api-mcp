@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_FileCloseNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when SOLIDWORKS is finished closing a file.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_FileCloseNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2012 SP0",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_FileCloseNotifyEventHandler",
+ "description": "Notifies the user program when SOLIDWORKS is finished closing a file.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_FileCloseNotifyEventHandler(System.String FileName, System.Int32 reason)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Name of closed file"
   },
-  "title": "DSldWorksEvents_FileCloseNotifyEventHandler",
-  "description": "Notifies the user program when SOLIDWORKS is finished closing a file.",
-  "common_members": []
+  {
+   "name": "reason",
+   "type": "System.Int32",
+   "description": "Reason for closing as defined in swFileCloseNotifyReason_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "This event occurs after a drawing document is closed using ISldWorks::CloseAndReopen.\n\nIf developing a C++ application, use swAppFileCloseNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

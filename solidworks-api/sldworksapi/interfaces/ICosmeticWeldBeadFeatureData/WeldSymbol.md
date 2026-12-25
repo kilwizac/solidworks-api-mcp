@@ -3,24 +3,11 @@ type: property
 interface: ICosmeticWeldBeadFeatureData
 member: WeldSymbol
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - weldsymbol
-  - icosmeticweldbeadfeaturedata
-  - cosmetic
-  - weld
-  - bead
-  - feature
-  - data
-  - symbol
-  - object
-readonly: null
+since_version: 2013 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICosmeticWeldBeadFeatureData.WeldSymbol
@@ -32,10 +19,11 @@ Gets or sets the weld symbol for this weld bead.
 ```csharp
 System.Object WeldSymbol {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IWeldSymbol
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later

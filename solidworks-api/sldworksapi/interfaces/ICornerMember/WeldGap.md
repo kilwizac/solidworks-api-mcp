@@ -3,23 +3,11 @@ type: property
 interface: ICornerMember
 member: WeldGap
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - weldgap
-  - icornermember
-  - corner
-  - member
-  - weld
-  - gap
-  - double
-  - icornermanagementfolder
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICornerMember.WeldGap
@@ -31,14 +19,15 @@ Gets and sets the weld gap of this corner member.
 ```csharp
 System.Double WeldGap {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Weld gap in meters between members; default is 0.0
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

@@ -3,31 +3,10 @@ type: method
 interface: ICompositeCurveFeatureData
 member: SetEntitiesToJoin
 returns: void
-parameters:
-  -
-    name: EntVar
-    type: System.Object
-    description: Array of entities (see Remarks )
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICompositeCurveFeatureData.ISetEntitiesToJoin
-keywords:
-  - setentitiestojoin
-  - icompositecurvefeaturedata
-  - composite
-  - curve
-  - feature
-  - data
-  - entities
-  - join
-  - ent
-  - var
-  - object
-  - void
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # ICompositeCurveFeatureData.SetEntitiesToJoin
@@ -37,25 +16,22 @@ Sets the entities to join to create this composite curve.
 ## Signature
 
 ```csharp
-void SetEntitiesToJoin( 
-   System.Object
-EntVar
-)
+void SetEntitiesToJoin(System.Object EntVar)
 ```
+
 ## Parameters
 
-- `EntVar` (System.Object): Array of entities (see Remarks )
-
-## Return Value
-
-Unknown.
+- `EntVar` (System.Object): Array of entities (see Remarks)
 
 ## Remarks
 
 The entities can be edges, reference curves other than composite curves, projection curves, and sketch entities.
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

@@ -3,21 +3,10 @@ type: method
 interface: ICustomSymbol
 member: GetSketchPosition
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getsketchposition
-  - icustomsymbol
-  - custom
-  - symbol
-  - sketch
-  - position
-  - object
+categories: [sketches]
 ---
 
 # ICustomSymbol.GetSketchPosition
@@ -29,10 +18,3 @@ Obsolete. Not superseded.
 ```csharp
 System.Object GetSketchPosition()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

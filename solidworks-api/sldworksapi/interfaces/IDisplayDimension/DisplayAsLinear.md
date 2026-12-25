@@ -3,26 +3,11 @@ type: property
 interface: IDisplayDimension
 member: DisplayAsLinear
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.Foreshortened
-  - IDisplayDimension.Type2
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - linear
-  - displayaslinear
-  - idisplaydimension
-  - display
-  - boolean
-readonly: null
+since_version: 1999
+categories: [dimensions]
+readonly: false
 ---
 
 # IDisplayDimension.DisplayAsLinear
@@ -34,9 +19,6 @@ Gets or sets whether this diameter dimension is displayed as a linear dimension.
 ```csharp
 System.Boolean DisplayAsLinear {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,11 +27,14 @@ True displays a linear dimension, false displays a diameter dimension
 ## Remarks
 
 This property applies only to diameter dimensions. It does not affect other types of dimensions.
-After using this property, use
-IModelDoc2::GraphicsRedraw2
-to redraw the graphics window to see your changes.
+
+After using this property, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window to see your changes.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 
-- `IDisplayDimension.Foreshortened`
 - `IDisplayDimension.Type2`
+- `IDisplayDimension.Foreshortened`

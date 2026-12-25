@@ -3,28 +3,11 @@ type: property
 interface: ICurveDrivenPatternFeatureData
 member: D2InstanceCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICurveDrivenPatternFeatureData.D1InstanceCount
-  - ICurveDrivenPatternFeatureData.Dir2Specified
-keywords:
-  - d2instancecount
-  - icurvedrivenpatternfeaturedata
-  - curve
-  - driven
-  - pattern
-  - feature
-  - data
-  - d2
-  - instance
-  - count
-  - int32
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ICurveDrivenPatternFeatureData.D2InstanceCount
@@ -36,13 +19,14 @@ Gets or sets the number of instances in Direction 2 of this bidirectional curve-
 ```csharp
 System.Int32 D2InstanceCount {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of instances
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

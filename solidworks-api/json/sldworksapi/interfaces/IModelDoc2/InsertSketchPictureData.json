@@ -1,84 +1,43 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IModelDoc2",
-    "member": "InsertSketchPictureData",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "Width",
-        "type": "System.Int16",
-        "description": "Width of the image"
-      },
-      {
-        "name": "Height",
-        "type": "System.Int16",
-        "description": "Height of the image"
-      },
-      {
-        "name": "PDataIn",
-        "type": "System.Int32",
-        "description": "Pointer to a raw bitmap (HBITMAP) cast as a long"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "documents",
-      "sketches",
-      "ui"
-    ],
-    "related": [
-      "IModelDoc2.InsertSketchPicture"
-    ],
-    "keywords": [
-      "pictures",
-      "sketch",
-      "see",
-      "also",
-      "isketch",
-      "bitmaps",
-      "sketches",
-      "insertsketchpicturedata",
-      "imodeldoc2",
-      "model",
-      "doc2",
-      "insert",
-      "picture",
-      "data",
-      "width",
-      "int16",
-      "height",
-      "int32",
-      "void"
-    ]
-  },
-  "title": "IModelDoc2.InsertSketchPictureData",
-  "description": "Inserts a picture into the current sketch.",
-  "signature": "void InsertSketchPictureData( \n   System.Int16\nWidth\n,\n   System.Int16\nHeight\n,\n   System.Int32\nPDataIn\n)",
-  "parameters": [
-    {
-      "name": "Width",
-      "type": "System.Int16",
-      "description": "Width of the image"
-    },
-    {
-      "name": "Height",
-      "type": "System.Int16",
-      "description": "Height of the image"
-    },
-    {
-      "name": "PDataIn",
-      "type": "System.Int32",
-      "description": "Pointer to a raw bitmap (HBITMAP) cast as a long"
-    }
-  ],
-  "returns": "",
-  "remarks": "If your application must be x64 compatible, then use\nIModelDoc2::InsertSketchPictureDatax64\n.\nA copy of the specified bitmap data is created. The SOLIDWORKS Design software does not release your bitmap object.",
-  "examples": [],
-  "related": [
-    "IModelDoc2.InsertSketchPicture"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDoc2",
+  "member": "InsertSketchPictureData",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "core",
+   "documents",
+   "sketches",
+   "ui"
   ]
+ },
+ "title": "IModelDoc2.InsertSketchPictureData",
+ "description": "Obsolete. Superseded by IModelDoc2::InsertSketchPictureDatax64.\n\nThis method is unsafe to use with 64-bit SOLIDWORKS, i.e. all versions since SOLIDWORKS 2016.\n\nThe 32-bit integer returned may be to small to contain the 64-bit window handle/pointer, and will be truncated silently. A critical exception will occur sometime later, when the truncated handle/pointer is used.\n\nInserts a picture into the current sketch.",
+ "signature": "void InsertSketchPictureData(System.Int16 Width, System.Int16 Height, System.Int32 PDataIn)",
+ "parameters": [
+  {
+   "name": "Width",
+   "type": "System.Int16",
+   "description": "Width of the image"
+  },
+  {
+   "name": "Height",
+   "type": "System.Int16",
+   "description": "Height of the image"
+  },
+  {
+   "name": "PDataIn",
+   "type": "System.Int32",
+   "description": "Pointer to a raw bitmap (HBITMAP) cast as a long"
+  }
+ ],
+ "returns": "",
+ "remarks": "All applications are required to be compatible with SOLIDWORKS x64. You must replace all calls to 32-bit only APIs with calls to their 64-bit safe counterparts.\n\nSee Eliminating 32-bit only API use for more information.\n\nA copy of the specified bitmap data is created. The SOLIDWORKS Design software does not release your bitmap object.",
+ "examples": [],
+ "related": [
+  "IModelDoc2.InsertSketchPicture"
+ ]
 }

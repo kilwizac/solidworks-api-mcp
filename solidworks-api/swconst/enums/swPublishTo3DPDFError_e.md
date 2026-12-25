@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPublishTo3DPDFError_e
-description: Status codes for publishing SOLIDWORKS MBD 3D PDF files.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swPublishTo3DPDFError_e

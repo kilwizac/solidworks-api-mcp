@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerPageBitmapButtons_e
-description: PropertyManager page bitmap buttons.
-member_count: 38
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 38
+categories: [constants]
 ---
 
 # swPropertyManagerPageBitmapButtons_e

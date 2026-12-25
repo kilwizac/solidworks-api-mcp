@@ -3,23 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: MirrorType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - mirrortype
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - mirror
-  - type
-  - int32
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.MirrorType
@@ -31,20 +19,19 @@ Gets or sets how to flip the profile of the thread helix of this thread feature.
 ```csharp
 System.Int32 MirrorType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Mirror profile type as defined in swThreadMirrorType_e ; default is swThreadMirrorType_e.swThreadMirrorType_Horizontally
+Mirror profile type as defined in swThreadMirrorType_e; default is swThreadMirrorType_e.swThreadMirrorType_Horizontally
 
 ## Remarks
 
-This property is valid only if
-IThreadFeatureData::MirrorProfile
-is set to true.
+This property is valid only if IThreadFeatureData::MirrorProfile is set to true.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)

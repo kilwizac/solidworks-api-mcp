@@ -3,28 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: TrimEndFace
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IThreadFeatureData.MultipleStart
-  - IThreadFeatureData.RightHanded
-  - IThreadFeatureData.TrimStartFace
-keywords:
-  - trimendface
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - trim
-  - end
-  - face
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IThreadFeatureData.TrimEndFace
@@ -36,9 +19,6 @@ Gets or sets whether to align the thread to the end face of this thread feaure.
 ```csharp
 System.Boolean TrimEndFace {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,12 +28,16 @@ True to align the thread to the end face, false to not (default)
 
 This property is valid only if the thread profile extends beyond the trimming face.
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)
 
 ## See Also
 
+- `IThreadFeatureData.TrimStartFace`
 - `IThreadFeatureData.MultipleStart`
 - `IThreadFeatureData.RightHanded`
-- `IThreadFeatureData.TrimStartFace`

@@ -3,21 +3,10 @@ type: method
 interface: IEdge
 member: EnumCoEdges
 returns: EnumCoEdges
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IEnumCoEdges.Next
-keywords:
-  - enumcoedges
-  - iedge
-  - edge
-  - co
-  - edges
+categories: [documents, geometry]
 ---
 
 # IEdge.EnumCoEdges
@@ -29,9 +18,6 @@ Lists the coedges that reference this edge.
 ```csharp
 EnumCoEdges EnumCoEdges()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

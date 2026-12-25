@@ -3,27 +3,11 @@ type: property
 interface: IPartingSurfaceFeatureData
 member: PullDirectionBase
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IPartingSurfaceFeatureData.PullDirectionType
-keywords:
-  - pulldirectionbase
-  - ipartingsurfacefeaturedata
-  - parting
-  - surface
-  - feature
-  - data
-  - pull
-  - direction
-  - base
-  - object
-readonly: null
+since_version: 2005 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IPartingSurfaceFeatureData.PullDirectionBase
@@ -35,19 +19,18 @@ Gets or sets the entity that defines the direction of pull for this parting surf
 ```csharp
 System.Object PullDirectionBase {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Edge , face , plane , or axis
+Edge, face, plane, or axis
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

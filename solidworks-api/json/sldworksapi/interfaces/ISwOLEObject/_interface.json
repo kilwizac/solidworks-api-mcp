@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISwOLEObject",
-    "inherits": null,
-    "description": "Allows access to an OLE object.",
-    "member_count": 13,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "Aspect",
-      "Boundaries",
-      "Buffer",
-      "BufferSize",
-      "Clsid",
-      "FileName",
-      "IGetBoundaries",
-      "IGetBuffer"
-    ]
-  },
-  "title": "ISwOLEObject",
-  "description": "Allows access to an OLE object.",
-  "common_members": [
-    "Aspect",
-    "Boundaries",
-    "Buffer",
-    "BufferSize",
-    "Clsid",
-    "FileName",
-    "IGetBoundaries",
-    "IGetBuffer"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISwOLEObject",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ISwOLEObject",
+ "description": "Allows access to an OLE object.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get OLE Object Data (VBA)",
+   "href": "Get_OLE_Object_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get OLE Object Data (VB.NET)",
+   "href": "Get_OLE_Object_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get OLE Object Data (C#)",
+   "href": "Get_OLE_Object_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IModelDocExtension.CreateOLEObject",
+  "IModelDocExtension.ICreateOLEObject",
+  "IModelDocExtension.GetOLEObjects",
+  "IModelDocExtension.IGetOLEObjects",
+  "IModelDocExtension.InsertObjectFromFile"
+ ]
 }

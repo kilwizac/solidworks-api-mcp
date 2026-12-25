@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserMessageBarSeverity_e
-description: Types of severities for message bars.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swUserMessageBarSeverity_e

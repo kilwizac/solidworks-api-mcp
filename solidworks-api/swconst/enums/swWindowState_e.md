@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWindowState_e
-description: Window states.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swWindowState_e

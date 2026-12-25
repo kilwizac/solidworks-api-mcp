@@ -1,20 +1,26 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_FileSavePostCancelNotifyEventHandler
-inherits: null
-description: Fired if
-FileSavePostNotify
-is not fired.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-  - file-io
-common_members: []
+deprecated: false
+since_version: 2005 SP0
+categories: [assemblies, file-io]
 ---
 
 # DAssemblyDocEvents_FileSavePostCancelNotifyEventHandler
 
-Fired if
-FileSavePostNotify
-is not fired.
+Fired if FileSavePostNotify is not fired.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_FileSavePostCancelNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swAssemblyFileSavePostCancelNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

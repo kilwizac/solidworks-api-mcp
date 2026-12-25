@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPrintSelectionScaleFactor_e
-description: Drawing print selection scale options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPrintSelectionScaleFactor_e

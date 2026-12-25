@@ -1,34 +1,12 @@
 ---
-type: property
+type: method
 interface: IModelDoc2
 member: ResetPropertyExtension
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.AddPropertyExtension
-  - IModelDoc2.GetPropertyExtension
-keywords:
-  - model
-  - documents
-  - see
-  - also
-  - imodeldoc2
-  - imodeldocextension
-  - interfaces
-  - extensions
-  - extension
-  - resetpropertyextension
-  - doc2
-  - reset
-  - void
-readonly: null
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ResetPropertyExtension
@@ -40,13 +18,10 @@ Clears all values stored in the property extension.
 ```csharp
 void ResetPropertyExtension()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

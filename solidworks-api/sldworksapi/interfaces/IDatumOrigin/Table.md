@@ -3,24 +3,10 @@ type: property
 interface: IDatumOrigin
 member: Table
 returns: HoleTable
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - hole
-  - tables
-  - see
-  - also
-  - iholetable
-  - datum
-  - origins
-  - table
-  - idatumorigin
-  - origin
+since_version: 2004 SP0
+categories: [dimensions]
 readonly: true
 ---
 
@@ -33,10 +19,11 @@ Gets the hole table associated with this datum origin.
 ```csharp
 HoleTable Table {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IHoleTable object associated with datum origin
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later

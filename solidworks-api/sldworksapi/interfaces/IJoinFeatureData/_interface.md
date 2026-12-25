@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: IJoinFeatureData
-inherits: null
-description: Allows access to a join feature.
-member_count: 8
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - ForceSurfaceContact
-  - GetJoinedPartsCount
-  - HideParts
-  - IGetJoinedParts
-  - ISetJoinedParts
-  - JoinedParts
-  - ReleaseSelectionAccess
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IJoinFeatureData
 
 Allows access to a join feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `ForceSurfaceContact`
-- `GetJoinedPartsCount`
-- `HideParts`
-- `IGetJoinedParts`
-- `ISetJoinedParts`
-- `JoinedParts`
-- `ReleaseSelectionAccess`
+- [Insert Join Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Join_Feature_Example_CSharp.htm)
+- [Insert Join Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Join_Feature_Example_VBNET.htm)
+- [Insert Join Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Join_Feature_Example_VB.htm)
+
+## See Also
+
+- `IAssemblyDoc.InsertJoin2`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

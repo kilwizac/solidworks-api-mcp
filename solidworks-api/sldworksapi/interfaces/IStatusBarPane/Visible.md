@@ -3,21 +3,11 @@ type: property
 interface: IStatusBarPane
 member: Visible
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - visible
-  - istatusbarpane
-  - status
-  - bar
-  - pane
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
+readonly: false
 ---
 
 # IStatusBarPane.Visible
@@ -29,10 +19,11 @@ Shows or hides this pane.
 ```csharp
 System.Boolean Visible {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True shows the pane, false hides it
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

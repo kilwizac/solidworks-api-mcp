@@ -1,17 +1,64 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_ModifyTableNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies your program when a table has been modified in a drawing.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_ModifyTableNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2011 SP0",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_ModifyTableNotifyEventHandler",
+ "description": "Notifies your program when a table has been modified in a drawing.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_ModifyTableNotifyEventHandler(TableAnnotation TableAnnotation, System.Int32 TableType, System.Int32 reason, System.Int32 RowInfo, System.Int32 ColumnInfo, System.String DataInfo)",
+ "parameters": [
+  {
+   "name": "TableAnnotation",
+   "type": "TableAnnotation",
+   "description": "ITableAnnotation"
   },
-  "title": "DDrawingDocEvents_ModifyTableNotifyEventHandler",
-  "description": "Notifies your program when a table has been modified in a drawing.",
-  "common_members": []
+  {
+   "name": "TableType",
+   "type": "System.Int32",
+   "description": "Type of table as defined in swTableAnnotationType_e"
+  },
+  {
+   "name": "reason",
+   "type": "System.Int32",
+   "description": "Reason as defined in swModifyTableNotifyReason_e"
+  },
+  {
+   "name": "RowInfo",
+   "type": "System.Int32",
+   "description": "Index of modified row"
+  },
+  {
+   "name": "ColumnInfo",
+   "type": "System.Int32",
+   "description": "Index of modified column"
+  },
+  {
+   "name": "DataInfo",
+   "type": "System.String",
+   "description": "Modified string"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingModifyTableNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notification When Changing a Table in a Drawing Document (C#)",
+   "href": "Fire_Notification_When_Changing_a_Table_in_a_Drawing_Document_Example_CSharp.htm"
+  },
+  {
+   "title": "Fire Notification When Changing a Table in a Drawing Document (VB.NET)",
+   "href": "Fire_Notification_When_Changing_a_Table_in_a_Drawing_Document_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notification When Changing a Table in a Drawing Document (VBA)",
+   "href": "Fire_Notification_When_Changing_a_Table_in_a_Drawing_Document_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

@@ -1,36 +1,34 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPartExplodeStep",
-    "inherits": null,
-    "description": "Allows access to the explode step of an explode view of a multibody part.",
-    "member_count": 8,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "parts"
-    ],
-    "common_members": [
-      "AutoSpaceBodiesOnDrag",
-      "ExplodeDistance",
-      "GetBodies",
-      "GetExplodeDirection",
-      "Name",
-      "ReverseTranslationDirection",
-      "SetBodies",
-      "SetExplodeDirection"
-    ]
-  },
-  "title": "IPartExplodeStep",
-  "description": "Allows access to the explode step of an explode view of a multibody part.",
-  "common_members": [
-    "AutoSpaceBodiesOnDrag",
-    "ExplodeDistance",
-    "GetBodies",
-    "GetExplodeDirection",
-    "Name",
-    "ReverseTranslationDirection",
-    "SetBodies",
-    "SetExplodeDirection"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPartExplodeStep",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2020 SP0",
+  "categories": [
+   "documents",
+   "parts"
   ]
+ },
+ "title": "IPartExplodeStep",
+ "description": "Allows access to the explode step of an explode view of a multibody part.",
+ "remarks": "This interface is valid only for an active current explode view of a multibody part. To create an explode view of a multibody part, call IPartDoc::CreateExplodedView.\n\nThe setter properties and methods of this interface:\n- Always clear selection lists.\n- Do not work if the Explode PropertyManager is open.\n- Do not work if any body is being edited in the context of the multibody part.\n\nTo edit an explode step:\n1. Use IPartDoc::ShowExploded to activate the explode view of interest.\n2. Use IPartDoc::GetExplodedViewConfigurationName to get the configuration for the explode view.\n3. Call IConfiguration::GetPartExplodeStep to access the explode step of interest.\n4. Call IModelDocExtension::SelectByID2 to select:\n   1. Bodies to move with Mark = 1.\n   2. An explode direction entity (cylindrical face, conical face, linear edge, or axis) with Mark = 2.\n5. Call ISelectionMgr::GetSelectedObject6 to get the bodies selected in step 4a.\n6. Call IPartExplodeStep::SetBodies, passing in the bodies gotten in step 4a.\n7. Call IPartExplodeStep::SetExplodeDirection, passing in the explode direction entity that was selected in step 4b. See Notes.\n8. Modify other explode step properties.\n\nNotes:\n\nWhen editing the object entity for the explode direction, please bear in mind:\n\n| If... | Then... |\n|---|---|\n| Both object and manipulator index are valid | Both object and manipulator index are set. |\n| Manipulator index is valid, but object is invalid | Manipulator index is set, and object is unchanged. |\n| Object is valid, but manipulator index is invalid | Object is set, and the manipulator index is reset to the Z direction index. |\n| Both object and manipulator index are invalid | No values change. |\n\nFor more information, see Exploded Views in Multibody Parts topic in the SOLIDWORKS Design user-interface help.\n\nTo access explode steps of explode views of assemblies, see IExplodeStep.",
+ "examples": [
+  {
+   "title": "Add Multibody Part Explode Step (VBA)",
+   "href": "Add_Multibody_Part_Explode_Step_Example.htm"
+  },
+  {
+   "title": "Add Multibody Part Explode Step (VB.NET)",
+   "href": "Add_Multibody_Part_Explode_Step_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Multibody Part Explode Step (C#)",
+   "href": "Add_Multibody_Part_Explode_Step_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IConfiguration.AddPartExplodeStep"
+ ]
 }

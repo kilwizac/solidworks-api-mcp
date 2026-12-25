@@ -3,66 +3,38 @@ type: method
 interface: IDragOperator
 member: IAddComponent
 returns: System.Boolean
-parameters:
-  -
-    name: PComp
-    type: Component2
-    description: 
-  -
-    name: AppendFlag
-    type: System.Boolean
-    description: 
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IDragOperator.AddComponent
-keywords:
-  - drag
-  - see
-  - also
-  - idragoperator
-  - components
-  - iaddcomponent
-  - operator
-  - add
-  - component
-  - comp
-  - component2
-  - append
-  - flag
-  - boolean
+since_version: 2001Plus SP0
+categories: [assemblies]
 ---
 
 # IDragOperator.IAddComponent
 
-Adds a component to the list of components to drag. Overload List " --&gt;Syntax " --&gt;
+Adds a component to the list of components to drag.
 
 ## Signature
 
 ```csharp
-System.Boolean IAddComponent( 
-   Component2
-PComp
-,
-   System.Boolean
-AppendFlag
-)
+System.Boolean IAddComponent(Component2 PComp, System.Boolean AppendFlag)
 ```
+
 ## Parameters
 
-- `PComp` (Component2): 
-- `AppendFlag` (System.Boolean): 
+- `PComp` (Component2): Component to add to the list
+- `AppendFlag` (System.Boolean): True to append the component to the list, false to clear the list before adding the component
 
 ## Return Value
 
-Unknown.
+True if successful, false for failure; fixed components always return false (see Remarks)
 
 ## Remarks
 
 Components that are constrained via mates are not considered fixed.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

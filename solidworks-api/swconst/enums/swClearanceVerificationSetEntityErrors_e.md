@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swClearanceVerificationSetEntityErrors_e
-description: Error codes when setting entities for clearance verification.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swClearanceVerificationSetEntityErrors_e

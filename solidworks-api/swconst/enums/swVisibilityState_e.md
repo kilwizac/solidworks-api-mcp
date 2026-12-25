@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swVisibilityState_e
-description: Visibility states.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swVisibilityState_e

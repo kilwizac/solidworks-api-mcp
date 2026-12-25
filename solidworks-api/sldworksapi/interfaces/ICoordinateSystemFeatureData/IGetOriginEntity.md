@@ -3,26 +3,10 @@ type: method
 interface: ICoordinateSystemFeatureData
 member: IGetOriginEntity
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICoordinateSystemFeatureData.GetOriginEntityType
-  - ICoordinateSystemFeatureData.IGetOriginEntityType
-  - ICoordinateSystemFeatureData.ISetOriginEntity
-  - ICoordinateSystemFeatureData.OriginEntity
-keywords:
-  - coordinate
-  - origin
-  - entity
-  - igetoriginentity
-  - icoordinatesystemfeaturedata
-  - feature
-  - data
-  - object
+since_version: 2009 SP0
+categories: [features]
 ---
 
 # ICoordinateSystemFeatureData.IGetOriginEntity
@@ -34,9 +18,6 @@ Gets the entity for the origin of this coordinate system feature.
 ```csharp
 System.Object IGetOriginEntity()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,9 +27,13 @@ Entity
 
 See SOLIDWORKS Help for a list of valid entities.
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `ICoordinateSystemFeatureData.GetOriginEntityType`
-- `ICoordinateSystemFeatureData.IGetOriginEntityType`
 - `ICoordinateSystemFeatureData.ISetOriginEntity`
 - `ICoordinateSystemFeatureData.OriginEntity`
+- `ICoordinateSystemFeatureData.GetOriginEntityType`
+- `ICoordinateSystemFeatureData.IGetOriginEntityType`

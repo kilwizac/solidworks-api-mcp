@@ -3,26 +3,10 @@ type: method
 interface: IMathVector
 member: IDot
 returns: System.Double
-parameters:
-  -
-    name: VectorObjIn
-    type: MathVector
-    description: Math vector to use to determine the dot value
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IMathVector.Dot
-keywords:
-  - idot
-  - imathvector
-  - math
-  - vector
-  - dot
-  - obj
-  - double
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IMathVector.IDot
@@ -32,11 +16,9 @@ Gets the value of the dot product between two math vectors.
 ## Signature
 
 ```csharp
-System.Double IDot( 
-   MathVector
-VectorObjIn
-)
+System.Double IDot(MathVector VectorObjIn)
 ```
+
 ## Parameters
 
 - `VectorObjIn` (MathVector): Math vector to use to determine the dot value
@@ -44,6 +26,10 @@ VectorObjIn
 ## Return Value
 
 Value of the dot product
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

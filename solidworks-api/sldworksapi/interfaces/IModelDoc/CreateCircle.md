@@ -3,52 +3,10 @@ type: method
 interface: IModelDoc
 member: CreateCircle
 returns: System.Boolean
-parameters:
-  -
-    name: P1x
-    type: System.Double
-    description: 
-  -
-    name: P1y
-    type: System.Double
-    description: 
-  -
-    name: P1z
-    type: System.Double
-    description: 
-  -
-    name: P2x
-    type: System.Double
-    description: 
-  -
-    name: P2y
-    type: System.Double
-    description: 
-  -
-    name: P2z
-    type: System.Double
-    description: 
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - createcircle
-  - imodeldoc
-  - model
-  - doc
-  - create
-  - circle
-  - p1x
-  - double
-  - p1y
-  - p1z
-  - p2x
-  - p2y
-  - p2z
-  - boolean
+categories: [documents]
 ---
 
 # IModelDoc.CreateCircle
@@ -58,35 +16,14 @@ Obsolete. Superseded by IModelDoc2::CreateCircle.
 ## Signature
 
 ```csharp
-System.Boolean CreateCircle( 
-   System.Double
-P1x
-,
-   System.Double
-P1y
-,
-   System.Double
-P1z
-,
-   System.Double
-P2x
-,
-   System.Double
-P2y
-,
-   System.Double
-P2z
-)
+System.Boolean CreateCircle(System.Double P1x, System.Double P1y, System.Double P1z, System.Double P2x, System.Double P2y, System.Double P2z)
 ```
+
 ## Parameters
 
-- `P1x` (System.Double): 
-- `P1y` (System.Double): 
-- `P1z` (System.Double): 
-- `P2x` (System.Double): 
-- `P2y` (System.Double): 
-- `P2z` (System.Double): 
-
-## Return Value
-
-Unknown.
+- `P1x` (System.Double)
+- `P1y` (System.Double)
+- `P1z` (System.Double)
+- `P2x` (System.Double)
+- `P2y` (System.Double)
+- `P2z` (System.Double)

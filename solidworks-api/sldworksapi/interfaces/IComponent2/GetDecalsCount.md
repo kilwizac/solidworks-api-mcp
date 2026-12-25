@@ -3,21 +3,10 @@ type: method
 interface: IComponent2
 member: GetDecalsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IComponent2.GetDecals
-keywords:
-  - getdecalscount
-  - icomponent2
-  - component2
-  - decals
-  - count
-  - int32
+since_version: 2008 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.GetDecalsCount
@@ -29,9 +18,6 @@ Gets the number of decals applied to this component.
 ```csharp
 System.Int32 GetDecalsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,9 +25,11 @@ Number of decals
 
 ## Remarks
 
-Call this method before calling
-IComponent2::IGetDecals
-to get the size of the array for that method.
+Call this method before calling IComponent2::IGetDecals to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

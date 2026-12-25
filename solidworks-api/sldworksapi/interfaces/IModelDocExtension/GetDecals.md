@@ -3,37 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetDecals
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IDecal
-  - IModelDocExtension.AddDecal
-  - IModelDocExtension.CreateDecal
-  - IModelDocExtension.DeleteAllDecals
-  - IModelDocExtension.DeleteDecal
-  - IModelDocExtension.GetDecal
-  - IModelDocExtension.GetDecalsCount
-  - IModelDocExtension.HideDecal
-  - IModelDocExtension.IGetDecals
-  - IModelDocExtension.MoveDecal
-  - IModelDocExtension.ReverseDecalsOrder
-keywords:
-  - decal
-  - see
-  - also
-  - idecal
-  - getdecals
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - decals
-  - object
+since_version: 2008 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetDecals
@@ -45,21 +18,22 @@ Gets the decals applied to the model.
 ```csharp
 System.Object GetDecals()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of decals
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 
 - `IDecal`
 - `IModelDocExtension.AddDecal`
 - `IModelDocExtension.CreateDecal`
-- `IModelDocExtension.DeleteAllDecals`
 - `IModelDocExtension.DeleteDecal`
+- `IModelDocExtension.DeleteAllDecals`
 - `IModelDocExtension.GetDecal`
 - `IModelDocExtension.GetDecalsCount`
 - `IModelDocExtension.HideDecal`

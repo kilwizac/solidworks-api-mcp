@@ -3,24 +3,10 @@ type: method
 interface: IAttribute
 member: IGetComponent2
 returns: Component2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IAttribute.GetComponent
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - attributes
-  - igetcomponent2
-  - iattribute
-  - attribute
-  - component2
+since_version: 2001Plus SP0
+categories: [documents]
 ---
 
 # IAttribute.IGetComponent2
@@ -32,13 +18,14 @@ Returns the component to which this attribute is attached.
 ```csharp
 Component2 IGetComponent2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IComponent2
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

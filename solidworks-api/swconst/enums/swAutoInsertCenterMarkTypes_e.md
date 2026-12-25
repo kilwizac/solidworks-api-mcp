@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAutoInsertCenterMarkTypes_e
-description: Types for which to insert center marks. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swAutoInsertCenterMarkTypes_e

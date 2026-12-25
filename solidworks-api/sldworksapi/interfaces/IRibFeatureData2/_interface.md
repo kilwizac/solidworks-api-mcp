@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: IRibFeatureData2
-inherits: null
-description: Allows access to a rib feature.
-member_count: 16
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - Body
-  - DraftAngle
-  - DraftFromWall
-  - DraftOutward
-  - EnableDraft
-  - ExtrusionDirection
-  - FlipSide
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IRibFeatureData2
 
 Allows access to a rib feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `Body`
-- `DraftAngle`
-- `DraftFromWall`
-- `DraftOutward`
-- `EnableDraft`
-- `ExtrusionDirection`
-- `FlipSide`
+- [Get Rib Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Rib_Feature_Data_Example_VB.htm)
+- [Get Rib Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Rib_Feature_Data_Example_VBNET.htm)
+- [Get Rib Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Rib_Feature_Data_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertRib`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

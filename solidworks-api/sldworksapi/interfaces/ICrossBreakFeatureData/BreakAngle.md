@@ -3,29 +3,11 @@ type: property
 interface: ICrossBreakFeatureData
 member: BreakAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - breakangle
-  - icrossbreakfeaturedata
-  - cross
-  - break
-  - feature
-  - data
-  - angle
-  - double
-  - sheet
-  - metal
-  - part
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2016 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICrossBreakFeatureData.BreakAngle
@@ -37,16 +19,17 @@ Gets or sets the angle for this cross break feature.
 ```csharp
 System.Double BreakAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Angle
 
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
 ## Examples
 
-- Get Cross Break Feature Data in Sheet Metal Part (C#) (Get_Cross_Break_Feature_Data_in_Sheet_Metal_Part_Example_CSharp.htm)
-- Get Cross Break Feature Data in Sheet Metal Part (VB.NET) (Get_Cross_Break_Feature_Data_in_Sheet_Metal_Part_Example_VBNET.htm)
-- Get Cross Break Feature Data in Sheet Metal Part (VBA) (Get_Cross_Break_Feature_Data_in_Sheet_Metal_Part_Example_VB.htm)
+- [Get Cross Break Feature Data in Sheet Metal Part (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Cross_Break_Feature_Data_in_Sheet_Metal_Part_Example_CSharp.htm)
+- [Get Cross Break Feature Data in Sheet Metal Part (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Cross_Break_Feature_Data_in_Sheet_Metal_Part_Example_VBNET.htm)
+- [Get Cross Break Feature Data in Sheet Metal Part (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Cross_Break_Feature_Data_in_Sheet_Metal_Part_Example_VB.htm)

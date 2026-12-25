@@ -3,30 +3,10 @@ type: method
 interface: IView
 member: GetFirstDatumOrigin
 returns: DatumOrigin
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IDatumOrigin.GetNext
-  - IView.GetDatumOrigins
-  - IView.IGetDatumOrigins
-keywords:
-  - datum
-  - origins
-  - see
-  - also
-  - idatumorigin
-  - drawing
-  - views
-  - iview
-  - view
-  - getfirstdatumorigin
-  - first
-  - origin
+since_version: 2004 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetFirstDatumOrigin
@@ -38,13 +18,14 @@ Gets the first datum origin in this drawing view.
 ```csharp
 DatumOrigin GetFirstDatumOrigin()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 First datum origin
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

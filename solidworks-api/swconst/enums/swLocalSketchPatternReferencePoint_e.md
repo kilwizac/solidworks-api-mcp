@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLocalSketchPatternReferencePoint_e
-description: Reference points for local sketch-driven patterns.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swLocalSketchPatternReferencePoint_e

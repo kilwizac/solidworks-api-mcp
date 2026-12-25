@@ -3,25 +3,10 @@ type: property
 interface: IBoundaryBossFeatureData
 member: ThinFeatureReversed
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBoundaryBossFeatureData.ThinFeatureThickness
-  - IBoundaryBossFeatureData.ThinFeatureType
-keywords:
-  - thinfeaturereversed
-  - iboundarybossfeaturedata
-  - boundary
-  - boss
-  - feature
-  - data
-  - thin
-  - reversed
-  - boolean
+since_version: 2016 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -34,9 +19,6 @@ Gets whether this thin feature boundary feature is reversed.
 ```csharp
 System.Boolean ThinFeatureReversed {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,12 +26,13 @@ True if this thin feature boundary feature is reversed, false if not
 
 ## Remarks
 
-Before calling this property, call
-IBoundaryBossFeatureData::IsThinFeature
-to determine if the boundary feature is a thin feature.
-See
-Accessing Selections that Define Features
-for additional details.
+Before calling this property, call IBoundaryBossFeatureData::IsThinFeature to determine if the boundary feature is a thin feature.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

@@ -3,33 +3,11 @@ type: property
 interface: IOneBendFeatureData
 member: BendDown
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IOneBendFeatureData.BendAngle
-  - IOneBendFeatureData.BendDirection
-  - IOneBendFeatureData.BendOrder
-  - IOneBendFeatureData.BendRadius
-  - IOneBendFeatureData.GetCustomBendAllowance
-  - IOneBendFeatureData.SetCustomBendAllowance
-  - IOneBendFeatureData.UseDefaultBendAllowance
-  - IOneBendFeatureData.UseDefaultBendRadius
-keywords:
-  - bends
-  - state
-  - benddown
-  - ionebendfeaturedata
-  - one
-  - bend
-  - feature
-  - data
-  - down
-  - boolean
-readonly: null
+since_version: 2001 SP1
+categories: [features]
+readonly: false
 ---
 
 # IOneBendFeatureData.BendDown
@@ -41,21 +19,22 @@ Gets or sets the bend-down state of this bend.
 ```csharp
 System.Boolean BendDown {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to set bend down, false to not
 
+## Availability
+
+SOLIDWORKS 2001 SP1 and later
+
 ## See Also
 
 - `IOneBendFeatureData.BendAngle`
-- `IOneBendFeatureData.BendDirection`
 - `IOneBendFeatureData.BendOrder`
 - `IOneBendFeatureData.BendRadius`
 - `IOneBendFeatureData.GetCustomBendAllowance`
 - `IOneBendFeatureData.SetCustomBendAllowance`
 - `IOneBendFeatureData.UseDefaultBendAllowance`
 - `IOneBendFeatureData.UseDefaultBendRadius`
+- `IOneBendFeatureData.BendDirection`

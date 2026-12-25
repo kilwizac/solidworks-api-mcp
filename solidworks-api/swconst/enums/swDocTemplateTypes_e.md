@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDocTemplateTypes_e
-description: Document template types. Bitmask.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swDocTemplateTypes_e
@@ -22,3 +19,7 @@ Document template types. Bitmask.
 | `swDocTemplateTypeInContext` | 16 |  |
 | `swDocTemplateTypeNONE` | 1 |  |
 | `swDocTemplateTypePART` | 2 |  |
+
+## Remarks
+
+These values can be OR'd together to indicate on which toolbar the document types should reside.

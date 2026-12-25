@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swComponentReloadError_e
-description: Codes returned when reloading components in assemblies.
-member_count: 17
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 17
+categories: [constants]
 ---
 
 # swComponentReloadError_e

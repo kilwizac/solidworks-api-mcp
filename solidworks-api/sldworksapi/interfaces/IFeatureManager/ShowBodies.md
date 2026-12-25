@@ -3,28 +3,10 @@ type: method
 interface: IFeatureManager
 member: ShowBodies
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBody2.DisableDisplay
-  - IFeatureManager.HideBodies
-  - IModelDoc2.HideShowBodies
-  - IModelDoc2.HideSolidBody
-keywords:
-  - show
-  - bodies
-  - see
-  - also
-  - ibody2
-  - showbodies
-  - ifeaturemanager
-  - feature
-  - manager
-  - void
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IFeatureManager.ShowBodies
@@ -36,17 +18,14 @@ Shows both hidden solid and surface bodies.
 ```csharp
 void ShowBodies()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 
-- `IBody2.DisableDisplay`
 - `IFeatureManager.HideBodies`
+- `IBody2.DisableDisplay`
 - `IModelDoc2.HideShowBodies`
 - `IModelDoc2.HideSolidBody`

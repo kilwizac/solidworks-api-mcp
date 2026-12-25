@@ -1,36 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IView3D",
-    "inherits": null,
-    "description": "Allows access to a 3D View of a part or assembly.",
-    "member_count": 13,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings",
-      "ui"
-    ],
-    "common_members": [
-      "Activate",
-      "AnnotationViews",
-      "AnnotationViews2",
-      "ConfigurationName",
-      "Deactivate",
-      "DisplayMode",
-      "DisplayState",
-      "Get3DViewAnnotationTextScale"
-    ]
-  },
-  "title": "IView3D",
-  "description": "Allows access to a 3D View of a part or assembly.",
-  "common_members": [
-    "Activate",
-    "AnnotationViews",
-    "AnnotationViews2",
-    "ConfigurationName",
-    "Deactivate",
-    "DisplayMode",
-    "DisplayState",
-    "Get3DViewAnnotationTextScale"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IView3D",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2015 SP0",
+  "categories": [
+   "drawings",
+   "ui"
   ]
+ },
+ "title": "IView3D",
+ "description": "Allows access to a 3D View of a part or assembly.",
+ "remarks": "This interface supports SOLIDWORKS Model Based Definition (MBD), which is an integrated drawingless manufacturing solution for SOLIDWORKS. Use ISldWorks::LoadAddIn to load the MBD add-in.\n\nSee the SOLIDWORKS Help for details about MBD.",
+ "examples": [
+  {
+   "title": "Capture 3D View (VBA)",
+   "href": "Capture_3DView_Example_VB.htm"
+  },
+  {
+   "title": "Capture 3D View (VB.NET)",
+   "href": "Capture_3DView_Example_VBNET.htm"
+  },
+  {
+   "title": "Capture 3D View (C#)",
+   "href": "Capture_3DView_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDocExtension.Get3DViewCount",
+  "IModelDocExtension.Get3DViewNames",
+  "IModelDocExtension.Refresh3DViews",
+  "IMBD3DPdfData"
+ ],
+ "accessors": [
+  "IModelDocExtension.Capture3DView",
+  "IModelDocExtension.Get3DView",
+  "IModelDocExtension.Get3DViews"
+ ]
 }

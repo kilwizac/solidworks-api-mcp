@@ -1,66 +1,37 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISldWorks",
-    "member": "PostMessageToApplication",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "Cookie",
-        "type": "System.Int32",
-        "description": "Cookie specified in ISwAddin::ConnectToSW"
-      },
-      {
-        "name": "UserData",
-        "type": "System.Int32",
-        "description": "Additional message-specific information defined by the application"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "documents",
-      "ui"
-    ],
-    "related": [
-      "ISldWorks.AddCallback"
-    ],
-    "keywords": [
-      "postmessagetoapplication",
-      "isldworks",
-      "sld",
-      "works",
-      "post",
-      "message",
-      "application",
-      "cookie",
-      "int32",
-      "user",
-      "data",
-      "void"
-    ]
-  },
-  "title": "ISldWorks.PostMessageToApplication",
-  "description": "Posts a message to the application that invoked this method.",
-  "signature": "void PostMessageToApplication( \n   System.Int32\nCookie\n,\n   System.Int32\nUserData\n)",
-  "parameters": [
-    {
-      "name": "Cookie",
-      "type": "System.Int32",
-      "description": "Cookie specified in ISwAddin::ConnectToSW"
-    },
-    {
-      "name": "UserData",
-      "type": "System.Int32",
-      "description": "Additional message-specific information defined by the application"
-    }
-  ],
-  "returns": "",
-  "remarks": "If your application must be x64 compatible, then use\nISldWorks::PostMessageToApplicationx64\n.",
-  "examples": [],
-  "related": [
-    "ISldWorks.AddCallback"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISldWorks",
+  "member": "PostMessageToApplication",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2010 SP1",
+  "categories": [
+   "core",
+   "documents",
+   "ui"
   ]
+ },
+ "title": "ISldWorks.PostMessageToApplication",
+ "description": "Obsolete. Superseded by ISldWorks::PostMessageToApplicationx64.\n\nThis method is unsafe to use with 64-bit SOLIDWORKS, i.e. all versions since SOLIDWORKS 2016.\n\nThe 32-bit integer returned may be to small to contain the 64-bit window handle/pointer, and will be truncated silently. A critical exception will occur sometime later, when the truncated handle/pointer is used.\n\nPosts a message to the application that invoked this method.",
+ "signature": "void PostMessageToApplication(System.Int32 Cookie, System.Int32 UserData)",
+ "parameters": [
+  {
+   "name": "Cookie",
+   "type": "System.Int32",
+   "description": "Cookie specified in ISwAddin::ConnectToSW"
+  },
+  {
+   "name": "UserData",
+   "type": "System.Int32",
+   "description": "Additional message-specific information defined by the application"
+  }
+ ],
+ "returns": "",
+ "remarks": "All applications are required to be compatible with SOLIDWORKS x64. You must replace all calls to 32-bit only APIs with calls to their 64-bit safe counterparts.\n\nSee Eliminating 32-bit only API use for more information.",
+ "examples": [],
+ "related": [
+  "ISldWorks.AddCallback"
+ ]
 }

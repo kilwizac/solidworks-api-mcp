@@ -3,40 +3,10 @@ type: method
 interface: IModelDocExtension
 member: SetApiUndoObject
 returns: System.Boolean
-parameters:
-  -
-    name: PHandler
-    type: System.Object
-    description: Undo object
-  -
-    name: DisplayName
-    type: System.String
-    description: Name to display in the SOLIDWORKS undo list
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - undo
-  - setapiundoobject
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - api
-  - object
-  - handler
-  - display
-  - name
-  - string
-  - boolean
-  - automate
-  - add
-  - commands
-  - vba
+since_version: 2008 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.SetApiUndoObject
@@ -46,14 +16,9 @@ Implements an undo object for an add-in application.
 ## Signature
 
 ```csharp
-System.Boolean SetApiUndoObject( 
-   System.Object
-PHandler
-,
-   System.String
-DisplayName
-)
+System.Boolean SetApiUndoObject(System.Object PHandler, System.String DisplayName)
 ```
+
 ## Parameters
 
 - `PHandler` (System.Object): Undo object
@@ -63,6 +28,10 @@ DisplayName
 
 True if the undo object is implemented, false if not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Automate Add-in's Undo Commands (VBA) (Automate_Add-in_s_Undo_Commands_Example_VB.htm)
+- [Automate Add-in's Undo Commands (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Automate_Add-in_s_Undo_Commands_Example_VB.htm)

@@ -3,30 +3,10 @@ type: method
 interface: IModelDoc2
 member: SketchTangentArc
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related: []
-keywords:
-  - sketch
-  - entities
-  - arcs
-  - see
-  - also
-  - isketch
-  - tangent
-  - sketchtangentarc
-  - imodeldoc2
-  - model
-  - doc2
-  - arc
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.SketchTangentArc
@@ -38,10 +18,7 @@ Creates a tangent arc in the current model document.
 ```csharp
 void SketchTangentArc()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

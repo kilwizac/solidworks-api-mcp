@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_RedoPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired before a Redo operation occurs in a drawing document.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_RedoPreNotifyEventHandler",
-  "description": "Fired before a Redo operation occurs in a drawing document.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_RedoPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_RedoPreNotifyEventHandler",
+ "description": "Fired before a Redo operation occurs in a drawing document.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_RedoPreNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingRedoPreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

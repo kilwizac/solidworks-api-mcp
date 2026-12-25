@@ -3,25 +3,10 @@ type: method
 interface: ILayerMgr
 member: IGetLayerById
 returns: Layer
-parameters:
-  -
-    name: LayerId
-    type: System.Int16
-    description: Layer ID
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - ILayerMgr.GetLayerById
-keywords:
-  - igetlayerbyid
-  - ilayermgr
-  - layer
-  - mgr
-  - id
-  - int16
+since_version: 1999 SP7
+categories: [drawings]
 ---
 
 # ILayerMgr.IGetLayerById
@@ -31,11 +16,9 @@ Gets the layer using the specified layer ID in this drawing document.
 ## Signature
 
 ```csharp
-Layer IGetLayerById( 
-   System.Int16
-LayerId
-)
+Layer IGetLayerById(System.Int16 LayerId)
 ```
+
 ## Parameters
 
 - `LayerId` (System.Int16): Layer ID
@@ -46,13 +29,11 @@ ILayer object
 
 ## Remarks
 
-You can get the layer ID from several places.
-IView::IGetUserPoints2
-and
-IView::IGetLines4
-(and similar functions) return the LayerId as part of the array of return information.
-IAnnotation::IGetVisualProperties
-also returns the LayerId as part of the array of return information.
+You can get the layer ID from several places. IView::IGetUserPoints2 and IView::IGetLines4 (and similar functions) return the LayerId as part of the array of return information. IAnnotation::IGetVisualProperties also returns the LayerId as part of the array of return information.
+
+## Availability
+
+SOLIDWORKS 1999 SP7 and later
 
 ## See Also
 

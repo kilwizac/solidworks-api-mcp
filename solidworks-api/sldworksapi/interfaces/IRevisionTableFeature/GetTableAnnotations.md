@@ -3,25 +3,10 @@ type: method
 interface: IRevisionTableFeature
 member: GetTableAnnotations
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-  - features
-related:
-  - IRevisionTableFeature.GetTableAnnotationCount
-  - IRevisionTableFeature.IGetTableAnnotations
-keywords:
-  - gettableannotations
-  - irevisiontablefeature
-  - revision
-  - table
-  - feature
-  - annotations
-  - object
+since_version: 2004 SP0
+categories: [dimensions, drawings, features]
 ---
 
 # IRevisionTableFeature.GetTableAnnotations
@@ -33,13 +18,14 @@ Gets the revision table annotations for this revision table.
 ```csharp
 System.Object GetTableAnnotations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of the revision table annotations
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

@@ -3,23 +3,11 @@ type: property
 interface: IRevolveFeatureData2
 member: Axis
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IRevolveFeatureData2.GetAxisType
-keywords:
-  - axis
-  - irevolvefeaturedata2
-  - revolve
-  - feature
-  - data2
-  - object
-  - vba
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IRevolveFeatureData2.Axis
@@ -31,17 +19,18 @@ Gets or sets the axis of revolution for this revolve feature.
 ```csharp
 System.Object Axis {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Axis , edge , or sketch segment
+Axis, edge, or sketch segment
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- Get Axis of Revolve Feature (VBA) (Get_Axis_of_Revolve_Feature_Example_VB.htm)
+- [Get Axis of Revolve Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Axis_of_Revolve_Feature_Example_VB.htm)
 
 ## See Also
 

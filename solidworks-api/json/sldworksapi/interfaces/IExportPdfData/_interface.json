@@ -1,30 +1,34 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IExportPdfData",
-    "inherits": null,
-    "description": "Allows access to the PDF export data interface, which allows you to save:\none or more drawing sheets to PDF.\nparts and assemblies to 3D PDF.",
-    "member_count": 5,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "file-io"
-    ],
-    "common_members": [
-      "ExportAs3D",
-      "GetSheets",
-      "GetWhichSheets",
-      "SetSheets",
-      "ViewPdfAfterSaving"
-    ]
-  },
-  "title": "IExportPdfData",
-  "description": "Allows access to the PDF export data interface, which allows you to save:\none or more drawing sheets to PDF.\nparts and assemblies to 3D PDF.",
-  "common_members": [
-    "ExportAs3D",
-    "GetSheets",
-    "GetWhichSheets",
-    "SetSheets",
-    "ViewPdfAfterSaving"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IExportPdfData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents",
+   "file-io"
   ]
+ },
+ "title": "IExportPdfData",
+ "description": "Allows access to the PDF export data interface, which allows you to save:\n- one or more drawing sheets to PDF.\n- parts and assemblies to 3D PDF.",
+ "remarks": "To export one or more drawing sheets to PDF:\n1. Get the IExportPdfData object using ISldWorks::GetExportFileData.\n2. Set the sheets to export to PDF using IExportPdfData::SetSheets.\n3. Set whether to view the PDF after saving using IExportPdfData::ViewPdfAfterSaving.\n4. Save the sheets using IModelDocExtension::SaveAs.\n\nTo export a part or assembly to 3D PDF:\n1. Get the IExportPdfData object using ISldWorks::GetExportFileData.\n2. Set IExportPdfData::ExportAs3D to true.\n3. Set whether to view the PDF after saving using IExportPdfData::ViewPdfAfterSaving.\n4. Save the part or assembly using IModelDocExtension::SaveAs.",
+ "examples": [
+  {
+   "title": "Save File as PDF (VBA)",
+   "href": "Save_File_as_PDF_Example_VB.htm"
+  },
+  {
+   "title": "Save File as PDF (C#)",
+   "href": "Save_File_as_PDF_Example_CSharp.htm"
+  },
+  {
+   "title": "Save File as PDF (VB.NET)",
+   "href": "Save_File_as_PDF_Example_VBNET.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ISldWorks.GetExportFileData"
+ ]
 }

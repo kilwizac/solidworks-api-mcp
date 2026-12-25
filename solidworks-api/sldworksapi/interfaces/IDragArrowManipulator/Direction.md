@@ -3,22 +3,11 @@ type: property
 interface: IDragArrowManipulator
 member: Direction
 returns: MathVector
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - direction
-  - idragarrowmanipulator
-  - drag
-  - arrow
-  - manipulator
-  - math
-  - vector
-readonly: null
+since_version: 2007 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDragArrowManipulator.Direction
@@ -30,14 +19,15 @@ Gets or sets the direction of the handle.
 ```csharp
 MathVector Direction {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to IMathVector object
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- IDragArrowManipulator (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDragArrowManipulator)
+- [IDragArrowManipulator](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDragArrowManipulator.html)

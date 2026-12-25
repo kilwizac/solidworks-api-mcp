@@ -3,27 +3,11 @@ type: property
 interface: ISimulationSpringFeatureData
 member: HasDamper
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationSpringFeatureData.DampingConstant
-  - ISimulationSpringFeatureData.ExponentOfDamperForceExpression
-keywords:
-  - hasdamper
-  - isimulationspringfeaturedata
-  - simulation
-  - spring
-  - feature
-  - data
-  - has
-  - damper
-  - boolean
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationSpringFeatureData.HasDamper
@@ -35,13 +19,14 @@ Gets or sets whether this simulation spring feature has damper.
 ```csharp
 System.Boolean HasDamper {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this simulation spring feature has damper, false if not
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

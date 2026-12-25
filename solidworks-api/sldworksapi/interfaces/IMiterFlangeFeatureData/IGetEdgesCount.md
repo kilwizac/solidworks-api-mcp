@@ -3,27 +3,10 @@ type: method
 interface: IMiterFlangeFeatureData
 member: IGetEdgesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IMiterFlangeFeatureData.Edges
-  - IMiterFlangeFeatureData.IGetEdges
-  - IMiterFlangeFeatureData.ISetEdges
-keywords:
-  - igetedgescount
-  - imiterflangefeaturedata
-  - miter
-  - flange
-  - feature
-  - data
-  - edges
-  - count
-  - int32
+since_version: 2001 SP2
+categories: [features, geometry]
 ---
 
 # IMiterFlangeFeatureData.IGetEdgesCount
@@ -35,16 +18,17 @@ Gets the number of edges for this miter flange feature.
 ```csharp
 System.Int32 IGetEdgesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of edges used to define the miter flange feature
 
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
+
 ## See Also
 
-- `IMiterFlangeFeatureData.Edges`
 - `IMiterFlangeFeatureData.IGetEdges`
 - `IMiterFlangeFeatureData.ISetEdges`
+- `IMiterFlangeFeatureData.Edges`

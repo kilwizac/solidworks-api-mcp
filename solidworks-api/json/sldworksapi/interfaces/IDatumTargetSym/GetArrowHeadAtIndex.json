@@ -1,54 +1,31 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IDatumTargetSym",
-    "member": "GetArrowHeadAtIndex",
-    "returns": "System.Object",
-    "parameters": [
-      {
-        "name": "Index",
-        "type": "System.Int32",
-        "description": "Index of the arrow head; index begins at 0"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [
-      "IDatumTargetSym.GetArrowHeadCount",
-      "IDatumTargetSym.IGetArrowHeadAtIndex"
-    ],
-    "keywords": [
-      "getarrowheadatindex",
-      "idatumtargetsym",
-      "datum",
-      "target",
-      "sym",
-      "arrow",
-      "head",
-      "index",
-      "int32",
-      "object"
-    ]
-  },
-  "title": "IDatumTargetSym.GetArrowHeadAtIndex",
-  "description": "Gets information on the specified arrow head in this datum target symbol.",
-  "signature": "System.Object GetArrowHeadAtIndex( \n   System.Int32\nIndex\n)",
-  "parameters": [
-    {
-      "name": "Index",
-      "type": "System.Int32",
-      "description": "Index of the arrow head; index begins at 0"
-    }
-  ],
-  "returns": "Array of doubles (see Remarks )",
-  "remarks": "The return value is the following array of doubles:\n[\narrowHeadPt[3], arrowHeadDir[3], arrowHeadWidth, arrowHeadHeight, arrowHeadStyle\n]\nwhere:\narrowHeadPt[3]\nXYZ arrow head tip location\narrowHeadDir[3]\nXYZ arrow head direction\narrowHeadWidth\nArrow head width where the width is measured along the arrow head direction\narrowHeadHeight\nArrow head height\narrowHeadStyle\nArrow head style as defined in\nswArrowStyle_e",
-  "examples": [],
-  "related": [
-    "IDatumTargetSym.GetArrowHeadCount",
-    "IDatumTargetSym.IGetArrowHeadAtIndex"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDatumTargetSym",
+  "member": "GetArrowHeadAtIndex",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IDatumTargetSym.GetArrowHeadAtIndex",
+ "description": "Gets information on the specified arrow head in this datum target symbol.",
+ "signature": "System.Object GetArrowHeadAtIndex(System.Int32 Index)",
+ "parameters": [
+  {
+   "name": "Index",
+   "type": "System.Int32",
+   "description": "Index of the arrow head; index begins at 0"
+  }
+ ],
+ "returns": "Array of doubles (see Remarks)",
+ "remarks": "The return value is the following array of doubles:\n\n[ arrowHeadPt[3], arrowHeadDir[3], arrowHeadWidth, arrowHeadHeight, arrowHeadStyle ]\n\nwhere:\n\n| arrowHeadPt[3] | XYZ arrow head tip location |\n|---|---|\n| arrowHeadDir[3] | XYZ arrow head direction |\n| arrowHeadWidth | Arrow head width where the width is measured along the arrow head direction |\n| arrowHeadHeight | Arrow head height |\n| arrowHeadStyle | Arrow head style as defined in swArrowStyle_e |",
+ "examples": [],
+ "related": [
+  "IDatumTargetSym.GetArrowHeadCount",
+  "IDatumTargetSym.IGetArrowHeadAtIndex"
+ ]
 }

@@ -3,26 +3,11 @@ type: property
 interface: IPrimaryMemberPointLengthFeatureData
 member: EndCondition
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - endcondition
-  - iprimarymemberpointlengthfeaturedata
-  - primary
-  - member
-  - point
-  - length
-  - feature
-  - data
-  - end
-  - condition
-  - int32
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # IPrimaryMemberPointLengthFeatureData.EndCondition
@@ -34,14 +19,15 @@ Gets and sets the end condition for the member length.
 ```csharp
 System.Int32 EndCondition {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 End condition for member length as defined by swPrimaryMemberPointLengthEndCondition_e
 
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
 ## Examples
 
-- IPrimaryMemberPointLengthFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData)
+- [IPrimaryMemberPointLengthFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData.html)

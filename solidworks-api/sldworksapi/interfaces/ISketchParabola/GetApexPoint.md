@@ -3,21 +3,10 @@ type: method
 interface: ISketchParabola
 member: GetApexPoint
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getapexpoint
-  - isketchparabola
-  - sketch
-  - parabola
-  - apex
-  - point
-  - object
+categories: [sketches]
 ---
 
 # ISketchParabola.GetApexPoint
@@ -29,10 +18,3 @@ Obsolete. Superseded by ISketchParabola::GetApexPoint2 and ISketchParabola::IGet
 ```csharp
 System.Object GetApexPoint()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

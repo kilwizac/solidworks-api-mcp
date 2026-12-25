@@ -3,27 +3,10 @@ type: property
 interface: IModelDoc2
 member: IPageSetup
 returns: PageSetup
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.PageSetup
-  - IModelDocExtension.AppPageSetup
-  - IModelDocExtension.UsePageSetup
-keywords:
-  - page
-  - setup
-  - see
-  - also
-  - ipagesetup
-  - imodeldoc2
-  - model
-  - doc2
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 readonly: true
 ---
 
@@ -36,13 +19,14 @@ Gets the page setup for this document.
 ```csharp
 PageSetup IPageSetup {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Page setup
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

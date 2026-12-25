@@ -3,32 +3,10 @@ type: method
 interface: IDrawingDoc
 member: InsertAngularRunningDim
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related:
-  - IModelDocExtension.AddAngularRunningDim
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - angular
-  - running
-  - dimensions
-  - drawings
-  - idrawingdoc
-  - insertangularrunningdim
-  - drawing
-  - doc
-  - insert
-  - dim
-  - void
+since_version: 2014 SP0
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.InsertAngularRunningDim
@@ -40,13 +18,10 @@ Inserts an angular running dimension into this drawing.
 ```csharp
 void InsertAngularRunningDim()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2014 SP0 and later
 
 ## See Also
 

@@ -1,35 +1,18 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISimulation",
-    "inherits": null,
-    "description": "This interface is:\nobsolete and has not been superseded.\nnonfunctional in SOLIDWORKS 2008 and later.\nUse the interfaces related to\nmotion studies\nintroduced in SOLIDWORKS 2008 to access animation and simulation.",
-    "member_count": 9,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "Animation",
-      "Duration",
-      "Frames",
-      "GetFeature",
-      "IsAnimationPlaying",
-      "PlayAnimation",
-      "ResetComponents",
-      "Status"
-    ]
-  },
-  "title": "ISimulation",
-  "description": "This interface is:\nobsolete and has not been superseded.\nnonfunctional in SOLIDWORKS 2008 and later.\nUse the interfaces related to\nmotion studies\nintroduced in SOLIDWORKS 2008 to access animation and simulation.",
-  "common_members": [
-    "Animation",
-    "Duration",
-    "Frames",
-    "GetFeature",
-    "IsAnimationPlaying",
-    "PlayAnimation",
-    "ResetComponents",
-    "Status"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISimulation",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ISimulation",
+ "description": "This interface is:\n- obsolete and has not been superseded.\n- nonfunctional in SOLIDWORKS 2008 and later.\n\nUse the interfaces related to motion studies introduced in SOLIDWORKS 2008 to access animation and simulation.",
+ "remarks": "Do not confuse Physical Simulation with animation. The SOLIDWORKS Design software computes a Physical Simulation, which generates a number of steps (and transforms) and elapsed time for those steps. The SOLIDWORKS Design software then displays the computed Physical Simulation using animation. To create the display, the animation process takes the Physical Simulation steps and does a linear interpolation of those steps for the elapsed time. The elapsed time and frames of Physical Simulation will most likely be different than the elapsed time and frames of an animation.",
+ "examples": [],
+ "related": [],
+ "accessors": []
 }

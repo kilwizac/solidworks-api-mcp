@@ -3,24 +3,10 @@ type: method
 interface: IDatumTargetSym
 member: SetDatumTargetNotMoveable
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDatumTargetSym.SetDatumTargetHorizontal
-  - IDatumTargetSym.SetDatumTargetRotational
-keywords:
-  - setdatumtargetnotmoveable
-  - idatumtargetsym
-  - datum
-  - target
-  - sym
-  - not
-  - moveable
-  - boolean
+since_version: 2018 SP0
+categories: [dimensions]
 ---
 
 # IDatumTargetSym.SetDatumTargetNotMoveable
@@ -32,13 +18,14 @@ Sets this datum target to not moveable.
 ```csharp
 System.Boolean SetDatumTargetNotMoveable()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if datum target successfully set to not move, false if not
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## See Also
 

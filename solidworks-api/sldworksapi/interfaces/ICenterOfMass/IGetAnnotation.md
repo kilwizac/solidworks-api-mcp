@@ -3,25 +3,10 @@ type: method
 interface: ICenterOfMass
 member: IGetAnnotation
 returns: Annotation
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-related:
-  - ICenterOfMass.GetAnnotation
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - centers
-  - mass
-  - igetannotation
-  - icenterofmass
-  - center
+since_version: 2013 SP0
+categories: [dimensions, drawings]
 ---
 
 # ICenterOfMass.IGetAnnotation
@@ -33,13 +18,17 @@ Gets the annotation for this center of mass.
 ```csharp
 Annotation IGetAnnotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-in-process, unmanaged C++: Pointer to the IAnnotation object VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- in-process, unmanaged C++: Pointer to the IAnnotation object
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+
+See In-process Methods for details about this type of method.
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
 
 ## See Also
 

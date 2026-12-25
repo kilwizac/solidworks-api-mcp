@@ -3,26 +3,11 @@ type: property
 interface: ISimulationMotorFeatureData
 member: InterpolationScheme
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationMotorFeatureData.InterpolatedMotor
-keywords:
-  - interpolationscheme
-  - isimulationmotorfeaturedata
-  - simulation
-  - motor
-  - feature
-  - data
-  - interpolation
-  - scheme
-  - int32
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationMotorFeatureData.InterpolationScheme
@@ -34,13 +19,14 @@ Gets or set the interpolation scheme for this motor feature.
 ```csharp
 System.Int32 InterpolationScheme {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Interpolation scheme
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

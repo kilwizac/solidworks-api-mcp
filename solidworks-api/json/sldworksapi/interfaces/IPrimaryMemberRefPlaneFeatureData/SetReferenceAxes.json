@@ -1,58 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IPrimaryMemberRefPlaneFeatureData",
-    "member": "SetReferenceAxes",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "RetEntities",
-        "type": "System.Object",
-        "description": "Array of parallel IRefPlane s and/or IFace2 s"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "setreferenceaxes",
-      "iprimarymemberrefplanefeaturedata",
-      "primary",
-      "member",
-      "ref",
-      "plane",
-      "feature",
-      "data",
-      "reference",
-      "axes",
-      "ret",
-      "entities",
-      "object",
-      "boolean"
-    ]
-  },
-  "title": "IPrimaryMemberRefPlaneFeatureData.SetReferenceAxes",
-  "description": "Sets the direction reference(s) for this structure system member.",
-  "signature": "System.Boolean SetReferenceAxes( \n   System.Object\nRetEntities\n)",
-  "parameters": [
-    {
-      "name": "RetEntities",
-      "type": "System.Object",
-      "description": "Array of parallel IRefPlane s and/or IFace2 s"
-    }
-  ],
-  "returns": "True if reference axes successfully set, false if not",
-  "remarks": "The number of members created = (\nIPrimaryMemberRefPlaneFeatureData::GetReferenceAxes\n*\nIPrimaryMemberRefPlaneFeatureData::GetReferenceLocations\n)\nDuring:\ncreation, you can set any number of entities that are intersecting with the start and end reference (\nIPrimaryMemberRefPlaneFeatureData::GetStartAndEndReferences\n).\nediting, you can set only one entity that intersects with the start and end reference.",
-  "examples": [
-    {
-      "title": "IPrimaryMemberRefPlaneFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberRefPlaneFeatureData",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPrimaryMemberRefPlaneFeatureData",
+  "member": "SetReferenceAxes",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "IPrimaryMemberRefPlaneFeatureData.SetReferenceAxes",
+ "description": "Sets the direction reference(s) for this structure system member.",
+ "signature": "System.Boolean SetReferenceAxes(System.Object RetEntities)",
+ "parameters": [
+  {
+   "name": "RetEntities",
+   "type": "System.Object",
+   "description": "Array of parallel IRefPlanes and/or IFace2s"
+  }
+ ],
+ "returns": "True if reference axes successfully set, false if not",
+ "remarks": "The number of members created = (IPrimaryMemberRefPlaneFeatureData::GetReferenceAxes * IPrimaryMemberRefPlaneFeatureData::GetReferenceLocations)\n\nDuring:\n- creation, you can set any number of entities that are intersecting with the start and end reference (IPrimaryMemberRefPlaneFeatureData::GetStartAndEndReferences).\n- editing, you can set only one entity that intersects with the start and end reference.",
+ "examples": [
+  {
+   "title": "IPrimaryMemberRefPlaneFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberRefPlaneFeatureData.html"
+  }
+ ],
+ "related": []
 }

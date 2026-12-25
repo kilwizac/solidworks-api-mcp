@@ -3,23 +3,11 @@ type: property
 interface: IHemFeatureData
 member: MiterGap
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - mitergap
-  - ihemfeaturedata
-  - hem
-  - feature
-  - data
-  - miter
-  - gap
-  - double
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # IHemFeatureData.MiterGap
@@ -31,10 +19,11 @@ Gets or sets the miter gap for this hem feature.
 ```csharp
 System.Double MiterGap {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Miter gap
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

@@ -3,25 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: OffsetDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISMGussetFeatureData.FlipOffset
-keywords:
-  - offsetdistance
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - offset
-  - distance
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMGussetFeatureData.OffsetDistance
@@ -33,9 +19,6 @@ Gets or sets the offset of the gusset's section plane from a specified reference
 ```csharp
 System.Double OffsetDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,13 +26,15 @@ Gusset section plane offset
 
 ## Remarks
 
-This property is valid only if
-ISMGussetFeatureData::UseOffset
-is true.
+This property is valid only if ISMGussetFeatureData::UseOffset is true.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html)
 
 ## See Also
 

@@ -1,36 +1,12 @@
 ---
-type: property
+type: method
 interface: IPropertyManagerPage2
 member: Close
 returns: void
-parameters:
-  -
-    name: Okay
-    type: System.Boolean
-    description: VARIANT_True or VARIANT_false
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IPropertyManagerPage2.AddControl
-  - IPropertyManagerPage2.AddGroupBox
-  - IPropertyManagerPage2.SetTitleBitmap2
-  - IPropertyManagerPage2.Show2
-keywords:
-  - propertymanager
-  - page
-  - see
-  - also
-  - ipropertymanagerpage2
-  - close
-  - manager
-  - page2
-  - okay
-  - boolean
-  - void
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
 ---
 
 # IPropertyManagerPage2.Close
@@ -40,22 +16,27 @@ Closes the current page in the PropertyManager.
 ## Signature
 
 ```csharp
-void Close( 
-   System.Boolean
-Okay
-)
+void Close(System.Boolean Okay)
 ```
+
 ## Parameters
 
 - `Okay` (System.Boolean): VARIANT_True or VARIANT_false
 
 ## Return Value
 
-When you call... Then... Close(VARIANT_True) IPropertyManagerPage2Handler8::OnClose is called with argument swPropertyManagerPageClose_Okay, regardless of which buttons are displayed at the top of the page. Close(VARIANT_false) IPropertyManagerPage2Handler8::OnClose is called with argument swPropertyManagerPageClose_Cancel, regardless of which buttons are displayed at the top of the page.
+| When you call... | Then... |
+|---|---|
+| Close(VARIANT_True) | IPropertyManagerPage2Handler8::OnClose is called with argument swPropertyManagerPageClose_Okay, regardless of which buttons are displayed at the top of the page. |
+| Close(VARIANT_false) | IPropertyManagerPage2Handler8::OnClose is called with argument swPropertyManagerPageClose_Cancel, regardless of which buttons are displayed at the top of the page. |
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
+- `IPropertyManagerPage2.Show2`
 - `IPropertyManagerPage2.AddControl`
 - `IPropertyManagerPage2.AddGroupBox`
 - `IPropertyManagerPage2.SetTitleBitmap2`
-- `IPropertyManagerPage2.Show2`

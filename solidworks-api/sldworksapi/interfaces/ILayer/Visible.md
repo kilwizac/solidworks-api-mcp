@@ -3,24 +3,11 @@ type: property
 interface: ILayer
 member: Visible
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - visible
-  - ilayer
-  - layer
-  - boolean
-  - determine
-  - vba
-  - layers
-  - vb
-  - net
-readonly: null
+since_version: 1999 SP6
+categories: [drawings]
+readonly: false
 ---
 
 # ILayer.Visible
@@ -32,27 +19,27 @@ Gets or sets the visibility of this layer.
 ```csharp
 System.Boolean Visible {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True if the layer is visible, false if the layer is not visible (see Remarks )
+True if the layer is visible, false if the layer is not visible (see Remarks)
 
 ## Remarks
 
-After setting this property to the opposite state, call
-ILayer::Printable
-to check its state, because setting ILayer::Visible might change the state of ILayer::Printable.
+After setting this property to the opposite state, call ILayer::Printable to check its state, because setting ILayer::Visible might change the state of ILayer::Printable.
+
 To ensure that ILayer::Visible and ILayer::Printable are set to the desired states, perform the following steps in this order:
-Set ILayer::Visible.
-Get the state of ILayer::Printable.
-Set ILayer::Printable if necessary.
+1. Set ILayer::Visible.
+2. Get the state of ILayer::Printable.
+3. Set ILayer::Printable if necessary.
+
+## Availability
+
+SOLIDWORKS 1999 SP6 and later
 
 ## Examples
 
-- Determine if Layer is Visible (VBA) (Determine_if_Layer_is_Visible_Example_VB.htm)
-- Get Layers (C#) (Get_Layers_Example_CSharp.htm)
-- Get Layers (VB.NET) (Get_Layers_Example_VBNET.htm)
-- Get Layers (VBA) (Get_Layers_Example_VB.htm)
+- [Determine if Layer is Visible (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Determine_if_Layer_is_Visible_Example_VB.htm)
+- [Get Layers (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_CSharp.htm)
+- [Get Layers (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VBNET.htm)
+- [Get Layers (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Layers_Example_VB.htm)

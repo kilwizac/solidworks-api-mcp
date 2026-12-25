@@ -3,34 +3,11 @@ type: property
 interface: ISketchBlockInstance
 member: Visible
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - visibility
-  - show
-  - hide
-  - visible
-  - sketch
-  - block
-  - instance
-  - int32
-  - change
-  - instances
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2010 SP3
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchBlockInstance.Visible
@@ -42,16 +19,17 @@ Gets or sets the visibility of this block instance.
 ```csharp
 System.Int32 Visible {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Block instance's visibility as defined by swAnnotationVisibilityState_e
 
+## Availability
+
+SOLIDWORKS 2010 SP3 and later
+
 ## Examples
 
-- Change Visibility of Sketch Block Instances (C#) (Change_Visibility_of_Sketch_Block_Instances_Example_CSharp.htm)
-- Change Visibility of Sketch Block Instances (VB.NET) (Change_Visibility_of_Sketch_Block_Instances_Example_VBNET.htm)
-- Change Visibility of Sketch Block Instances (VBA) (Change_Visibility_of_Sketch_Block_Instances_Example_VB.htm)
+- [Change Visibility of Sketch Block Instances (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Visibility_of_Sketch_Block_Instances_Example_CSharp.htm)
+- [Change Visibility of Sketch Block Instances (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Visibility_of_Sketch_Block_Instances_Example_VBNET.htm)
+- [Change Visibility of Sketch Block Instances (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Visibility_of_Sketch_Block_Instances_Example_VB.htm)

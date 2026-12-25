@@ -3,29 +3,11 @@ type: property
 interface: ISketchedBendFeatureData
 member: PositionType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - bends
-  - position
-  - positiontype
-  - isketchedbendfeaturedata
-  - sketched
-  - bend
-  - feature
-  - data
-  - type
-  - int32
-  - change
-  - radius
-  - vba
-readonly: null
+since_version: 2001 SP2
+categories: [features, sketches]
+readonly: false
 ---
 
 # ISketchedBendFeatureData.PositionType
@@ -37,14 +19,15 @@ Gets or sets the bend position of this sketched bend.
 ```csharp
 System.Int32 PositionType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Bend position as defined in swFlangePositionType_e
 
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
+
 ## Examples
 
-- Change Bend Radius of Sketched Bend (VBA) (Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm)
+- [Change Bend Radius of Sketched Bend (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm)

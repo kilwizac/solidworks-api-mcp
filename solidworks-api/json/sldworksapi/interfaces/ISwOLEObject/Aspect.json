@@ -1,39 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISwOLEObject",
-    "member": "Aspect",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [],
-    "keywords": [
-      "aspect",
-      "iswoleobject",
-      "sw",
-      "ole",
-      "object",
-      "int32"
-    ],
-    "readonly": true
-  },
-  "title": "ISwOLEObject.Aspect",
-  "description": "Gets the viewing aspect for this OLE object.",
-  "signature": "System.Int32 Aspect {get;}",
-  "parameters": [],
-  "returns": "Viewing aspect as defined in the DVASPECT enumeration (see Remarks )",
-  "remarks": "The ViewingAspect argument uses the DVASPECT enumeration, which has the following values:\nDVASPECT_CONTENT = 1\nDVASPECT_THUMBNAIL = 2\nDVASPECT_ICON = 4\nDVASPECT_DOCPRINT = 8\nSee the MSDN documentation for additional details about the DVASPECT enumeration.",
-  "examples": [
-    {
-      "title": "ISwOLEObject",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwOLEObject",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISwOLEObject",
+  "member": "Aspect",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "documents"
   ],
-  "related": []
+  "readonly": true
+ },
+ "title": "ISwOLEObject.Aspect",
+ "description": "Gets the viewing aspect for this OLE object.",
+ "signature": "System.Int32 Aspect {get;}",
+ "parameters": [],
+ "returns": "Viewing aspect as defined in the DVASPECT enumeration (see Remarks)",
+ "remarks": "The ViewingAspect argument uses the DVASPECT enumeration, which has the following values:\n- DVASPECT_CONTENT = 1\n- DVASPECT_THUMBNAIL = 2\n- DVASPECT_ICON = 4\n- DVASPECT_DOCPRINT = 8\n\nSee the MSDN documentation for additional details about the DVASPECT enumeration.",
+ "examples": [
+  {
+   "title": "ISwOLEObject",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwOLEObject.html"
+  }
+ ],
+ "related": []
 }

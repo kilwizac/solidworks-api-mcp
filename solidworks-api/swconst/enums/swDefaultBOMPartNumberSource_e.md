@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDefaultBOMPartNumberSource_e
-description: Sources of bill of materials part numbers for new configurations.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDefaultBOMPartNumberSource_e

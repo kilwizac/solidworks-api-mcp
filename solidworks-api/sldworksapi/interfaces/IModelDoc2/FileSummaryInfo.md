@@ -3,27 +3,10 @@ type: method
 interface: IModelDoc2
 member: FileSummaryInfo
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - file-io
-  - ui
-related:
-  - IModelDoc2.SummaryInfo
-keywords:
-  - files
-  - summary
-  - info
-  - filesummaryinfo
-  - imodeldoc2
-  - model
-  - doc2
-  - file
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, file-io, ui]
 ---
 
 # IModelDoc2.FileSummaryInfo
@@ -35,17 +18,14 @@ Displays the File Summary Information dialog box for this file.
 ```csharp
 void FileSummaryInfo()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 When your application calls this method, SOLIDWORKS displays the dialog box but does not return control to your application until the user closes the dialog box.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

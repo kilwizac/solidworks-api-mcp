@@ -3,23 +3,11 @@ type: property
 interface: IGussetFeatureData
 member: ProfileDistance3
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - profiledistance3
-  - igussetfeaturedata
-  - gusset
-  - feature
-  - data
-  - profile
-  - distance3
-  - double
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IGussetFeatureData.ProfileDistance3
@@ -31,9 +19,6 @@ Gets or sets the distance for the Profile Distance 3 parameter for this gusset f
 ```csharp
 System.Double ProfileDistance3 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,5 +26,8 @@ Distance
 
 ## Remarks
 
-IGussetFeatureData::ProfileType
-must be set to swGussetProfilePolygon.
+IGussetFeatureData::ProfileType must be set to swGussetProfilePolygon.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

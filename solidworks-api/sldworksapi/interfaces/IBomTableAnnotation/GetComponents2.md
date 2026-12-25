@@ -3,46 +3,10 @@ type: method
 interface: IBomTableAnnotation
 member: GetComponents2
 returns: System.Object
-parameters:
-  -
-    name: RowIndex
-    type: System.Int32
-    description: Row in the BOM table where to get the components; 0-based index
-  -
-    name: Configuration
-    type: System.String
-    description: Configuration for which to get components in top-level only BOMs; specify an empty string for parts only and indented BOMs
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IBomTableAnnotation.GetComponentsCount2
-  - IBomTableAnnotation.IGetComponents2
-keywords:
-  - bill
-  - materials
-  - components
-  - see
-  - also
-  - icomponent2
-  - bom
-  - table
-  - getcomponents2
-  - ibomtableannotation
-  - annotation
-  - components2
-  - row
-  - index
-  - int32
-  - configuration
-  - string
-  - object
-  - each
-  - vba
-  - vb
-  - net
+since_version: 2011 SP3
+categories: [dimensions]
 ---
 
 # IBomTableAnnotation.GetComponents2
@@ -52,14 +16,9 @@ Gets the components in the specified row for the specified configuration in this
 ## Signature
 
 ```csharp
-System.Object GetComponents2( 
-   System.Int32
-RowIndex
-,
-   System.String
-Configuration
-)
+System.Object GetComponents2(System.Int32 RowIndex, System.String Configuration)
 ```
+
 ## Parameters
 
 - `RowIndex` (System.Int32): Row in the BOM table where to get the components; 0-based index
@@ -69,11 +28,15 @@ Configuration
 
 Array of components in the specified row for the specified configuration
 
+## Availability
+
+SOLIDWORKS 2011 SP3 and later
+
 ## Examples
 
-- Get Components in Each BOM Table Row (VBA) (Get_Components_in_Each_BOM_Table_Row_VB.htm)
-- Get Components in Each BOM Table Row (VB.NET) (Get_Components_in_Each_BOM_Table_Row_Example_VBNET.htm)
-- Get Components in Each BOM Table Row (C#) (Get_Components_in_Each_BOM_Table_Row_Example_CSharp.htm)
+- [Get Components in Each BOM Table Row (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_in_Each_BOM_Table_Row_VB.htm)
+- [Get Components in Each BOM Table Row (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_in_Each_BOM_Table_Row_Example_VBNET.htm)
+- [Get Components in Each BOM Table Row (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Components_in_Each_BOM_Table_Row_Example_CSharp.htm)
 
 ## See Also
 

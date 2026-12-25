@@ -1,35 +1,24 @@
 ---
 type: interface
 interface: IHealEdgesFeatureData
-inherits: null
-description: Allows access to a heal edges feature.
-member_count: 10
 docset: sldworksapi
-categories:
-  - features
-  - geometry
-common_members:
-  - AccessSelections
-  - AngularTolerance
-  - EdgeLengthTolerance
-  - Faces
-  - GetEdgeInformation
-  - GetFacesCount
-  - HealEdges
-  - IGetFaces
+deprecated: false
+since_version: unknown
+categories: [features, geometry]
 ---
 
 # IHealEdgesFeatureData
 
 Allows access to a heal edges feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `AngularTolerance`
-- `EdgeLengthTolerance`
-- `Faces`
-- `GetEdgeInformation`
-- `GetFacesCount`
-- `HealEdges`
-- `IGetFaces`
+- [Modify Heal Edges Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Heal_Edges_Feature_Example_VB.htm)
+- [Get Heal Edges Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Heal_Edges_Feature_Data_Example_CSharp.htm)
+- [Get Heal Edges Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Heal_Edges_Feature_Data_Example_VBNET.htm)
+- [Get Heal Edges Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Heal_Edges_Feature_Data_Example_VB.htm)
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

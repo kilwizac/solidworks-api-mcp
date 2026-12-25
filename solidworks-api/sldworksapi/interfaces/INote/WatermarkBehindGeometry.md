@@ -3,28 +3,11 @@ type: property
 interface: INote
 member: WatermarkBehindGeometry
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - INote.WatermarkTransparencyLevel
-keywords:
-  - watermarkbehindgeometry
-  - inote
-  - note
-  - watermark
-  - behind
-  - geometry
-  - boolean
-  - add
-  - part
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2016 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # INote.WatermarkBehindGeometry
@@ -36,9 +19,6 @@ Gets or sets whether to place this note, specified to be a watermark, behind the
 ```csharp
 System.Boolean WatermarkBehindGeometry {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,15 +26,17 @@ True to place this note behind the geometry in a part or assembly, false to plac
 
 ## Remarks
 
-This property is only available when
-INote::WatermarkNote
-is true.
+This property is only available when INote::WatermarkNote is true.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- Add Watermark to Part (C#) (Add_Watermark_to_Part_Example_CSharp.htm)
-- Add Watermark to Part (VB.NET) (Add_Watermark_to_Part_Example_VBNET.htm)
-- Add Watermark to Part (VBA) (Add_Watermark_to_Part_Example_VB.htm)
+- [Add Watermark to Part (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Watermark_to_Part_Example_CSharp.htm)
+- [Add Watermark to Part (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Watermark_to_Part_Example_VBNET.htm)
+- [Add Watermark to Part (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Watermark_to_Part_Example_VB.htm)
 
 ## See Also
 

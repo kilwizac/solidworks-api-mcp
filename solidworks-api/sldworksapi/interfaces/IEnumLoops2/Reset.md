@@ -3,18 +3,10 @@ type: method
 interface: IEnumLoops2
 member: Reset
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-related: []
-keywords:
-  - reset
-  - ienumloops2
-  - loops2
-  - void
+since_version: 2001Plus SP0
+categories: [core]
 ---
 
 # IEnumLoops2.Reset
@@ -26,14 +18,11 @@ Resets the sequence to the beginning of the loops enumeration.
 ```csharp
 void Reset()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 For use in in-process DLLs only.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

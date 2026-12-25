@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc
 member: ViewRwShading
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - viewrwshading
-  - imodeldoc
-  - model
-  - doc
-  - view
-  - rw
-  - shading
-  - void
+categories: [ui]
 ---
 
 # IModelDoc.ViewRwShading
@@ -30,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ViewRwShading.
 ```csharp
 void ViewRwShading()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

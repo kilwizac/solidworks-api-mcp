@@ -3,22 +3,11 @@ type: property
 interface: IDSPBRMaterial
 member: AnisotropyRotation
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - anisotropyrotation
-  - idspbrmaterial
-  - idspbr
-  - material
-  - anisotropy
-  - rotation
-  - double
-readonly: null
+since_version: 2026 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDSPBRMaterial.AnisotropyRotation
@@ -30,9 +19,6 @@ Gets or sets the anisotropy rotation angle (counter-clockwise rotation of the ta
 ```csharp
 System.Double AnisotropyRotation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,7 +27,10 @@ None.
 ## Remarks
 
 For more information about this property:
-Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Anisotropy rotation" in the pop up. Click
-Next result
-repeatedly.
-Search for "Anisotropy rotation values of materials" on the web.
+- Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Anisotropy rotation" in the pop up. Click Next result repeatedly.
+
+- Search for "Anisotropy rotation values of materials" on the web.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

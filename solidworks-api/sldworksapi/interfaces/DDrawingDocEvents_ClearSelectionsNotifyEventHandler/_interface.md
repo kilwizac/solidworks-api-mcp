@@ -1,20 +1,26 @@
 ---
-type: interface
+type: event
 interface: DDrawingDocEvents_ClearSelectionsNotifyEventHandler
-inherits: null
-description: Notifies the user program when selections are cleared using
-Clear Selections
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - drawings
-  - selections
-common_members: []
+deprecated: false
+since_version: 2007 SP0
+categories: [drawings, selections]
 ---
 
 # DDrawingDocEvents_ClearSelectionsNotifyEventHandler
 
-Notifies the user program when selections are cleared using
-Clear Selections
-.
+Notifies the user program when selections are cleared using Clear Selections.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DDrawingDocEvents_ClearSelectionsNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swDrawingClearNotificationsNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

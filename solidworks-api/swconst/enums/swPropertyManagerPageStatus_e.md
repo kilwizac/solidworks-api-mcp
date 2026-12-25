@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerPageStatus_e
-description: PropertyManager page statuses.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPropertyManagerPageStatus_e

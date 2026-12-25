@@ -3,24 +3,10 @@ type: property
 interface: IDocumentSpecification
 member: ReadOnly
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - readonly
-  - idocumentspecification
-  - document
-  - specification
-  - read
-  - only
-  - boolean
-  - open
-  - drawing
-  - vba
+since_version: 2008 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -33,14 +19,15 @@ Gets or sets whether the model document is opened read-only or read-write.
 ```csharp
 System.Boolean ReadOnly {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the model document is opened read-only, false if read-write
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Open Drawing Document Read-only (VBA) (Open_Drawing_Document_Read-only_Example_VB.htm)
+- [Open Drawing Document Read-only (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Open_Drawing_Document_Read-only_Example_VB.htm)

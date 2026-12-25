@@ -3,23 +3,10 @@ type: method
 interface: IModelDoc2
 member: IGetActiveSketch
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related: []
-keywords:
-  - igetactivesketch
-  - imodeldoc2
-  - model
-  - doc2
-  - active
-  - sketch
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.IGetActiveSketch
@@ -31,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::IGetActiveSketch2.
 ```csharp
 Sketch IGetActiveSketch()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

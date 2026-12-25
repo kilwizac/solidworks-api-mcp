@@ -3,22 +3,10 @@ type: method
 interface: IDisplayDimension
 member: GetDefinitionTransform
 returns: MathTransform
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - transform
-  - dimensions
-  - getdefinitiontransform
-  - idisplaydimension
-  - display
-  - dimension
-  - definition
-  - math
+since_version: 2004 SP2
+categories: [dimensions]
 ---
 
 # IDisplayDimension.GetDefinitionTransform
@@ -30,10 +18,11 @@ Gets the transform for this dimension.
 ```csharp
 MathTransform GetDefinitionTransform()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IMathTransform object
+
+## Availability
+
+SOLIDWORKS 2004 SP2 and later

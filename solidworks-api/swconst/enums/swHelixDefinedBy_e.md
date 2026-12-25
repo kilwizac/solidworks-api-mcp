@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHelixDefinedBy_e
-description: Helix definitions.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swHelixDefinedBy_e

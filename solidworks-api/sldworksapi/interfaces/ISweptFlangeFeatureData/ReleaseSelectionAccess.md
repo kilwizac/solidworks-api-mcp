@@ -3,26 +3,10 @@ type: method
 interface: ISweptFlangeFeatureData
 member: ReleaseSelectionAccess
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related: []
-keywords:
-  - releaseselectionaccess
-  - isweptflangefeaturedata
-  - swept
-  - flange
-  - feature
-  - data
-  - release
-  - selection
-  - access
-  - void
-  - isheetmetalgaugetableparameters
+since_version: 2021 SP0
+categories: [features, selections]
 ---
 
 # ISweptFlangeFeatureData.ReleaseSelectionAccess
@@ -34,22 +18,17 @@ Releases access to the selections for this swept flange feature.
 ```csharp
 void ReleaseSelectionAccess()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-ISweptFlangeFeatureData::AccessSelections
-puts the model in a rollback state to allow access to the selections that define the feature.
-Use this method to restore the rollback state if you did not modify the feature, or use
-IFeature::ModifyDefinition
-if you did modify the feature.
+ISweptFlangeFeatureData::AccessSelections puts the model in a rollback state to allow access to the selections that define the feature.
+
+Use this method to restore the rollback state if you did not modify the feature, or use IFeature::ModifyDefinition if you did modify the feature.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- ISheetMetalGaugeTableParameters (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters)
+- [ISheetMetalGaugeTableParameters](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html)

@@ -1,17 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_AddCustomPropertyNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when the user has added a custom property.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_AddCustomPropertyNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_AddCustomPropertyNotifyEventHandler",
+ "description": "Post-notifies the user program when the user has added a custom property.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_AddCustomPropertyNotifyEventHandler(System.String propName, System.String Configuration, System.String Value, System.Int32 valueType)",
+ "parameters": [
+  {
+   "name": "propName",
+   "type": "System.String",
+   "description": "Name of the new custom property"
   },
-  "title": "DDrawingDocEvents_AddCustomPropertyNotifyEventHandler",
-  "description": "Post-notifies the user program when the user has added a custom property.",
-  "common_members": []
+  {
+   "name": "Configuration",
+   "type": "System.String",
+   "description": "Configuration that contains the property"
+  },
+  {
+   "name": "Value",
+   "type": "System.String",
+   "description": "Value of the new property"
+  },
+  {
+   "name": "valueType",
+   "type": "System.Int32",
+   "description": "Valid type for VARIANT; see Microsoft MSDN for a list of valid VARIANT types"
+  }
+ ],
+ "returns": "",
+ "remarks": "The ValueType argument is one of the valid types that VARIANT can contain.\n\nIf developing a C++ application, use swDrawingAddCustomPropertyNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

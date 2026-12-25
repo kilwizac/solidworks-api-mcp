@@ -3,62 +3,10 @@ type: method
 interface: INote
 member: AddText
 returns: System.Boolean
-parameters:
-  -
-    name: Txt
-    type: System.String
-    description: Text string for the note
-  -
-    name: X
-    type: System.Double
-    description: x location of note in meters
-  -
-    name: Y
-    type: System.Double
-    description: y location of note in meters
-  -
-    name: Z
-    type: System.Double
-    description: z location of note in meters
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - INote.BeginSketchEdit
-  - INote.EndSketchEdit
-  - INote.GetCompoundTextAtIndex
-  - INote.GetCompoundTextCount
-  - INote.GetExtent
-  - INote.GetExtentAtIndex
-  - INote.GetHeightAtIndex
-  - INote.GetSketch
-  - INote.GetTextJustificationAtIndex
-  - INote.GetTextOffsetAtIndex
-  - INote.IGetExtent
-  - INote.IGetExtentAtIndex
-  - INote.IGetSketch
-  - INote.IGetTextOffsetAtIndex
-  - INote.IsCompoundNote
-  - INote.SetTextAtIndex
-  - INote.SetTextJustificationAtIndex
-  - INote.SetTextOffsetAtIndex
-  - INote.SetTextPoint
-  - INote.SetZeroLengthLeader
-keywords:
-  - addtext
-  - inote
-  - note
-  - add
-  - text
-  - txt
-  - string
-  - double
-  - boolean
-  - create
-  - compound
-  - vba
+categories: [dimensions]
 ---
 
 # INote.AddText
@@ -68,20 +16,9 @@ Obsolete for documents created in SOLIDWORKS 2016 and later. Adds text to the se
 ## Signature
 
 ```csharp
-System.Boolean AddText( 
-   System.String
-Txt
-,
-   System.Double
-X
-,
-   System.Double
-Y
-,
-   System.Double
-Z
-)
+System.Boolean AddText(System.String Txt, System.Double X, System.Double Y, System.Double Z)
 ```
+
 ## Parameters
 
 - `Txt` (System.String): Text string for the note
@@ -99,27 +36,27 @@ Because a compound note can have multiple pieces of text, many of the compound-n
 
 ## Examples
 
-- Create Compound Note (VBA) (Create_Compound_Note_Example_VB.htm)
+- [Create Compound Note (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Compound_Note_Example_VB.htm)
 
 ## See Also
 
-- `INote.BeginSketchEdit`
-- `INote.EndSketchEdit`
+- `INote.SetTextAtIndex`
 - `INote.GetCompoundTextAtIndex`
 - `INote.GetCompoundTextCount`
+- `INote.IsCompoundNote`
+- `INote.BeginSketchEdit`
+- `INote.EndSketchEdit`
 - `INote.GetExtent`
 - `INote.GetExtentAtIndex`
-- `INote.GetHeightAtIndex`
 - `INote.GetSketch`
 - `INote.GetTextJustificationAtIndex`
-- `INote.GetTextOffsetAtIndex`
 - `INote.IGetExtent`
 - `INote.IGetExtentAtIndex`
 - `INote.IGetSketch`
 - `INote.IGetTextOffsetAtIndex`
-- `INote.IsCompoundNote`
-- `INote.SetTextAtIndex`
-- `INote.SetTextJustificationAtIndex`
+- `INote.GetTextOffsetAtIndex`
 - `INote.SetTextOffsetAtIndex`
+- `INote.SetTextJustificationAtIndex`
 - `INote.SetTextPoint`
 - `INote.SetZeroLengthLeader`
+- `INote.GetHeightAtIndex`

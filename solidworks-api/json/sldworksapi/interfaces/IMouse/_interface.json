@@ -1,25 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMouse",
-    "inherits": null,
-    "description": "Allows access to the mouse in a model view.",
-    "member_count": 3,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "MouseWheelXYZ",
-      "Move",
-      "MoveXYZ"
-    ]
-  },
-  "title": "IMouse",
-  "description": "Allows access to the mouse in a model view.",
-  "common_members": [
-    "MouseWheelXYZ",
-    "Move",
-    "MoveXYZ"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMouse",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IMouse",
+ "description": "Allows access to the mouse in a model view.",
+ "remarks": "Events are implemented with delegates in the Microsoft .NET Framework. See the Overview topic for a list of delegates for this interface.",
+ "examples": [
+  {
+   "title": "Run SOLIDWORKS Commands and Synthesize Mouse Events (VBA)",
+   "href": "Run_SOLIDWORKS_Commands_and_Synthesize_Mouse_Events_Example_VB.htm"
+  },
+  {
+   "title": "Run SOLIDWORKS Commands and Synthesize Mouse Events (C#)",
+   "href": "Run_SolidWorks_Commands_and_Synthesize_Mouse_Events_Example_CSharp.htm"
+  },
+  {
+   "title": "Run SOLIDWORKS Commands and Synthesize Mouse Events (VB.NET)",
+   "href": "Run_SolidWorks_Commands_and_Synthesize_Mouse_Events_Example_VBNET.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IModelView.GetMouse"
+ ]
 }

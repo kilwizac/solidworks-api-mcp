@@ -1,17 +1,39 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_PublishTo3DPDFNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when publishing a part document to SOLIDWORKS MBD 3D PDF.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_PublishTo3DPDFNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2017 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_PublishTo3DPDFNotifyEventHandler",
+ "description": "Fired when publishing a part document to SOLIDWORKS MBD 3D PDF.",
+ "signature": "public delegate System.Int32 DPartDocEvents_PublishTo3DPDFNotifyEventHandler(System.String Path)",
+ "parameters": [
+  {
+   "name": "Path",
+   "type": "System.String",
+   "description": "Path where SOLIDWORKS MBD 3D PDF is saved"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartPublishTo3DPDFNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Fire Notification When Publishing Part to MBD 3D PDF (C#)",
+   "href": "Fire_Notification_When_Publishing_Part_to_MBD_3D_PDF_Example_CSharp.htm"
   },
-  "title": "DPartDocEvents_PublishTo3DPDFNotifyEventHandler",
-  "description": "Fired when publishing a part document to SOLIDWORKS MBD 3D PDF.",
-  "common_members": []
+  {
+   "title": "Fire Notification When Publishing Part to MBD 3D PDF (VB.NET)",
+   "href": "Fire_Notification_When_Publishing_Part_to_MBD_3D_PDF_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Notification When Publishing Part to MBD 3D PDF (VBA)",
+   "href": "Fire_Notification_When_Publishing_Part_to_MBD_3D_PDF_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

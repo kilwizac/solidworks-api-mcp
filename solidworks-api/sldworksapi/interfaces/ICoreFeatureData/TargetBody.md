@@ -3,24 +3,11 @@ type: property
 interface: ICoreFeatureData
 member: TargetBody
 returns: Body2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - targetbody
-  - icorefeaturedata
-  - core
-  - feature
-  - data
-  - target
-  - body
-  - body2
-readonly: null
+since_version: 2006 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ICoreFeatureData.TargetBody
@@ -32,9 +19,6 @@ Gets or sets the target body for this core feature.
 ```csharp
 Body2 TargetBody {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,6 +26,8 @@ Pointer to the body from which this core will be extracted
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

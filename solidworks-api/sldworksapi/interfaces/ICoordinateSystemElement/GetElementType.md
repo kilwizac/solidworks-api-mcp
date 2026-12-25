@@ -3,20 +3,10 @@ type: method
 interface: ICoordinateSystemElement
 member: GetElementType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getelementtype
-  - icoordinatesystemelement
-  - coordinate
-  - element
-  - type
-  - int32
+since_version: 2025 SP1
+categories: [features]
 ---
 
 # ICoordinateSystemElement.GetElementType
@@ -28,14 +18,15 @@ Gets the type of this coordinate system element.
 ```csharp
 System.Int32 GetElementType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Coordinate system element type as defined by swCoordSysElementType_e
 
+## Availability
+
+SOLIDWORKS 2025 SP1 and later
+
 ## Examples
 
-- ICoordinateSystemElement (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICoordinateSystemElement)
+- [ICoordinateSystemElement](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICoordinateSystemElement.html)

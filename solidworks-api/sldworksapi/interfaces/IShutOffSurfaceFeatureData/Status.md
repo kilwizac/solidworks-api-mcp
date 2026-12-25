@@ -3,22 +3,10 @@ type: method
 interface: IShutOffSurfaceFeatureData
 member: Status
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - status
-  - ishutoffsurfacefeaturedata
-  - shut
-  - off
-  - surface
-  - feature
-  - data
-  - int32
+since_version: 2005 SP0
+categories: [features]
 ---
 
 # IShutOffSurfaceFeatureData.Status
@@ -30,14 +18,15 @@ Gets the status of the shut-off surface feature.
 ```csharp
 System.Int32 Status()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Status as defined in swShutOffSurfaceFeatureStatus_e
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- IShutOffSurfaceFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShutOffSurfaceFeatureData)
+- [IShutOffSurfaceFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IShutOffSurfaceFeatureData.html)

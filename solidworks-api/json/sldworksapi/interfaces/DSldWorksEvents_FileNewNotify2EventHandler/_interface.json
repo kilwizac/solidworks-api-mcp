@@ -1,17 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_FileNewNotify2EventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when a new file is created.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_FileNewNotify2EventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_FileNewNotify2EventHandler",
+ "description": "Post-notifies the user program when a new file is created.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_FileNewNotify2EventHandler(System.Object NewDoc, System.Int32 DocType, System.String TemplateName)",
+ "parameters": [
+  {
+   "name": "NewDoc",
+   "type": "System.Object",
+   "description": "New document"
   },
-  "title": "DSldWorksEvents_FileNewNotify2EventHandler",
-  "description": "Post-notifies the user program when a new file is created.",
-  "common_members": []
+  {
+   "name": "DocType",
+   "type": "System.Int32",
+   "description": "Type of document as defined in swDocumentTypes_e"
+  },
+  {
+   "name": "TemplateName",
+   "type": "System.String",
+   "description": "Template name of the new document"
+  }
+ ],
+ "returns": "",
+ "remarks": "If your add-in wants to use the Dispatch pointer to the new document, then your add-in must increment the reference count using AddRef. When your add-in is done with the new document, it must decrement the reference count using Release.\n\nIf developing a C++ application, use swAppFileNewNotify2 to register for this notification.",
+ "examples": [
+  {
+   "title": "Create CommandManager Tab and Tab Boxes (VB.NET)",
+   "href": "Create_CommandManager_Tab_and_Tab_Boxes_Example_VB.NET.htm"
+  }
+ ],
+ "related": []
 }

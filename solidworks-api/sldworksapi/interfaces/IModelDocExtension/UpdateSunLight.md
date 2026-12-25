@@ -3,29 +3,10 @@ type: method
 interface: IModelDocExtension
 member: UpdateSunLight
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.GetSunLightAdvancedPropertyValues
-  - IModelDocExtension.SunLightInformation
-keywords:
-  - lighting
-  - advanced
-  - properties
-  - updatesunlight
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - update
-  - sun
-  - light
-  - boolean
+since_version: 2015 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.UpdateSunLight
@@ -37,9 +18,6 @@ Updates sunlight position, color, and background image.
 ```csharp
 System.Boolean UpdateSunLight()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,9 +25,11 @@ True if the update is successful, false if not
 
 ## Remarks
 
-Before calling this method, call
-IModelDocExtension::SetSunLightAdvancedPropertyValues
-to set sunlight advanced properties.
+Before calling this method, call IModelDocExtension::SetSunLightAdvancedPropertyValues to set sunlight advanced properties.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## See Also
 

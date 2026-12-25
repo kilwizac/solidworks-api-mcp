@@ -3,25 +3,11 @@ type: property
 interface: ISimulationDamperFeatureData
 member: DampingConstant
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - dampingconstant
-  - isimulationdamperfeaturedata
-  - simulation
-  - damper
-  - feature
-  - data
-  - damping
-  - constant
-  - double
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationDamperFeatureData.DampingConstant
@@ -33,10 +19,11 @@ Gets or sets the damping constant value for this damper feature.
 ```csharp
 System.Double DampingConstant {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Damping constant value
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

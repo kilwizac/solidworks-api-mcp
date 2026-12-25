@@ -3,27 +3,10 @@ type: method
 interface: IView
 member: GetDowelSymbolCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetDowelSymbols
-keywords:
-  - dowel
-  - pin
-  - symbols
-  - see
-  - idowelsymbol
-  - getdowelsymbolcount
-  - iview
-  - view
-  - symbol
-  - count
-  - int32
+since_version: 2009 SP1
+categories: [drawings, ui]
 ---
 
 # IView.GetDowelSymbolCount
@@ -35,9 +18,6 @@ Gets the number of dowel symbols in this drawing view.
 ```csharp
 System.Int32 GetDowelSymbolCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +25,11 @@ Number of dowel symbols
 
 ## Remarks
 
-Call this method before calling
-IView::IGetDowelSymbols
-to determine the size of the array for that method.
+Call this method before calling IView::IGetDowelSymbols to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2009 SP1 and later
 
 ## See Also
 

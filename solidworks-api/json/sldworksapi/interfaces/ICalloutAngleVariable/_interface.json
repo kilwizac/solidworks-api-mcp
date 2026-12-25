@@ -1,23 +1,34 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICalloutAngleVariable",
-    "inherits": null,
-    "description": "Allows access to an angle variable in a hole callout.",
-    "member_count": 2,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "Angle",
-      "Precision"
-    ]
-  },
-  "title": "ICalloutAngleVariable",
-  "description": "Allows access to an angle variable in a hole callout.",
-  "common_members": [
-    "Angle",
-    "Precision"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICalloutAngleVariable",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2016 SP0",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "ICalloutAngleVariable",
+ "description": "Allows access to an angle variable in a hole callout.",
+ "remarks": "To access a CalloutAngleVariable object:\n1. Call IDisplayDimension::GetHoleCalloutVariables.\n2. Iterate through the CalloutVariable objects returned by IDisplayDimension::GetHoleCalloutVariables and call ICalloutVariable::Type.\n\nIf the type of hole callout equals swCalloutVariableType_e.swCalloutVariable_Angle, then that object is a CalloutAngleVariable object.",
+ "examples": [
+  {
+   "title": "Get and Set Hole Callout Variables (C#)",
+   "href": "Get_and_Set_Hole_Callout_Variables_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Set Hole Callout Variables (VB.NET)",
+   "href": "Get_and_Set_Hole_Callout_Variables_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Hole Callout Variables (VBA)",
+   "href": "Get_and_Set_Hole_Callout_Variables_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ICalloutLengthVariable",
+  "ICalloutStringVariable"
+ ],
+ "accessors": []
 }

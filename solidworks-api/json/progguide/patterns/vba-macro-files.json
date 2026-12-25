@@ -1,0 +1,21 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Creating Macro Features: VBA Macro Files",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Creating Macro Features: VBA Macro Files",
+ "body": "VBA Macro Files and Macro Features\n\nMacro features that use VBA macros to define the macro feature functions must reside in SOLIDWORKS VBA macro files (*.swp).\n\nEach function:\n- Must accept these three arguments, which must be declared as type VARIANT:\n  - ISldWorks interface of the calling process\n  - Model interface (IPartDoc, IAssemblyDoc, or IDrawingDoc) to which the feature belongs\n  - IFeature interface of the macro feature itself\n\nFor example:\n\nFunction swmRegen(app As Variant, part As Variant, feature As Variant) As Variant\n\n- Can exist in the same or different file or module.",
+ "members": [
+  "ISldWorks",
+  "IPartDoc",
+  "IAssemblyDoc",
+  "IDrawingDoc",
+  "IFeature"
+ ],
+ "related": [
+  "Macro Features: Overview"
+ ]
+}

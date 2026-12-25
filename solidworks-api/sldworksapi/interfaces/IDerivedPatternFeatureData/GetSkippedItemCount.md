@@ -3,27 +3,10 @@ type: method
 interface: IDerivedPatternFeatureData
 member: GetSkippedItemCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IDerivedPatternFeatureData.IGetSkippedItemArray
-  - IDerivedPatternFeatureData.ISetSkippedItemArray
-  - IDerivedPatternFeatureData.SkippedItemArray
-keywords:
-  - getskippeditemcount
-  - iderivedpatternfeaturedata
-  - derived
-  - pattern
-  - feature
-  - data
-  - skipped
-  - item
-  - count
-  - int32
+since_version: 2001 SP2
+categories: [features]
 ---
 
 # IDerivedPatternFeatureData.GetSkippedItemCount
@@ -35,13 +18,14 @@ Gets the number of skipped items for this derived pattern feature.
 ```csharp
 System.Int32 GetSkippedItemCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of skipped items
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

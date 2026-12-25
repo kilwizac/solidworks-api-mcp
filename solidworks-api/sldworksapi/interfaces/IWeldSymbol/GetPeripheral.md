@@ -3,20 +3,10 @@ type: method
 interface: IWeldSymbol
 member: GetPeripheral
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getperipheral
-  - iweldsymbol
-  - weld
-  - symbol
-  - peripheral
-  - boolean
+since_version: 1999
+categories: [dimensions]
 ---
 
 # IWeldSymbol.GetPeripheral
@@ -28,9 +18,6 @@ Gets whether this is a peripheral weld.
 ```csharp
 System.Boolean GetPeripheral()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,10 +25,12 @@ True if a peripheral weld, false if not
 
 ## Remarks
 
-To set the peripheral property of a weld symbol, use
-IWeldSymbol::SetPeripheral
-.
+To set the peripheral property of a weld symbol, use IWeldSymbol::SetPeripheral.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## Examples
 
-- IWeldSymbol (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol)
+- [IWeldSymbol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol.html)

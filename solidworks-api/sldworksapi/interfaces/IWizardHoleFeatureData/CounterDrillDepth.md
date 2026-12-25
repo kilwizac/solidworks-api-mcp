@@ -3,25 +3,11 @@ type: property
 interface: IWizardHoleFeatureData
 member: CounterDrillDepth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - counterdrilldepth
-  - iwizardholefeaturedata
-  - wizard
-  - hole
-  - feature
-  - data
-  - counter
-  - drill
-  - depth
-  - double
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData.CounterDrillDepth
@@ -33,10 +19,3 @@ Obsolete. Superseded by IWizardHoleFeatureData2::CounterDrillDepth.
 ```csharp
 System.Double CounterDrillDepth {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

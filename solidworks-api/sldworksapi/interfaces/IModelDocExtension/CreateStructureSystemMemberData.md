@@ -3,37 +3,10 @@ type: method
 interface: IModelDocExtension
 member: CreateStructureSystemMemberData
 returns: System.Object
-parameters:
-  -
-    name: MemberType
-    type: System.Int32
-    description: Type of member as defined by swStructureSystemMemberCreationType_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - createstructuresystemmemberdata
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - create
-  - structure
-  - member
-  - data
-  - type
-  - int32
-  - object
-  - icornermanagementfolder
-  - iprimarymemberfaceplaneintersectionfeaturedata
-  - iprimarymemberpointlengthfeaturedata
-  - iprimarymemberpathsegmentfeaturedata
-  - iprimarymemberrefplanefeaturedata
-  - isecondarymemberbetweenpointsfeaturedata
+since_version: 2022 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.CreateStructureSystemMemberData
@@ -43,11 +16,9 @@ Creates the specified structure system member.
 ## Signature
 
 ```csharp
-System.Object CreateStructureSystemMemberData( 
-   System.Int32
-MemberType
-)
+System.Object CreateStructureSystemMemberData(System.Int32 MemberType)
 ```
+
 ## Parameters
 
 - `MemberType` (System.Int32): Type of member as defined by swStructureSystemMemberCreationType_e
@@ -58,15 +29,17 @@ IStructureSystemMemberFeatureData
 
 ## Remarks
 
-See the
-IStructureSystemFolder
-Remarks.
+See the IStructureSystemFolder Remarks.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
-- IPrimaryMemberFacePlaneIntersectionFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData)
-- IPrimaryMemberPointLengthFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData)
-- IPrimaryMemberPathSegmentFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData)
-- IPrimaryMemberRefPlaneFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberRefPlaneFeatureData)
-- ISecondaryMemberBetweenPointsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)
+- [IPrimaryMemberFacePlaneIntersectionFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData.html)
+- [IPrimaryMemberPointLengthFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData.html)
+- [IPrimaryMemberPathSegmentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData.html)
+- [IPrimaryMemberRefPlaneFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberRefPlaneFeatureData.html)
+- [ISecondaryMemberBetweenPointsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html)

@@ -3,27 +3,10 @@ type: method
 interface: ISketchSegment
 member: GetName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - name
-  - sketch
-  - segment
-  - segments
-  - see
-  - also
-  - isketchsegment
-  - getname
-  - string
-  - names
-  - vb
-  - net
-  - vba
+since_version: 2016 SP0
+categories: [sketches]
 ---
 
 # ISketchSegment.GetName
@@ -35,16 +18,17 @@ Gets the name of this sketch segment.
 ```csharp
 System.String GetName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch segment name
 
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
+
 ## Examples
 
-- Get Sketch Segment Names (C#) (Get_Sketch_Segment_Names_Example_CSharp.htm)
-- Get Sketch Segment Names (VB.NET) (Get_Sketch_Segment_Names_Example_VBNET.htm)
-- Get Sketch Segment Names (VBA) (Get_Sketch_Segment_Names_Example_VB.htm)
+- [Get Sketch Segment Names (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Segment_Names_Example_CSharp.htm)
+- [Get Sketch Segment Names (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Segment_Names_Example_VBNET.htm)
+- [Get Sketch Segment Names (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Segment_Names_Example_VB.htm)

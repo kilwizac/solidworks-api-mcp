@@ -1,45 +1,32 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ICustomBendAllowance",
-    "member": "KFactor",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "sheet",
-      "metal",
-      "see",
-      "also",
-      "isheetmetalfeaturedata",
-      "factor",
-      "kfactor",
-      "icustombendallowance",
-      "custom",
-      "bend",
-      "allowance",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "ICustomBendAllowance.KFactor",
-  "description": "Gets or sets the K-factor.",
-  "signature": "System.Double KFactor {get; set;}",
-  "parameters": [],
-  "returns": "K-factor value",
-  "remarks": "When using this property to set a value for K-factor, then the\ntype of custom bend allowance\nis set to this type. However, the last ICustomBendAllowance property called to set a value also re-sets the type of custom bend allowance to its type.\nSee the ICustomBendAllowance Remarks.",
-  "examples": [
-    {
-      "title": "ICustomBendAllowance",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICustomBendAllowance",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ICustomBendAllowance",
+  "member": "KFactor",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2003 SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "ICustomBendAllowance.KFactor",
+ "description": "Gets or sets the K-factor.",
+ "signature": "System.Double KFactor {get; set;}",
+ "parameters": [],
+ "returns": "K-factor value",
+ "remarks": "When using this property to set a value for K-factor, then the type of custom bend allowance is set to this type. However, the last ICustomBendAllowance property called to set a value also re-sets the type of custom bend allowance to its type.\n\nSee the ICustomBendAllowance Remarks.",
+ "examples": [
+  {
+   "title": "ICustomBendAllowance",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICustomBendAllowance.html"
+  },
+  {
+   "title": "Change Bend Radius of Sketch Bend (VBA)",
+   "href": "Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

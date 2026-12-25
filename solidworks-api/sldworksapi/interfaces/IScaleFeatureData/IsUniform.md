@@ -3,25 +3,11 @@ type: property
 interface: IScaleFeatureData
 member: IsUniform
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IScaleFeatureData.GetScale
-  - IScaleFeatureData.ScaleUniform
-  - IScaleFeatureData.SetScale
-keywords:
-  - isuniform
-  - iscalefeaturedata
-  - scale
-  - feature
-  - data
-  - uniform
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IScaleFeatureData.IsUniform
@@ -33,20 +19,21 @@ Gets or sets uniform scaling for this scale feature.
 ```csharp
 System.Boolean IsUniform {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True for uniform scaling, false for non-uniform scaling
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- IScaleFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IScaleFeatureData)
+- [IScaleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IScaleFeatureData.html)
 
 ## See Also
 
 - `IScaleFeatureData.GetScale`
-- `IScaleFeatureData.ScaleUniform`
 - `IScaleFeatureData.SetScale`
+- `IScaleFeatureData.ScaleUniform`

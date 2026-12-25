@@ -3,27 +3,10 @@ type: property
 interface: IMateReference
 member: ReferenceEntity
 returns: Entity
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: Mate reference entity as define by swMateReferenceIndex_e
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - referenceentity
-  - imatereference
-  - mate
-  - reference
-  - entity
-  - index
-  - int32
-  - properties
-  - vba
+since_version: 2005 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -34,11 +17,9 @@ Obsolete. Superseded by IMateReference::ReferenceEntity2.
 ## Signature
 
 ```csharp
-Entity ReferenceEntity( 
-   System.Int32
-Index
-) {get;}
+Entity ReferenceEntity(System.Int32 Index) {get;}
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): Mate reference entity as define by swMateReferenceIndex_e
@@ -49,10 +30,12 @@ Entity
 
 ## Remarks
 
-Before calling this property, call
-IMateReference::ReferenceEntityCount
-to determine the number of mate reference entities for the mate reference.
+Before calling this property, call IMateReference::ReferenceEntityCount to determine the number of mate reference entities for the mate reference.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- Get Mate Reference Properties (VBA) (Get_Mate_Reference_Properties_Example_VB.htm)
+- [Get Mate Reference Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mate_Reference_Properties_Example_VB.htm)

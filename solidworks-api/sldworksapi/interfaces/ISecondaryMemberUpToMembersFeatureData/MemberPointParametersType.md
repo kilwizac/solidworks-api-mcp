@@ -3,28 +3,11 @@ type: property
 interface: ISecondaryMemberUpToMembersFeatureData
 member: MemberPointParametersType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - memberpointparameterstype
-  - isecondarymemberuptomembersfeaturedata
-  - secondary
-  - member
-  - up
-  - members
-  - feature
-  - data
-  - point
-  - parameters
-  - type
-  - int32
-  - isecondarymemberbetweenpointsfeaturedata
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISecondaryMemberUpToMembersFeatureData.MemberPointParametersType
@@ -36,9 +19,6 @@ Gets or sets the point parameter used to create this secondary structure system 
 ```csharp
 System.Int32 MemberPointParametersType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,6 +28,10 @@ Point parameter as defined by swSecondaryMemberUpToMembersMemberPointParameters_
 
 The setter of this method is valid only during creation. As in the user interface, you cannot change the member point parameters type after the secondary structure system member is created.
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ISecondaryMemberBetweenPointsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData)
+- [ISecondaryMemberBetweenPointsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html)

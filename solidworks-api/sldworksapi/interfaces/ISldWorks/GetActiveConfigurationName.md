@@ -3,40 +3,10 @@ type: method
 interface: ISldWorks
 member: GetActiveConfigurationName
 returns: System.String
-parameters:
-  -
-    name: FilePathName
-    type: System.String
-    description: Path for the SOLIDWORKS document
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IConfiguration.Name
-  - IModelDoc2.GetConfigurationNames
-  - IModelDoc2.IGetConfigurationNames
-  - ISldWorks.GetConfigurationCount
-  - ISldWorks.GetConfigurationNames
-  - ISldWorks.IGetConfigurationNames
-keywords:
-  - configuration
-  - see
-  - also
-  - iconfiguration
-  - active
-  - getactiveconfigurationname
-  - isldworks
-  - sld
-  - works
-  - name
-  - file
-  - path
-  - string
-  - vba
+since_version: 2004 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetActiveConfigurationName
@@ -46,11 +16,9 @@ Gets the name of the active configuration in the specified SOLIDWORKS document.
 ## Signature
 
 ```csharp
-System.String GetActiveConfigurationName( 
-   System.String
-FilePathName
-)
+System.String GetActiveConfigurationName(System.String FilePathName)
 ```
+
 ## Parameters
 
 - `FilePathName` (System.String): Path for the SOLIDWORKS document
@@ -63,15 +31,19 @@ Name of the active configuration
 
 The SOLIDWORKS document does not need to be open. The configuration that was active when the SOLIDWORKS document was closed is returned. If the SOLIDWORKS document is open, then the name of the active configuration is returned.
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Name of Active Configuration (VBA) (Get_Name_of_Active_Configuration_Example_VB.htm)
+- [Get Name of Active Configuration (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Name_of_Active_Configuration_Example_VB.htm)
 
 ## See Also
 
-- `IConfiguration.Name`
-- `IModelDoc2.GetConfigurationNames`
-- `IModelDoc2.IGetConfigurationNames`
 - `ISldWorks.GetConfigurationCount`
 - `ISldWorks.GetConfigurationNames`
 - `ISldWorks.IGetConfigurationNames`
+- `IModelDoc2.IGetConfigurationNames`
+- `IModelDoc2.GetConfigurationNames`
+- `IConfiguration.Name`

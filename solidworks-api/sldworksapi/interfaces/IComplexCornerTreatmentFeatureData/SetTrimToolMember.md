@@ -3,31 +3,10 @@ type: method
 interface: IComplexCornerTreatmentFeatureData
 member: SetTrimToolMember
 returns: System.Boolean
-parameters:
-  -
-    name: Member
-    type: System.Object
-    description: ICornerMember or IFeature
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - settrimtoolmember
-  - icomplexcornertreatmentfeaturedata
-  - complex
-  - corner
-  - treatment
-  - feature
-  - data
-  - trim
-  - tool
-  - member
-  - object
-  - boolean
-  - icornermanagementfolder
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # IComplexCornerTreatmentFeatureData.SetTrimToolMember
@@ -37,11 +16,9 @@ Sets the trim tool member for this complex corner treatment feature.
 ## Signature
 
 ```csharp
-System.Boolean SetTrimToolMember( 
-   System.Object
-Member
-)
+System.Boolean SetTrimToolMember(System.Object Member)
 ```
+
 ## Parameters
 
 - `Member` (System.Object): ICornerMember or IFeature
@@ -50,6 +27,10 @@ Member
 
 True if trim tool member successfully set, false if not
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

@@ -1,0 +1,13 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "FeatureTraversalC++",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "FeatureTraversalC++",
+ "body": "FeatureTraversal.cpp Written in C++\n\n// FeatureTraversal.cpp: Defines the entry point for the console application\n\n// Traverses the FeatureManager design tree\n\n#include \"stdafx.h\"\n\n// Add the path to the SOLIDWORKS type libraries to the \"Additional Include Directories\".\n\n#import \"sldworks.tlb\" raw_interfaces_only, raw_native_types, no_namespace, named_guids // SOLIDWORKS type library\n\n#import \"swconst.tlb\" raw_interfaces_only, raw_native_types, no_namespace, named_guids // SOLIDWORKS constants type library\n\nint _tmain(int argc, _TCHAR* argv[])\n\n{\n\n// Initialize COM\n\n// Do this before using ATL smart pointers so COM is available.\n\nCoInitialize(NULL);\n\n// Use a block, so the smart pointers are destructed when the scope of this block is left\n\n{\n\n// Use ATL smart pointers\n\nCComPtr<ISldWorks> swApp;\n\nif(swApp.CoCreateInstance(__uuidof(SldWorks), NULL, CLSCTX_LOCAL_SERVER) != S_OK) {\n\nreturn(0);\n\n}\n\nswApp->put_UserControl(VARIANT_TRUE);\n\nswApp->put_Visible(VARIANT_TRUE);\n\nCComPtr<IModelDoc2> swModel;\n\nswApp->get_IActiveDoc2(&swModel);\n\nif (! swModel) {\n\nreturn(0);\n\n}\n\nCComBSTR strModelTitle;\n\nlong nDocumentType; // swDocumentTypes_e\n\nswModel->GetTitle(&strModelTitle);\n\nswModel->GetType(&nDocumentType);\n\nCComPtr<IFeature> swFeature;\n\nCComPtr<IFeature> swSubFeature;\n\nCComBSTR strFeatureName;\n\nCComBSTR strFeatureType;\n\nswModel->IFirstFeature(&swFeature);\n\nwhile (swFeature) {\n\nswFeature->get_Name(&strFeatureName);\n\nswFeature->GetTypeName2(&strFeatureType);\n\nswFeature->IGetFirstSubFeature(&swSubFeature);\n\nwhile (swSubFeature) {\n\nswSubFeature->get_Name(&strFeatureName);\n\nswSubFeature->GetTypeName2(&strFeatureType);\n\nCComPtr<IFeature> swNextSubFeature;\n\nswSubFeature->IGetNextSubFeature(&swNextSubFeature);\n\nswSubFeature = swNextSubFeature;\n\n}\n\nCComPtr<IFeature> swNextFeature;\n\nswFeature->IGetNextFeature(&swNextFeature);\n\nswFeature = swNextFeature;\n\n}\n\n}\n\n// ATL smart pointers are destructed so all COM objects you held on to are released\n\n// Now you can safely shutdown COM as you do not need it any longer\n\n// Stop COM\n\nCoUninitialize();\n\nreturn(0);\n\n}",
+ "members": [],
+ "related": []
+}

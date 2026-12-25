@@ -3,38 +3,10 @@ type: method
 interface: IHoleSeriesFeatureData2
 member: IGetHoleTopMateEntity
 returns: Entity
-parameters:
-  -
-    name: HoleInstance
-    type: System.Int32
-    description: Index number of the hole whose entity you want
-  -
-    name: HoleType
-    type: System.Int16
-    description: Type of hole as defined by swWzdHoleTypes_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IHoleSeriesFeatureData2.GetHoleBottomMateEntity
-  - IHoleSeriesFeatureData2.GetHoleTopMateEntity
-  - IHoleSeriesFeatureData2.IGetHoleBottomMateEntity
-keywords:
-  - igetholetopmateentity
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - top
-  - mate
-  - entity
-  - instance
-  - int32
-  - type
-  - int16
+since_version: 2014 SP0
+categories: [features]
 ---
 
 # IHoleSeriesFeatureData2.IGetHoleTopMateEntity
@@ -44,14 +16,9 @@ Gets the entity to which the top of the hole is mated in this hole series.
 ## Signature
 
 ```csharp
-Entity IGetHoleTopMateEntity( 
-   System.Int32
-HoleInstance
-,
-   System.Int16
-HoleType
-)
+Entity IGetHoleTopMateEntity(System.Int32 HoleInstance, System.Int16 HoleType)
 ```
+
 ## Parameters
 
 - `HoleInstance` (System.Int32): Index number of the hole whose entity you want
@@ -61,8 +28,12 @@ HoleType
 
 Entity to which the top of the hole is mated
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## See Also
 
-- `IHoleSeriesFeatureData2.GetHoleBottomMateEntity`
 - `IHoleSeriesFeatureData2.GetHoleTopMateEntity`
+- `IHoleSeriesFeatureData2.GetHoleBottomMateEntity`
 - `IHoleSeriesFeatureData2.IGetHoleBottomMateEntity`

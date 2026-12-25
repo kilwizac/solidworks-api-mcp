@@ -3,25 +3,11 @@ type: property
 interface: ISpring
 member: ProfileType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISpring.BaseProfile
-  - ISpring.GetProfilePoints
-  - ISpring.SectionProfile
-  - ISpring.SectionProfileCenter
-keywords:
-  - profiletype
-  - ispring
-  - spring
-  - profile
-  - type
-  - int32
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.ProfileType
@@ -33,9 +19,6 @@ Gets or sets the section profile type of the spring.
 ```csharp
 System.Int32 ProfileType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +26,11 @@ Section profile type as defined in swSpringProfileType_e
 
 ## Remarks
 
-Use
-ISpring::ProfileParameters
-to set the spring's section profile parameters.
+Use ISpring::ProfileParameters to set the spring's section profile parameters.
+
+## Availability
+
+SOLIDWORKS 2005 SP1 and later
 
 ## See Also
 

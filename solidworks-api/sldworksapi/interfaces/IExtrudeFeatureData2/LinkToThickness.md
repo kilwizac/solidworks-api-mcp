@@ -3,28 +3,11 @@ type: property
 interface: IExtrudeFeatureData2
 member: LinkToThickness
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - sheet
-  - metal
-  - see
-  - also
-  - isheetmetalfeaturedata
-  - link
-  - thickness
-  - linktothickness
-  - iextrudefeaturedata2
-  - extrude
-  - feature
-  - data2
-  - boolean
-readonly: null
+since_version: 2007 SP0
+categories: [features]
+readonly: false
 ---
 
 # IExtrudeFeatureData2.LinkToThickness
@@ -36,9 +19,6 @@ Gets or sets whether to link the depth of an extruded boss to the thickness of t
 ```csharp
 System.Boolean LinkToThickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,6 +26,8 @@ True to link the depth of an extruded boss to the thickness of the base feature,
 
 ## Remarks
 
-This property applies to
-sheet metal parts
-only.
+This property applies to sheet metal parts only.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

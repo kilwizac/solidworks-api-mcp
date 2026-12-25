@@ -1,20 +1,26 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_FileSavePostCancelNotifyEventHandler
-inherits: null
-description: Fired if
-FileSavePostNotify
-is not fired.
-member_count: 0
 docset: sldworksapi
-categories:
-  - file-io
-  - parts
-common_members: []
+deprecated: false
+since_version: 2005 SP0
+categories: [file-io, parts]
 ---
 
 # DPartDocEvents_FileSavePostCancelNotifyEventHandler
 
-Fired if
-FileSavePostNotify
-is not fired.
+Fired if FileSavePostNotify is not fired.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_FileSavePostCancelNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swPartFileSavePostCancelNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

@@ -3,25 +3,11 @@ type: property
 interface: IGroundPlaneFeatureData
 member: PlanarEntity
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - planarentity
-  - igroundplanefeaturedata
-  - ground
-  - plane
-  - feature
-  - data
-  - planar
-  - entity
-  - object
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IGroundPlaneFeatureData.PlanarEntity
@@ -33,14 +19,15 @@ Gets or sets the planar entity for this ground plane feature.
 ```csharp
 System.Object PlanarEntity {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Planar face or plane
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IGroundPlaneFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGroundPlaneFeatureData)
+- [IGroundPlaneFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGroundPlaneFeatureData.html)

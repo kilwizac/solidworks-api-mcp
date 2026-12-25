@@ -1,77 +1,77 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swMouseNotify_e",
-    "description": "Mouse notifications.",
-    "member_count": 12,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swMouseNotify_e",
-  "description": "Mouse notifications.",
-  "values": [
-    {
-      "member": "swMouseLBtnDblClkNotify",
-      "value": "9",
-      "description": "MouseLBtnDblClkNotify"
-    },
-    {
-      "member": "swMouseLBtnDownNotify",
-      "value": "3",
-      "description": "MouseLBtnDownNotify"
-    },
-    {
-      "member": "swMouseLBtnUpNotify",
-      "value": "4",
-      "description": "MouseLBtnUpNotify"
-    },
-    {
-      "member": "swMouseMBtnDblClkNotify",
-      "value": "11",
-      "description": "MouseMBtnDblClkNotify"
-    },
-    {
-      "member": "swMouseMBtnDownNotify",
-      "value": "7",
-      "description": "MouseMBtnDownNotify"
-    },
-    {
-      "member": "swMouseMBtnUpNotify",
-      "value": "8",
-      "description": "MouseMBtnUpNotify"
-    },
-    {
-      "member": "swMouseMoveNotify",
-      "value": "2",
-      "description": "MouseMoveNotify"
-    },
-    {
-      "member": "swMouseNotify",
-      "value": "1",
-      "description": "MouseNotify"
-    },
-    {
-      "member": "swMouseRBtnDblClkNotify",
-      "value": "10",
-      "description": "MouseRBtnDblClkNotify"
-    },
-    {
-      "member": "swMouseRBtnDownNotify",
-      "value": "5",
-      "description": "MouseRBtnDownNotify"
-    },
-    {
-      "member": "swMouseRBtnUpNotify",
-      "value": "6",
-      "description": "MouseRBtnUpNotify"
-    },
-    {
-      "member": "swMouseSelectNotify",
-      "value": "12",
-      "description": "MouseSelectNotify"
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swMouseNotify_e",
+  "docset": "swconst",
+  "member_count": 12,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swMouseNotify_e",
+ "description": "Mouse notifications.",
+ "values": [
+  {
+   "member": "swMouseLBtnDblClkNotify",
+   "value": "9",
+   "description": "MouseLBtnDblClkNotify"
+  },
+  {
+   "member": "swMouseLBtnDownNotify",
+   "value": "3",
+   "description": "MouseLBtnDownNotify"
+  },
+  {
+   "member": "swMouseLBtnUpNotify",
+   "value": "4",
+   "description": "MouseLBtnUpNotify"
+  },
+  {
+   "member": "swMouseMBtnDblClkNotify",
+   "value": "11",
+   "description": "MouseMBtnDblClkNotify"
+  },
+  {
+   "member": "swMouseMBtnDownNotify",
+   "value": "7",
+   "description": "MouseMBtnDownNotify"
+  },
+  {
+   "member": "swMouseMBtnUpNotify",
+   "value": "8",
+   "description": "MouseMBtnUpNotify"
+  },
+  {
+   "member": "swMouseMoveNotify",
+   "value": "2",
+   "description": "MouseMoveNotify"
+  },
+  {
+   "member": "swMouseNotify",
+   "value": "1",
+   "description": "MouseNotify"
+  },
+  {
+   "member": "swMouseRBtnDblClkNotify",
+   "value": "10",
+   "description": "MouseRBtnDblClkNotify"
+  },
+  {
+   "member": "swMouseRBtnDownNotify",
+   "value": "5",
+   "description": "MouseRBtnDownNotify"
+  },
+  {
+   "member": "swMouseRBtnUpNotify",
+   "value": "6",
+   "description": "MouseRBtnUpNotify"
+  },
+  {
+   "member": "swMouseSelectNotify",
+   "value": "12",
+   "description": "MouseSelectNotify"
+  }
+ ],
+ "remarks": "To receive notifications, a DLL application must register for the notifications by object type. This registration must be done for each instance of a particular object.\n\nFor example, in the file in the Visual C++ 6.0 wizard-generated add-in that supports mouse events (e.g., Mouse.h), include:\n\nDECLARE_REGISTRY_RESOURCEID(IDR_MOUSE)\n\nBEGIN_SINK_MAP(CMouse)\n\nSINK_ENTRY_EX(ID_MOUSE_EVENTS, DIID_DMouseEvents, swMouseMoveNotify, MouseMoveNotify)\n\nSINK_ENTRY_EX(ID_MOUSE_EVENTS, DIID_DMouseEvents, swMouseSelectNotify, MouseSelectNotify)\n\nSINK_ENTRY_EX(ID_MOUSE_EVENTS, DIID_DMouseEvents, swMouseLBtnDownNotify, MouseLBtnDownNotify)\n\nEND_SINK_MAP()\n\nIf developing a C++ application, use these enumerators to register for notifications for the IMouse events.",
+ "related": []
 }

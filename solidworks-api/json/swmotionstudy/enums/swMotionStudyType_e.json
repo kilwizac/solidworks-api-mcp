@@ -1,0 +1,42 @@
+{
+ "frontmatter": {
+  "type": "enum",
+  "name": "swMotionStudyType_e",
+  "docset": "swmotionstudy",
+  "member_count": 5,
+  "categories": [
+   "constants"
+  ]
+ },
+ "title": "swMotionStudyType_e",
+ "description": "Motion study types. Bitmask.",
+ "values": [
+  {
+   "member": "swMotionStudyTypeAssembly",
+   "value": "1",
+   "description": "Animation; D-cubed solver is used to do presentation animation only; no simulation is performed, so no results or plots are available; gravity, contact, springs, and forces cannot be used; mass and inertia values have no effect on the animation"
+  },
+  {
+   "member": "swMotionStudyTypeCosmosMotion",
+   "value": "4",
+   "description": "Motion Analysis; ADAMS (MSC.Software) solver is used to return accurate results; you must load the SOLIDWORKS Motion add-in with a SOLIDWORKS premium license to use this option"
+  },
+  {
+   "member": "swMotionStudyTypeLegacyCosmosMotion",
+   "value": "8",
+   "description": "Legacy COSMOSMotion; in SOLIDWORKS 2007 and earlier, motion analysis was provided through the COSMOSMotion add-in; this option is available if either the COSMOSMotion add-in is loaded or you open an older model that was created using that add-in; models with legacy COSMOSMotion data can be opened but not edited"
+  },
+  {
+   "member": "swMotionStudyTypeNewCosmosMotion",
+   "value": "16",
+   "description": ""
+  },
+  {
+   "member": "swMotionStudyTypePhysicalSimulation",
+   "value": "2",
+   "description": "Basic Motion; NVIDIA phys-x solver is used to perform fast and approximate dynamic analysis; quickly returns results that look realistic at the cost of accuracy"
+  }
+ ],
+ "remarks": "",
+ "related": []
+}

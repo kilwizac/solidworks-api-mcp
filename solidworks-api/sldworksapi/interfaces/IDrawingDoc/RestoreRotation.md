@@ -3,33 +3,10 @@ type: method
 interface: IDrawingDoc
 member: RestoreRotation
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related:
-  - IDrawingDoc.AlignHorz
-  - IDrawingDoc.AlignVert
-  - IDrawingDoc.DrawingViewRotate
-  - IView
-keywords:
-  - rotate
-  - drawing
-  - views
-  - view
-  - see
-  - also
-  - iview
-  - restorerotation
-  - idrawingdoc
-  - doc
-  - restore
-  - rotation
-  - void
+since_version: 1999
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.RestoreRotation
@@ -41,13 +18,10 @@ Restores rotation for the selected drawing view.
 ```csharp
 void RestoreRotation()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 1999 and later
 
 ## See Also
 

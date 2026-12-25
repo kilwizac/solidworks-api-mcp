@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimXpertDisplayDatumGtolSurfaceAttachmentType_e
-description: Attachment types for DimXpert datum geometric tolerance surfaces.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDimXpertDisplayDatumGtolSurfaceAttachmentType_e

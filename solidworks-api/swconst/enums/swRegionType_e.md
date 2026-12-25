@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRegionType_e
-description: Drawing zone region types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swRegionType_e

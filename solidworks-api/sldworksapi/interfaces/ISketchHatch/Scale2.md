@@ -3,20 +3,11 @@ type: property
 interface: ISketchHatch
 member: Scale2
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - scale2
-  - isketchhatch
-  - sketch
-  - hatch
-  - double
-readonly: null
+since_version: 2001 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchHatch.Scale2
@@ -28,14 +19,15 @@ Gets or sets the hatch pattern scale.
 ```csharp
 System.Double Scale2 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Hatch pattern scale
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- ISketchHatch (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchHatch)
+- [ISketchHatch](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchHatch.html)

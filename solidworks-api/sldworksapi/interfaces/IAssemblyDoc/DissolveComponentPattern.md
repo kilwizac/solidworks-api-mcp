@@ -3,29 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: DissolveComponentPattern
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related: []
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - patterns
-  - dissolvecomponentpattern
-  - iassemblydoc
-  - assembly
-  - doc
-  - dissolve
-  - component
-  - pattern
-  - boolean
+since_version: 2004 SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.DissolveComponentPattern
@@ -37,10 +18,11 @@ Dissolves the selected component patterns.
 ```csharp
 System.Boolean DissolveComponentPattern()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the selected component patterns are dissolved, false if not
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later

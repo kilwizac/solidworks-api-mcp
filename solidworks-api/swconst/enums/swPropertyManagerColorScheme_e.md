@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropertyManagerColorScheme_e
-description: Color schemes for PropertyManager pages.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swPropertyManagerColorScheme_e
@@ -25,3 +22,7 @@ Color schemes for PropertyManager pages.
 | `swPropertyManagerColorScheme_Sand` | 5 |  |
 | `swPropertyManagerColorScheme_SeaGreen` | 6 |  |
 | `swPropertyManagerColorScheme_Windows` | 8 |  |
+
+## Remarks
+
+These enumerators describe themes for the various colors used in the PropertyManager pages, not a specific color. When a scheme is changed, any open PropertyManager pages are immediately updated to the new color scheme.

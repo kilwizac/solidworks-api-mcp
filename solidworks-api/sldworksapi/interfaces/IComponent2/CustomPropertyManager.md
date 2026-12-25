@@ -3,27 +3,10 @@ type: property
 interface: IComponent2
 member: CustomPropertyManager
 returns: System.Object
-parameters:
-  -
-    name: ConfigurationName
-    type: System.String
-    description: Name of the configuration for which to get custom properties; empty string to obtain document-specific custom properties
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - custompropertymanager
-  - icomponent2
-  - component2
-  - custom
-  - manager
-  - configuration
-  - name
-  - string
-  - object
+since_version: 2024 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -34,11 +17,9 @@ Gets the configuration-specific custom property manager for this assembly compon
 ## Signature
 
 ```csharp
-System.Object CustomPropertyManager( 
-   System.String
-ConfigurationName
-) {get;}
+System.Object CustomPropertyManager(System.String ConfigurationName) {get;}
 ```
+
 ## Parameters
 
 - `ConfigurationName` (System.String): Name of the configuration for which to get custom properties; empty string to obtain document-specific custom properties
@@ -46,3 +27,7 @@ ConfigurationName
 ## Return Value
 
 ICustomPropertyManager
+
+## Availability
+
+SOLIDWORKS 2024 SP0 and later

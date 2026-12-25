@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swOutOfDateStatus_e
-description: Rebuild state of the components.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swOutOfDateStatus_e

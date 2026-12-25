@@ -1,0 +1,42 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMotionStudy",
+  "member": "CreateFeature",
+  "returns": "System.Object",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "documents",
+   "features"
+  ]
+ },
+ "title": "IMotionStudy.CreateFeature",
+ "description": "Creates a simulation feature using its feature data object.",
+ "signature": "System.Object CreateFeature(System.Object FeatureData)",
+ "parameters": [
+  {
+   "name": "FeatureData",
+   "type": "System.Object",
+   "description": "Feature data object"
+  }
+ ],
+ "returns": "Feature",
+ "remarks": "You can use IMotionStudy::CreateDefinition to populate FeatureData of this method to create these simulation features:\n- 3DContact\n- Damper\n- Force\n- Gravity\n- Motor\n- Spring\n\nA motion study must be active when defining and creating a simulation feature. If a motion study is not active, then this method returns null or nothing.",
+ "examples": [
+  {
+   "title": "Add Spring to Motion Study (C#)",
+   "href": "Add_Spring_to_Motion_Study_Example_CSharp.htm"
+  },
+  {
+   "title": "Add Spring to Motion Study (VB.NET)",
+   "href": "Add_Spring_to_Motion_Study_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Spring to Motion Study (VBA)",
+   "href": "Add_Spring_to_Motion_Study_Example_VB.htm"
+  }
+ ],
+ "related": []
+}

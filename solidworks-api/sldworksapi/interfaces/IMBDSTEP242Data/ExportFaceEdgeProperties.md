@@ -3,25 +3,11 @@ type: property
 interface: IMBDSTEP242Data
 member: ExportFaceEdgeProperties
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-  - geometry
-related: []
-keywords:
-  - exportfaceedgeproperties
-  - imbdstep242data
-  - imbdstep242
-  - data
-  - export
-  - face
-  - edge
-  - properties
-  - boolean
-readonly: null
+since_version: 2025 SP3
+categories: [file-io, geometry]
+readonly: false
 ---
 
 # IMBDSTEP242Data.ExportFaceEdgeProperties
@@ -33,14 +19,15 @@ Gets or sets whether to export face and edge properties to the STEP 242 format.
 ```csharp
 System.Boolean ExportFaceEdgeProperties {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to export face and edge properties, false to not
 
+## Availability
+
+SOLIDWORKS 2025 SP3 and later
+
 ## Examples
 
-- IMBDSTEP242Data (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBDSTEP242Data)
+- [IMBDSTEP242Data](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBDSTEP242Data.html)

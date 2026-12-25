@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSetValueInConfiguration_e
-description: Values for indicating in which configurations the value should be set.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swSetValueInConfiguration_e

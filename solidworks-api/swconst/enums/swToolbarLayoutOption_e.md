@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swToolbarLayoutOption_e
-description: Toolbar layout options for saving SOLIDWORKS settings.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swToolbarLayoutOption_e

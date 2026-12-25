@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCutSweepOption_e
-description: Sweep cut options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCutSweepOption_e

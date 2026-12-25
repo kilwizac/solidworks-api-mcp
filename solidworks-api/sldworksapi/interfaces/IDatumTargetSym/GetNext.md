@@ -3,27 +3,10 @@ type: method
 interface: IDatumTargetSym
 member: GetNext
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - IAnnotation.GetSpecificAnnotation
-  - IAnnotation.IGetSpecificAnnotation
-  - IDatumTargetSym.IGetNext
-  - IModelDocExtension.InsertDatumTargetSymbol2
-  - IView.GetFirstDatumTargetSym
-  - IView.IGetFirstDatumTargetSym
-keywords:
-  - getnext
-  - idatumtargetsym
-  - datum
-  - target
-  - sym
-  - next
-  - object
+categories: [dimensions]
 ---
 
 # IDatumTargetSym.GetNext
@@ -35,9 +18,6 @@ Gets the next datum target symbol in the view.
 ```csharp
 System.Object GetNext()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

@@ -3,33 +3,10 @@ type: method
 interface: ISketchBlockDefinition
 member: GetLineCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchBlockDefinition.GetLines
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - lines
-  - getlinecount
-  - sketch
-  - block
-  - definition
-  - line
-  - count
-  - int32
-  - instance
-  - part
-  - assembly
-  - vba
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchBlockDefinition.GetLineCount
@@ -41,9 +18,6 @@ Gets the number of lines in this block definition.
 ```csharp
 System.Int32 GetLineCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,13 +25,15 @@ Number of lines
 
 ## Remarks
 
-Call this method before calling
-ISketchBlockDefinition::IGetLines
-to get the size of the array for that method.
+Call this method before calling ISketchBlockDefinition::IGetLines to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Get Block Instance in Part or Assembly (VBA) (Get_Block_Instance_in_Part_or_Assembly_Example_VB.htm)
+- [Get Block Instance in Part or Assembly (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Block_Instance_in_Part_or_Assembly_Example_VB.htm)
 
 ## See Also
 

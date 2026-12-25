@@ -3,25 +3,11 @@ type: property
 interface: IHingeMateFeatureData
 member: Angle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related:
-  - IHingeMateFeatureData.MaxVal
-  - IHingeMateFeatureData.MinVal
-keywords:
-  - angle
-  - ihingematefeaturedata
-  - hinge
-  - mate
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IHingeMateFeatureData.Angle
@@ -33,9 +19,6 @@ Gets or sets the nominal angle between two selected faces.
 ```csharp
 System.Double Angle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,13 +26,15 @@ Angle in radians
 
 ## Remarks
 
-This property is valid only if
-IHingeMateFeatureData::AngleSelection
-is set to true.
+This property is valid only if IHingeMateFeatureData::AngleSelection is set to true.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- IHingeMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHingeMateFeatureData)
+- [IHingeMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHingeMateFeatureData.html)
 
 ## See Also
 

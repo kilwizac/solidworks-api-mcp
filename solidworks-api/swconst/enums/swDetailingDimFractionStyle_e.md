@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingDimFractionStyle_e
-description: Detailing dimension fraction styles.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swDetailingDimFractionStyle_e

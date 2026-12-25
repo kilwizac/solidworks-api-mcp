@@ -3,25 +3,10 @@ type: method
 interface: IDisplayDimension
 member: GetAlternatePrecision2
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.GetPrimaryPrecision2
-  - IDisplayDimension.GetPrimaryTolPrecision2
-keywords:
-  - getalternateprecision2
-  - idisplaydimension
-  - display
-  - dimension
-  - alternate
-  - precision2
-  - int32
-  - precisions
-  - vba
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # IDisplayDimension.GetAlternatePrecision2
@@ -33,9 +18,6 @@ Gets the displayed precision for the dual portion of this dimension.
 ```csharp
 System.Int32 GetAlternatePrecision2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,18 +25,19 @@ Precision setting as defined in swDimensionPrecisionSettings_e
 
 ## Remarks
 
-If the return value equals swPrecisionFollowsDocumentSetting, then the precision used is the document default for dual dimension values. You can retrieve the value using
-IModelDocExtension::GetUserPreferenceInteger
-with swDetailingAltLinearDimPrecision. Otherwise, the return value is the precision in the dimensions dual units.
-Use
-IDisplayDimension::SetPrecision2
-to set precision values on this display dimension.
+If the return value equals swPrecisionFollowsDocumentSetting, then the precision used is the document default for dual dimension values. You can retrieve the value using IModelDocExtension::GetUserPreferenceInteger with swDetailingAltLinearDimPrecision. Otherwise, the return value is the precision in the dimensions dual units.
+
+Use IDisplayDimension::SetPrecision2 to set precision values on this display dimension.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- Get Precisions for a Dimension (VBA) (Get_Precisions_for_a_Dimension_Example_VB.htm)
+- [Get Precisions for a Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Precisions_for_a_Dimension_Example_VB.htm)
 
 ## See Also
 
-- `IDisplayDimension.GetPrimaryPrecision2`
 - `IDisplayDimension.GetPrimaryTolPrecision2`
+- `IDisplayDimension.GetPrimaryPrecision2`

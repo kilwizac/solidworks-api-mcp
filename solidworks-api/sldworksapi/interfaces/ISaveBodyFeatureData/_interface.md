@@ -1,36 +1,21 @@
 ---
 type: interface
 interface: ISaveBodyFeatureData
-inherits: null
-description: Allows access to a Save Bodies feature.
-member_count: 9
 docset: sldworksapi
-categories:
-  - features
-  - file-io
-  - geometry
-common_members:
-  - AccessSelections
-  - AddSaveBodies
-  - AssemblyPath
-  - ConsumeBody
-  - CopyCustomProperties
-  - GetSaveBodies
-  - GetSaveBodiesCount
-  - ReleaseSelectionAccess
+deprecated: false
+since_version: unknown
+categories: [features, file-io, geometry]
 ---
 
 # ISaveBodyFeatureData
 
 Allows access to a Save Bodies feature.
 
-## Common Members
+## See Also
 
-- `AccessSelections`
-- `AddSaveBodies`
-- `AssemblyPath`
-- `ConsumeBody`
-- `CopyCustomProperties`
-- `GetSaveBodies`
-- `GetSaveBodiesCount`
-- `ReleaseSelectionAccess`
+- `IFeatureManager.CreateSaveBodyFeature`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

@@ -3,31 +3,10 @@ type: method
 interface: IModelDoc2
 member: UnlockAllExternalReferences
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.IListAuxiliaryExternalFileReferences
-  - IModelDoc2.ListAuxiliaryExternalFileReferences
-  - IModelDoc2.LockAllExternalReferences
-  - IModelDocExtension.IListExternalFileReferences
-  - IModelDocExtension.ListExternalFileReferences
-keywords:
-  - unlock
-  - external
-  - references
-  - lock
-  - unlockallexternalreferences
-  - imodeldoc2
-  - model
-  - doc2
-  - all
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.UnlockAllExternalReferences
@@ -39,18 +18,15 @@ Unlocks all external references.
 ```csharp
 void UnlockAllExternalReferences()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IModelDoc2.IListAuxiliaryExternalFileReferences`
-- `IModelDoc2.ListAuxiliaryExternalFileReferences`
 - `IModelDoc2.LockAllExternalReferences`
-- `IModelDocExtension.IListExternalFileReferences`
+- `IModelDoc2.ListAuxiliaryExternalFileReferences`
+- `IModelDoc2.IListAuxiliaryExternalFileReferences`
 - `IModelDocExtension.ListExternalFileReferences`
+- `IModelDocExtension.IListExternalFileReferences`

@@ -3,31 +3,10 @@ type: method
 interface: ICoordinateSystemFeatureData
 member: GetYAxisEntitiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICoordinateSystemFeatureData.GetYAxisEntitiesTypes
-  - ICoordinateSystemFeatureData.IGetYAxisEntities
-  - ICoordinateSystemFeatureData.IGetYAxisEntitiesTypes
-  - ICoordinateSystemFeatureData.ISetYAxisEntities
-  - ICoordinateSystemFeatureData.YAxisEntities
-  - ICoordinateSystemFeatureData.YFlipped
-keywords:
-  - coordinate
-  - axis
-  - getyaxisentitiescount
-  - icoordinatesystemfeaturedata
-  - feature
-  - data
-  - entities
-  - count
-  - int32
-  - create
-  - vba
+since_version: 2009 SP0
+categories: [features]
 ---
 
 # ICoordinateSystemFeatureData.GetYAxisEntitiesCount
@@ -39,9 +18,6 @@ Gets the number of entities for the y axis of this coordinate system feature.
 ```csharp
 System.Int32 GetYAxisEntitiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,19 +25,21 @@ Number of entities for the y axis
 
 ## Remarks
 
-Call this method before calling
-ICoordinateSystemFeatureData::IGetYAxisEntities
-to determine the size of the array for that method.
+Call this method before calling ICoordinateSystemFeatureData::IGetYAxisEntities to determine the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- Create Coordinate System Feature (VBA) (Create_Coordinate_System_Feature_Example_VB.htm)
+- [Create Coordinate System Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Coordinate_System_Feature_Example_VB.htm)
 
 ## See Also
 
-- `ICoordinateSystemFeatureData.GetYAxisEntitiesTypes`
-- `ICoordinateSystemFeatureData.IGetYAxisEntities`
-- `ICoordinateSystemFeatureData.IGetYAxisEntitiesTypes`
 - `ICoordinateSystemFeatureData.ISetYAxisEntities`
 - `ICoordinateSystemFeatureData.YAxisEntities`
 - `ICoordinateSystemFeatureData.YFlipped`
+- `ICoordinateSystemFeatureData.IGetYAxisEntitiesTypes`
+- `ICoordinateSystemFeatureData.GetYAxisEntitiesTypes`
+- `ICoordinateSystemFeatureData.IGetYAxisEntities`

@@ -3,23 +3,10 @@ type: property
 interface: IPunchTableAnnotation
 member: PunchTable
 returns: PunchTable
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - punchtable
-  - ipunchtableannotation
-  - punch
-  - table
-  - annotation
-  - insert
-  - vb
-  - net
-  - vba
+since_version: 2012 SP0
+categories: [dimensions]
 readonly: true
 ---
 
@@ -32,16 +19,17 @@ Gets the punch table feature for this table annotation.
 ```csharp
 PunchTable PunchTable {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IPunchTable
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- Insert Punch Table (C#) (Insert_Punch_Table_Example_CSharp.htm)
-- Insert Punch Table (VB.NET) (Insert_Punch_Table_Example_VBNET.htm)
-- Insert Punch Table (VBA) (Insert_Punch_Table_Example_VB.htm)
+- [Insert Punch Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Punch_Table_Example_CSharp.htm)
+- [Insert Punch Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Punch_Table_Example_VBNET.htm)
+- [Insert Punch Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Punch_Table_Example_VB.htm)

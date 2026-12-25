@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBalloonFit_e
-description: Types of balloon and label location fits.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swBalloonFit_e

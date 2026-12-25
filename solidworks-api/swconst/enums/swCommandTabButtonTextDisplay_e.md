@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCommandTabButtonTextDisplay_e
-description: CommandManager tab button text display. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCommandTabButtonTextDisplay_e

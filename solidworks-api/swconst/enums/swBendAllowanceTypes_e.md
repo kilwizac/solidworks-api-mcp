@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBendAllowanceTypes_e
-description: Bend allowance types.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swBendAllowanceTypes_e

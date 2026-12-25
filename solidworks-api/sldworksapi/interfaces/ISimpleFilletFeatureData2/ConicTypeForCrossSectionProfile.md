@@ -3,30 +3,11 @@ type: property
 interface: ISimpleFilletFeatureData2
 member: ConicTypeForCrossSectionProfile
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISimpleFilletFeatureData2.Initialize
-  - ISimpleFilletFeatureData2.RoundCorners
-keywords:
-  - fillets
-  - conic
-  - conictypeforcrosssectionprofile
-  - isimplefilletfeaturedata2
-  - simple
-  - fillet
-  - feature
-  - data2
-  - type
-  - cross
-  - section
-  - profile
-  - int32
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISimpleFilletFeatureData2.ConicTypeForCrossSectionProfile
@@ -38,9 +19,6 @@ Gets or sets the cross-sectional profile for this simple fillet.
 ```csharp
 System.Int32 ConicTypeForCrossSectionProfile {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,16 +26,17 @@ Type of cross-sectional profile as defined in swFeatureFilletProfileType_e
 
 ## Remarks
 
-This property is valid only if
-ISimpleFilletFeatureData2::CurvatureContinuous
-is set to false.
-See
-Accessing Selections that Define Features
-for additional details.
+This property is valid only if ISimpleFilletFeatureData2::CurvatureContinuous is set to false.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ISimpleFilletFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimpleFilletFeatureData2)
+- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimpleFilletFeatureData2.html)
 
 ## See Also
 

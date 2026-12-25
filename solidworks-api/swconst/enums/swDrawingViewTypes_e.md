@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDrawingViewTypes_e
-description: Drawing view types.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swDrawingViewTypes_e

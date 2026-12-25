@@ -3,20 +3,10 @@ type: property
 interface: ITexture
 member: TransX
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ITexture.TransY
-keywords:
-  - transx
-  - itexture
-  - texture
-  - trans
-  - double
+since_version: 2016 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -29,13 +19,14 @@ Gets the x coordinate for the translation point of the texture-based appearance.
 ```csharp
 System.Double TransX {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 x coordinate for the translation point of the texture-based appearance
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

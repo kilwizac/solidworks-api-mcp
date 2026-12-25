@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingViewLabelsName_e
-description: Format of the titles to use in front of the auxiliary view labels.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swDetailingViewLabelsName_e

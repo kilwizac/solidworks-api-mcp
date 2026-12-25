@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_DeleteItemNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when an item is deleted from one of the SOLIDWORKS tree structures (for example, the FeatureManager design tree or the ConfigurationManager tree).",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_DeleteItemNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_DeleteItemNotifyEventHandler",
+ "description": "Notifies the user program when an item is deleted from one of the SOLIDWORKS tree structures (for example, the FeatureManager design tree or the ConfigurationManager tree).",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_DeleteItemNotifyEventHandler(System.Int32 EntityType, System.String itemName)",
+ "parameters": [
+  {
+   "name": "EntityType",
+   "type": "System.Int32",
+   "description": "Type of the item deleted as defined in swNotifyEntityType_e"
   },
-  "title": "DDrawingDocEvents_DeleteItemNotifyEventHandler",
-  "description": "Notifies the user program when an item is deleted from one of the SOLIDWORKS tree structures (for example, the FeatureManager design tree or the ConfigurationManager tree).",
-  "common_members": []
+  {
+   "name": "itemName",
+   "type": "System.String",
+   "description": "Name of the deleted item"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingDeleteItemNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

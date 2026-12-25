@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserNotificationResponseType_e
-description: User response controls for user notifications.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swUserNotificationResponseType_e

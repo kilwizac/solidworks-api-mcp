@@ -3,28 +3,11 @@ type: property
 interface: IRibFeatureData2
 member: DraftAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IRibFeatureData2.RefSketchIndex
-keywords:
-  - ribs
-  - see
-  - also
-  - iribfeaturedata2
-  - drafts
-  - draftangle
-  - rib
-  - feature
-  - data2
-  - draft
-  - angle
-  - double
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IRibFeatureData2.DraftAngle
@@ -36,9 +19,6 @@ Gets or sets the draft angle for the rib.
 ```csharp
 System.Double DraftAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,18 +26,17 @@ Angle for the draft
 
 ## Remarks
 
-Changing the value of this property does not affect geometry until
-IFeature::ModifyDefinition
-or
-IFeature::IModifyDefinition2
-is called.
-This property is valid only when
-IRibFeatureData2::EnableDraft
-is set to true.
+Changing the value of this property does not affect geometry until IFeature::ModifyDefinition or IFeature::IModifyDefinition2 is called.
+
+This property is valid only when IRibFeatureData2::EnableDraft is set to true.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- IRibFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2)
+- [IRibFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2.html)
 
 ## See Also
 

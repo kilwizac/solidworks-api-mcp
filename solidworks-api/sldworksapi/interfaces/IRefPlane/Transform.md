@@ -3,25 +3,10 @@ type: property
 interface: IRefPlane
 member: Transform
 returns: MathTransform
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - transform
-  - irefplane
-  - ref
-  - plane
-  - math
-  - normal
-  - origin
-  - reference
-  - using
-  - its
-  - vba
+since_version: 2004 SP4
+categories: [features]
 readonly: true
 ---
 
@@ -34,15 +19,16 @@ Gets the plane transform with respect to the world.
 ```csharp
 MathTransform Transform {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Transform
 
+## Availability
+
+SOLIDWORKS 2004 SP4 and later
+
 ## Examples
 
-- Get the Normal and Origin of a Reference Plane Using Its Transform (VBA) (Get_the_Normal_and_Origin_of_a_Reference_Plane_Using_Its_Transform_Example_VB.htm)
-- Get Transform of Plane (VBA) (Get_Transform_of_Plane_Example_VB.htm)
+- [Get the Normal and Origin of a Reference Plane Using Its Transform (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_the_Normal_and_Origin_of_a_Reference_Plane_Using_Its_Transform_Example_VB.htm)
+- [Get Transform of Plane (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Transform_of_Plane_Example_VB.htm)

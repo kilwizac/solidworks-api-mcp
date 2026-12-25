@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPageSetupDrawingColor_e
-description: Colors of drawings set-up values.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPageSetupDrawingColor_e

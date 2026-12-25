@@ -3,26 +3,10 @@ type: method
 interface: IReferenceCurve
 member: GetSegments
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IReferenceCurve.GetFirstSegment
-  - IReferenceCurve.GetNextSegment
-  - IReferenceCurve.GetSegmentCount
-  - IReferenceCurve.IGetFirstSegment
-  - IReferenceCurve.IGetNextSegment
-  - IReferenceCurve.IGetSegments
-keywords:
-  - getsegments
-  - ireferencecurve
-  - reference
-  - curve
-  - segments
-  - object
+since_version: 2009 SP0
+categories: [features]
 ---
 
 # IReferenceCurve.GetSegments
@@ -34,19 +18,20 @@ Gets the segments in this reference curve.
 ```csharp
 System.Object GetSegments()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of segments
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
+- `IReferenceCurve.IGetSegments`
 - `IReferenceCurve.GetFirstSegment`
 - `IReferenceCurve.GetNextSegment`
 - `IReferenceCurve.GetSegmentCount`
 - `IReferenceCurve.IGetFirstSegment`
 - `IReferenceCurve.IGetNextSegment`
-- `IReferenceCurve.IGetSegments`

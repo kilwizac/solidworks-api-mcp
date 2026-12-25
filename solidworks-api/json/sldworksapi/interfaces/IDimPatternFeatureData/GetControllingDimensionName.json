@@ -1,72 +1,42 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IDimPatternFeatureData",
-    "member": "GetControllingDimensionName",
-    "returns": "System.String",
-    "parameters": [
-      {
-        "name": "Index",
-        "type": "System.Int32",
-        "description": "Index of the controlling dimension pattern (see Remarks )"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions",
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "getcontrollingdimensionname",
-      "idimpatternfeaturedata",
-      "dim",
-      "pattern",
-      "feature",
-      "data",
-      "controlling",
-      "dimension",
-      "name",
-      "index",
-      "int32",
-      "string",
-      "insert",
-      "variable",
-      "vb",
-      "net",
-      "vba"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimPatternFeatureData",
+  "member": "GetControllingDimensionName",
+  "returns": "System.String",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2015 SP0",
+  "categories": [
+   "dimensions",
+   "features"
+  ]
+ },
+ "title": "IDimPatternFeatureData.GetControllingDimensionName",
+ "description": "Gets the name of the controlling dimension for the pattern instance at the specified index in this variable pattern feature.",
+ "signature": "System.String GetControllingDimensionName(System.Int32 Index)",
+ "parameters": [
+  {
+   "name": "Index",
+   "type": "System.Int32",
+   "description": "Index of the controlling dimension pattern (see Remarks)"
+  }
+ ],
+ "returns": "Name of the controlling dimension of the pattern instance",
+ "remarks": "Use IDimPatternFeatureData::GetControllingDimensionCount to get the number of controlling dimensions.",
+ "examples": [
+  {
+   "title": "Insert Variable Pattern Feature (C#)",
+   "href": "Insert_Advanced_Variable_Pattern_Feature_Example_CSharp.htm"
   },
-  "title": "IDimPatternFeatureData.GetControllingDimensionName",
-  "description": "Gets the name of the controlling dimension for the pattern instance at the specified index in this variable pattern feature.",
-  "signature": "System.String GetControllingDimensionName( \n   System.Int32\nIndex\n)",
-  "parameters": [
-    {
-      "name": "Index",
-      "type": "System.Int32",
-      "description": "Index of the controlling dimension pattern (see Remarks )"
-    }
-  ],
-  "returns": "Name of the controlling dimension of the pattern instance",
-  "remarks": "Use\nIDimPatternFeatureData::GetControllingDimensionCount\nto get the number of controlling dimensions.",
-  "examples": [
-    {
-      "title": "Insert Variable Pattern Feature (C#)",
-      "href": "Insert_Advanced_Variable_Pattern_Feature_Example_CSharp.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Insert Variable Pattern Feature (VB.NET)",
-      "href": "Insert_Advanced_Variable_Pattern_Feature_Example_VBNET.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Insert Variable Pattern Feature (VBA)",
-      "href": "Insert_Advanced_Variable_Pattern_Feature_Example_VB.htm",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+  {
+   "title": "Insert Variable Pattern Feature (VB.NET)",
+   "href": "Insert_Advanced_Variable_Pattern_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Variable Pattern Feature (VBA)",
+   "href": "Insert_Advanced_Variable_Pattern_Feature_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

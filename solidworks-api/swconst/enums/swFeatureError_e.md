@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureError_e
-description: Feature error codes.
-member_count: 55
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 56
+categories: [constants]
 ---
 
 # swFeatureError_e
@@ -43,12 +40,13 @@ Feature error codes.
 | `swFeatureErrorMateEntityFailed` | 45 | Mating is not supported for one of the components or one of the components cannot currently be modified |
 | `swFeatureErrorMateEntityNotLinear` | 44 | Non-linear edges cannot be used for mating |
 | `swFeatureErrorMateFailedCreatingSurface` | 40 | Mating surface type is not supported |
-| `swFeatureErrorMateIlldefined` | 47 | This mate cannot be solved. Consider: Deleting this mate. Moving the assembly closer to the desired solution with dragging. Adding more mates to further define the assembly. Changing the mating scheme |
+| `swFeatureErrorMateIlldefined` | 47 | This mate cannot be solved. Consider: - Deleting this mate. - Moving the assembly closer to the desired solution with dragging. - Adding more mates to further define the assembly. - Changing the mating scheme |
 | `swFeatureErrorMateInvalidEdge` | 38 | One of the edges of this mate is suppressed, invalid, or no longer present |
 | `swFeatureErrorMateInvalidEntity` | 41 | One of the entities of this mate is suppressed, invalid, or no longer present |
 | `swFeatureErrorMateInvalidFace` | 39 | One of the faces of this mate is suppressed, invalid, or no longer present |
 | `swFeatureErrorMateOverdefined` | 46 | This mate is over-defining the assembly; consider deleting some of the over-defining mates |
 | `swFeatureErrorMateUnknownTangent` | 42 | Tangent not satisfied |
+| `swFeatureErrorMissingItemsInFeature` | 73 | There are missing items in the feature; reselect the correct references |
 | `swFeatureErrorNone` | 0 | No error |
 | `swFeatureErrorPartialEdgeFilletCrossOverEndCondition` | 62 | End points cross over and result in a zero thickness fillet |
 | `swFeatureErrorPartialEdgeFilletFailedToRepair` | 68 | There are no references to repair |

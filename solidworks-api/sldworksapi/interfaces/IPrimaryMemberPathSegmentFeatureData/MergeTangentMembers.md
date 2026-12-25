@@ -3,27 +3,11 @@ type: property
 interface: IPrimaryMemberPathSegmentFeatureData
 member: MergeTangentMembers
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - mergetangentmembers
-  - iprimarymemberpathsegmentfeaturedata
-  - primary
-  - member
-  - path
-  - segment
-  - feature
-  - data
-  - merge
-  - tangent
-  - members
-  - boolean
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # IPrimaryMemberPathSegmentFeatureData.MergeTangentMembers
@@ -35,9 +19,6 @@ Gets and sets whether to merge tangential members.
 ```csharp
 System.Boolean MergeTangentMembers {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,6 +28,10 @@ True to merge tangential members, false to not
 
 This property is valid only when creating the structure system path segment member.
 
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
 ## Examples
 
-- IPrimaryMemberPathSegmentFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData)
+- [IPrimaryMemberPathSegmentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData.html)

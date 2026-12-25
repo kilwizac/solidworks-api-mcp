@@ -3,19 +3,10 @@ type: property
 interface: IBalloonStack
 member: Master
 returns: Note
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - master
-  - iballoonstack
-  - balloon
-  - stack
-  - note
+since_version: 2001Plus SP0
+categories: [dimensions]
 readonly: true
 ---
 
@@ -28,9 +19,6 @@ Gets the master note in this balloon stack.
 ```csharp
 Note Master {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,8 +26,8 @@ Master note in this balloon stack
 
 ## Remarks
 
-Use
-IBalloonStack::Stack
-or
-IBalloonStack::IGetStack
-to get all of the other balloons in this balloon stack.
+Use IBalloonStack::Stack or IBalloonStack::IGetStack to get all of the other balloons in this balloon stack.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

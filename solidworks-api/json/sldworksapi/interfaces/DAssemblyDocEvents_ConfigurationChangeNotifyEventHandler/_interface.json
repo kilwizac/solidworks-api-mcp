@@ -1,17 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_ConfigurationChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Gets information about an object or feature that has had one of its configurable parameters changed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_ConfigurationChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_ConfigurationChangeNotifyEventHandler",
+ "description": "Gets information about an object or feature that has had one of its configurable parameters changed.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_ConfigurationChangeNotifyEventHandler(System.String ConfigurationName, System.Object Object, System.Int32 ObjectType, System.Int32 changeType)",
+ "parameters": [
+  {
+   "name": "ConfigurationName",
+   "type": "System.String",
+   "description": "Name of the configuration that has changed"
   },
-  "title": "DAssemblyDocEvents_ConfigurationChangeNotifyEventHandler",
-  "description": "Gets information about an object or feature that has had one of its configurable parameters changed.",
-  "common_members": []
+  {
+   "name": "Object",
+   "type": "System.Object",
+   "description": "Object that has changed"
+  },
+  {
+   "name": "ObjectType",
+   "type": "System.Int32",
+   "description": "Type of the object that has changed as defined in swSelectType_e:\n- swSelDIMENSIONS\n- swSelDATUMPOINTS\n- swSelDATUMPLANES\n- swSelDATUMAXES\n- swSelHELIX\n- swSelBODYFEATURES\n- swSelMATEGROUP\n- swSelMATES\n- swSelCOORDSYS\n- swSelCOMPONENTS\n- swSelCONFIGURATIONS\n- swSelSKETCHES\n- swSelREFCURVES\n- swSelDISPLAYSTATE\n\nAll other types are returned as swSelUNSUPPORTED."
+  },
+  {
+   "name": "changeType",
+   "type": "System.Int32",
+   "description": "Type of change as defined by swConfigurationChangeTypes_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyConfigurationChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

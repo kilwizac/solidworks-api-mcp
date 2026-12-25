@@ -1,21 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPunchTableAnnotation",
-    "inherits": null,
-    "description": "Allows access to a punch table annotation.",
-    "member_count": 1,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "PunchTable"
-    ]
-  },
-  "title": "IPunchTableAnnotation",
-  "description": "Allows access to a punch table annotation.",
-  "common_members": [
-    "PunchTable"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPunchTableAnnotation",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IPunchTableAnnotation",
+ "description": "Allows access to a punch table annotation.",
+ "remarks": "The IPunchTableAnnotation object is derived from the ITableAnnotation object.",
+ "examples": [
+  {
+   "title": "Insert Punch Table (VBA)",
+   "href": "Insert_Punch_Table_Example_VB.htm"
+  },
+  {
+   "title": "Insert Punch Table (VB.NET)",
+   "href": "Insert_Punch_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Punch Table (C#)",
+   "href": "Insert_Punch_Table_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IPunchTable",
+  "IDrawingDoc.InsertTableAnnotation2"
+ ],
+ "accessors": [
+  "IView.InsertPunchTable",
+  "IPunchTable.GetTableAnnotations",
+  "IPunchTable.IGetTableAnnotations"
+ ]
 }

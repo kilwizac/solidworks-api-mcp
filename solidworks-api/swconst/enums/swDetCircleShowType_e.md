@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetCircleShowType_e
-description: Types of circles or profiles to use for detail views.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDetCircleShowType_e

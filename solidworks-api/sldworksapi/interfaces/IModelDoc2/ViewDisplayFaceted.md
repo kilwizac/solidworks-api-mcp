@@ -3,28 +3,10 @@ type: method
 interface: IModelDoc2
 member: ViewDisplayFaceted
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - geometry
-  - ui
-related: []
-keywords:
-  - display
-  - facets
-  - stl
-  - output
-  - viewdisplayfaceted
-  - imodeldoc2
-  - model
-  - doc2
-  - view
-  - faceted
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, geometry, ui]
 ---
 
 # IModelDoc2.ViewDisplayFaceted
@@ -36,10 +18,13 @@ Sets the current display mode to show the facets that make up a shaded picture o
 ```csharp
 void ViewDisplayFaceted()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
+SOLIDWORKS 2001Plus SP0 and later
 
-Unknown.
+## Examples
+
+- [Display Hidden Lines (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Hidden_Lines_Example_VB.htm)
+- [Display Hidden Lines (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Hidden_Lines_Example_VBNET.htm)
+- [Display Hidden Lines (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Display_Hidden_Lines_Example_CSharp.htm)

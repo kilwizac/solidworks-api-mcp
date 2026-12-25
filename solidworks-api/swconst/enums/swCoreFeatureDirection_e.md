@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCoreFeatureDirection_e
-description: Directions for core features.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCoreFeatureDirection_e

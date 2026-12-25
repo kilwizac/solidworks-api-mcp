@@ -3,19 +3,10 @@ type: method
 interface: ISheet
 member: IGetBomTable
 returns: BomTable
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - igetbomtable
-  - isheet
-  - sheet
-  - bom
-  - table
+categories: [drawings]
 ---
 
 # ISheet.IGetBomTable
@@ -27,10 +18,3 @@ Obsolete. Superseded by IView::IGetBomTable.
 ```csharp
 BomTable IGetBomTable()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

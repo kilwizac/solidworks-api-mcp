@@ -3,28 +3,11 @@ type: property
 interface: IConnectionPointFeatureData
 member: RouteSubType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - connection
-  - point
-  - route
-  - sub
-  - type
-  - routesubtype
-  - iconnectionpointfeaturedata
-  - feature
-  - data
-  - int32
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2010 SP1
+categories: [features]
+readonly: false
 ---
 
 # IConnectionPointFeatureData.RouteSubType
@@ -36,16 +19,17 @@ Gets and sets the route sub-type of this connection point feature.
 ```csharp
 System.Int32 RouteSubType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Electrical route sub-type as defined in swElectricalSubType_e
 
+## Availability
+
+SOLIDWORKS 2010 SP1 and later
+
 ## Examples
 
-- Get and Set Connection Point Feature Data (VBA) (Get_and_Set_Connection_Point_Feature_Data_Example_VB.htm)
-- Get and Set Connection Point Feature Data (VB.NET) (Get_and_Set_Connection_Point_Feature_Data_Example_VBNET.htm)
-- Get and Set Connection Point Feature Data (C#) (Get_and_Set_Connection_Point_Feature_Data_Example_CSharp.htm)
+- [Get and Set Connection Point Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_VB.htm)
+- [Get and Set Connection Point Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_VBNET.htm)
+- [Get and Set Connection Point Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_CSharp.htm)

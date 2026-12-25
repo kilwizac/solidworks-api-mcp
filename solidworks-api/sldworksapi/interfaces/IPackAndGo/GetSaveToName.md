@@ -3,24 +3,10 @@ type: method
 interface: IPackAndGo
 member: GetSaveToName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-  - ui
-related:
-  - IPackAndGo.GetDocumentSaveToNames
-  - IPackAndGo.IGetDocumentSaveToNames
-keywords:
-  - getsavetoname
-  - ipackandgo
-  - pack
-  - go
-  - save
-  - name
-  - string
+since_version: 2011 SP0
+categories: [file-io, ui]
 ---
 
 # IPackAndGo.GetSaveToName
@@ -32,13 +18,14 @@ Gets the path or the path and filename of the Zip file for Pack and Go set by IP
 ```csharp
 System.String GetSaveToName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Path or the path and filename of the Zip file set by IPackAndGo::SetSaveToName
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## See Also
 

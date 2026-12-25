@@ -3,21 +3,10 @@ type: method
 interface: IAnnotation
 member: IsDangling
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - dangling
-  - isdangling
-  - boolean
+since_version: 2009 SP0
+categories: [dimensions]
 ---
 
 # IAnnotation.IsDangling
@@ -29,10 +18,11 @@ Gets whether this annotation is dangling.
 ```csharp
 System.Boolean IsDangling()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the annotation is dangling, false if not
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

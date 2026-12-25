@@ -3,33 +3,10 @@ type: method
 interface: IConfiguration
 member: GetParameterCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IConfiguration.GetParameters
-  - IConfiguration.ISetParameters
-  - IConfiguration.SetParameters
-  - IConfigurationManager.GetConfigurationParams
-  - IConfigurationManager.GetConfigurationParamsCount
-  - IConfigurationManager.IGetConfigurationParams
-  - IConfigurationManager.ISetConfigurationParams
-  - IConfigurationManager.SetConfigurationParams
-keywords:
-  - parameters
-  - see
-  - also
-  - iparameter
-  - configurations
-  - getparametercount
-  - iconfiguration
-  - configuration
-  - parameter
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [documents]
 ---
 
 # IConfiguration.GetParameterCount
@@ -41,9 +18,6 @@ Gets the number of parameters for this configuration.
 ```csharp
 System.Int32 GetParameterCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,9 +25,11 @@ Number of parameters
 
 ## Remarks
 
-Call this method before calling
-IConfiguration::IGetParameters
-.
+Call this method before calling IConfiguration::IGetParameters.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

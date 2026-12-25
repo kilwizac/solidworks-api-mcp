@@ -3,75 +3,46 @@ type: property
 interface: ILoftFeatureData
 member: EndConstraintApplyToAll
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILoftFeatureData.EndConstraintDraftAngle
-  - ILoftFeatureData.EndConstraintDraftAngleDirection
-  - ILoftFeatureData.EndTangencyType
-  - ILoftFeatureData.EndTangentLength
-  - ILoftFeatureData.GetGuideTangencyType
-  - ILoftFeatureData.MaintainTangency
-  - ILoftFeatureData.ReverseEndTangentDirection
-  - ILoftFeatureData.ReverseStartTangentDirection
-  - ILoftFeatureData.SetGuideTangencyType
-  - ILoftFeatureData.StartConstraintApplyToAll
-  - ILoftFeatureData.StartConstraintDraftAngle
-  - ILoftFeatureData.StartConstraintDraftAngleDirection
-  - ILoftFeatureData.StartTangencyType
-  - ILoftFeatureData.StartTangentLength
-keywords:
-  - lofts
-  - see
-  - also
-  - iloftfeaturedata
-  - tangent
-  - endconstraintapplytoall
-  - loft
-  - feature
-  - data
-  - end
-  - constraint
-  - apply
-  - all
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILoftFeatureData.EndConstraintApplyToAll
 
 Gets whether an end constraint was applied to this loft feature.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Boolean EndConstraintApplyToAll {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True if an end constraint was specified, false if not EndOLEPropertyRow
+True if an end constraint was specified, false if not
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 
 - `ILoftFeatureData.EndConstraintDraftAngle`
 - `ILoftFeatureData.EndConstraintDraftAngleDirection`
-- `ILoftFeatureData.EndTangencyType`
-- `ILoftFeatureData.EndTangentLength`
-- `ILoftFeatureData.GetGuideTangencyType`
-- `ILoftFeatureData.MaintainTangency`
-- `ILoftFeatureData.ReverseEndTangentDirection`
-- `ILoftFeatureData.ReverseStartTangentDirection`
-- `ILoftFeatureData.SetGuideTangencyType`
 - `ILoftFeatureData.StartConstraintApplyToAll`
 - `ILoftFeatureData.StartConstraintDraftAngle`
 - `ILoftFeatureData.StartConstraintDraftAngleDirection`
+- `ILoftFeatureData.GetGuideTangencyType`
+- `ILoftFeatureData.SetGuideTangencyType`
+- `ILoftFeatureData.EndTangencyType`
+- `ILoftFeatureData.EndTangentLength`
+- `ILoftFeatureData.MaintainTangency`
+- `ILoftFeatureData.ReverseEndTangentDirection`
+- `ILoftFeatureData.ReverseStartTangentDirection`
 - `ILoftFeatureData.StartTangencyType`
 - `ILoftFeatureData.StartTangentLength`

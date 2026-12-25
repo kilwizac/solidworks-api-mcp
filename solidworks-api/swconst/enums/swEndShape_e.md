@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEndShape_e
-description: End shapes for straight hole and straight tap elements of the Advanced Hole.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swEndShape_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRevisionTableMultipleSheetStyle_e
-description: Revision table multiple sheet styles.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swRevisionTableMultipleSheetStyle_e

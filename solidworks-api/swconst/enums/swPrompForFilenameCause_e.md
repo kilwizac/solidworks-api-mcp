@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPrompForFilenameCause_e
-description: Reasons for opening or saving missing dependent documents.
-member_count: 27
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 27
+categories: [constants]
 ---
 
 # swPrompForFilenameCause_e
@@ -37,7 +34,7 @@ Reasons for opening or saving missing dependent documents.
 | `swPromptForFilename_Cancelled` | 26 |  |
 | `swSaveDefeaturedModel` | 22 | For use with ISldWorks PromptForFileNameNotify event handler, which fires the event when an interactive user wants to save a de-featured model as a separate file. |
 | `swSaveRoutePart` | 17 |  |
-| `swSaveVirtualComponentExternally` | 18 | For use with the ISldWorks PromptForMultipleFilenamesNotify event handler and ISldWorks::SetMultipleFilenamesPrompt to: Supply path names for virtual components to be saved externally. Suppress dialogs prompting user to select paths for virtual components. |
+| `swSaveVirtualComponentExternally` | 18 | For use with the ISldWorks PromptForMultipleFilenamesNotify event handler and ISldWorks::SetMultipleFilenamesPrompt to: 1. Supply path names for virtual components to be saved externally. 2. Suppress dialogs prompting user to select paths for virtual components. |
 | `swSketchBlock` | 21 | For use with ISldWorks PromptForFileNameNotify event handler, which fires the event when an interactive user clicks the Browse button on the Insert Block PropertyManager page. |
 | `swSplitAssembly` | 5 |  |
 | `swSplitPart` | 6 |  |

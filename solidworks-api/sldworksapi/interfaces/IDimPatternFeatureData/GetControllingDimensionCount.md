@@ -3,31 +3,10 @@ type: method
 interface: IDimPatternFeatureData
 member: GetControllingDimensionCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - features
-related:
-  - IDimPatternFeatureData.GetControllingDimensionName
-keywords:
-  - getcontrollingdimensioncount
-  - idimpatternfeaturedata
-  - dim
-  - pattern
-  - feature
-  - data
-  - controlling
-  - dimension
-  - count
-  - int32
-  - insert
-  - variable
-  - vb
-  - net
-  - vba
+since_version: 2015 SP0
+categories: [dimensions, features]
 ---
 
 # IDimPatternFeatureData.GetControllingDimensionCount
@@ -39,19 +18,20 @@ Gets the number of controlling dimensions in this variable pattern feature.
 ```csharp
 System.Int32 GetControllingDimensionCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of controlling dimensions
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Insert Variable Pattern Feature (C#) (Insert_Advanced_Variable_Pattern_Feature_Example_CSharp.htm)
-- Insert Variable Pattern Feature (VB.NET) (Insert_Advanced_Variable_Pattern_Feature_Example_VBNET.htm)
-- Insert Variable Pattern Feature (VBA) (Insert_Advanced_Variable_Pattern_Feature_Example_VB.htm)
+- [Insert Variable Pattern Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Advanced_Variable_Pattern_Feature_Example_CSharp.htm)
+- [Insert Variable Pattern Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Advanced_Variable_Pattern_Feature_Example_VBNET.htm)
+- [Insert Variable Pattern Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Advanced_Variable_Pattern_Feature_Example_VB.htm)
 
 ## See Also
 

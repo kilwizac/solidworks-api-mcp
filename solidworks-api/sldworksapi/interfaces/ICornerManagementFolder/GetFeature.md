@@ -3,20 +3,10 @@ type: method
 interface: ICornerManagementFolder
 member: GetFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getfeature
-  - icornermanagementfolder
-  - corner
-  - management
-  - folder
-  - feature
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ICornerManagementFolder.GetFeature
@@ -28,14 +18,15 @@ Gets the feature for this corner management folder.
 ```csharp
 Feature GetFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IFeature
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

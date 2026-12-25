@@ -1,56 +1,32 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IBoundaryBossFeatureData",
-    "member": "ThinFeatureThickness",
-    "returns": "System.Double",
-    "parameters": [
-      {
-        "name": "ThicknessDirection",
-        "type": "System.Boolean",
-        "description": "Direction of thickness as defined in swBoundaryBossDirection_e"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IBoundaryBossFeatureData.ThinFeatureReversed",
-      "IBoundaryBossFeatureData.ThinFeatureType"
-    ],
-    "keywords": [
-      "thinfeaturethickness",
-      "iboundarybossfeaturedata",
-      "boundary",
-      "boss",
-      "feature",
-      "data",
-      "thin",
-      "thickness",
-      "direction",
-      "boolean",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IBoundaryBossFeatureData.ThinFeatureThickness",
-  "description": "Gets or sets the thickness of this thin feature boundary feature.",
-  "signature": "System.Double ThinFeatureThickness( \n   System.Boolean\nThicknessDirection\n) {get; set;}",
-  "parameters": [
-    {
-      "name": "ThicknessDirection",
-      "type": "System.Boolean",
-      "description": "Direction of thickness as defined in swBoundaryBossDirection_e"
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IBoundaryBossFeatureData",
+  "member": "ThinFeatureThickness",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2016 SP0",
+  "categories": [
+   "features"
   ],
-  "returns": "Thickness of this thin feature boundary feature",
-  "remarks": "Before calling this property, call\nIBoundaryBossFeatureData::IsThinFeature\nto determine if the boundary feature is a thin feature.\nSee\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [],
-  "related": [
-    "IBoundaryBossFeatureData.ThinFeatureReversed",
-    "IBoundaryBossFeatureData.ThinFeatureType"
-  ]
+  "readonly": false
+ },
+ "title": "IBoundaryBossFeatureData.ThinFeatureThickness",
+ "description": "Gets or sets the thickness of this thin feature boundary feature.",
+ "signature": "System.Double ThinFeatureThickness(System.Boolean ThicknessDirection) {get; set;}",
+ "parameters": [
+  {
+   "name": "ThicknessDirection",
+   "type": "System.Boolean",
+   "description": "Direction of thickness as defined in swBoundaryBossDirection_e"
+  }
+ ],
+ "returns": "Thickness of this thin feature boundary feature",
+ "remarks": "Before calling this property, call IBoundaryBossFeatureData::IsThinFeature to determine if the boundary feature is a thin feature.\n\nSee Accessing Selections that Define Features for additional details.",
+ "examples": [],
+ "related": [
+  "IBoundaryBossFeatureData.ThinFeatureReversed",
+  "IBoundaryBossFeatureData.ThinFeatureType"
+ ]
 }

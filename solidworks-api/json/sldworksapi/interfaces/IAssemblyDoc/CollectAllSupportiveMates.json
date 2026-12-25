@@ -1,44 +1,29 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IAssemblyDoc",
-    "member": "CollectAllSupportiveMates",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "assemblies",
-      "core",
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "collectallsupportivemates",
-      "iassemblydoc",
-      "assembly",
-      "doc",
-      "collect",
-      "all",
-      "supportive",
-      "mates",
-      "object",
-      "imatecontrollerfeaturedata"
-    ]
-  },
-  "title": "IAssemblyDoc.CollectAllSupportiveMates",
-  "description": "Gets all mates supportive of a mate controller in this assembly.",
-  "signature": "System.Object CollectAllSupportiveMates()",
-  "parameters": [],
-  "returns": "Array of supportive mates",
-  "remarks": "This method is valid only if\nIAssemblyDoc::IsSupportedMatesAvailable\nis true.\nTo create a mate controller, see the Remarks section of\nIMateControllerFeatureData\n.\nFor more information about the Mate Controller feature, see the\nSOLIDWORKS Design user-interface help > Assemblies > Mates > Mate Controller\ntopic.",
-  "examples": [
-    {
-      "title": "IMateControllerFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMateControllerFeatureData",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "IAssemblyDoc",
+  "member": "CollectAllSupportiveMates",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2023 SP0",
+  "categories": [
+   "assemblies",
+   "core",
+   "ui"
+  ]
+ },
+ "title": "IAssemblyDoc.CollectAllSupportiveMates",
+ "description": "Gets all mates supportive of a mate controller in this assembly.",
+ "signature": "System.Object CollectAllSupportiveMates()",
+ "parameters": [],
+ "returns": "Array of supportive mates",
+ "remarks": "This method is valid only if IAssemblyDoc::IsSupportedMatesAvailable is true.\n\nTo create a mate controller, see the Remarks section of IMateControllerFeatureData.\n\nFor more information about the Mate Controller feature, see the SOLIDWORKS Design user-interface help > Assemblies > Mates > Mate Controller topic.",
+ "examples": [
+  {
+   "title": "IMateControllerFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMateControllerFeatureData.html"
+  }
+ ],
+ "related": []
 }

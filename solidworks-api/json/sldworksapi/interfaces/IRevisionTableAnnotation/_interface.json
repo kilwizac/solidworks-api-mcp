@@ -1,35 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRevisionTableAnnotation",
-    "inherits": null,
-    "description": "Accesses the revision table annotation.",
-    "member_count": 16,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "AddRevision",
-      "CurrentRevision",
-      "DeleteRevision",
-      "GetAllCustomProperties",
-      "GetAllCustomPropertiesCount",
-      "GetColumnCustomProperty",
-      "GetIdForRowNumber",
-      "GetRevisionForId"
-    ]
-  },
-  "title": "IRevisionTableAnnotation",
-  "description": "Accesses the revision table annotation.",
-  "common_members": [
-    "AddRevision",
-    "CurrentRevision",
-    "DeleteRevision",
-    "GetAllCustomProperties",
-    "GetAllCustomPropertiesCount",
-    "GetColumnCustomProperty",
-    "GetIdForRowNumber",
-    "GetRevisionForId"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRevisionTableAnnotation",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IRevisionTableAnnotation",
+ "description": "Accesses the revision table annotation.",
+ "remarks": "An IRevisionTableAnnotation object is derived from an ITableAnnotation object.",
+ "examples": [
+  {
+   "title": "Create Drawing Sheet Zones (VBA)",
+   "href": "Create_Drawing_Sheet_Zones_Example_VB.htm"
+  },
+  {
+   "title": "Create Drawing Sheet Zones (VB.NET)",
+   "href": "Create_Drawing_Sheet_Zones_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Drawing Sheet Zones (C#)",
+   "href": "Create_Drawing_Sheet_Zones_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IRevisionTableFeature"
+ ],
+ "accessors": [
+  "IRevisionTableFeature.GetTableAnnotations",
+  "IRevisionTableFeature.IGetTableAnnotations",
+  "ISheet.InsertRevisionTable",
+  "ISheet.RevisionTable"
+ ]
 }

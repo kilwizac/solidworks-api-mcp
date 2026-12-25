@@ -3,25 +3,11 @@ type: property
 interface: IBody2
 member: DisableHighlight
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - highlight
-  - bodies
-  - see
-  - also
-  - ibody2
-  - disablehighlight
-  - body2
-  - disable
-  - boolean
-readonly: null
+since_version: 2009 SP0
+categories: [documents, geometry]
+readonly: false
 ---
 
 # IBody2.DisableHighlight
@@ -33,10 +19,11 @@ Disables highlighting of the selected body in the graphics area.
 ```csharp
 System.Boolean DisableHighlight {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to disable highlighting, false to not
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

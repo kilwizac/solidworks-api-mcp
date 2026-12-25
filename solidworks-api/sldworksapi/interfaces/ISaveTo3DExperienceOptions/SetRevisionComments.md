@@ -3,44 +3,22 @@ type: method
 interface: ISaveTo3DExperienceOptions
 member: SetRevisionComments
 returns: System.Boolean
-parameters:
-  -
-    name: RevisionComments
-    type: System.String
-    description: Save comments
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related: []
-keywords:
-  - setrevisioncomments
-  - isaveto3dexperienceoptions
-  - save
-  - to3
-  - experience
-  - options
-  - revision
-  - comments
-  - string
-  - boolean
-  - iplmobjectspecification
+since_version: 2020 SP3.1
+categories: [documents, file-io]
 ---
 
 # ISaveTo3DExperienceOptions.SetRevisionComments
 
-Sets the specified revision comments when saving a document in SOLIDWORKS Design Augmented.
+Sets the specified revision comments when saving a document in SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
 
 ## Signature
 
 ```csharp
-System.Boolean SetRevisionComments( 
-   System.String
-RevisionComments
-)
+System.Boolean SetRevisionComments(System.String RevisionComments)
 ```
+
 ## Parameters
 
 - `RevisionComments` (System.String): Save comments
@@ -49,6 +27,10 @@ RevisionComments
 
 True if the document saved successfully, false if not
 
+## Availability
+
+SOLIDWORKS 2020 SP3.1 and later
+
 ## Examples
 
-- IPLMObjectSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPLMObjectSpecification)
+- [IPLMObjectSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPLMObjectSpecification.html)

@@ -1,20 +1,22 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_FileSaveAsNotifyEventHandler
-inherits: null
-description: Obsolete. Superseded by
-DAssemblyDocEvents_FileSaveAsNotify2EventHandler
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-  - file-io
-common_members: []
+deprecated: true
+since_version: unknown
+categories: [assemblies, file-io]
 ---
 
 # DAssemblyDocEvents_FileSaveAsNotifyEventHandler
 
-Obsolete. Superseded by
-DAssemblyDocEvents_FileSaveAsNotify2EventHandler
-.
+Obsolete. Superseded by DAssemblyDocEvents_FileSaveAsNotify2EventHandler.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_FileSaveAsNotifyEventHandler(System.String FileName)
+```
+
+## Parameters
+
+- `FileName` (System.String)

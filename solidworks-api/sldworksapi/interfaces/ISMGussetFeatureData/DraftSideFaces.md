@@ -3,26 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: DraftSideFaces
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - draftsidefaces
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - draft
-  - side
-  - faces
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ISMGussetFeatureData.DraftSideFaces
@@ -34,9 +19,6 @@ Gets or sets whether to draft the side faces of this gusset.
 ```csharp
 System.Boolean DraftSideFaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,10 +26,12 @@ True to draft the gusset side faces, false to not
 
 ## Remarks
 
-After setting this property to true, set
-ISMGussetFeatureData::DraftAngle
-.
+After setting this property to true, set ISMGussetFeatureData::DraftAngle.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html)

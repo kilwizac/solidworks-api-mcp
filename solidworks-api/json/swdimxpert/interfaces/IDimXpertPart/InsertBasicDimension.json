@@ -1,0 +1,49 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertPart",
+  "member": "InsertBasicDimension",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2016 SP0",
+  "categories": [
+   "dimensions",
+   "parts"
+  ]
+ },
+ "title": "IDimXpertPart.InsertBasicDimension",
+ "description": "Inserts a basic dimension.",
+ "signature": "System.Boolean InsertBasicDimension(DimXpertDimensionOption Option)",
+ "parameters": [
+  {
+   "name": "Option",
+   "type": "DimXpertDimensionOption",
+   "description": "IDimXpertDimensionOption"
+  }
+ ],
+ "returns": "True if the basic dimension is created, false if not",
+ "remarks": "A DimXpert basic dimension is the distance or angle between selected reference features.\n\nBefore calling this method:\n1. Call IDimXpertPart::GetDimOption to get an instance of IDimXpertDimensionOption.\n2. Set:\n   - IDimXpertDimensionOption::TextPosition or IDimXpertDimensionOption::DimensionPositionOption (if both are set, only DimensionPositionOption is in force) for distance-between dimensions.\n   - IDimXpertDimensionOption::TextPosition for angle-between dimensions.\n3. Populate Option with the instance of IDimXpertDimensionOption.\n4. Multi-select reference features using IModelDocExtension::SelectByID2:\n   1. Origin feature (Append = false)\n   2. Tolerance feature (Append = true)",
+ "examples": [
+  {
+   "title": "Insert Basic Dimension (VBA)",
+   "href": "Get_and_Set_Basic_Dimension_Example_VB.htm"
+  },
+  {
+   "title": "Insert Basic Dimension (VB.NET)",
+   "href": "Get_and_Set_Basic_Dimension_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Basic Dimension (C#)",
+   "href": "Get_and_Set_Basic_Dimension_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IDimXpertPart.InsertDatum",
+  "IDimXpertPart.InsertLocationDimension",
+  "IDimXpertPart.InsertPattern",
+  "IDimXpertPart.InsertSizeDimension",
+  "IDimXpertPart.AutoDimensionScheme",
+  "IDimXpertPart.InsertAngleDimension"
+ ]
+}

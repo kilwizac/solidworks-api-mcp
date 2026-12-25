@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWzdGeneralHoleTypes_e
-description: General Hole Wizard types.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swWzdGeneralHoleTypes_e

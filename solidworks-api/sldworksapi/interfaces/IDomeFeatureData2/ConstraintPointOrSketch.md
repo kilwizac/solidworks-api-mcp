@@ -3,26 +3,11 @@ type: property
 interface: IDomeFeatureData2
 member: ConstraintPointOrSketch
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - constraintpointorsketch
-  - idomefeaturedata2
-  - dome
-  - feature
-  - data2
-  - constraint
-  - point
-  - sketch
-  - object
-  - vba
-readonly: null
+since_version: 2004 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # IDomeFeatureData2.ConstraintPointOrSketch
@@ -34,9 +19,6 @@ Gets or sets the constraining point or sketch for a dome feature.
 ```csharp
 System.Object ConstraintPointOrSketch {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,10 +26,12 @@ Point or sketch for the dome feature
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- Get and Set Constraint for Dome Feature (VBA) (Get_and_Set_Constraint_for_Dome_Feature_Example_VB.htm)
+- [Get and Set Constraint for Dome Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Constraint_for_Dome_Feature_Example_VB.htm)

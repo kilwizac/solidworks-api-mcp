@@ -3,26 +3,10 @@ type: method
 interface: IConfiguration
 member: IsSpeedPak
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IComponent2.IsSpeedPak
-  - IConfiguration.UpdateSpeedPak
-  - IConfigurationManager.AddSpeedPak
-keywords:
-  - speedpak
-  - configuration
-  - see
-  - also
-  - iconfiguration
-  - isspeedpak
-  - speed
-  - pak
-  - boolean
+since_version: 2009 SP0
+categories: [documents]
 ---
 
 # IConfiguration.IsSpeedPak
@@ -34,16 +18,17 @@ Gets whether the configuration is a SpeedPak.
 ```csharp
 System.Boolean IsSpeedPak()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if a SpeedPak, false if not
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `IComponent2.IsSpeedPak`
-- `IConfiguration.UpdateSpeedPak`
 - `IConfigurationManager.AddSpeedPak`
+- `IConfiguration.UpdateSpeedPak`
+- `IComponent2.IsSpeedPak`

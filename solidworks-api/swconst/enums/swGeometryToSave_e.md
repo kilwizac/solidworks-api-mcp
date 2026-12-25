@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGeometryToSave_e
-description: Geometry to save options for IAdvancedSaveAsOptions::GeometryToSave.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swGeometryToSave_e

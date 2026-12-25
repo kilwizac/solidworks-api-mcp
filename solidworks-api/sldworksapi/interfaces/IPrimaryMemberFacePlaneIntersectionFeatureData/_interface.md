@@ -1,31 +1,32 @@
 ---
 type: interface
 interface: IPrimaryMemberFacePlaneIntersectionFeatureData
-inherits: null
-description: Allows access to a structure system member created along the intersection of a face or surface with a plane.
-member_count: 6
 docset: sldworksapi
-categories:
-  - features
-  - geometry
-common_members:
-  - GetIntersectingObjectTypes
-  - GetIntersectingPlanesAndFaces
-  - GetParameterFaces
-  - MergeTangentMembers
-  - SetIntersectingPlanesAndFaces
-  - SetParameterFaces
+deprecated: false
+since_version: 2022 SP0
+categories: [features, geometry]
 ---
 
 # IPrimaryMemberFacePlaneIntersectionFeatureData
 
 Allows access to a structure system member created along the intersection of a face or surface with a plane.
 
-## Common Members
+## Remarks
 
-- `GetIntersectingObjectTypes`
-- `GetIntersectingPlanesAndFaces`
-- `GetParameterFaces`
-- `MergeTangentMembers`
-- `SetIntersectingPlanesAndFaces`
-- `SetParameterFaces`
+See the IStructureSystemFolder Remarks.
+
+For more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > PrimaryMember PropertyManager topic.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [Create Face Plane Intersection Structure System Member (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Face_Plane_Intersection_SSMember_Example_VBNET.htm)
+- [Create Face Plane Intersection Structure System Member (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Face_Plane_Intersection_SSMember_Example_CSharp.htm)
+
+## Accessors
+
+- `IPrimaryStructuralMemberFeatureData`
+- `IStructureSystemMemberFeatureData`

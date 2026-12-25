@@ -3,25 +3,11 @@ type: property
 interface: ICamera
 member: RotationRollAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.RotationRollBySelection
-  - ICamera.RotationRollEntity
-  - ICamera.RotationRollFlipDirection
-keywords:
-  - rotationrollangle
-  - icamera
-  - camera
-  - rotation
-  - roll
-  - angle
-  - double
-readonly: null
+since_version: 2007 SP1
+categories: [features]
+readonly: false
 ---
 
 # ICamera.RotationRollAngle
@@ -33,13 +19,14 @@ Gets or sets the camera's roll angle.
 ```csharp
 System.Double RotationRollAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Roll angle for camera
+
+## Availability
+
+SOLIDWORKS 2007 SP1 and later
 
 ## See Also
 

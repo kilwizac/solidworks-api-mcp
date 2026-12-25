@@ -3,20 +3,10 @@ type: method
 interface: ICurve
 member: IReverseCurve
 returns: Curve
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-related:
-  - ICurve.IsTrimmedCurve
-  - ICurve.ReverseCurve
-keywords:
-  - ireversecurve
-  - icurve
-  - curve
-  - reverse
+categories: [documents]
 ---
 
 # ICurve.IReverseCurve
@@ -28,9 +18,6 @@ Gets the reversed copy of this curve.
 ```csharp
 Curve IReverseCurve()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,5 +29,5 @@ If this is a trimmed curve, then the underlying curve is reversed and a new trim
 
 ## See Also
 
-- `ICurve.IsTrimmedCurve`
 - `ICurve.ReverseCurve`
+- `ICurve.IsTrimmedCurve`

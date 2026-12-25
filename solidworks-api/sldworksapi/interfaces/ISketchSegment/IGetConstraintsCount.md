@@ -3,27 +3,10 @@ type: method
 interface: ISketchSegment
 member: IGetConstraintsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - IModelDoc2.SketchConstraintsDelAll
-  - ISketchSegment.GetConstraints
-  - ISketchSegment.IGetConstraints
-keywords:
-  - constraints
-  - sketch
-  - see
-  - also
-  - isketch
-  - igetconstraintscount
-  - isketchsegment
-  - segment
-  - count
-  - int32
+since_version: 2001 SP0
+categories: [sketches]
 ---
 
 # ISketchSegment.IGetConstraintsCount
@@ -35,17 +18,18 @@ Gets the number of constraints on the sketch segment.
 ```csharp
 System.Int32 IGetConstraintsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of constraints on this sketch segment
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- Get Sketch Segment Constraints (C++) (Get_Sketch_Segment_Constraints_Example_CPlusPlus_COM.htm)
+- [Get Sketch Segment Constraints (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Segment_Constraints_Example_CPlusPlus_COM.htm)
 
 ## See Also
 

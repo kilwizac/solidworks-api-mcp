@@ -3,32 +3,11 @@ type: property
 interface: IDisplayDimension
 member: LowerInspection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.GetLowerText
-  - IDisplayDimension.Inspection
-  - IDisplayDimension.SetLowerText
-keywords:
-  - display
-  - dimensions
-  - see
-  - also
-  - idisplaydimension
-  - inspection
-  - lowerinspection
-  - dimension
-  - lower
-  - boolean
-  - chamfer
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2014 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IDisplayDimension.LowerInspection
@@ -40,9 +19,6 @@ Gets or sets whether a display dimension below the dimension line is displayed a
 ```csharp
 System.Boolean LowerInspection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -52,14 +28,18 @@ True if the display dimension below the dimension is displayed as an inspection 
 
 An inspection dimension is contained within an oval.
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- Get Chamfer Display Dimension (C#) (Get_Chamfer_Display_Dimension_Example_CSharp.htm)
-- Get Chamfer Display Dimension (VB.NET) (Get_Chamfer_Display_Dimension_Example_VBNET.htm)
-- Get Chamfer Display Dimension (VBA) (Get_Chamfer_Display_Dimension_Example_VB.htm)
+- [Get Chamfer Display Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Display_Dimension_Example_CSharp.htm)
+- [Get Chamfer Display Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Display_Dimension_Example_VBNET.htm)
+- [Get Chamfer Display Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Display_Dimension_Example_VB.htm)
 
 ## See Also
 
 - `IDisplayDimension.GetLowerText`
-- `IDisplayDimension.Inspection`
 - `IDisplayDimension.SetLowerText`
+- `IDisplayDimension.Inspection`

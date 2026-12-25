@@ -3,29 +3,10 @@ type: method
 interface: ICommandTab
 member: RemoveCommandTabBox
 returns: void
-parameters:
-  -
-    name: CommandTabBox
-    type: CommandTabBox
-    description: CommandManager tab box and its buttons to remove
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ICommandTab.AddCommandTabBox
-  - ICommandTab.CommandTabBoxes
-  - ICommandTab.GetCommandTabBoxCount
-  - ICommandTab.IGetCommandTabBoxes
-keywords:
-  - removecommandtabbox
-  - icommandtab
-  - command
-  - tab
-  - remove
-  - box
-  - void
+since_version: 2008 SP0
+categories: [ui]
 ---
 
 # ICommandTab.RemoveCommandTabBox
@@ -35,18 +16,16 @@ Removes the specified tab box and its buttons from this CommandManager tab.
 ## Signature
 
 ```csharp
-void RemoveCommandTabBox( 
-   CommandTabBox
-CommandTabBox
-)
+void RemoveCommandTabBox(CommandTabBox CommandTabBox)
 ```
+
 ## Parameters
 
 - `CommandTabBox` (CommandTabBox): CommandManager tab box and its buttons to remove
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

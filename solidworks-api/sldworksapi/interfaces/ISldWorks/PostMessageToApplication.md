@@ -3,68 +3,42 @@ type: method
 interface: ISldWorks
 member: PostMessageToApplication
 returns: void
-parameters:
-  -
-    name: Cookie
-    type: System.Int32
-    description: Cookie specified in ISwAddin::ConnectToSW
-  -
-    name: UserData
-    type: System.Int32
-    description: Additional message-specific information defined by the application
 docset: sldworksapi
-deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.AddCallback
-keywords:
-  - postmessagetoapplication
-  - isldworks
-  - sld
-  - works
-  - post
-  - message
-  - application
-  - cookie
-  - int32
-  - user
-  - data
-  - void
+deprecated: true
+since_version: 2010 SP1
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.PostMessageToApplication
+
+Obsolete. Superseded by ISldWorks::PostMessageToApplicationx64.
+
+This method is unsafe to use with 64-bit SOLIDWORKS, i.e. all versions since SOLIDWORKS 2016.
+
+The 32-bit integer returned may be to small to contain the 64-bit window handle/pointer, and will be truncated silently. A critical exception will occur sometime later, when the truncated handle/pointer is used.
 
 Posts a message to the application that invoked this method.
 
 ## Signature
 
 ```csharp
-void PostMessageToApplication( 
-   System.Int32
-Cookie
-,
-   System.Int32
-UserData
-)
+void PostMessageToApplication(System.Int32 Cookie, System.Int32 UserData)
 ```
+
 ## Parameters
 
 - `Cookie` (System.Int32): Cookie specified in ISwAddin::ConnectToSW
 - `UserData` (System.Int32): Additional message-specific information defined by the application
 
-## Return Value
-
-Unknown.
-
 ## Remarks
 
-If your application must be x64 compatible, then use
-ISldWorks::PostMessageToApplicationx64
-.
+All applications are required to be compatible with SOLIDWORKS x64. You must replace all calls to 32-bit only APIs with calls to their 64-bit safe counterparts.
+
+See Eliminating 32-bit only API use for more information.
+
+## Availability
+
+SOLIDWORKS 2010 SP1 and later
 
 ## See Also
 

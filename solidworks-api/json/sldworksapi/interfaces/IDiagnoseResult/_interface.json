@@ -1,27 +1,35 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDiagnoseResult",
-    "inherits": null,
-    "description": "Get the gaps and coedges in each gap on this body.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "GetCoEdgesAtGap",
-      "GetCoEdgesCountAtGap",
-      "GetGapsCount",
-      "IGetCoEdgesAtGap"
-    ]
-  },
-  "title": "IDiagnoseResult",
-  "description": "Get the gaps and coedges in each gap on this body.",
-  "common_members": [
-    "GetCoEdgesAtGap",
-    "GetCoEdgesCountAtGap",
-    "GetGapsCount",
-    "IGetCoEdgesAtGap"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDiagnoseResult",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IDiagnoseResult",
+ "description": "Get the gaps and coedges in each gap on this body.",
+ "remarks": "A gap is the laminar loop where the coedges on the loop do not have an associated face.",
+ "examples": [
+  {
+   "title": "Get and Fill Gaps in Body (C#)",
+   "href": "Get_and_Fill_Gaps_in_Body_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Fill Gaps in Body (VB.NET)",
+   "href": "Get_and_Fill_Gaps_in_Body_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Fill Gaps in Body (VBA)",
+   "href": "Get_and_Fill_Gaps_in_Body_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertFillSurface2"
+ ],
+ "accessors": [
+  "IBody2.Diagnose"
+ ]
 }

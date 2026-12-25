@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTableMergeLocations_e
-description: Table merge locations.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTableMergeLocations_e

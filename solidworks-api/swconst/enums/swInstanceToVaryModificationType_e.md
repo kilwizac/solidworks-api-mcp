@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInstanceToVaryModificationType_e
-description: Types of pattern instance modification when varying instances.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swInstanceToVaryModificationType_e

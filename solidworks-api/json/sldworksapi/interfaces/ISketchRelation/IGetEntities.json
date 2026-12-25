@@ -1,46 +1,28 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISketchRelation",
-    "member": "IGetEntities",
-    "returns": "System.Object",
-    "parameters": [
-      {
-        "name": "NumEntities",
-        "type": "System.Int32",
-        "description": "Number of entities"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "sketches"
-    ],
-    "related": [],
-    "keywords": [
-      "igetentities",
-      "isketchrelation",
-      "sketch",
-      "relation",
-      "entities",
-      "num",
-      "int32",
-      "object"
-    ]
-  },
-  "title": "ISketchRelation.IGetEntities",
-  "description": "Gets the entities associated with this sketch relation.",
-  "signature": "System.Object IGetEntities( \n   System.Int32\nNumEntities\n)",
-  "parameters": [
-    {
-      "name": "NumEntities",
-      "type": "System.Int32",
-      "description": "Number of entities"
-    }
-  ],
-  "returns": "in-process, unmanaged C++: Pointer to an array of entities for this sketch relation VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
-  "remarks": "When you create a sketch relation, an internal entity may also be created to define that sketch relation. For example, if you add a sketch relation by specifying or selecting a point and an edge, a sketch segment may be created. If this happens, then\nISketchRelation::GetEntities\nand ISketchRelation::IGetEntities return the point and sketch segment. To get the actual entities used to define the sketch relation, call\nISketchRelation::GetDefinitionEntities\nor\nISketchRelation::IGetDefinitionEntities\n.\nBecause some of the objects may be NULL, you should check for this before accessing them. You should deallocate any dynamically allocated memory.\nBefore calling this method, call\nISketchRelation::GetEntitiesCount\nto get the value for NumEntities.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISketchRelation",
+  "member": "IGetEntities",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP0",
+  "categories": [
+   "sketches"
+  ]
+ },
+ "title": "ISketchRelation.IGetEntities",
+ "description": "Gets the entities associated with this sketch relation.",
+ "signature": "System.Object IGetEntities(System.Int32 NumEntities)",
+ "parameters": [
+  {
+   "name": "NumEntities",
+   "type": "System.Int32",
+   "description": "Number of entities"
+  }
+ ],
+ "returns": "- in-process, unmanaged C++: Pointer to an array of entities for this sketch relation\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "remarks": "When you create a sketch relation, an internal entity may also be created to define that sketch relation. For example, if you add a sketch relation by specifying or selecting a point and an edge, a sketch segment may be created. If this happens, then ISketchRelation::GetEntities and ISketchRelation::IGetEntities return the point and sketch segment. To get the actual entities used to define the sketch relation, call ISketchRelation::GetDefinitionEntities or ISketchRelation::IGetDefinitionEntities.\n\nBecause some of the objects may be NULL, you should check for this before accessing them. You should deallocate any dynamically allocated memory.\n\nBefore calling this method, call ISketchRelation::GetEntitiesCount to get the value for NumEntities.",
+ "examples": [],
+ "related": []
 }

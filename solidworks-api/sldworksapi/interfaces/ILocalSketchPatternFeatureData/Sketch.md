@@ -3,23 +3,11 @@ type: property
 interface: ILocalSketchPatternFeatureData
 member: Sketch
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - sketch
-  - ilocalsketchpatternfeaturedata
-  - local
-  - pattern
-  - feature
-  - data
-  - object
-readonly: null
+since_version: 2015 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # ILocalSketchPatternFeatureData.Sketch
@@ -31,9 +19,6 @@ Gets or sets the sketch for this sketch-driven component pattern feature.
 ```csharp
 System.Object Sketch {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,8 @@ Sketch
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

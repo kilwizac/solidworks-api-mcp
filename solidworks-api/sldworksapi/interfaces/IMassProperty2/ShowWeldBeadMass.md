@@ -3,23 +3,11 @@ type: property
 interface: IMassProperty2
 member: ShowWeldBeadMass
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - showweldbeadmass
-  - imassproperty2
-  - mass
-  - property2
-  - show
-  - weld
-  - bead
-  - boolean
-readonly: null
+since_version: 2020 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IMassProperty2.ShowWeldBeadMass
@@ -31,9 +19,6 @@ Gets or sets whether to calculate weld bead mass.
 ```csharp
 System.Boolean ShowWeldBeadMass {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,8 @@ True to calculate weld bead mass, false to not
 
 ## Remarks
 
-After setting this property to true, you can use
-IMassProperty2::WeldBeadMass
-.
+After setting this property to true, you can use IMassProperty2::WeldBeadMass.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later

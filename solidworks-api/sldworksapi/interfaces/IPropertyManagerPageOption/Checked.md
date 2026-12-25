@@ -3,21 +3,11 @@ type: property
 interface: IPropertyManagerPageOption
 member: Checked
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - checked
-  - ipropertymanagerpageoption
-  - manager
-  - page
-  - option
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
+readonly: false
 ---
 
 # IPropertyManagerPageOption.Checked
@@ -29,10 +19,11 @@ gets or sets whether the option is selected.
 ```csharp
 System.Boolean Checked {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the option is selected, false if not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

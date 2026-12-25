@@ -3,31 +3,10 @@ type: method
 interface: ISweepFeatureData
 member: GetPathType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISweepFeatureData.EndTangencyType
-  - ISweepFeatureData.GetPathAlignmentDirectionVector
-  - ISweepFeatureData.Path
-  - ISweepFeatureData.PathAlignmentType
-  - ISweepFeatureData.SetPathAlignmentDirectionVector
-  - ISweepFeatureData.StartTangencyType
-keywords:
-  - sweeps
-  - see
-  - also
-  - isweepfeaturedata
-  - path
-  - getpathtype
-  - sweep
-  - feature
-  - data
-  - type
-  - int32
+since_version: 2001Plus SP2
+categories: [features]
 ---
 
 # ISweepFeatureData.GetPathType
@@ -39,9 +18,6 @@ Gets the path type for this sweep feature.
 ```csharp
 System.Int32 GetPathType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,19 +25,21 @@ Sweep path type as defined in swSelectType_e
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
 
 ## Examples
 
-- ISweepFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData)
+- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)
 
 ## See Also
 
-- `ISweepFeatureData.EndTangencyType`
 - `ISweepFeatureData.GetPathAlignmentDirectionVector`
+- `ISweepFeatureData.SetPathAlignmentDirectionVector`
 - `ISweepFeatureData.Path`
 - `ISweepFeatureData.PathAlignmentType`
-- `ISweepFeatureData.SetPathAlignmentDirectionVector`
 - `ISweepFeatureData.StartTangencyType`
+- `ISweepFeatureData.EndTangencyType`

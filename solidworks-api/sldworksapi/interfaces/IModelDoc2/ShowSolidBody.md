@@ -3,28 +3,10 @@ type: method
 interface: IModelDoc2
 member: ShowSolidBody
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - geometry
-  - ui
-related:
-  - IFeatureManager.ShowBodies
-  - IModelDoc2.HideShowBodies
-  - IModelDoc2.HideSolidBody
-keywords:
-  - showsolidbody
-  - imodeldoc2
-  - model
-  - doc2
-  - show
-  - solid
-  - body
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, geometry, ui]
 ---
 
 # IModelDoc2.ShowSolidBody
@@ -36,16 +18,13 @@ Shows the selected solid body.
 ```csharp
 void ShowSolidBody()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IFeatureManager.ShowBodies`
-- `IModelDoc2.HideShowBodies`
 - `IModelDoc2.HideSolidBody`
+- `IModelDoc2.HideShowBodies`
+- `IFeatureManager.ShowBodies`

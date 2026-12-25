@@ -3,24 +3,11 @@ type: property
 interface: ISwScene
 member: FloorSelection
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - selections
-related: []
-keywords:
-  - scene
-  - floor
-  - properties
-  - floorselection
-  - iswscene
-  - sw
-  - selection
-  - object
-readonly: null
+since_version: 2015 SP0
+categories: [documents, selections]
+readonly: false
 ---
 
 # ISwScene.FloorSelection
@@ -32,10 +19,11 @@ Gets or sets the floor appearance of this scene.
 ```csharp
 System.Object FloorSelection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IAppearanceSetting
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

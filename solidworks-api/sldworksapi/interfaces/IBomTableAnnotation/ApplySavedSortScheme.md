@@ -3,33 +3,10 @@ type: method
 interface: IBomTableAnnotation
 member: ApplySavedSortScheme
 returns: System.Boolean
-parameters:
-  -
-    name: SortData
-    type: BomTableSortData
-    description: IBomTableSortData
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - file-io
-related: []
-keywords:
-  - table
-  - sort
-  - applysavedsortscheme
-  - ibomtableannotation
-  - bom
-  - annotation
-  - apply
-  - saved
-  - scheme
-  - data
-  - boolean
-  - vba
-  - vb
-  - net
+since_version: 2014 SP0
+categories: [dimensions, file-io]
 ---
 
 # IBomTableAnnotation.ApplySavedSortScheme
@@ -39,11 +16,9 @@ Sorts this BOM table using the sort data that was previously saved in the table.
 ## Signature
 
 ```csharp
-System.Boolean ApplySavedSortScheme( 
-   BomTableSortData
-SortData
-)
+System.Boolean ApplySavedSortScheme(BomTableSortData SortData)
 ```
+
 ## Parameters
 
 - `SortData` (BomTableSortData): IBomTableSortData
@@ -55,19 +30,18 @@ True if BOM table is successfully sorted, false if not
 ## Remarks
 
 Before calling this method, you must:
-Set
-IBomTableSortData::SaveCurrentSortParameters
-to true to indicate that the sort settings should be saved in the BOM table in the drawing.
-IBomTableAnnotation::Sort
-to actually save the sort settings in the BOM table in the drawing.
-IBomTableAnnotation::GetBomTableSortData
-to populate SortData.
-See
-Sorting Tables
-for more information.
+1. Set IBomTableSortData::SaveCurrentSortParameters to true to indicate that the sort settings should be saved in the BOM table in the drawing.
+2. IBomTableAnnotation::Sort to actually save the sort settings in the BOM table in the drawing.
+3. IBomTableAnnotation::GetBomTableSortData to populate SortData.
+
+See Sorting Tables for more information.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- Sort Table (VBA) (Sort_Table_Example_VB.htm)
-- Sort Table (VB.NET) (Sort_Table_Example_VBNET.htm)
-- Sort Table (C#) (Sort_Table_Example_CSharp.htm)
+- [Sort Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_VB.htm)
+- [Sort Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_VBNET.htm)
+- [Sort Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Sort_Table_Example_CSharp.htm)

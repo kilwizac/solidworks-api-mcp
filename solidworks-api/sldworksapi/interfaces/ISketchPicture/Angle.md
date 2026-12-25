@@ -3,21 +3,11 @@ type: property
 interface: ISketchPicture
 member: Angle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - angle
-  - isketchpicture
-  - sketch
-  - picture
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # ISketchPicture.Angle
@@ -29,14 +19,15 @@ Gets or sets the rotation angle of the picture in the sketch.
 ```csharp
 System.Double Angle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Rotation angle in radians of the picture; counter-clockwise from the positive X
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- ISketchPicture (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPicture)
+- [ISketchPicture](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPicture.html)

@@ -3,39 +3,10 @@ type: method
 interface: IModelDoc2
 member: SketchConstrainCoincident
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related:
-  - IModelDoc2.SkToolsAutoConstr
-  - IModelDoc2.SketchAddConstraints
-  - IModelDoc2.SketchConstrainConcentric
-  - IModelDoc2.SketchConstrainParallel
-  - IModelDoc2.SketchConstrainPerp
-  - IModelDoc2.SketchConstrainTangent
-  - IModelDoc2.SketchConstraintsDel
-  - IModelDoc2.SketchConstraintsDelAll
-keywords:
-  - constraints
-  - relations
-  - sketch
-  - see
-  - also
-  - isketch
-  - entities
-  - sketchconstraincoincident
-  - imodeldoc2
-  - model
-  - doc2
-  - constrain
-  - coincident
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.SketchConstrainCoincident
@@ -47,17 +18,13 @@ Makes the selected sketch entities coincident.
 ```csharp
 void SketchConstrainCoincident()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
-- `IModelDoc2.SkToolsAutoConstr`
 - `IModelDoc2.SketchAddConstraints`
 - `IModelDoc2.SketchConstrainConcentric`
 - `IModelDoc2.SketchConstrainParallel`
@@ -65,3 +32,4 @@ Unknown.
 - `IModelDoc2.SketchConstrainTangent`
 - `IModelDoc2.SketchConstraintsDel`
 - `IModelDoc2.SketchConstraintsDelAll`
+- `IModelDoc2.SkToolsAutoConstr`

@@ -1,43 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ICamera",
-    "member": "TargetPointBySelection",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "selections"
-    ],
-    "related": [
-      "ICamera.GetTargetPointEntity",
-      "ICamera.SetTargetPointEntity",
-      "ICamera.TargetPointPosition"
-    ],
-    "keywords": [
-      "targetpointbyselection",
-      "icamera",
-      "camera",
-      "target",
-      "point",
-      "selection",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "ICamera.TargetPointBySelection",
-  "description": "Gets or sets whether you can set the target point.",
-  "signature": "System.Boolean TargetPointBySelection {get; set;}",
-  "parameters": [],
-  "returns": "True if you can set the target point, false if not",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "ICamera.GetTargetPointEntity",
-    "ICamera.SetTargetPointEntity",
-    "ICamera.TargetPointPosition"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "ICamera",
+  "member": "TargetPointBySelection",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP1",
+  "categories": [
+   "features",
+   "selections"
+  ],
+  "readonly": false
+ },
+ "title": "ICamera.TargetPointBySelection",
+ "description": "Gets or sets whether you can set the target point.",
+ "signature": "System.Boolean TargetPointBySelection {get; set;}",
+ "parameters": [],
+ "returns": "True if you can set the target point, false if not",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "ICamera.TargetPointPosition",
+  "ICamera.GetTargetPointEntity",
+  "ICamera.SetTargetPointEntity"
+ ]
 }

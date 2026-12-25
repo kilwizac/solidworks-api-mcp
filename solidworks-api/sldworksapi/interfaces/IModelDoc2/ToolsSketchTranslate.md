@@ -3,26 +3,10 @@ type: method
 interface: IModelDoc2
 member: ToolsSketchTranslate
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related:
-  - IModelDoc2.SketchModifyTranslate
-keywords:
-  - translate
-  - sketch
-  - toolssketchtranslate
-  - imodeldoc2
-  - model
-  - doc2
-  - tools
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.ToolsSketchTranslate
@@ -34,13 +18,10 @@ Translates a sketch.
 ```csharp
 void ToolsSketchTranslate()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

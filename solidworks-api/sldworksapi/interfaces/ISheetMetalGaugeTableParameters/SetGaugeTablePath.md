@@ -3,29 +3,10 @@ type: method
 interface: ISheetMetalGaugeTableParameters
 member: SetGaugeTablePath
 returns: System.Boolean
-parameters:
-  -
-    name: GaugeTablePath
-    type: System.String
-    description: Full path name
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISheetMetalGaugeTableParameters.GetGaugeTablePath
-keywords:
-  - setgaugetablepath
-  - isheetmetalgaugetableparameters
-  - sheet
-  - metal
-  - gauge
-  - table
-  - parameters
-  - path
-  - string
-  - boolean
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # ISheetMetalGaugeTableParameters.SetGaugeTablePath
@@ -35,11 +16,9 @@ Sets the full path name of this gauge table.
 ## Signature
 
 ```csharp
-System.Boolean SetGaugeTablePath( 
-   System.String
-GaugeTablePath
-)
+System.Boolean SetGaugeTablePath(System.String GaugeTablePath)
 ```
+
 ## Parameters
 
 - `GaugeTablePath` (System.String): Full path name
@@ -50,14 +29,15 @@ True if gauge table path successfully set, false if not
 
 ## Remarks
 
-Installed sheet metal gauge tables are located in
-install_dir
-\lang\english\Sheet Metal Gauge Tables
-.
+Installed sheet metal gauge tables are located in install_dir\lang\english\Sheet Metal Gauge Tables.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- ISheetMetalGaugeTableParameters (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters)
+- [ISheetMetalGaugeTableParameters](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html)
 
 ## See Also
 

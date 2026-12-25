@@ -3,22 +3,10 @@ type: method
 interface: IRoutingSettings
 member: LoadDefaultRoutingSettings
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IRoutingSettings.LoadRoutingSettingsFromFile
-keywords:
-  - loaddefaultroutingsettings
-  - iroutingsettings
-  - routing
-  - settings
-  - load
-  - default
-  - void
+since_version: 2011 SP0
+categories: [documents]
 ---
 
 # IRoutingSettings.LoadDefaultRoutingSettings
@@ -30,13 +18,10 @@ Loads the default routing settings.
 ```csharp
 void LoadDefaultRoutingSettings()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2011 SP0 and later
 
 ## See Also
 

@@ -1,23 +1,47 @@
 ---
 type: interface
 interface: IMateFeatureData
-inherits: null
-description: Allows access to mate feature data.
-member_count: 2
 docset: sldworksapi
-categories:
-  - assemblies
-  - features
-common_members:
-  - ErrorStatus
-  - TypeName
+deprecated: false
+since_version: 2018 SP0
+categories: [assemblies, features]
 ---
 
 # IMateFeatureData
 
 Allows access to mate feature data.
 
-## Common Members
+## Remarks
 
-- `ErrorStatus`
-- `TypeName`
+This interface is the base interface for the following mate-specific interfaces:
+- IAngleMateFeatureData
+- ICamFollowerMateFeatureData
+- ICoincidentMateFeatureData
+- IConcentricMateFeatureData
+- IDistanceMateFeatureData
+- IGearMateFeatureData
+- IHingeMateFeatureData
+- ILinearCouplerMateFeatureData
+- ILockMateFeatureData
+- IParallelMateFeatureData
+- IPerpendicularMateFeatureData
+- IProfileCenterMateFeatureData
+- IRackPinionMateFeatureData
+- IScrewMateFeatureData
+- ISlotMateFeatureData
+- ISymmetricMateFeatureData
+- ITangentMateFeatureData
+- IUniversalJointMateFeatureData
+- IWidthMateFeatureData
+
+To create a mate, see the IAssemblyDoc::CreateMate remarks.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
+## Accessors
+
+- `IAssemblyDoc.CreateMateData`
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

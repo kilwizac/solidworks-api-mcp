@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDesignTableErrors_e
-description: Design table errors.
-member_count: 35
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 35
+categories: [constants]
 ---
 
 # swDesignTableErrors_e

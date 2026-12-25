@@ -1,35 +1,40 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchSpline",
-    "inherits": null,
-    "description": "Provides access to sketched spline entities.",
-    "member_count": 34,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "AddCurvatureControl",
-      "AddTangencyControl",
-      "CurveDegree",
-      "CurveType",
-      "DeletePoint",
-      "DisplayControlPolygon",
-      "GetControlVertexWeights",
-      "GetEquationParameters"
-    ]
-  },
-  "title": "ISketchSpline",
-  "description": "Provides access to sketched spline entities.",
-  "common_members": [
-    "AddCurvatureControl",
-    "AddTangencyControl",
-    "CurveDegree",
-    "CurveType",
-    "DeletePoint",
-    "DisplayControlPolygon",
-    "GetControlVertexWeights",
-    "GetEquationParameters"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchSpline",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchSpline",
+ "description": "Provides access to sketched spline entities.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Set Spline Tangency and Curvature Controls (VBA)",
+   "href": "Set_Spline_Tangency_and_Curvature_Controls_Example_VB.htm"
+  },
+  {
+   "title": "Create Equation-driven Curve (C#)",
+   "href": "Create_Equation-driven_Curve_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Equation-driven Curve (VB.NET)",
+   "href": "Create_Equation-driven_Curve_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Equation-driven Curve (VBA)",
+   "href": "Create_Equation-driven_Curve_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISplineHandle",
+  "ISplineParamData"
+ ],
+ "accessors": [
+  "ISketchManager.CreateEquationSpline2"
+ ]
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCameraType_e
-description: Camera types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCameraType_e

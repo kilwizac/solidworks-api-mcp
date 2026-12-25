@@ -3,19 +3,10 @@ type: method
 interface: IComponent
 member: GetChildren
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getchildren
-  - icomponent
-  - component
-  - children
-  - object
+categories: [documents]
 ---
 
 # IComponent.GetChildren
@@ -27,10 +18,3 @@ Obsolete. Superseded by IComponent2::GetChildren.
 ```csharp
 System.Object GetChildren()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

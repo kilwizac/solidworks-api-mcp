@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingVirtualSharp_e
-description: Display options for virtual sharps.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swDetailingVirtualSharp_e

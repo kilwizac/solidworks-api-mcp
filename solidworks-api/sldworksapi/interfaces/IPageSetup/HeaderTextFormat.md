@@ -3,33 +3,10 @@ type: property
 interface: IPageSetup
 member: HeaderTextFormat
 returns: TextFormat
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IPageSetup.CenterFooter
-  - IPageSetup.CenterHeader
-  - IPageSetup.FooterTextFormat
-  - IPageSetup.GetHeaderFooterString
-  - IPageSetup.LeftFooter
-  - IPageSetup.LeftHeader
-  - IPageSetup.RightFooter
-  - IPageSetup.RightHeader
-  - IPageSetup.SetFooter
-  - IPageSetup.SetHeader
-keywords:
-  - headers
-  - footers
-  - headertextformat
-  - ipagesetup
-  - page
-  - setup
-  - header
-  - text
-  - format
+since_version: 2001Plus SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -42,9 +19,6 @@ Gets or sets the text format for the page header.
 ```csharp
 TextFormat HeaderTextFormat {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -53,17 +27,22 @@ Text format for header
 ## Remarks
 
 The following line of code to change the font of the header text to Arial:
+
 PageSetup.HeaderTextFormat.TypeFaceName = "Arial"
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
+- `IPageSetup.GetHeaderFooterString`
+- `IPageSetup.SetFooter`
+- `IPageSetup.SetHeader`
 - `IPageSetup.CenterFooter`
 - `IPageSetup.CenterHeader`
 - `IPageSetup.FooterTextFormat`
-- `IPageSetup.GetHeaderFooterString`
 - `IPageSetup.LeftFooter`
 - `IPageSetup.LeftHeader`
 - `IPageSetup.RightFooter`
 - `IPageSetup.RightHeader`
-- `IPageSetup.SetFooter`
-- `IPageSetup.SetHeader`

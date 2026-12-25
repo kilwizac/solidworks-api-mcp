@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInConfigurationOpts_e
-description: Configuration options.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swInConfigurationOpts_e

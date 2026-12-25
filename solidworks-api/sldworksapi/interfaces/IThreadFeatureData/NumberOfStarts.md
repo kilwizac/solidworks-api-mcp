@@ -3,23 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: NumberOfStarts
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - numberofstarts
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - number
-  - starts
-  - int32
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.NumberOfStarts
@@ -31,9 +19,6 @@ Gets or sets the number of times the thread is created in an evenly-spaced patte
 ```csharp
 System.Int32 NumberOfStarts {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,10 +26,12 @@ None.
 
 ## Remarks
 
-This property is valid only if
-IThreadFeatureData::MultipleStart
-is set to true.
+This property is valid only if IThreadFeatureData::MultipleStart is set to true.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)

@@ -3,28 +3,11 @@ type: property
 interface: ISurfExtrudeFeatureData
 member: D2DraftOn
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfExtrudeFeatureData.D1DraftOn
-  - ISurfExtrudeFeatureData.D2CapEnd
-  - ISurfExtrudeFeatureData.D2DraftAngle
-  - ISurfExtrudeFeatureData.D2DraftOutward
-keywords:
-  - d2drafton
-  - isurfextrudefeaturedata
-  - surf
-  - extrude
-  - feature
-  - data
-  - d2
-  - draft
-  - boolean
-readonly: null
+since_version: 2017 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISurfExtrudeFeatureData.D2DraftOn
@@ -36,30 +19,28 @@ Gets or sets whether to draft the extruded surface in Direction 2.
 ```csharp
 System.Boolean D2DraftOn {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to draft the extruded surface in Direction 2, false to not (see Remarks )
+True to draft the extruded surface in Direction 2, false to not (see Remarks)
 
 ## Remarks
 
-This property is only available if
-ISurfExtrudeFeatureData::BothDirections
-= true.
-See
-Accessing Selections that Define Features
-for additional details.
+This property is only available if ISurfExtrudeFeatureData::BothDirections = true.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- ISurfExtrudeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData)
+- [ISurfExtrudeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfExtrudeFeatureData.html)
 
 ## See Also
 
-- `ISurfExtrudeFeatureData.D1DraftOn`
-- `ISurfExtrudeFeatureData.D2CapEnd`
 - `ISurfExtrudeFeatureData.D2DraftAngle`
 - `ISurfExtrudeFeatureData.D2DraftOutward`
+- `ISurfExtrudeFeatureData.D2CapEnd`
+- `ISurfExtrudeFeatureData.D1DraftOn`

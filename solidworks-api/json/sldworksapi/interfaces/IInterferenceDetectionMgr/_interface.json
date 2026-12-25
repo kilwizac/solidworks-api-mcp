@@ -1,35 +1,60 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IInterferenceDetectionMgr",
-    "inherits": null,
-    "description": "Allows you to run interference detection on an assembly to determine whether components interfere with each other.",
-    "member_count": 22,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": [
-      "CreateFastenersFolder",
-      "Done",
-      "ExportResults",
-      "GetComponentsAndTransforms",
-      "GetComponentsTransformInterference",
-      "GetComponentsTransformInterferenceCount",
-      "GetInterferenceComponentCount",
-      "GetInterferenceComponents"
-    ]
-  },
-  "title": "IInterferenceDetectionMgr",
-  "description": "Allows you to run interference detection on an assembly to determine whether components interfere with each other.",
-  "common_members": [
-    "CreateFastenersFolder",
-    "Done",
-    "ExportResults",
-    "GetComponentsAndTransforms",
-    "GetComponentsTransformInterference",
-    "GetComponentsTransformInterferenceCount",
-    "GetInterferenceComponentCount",
-    "GetInterferenceComponents"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IInterferenceDetectionMgr",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "assemblies"
   ]
+ },
+ "title": "IInterferenceDetectionMgr",
+ "description": "Allows you to run interference detection on an assembly to determine whether components interfere with each other.",
+ "remarks": "See the SOLIDWORKS Help for details about interference detection.\n\nUse ICollisionDetectionManager to perform high-efficiency collision detection among groups of components transformed to a variety of positions.",
+ "examples": [
+  {
+   "title": "Run Interference Detection (C#)",
+   "href": "Run_Interference_Detection_Example_CSharp.htm"
+  },
+  {
+   "title": "Run Interference Detection (VB.NET)",
+   "href": "Run_Interference_Detection_Example_VBNET.htm"
+  },
+  {
+   "title": "Run Interference Detection (VBA)",
+   "href": "Run_Interference_Detection_Example_VB.htm"
+  },
+  {
+   "title": "Detect Interferences Using a Transform (C#)",
+   "href": "Detect_Interferences_Using_a_Transform_Example_CSharp.htm"
+  },
+  {
+   "title": "Detect Interferences Using a Transform (VB.NET)",
+   "href": "Detect_Interferences_Using_a_Transform_Example_VBNET.htm"
+  },
+  {
+   "title": "Detect Interferences Using a Transform (VBA)",
+   "href": "Detect_Interferences_Using_a_Transform_Example_VB.htm"
+  },
+  {
+   "title": "Set Components and Transforms for Interference Detection (C#)",
+   "href": "Set_Components_and_Transforms_for_Interference_Detection_Example_CSharp.htm"
+  },
+  {
+   "title": "Set Components and Transforms for Interference Detection (VB.NET)",
+   "href": "Set_Components_and_Transforms_for_Interference_Detection_Example_VBNET.htm"
+  },
+  {
+   "title": "Set Components and Transforms for Interference Detection (VBA)",
+   "href": "Set_Components_and_Transforms_for_Interference_Detection_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IInterference",
+  "IModeler.CheckInterferenceBetweenTwoBodies"
+ ],
+ "accessors": [
+  "IAssemblyDoc.InterferenceDetectionManager"
+ ]
 }

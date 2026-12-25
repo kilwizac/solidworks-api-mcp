@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swScrewMateDistanceOptions_e
-description: Screw mate revolution options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swScrewMateDistanceOptions_e

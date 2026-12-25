@@ -3,24 +3,10 @@ type: method
 interface: IFeature
 member: GetMaterialIdName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.GetMaterialUserName
-  - IFeature.SetMaterialIdName
-  - IFeature.SetMaterialUserName
-keywords:
-  - material
-  - id
-  - name
-  - getmaterialidname
-  - ifeature
-  - feature
-  - string
+categories: [features]
 ---
 
 # IFeature.GetMaterialIdName
@@ -32,9 +18,6 @@ Gets the material name.
 ```csharp
 System.String GetMaterialIdName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

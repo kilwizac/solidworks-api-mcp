@@ -3,21 +3,10 @@ type: method
 interface: ISketchBlockInstance
 member: IsNested
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - isnested
-  - isketchblockinstance
-  - sketch
-  - block
-  - instance
-  - nested
-  - boolean
+since_version: 2024 SP1
+categories: [sketches]
 ---
 
 # ISketchBlockInstance.IsNested
@@ -29,10 +18,11 @@ Gets whether this sketch block instance is nested within another block definitio
 ```csharp
 System.Boolean IsNested()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if nested within another block definition, false if not
+
+## Availability
+
+SOLIDWORKS 2024 SP1 and later

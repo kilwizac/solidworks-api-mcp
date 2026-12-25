@@ -1,35 +1,120 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDisplayDimension",
-    "inherits": null,
-    "description": "Represents instances of dimensions displayed in\nparts\n,\nassemblies\n,\ndrawings\nand\nsensors\n.",
-    "member_count": 141,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "AddDisplayEnt",
-      "AddDisplayText",
-      "AlignToEdge",
-      "ArcExtensionLineOrOppositeSide",
-      "ArrowSide",
-      "AutoJogOrdinate",
-      "CenterText",
-      "ChamferPrecision"
-    ]
-  },
-  "title": "IDisplayDimension",
-  "description": "Represents instances of dimensions displayed in\nparts\n,\nassemblies\n,\ndrawings\nand\nsensors\n.",
-  "common_members": [
-    "AddDisplayEnt",
-    "AddDisplayText",
-    "AlignToEdge",
-    "ArcExtensionLineOrOppositeSide",
-    "ArrowSide",
-    "AutoJogOrdinate",
-    "CenterText",
-    "ChamferPrecision"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDisplayDimension",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IDisplayDimension",
+ "description": "Represents instances of dimensions displayed in parts, assemblies, drawings and sensors.",
+ "remarks": "You can display a SOLIDWORKS dimension more than once. For example, you can bring the base-extrude dimension into three different views on a drawing. These three dimensions are referred to as display dimensions and are represented by the DisplayDimension object in the SOLIDWORKS API. The original base-extrude dimension is represented by the Dimension object in the SOLIDWORKS API.\n\nSOLIDWORKS stores many of the properties associated with a dimension with the underlying Dimension object. For example, you must get the Dimension object using IDisplayDimension::GetDimension to access or modify the underlying dimension value.",
+ "examples": [
+  {
+   "title": "Get Chamfer Display Dimension (C#)",
+   "href": "Get_Chamfer_Display_Dimension_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Chamfer Display Dimension (VB.NET)",
+   "href": "Get_Chamfer_Display_Dimension_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Chamfer Display Dimension (VBA)",
+   "href": "Get_Chamfer_Display_Dimension_Example_VB.htm"
+  },
+  {
+   "title": "Get and Set Sensor (C#)",
+   "href": "Get_and_Set_Sensor_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Set Sensor (VB.NET)",
+   "href": "Get_and_Set_Sensor_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Sensor (VBA)",
+   "href": "Get_and_Set_Sensor_Example_VB.htm"
+  },
+  {
+   "title": "Get DimXpert Display Dimensions and Feature (C#)",
+   "href": "Get_DimXpert_Display_Dimensions_and_Feature_Example_CSharp.htm"
+  },
+  {
+   "title": "Get DimXpert Display Dimensions and Feature (VB.NET)",
+   "href": "Get_DimXpert_Display_Dimensions_and_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Get DimXpert Display Dimensions and Feature (VBA)",
+   "href": "Get_DimXpert_Display_Dimensions_and_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Set Properties of Angular Running Dimension (VBA)",
+   "href": "Set_Properties_of_Angular_Running_Dimension_Example_VB.htm"
+  },
+  {
+   "title": "Set Properties of Angular Running Dimension (VB.NET)",
+   "href": "Set_Properties_of_Angular_Running_Dimension_Example_VBNET.htm"
+  },
+  {
+   "title": "Set Properties of Angular Running Dimension (C#)",
+   "href": "Set_Properties_of_Angular_Running_Dimension_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ICalloutVariable",
+  "IDimensionTolerance"
+ ],
+ "accessors": [
+  "IAnnotation.GetSpecificAnnotation",
+  "IAnnotation.IGetSpecificAnnotation",
+  "IDisplayDimension.GetNext5",
+  "IDrawingDoc.AddChamferDim",
+  "IDrawingDoc.IAddChamferDim",
+  "IDrawingDoc.AddHoleCallout2",
+  "IDrawingDoc.IAddHoleCallout2",
+  "IDrawingDoc.CreateAngDim4",
+  "IDrawingDoc.ICreateAngDim4",
+  "IDrawingDoc.CreateDiamDim4",
+  "IDrawingDoc.ICreateDiamDim4",
+  "IDrawingDoc.ICreateLinearDim4",
+  "IDrawingDoc.CreateOrdinateDim4",
+  "IDrawingDoc.ICreateOrdinateDim4",
+  "IEnumDisplayDimensions.Next",
+  "IFeature.EnumDisplayDimensions",
+  "IFeature.GetDisplayDimension",
+  "IFeature.GetFirstDisplayDimension",
+  "IFeature.GetNextDisplayDimension",
+  "ILinearPatternFeatureData.D1EndReference",
+  "ILinearPatternFeatureData.D1Axis",
+  "ILinearPatternFeatureData.D2Axis",
+  "ILocalLinearPatternFeatureData.D1Axis",
+  "ILocalLinearPatternFeatureData.D2Axis",
+  "IMacroFeatureData.GetDisplayDimensions",
+  "IMacroFeatureData.IGetDisplayDimensions",
+  "IMate2.DisplayDimension2",
+  "IModelDoc2.AddDiameterDimension2",
+  "IModelDoc2.IAddDiameterDimension2",
+  "IModelDoc2.AddHorizontalDimension2",
+  "IModelDoc2.IAddHorizontalDimension2",
+  "IModelDoc2.AddRadialDimension2",
+  "IModelDoc2.IAddRadialDimension2",
+  "IModelDoc2.AddVerticalDimension2",
+  "IModelDoc2.IAddVerticalDimension2",
+  "IModelDocExtension.AddDimension",
+  "IModelDocExtension.AddPathLengthDim",
+  "IModelDocExtension.AddSpecificDimension",
+  "IModelDocExtension.AddSymmetricDimension",
+  "IModelDocExtension.InsertChainDimensions",
+  "ISketchBlockDefinition.GetDisplayDimensions",
+  "ISketchBlockDefinition.IGetDisplayDimensions",
+  "ISketchManager.AddAlongXDimension",
+  "ISketchManager.AddAlongYDimension",
+  "ISketchManager.AddAlongZDimension",
+  "ISketchRelation.GetDisplayDimension",
+  "IView.GetFirstDisplayDimension5",
+  "IView.GetDisplayDimensions",
+  "IView.IGetDisplayDimensions"
+ ]
 }

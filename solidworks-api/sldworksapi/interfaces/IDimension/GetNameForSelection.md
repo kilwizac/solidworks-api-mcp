@@ -3,25 +3,10 @@ type: method
 interface: IDimension
 member: GetNameForSelection
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-  - selections
-related:
-  - IDisplayDimension.GetNameForSelection
-keywords:
-  - dimension
-  - see
-  - also
-  - idimension
-  - name
-  - getnameforselection
-  - selection
-  - string
+since_version: 2009 SP0
+categories: [dimensions, documents, selections]
 ---
 
 # IDimension.GetNameForSelection
@@ -33,13 +18,14 @@ Gets the name of the selected dimension needed by IModelDocExtension::SelectByID
 ```csharp
 System.String GetNameForSelection()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of selected dimension
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

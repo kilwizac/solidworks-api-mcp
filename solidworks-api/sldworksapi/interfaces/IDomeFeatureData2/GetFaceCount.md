@@ -3,30 +3,10 @@ type: method
 interface: IDomeFeatureData2
 member: GetFaceCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IDomeFeatureData2.Faces
-  - IDomeFeatureData2.ISetFaces
-keywords:
-  - getfacecount
-  - idomefeaturedata2
-  - dome
-  - feature
-  - data2
-  - face
-  - count
-  - int32
-  - create
-  - modify
-  - vb
-  - net
-  - vba
+since_version: 2007 SP0
+categories: [features, geometry]
 ---
 
 # IDomeFeatureData2.GetFaceCount
@@ -38,9 +18,6 @@ Gets the number of planar and non-planar faces of this dome feature.
 ```csharp
 System.Int32 GetFaceCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,17 +25,19 @@ Number of planar and non-planar faces
 
 ## Remarks
 
-Call this method before calling
-IDomeFeatureData2::IGetFaces
-.
+Call this method before calling IDomeFeatureData2::IGetFaces.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Create and Modify Dome Feature (C#) (Create_and_Modify_Dome_Feature_Example_CSharp.htm)
-- Create and Modify Dome Feature (VB.NET) (Create_and_Modify_Dome_Feature_Example_VBNET.htm)
-- Create and Modify Dome Feature (VBA) (Create_and_Modify_Dome_Feature_Example_VB.htm)
+- [Create and Modify Dome Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Dome_Feature_Example_CSharp.htm)
+- [Create and Modify Dome Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Dome_Feature_Example_VBNET.htm)
+- [Create and Modify Dome Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Modify_Dome_Feature_Example_VB.htm)
 
 ## See Also
 
-- `IDomeFeatureData2.Faces`
 - `IDomeFeatureData2.ISetFaces`
+- `IDomeFeatureData2.Faces`

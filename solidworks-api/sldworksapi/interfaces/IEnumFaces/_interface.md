@@ -1,30 +1,12 @@
 ---
 type: interface
 interface: IEnumFaces
-inherits: null
-description: Obsolete. Superseded by
-IEnumFaces2
-.
-member_count: 4
 docset: sldworksapi
-categories:
-  - geometry
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: true
+since_version: unknown
+categories: [geometry]
 ---
 
 # IEnumFaces
 
-Obsolete. Superseded by
-IEnumFaces2
-.
-
-## Common Members
-
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+Obsolete. Superseded by IEnumFaces2.

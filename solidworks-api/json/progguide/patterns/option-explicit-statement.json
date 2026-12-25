@@ -1,0 +1,15 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Option Explicit Statement",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Option Explicit Statement",
+ "body": "Including the Option Explicit statement at the beginning of a Visual Basic for Applications (VBA) program forces you to declare variables before they are used and assists in detecting errors in your code.\n\n## Example\n\n'------------------------------------------------------------------------------\n' In the following example, the Option Explicit statement forces you to declare\n' swApp and retVal. Additionally, early binding is used when declaring swApp.\n'------------------------------------------------------------------------------\n\nOption Explicit\n\nDim swApp As SldWorks.SldWorks\n\nDim retVal As Long\n\nSub main()\n\nSet swApp = Application.SldWorks\n\nretVal = swApp.CopyDocument(\"d:\\samples\\hotrod.sldprt\", \"c:\\temp\\hotrod.sldprt\", \"\", \"\", swMoveCopyOptionsOverwriteExistingDocs)\n\nDebug.Print retVal\n\nEnd Sub",
+ "members": [],
+ "related": [
+  "Early and Late Binding"
+ ]
+}

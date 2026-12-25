@@ -3,23 +3,11 @@ type: property
 interface: IWrapSketchFeatureData
 member: Thickness
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - thickness
-  - iwrapsketchfeaturedata
-  - wrap
-  - sketch
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2005 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # IWrapSketchFeatureData.Thickness
@@ -31,9 +19,6 @@ Gets or sets the thickness of this wrap feature.
 ```csharp
 System.Double Thickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,10 +26,12 @@ Thickness
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- IWrapSketchFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWrapSketchFeatureData)
+- [IWrapSketchFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IWrapSketchFeatureData.html)

@@ -3,23 +3,10 @@ type: property
 interface: ISwOLEObject
 member: BufferSize
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISwOLEObject.Buffer
-keywords:
-  - buffersize
-  - iswoleobject
-  - sw
-  - ole
-  - object
-  - buffer
-  - size
-  - int32
+since_version: 2006 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -32,9 +19,6 @@ Gets the size of the OLE object data.
 ```csharp
 System.Int32 BufferSize {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,13 +26,15 @@ Size of the OLE object data
 
 ## Remarks
 
-Call this method before calling
-ISwOLEObject::IGetBuffer
-to get the size of the array for that method.
+Call this method before calling ISwOLEObject::IGetBuffer to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## Examples
 
-- ISwOLEObject (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwOLEObject)
+- [ISwOLEObject](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwOLEObject.html)
 
 ## See Also
 

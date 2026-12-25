@@ -1,15 +1,32 @@
 ---
-type: interface
+type: event
 interface: DDrawingDocEvents_DynamicHighlightNotifyEventHandler
-inherits: null
-description: Post-notifies the application when dynamic highlighting of the selected object changes from on to off, and vice versa.
-member_count: 0
 docset: sldworksapi
-categories:
-  - drawings
-common_members: []
+deprecated: false
+since_version: 2005 SP0
+categories: [drawings]
 ---
 
 # DDrawingDocEvents_DynamicHighlightNotifyEventHandler
 
 Post-notifies the application when dynamic highlighting of the selected object changes from on to off, and vice versa.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DDrawingDocEvents_DynamicHighlightNotifyEventHandler(System.Boolean bHighlightState)
+```
+
+## Parameters
+
+- `bHighlightState` (System.Boolean): True if highlighting is on, false if it is off
+
+## Remarks
+
+To send this notification, specify -1 for the index for any of the ISelectionMgr methods. See Example.
+
+If developing a C++ application, use swDrawingDynamicHighlightNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

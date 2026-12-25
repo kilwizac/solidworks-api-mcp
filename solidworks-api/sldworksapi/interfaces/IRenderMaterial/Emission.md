@@ -3,20 +3,11 @@ type: property
 interface: IRenderMaterial
 member: Emission
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - emission
-  - irendermaterial
-  - render
-  - material
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.Emission
@@ -28,10 +19,11 @@ Gets or sets how much light is projected from the appearance.
 ```csharp
 System.Double Emission {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Amount of kadov_tag{{<spaces>}} kadov_tag{{</spaces>}} light projected from the appearance
+Amount of light projected from the appearance
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

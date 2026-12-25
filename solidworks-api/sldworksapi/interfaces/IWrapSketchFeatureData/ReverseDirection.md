@@ -3,25 +3,11 @@ type: property
 interface: IWrapSketchFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - reversedirection
-  - iwrapsketchfeaturedata
-  - wrap
-  - sketch
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # IWrapSketchFeatureData.ReverseDirection
@@ -33,9 +19,6 @@ Gets or sets whether or not to reverse the direction of the wrap feature.
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,10 +26,12 @@ TRUE to reverse direction, FALSE to not
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- IWrapSketchFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWrapSketchFeatureData)
+- [IWrapSketchFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IWrapSketchFeatureData.html)

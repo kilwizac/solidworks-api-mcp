@@ -1,31 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IBomTableSortData",
-    "inherits": null,
-    "description": "Allows access to the sort data of an\nIBomTableAnnotation\n.",
-    "member_count": 6,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "Ascending",
-      "ColumnIndex",
-      "DoNotChangeItemNumber",
-      "ItemGroups",
-      "SaveCurrentSortParameters",
-      "SortMethod"
-    ]
-  },
-  "title": "IBomTableSortData",
-  "description": "Allows access to the sort data of an\nIBomTableAnnotation\n.",
-  "common_members": [
-    "Ascending",
-    "ColumnIndex",
-    "DoNotChangeItemNumber",
-    "ItemGroups",
-    "SaveCurrentSortParameters",
-    "SortMethod"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IBomTableSortData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IBomTableSortData",
+ "description": "Allows access to the sort data of an IBomTableAnnotation.",
+ "remarks": "See Sorting Tables for more information.",
+ "examples": [
+  {
+   "title": "Sort Table (VBA)",
+   "href": "Sort_Table_Example_VB.htm"
+  },
+  {
+   "title": "Sort Table (VB.NET)",
+   "href": "Sort_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Sort Table (C#)",
+   "href": "Sort_Table_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IBomTableAnnotation.GetBomTableSortData"
+ ]
 }

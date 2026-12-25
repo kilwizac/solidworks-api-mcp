@@ -3,27 +3,10 @@ type: property
 interface: IDisplayDimension
 member: IsLinked
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.GetLinkedText
-  - IDisplayDimension.SetLinkedText
-  - IDisplayDimension.Unlink
-keywords:
-  - link
-  - dimensions
-  - islinked
-  - idisplaydimension
-  - display
-  - dimension
-  - linked
-  - boolean
-  - unlink
-  - vba
+since_version: 2003 SP2
+categories: [dimensions]
 readonly: true
 ---
 
@@ -36,17 +19,18 @@ Gets whether the dimension has text linked to it.
 ```csharp
 System.Boolean IsLinked {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the text is linked to the dimension, false if not
 
+## Availability
+
+SOLIDWORKS 2003 SP2 and later
+
 ## Examples
 
-- Unlink Dimensions (VBA) (Unlink_Dimensions_Example_VB.htm)
+- [Unlink Dimensions (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Unlink_Dimensions_Example_VB.htm)
 
 ## See Also
 

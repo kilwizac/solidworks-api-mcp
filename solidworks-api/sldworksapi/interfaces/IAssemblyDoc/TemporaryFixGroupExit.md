@@ -3,38 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: TemporaryFixGroupExit
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related:
-  - IAssemblyDoc.FixComponent
-  - IAssemblyDoc.UnfixComponent
-  - IComponent2.IsFixed
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - float
-  - ungroup
-  - temporaryfixgroupexit
-  - iassemblydoc
-  - assembly
-  - doc
-  - temporary
-  - fix
-  - group
-  - exit
-  - void
-  - temporarily
-  - vb
-  - net
-  - vba
+since_version: 2016 SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.TemporaryFixGroupExit
@@ -46,28 +18,23 @@ Changes components that were temporarily fixed or grouped back to floating or un
 ```csharp
 void TemporaryFixGroupExit()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-To temporarily change floating or ungrouped components to fixed or grouped, call
-IAssemblyDoc::TemporaryFixGroup
-.
+To temporarily change floating or ungrouped components to fixed or grouped, call IAssemblyDoc::TemporaryFixGroup.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- Temporarily Fix and Group Components (C#) (Temporarily_Fix_and_Group_Components_Example_CSharp.htm)
-- Temporarily Fix and Group Components (VB.NET) (Temporarily_Fix_and_Group_Components_Example_VBNET.htm)
-- Temporarily Fix and Group Components (VBA) (Temporarily_Fix_and_Group_Components_Example_VB.htm)
+- [Temporarily Fix and Group Components (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Temporarily_Fix_and_Group_Components_Example_CSharp.htm)
+- [Temporarily Fix and Group Components (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Temporarily_Fix_and_Group_Components_Example_VBNET.htm)
+- [Temporarily Fix and Group Components (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Temporarily_Fix_and_Group_Components_Example_VB.htm)
 
 ## See Also
 
+- `IComponent2.IsFixed`
 - `IAssemblyDoc.FixComponent`
 - `IAssemblyDoc.UnfixComponent`
-- `IComponent2.IsFixed`

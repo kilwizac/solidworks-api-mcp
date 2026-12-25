@@ -3,26 +3,10 @@ type: method
 interface: IRenamedDocumentReferences
 member: Search
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - search
-  - irenameddocumentreferences
-  - renamed
-  - document
-  - references
-  - void
-  - rename
-  - component
-  - update
-  - vb
-  - net
-  - vba
+since_version: 2016 SP0
+categories: [ui]
 ---
 
 # IRenamedDocumentReferences.Search
@@ -34,22 +18,17 @@ Searches for documents whose references to update.
 ```csharp
 void Search()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-This method is only available if
-IRenamedDocumentReferences::UpdateWhereUsedReferences
-is true.
+This method is only available if IRenamedDocumentReferences::UpdateWhereUsedReferences is true.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- Rename Component and Update References (C#) (Rename_Component_and_Update_References_Example_CSharp.htm)
-- Rename Component and Update References (VB.NET) (Rename_Component_and_Update_References_Example_VBNET.htm)
-- Rename Component and Update References (VBA) (Rename_Component_and_Update_References_Example_VB.htm)
+- [Rename Component and Update References (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Rename_Component_and_Update_References_Example_CSharp.htm)
+- [Rename Component and Update References (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Rename_Component_and_Update_References_Example_VBNET.htm)
+- [Rename Component and Update References (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Rename_Component_and_Update_References_Example_VB.htm)

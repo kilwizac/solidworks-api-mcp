@@ -3,21 +3,10 @@ type: method
 interface: IGtol
 member: GetPTZHeight
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.SetPTZHeight
-keywords:
-  - getptzheight
-  - igtol
-  - gtol
-  - ptz
-  - height
-  - string
+categories: [dimensions]
 ---
 
 # IGtol.GetPTZHeight
@@ -29,13 +18,10 @@ Obsolete. Superseded by IGtol::GetPTZHeight2.
 ```csharp
 System.String GetPTZHeight()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Height of the projected tolerance zone (see Remarks )
+Height of the projected tolerance zone (see Remarks)
 
 ## Remarks
 

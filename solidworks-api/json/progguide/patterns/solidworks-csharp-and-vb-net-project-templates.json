@@ -1,0 +1,17 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "SOLIDWORKS C# and VB.NET Add-in Templates",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "SOLIDWORKS C# and VB.NET Add-in Templates",
+ "body": "This topic describes how to use the SOLIDWORKS C# Add-in Template or the SOLIDWORKS VB.NET Add-in Template to create an add-in using Microsoft Visual Studio.\n\nAfter installing the SOLIDWORKS API SDK:\n- Open Microsoft Visual Studio.\n- Click File > New > Project.\n- In the right panel of the Create a new project dialog, select:\n  - C# in the first drop-down. Then scroll the list to find and select SwCSharpAddin.\n\nor\n\n  - Visual Basic in the first drop-down. Then scroll the list to find and select SwVBAddin.\n- Click Next.\n- Modify the Project name, Location, and Solution name fields.\n- Click Create.\n- Open Solution Explorer in Visual Studio.\n- Double-click SwAddin.* to open it.\n- Notice that SwAddin uses or imports SolidWorksTools. The SOLIDWORKS API SDK installs SolidWorksTools.dll in install_dir. The template adds this DLL to the reference list of your add-in project. The DLL must be redistributed with your add-in application. Currently this DLL contains the SOLIDWORKS bitmap handler class, BitmapHandler, which is based on the SOLIDWORKS CommandManager. Use either the Microsoft Visual Studio Object Browser or Intellisense to see its members.",
+ "members": [],
+ "related": [
+  "Getting Started: Overview",
+  "SOLIDWORKS C# Add-in Template",
+  "SOLIDWORKS VB.NET Add-In Template"
+ ]
+}

@@ -3,36 +3,10 @@ type: method
 interface: IBomTableAnnotation
 member: Dissolve
 returns: System.Boolean
-parameters:
-  -
-    name: RowIndex
-    type: System.Int32
-    description: 1-based row index of the subassembly or weldment to dissolve
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IBomTableAnnotation.Collapse
-  - IBomTableAnnotation.Expand
-  - IBomTableAnnotation.RestoreRestructuredComponents
-keywords:
-  - bill
-  - materials
-  - dissolve
-  - ibomtableannotation
-  - bom
-  - table
-  - annotation
-  - row
-  - index
-  - int32
-  - boolean
-  - subassembly
-  - vba
-  - vb
-  - net
+since_version: 2012 SP5
+categories: [dimensions]
 ---
 
 # IBomTableAnnotation.Dissolve
@@ -42,11 +16,9 @@ Dissolves into individual components the subassembly or weldment at the specifie
 ## Signature
 
 ```csharp
-System.Boolean Dissolve( 
-   System.Int32
-RowIndex
-)
+System.Boolean Dissolve(System.Int32 RowIndex)
 ```
+
 ## Parameters
 
 - `RowIndex` (System.Int32): 1-based row index of the subassembly or weldment to dissolve
@@ -55,14 +27,18 @@ RowIndex
 
 True if the subassembly or weldment is dissolved, false if not
 
+## Availability
+
+SOLIDWORKS 2012 SP5 and later
+
 ## Examples
 
-- Dissolve Subassembly in a BOM Table (VBA) (Dissolve_Subassembly_in_a_BOM_Table_Example_VB.htm)
-- Dissolve Subassembly in a BOM Table (VB.NET) (Dissolve_Subassembly_in_a_BOM_Table_Example_VBNET.htm)
-- Dissolve Subassembly in a BOM Table (C#) (Dissolve_Subassembly_in_a_BOM_Table_Example_CSharp.htm)
+- [Dissolve Subassembly in a BOM Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Dissolve_Subassembly_in_a_BOM_Table_Example_VB.htm)
+- [Dissolve Subassembly in a BOM Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Dissolve_Subassembly_in_a_BOM_Table_Example_VBNET.htm)
+- [Dissolve Subassembly in a BOM Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Dissolve_Subassembly_in_a_BOM_Table_Example_CSharp.htm)
 
 ## See Also
 
+- `IBomTableAnnotation.RestoreRestructuredComponents`
 - `IBomTableAnnotation.Collapse`
 - `IBomTableAnnotation.Expand`
-- `IBomTableAnnotation.RestoreRestructuredComponents`

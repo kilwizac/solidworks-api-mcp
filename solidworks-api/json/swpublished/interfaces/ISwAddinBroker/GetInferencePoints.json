@@ -1,0 +1,53 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwAddinBroker",
+  "member": "GetInferencePoints",
+  "returns": "void",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwAddinBroker.GetInferencePoints",
+ "description": "Gets one or more inference points from an add-in.",
+ "signature": "void GetInferencePoints(System.Object pDoc, System.Int32 SelPosX, System.Int32 SelPosY, System.Double Tolerance, System.Int32 Option, out System.Object InferPoints)",
+ "parameters": [
+  {
+   "name": "pDoc",
+   "type": "System.Object",
+   "description": "SOLIDWORKS document"
+  },
+  {
+   "name": "SelPosX",
+   "type": "System.Int32",
+   "description": "x coordinate in screen space"
+  },
+  {
+   "name": "SelPosY",
+   "type": "System.Int32",
+   "description": "y coordinate in screen space"
+  },
+  {
+   "name": "Tolerance",
+   "type": "System.Double",
+   "description": "Distance within model space that inference points can exist"
+  },
+  {
+   "name": "Option",
+   "type": "System.Int32",
+   "description": "Options as defined in swPointInferenceBrokerOption_e"
+  },
+  {
+   "name": "InferPoints",
+   "type": "System.Object",
+   "description": "Array of doubles; each inference point returns its x,y,z coordinates"
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
+}

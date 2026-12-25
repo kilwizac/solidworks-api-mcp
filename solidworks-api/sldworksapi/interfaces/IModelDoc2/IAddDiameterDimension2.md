@@ -3,52 +3,10 @@ type: method
 interface: IModelDoc2
 member: IAddDiameterDimension2
 returns: DisplayDimension
-parameters:
-  -
-    name: X
-    type: System.Double
-    description: X location for the dimension
-  -
-    name: Y
-    type: System.Double
-    description: Y location for the dimension
-  -
-    name: Z
-    type: System.Double
-    description: Z location for the dimension
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - dimensions
-  - documents
-  - ui
-related:
-  - IModelDoc2.AddDiameterDimension2
-  - IModelDoc2.AddDimension2
-  - IModelDoc2.AddHorizontalDimension2
-  - IModelDoc2.AddRadialDimension2
-  - IModelDoc2.AddVerticalDimension2
-  - IModelDoc2.IAddDimension2
-  - IModelDoc2.IAddHorizontalDimension2
-  - IModelDoc2.IAddRadialDimension2
-  - IModelDoc2.IAddVerticalDimension2
-  - IModelDocExtension.AddSymmetricDimension
-keywords:
-  - diameter
-  - dimension
-  - see
-  - also
-  - idimension
-  - add
-  - iadddiameterdimension2
-  - imodeldoc2
-  - model
-  - doc2
-  - dimension2
-  - double
-  - display
+since_version: 2001Plus SP0
+categories: [core, dimensions, documents, ui]
 ---
 
 # IModelDoc2.IAddDiameterDimension2
@@ -58,17 +16,9 @@ Adds a diameter dimension at the specified location for the selected item.
 ## Signature
 
 ```csharp
-DisplayDimension IAddDiameterDimension2( 
-   System.Double
-X
-,
-   System.Double
-Y
-,
-   System.Double
-Z
-)
+DisplayDimension IAddDiameterDimension2(System.Double X, System.Double Y, System.Double Z)
 ```
+
 ## Parameters
 
 - `X` (System.Double): X location for the dimension
@@ -79,10 +29,13 @@ Z
 
 Newly created diameter dimension
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
 - `IModelDoc2.AddDiameterDimension2`
-- `IModelDoc2.AddDimension2`
 - `IModelDoc2.AddHorizontalDimension2`
 - `IModelDoc2.AddRadialDimension2`
 - `IModelDoc2.AddVerticalDimension2`
@@ -90,4 +43,5 @@ Newly created diameter dimension
 - `IModelDoc2.IAddHorizontalDimension2`
 - `IModelDoc2.IAddRadialDimension2`
 - `IModelDoc2.IAddVerticalDimension2`
+- `IModelDoc2.AddDimension2`
 - `IModelDocExtension.AddSymmetricDimension`

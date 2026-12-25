@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSeedAlignmentReferencePoint_e
-description: Types of reference points for aligning rotated pattern instances to the seed instance in linear component patterns.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSeedAlignmentReferencePoint_e

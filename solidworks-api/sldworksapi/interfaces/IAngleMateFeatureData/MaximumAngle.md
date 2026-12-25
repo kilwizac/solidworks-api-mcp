@@ -3,25 +3,11 @@ type: property
 interface: IAngleMateFeatureData
 member: MaximumAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related:
-  - IAngleMateFeatureData.Angle
-keywords:
-  - maximumangle
-  - ianglematefeaturedata
-  - angle
-  - mate
-  - feature
-  - data
-  - maximum
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IAngleMateFeatureData.MaximumAngle
@@ -33,9 +19,6 @@ Gets or sets the maximum angle of this limit angle mate.
 ```csharp
 System.Double MaximumAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,13 +26,15 @@ Maximum angle in radians
 
 ## Remarks
 
-This property is valid only if
-IAngleMateFeatureData::IsAdvancedMate
-is set to true.
+This property is valid only if IAngleMateFeatureData::IsAdvancedMate is set to true.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IAngleMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAngleMateFeatureData)
+- [IAngleMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAngleMateFeatureData.html)
 
 ## See Also
 

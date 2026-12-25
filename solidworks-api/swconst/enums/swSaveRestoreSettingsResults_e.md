@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSaveRestoreSettingsResults_e
-description: Return values for saving and restoring SOLIDWORKS settings.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSaveRestoreSettingsResults_e

@@ -3,19 +3,10 @@ type: property
 interface: ITriadManipulator
 member: Cursor
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - cursor
-  - itriadmanipulator
-  - triad
-  - manipulator
-  - int32
+since_version: 2005 SP0
+categories: [ui]
 readonly: false
 ---
 
@@ -28,10 +19,11 @@ Sets the cursor to use when the pointer is over the triad manipulator.
 ```csharp
 System.Int32 Cursor {set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Cursor to use as defined by swManipulatorCursor_e
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

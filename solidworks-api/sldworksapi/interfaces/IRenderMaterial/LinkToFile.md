@@ -3,23 +3,11 @@ type: property
 interface: IRenderMaterial
 member: LinkToFile
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-  - ui
-related: []
-keywords:
-  - linktofile
-  - irendermaterial
-  - render
-  - material
-  - link
-  - file
-  - boolean
-readonly: null
+since_version: 2008 SP0
+categories: [file-io, ui]
+readonly: false
 ---
 
 # IRenderMaterial.LinkToFile
@@ -31,10 +19,11 @@ Gets or sets whether to link instances of the appearance to an appearance file (
 ```csharp
 System.Boolean LinkToFile {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to link instances of the appearance to an appearance file ( .p2m ), false to not
+True to link instances of the appearance to an appearance file (.p2m), false to not
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

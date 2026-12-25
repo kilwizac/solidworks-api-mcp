@@ -3,44 +3,10 @@ type: method
 interface: ISldWorks
 member: GetCurrentMacroPathName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.GetCurrentMacroPathFolder
-  - ISldWorks.GetCurrentWorkingDirectory
-  - ISldWorks.GetMacroMethods
-  - ISldWorks.RunMacro
-keywords:
-  - macros
-  - path
-  - solidworks
-  - macro
-  - getcurrentmacropathname
-  - isldworks
-  - sld
-  - works
-  - current
-  - name
-  - string
-  - create
-  - feature
-  - subfeature
-  - vba
-  - import
-  - models
-  - solids
-  - copy
-  - document
-  - its
-  - dependencies
-  - vb
-  - net
+since_version: 2006 SP1
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.GetCurrentMacroPathName
@@ -52,25 +18,26 @@ Gets the path name for the macro currently running.
 ```csharp
 System.String GetCurrentMacroPathName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Path name for the macro currently running
 
+## Availability
+
+SOLIDWORKS 2006 SP1 and later
+
 ## Examples
 
-- Create Macro Feature Subfeature (VBA) (Create_Macro_Feature_Subfeature_Example_VB.htm)
-- Import Models As Solids (VBA) (Import_Models_as_Solids_Example_VB.htm)
-- Copy Document and Its Dependencies (VBA) (Copy_Document_and_Its_Dependencies_Example_VB.htm)
-- Copy Document and Its Dependencies (VB.NET) (Copy_Document_and_Its_Dependencies_Example_VBNET.htm)
-- Copy Document and Its Dependencies (C#) (Copy_Document_and_Its_Dependencies_Example_CSharp.htm)
+- [Create Macro Feature Subfeature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Macro_Feature_Subfeature_Example_VB.htm)
+- [Import Models As Solids (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Import_Models_as_Solids_Example_VB.htm)
+- [Copy Document and Its Dependencies (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Copy_Document_and_Its_Dependencies_Example_VB.htm)
+- [Copy Document and Its Dependencies (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Copy_Document_and_Its_Dependencies_Example_VBNET.htm)
+- [Copy Document and Its Dependencies (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Copy_Document_and_Its_Dependencies_Example_CSharp.htm)
 
 ## See Also
 
 - `ISldWorks.GetCurrentMacroPathFolder`
 - `ISldWorks.GetCurrentWorkingDirectory`
-- `ISldWorks.GetMacroMethods`
 - `ISldWorks.RunMacro`
+- `ISldWorks.GetMacroMethods`

@@ -1,30 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISimulation",
-    "member": "Animation",
-    "returns": "Animation",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [],
-    "keywords": [
-      "animation",
-      "isimulation",
-      "simulation"
-    ],
-    "readonly": true
-  },
-  "title": "ISimulation.Animation",
-  "description": "Obsolete. Not superseded.",
-  "signature": "Animation Animation {get;}",
-  "parameters": [],
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISimulation",
+  "member": "Animation",
   "returns": "Animation",
-  "remarks": "To...\nThen..\n.\nGet the duration of an animation\nUse\nIAnimation::Duration\nafter using this property\nPlay the animation\nUse\nIAnimation::Play\nafter using this property\nDisplay the\nAnimation Controller\npop-up toolbar\nUse\nISimulation::PlayAnimation\ninstead of using this property\nNOTE:\nUse only the following IAnimation property and method with ISimulation::Animation: IAnimation::Duration and IAnimation::PlayAnimation. The other IAnimation properties and methods do nothing with an IAnimation object returned by ISimlulation::Animation because they expect an animation to be playing. Use\nISimluation::IsAnimationPlaying\nto determine whether an animation is playing.",
-  "examples": [],
-  "related": []
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2006 SP0",
+  "categories": [
+   "documents"
+  ],
+  "readonly": true
+ },
+ "title": "ISimulation.Animation",
+ "description": "Obsolete. Not superseded.",
+ "signature": "Animation Animation {get;}",
+ "parameters": [],
+ "returns": "Animation",
+ "remarks": "| To... | Then... |\n|---|---|\n| Get the duration of an animation | Use IAnimation::Duration after using this property |\n| Play the animation | Use IAnimation::Play after using this property |\n| Display the Animation Controller pop-up toolbar | Use ISimulation::PlayAnimation instead of using this property |\n\nNOTE: Use only the following IAnimation property and method with ISimulation::Animation: IAnimation::Duration and IAnimation::PlayAnimation. The other IAnimation properties and methods do nothing with an IAnimation object returned by ISimlulation::Animation because they expect an animation to be playing. Use ISimluation::IsAnimationPlaying to determine whether an animation is playing.",
+ "examples": [],
+ "related": []
 }

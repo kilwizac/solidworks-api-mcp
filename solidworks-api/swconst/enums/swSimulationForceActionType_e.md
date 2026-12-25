@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSimulationForceActionType_e
-description: Simulation force action types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSimulationForceActionType_e

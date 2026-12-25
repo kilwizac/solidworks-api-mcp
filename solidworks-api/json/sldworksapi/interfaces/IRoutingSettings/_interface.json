@@ -1,35 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRoutingSettings",
-    "inherits": null,
-    "description": "Allows access to various routing settings including those specified in\nTools > Options > System Options > Routing\n.",
-    "member_count": 13,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "GetFromToListHeaderDefinitions",
-      "GetRoutingUserPreferenceDoubleValue",
-      "GetRoutingUserPreferenceIntegerValue",
-      "GetRoutingUserPreferenceStringValue",
-      "GetRoutingUserPreferenceToggle",
-      "LoadDefaultRoutingSettings",
-      "LoadRoutingSettingsFromFile",
-      "SaveRoutingSettingsToFile"
-    ]
-  },
-  "title": "IRoutingSettings",
-  "description": "Allows access to various routing settings including those specified in\nTools > Options > System Options > Routing\n.",
-  "common_members": [
-    "GetFromToListHeaderDefinitions",
-    "GetRoutingUserPreferenceDoubleValue",
-    "GetRoutingUserPreferenceIntegerValue",
-    "GetRoutingUserPreferenceStringValue",
-    "GetRoutingUserPreferenceToggle",
-    "LoadDefaultRoutingSettings",
-    "LoadRoutingSettingsFromFile",
-    "SaveRoutingSettingsToFile"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRoutingSettings",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IRoutingSettings",
+ "description": "Allows access to various routing settings including those specified in Tools > Options > System Options > Routing.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get and Save Routing Settings (VBA)",
+   "href": "Get_and_Save_Routing_Settings_Example_VB.htm"
+  },
+  {
+   "title": "Get and Save Routing Settings (VB.NET)",
+   "href": "Get_and_Save_Routing_Settings_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Save Routing Settings (C#)",
+   "href": "Get_and_Save_Routing_Settings_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ISldWorks.GetRoutingSettings"
+ ]
 }

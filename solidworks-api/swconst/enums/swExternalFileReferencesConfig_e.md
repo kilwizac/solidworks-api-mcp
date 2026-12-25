@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swExternalFileReferencesConfig_e
-description: External file references configurations options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swExternalFileReferencesConfig_e

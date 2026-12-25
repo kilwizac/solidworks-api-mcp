@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCornerTreatmentPlanarTrimToolType_e
-description: Structure system corner treatment planar trim tool types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swCornerTreatmentPlanarTrimToolType_e

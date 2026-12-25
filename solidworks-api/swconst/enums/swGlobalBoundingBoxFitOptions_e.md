@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGlobalBoundingBoxFitOptions_e
-description: Global bounding box fit types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swGlobalBoundingBoxFitOptions_e

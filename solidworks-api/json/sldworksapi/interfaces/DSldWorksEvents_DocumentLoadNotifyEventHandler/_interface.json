@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_DocumentLoadNotifyEventHandler",
-    "inherits": null,
-    "description": "Obsolete. Superseded by\nDSldWorksEvetns_DocumentLoadNotify2EventHandler\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_DocumentLoadNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_DocumentLoadNotifyEventHandler",
+ "description": "Obsolete. Superseded by DSldWorksEvetns_DocumentLoadNotify2EventHandler.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_DocumentLoadNotifyEventHandler(System.String docTitle, System.String docPath)",
+ "parameters": [
+  {
+   "name": "docTitle",
+   "type": "System.String",
+   "description": ""
   },
-  "title": "DSldWorksEvents_DocumentLoadNotifyEventHandler",
-  "description": "Obsolete. Superseded by\nDSldWorksEvetns_DocumentLoadNotify2EventHandler\n.",
-  "common_members": []
+  {
+   "name": "docPath",
+   "type": "System.String",
+   "description": ""
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

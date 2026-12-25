@@ -1,17 +1,59 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DMouseEvents_MouseSelectNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the user makes a selection in the model view using the mouse.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "selections"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DMouseEvents_MouseSelectNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "selections"
+  ]
+ },
+ "title": "DMouseEvents_MouseSelectNotifyEventHandler",
+ "description": "Fired when the user makes a selection in the model view using the mouse.",
+ "signature": "public delegate System.Int32 DMouseEvents_MouseSelectNotifyEventHandler(System.Int32 Ix, System.Int32 Iy, System.Double X, System.Double Y, System.Double Z)",
+ "parameters": [
+  {
+   "name": "Ix",
+   "type": "System.Int32",
+   "description": "x coordinate of the pointer in the window space"
   },
-  "title": "DMouseEvents_MouseSelectNotifyEventHandler",
-  "description": "Fired when the user makes a selection in the model view using the mouse.",
-  "common_members": []
+  {
+   "name": "Iy",
+   "type": "System.Int32",
+   "description": "y coordinate of the pointer in the window space"
+  },
+  {
+   "name": "X",
+   "type": "System.Double",
+   "description": "x coordinate of the pointer in world space"
+  },
+  {
+   "name": "Y",
+   "type": "System.Double",
+   "description": "y coordinate of the pointer in world space"
+  },
+  {
+   "name": "Z",
+   "type": "System.Double",
+   "description": "z coordinate of the pointer in world space"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swMouseSelectNotify to register for this notification.",
+ "examples": [
+  {
+   "title": "Run SOLIDWORKS Commands and Synthesize Mouse Events (C#)",
+   "href": "Run_SolidWorks_Commands_and_Synthesize_Mouse_Events_Example_CSharp.htm"
+  },
+  {
+   "title": "Run SOLIDWORKS Commands and Synthesize Mouse Events (VB.NET)",
+   "href": "Run_SolidWorks_Commands_and_Synthesize_Mouse_Events_Example_VBNET.htm"
+  },
+  {
+   "title": "Run SOLIDWORKS Commands and Synthesize Mouse Events (VBA)",
+   "href": "Run_SOLIDWORKS_Commands_and_Synthesize_Mouse_Events_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

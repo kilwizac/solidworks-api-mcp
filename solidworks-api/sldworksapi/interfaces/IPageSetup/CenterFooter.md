@@ -3,39 +3,11 @@ type: property
 interface: IPageSetup
 member: CenterFooter
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IPageSetup.CenterHeader
-  - IPageSetup.FooterTextFormat
-  - IPageSetup.GetHeaderFooterString
-  - IPageSetup.HeaderTextFormat
-  - IPageSetup.LeftFooter
-  - IPageSetup.LeftHeader
-  - IPageSetup.RightFooter
-  - IPageSetup.RightHeader
-  - IPageSetup.SetFooter
-  - IPageSetup.SetHeader
-keywords:
-  - headers
-  - footers
-  - centerfooter
-  - ipagesetup
-  - page
-  - setup
-  - center
-  - footer
-  - string
-  - print
-  - drawing
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2001Plus SP0
+categories: [documents]
+readonly: false
 ---
 
 # IPageSetup.CenterFooter
@@ -47,29 +19,30 @@ Gets or sets the page footer in the center of the page.
 ```csharp
 System.String CenterFooter {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Text for the footer
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Print Drawing (C#) (Print_Drawing_as_High_Quality_Example_CSharp.htm)
-- Print Drawing (VB.NET) (Print_Drawing_as_High_Quality_Example_VBNET.htm)
-- Print Drawing (VBA) (Print_Drawing_as_High_Quality_Example_VB.htm)
+- [Print Drawing (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Print_Drawing_as_High_Quality_Example_CSharp.htm)
+- [Print Drawing (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Print_Drawing_as_High_Quality_Example_VBNET.htm)
+- [Print Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Print_Drawing_as_High_Quality_Example_VB.htm)
 
 ## See Also
 
+- `IPageSetup.GetHeaderFooterString`
+- `IPageSetup.SetFooter`
+- `IPageSetup.SetHeader`
 - `IPageSetup.CenterHeader`
 - `IPageSetup.FooterTextFormat`
-- `IPageSetup.GetHeaderFooterString`
 - `IPageSetup.HeaderTextFormat`
 - `IPageSetup.LeftFooter`
 - `IPageSetup.LeftHeader`
 - `IPageSetup.RightFooter`
 - `IPageSetup.RightHeader`
-- `IPageSetup.SetFooter`
-- `IPageSetup.SetHeader`

@@ -3,27 +3,10 @@ type: property
 interface: IFace2
 member: Check
 returns: FaultEntity
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.Check3
-  - IEdge.Check
-keywords:
-  - check
-  - face
-  - edge
-  - iface2
-  - face2
-  - fault
-  - entity
-  - faces
-  - faults
-  - vba
+since_version: 2004 SP4
+categories: [documents, geometry]
 readonly: true
 ---
 
@@ -36,19 +19,20 @@ Checks whether the face is a valid, and, if not, returns the faults.
 ```csharp
 FaultEntity Check {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to IFaultEntity object
 
+## Availability
+
+SOLIDWORKS 2004 SP4 and later
+
 ## Examples
 
-- Check Faces for Faults (VBA) (Check_Faces_for_Faults_Example_VB.htm)
+- [Check Faces for Faults (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Check_Faces_for_Faults_Example_VB.htm)
 
 ## See Also
 
-- `IBody2.Check3`
 - `IEdge.Check`
+- `IBody2.Check3`

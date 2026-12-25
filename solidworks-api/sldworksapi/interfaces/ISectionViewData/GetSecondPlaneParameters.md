@@ -3,41 +3,10 @@ type: method
 interface: ISectionViewData
 member: GetSecondPlaneParameters
 returns: void
-parameters:
-  -
-    name: PlaneCenter
-    type: MathPoint
-    description: Plane center point
-  -
-    name: PlaneVector
-    type: MathVector
-    description: Plane normal vector
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related:
-  - ISectionViewData.FirstPlane
-  - ISectionViewData.GetFirstPlaneParameters
-  - ISectionViewData.GetThirdPlaneParameters
-  - ISectionViewData.SecondPlane
-  - ISectionViewData.ThirdPlane
-keywords:
-  - getsecondplaneparameters
-  - isectionviewdata
-  - section
-  - view
-  - data
-  - second
-  - plane
-  - parameters
-  - center
-  - math
-  - point
-  - vector
-  - void
+since_version: 2007 SP0
+categories: [documents, ui]
 ---
 
 # ISectionViewData.GetSecondPlaneParameters
@@ -47,27 +16,22 @@ Gets the second transformed plane's parameters for this section view.
 ## Signature
 
 ```csharp
-void GetSecondPlaneParameters( 
-   out MathPoint
-PlaneCenter
-,
-   out MathVector
-PlaneVector
-)
+void GetSecondPlaneParameters(out MathPoint PlaneCenter, out MathVector PlaneVector)
 ```
+
 ## Parameters
 
 - `PlaneCenter` (MathPoint): Plane center point
 - `PlaneVector` (MathVector): Plane normal vector
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 
-- `ISectionViewData.FirstPlane`
 - `ISectionViewData.GetFirstPlaneParameters`
 - `ISectionViewData.GetThirdPlaneParameters`
+- `ISectionViewData.FirstPlane`
 - `ISectionViewData.SecondPlane`
 - `ISectionViewData.ThirdPlane`

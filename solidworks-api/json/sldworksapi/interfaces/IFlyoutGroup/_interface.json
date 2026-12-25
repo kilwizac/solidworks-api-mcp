@@ -1,35 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IFlyoutGroup",
-    "inherits": null,
-    "description": "Allows access to a flyout menu.",
-    "member_count": 14,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "AddCommandItem",
-      "AddContextMenuFlyout",
-      "ButtonCount",
-      "CmdID",
-      "FlyoutType",
-      "IconList",
-      "LargeIconList",
-      "LargeMainIcon"
-    ]
-  },
-  "title": "IFlyoutGroup",
-  "description": "Allows access to a flyout menu.",
-  "common_members": [
-    "AddCommandItem",
-    "AddContextMenuFlyout",
-    "ButtonCount",
-    "CmdID",
-    "FlyoutType",
-    "IconList",
-    "LargeIconList",
-    "LargeMainIcon"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IFlyoutGroup",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IFlyoutGroup",
+ "description": "Allows access to a flyout menu.",
+ "remarks": "This interface represents a group of flyout commands that appear when a specific entity is selected in a SOLIDWORKS model.",
+ "examples": [
+  {
+   "title": "Create Flyouts in the CommandManager (C#)",
+   "href": "Create_Flyouts_in_the_CommandManager_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Flyouts in the CommandManager (VB.NET)",
+   "href": "Create_Flyouts_in_the_CommandManager_Example_VBNET.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ICommandManager.CreateFlyoutGroup2",
+  "ICommandManager.GetFlyoutGroup",
+  "ICommandManager.GetFlyoutGroups"
+ ]
 }

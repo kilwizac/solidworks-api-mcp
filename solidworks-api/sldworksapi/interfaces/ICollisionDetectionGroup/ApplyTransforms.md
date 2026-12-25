@@ -3,29 +3,10 @@ type: method
 interface: ICollisionDetectionGroup
 member: ApplyTransforms
 returns: System.Int32
-parameters:
-  -
-    name: ComponentTransforms
-    type: System.Object
-    description: Array of IMathTransform
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - applytransforms
-  - icollisiondetectiongroup
-  - collision
-  - detection
-  - group
-  - apply
-  - transforms
-  - component
-  - object
-  - int32
-  - icollisiondetectionmanager
+since_version: 2019 SP0
+categories: [assemblies]
 ---
 
 # ICollisionDetectionGroup.ApplyTransforms
@@ -35,11 +16,9 @@ Applies the specified transforms to the components in this collision detection g
 ## Signature
 
 ```csharp
-System.Int32 ApplyTransforms( 
-   System.Object
-ComponentTransforms
-)
+System.Int32 ApplyTransforms(System.Object ComponentTransforms)
 ```
+
 ## Parameters
 
 - `ComponentTransforms` (System.Object): Array of IMathTransform
@@ -48,6 +27,10 @@ ComponentTransforms
 
 Result code as defined in swCollisionGroupApplyTransformErrors_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- ICollisionDetectionManager (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICollisionDetectionManager)
+- [ICollisionDetectionManager](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICollisionDetectionManager.html)

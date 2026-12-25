@@ -1,69 +1,38 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IBody",
-    "member": "IOperations2",
-    "returns": "EnumBodies",
-    "parameters": [
-      {
-        "name": "OperationType",
-        "type": "System.Int32",
-        "description": ""
-      },
-      {
-        "name": "ToolBody",
-        "type": "Body",
-        "description": ""
-      },
-      {
-        "name": "ErrorCode",
-        "type": "System.Int32",
-        "description": ""
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "geometry"
-    ],
-    "related": [],
-    "keywords": [
-      "ioperations2",
-      "ibody",
-      "body",
-      "operations2",
-      "operation",
-      "type",
-      "int32",
-      "tool",
-      "error",
-      "code",
-      "bodies"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IBody",
+  "member": "IOperations2",
+  "returns": "EnumBodies",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "geometry"
+  ]
+ },
+ "title": "IBody.IOperations2",
+ "description": "Obsolete. Superseded by IBody2::IOperations2.",
+ "signature": "EnumBodies IOperations2(System.Int32 OperationType, Body ToolBody, out System.Int32 ErrorCode)",
+ "parameters": [
+  {
+   "name": "OperationType",
+   "type": "System.Int32",
+   "description": ""
   },
-  "title": "IBody.IOperations2",
-  "description": "Obsolete. Superseded by IBody2::IOperations2.",
-  "signature": "EnumBodies IOperations2( \n   System.Int32\nOperationType\n,\n   Body\nToolBody\n,\n   out System.Int32\nErrorCode\n)",
-  "parameters": [
-    {
-      "name": "OperationType",
-      "type": "System.Int32",
-      "description": ""
-    },
-    {
-      "name": "ToolBody",
-      "type": "Body",
-      "description": ""
-    },
-    {
-      "name": "ErrorCode",
-      "type": "System.Int32",
-      "description": ""
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "ToolBody",
+   "type": "Body",
+   "description": ""
+  },
+  {
+   "name": "ErrorCode",
+   "type": "System.Int32",
+   "description": ""
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

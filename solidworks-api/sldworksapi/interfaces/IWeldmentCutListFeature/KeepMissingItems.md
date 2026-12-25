@@ -3,27 +3,11 @@ type: property
 interface: IWeldmentCutListFeature
 member: KeepMissingItems
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWeldmentCutListFeature.KeepCurrentItemNumbers
-  - IWeldmentCutListFeature.SequenceStartNumber
-keywords:
-  - keepmissingitems
-  - iweldmentcutlistfeature
-  - weldment
-  - cut
-  - list
-  - feature
-  - keep
-  - missing
-  - items
-  - boolean
-readonly: null
+since_version: 2007 SP0
+categories: [features]
+readonly: false
 ---
 
 # IWeldmentCutListFeature.KeepMissingItems
@@ -35,9 +19,6 @@ Gets or sets whether to continue to show cut list items that were deleted from t
 ```csharp
 System.Boolean KeepMissingItems {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +26,11 @@ True to keep missing cut list items, false to not
 
 ## Remarks
 
-Use
-IWeldmentCutListFeature::StrikeoutMissingItems
-to determine if deleted items are to be shown with strikeout formatting in the weldment cut list table.
+Use IWeldmentCutListFeature::StrikeoutMissingItems to determine if deleted items are to be shown with strikeout formatting in the weldment cut list table.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

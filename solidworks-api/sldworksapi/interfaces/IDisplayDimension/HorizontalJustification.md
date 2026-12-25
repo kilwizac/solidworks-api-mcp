@@ -3,25 +3,11 @@ type: property
 interface: IDisplayDimension
 member: HorizontalJustification
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.AddDisplayText
-  - IDisplayDimension.IAddDisplayText
-  - IDisplayDimension.VerticalJustification
-keywords:
-  - horizontaljustification
-  - idisplaydimension
-  - display
-  - dimension
-  - horizontal
-  - justification
-  - int32
-readonly: null
+since_version: 2004 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IDisplayDimension.HorizontalJustification
@@ -33,16 +19,17 @@ Gets or sets the dimension text's horizontal justification.
 ```csharp
 System.Int32 HorizontalJustification {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Horizontal justification as defined in swTextJustification_e
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
+- `IDisplayDimension.VerticalJustification`
 - `IDisplayDimension.AddDisplayText`
 - `IDisplayDimension.IAddDisplayText`
-- `IDisplayDimension.VerticalJustification`

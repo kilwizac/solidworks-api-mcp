@@ -3,34 +3,11 @@ type: property
 interface: IDerivedPartFeatureData
 member: ImportUnAbsorbedSketches
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - file-io
-  - parts
-  - sketches
-related:
-  - IDerivedPartFeatureData.ImportAbsorbedSketches
-keywords:
-  - importunabsorbedsketches
-  - iderivedpartfeaturedata
-  - derived
-  - part
-  - feature
-  - data
-  - import
-  - un
-  - absorbed
-  - sketches
-  - boolean
-  - modify
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2008 SP0
+categories: [features, file-io, parts, sketches]
+readonly: false
 ---
 
 # IDerivedPartFeatureData.ImportUnAbsorbedSketches
@@ -42,19 +19,20 @@ Gets or sets whether to import unabsorbed sketches with the derived part feature
 ```csharp
 System.Boolean ImportUnAbsorbedSketches {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to import unabsorbed sketches, false to not
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Modify Derived Part (C#) (Modify_Derived_Part_Example_CSharp.htm)
-- Modify Derived Part (VB.NET) (Modify_Derived_Part_Example_VBNET.htm)
-- Modify Derived Part (VBA) (Modify_Derived_Part_Example_VB.htm)
+- [Modify Derived Part (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Derived_Part_Example_CSharp.htm)
+- [Modify Derived Part (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Derived_Part_Example_VBNET.htm)
+- [Modify Derived Part (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Derived_Part_Example_VB.htm)
 
 ## See Also
 

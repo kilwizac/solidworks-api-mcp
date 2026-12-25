@@ -3,26 +3,10 @@ type: method
 interface: ISketch
 member: GetSketchPointsCount2
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetSketchPoints2
-keywords:
-  - sketch
-  - points
-  - see
-  - also
-  - isketchpoint
-  - number
-  - isketch
-  - getsketchpointscount2
-  - count2
-  - int32
-  - spline
+since_version: 2006 SP2
+categories: [sketches]
 ---
 
 # ISketch.GetSketchPointsCount2
@@ -34,9 +18,6 @@ Gets the number of sketch points in this sketch.
 ```csharp
 System.Int32 GetSketchPointsCount2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,13 +25,15 @@ Number of sketch points in this sketch
 
 ## Remarks
 
-Call this method before calling
-ISketch::IGetSketchPoints2
-to get the size of the array for that method.
+Call this method before calling ISketch::IGetSketchPoints2 to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2006 SP2 and later
 
 ## Examples
 
-- Get Spline Points (C++) (Get_Spline_Points_Example_CPlusPlus_COM.htm)
+- [Get Spline Points (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Spline_Points_Example_CPlusPlus_COM.htm)
 
 ## See Also
 

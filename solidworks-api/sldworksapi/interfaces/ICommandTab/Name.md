@@ -3,20 +3,11 @@ type: property
 interface: ICommandTab
 member: Name
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - name
-  - icommandtab
-  - command
-  - tab
-  - string
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # ICommandTab.Name
@@ -28,10 +19,11 @@ Gets or sets the name of this CommandManager tab.
 ```csharp
 System.String Name {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of this CommandManager tab
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

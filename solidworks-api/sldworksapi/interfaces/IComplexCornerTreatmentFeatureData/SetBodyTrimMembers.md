@@ -3,33 +3,10 @@ type: method
 interface: IComplexCornerTreatmentFeatureData
 member: SetBodyTrimMembers
 returns: System.Boolean
-parameters:
-  -
-    name: BodyMemList
-    type: System.Object
-    description: Array of body trim IStructureSystemMemberFeatureData s
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - setbodytrimmembers
-  - icomplexcornertreatmentfeaturedata
-  - complex
-  - corner
-  - treatment
-  - feature
-  - data
-  - body
-  - trim
-  - members
-  - mem
-  - list
-  - object
-  - boolean
+since_version: 2023 SP0
+categories: [features, geometry]
 ---
 
 # IComplexCornerTreatmentFeatureData.SetBodyTrimMembers
@@ -39,15 +16,17 @@ Sets the body trim members of this complex corner treatment feature.
 ## Signature
 
 ```csharp
-System.Boolean SetBodyTrimMembers( 
-   System.Object
-BodyMemList
-)
+System.Boolean SetBodyTrimMembers(System.Object BodyMemList)
 ```
+
 ## Parameters
 
-- `BodyMemList` (System.Object): Array of body trim IStructureSystemMemberFeatureData s
+- `BodyMemList` (System.Object): Array of body trim IStructureSystemMemberFeatureDatas
 
 ## Return Value
 
 True if body trim members successfully set, false if not
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later

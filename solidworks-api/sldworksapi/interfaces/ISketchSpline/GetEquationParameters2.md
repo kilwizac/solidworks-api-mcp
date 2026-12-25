@@ -3,85 +3,10 @@ type: method
 interface: ISketchSpline
 member: GetEquationParameters2
 returns: System.Boolean
-parameters:
-  -
-    name: XExpression
-    type: System.String
-    description: Equation for x
-  -
-    name: YExpression
-    type: System.String
-    description: Equation for y
-  -
-    name: ZExpression
-    type: System.String
-    description: Equation for z
-  -
-    name: RangeStart
-    type: System.Double
-    description: Start value of x
-  -
-    name: RangeEnd
-    type: System.Double
-    description: Start value of y
-  -
-    name: IsAngleRange
-    type: System.Boolean
-    description: True if the range and x value represent an angle (in radians), false if not
-  -
-    name: RotationAngle
-    type: System.Double
-    description: Rotation angle (in radians) for the curve
-  -
-    name: XOffset
-    type: System.Double
-    description: Offset in x for f(x), where x = 0
-  -
-    name: YOffset
-    type: System.Double
-    description: Offset in y for f(x), where x = 0
-  -
-    name: LockStart
-    type: System.Boolean
-    description: True to lock the start point (RangeStart) of the curve, false to not
-  -
-    name: LockEnd
-    type: System.Boolean
-    description: True to lock the end point (RangeEnd) of the curve, false to not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchManager.CreateEquationSpline2
-  - ISketchSpline.SetEquationParameters2
-keywords:
-  - curve
-  - see
-  - also
-  - icurve
-  - equation
-  - driven
-  - iequationmgr
-  - curves
-  - splines
-  - getequationparameters2
-  - isketchspline
-  - sketch
-  - spline
-  - parameters2
-  - expression
-  - string
-  - range
-  - start
-  - double
-  - end
-  - angle
-  - boolean
-  - rotation
-  - offset
-  - lock
+since_version: 2010 SP0
+categories: [sketches]
 ---
 
 # ISketchSpline.GetEquationParameters2
@@ -91,41 +16,9 @@ Gets an equation-driven curve's parameters.
 ## Signature
 
 ```csharp
-System.Boolean GetEquationParameters2( 
-   out System.String
-XExpression
-,
-   out System.String
-YExpression
-,
-   out System.String
-ZExpression
-,
-   out System.Double
-RangeStart
-,
-   out System.Double
-RangeEnd
-,
-   out System.Boolean
-IsAngleRange
-,
-   out System.Double
-RotationAngle
-,
-   out System.Double
-XOffset
-,
-   out System.Double
-YOffset
-,
-   out System.Boolean
-LockStart
-,
-   out System.Boolean
-LockEnd
-)
+System.Boolean GetEquationParameters2(out System.String XExpression, out System.String YExpression, out System.String ZExpression, out System.Double RangeStart, out System.Double RangeEnd, out System.Boolean IsAngleRange, out System.Double RotationAngle, out System.Double XOffset, out System.Double YOffset, out System.Boolean LockStart, out System.Boolean LockEnd)
 ```
+
 ## Parameters
 
 - `XExpression` (System.String): Equation for x
@@ -143,6 +36,10 @@ LockEnd
 ## Return Value
 
 True if the equation-driven curve's parameters are returned, false if not
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
 
 ## See Also
 

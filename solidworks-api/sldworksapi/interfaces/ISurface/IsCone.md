@@ -3,34 +3,10 @@ type: method
 interface: ISurface
 member: IsCone
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-related:
-  - IModeler.CreateConicalSurface2
-  - IModeler.ICreateConicalSurface2
-  - ISurface.ConeParams
-  - ISurface.IConeParams
-keywords:
-  - surface
-  - see
-  - also
-  - isurface
-  - conical
-  - surfaces
-  - iscone
-  - cone
-  - boolean
-  - locate
-  - apex
-  - face
-  - vba
-  - parameters
-  - vb
-  - net
+categories: [documents]
 ---
 
 # ISurface.IsCone
@@ -42,9 +18,6 @@ Gets whether the surface is a cone.
 ```csharp
 System.Boolean IsCone()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -56,14 +29,14 @@ Closed cone faces that have an apex point do not have an edge or coedge at the a
 
 ## Examples
 
-- Locate Apex of Conical Face (VBA) (Locate_Apex_of_Conical_Face_Example_VB.htm)
-- Get Parameters of Conical Surface (VBA) (Get_Parameters_of_Conical_Surface_Example_VB.htm)
-- Get Parameters of Conical Surface (VB.NET) (Get_Parameters_of_Conical_Surface_Example_VBNET.htm)
-- Get Parameters of Conical Surface (C#) (Get_Parameters_of_Conical_Surface_Example_CSharp.htm)
+- [Locate Apex of Conical Face (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Locate_Apex_of_Conical_Face_Example_VB.htm)
+- [Get Parameters of Conical Surface (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Parameters_of_Conical_Surface_Example_VB.htm)
+- [Get Parameters of Conical Surface (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Parameters_of_Conical_Surface_Example_VBNET.htm)
+- [Get Parameters of Conical Surface (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Parameters_of_Conical_Surface_Example_CSharp.htm)
 
 ## See Also
 
+- `ISurface.IConeParams`
+- `ISurface.ConeParams`
 - `IModeler.CreateConicalSurface2`
 - `IModeler.ICreateConicalSurface2`
-- `ISurface.ConeParams`
-- `ISurface.IConeParams`

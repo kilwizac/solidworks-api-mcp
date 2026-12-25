@@ -3,22 +3,10 @@ type: property
 interface: ITriadManipulator
 member: PreviousDragPoint
 returns: MathPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - previousdragpoint
-  - itriadmanipulator
-  - triad
-  - manipulator
-  - previous
-  - drag
-  - point
-  - math
+since_version: 2007 SP0
+categories: [ui]
 readonly: true
 ---
 
@@ -31,10 +19,11 @@ Gets the previous drag position of the triad manipulator.
 ```csharp
 MathPoint PreviousDragPoint {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IMathPoint
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

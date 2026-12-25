@@ -3,24 +3,10 @@ type: property
 interface: IMirrorPartFeatureData
 member: PathName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - pathname
-  - imirrorpartfeaturedata
-  - mirror
-  - part
-  - feature
-  - data
-  - path
-  - name
-  - string
+since_version: 2014 SP0
+categories: [features, parts]
 readonly: true
 ---
 
@@ -33,14 +19,15 @@ Gets the path and file name of the derived mirror part feature.
 ```csharp
 System.String PathName {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Path and file name of the derived mirror part feature
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IMirrorPartFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorPartFeatureData)
+- [IMirrorPartFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IMirrorPartFeatureData.html)

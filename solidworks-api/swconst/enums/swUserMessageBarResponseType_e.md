@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserMessageBarResponseType_e
-description: Types of user response controls for message bars.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swUserMessageBarResponseType_e

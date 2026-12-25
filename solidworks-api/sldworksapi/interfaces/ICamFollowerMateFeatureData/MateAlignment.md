@@ -3,25 +3,11 @@ type: property
 interface: ICamFollowerMateFeatureData
 member: MateAlignment
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - matealignment
-  - icamfollowermatefeaturedata
-  - cam
-  - follower
-  - mate
-  - feature
-  - data
-  - alignment
-  - int32
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # ICamFollowerMateFeatureData.MateAlignment
@@ -33,14 +19,15 @@ Gets or sets the mate alignment of this cam-follower mate.
 ```csharp
 System.Int32 MateAlignment {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Mate alignment as defined in swMateAlign_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- ICamFollowerMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICamFollowerMateFeatureData)
+- [ICamFollowerMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICamFollowerMateFeatureData.html)

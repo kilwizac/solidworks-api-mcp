@@ -1,15 +1,32 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_UndoPostNotifyEventHandler
-inherits: null
-description: Fired after an Undo action occurs in a part document.
-member_count: 0
 docset: sldworksapi
-categories:
-  - parts
-common_members: []
+deprecated: false
+since_version: 2010 SP0
+categories: [parts]
 ---
 
 # DPartDocEvents_UndoPostNotifyEventHandler
 
 Fired after an Undo action occurs in a part document.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_UndoPostNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swPartUndoPostNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
+## Examples
+
+- [Undo Feature and Fire Undo Post-Notify Event (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Undo_Feature_and_Fire_Undo_Post-Notify_Event_Example_VB.htm)
+- [Undo Feature and Fire Undo Post-Notify Event (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Undo_Feature_and_Fire_Undo_Post-Notify_Event_Example_VBNET.htm)
+- [Undo Feature and Fire Undo Post-Notify Event (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Undo_Feature_and_Fire_Undo_Post-Notify_Event_Example_CSharp.htm)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInsertNewPartErrorCode_e
-description: Error codes when part inserted.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swInsertNewPartErrorCode_e

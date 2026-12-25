@@ -1,0 +1,28 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwPEManager",
+  "member": "IdentifyToSW",
+  "returns": "void",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2021 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwPEManager.IdentifyToSW",
+ "description": "Sends the specified callback object to the SOLIDWORKS Partner add-in, requesting a license key.",
+ "signature": "void IdentifyToSW(System.Object ClassFactory)",
+ "parameters": [
+  {
+   "name": "ClassFactory",
+   "type": "System.Object",
+   "description": "Pointer to the ISwPEClassFactory dispatch object"
+  }
+ ],
+ "returns": "",
+ "remarks": "After receiving the ClassFactory dispatch object, the partner add-in calls ISwPEClassFactory::SetPartnerKey to send SOLIDWORKS a license key. SOLIDWORKS uses the partner key to verify entitlement of the SOLIDWORKS Partner.",
+ "examples": [],
+ "related": []
+}

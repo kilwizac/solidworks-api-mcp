@@ -3,25 +3,11 @@ type: property
 interface: IMirrorPartFeatureData
 member: CoordinateSystems
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - coordinatesystems
-  - imirrorpartfeaturedata
-  - mirror
-  - part
-  - feature
-  - data
-  - coordinate
-  - systems
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IMirrorPartFeatureData.CoordinateSystems
@@ -33,10 +19,11 @@ Gets or sets whether to import coordinate systems.
 ```csharp
 System.Boolean CoordinateSystems {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to import coordinate systems, false to not
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

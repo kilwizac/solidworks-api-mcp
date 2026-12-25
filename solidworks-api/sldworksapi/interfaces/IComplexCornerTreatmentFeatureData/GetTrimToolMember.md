@@ -3,33 +3,10 @@ type: method
 interface: IComplexCornerTreatmentFeatureData
 member: GetTrimToolMember
 returns: System.Object
-parameters:
-  -
-    name: MemberObjType
-    type: System.Int32
-    description: Trim tool member object to return as defined by swTrimToolMemberObjectType_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - gettrimtoolmember
-  - icomplexcornertreatmentfeaturedata
-  - complex
-  - corner
-  - treatment
-  - feature
-  - data
-  - trim
-  - tool
-  - member
-  - obj
-  - type
-  - int32
-  - object
-  - icornermanagementfolder
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # IComplexCornerTreatmentFeatureData.GetTrimToolMember
@@ -39,11 +16,9 @@ Gets the specified trim tool member for this complex corner treatment.
 ## Signature
 
 ```csharp
-System.Object GetTrimToolMember( 
-   out System.Int32
-MemberObjType
-)
+System.Object GetTrimToolMember(out System.Int32 MemberObjType)
 ```
+
 ## Parameters
 
 - `MemberObjType` (System.Int32): Trim tool member object to return as defined by swTrimToolMemberObjectType_e
@@ -52,6 +27,10 @@ MemberObjType
 
 ICornerMember or IFeature
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

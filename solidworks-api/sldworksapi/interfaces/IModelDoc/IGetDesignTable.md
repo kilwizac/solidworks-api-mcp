@@ -3,20 +3,10 @@ type: method
 interface: IModelDoc
 member: IGetDesignTable
 returns: DesignTable
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - igetdesigntable
-  - imodeldoc
-  - model
-  - doc
-  - design
-  - table
+categories: [documents]
 ---
 
 # IModelDoc.IGetDesignTable
@@ -28,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::IGetDesignTable.
 ```csharp
 DesignTable IGetDesignTable()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

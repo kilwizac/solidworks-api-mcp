@@ -1,29 +1,23 @@
 ---
 type: interface
 interface: IImportedCurveFeatureData
-inherits: null
-description: Allows access to an imported curve feature.
-member_count: 5
 docset: sldworksapi
-categories:
-  - features
-  - file-io
-common_members:
-  - Curves
-  - GetCurveCount
-  - IGetCurves
-  - ISetCurves
-  - SetBody
+deprecated: false
+since_version: unknown
+categories: [features, file-io]
 ---
 
 # IImportedCurveFeatureData
 
 Allows access to an imported curve feature.
 
-## Common Members
+## Examples
 
-- `Curves`
-- `GetCurveCount`
-- `IGetCurves`
-- `ISetCurves`
-- `SetBody`
+- [Get Imported Curve Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Imported_Curve_Feature_Data_Example_CSharp.htm)
+- [Get Imported Curve Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Imported_Curve_Feature_Data_Example_VBNET.htm)
+- [Get Imported Curve Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Imported_Curve_Feature_Data_Example_VB.htm)
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

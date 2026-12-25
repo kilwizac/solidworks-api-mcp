@@ -1,44 +1,30 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IBaseFlangeFeatureData",
-    "member": "Thickness",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IBaseFlangeFeatureData.ReverseThickness"
-    ],
-    "keywords": [
-      "thickness",
-      "ibaseflangefeaturedata",
-      "base",
-      "flange",
-      "feature",
-      "data",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IBaseFlangeFeatureData.Thickness",
-  "description": "Gets or sets the thickness for this base flange feature.",
-  "signature": "System.Double Thickness {get; set;}",
-  "parameters": [],
-  "returns": "Value for thickness",
-  "remarks": "This property is valid only when not creating the base flange on an existing sheet metal feature.\nThe setter of this property is valid only if\nIBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters\nis true and\nIBaseFlangeFeatureData::UseMaterialSheetMetalParameters\nis false.\nThis property gets:\nDefault thickness if IBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters is false.\nCustom thickness if IBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters is true.",
-  "examples": [
-    {
-      "title": "IBaseFlangeFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IBaseFlangeFeatureData",
+  "member": "Thickness",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP2",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "IBaseFlangeFeatureData.ReverseThickness"
-  ]
+  "readonly": false
+ },
+ "title": "IBaseFlangeFeatureData.Thickness",
+ "description": "Gets or sets the thickness for this base flange feature.",
+ "signature": "System.Double Thickness {get; set;}",
+ "parameters": [],
+ "returns": "Value for thickness",
+ "remarks": "This property is valid only when not creating the base flange on an existing sheet metal feature.\n\nThe setter of this property is valid only if IBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters is true and IBaseFlangeFeatureData::UseMaterialSheetMetalParameters is false.\n\nThis property gets:\n- Default thickness if IBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters is false.\n\n- Custom thickness if IBaseFlangeFeatureData::OverrideDefaultSheetMetalParameters is true.",
+ "examples": [
+  {
+   "title": "IBaseFlangeFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html"
+  }
+ ],
+ "related": [
+  "IBaseFlangeFeatureData.ReverseThickness"
+ ]
 }

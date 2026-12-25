@@ -3,26 +3,10 @@ type: method
 interface: IRenderMaterial
 member: RemoveAllEntities
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRenderMaterial.AddEntity
-  - IRenderMaterial.GetEntities
-  - IRenderMaterial.GetEntitiesCount
-  - IRenderMaterial.IGetEntities
-keywords:
-  - removeallentities
-  - irendermaterial
-  - render
-  - material
-  - remove
-  - all
-  - entities
-  - void
+since_version: 2008 SP0
+categories: [ui]
 ---
 
 # IRenderMaterial.RemoveAllEntities
@@ -34,13 +18,10 @@ Removes the appearance from all entities on which it is applied.
 ```csharp
 void RemoveAllEntities()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

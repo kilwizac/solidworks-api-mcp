@@ -3,39 +3,10 @@ type: method
 interface: ITableAnnotation
 member: GetColumnType2
 returns: System.Int32
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: 0-based index indicating the column whose type to get
-  -
-    name: IncludeHidden
-    type: System.Boolean
-    description: True to get the type of the hidden column, false to not
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ITableAnnotation.SetColumnType2
-keywords:
-  - getcolumntype2
-  - itableannotation
-  - table
-  - annotation
-  - column
-  - type2
-  - index
-  - int32
-  - include
-  - hidden
-  - boolean
-  - insert
-  - bom
-  - vba
-  - vb
-  - net
+since_version: 2018 SP0
+categories: [dimensions]
 ---
 
 # ITableAnnotation.GetColumnType2
@@ -45,14 +16,9 @@ Obsolete. Superseded by ITableAnnotation::GetColumnType3.
 ## Signature
 
 ```csharp
-System.Int32 GetColumnType2( 
-   System.Int32
-Index
-,
-   System.Boolean
-IncludeHidden
-)
+System.Int32 GetColumnType2(System.Int32 Index, System.Boolean IncludeHidden)
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): 0-based index indicating the column whose type to get
@@ -62,11 +28,15 @@ IncludeHidden
 
 Type of column as defined by swTableColumnTypes_e
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- Insert Column in BOM Table (VBA) (Insert_Column_in_BOM_Table_Example_VB.htm)
-- Insert Column in BOM Table (VB.NET) (Insert_Column_in_BOM_Table_Example_VBNET.htm)
-- Insert Column in BOM Table (C#) (Insert_Column_in_BOM_Table_Example_CSharp.htm)
+- [Insert Column in BOM Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Column_in_BOM_Table_Example_VB.htm)
+- [Insert Column in BOM Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Column_in_BOM_Table_Example_VBNET.htm)
+- [Insert Column in BOM Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Column_in_BOM_Table_Example_CSharp.htm)
 
 ## See Also
 

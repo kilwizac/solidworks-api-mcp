@@ -3,23 +3,10 @@ type: method
 interface: IStructureSystemMemberFeatureData
 member: GetBody
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - getbody
-  - istructuresystemmemberfeaturedata
-  - structure
-  - member
-  - feature
-  - data
-  - body
-  - object
+since_version: 2022 SP0
+categories: [features, geometry]
 ---
 
 # IStructureSystemMemberFeatureData.GetBody
@@ -31,10 +18,11 @@ Gets the body of this structure system member.
 ```csharp
 System.Object GetBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IBody2
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

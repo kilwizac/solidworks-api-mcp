@@ -3,23 +3,11 @@ type: property
 interface: IHelixFeatureData
 member: TaperAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - taperangle
-  - ihelixfeaturedata
-  - helix
-  - feature
-  - data
-  - taper
-  - angle
-  - double
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IHelixFeatureData.TaperAngle
@@ -31,10 +19,11 @@ Gets or sets the angle of the taper for this constant-pitch helix feature.
 ```csharp
 System.Double TaperAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Angle of taper
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later

@@ -3,26 +3,11 @@ type: property
 interface: ILoftedBendsFeatureData
 member: FormedMethod
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILoftedBendsFeatureData.FacetValue
-  - ILoftedBendsFeatureData.FacetingOption
-  - ILoftedBendsFeatureData.ReferToEndPoint
-keywords:
-  - formedmethod
-  - iloftedbendsfeaturedata
-  - lofted
-  - bends
-  - feature
-  - data
-  - formed
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILoftedBendsFeatureData.FormedMethod
@@ -34,20 +19,21 @@ Gets or sets whether this lofted bend feature is formed.
 ```csharp
 System.Boolean FormedMethod {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this lofted bend feature is formed, false if it is bent
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- ILoftedBendsFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILoftedBendsFeatureData)
+- [ILoftedBendsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ILoftedBendsFeatureData.html)
 
 ## See Also
 
-- `ILoftedBendsFeatureData.FacetValue`
 - `ILoftedBendsFeatureData.FacetingOption`
+- `ILoftedBendsFeatureData.FacetValue`
 - `ILoftedBendsFeatureData.ReferToEndPoint`

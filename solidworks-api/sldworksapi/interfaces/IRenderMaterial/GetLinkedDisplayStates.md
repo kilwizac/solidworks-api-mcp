@@ -3,24 +3,10 @@ type: method
 interface: IRenderMaterial
 member: GetLinkedDisplayStates
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRenderMaterial.SetLinkedDisplayStates
-keywords:
-  - appearances
-  - display
-  - states
-  - getlinkeddisplaystates
-  - irendermaterial
-  - render
-  - material
-  - linked
-  - object
+since_version: 2015 SP0
+categories: [ui]
 ---
 
 # IRenderMaterial.GetLinkedDisplayStates
@@ -32,17 +18,18 @@ Gets the display states to which this appearance is applied.
 ```csharp
 System.Object GetLinkedDisplayStates()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of display state names
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IRenderMaterial (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRenderMaterial)
+- [IRenderMaterial](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRenderMaterial.html)
 
 ## See Also
 

@@ -3,42 +3,10 @@ type: property
 interface: IModelDocExtension
 member: SunLightInformation
 returns: System.Double
-parameters:
-  -
-    name: Type
-    type: System.Int32
-    description: Sunlight information as defined by swSunlightInfoType_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IModelDocExtension.GetSunLightAdvancedPropertyValues
-  - IModelDocExtension.SetSunLightAdvancedPropertyValues
-  - IModelDocExtension.UpdateSunLight
-keywords:
-  - lighting
-  - advanced
-  - properties
-  - sunlightinformation
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - sun
-  - light
-  - information
-  - type
-  - int32
-  - double
-  - sunlight
-  - source
-  - values
-  - vba
-  - vb
-  - net
+since_version: 2015 SP0
+categories: [core, ui]
 readonly: true
 ---
 
@@ -49,11 +17,9 @@ Gets the specified sunlight information.
 ## Signature
 
 ```csharp
-System.Double SunLightInformation( 
-   System.Int32
-Type
-) {get;}
+System.Double SunLightInformation(System.Int32 Type) {get;}
 ```
+
 ## Parameters
 
 - `Type` (System.Int32): Sunlight information as defined by swSunlightInfoType_e
@@ -62,14 +28,18 @@ Type
 
 Sunlight information
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- Get and Set Sunlight Source Property Values (VBA) (Get_and_Set_Sunlight_Source_Property_Values_Example_VB.htm)
-- Get and Set Sunlight Source Property Values (VB.NET) (Get_and_Set_Sunlight_Source_Property_Values_Example_VBNET.htm)
-- Get and Set Sunlight Source Property Values (C#) (Get_and_Set_Sunlight_Source_Property_Values_Example_CSharp.htm)
+- [Get and Set Sunlight Source Property Values (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sunlight_Source_Property_Values_Example_VB.htm)
+- [Get and Set Sunlight Source Property Values (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sunlight_Source_Property_Values_Example_VBNET.htm)
+- [Get and Set Sunlight Source Property Values (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sunlight_Source_Property_Values_Example_CSharp.htm)
 
 ## See Also
 
+- `IModelDocExtension.UpdateSunLight`
 - `IModelDocExtension.GetSunLightAdvancedPropertyValues`
 - `IModelDocExtension.SetSunLightAdvancedPropertyValues`
-- `IModelDocExtension.UpdateSunLight`

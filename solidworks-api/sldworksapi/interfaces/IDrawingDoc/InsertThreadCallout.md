@@ -3,33 +3,10 @@ type: method
 interface: IDrawingDoc
 member: InsertThreadCallout
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related:
-  - ICThread
-  - ICosmeticThreadFeatureData
-keywords:
-  - cosmetic
-  - threads
-  - see
-  - also
-  - icosmeticthreadfeaturedata
-  - icthread
-  - interfaces
-  - callout
-  - insertthreadcallout
-  - idrawingdoc
-  - drawing
-  - doc
-  - insert
-  - thread
-  - void
+since_version: 2001 SP0
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.InsertThreadCallout
@@ -41,15 +18,12 @@ Inserts a thread callout into this drawing.
 ```csharp
 void InsertThreadCallout()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 
-- `ICThread`
 - `ICosmeticThreadFeatureData`
+- `ICThread`

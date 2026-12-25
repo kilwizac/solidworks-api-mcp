@@ -1,56 +1,33 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISweepFeatureData",
-    "member": "ThinWallType",
-    "returns": "System.Int16",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ISweepFeatureData.GetWallThickness",
-      "ISweepFeatureData.IsThinFeature",
-      "ISweepFeatureData.SetWallThickness",
-      "ISweepFeatureData.ThinFeature"
-    ],
-    "keywords": [
-      "sweeps",
-      "see",
-      "also",
-      "isweepfeaturedata",
-      "thin",
-      "feature",
-      "features",
-      "thinwalltype",
-      "sweep",
-      "data",
-      "wall",
-      "type",
-      "int16"
-    ],
-    "readonly": null
-  },
-  "title": "ISweepFeatureData.ThinWallType",
-  "description": "Gets or sets the type of this thin-walled sweep feature.",
-  "signature": "System.Int16 ThinWallType {get; set;}",
-  "parameters": [],
-  "returns": "0 = One Direction 1 = One Direction Reverse 2 = MidPlane 3 = Two Directions",
-  "remarks": "This property is:\nonly valid if\nISweepFeatureData::IsThinFeature\nis true.\nnot valid for swept-surface features.\nSee\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [
-    {
-      "title": "ISweepFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISweepFeatureData",
+  "member": "ThinWallType",
+  "returns": "System.Int16",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "ISweepFeatureData.GetWallThickness",
-    "ISweepFeatureData.IsThinFeature",
-    "ISweepFeatureData.SetWallThickness",
-    "ISweepFeatureData.ThinFeature"
-  ]
+  "readonly": false
+ },
+ "title": "ISweepFeatureData.ThinWallType",
+ "description": "Gets or sets the type of this thin-walled sweep feature.",
+ "signature": "System.Int16 ThinWallType {get; set;}",
+ "parameters": [],
+ "returns": "- 0 = One Direction\n- 1 = One Direction Reverse\n- 2 = MidPlane\n- 3 = Two Directions",
+ "remarks": "This property is:\n- only valid if ISweepFeatureData::IsThinFeature is true.\n- not valid for swept-surface features.\n\nSee Accessing Selections that Define Features for additional details.",
+ "examples": [
+  {
+   "title": "ISweepFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html"
+  }
+ ],
+ "related": [
+  "ISweepFeatureData.SetWallThickness",
+  "ISweepFeatureData.IsThinFeature",
+  "ISweepFeatureData.GetWallThickness",
+  "ISweepFeatureData.ThinFeature"
+ ]
 }

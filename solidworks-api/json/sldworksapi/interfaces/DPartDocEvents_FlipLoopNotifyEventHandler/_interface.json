@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_FlipLoopNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a loop is flipped.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_FlipLoopNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_FlipLoopNotifyEventHandler",
+ "description": "Fired when a loop is flipped.",
+ "signature": "public delegate System.Int32 DPartDocEvents_FlipLoopNotifyEventHandler(System.Object TheLoop, System.Object TheEdge)",
+ "parameters": [
+  {
+   "name": "TheLoop",
+   "type": "System.Object",
+   "description": "Loop that was flipped"
   },
-  "title": "DPartDocEvents_FlipLoopNotifyEventHandler",
-  "description": "Fired when a loop is flipped.",
-  "common_members": []
+  {
+   "name": "TheEdge",
+   "type": "System.Object",
+   "description": "Edge about which the loop was flipped"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartFlipLoopNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

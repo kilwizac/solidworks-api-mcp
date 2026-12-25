@@ -3,33 +3,10 @@ type: method
 interface: IAnnotation
 member: CanShowInMultipleAnnotationViews
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - ui
-related:
-  - IAnnotation.CanShowInAnnotationView
-  - IAnnotationView.Hide
-  - IAnnotationView.IsShown
-  - IAnnotationView.Show
-keywords:
-  - canshowinmultipleannotationviews
-  - iannotation
-  - annotation
-  - can
-  - show
-  - multiple
-  - views
-  - boolean
-  - where
-  - annotations
-  - shown
-  - vb
-  - net
-  - vba
+since_version: 2015 SP1
+categories: [dimensions, ui]
 ---
 
 # IAnnotation.CanShowInMultipleAnnotationViews
@@ -41,19 +18,20 @@ Gets whether this annotation can be shown in multiple annotation views.
 ```csharp
 System.Boolean CanShowInMultipleAnnotationViews()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if this annotation can be shown in multiple annotation views, false if not
 
+## Availability
+
+SOLIDWORKS 2015 SP1 and later
+
 ## Examples
 
-- Get Where Annotations Can Be Shown (C#) (Get_Where_Annotations_Can_Be_Shown_Example_CSharp.htm)
-- Get Where Annotations Can Be Shown (VB.NET) (Get_Where_Annotations_Can_Be_Shown_Example_VBNET.htm)
-- Get Where Annotations Can Be Shown (VBA) (Get_Where_Annotations_Can_Be_Shown_Example_VB.htm)
+- [Get Where Annotations Can Be Shown (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Where_Annotations_Can_Be_Shown_Example_CSharp.htm)
+- [Get Where Annotations Can Be Shown (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Where_Annotations_Can_Be_Shown_Example_VBNET.htm)
+- [Get Where Annotations Can Be Shown (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Where_Annotations_Can_Be_Shown_Example_VB.htm)
 
 ## See Also
 

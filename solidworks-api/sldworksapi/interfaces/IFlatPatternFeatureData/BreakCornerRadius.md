@@ -3,32 +3,11 @@ type: property
 interface: IFlatPatternFeatureData
 member: BreakCornerRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBreakCornerFeatureData
-  - IFlatPatternFeatureData.BreakCornerType
-  - IFlatPatternFeatureData.GetBreakCorners
-  - IFlatPatternFeatureData.SetBreakCorners
-keywords:
-  - break
-  - corners
-  - see
-  - ibreakcornerfeaturedata
-  - corner
-  - breakcornerradius
-  - iflatpatternfeaturedata
-  - flat
-  - pattern
-  - feature
-  - data
-  - radius
-  - double
-readonly: null
+since_version: 2003 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFlatPatternFeatureData.BreakCornerRadius
@@ -40,17 +19,18 @@ Gets or sets the radius of the break corner for the Flat-Pattern feature.
 ```csharp
 System.Double BreakCornerRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Radius
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## See Also
 
 - `IBreakCornerFeatureData`
-- `IFlatPatternFeatureData.BreakCornerType`
 - `IFlatPatternFeatureData.GetBreakCorners`
 - `IFlatPatternFeatureData.SetBreakCorners`
+- `IFlatPatternFeatureData.BreakCornerType`

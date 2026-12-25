@@ -3,25 +3,10 @@ type: method
 interface: IModelDocExtension
 member: DeleteScene
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IConfiguration.GetScene
-  - IModelDocExtension.InsertScene
-keywords:
-  - scene
-  - deletescene
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - delete
-  - void
+since_version: 2008 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.DeleteScene
@@ -33,15 +18,12 @@ Deletes the scene applied to this model.
 ```csharp
 void DeleteScene()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 
-- `IConfiguration.GetScene`
 - `IModelDocExtension.InsertScene`
+- `IConfiguration.GetScene`

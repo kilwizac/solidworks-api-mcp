@@ -3,30 +3,10 @@ type: method
 interface: ISketchBlockDefinition
 member: GetNoteCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchBlockDefinition.GetNotes
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - notes
-  - note
-  - inote
-  - getnotecount
-  - sketch
-  - block
-  - definition
-  - count
-  - int32
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchBlockDefinition.GetNoteCount
@@ -38,9 +18,6 @@ Gets the number of notes in this block definition.
 ```csharp
 System.Int32 GetNoteCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,9 +25,11 @@ Number of notes
 
 ## Remarks
 
-Call this method before calling
-ISketchBlockDefinition::IGetNotes
-to get the size of the array for that method.
+Call this method before calling ISketchBlockDefinition::IGetNotes to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

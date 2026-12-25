@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSetSectionLabelStatus_e
-description: Section label statuses.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSetSectionLabelStatus_e

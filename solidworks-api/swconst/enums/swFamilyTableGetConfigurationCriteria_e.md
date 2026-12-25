@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFamilyTableGetConfigurationCriteria_e
-description: Criteria for getting family table configurations.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swFamilyTableGetConfigurationCriteria_e

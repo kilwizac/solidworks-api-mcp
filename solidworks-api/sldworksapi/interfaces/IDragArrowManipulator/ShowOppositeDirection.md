@@ -3,25 +3,11 @@ type: property
 interface: IDragArrowManipulator
 member: ShowOppositeDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IDragArrowManipulator.AllowFlip
-keywords:
-  - showoppositedirection
-  - idragarrowmanipulator
-  - drag
-  - arrow
-  - manipulator
-  - show
-  - opposite
-  - direction
-  - boolean
-readonly: null
+since_version: 2007 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDragArrowManipulator.ShowOppositeDirection
@@ -33,17 +19,18 @@ Gets or sets whether to display the bidirectional handle.
 ```csharp
 System.Boolean ShowOppositeDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to display the bidirectional handle, false to display the unidirectional handle
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- IDragArrowManipulator (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDragArrowManipulator)
+- [IDragArrowManipulator](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDragArrowManipulator.html)
 
 ## See Also
 

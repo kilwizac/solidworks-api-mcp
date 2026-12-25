@@ -1,23 +1,12 @@
 ---
-type: property
+type: method
 interface: IComponent2
 member: RemoveMaterialProperty
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - removematerialproperty
-  - icomponent2
-  - component2
-  - remove
-  - material
-  - boolean
-readonly: null
+categories: [assemblies]
 ---
 
 # IComponent2.RemoveMaterialProperty
@@ -29,10 +18,3 @@ Obsolete. Superseded by IComponent2::RemoveMaterialProperty2.
 ```csharp
 System.Boolean RemoveMaterialProperty()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

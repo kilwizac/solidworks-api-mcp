@@ -3,21 +3,10 @@ type: property
 interface: IDimXpertManager
 member: DimXpertPart
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - parts
-related: []
-keywords:
-  - dimxpertpart
-  - idimxpertmanager
-  - dim
-  - xpert
-  - manager
-  - part
-  - object
+since_version: 2010 SP0
+categories: [parts]
 readonly: true
 ---
 
@@ -30,10 +19,11 @@ Provides access to the detailed geometric dimensioning and tolerancing informati
 ```csharp
 System.Object DimXpertPart {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 IDimXpertPart
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later

@@ -3,23 +3,10 @@ type: method
 interface: ISketch
 member: GetSketchPictures
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetSketchPictureCount
-  - ISketch.IGetSketchPictures
-keywords:
-  - sketch
-  - see
-  - also
-  - isketch
-  - pictures
-  - getsketchpictures
-  - object
+since_version: 2008 SP0
+categories: [sketches]
 ---
 
 # ISketch.GetSketchPictures
@@ -31,13 +18,14 @@ Gets the pictures on this sketch.
 ```csharp
 System.Object GetSketchPictures()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of pictures on this sketch
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

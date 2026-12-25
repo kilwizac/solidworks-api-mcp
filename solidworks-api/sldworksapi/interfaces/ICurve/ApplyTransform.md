@@ -3,26 +3,10 @@ type: method
 interface: ICurve
 member: ApplyTransform
 returns: void
-parameters:
-  -
-    name: Xform
-    type: MathTransform
-    description: Pointer to IMathTransform object
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - applytransform
-  - icurve
-  - curve
-  - apply
-  - transform
-  - xform
-  - math
-  - void
+since_version: 2006 SP0
+categories: [documents]
 ---
 
 # ICurve.ApplyTransform
@@ -32,15 +16,13 @@ Applies the transform to a curve.
 ## Signature
 
 ```csharp
-void ApplyTransform( 
-   MathTransform
-Xform
-)
+void ApplyTransform(MathTransform Xform)
 ```
+
 ## Parameters
 
 - `Xform` (MathTransform): Pointer to IMathTransform object
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2006 SP0 and later

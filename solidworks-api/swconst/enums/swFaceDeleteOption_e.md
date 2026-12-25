@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFaceDeleteOption_e
-description: DeleteFace feature options.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swFaceDeleteOption_e

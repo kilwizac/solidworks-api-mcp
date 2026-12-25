@@ -3,19 +3,10 @@ type: property
 interface: ICustomPropertyManager
 member: Owner
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - owner
-  - icustompropertymanager
-  - custom
-  - manager
-  - object
+since_version: 2004 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -28,10 +19,11 @@ Gets the owner of this custom property.
 ```csharp
 System.Object Owner {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to owner of the custom property; currently either a body or a feature
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later

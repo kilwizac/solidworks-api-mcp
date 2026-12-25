@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSuppressionError_e
-description: Suppression errors.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSuppressionError_e

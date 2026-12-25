@@ -3,26 +3,10 @@ type: method
 interface: IBody2
 member: CreateTempBodyFromSurfaces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.ICreateTempBodyFromSurfaces
-keywords:
-  - temporary
-  - bodies
-  - createtempbodyfromsurfaces
-  - ibody2
-  - body2
-  - create
-  - temp
-  - body
-  - surfaces
-  - object
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.CreateTempBodyFromSurfaces
@@ -34,9 +18,6 @@ Creates a temporary body from a list of existing trimmed surfaces.
 ```csharp
 System.Object CreateTempBodyFromSurfaces()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,12 +25,13 @@ Body
 
 ## Remarks
 
-This method is the final call to a set of related functions (same as
-IBody2::CreateBodyFromSurfaces
-) that are designed to construct a temporary body from trimmed surfaces.
-The first call in this process should be to
-IPartDoc::CreateNewBody
-, so as to arrange for a placeholder for all the trimmed surfaces.
+This method is the final call to a set of related functions (same as IBody2::CreateBodyFromSurfaces) that are designed to construct a temporary body from trimmed surfaces.
+
+The first call in this process should be to IPartDoc::CreateNewBody, so as to arrange for a placeholder for all the trimmed surfaces.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

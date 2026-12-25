@@ -3,36 +3,10 @@ type: method
 interface: IDatumTargetSym
 member: GetDatumReferenceLabel
 returns: System.String
-parameters:
-  -
-    name: WhichOne
-    type: System.Int32
-    description: 0-based index indicating the datum reference label to get
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDatumTargetSym.SetDatumReferenceLabel
-keywords:
-  - getdatumreferencelabel
-  - idatumtargetsym
-  - datum
-  - target
-  - sym
-  - reference
-  - label
-  - which
-  - one
-  - int32
-  - string
-  - insert
-  - modify
-  - symbol
-  - vb
-  - net
-  - vba
+since_version: 2000 SP0
+categories: [dimensions]
 ---
 
 # IDatumTargetSym.GetDatumReferenceLabel
@@ -42,11 +16,9 @@ Gets the specified datum target reference label.
 ## Signature
 
 ```csharp
-System.String GetDatumReferenceLabel( 
-   System.Int32
-WhichOne
-)
+System.String GetDatumReferenceLabel(System.Int32 WhichOne)
 ```
+
 ## Parameters
 
 - `WhichOne` (System.Int32): 0-based index indicating the datum reference label to get
@@ -55,11 +27,15 @@ WhichOne
 
 Datum reference label
 
+## Availability
+
+SOLIDWORKS 2000 SP0 and later
+
 ## Examples
 
-- Insert and Modify Datum Target Symbol (C#) (Insert_and_Modify_Datum_Target_Symbol_Example_CSharp.htm)
-- Insert and Modify Datum Target Symbol (VB.NET) (Insert_and_Modify_Datum_Target_Symbol_Example_VBNET.htm)
-- Insert and Modify Datum Target Symbol (VBA) (Insert_and_Modify_Datum_Target_Symbol_Example_VB.htm)
+- [Insert and Modify Datum Target Symbol (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Modify_Datum_Target_Symbol_Example_CSharp.htm)
+- [Insert and Modify Datum Target Symbol (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Modify_Datum_Target_Symbol_Example_VBNET.htm)
+- [Insert and Modify Datum Target Symbol (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Modify_Datum_Target_Symbol_Example_VB.htm)
 
 ## See Also
 

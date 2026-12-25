@@ -3,81 +3,10 @@ type: method
 interface: IModelDocExtension
 member: Compare3DPMI
 returns: System.Boolean
-parameters:
-  -
-    name: ReferenceDocument
-    type: System.String
-    description: Path and file name of the open part document
-  -
-    name: ModifiedDocument
-    type: System.String
-    description: Path and file name of a different and open version of ReferenceDocument
-  -
-    name: ReportName
-    type: System.String
-    description: Name for the report and name of the folder to which to save the report and bitmap image files
-  -
-    name: ReportFolderPath
-    type: System.String
-    description: Path to the folder specified in ReportName in which to save the report and bitmap image files
-  -
-    name: ReportSaveOptions
-    type: System.Int32
-    description: Save options for the report as defined in sw3DPMISaveOptions_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - parts
-  - see
-  - also
-  - ipartdoc
-  - compare
-  - model
-  - documents
-  - imodeldoc2
-  - imodeldocextension
-  - interfaces
-  - mbd
-  - product
-  - manufacturing
-  - information
-  - pmi
-  - dimxpert
-  - annotations
-  - dimensions
-  - annotation
-  - iannotation
-  - dimension
-  - idimension
-  - reference
-  - compare3dpmi
-  - doc
-  - extension
-  - compare3
-  - dpmi
-  - document
-  - string
-  - modified
-  - report
-  - name
-  - folder
-  - path
-  - save
-  - options
-  - int32
-  - boolean
-  - different
-  - versions
-  - same
-  - part
-  - vb
-  - net
-  - vba
+since_version: 2017 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.Compare3DPMI
@@ -87,23 +16,9 @@ Compare DimXpert annotations, reference dimensions, and other annotations betwee
 ## Signature
 
 ```csharp
-System.Boolean Compare3DPMI( 
-   System.String
-ReferenceDocument
-,
-   System.String
-ModifiedDocument
-,
-   System.String
-ReportName
-,
-   System.String
-ReportFolderPath
-,
-   System.Int32
-ReportSaveOptions
-)
+System.Boolean Compare3DPMI(System.String ReferenceDocument, System.String ModifiedDocument, System.String ReportName, System.String ReportFolderPath, System.Int32 ReportSaveOptions)
 ```
+
 ## Parameters
 
 - `ReferenceDocument` (System.String): Path and file name of the open part document
@@ -116,8 +31,12 @@ ReportSaveOptions
 
 True if the method executed, false if not
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## Examples
 
-- Compare DimXpert Annotations in Different Versions of Same Part (C#) (Compare_DimXpert_Annotations_in_Different_Versions_of_Same_Part_Example_CSharp.htm)
-- Compare DimXpert Annotations in Different Versions of Same Part (VB.NET) (Compare_DimXpert_Annotations_in_Different_Versions_of_Same_Part_Example_VBNET.htm)
-- Compare DimXpert Annotations in Different Versions of Same Part (VBA) (Compare_DimXpert_Annotations_in_Different_Versions_of_Same_Part_Example_VB.htm)
+- [Compare DimXpert Annotations in Different Versions of Same Part (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Compare_DimXpert_Annotations_in_Different_Versions_of_Same_Part_Example_CSharp.htm)
+- [Compare DimXpert Annotations in Different Versions of Same Part (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Compare_DimXpert_Annotations_in_Different_Versions_of_Same_Part_Example_VBNET.htm)
+- [Compare DimXpert Annotations in Different Versions of Same Part (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Compare_DimXpert_Annotations_in_Different_Versions_of_Same_Part_Example_VB.htm)

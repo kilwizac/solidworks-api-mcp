@@ -1,15 +1,33 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_AddCustomPropertyNotifyEventHandler
-inherits: null
-description: Post-notifies the user program when the user has added a custom property.
-member_count: 0
 docset: sldworksapi
-categories:
-  - parts
-common_members: []
+deprecated: false
+since_version: 2001Plus SP1
+categories: [parts]
 ---
 
 # DPartDocEvents_AddCustomPropertyNotifyEventHandler
 
 Post-notifies the user program when the user has added a custom property.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_AddCustomPropertyNotifyEventHandler(System.String propName, System.String Configuration, System.String Value, System.Int32 valueType)
+```
+
+## Parameters
+
+- `propName` (System.String): Name of the new custom property
+- `Configuration` (System.String): Configuration that contains the property
+- `Value` (System.String): Value of the new property
+- `valueType` (System.Int32): Valid type for VARIANT; see Microsoft MSDN for a list of valid VARIANT types
+
+## Remarks
+
+If developing a C++ application, use swPartAddCustomPropertyNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

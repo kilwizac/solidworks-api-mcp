@@ -3,28 +3,10 @@ type: method
 interface: IModelDoc2
 member: SketchAlign
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related: []
-keywords:
-  - align
-  - sketches
-  - sketch
-  - see
-  - also
-  - isketch
-  - sketchalign
-  - imodeldoc2
-  - model
-  - doc2
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.SketchAlign
@@ -36,10 +18,7 @@ Aligns the selected sketch entities.
 ```csharp
 void SketchAlign()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

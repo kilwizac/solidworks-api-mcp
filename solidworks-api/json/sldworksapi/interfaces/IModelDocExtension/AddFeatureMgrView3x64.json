@@ -1,0 +1,48 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDocExtension",
+  "member": "AddFeatureMgrView3x64",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP1",
+  "categories": [
+   "core",
+   "features",
+   "ui"
+  ]
+ },
+ "title": "IModelDocExtension.AddFeatureMgrView3x64",
+ "description": "Adds the specified tab to the FeatureManager design tree view in x64 applications.",
+ "signature": "System.Boolean AddFeatureMgrView3x64(ref System.Int64 Bitmap, ref System.Int64 AppView, System.String ToolTip, System.Int32 WhichPane)",
+ "parameters": [
+  {
+   "name": "Bitmap",
+   "type": "System.Int64",
+   "description": "Pointer to the bitmap that you want to use for the FeatureManager design tree tab; the bitmap should be no larger than 16x18; this standard pointer is created by performing a New on Cbitmap"
+  },
+  {
+   "name": "AppView",
+   "type": "System.Int64",
+   "description": "Pointer to an existing view that you want to use as your FeatureManager design tree view. If you do not have an existing view, then use IModelViewMgr::CreateFeatureMgrView2, which returns a view handle"
+  },
+  {
+   "name": "ToolTip",
+   "type": "System.String",
+   "description": "Tooltip string"
+  },
+  {
+   "name": "WhichPane",
+   "type": "System.Int32",
+   "description": "Pane in which to add the view as defined in swFeatMgrPane_e"
+  }
+ ],
+ "returns": "True if the FeatureManager design tree view tab is added successfully, false if not",
+ "remarks": "See the Remarks in IModelDoc2::AddFeatureMgrView3 for more information about using this x64 method.",
+ "examples": [],
+ "related": [
+  "IModelDocExtension.ActivateFeatureMgrViewx64",
+  "IModelDocExtension.DeActivateFeatureMgrViewx64"
+ ]
+}

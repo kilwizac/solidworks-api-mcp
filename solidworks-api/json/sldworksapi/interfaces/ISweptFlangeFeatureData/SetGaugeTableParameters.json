@@ -1,57 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISweptFlangeFeatureData",
-    "member": "SetGaugeTableParameters",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "DispIn",
-        "type": "System.Object",
-        "description": "ISheetMetalGaugeTableParameters"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "setgaugetableparameters",
-      "isweptflangefeaturedata",
-      "swept",
-      "flange",
-      "feature",
-      "data",
-      "gauge",
-      "table",
-      "parameters",
-      "disp",
-      "object",
-      "void",
-      "isheetmetalgaugetableparameters"
-    ]
-  },
-  "title": "ISweptFlangeFeatureData.SetGaugeTableParameters",
-  "description": "Sets the gauge table parameters object.",
-  "signature": "void SetGaugeTableParameters( \n   System.Object\nDispIn\n)",
-  "parameters": [
-    {
-      "name": "DispIn",
-      "type": "System.Object",
-      "description": "ISheetMetalGaugeTableParameters"
-    }
-  ],
-  "returns": "",
-  "remarks": "This method is valid only if\nISweptFlangeFeatureData::UseGaugeTable\nis true.\nUse\nISweptFlangeFeatureData::GetGaugeTableParameters\nto specify DispIn.",
-  "examples": [
-    {
-      "title": "ISheetMetalGaugeTableParameters",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISweptFlangeFeatureData",
+  "member": "SetGaugeTableParameters",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2021 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "ISweptFlangeFeatureData.SetGaugeTableParameters",
+ "description": "Sets the gauge table parameters object.",
+ "signature": "void SetGaugeTableParameters(System.Object DispIn)",
+ "parameters": [
+  {
+   "name": "DispIn",
+   "type": "System.Object",
+   "description": "ISheetMetalGaugeTableParameters"
+  }
+ ],
+ "returns": "",
+ "remarks": "This method is valid only if ISweptFlangeFeatureData::UseGaugeTable is true.\n\nUse ISweptFlangeFeatureData::GetGaugeTableParameters to specify DispIn.",
+ "examples": [
+  {
+   "title": "ISheetMetalGaugeTableParameters",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html"
+  }
+ ],
+ "related": []
 }

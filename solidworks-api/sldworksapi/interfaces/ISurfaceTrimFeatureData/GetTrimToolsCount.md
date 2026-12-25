@@ -3,26 +3,10 @@ type: method
 interface: ISurfaceTrimFeatureData
 member: GetTrimToolsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfaceTrimFeatureData.IGetTrimTools
-  - ISurfaceTrimFeatureData.ISetTrimTools
-  - ISurfaceTrimFeatureData.TrimTools
-keywords:
-  - gettrimtoolscount
-  - isurfacetrimfeaturedata
-  - surface
-  - trim
-  - feature
-  - data
-  - tools
-  - count
-  - int32
+since_version: 2001Plus SP2
+categories: [features]
 ---
 
 # ISurfaceTrimFeatureData.GetTrimToolsCount
@@ -34,17 +18,18 @@ Gets the number of trim tools for this surface trim feature.
 ```csharp
 System.Int32 GetTrimToolsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of trim tools
 
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
+
 ## Examples
 
-- ISurfaceTrimFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceTrimFeatureData)
+- [ISurfaceTrimFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceTrimFeatureData.html)
 
 ## See Also
 

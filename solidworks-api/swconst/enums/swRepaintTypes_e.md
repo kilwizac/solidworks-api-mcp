@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRepaintTypes_e
-description: Repaint notification types.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swRepaintTypes_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUnitSystem_e
-description: System units.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swUnitSystem_e

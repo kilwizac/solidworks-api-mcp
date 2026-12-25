@@ -3,25 +3,11 @@ type: property
 interface: IMirrorComponentFeatureData
 member: FlipDirections
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - flipdirections
-  - imirrorcomponentfeaturedata
-  - mirror
-  - component
-  - feature
-  - data
-  - flip
-  - directions
-  - object
-readonly: null
+since_version: 2020 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IMirrorComponentFeatureData.FlipDirections
@@ -33,9 +19,6 @@ Gets or sets whether to reverse the direction of alignment for selected alignmen
 ```csharp
 System.Object FlipDirections {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,11 +26,14 @@ Array of Boolean values; true to flip alignment directions, false to not
 
 ## Remarks
 
-This property is valid only if
-IMirrorComponentFeatureData::AlignmentReferences
-is not Nothing or null.
+This property is valid only if IMirrorComponentFeatureData::AlignmentReferences is not Nothing or null.
+
 If this property is not explicitly set, it defaults to false.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- IMirrorComponentFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData)
+- [IMirrorComponentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData.html)

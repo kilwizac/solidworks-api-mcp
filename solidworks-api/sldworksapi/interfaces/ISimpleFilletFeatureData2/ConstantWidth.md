@@ -3,24 +3,11 @@ type: property
 interface: ISimpleFilletFeatureData2
 member: ConstantWidth
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - constantwidth
-  - isimplefilletfeaturedata2
-  - simple
-  - fillet
-  - feature
-  - data2
-  - constant
-  - width
-  - boolean
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISimpleFilletFeatureData2.ConstantWidth
@@ -32,14 +19,15 @@ Gets or sets whether this simple fillet has a constant width.
 ```csharp
 System.Boolean ConstantWidth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if simple fillet has constant width, false if not
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- ISimpleFilletFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimpleHoleFeatureData2)
+- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)

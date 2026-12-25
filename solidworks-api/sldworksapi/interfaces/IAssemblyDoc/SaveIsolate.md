@@ -3,43 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: SaveIsolate
 returns: System.Boolean
-parameters:
-  -
-    name: Name
-    type: System.String
-    description: Name of the new display state to which to save the characteristics of the isolated components
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - file-io
-  - ui
-related:
-  - IAssemblyDoc.ExitIsolate
-  - IAssemblyDoc.SetIsolateVisibility
-keywords:
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - display
-  - states
-  - isolate
-  - components
-  - icomponent2
-  - saveisolate
-  - assembly
-  - doc
-  - save
-  - name
-  - string
-  - boolean
-  - component
-  - vb
-  - net
-  - vba
+since_version: 2017 SP0
+categories: [assemblies, core, file-io, ui]
 ---
 
 # IAssemblyDoc.SaveIsolate
@@ -49,11 +16,9 @@ Saves the display characteristics of the isolated components to a new display st
 ## Signature
 
 ```csharp
-System.Boolean SaveIsolate( 
-   System.String
-Name
-)
+System.Boolean SaveIsolate(System.String Name)
 ```
+
 ## Parameters
 
 - `Name` (System.String): Name of the new display state to which to save the characteristics of the isolated components
@@ -62,11 +27,15 @@ Name
 
 True if a new display state of the characteristics of the isolated components is created, false if not
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## Examples
 
-- Isolate Component (C#) (Isolate_Component_Example_CSharp.htm)
-- Isolate Component (VB.NET) (Isolate_Component_Example_VBNET.htm)
-- Isolate Component (VBA) (Isolate_Component_Example_VB.htm)
+- [Isolate Component (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Isolate_Component_Example_CSharp.htm)
+- [Isolate Component (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Isolate_Component_Example_VBNET.htm)
+- [Isolate Component (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Isolate_Component_Example_VB.htm)
 
 ## See Also
 

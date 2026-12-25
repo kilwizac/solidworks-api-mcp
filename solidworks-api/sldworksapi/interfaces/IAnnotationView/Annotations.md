@@ -3,23 +3,10 @@ type: property
 interface: IAnnotationView
 member: Annotations
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-  - ui
-related:
-  - IAnnotationView.AnnotationCount
-  - IAnnotationView.IGetAnnotations
-keywords:
-  - annotations
-  - iannotationview
-  - annotation
-  - view
-  - object
+since_version: 2008 SP0
+categories: [dimensions, documents, ui]
 readonly: true
 ---
 
@@ -32,15 +19,16 @@ Obsolete. Superseded by IAnnotationView::GetAnnotations2.
 ```csharp
 System.Object Annotations {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Annotations
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
-- `IAnnotationView.AnnotationCount`
 - `IAnnotationView.IGetAnnotations`
+- `IAnnotationView.AnnotationCount`

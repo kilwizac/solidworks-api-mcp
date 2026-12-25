@@ -3,30 +3,11 @@ type: property
 interface: ISketchBlockInstance
 member: TextDisplay
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - text
-  - textdisplay
-  - sketch
-  - block
-  - instance
-  - display
-  - int32
-  - information
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchBlockInstance.TextDisplay
@@ -38,14 +19,15 @@ Gets or sets whether to display text for this block instance.
 ```csharp
 System.Int32 TextDisplay {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Display state as defined in swBlockInstanceTextDisplay_e
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get Block Information (VBA) (Get_Block_Information_Example_VB.htm)
+- [Get Block Information (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Block_Information_Example_VB.htm)

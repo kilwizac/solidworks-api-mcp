@@ -3,24 +3,11 @@ type: property
 interface: IIndentFeatureData
 member: CutDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IIndentFeatureData.IsCut
-keywords:
-  - cutdirection
-  - iindentfeaturedata
-  - indent
-  - feature
-  - data
-  - cut
-  - direction
-  - boolean
-readonly: null
+since_version: 2016 SP0
+categories: [features]
+readonly: false
 ---
 
 # IIndentFeatureData.CutDirection
@@ -32,13 +19,14 @@ Gets or sets whether to flip the side of the cut for this indent feature.
 ```csharp
 System.Boolean CutDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to flip the side of the cut, false to not
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

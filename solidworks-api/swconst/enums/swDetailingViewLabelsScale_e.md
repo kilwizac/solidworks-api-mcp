@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingViewLabelsScale_e
-description: Format of the titles to use in front of the auxiliary view scales.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swDetailingViewLabelsScale_e

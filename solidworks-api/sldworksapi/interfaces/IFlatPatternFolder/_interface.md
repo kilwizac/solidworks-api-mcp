@@ -1,24 +1,31 @@
 ---
 type: interface
 interface: IFlatPatternFolder
-inherits: null
-description: Allows access to the flat-pattern folder in the FeatureManager design tree.
-member_count: 3
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - GetFeature
-  - GetFlatPatternCount
-  - GetFlatPatterns
+deprecated: false
+since_version: 2014 SP0
+categories: [features]
 ---
 
 # IFlatPatternFolder
 
 Allows access to the flat-pattern folder in the FeatureManager design tree.
 
-## Common Members
+## Remarks
 
-- `GetFeature`
-- `GetFlatPatternCount`
-- `GetFlatPatterns`
+The FeatureManager design tree of a multi-body sheet metal part created in SOLIDWORKS 2013 and later contains a flat-pattern folder with multiple flat-pattern features. This interface allows access to the flat-pattern folder.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
+## Examples
+
+- [Get Flat-Pattern Folder Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Flat_Pattern_Folder_Feature_Example_VB.htm)
+- [Get Flat-Pattern Folder Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Flat_Pattern_Folder_Feature_Example_VBNET.htm)
+- [Get Flat-Pattern Folder Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Flat_Pattern_Folder_Feature_Example_CSharp.htm)
+
+## Accessors
+
+- `IFeature.GetSpecificFeature2`
+- `IFeatureManager.GetFlatPatternFolder`

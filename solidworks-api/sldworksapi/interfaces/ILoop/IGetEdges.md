@@ -2,20 +2,11 @@
 type: method
 interface: ILoop
 member: IGetEdges
-returns: System.Intptr
-parameters: []
+returns: System.IntPtr
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - igetedges
-  - iloop
-  - loop
-  - edges
-  - intptr
+categories: [geometry]
 ---
 
 # ILoop.IGetEdges
@@ -27,10 +18,3 @@ Obsolete. Superseded by ILoop2::IGetEdges.
 ```csharp
 System.IntPtr IGetEdges()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

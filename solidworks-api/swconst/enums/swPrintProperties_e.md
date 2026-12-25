@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPrintProperties_e
-description: Print properties.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPrintProperties_e

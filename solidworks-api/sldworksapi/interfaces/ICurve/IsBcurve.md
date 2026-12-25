@@ -3,27 +3,10 @@ type: method
 interface: ICurve
 member: IsBcurve
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - documents
-related:
-  - ICurve.GetBCurveParams
-  - ICurve.GetSplinePts
-  - ICurve.IGetBCurveParams
-  - ICurve.IGetBCurveParamsSize2
-  - ICurve.IGetSplinePts
-  - ICurve.IGetSplinePtsSize
-  - ICurve.Identity
-  - ICurve.MakeBsplineCurve
-keywords:
-  - isbcurve
-  - icurve
-  - curve
-  - bcurve
-  - boolean
+categories: [documents]
 ---
 
 # ICurve.IsBcurve
@@ -35,9 +18,6 @@ Gets whether the curve is a b-spline curve.
 ```csharp
 System.Boolean IsBcurve()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,9 +31,9 @@ This method returns True if the curve is an intersection curve, ellipse, trimmin
 
 - `ICurve.GetBCurveParams`
 - `ICurve.GetSplinePts`
+- `ICurve.Identity`
 - `ICurve.IGetBCurveParams`
 - `ICurve.IGetBCurveParamsSize2`
 - `ICurve.IGetSplinePts`
 - `ICurve.IGetSplinePtsSize`
-- `ICurve.Identity`
 - `ICurve.MakeBsplineCurve`

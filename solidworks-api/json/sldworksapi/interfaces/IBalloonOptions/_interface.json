@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IBalloonOptions",
-    "inherits": null,
-    "description": "Allows access to balloon options.",
-    "member_count": 16,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "CustomSize",
-      "ItemNumberIncrement",
-      "ItemNumberStart",
-      "ItemOrder",
-      "Layername",
-      "LowerText",
-      "LowerTextContent",
-      "QuantityDenotationText"
-    ]
-  },
-  "title": "IBalloonOptions",
-  "description": "Allows access to balloon options.",
-  "common_members": [
-    "CustomSize",
-    "ItemNumberIncrement",
-    "ItemNumberStart",
-    "ItemOrder",
-    "Layername",
-    "LowerText",
-    "LowerTextContent",
-    "QuantityDenotationText"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IBalloonOptions",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IBalloonOptions",
+ "description": "Allows access to balloon options.",
+ "remarks": "To create a BOM balloon:\n1. Select an item for which to create a BOM balloon.\n2. Call IModelDocExtension::CreateBalloonOptions to create an IBalloonOptions object.\n3. Set the properties on the IBalloonOptions object.\n4. Pass the IBalloonOptions object in a call to IModelDocExtension::InsertBOMBalloon2.",
+ "examples": [
+  {
+   "title": "Insert and Show BOM Table and BOM Balloon (VBA)",
+   "href": "Insert_and_Show_BOM_Table_and_BOM_Balloon_Example_VB.htm"
+  },
+  {
+   "title": "Insert and Show BOM Table and BOM Balloon (VB.NET)",
+   "href": "Insert_and_Show_BOM_Table_and_BOM_Balloon_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert and Show BOM Table and BOM Balloon (C#)",
+   "href": "Insert_and_Show_BOM_Table_and_BOM_Balloon_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IStackedBalloonOptions",
+  "IAutoBalloonOptions"
+ ],
+ "accessors": [
+  "IModelDocExtension.CreateBalloonOptions",
+  "INote.GetBalloonOptions"
+ ]
 }

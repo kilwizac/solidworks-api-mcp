@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swChainPatternPitchMethod_e
-description: Chain pattern pitch methods.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swChainPatternPitchMethod_e

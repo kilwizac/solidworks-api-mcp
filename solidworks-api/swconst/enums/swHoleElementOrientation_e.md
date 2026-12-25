@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHoleElementOrientation_e
-description: Advanced Hole orientations.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swHoleElementOrientation_e

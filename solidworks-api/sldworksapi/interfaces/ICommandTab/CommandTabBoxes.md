@@ -3,23 +3,10 @@ type: method
 interface: ICommandTab
 member: CommandTabBoxes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ICommandTab.GetCommandTabBoxCount
-  - ICommandTab.IGetCommandTabBoxes
-  - ICommandTab.RemoveCommandTabBox
-keywords:
-  - commandtabboxes
-  - icommandtab
-  - command
-  - tab
-  - boxes
-  - object
+since_version: 2008 SP0
+categories: [ui]
 ---
 
 # ICommandTab.CommandTabBoxes
@@ -31,13 +18,14 @@ Gets the tab boxes on this CommandManager tab.
 ```csharp
 System.Object CommandTabBoxes()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of CommandManager tab boxes on this CommandManager tab
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

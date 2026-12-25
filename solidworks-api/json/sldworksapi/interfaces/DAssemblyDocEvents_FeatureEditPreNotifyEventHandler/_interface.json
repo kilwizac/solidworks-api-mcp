@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_FeatureEditPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when the user edits the definition of a selected feature.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_FeatureEditPreNotifyEventHandler",
-  "description": "Pre-notifies the user program when the user edits the definition of a selected feature.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_FeatureEditPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies",
+   "features"
+  ]
+ },
+ "title": "DAssemblyDocEvents_FeatureEditPreNotifyEventHandler",
+ "description": "Pre-notifies the user program when the user edits the definition of a selected feature.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_FeatureEditPreNotifyEventHandler(System.Object EditFeature)",
+ "parameters": [
+  {
+   "name": "EditFeature",
+   "type": "System.Object",
+   "description": "Edited feature definition"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyFeatureEditPreNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

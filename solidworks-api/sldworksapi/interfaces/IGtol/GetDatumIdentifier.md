@@ -3,21 +3,10 @@ type: method
 interface: IGtol
 member: GetDatumIdentifier
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - dimensions
-related:
-  - IGtol.SetDatumIdentifier
-keywords:
-  - getdatumidentifier
-  - igtol
-  - gtol
-  - datum
-  - identifier
-  - string
+categories: [dimensions]
 ---
 
 # IGtol.GetDatumIdentifier
@@ -29,9 +18,6 @@ Gets the datum identifier.
 ```csharp
 System.String GetDatumIdentifier()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

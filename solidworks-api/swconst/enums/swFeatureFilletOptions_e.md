@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFeatureFilletOptions_e
-description: Fillet/chamfer options. Bitmask.
-member_count: 15
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 15
+categories: [constants]
 ---
 
 # swFeatureFilletOptions_e

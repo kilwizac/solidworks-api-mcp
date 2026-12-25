@@ -3,21 +3,10 @@ type: property
 interface: IPrintSpecification
 member: SheetCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - print
-  - specification
-  - sheetcount
-  - iprintspecification
-  - sheet
-  - count
-  - int32
+since_version: 2015 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -30,14 +19,15 @@ Gets the number of sheets in this drawing.
 ```csharp
 System.Int32 SheetCount {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of sheets
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IPrintSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrintSpecification)
+- [IPrintSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IPrintSpecification.html)

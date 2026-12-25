@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DModelViewEvents_UserClearSelectionsNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when a user:\nClicks the right-mouse button when the pointer is over a selection box on a PropertyManager page.\nSelects\nClear Selections\non the short-cut menu.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "selections",
-      "ui"
-    ],
-    "common_members": []
-  },
-  "title": "DModelViewEvents_UserClearSelectionsNotifyEventHandler",
-  "description": "Fired when a user:\nClicks the right-mouse button when the pointer is over a selection box on a PropertyManager page.\nSelects\nClear Selections\non the short-cut menu.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DModelViewEvents_UserClearSelectionsNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "selections",
+   "ui"
+  ]
+ },
+ "title": "DModelViewEvents_UserClearSelectionsNotifyEventHandler",
+ "description": "Fired when a user:\n1. Clicks the right-mouse button when the pointer is over a selection box on a PropertyManager page.\n2. Selects Clear Selections on the short-cut menu.",
+ "signature": "public delegate System.Int32 DModelViewEvents_UserClearSelectionsNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swViewUserClearSelectionsNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

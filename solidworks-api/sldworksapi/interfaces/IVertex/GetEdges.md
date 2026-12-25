@@ -3,22 +3,10 @@ type: method
 interface: IVertex
 member: GetEdges
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IVertex.EnumEdges
-keywords:
-  - getedges
-  - ivertex
-  - vertex
-  - edges
-  - object
-  - vba
+since_version: 2004 SP2
+categories: [documents, geometry]
 ---
 
 # IVertex.GetEdges
@@ -30,17 +18,18 @@ Gets a list of enumerated edges corresponding to this vertex.
 ```csharp
 System.Object GetEdges()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of edges corresponding to this vertex
 
+## Availability
+
+SOLIDWORKS 2004 SP2 and later
+
 ## Examples
 
-- Get Edges for Vertex (VBA) (Get_Edges_for_Vertex_Example_VB.htm)
+- [Get Edges for Vertex (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edges_for_Vertex_Example_VB.htm)
 
 ## See Also
 

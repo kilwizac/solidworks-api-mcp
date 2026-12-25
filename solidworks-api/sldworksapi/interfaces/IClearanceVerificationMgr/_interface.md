@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: IClearanceVerificationMgr
-inherits: null
-description: Allows you to check the clearance between selected components and/or faces in assemblies.
-member_count: 8
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - CalculateClearances
-  - CheckClearanceBetween
-  - GetComponentsOrFacesToCheck
-  - GetMinimumAcceptableClearance
-  - IgnoreClearanceEqualToSpecifiedValue
-  - SetComponentsOrFacesToCheck
-  - SetMinimumAcceptableClearance
-  - TreatSubAssembliesAsComponents
+deprecated: false
+since_version: 2024 SP1
+categories: [documents]
 ---
 
 # IClearanceVerificationMgr
 
 Allows you to check the clearance between selected components and/or faces in assemblies.
 
-## Common Members
+## Remarks
 
-- `CalculateClearances`
-- `CheckClearanceBetween`
-- `GetComponentsOrFacesToCheck`
-- `GetMinimumAcceptableClearance`
-- `IgnoreClearanceEqualToSpecifiedValue`
-- `SetComponentsOrFacesToCheck`
-- `SetMinimumAcceptableClearance`
-- `TreatSubAssembliesAsComponents`
+For more information see SOLIDWORKS online Help > Assemblies > Detecting Problems > Clearance Verification.
+
+## Availability
+
+SOLIDWORKS 2024 SP1 and later
+
+## See Also
+
+- `IClearanceResult`
+
+## Accessors
+
+- `IAssemblyDoc.ClearanceVerificationManager`

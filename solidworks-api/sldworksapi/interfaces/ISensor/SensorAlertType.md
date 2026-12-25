@@ -3,28 +3,11 @@ type: property
 interface: ISensor
 member: SensorAlertType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - ISensor.SensorAlertEnabled
-  - ISensor.SensorAlertState
-  - ISensor.SensorAlertValue1
-  - ISensor.SensorAlertValue2
-keywords:
-  - sensoralerttype
-  - isensor
-  - sensor
-  - alert
-  - type
-  - int32
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2009 SP2
+categories: [ui]
+readonly: false
 ---
 
 # ISensor.SensorAlertType
@@ -36,19 +19,20 @@ Gets or sets the type of alert for this sensor.
 ```csharp
 System.Int32 SensorAlertType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of sensor as defined by swSensorAlertType_e
 
+## Availability
+
+SOLIDWORKS 2009 SP2 and later
+
 ## Examples
 
-- Get and Set Sensor (C#) (Get_and_Set_Sensor_Example_CSharp.htm)
-- Get and Set Sensor (VB.NET) (Get_and_Set_Sensor_Example_VBNET.htm)
-- Get and Set Sensor (VBA) (Get_and_Set_Sensor_Example_VB.htm)
+- [Get and Set Sensor (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_CSharp.htm)
+- [Get and Set Sensor (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VBNET.htm)
+- [Get and Set Sensor (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VB.htm)
 
 ## See Also
 

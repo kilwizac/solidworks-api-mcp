@@ -3,23 +3,10 @@ type: method
 interface: IComponent2
 member: IsPatternInstance
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - instances
-  - components
-  - assemblies
-  - ispatterninstance
-  - icomponent2
-  - component2
-  - pattern
-  - instance
-  - boolean
+since_version: 2007 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.IsPatternInstance
@@ -31,9 +18,6 @@ Gets whether the component is a member of a pattern instance.
 ```csharp
 System.Boolean IsPatternInstance()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,5 +25,8 @@ True if the component is a member of pattern instance, false if not
 
 ## Remarks
 
-True if the component is a member of
-pattern instance, false if not
+True if the component is a member of pattern instance, false if not
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

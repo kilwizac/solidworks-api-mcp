@@ -3,37 +3,10 @@ type: method
 interface: IView
 member: GetFirstWeldBead
 returns: WeldBead
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetWeldBeads
-  - IView.IGetWeldBeads
-  - IWeldBead.GetNext
-keywords:
-  - weld
-  - beads
-  - see
-  - iweldmentbeadfeaturedata
-  - iweldbead
-  - interfaces
-  - drawing
-  - views
-  - also
-  - iview
-  - view
-  - getfirstweldbead
-  - first
-  - bead
-  - symbol
-  - data
-  - vba
-  - vb
-  - net
+since_version: 2005 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetFirstWeldBead
@@ -45,22 +18,23 @@ Gets the first weld bead annotation in this view.
 ```csharp
 WeldBead GetFirstWeldBead()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 First weld bead
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- Get Weld Bead Symbol Data (VBA) (Get_Weld_Bead_End_Treatment_Symbol_Data_Example_VB.htm)
-- Get Weld Bead Symbol Data (VB.NET) (Get_Weld_Bead_End_Treatment_Symbol_Data_Example_VBNET.htm)
-- Get Weld Bead Symbol Data (C#) (Get_Weld_Bead_End_Treatment_Symbol_Data_Example_CSharp.htm)
+- [Get Weld Bead Symbol Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Weld_Bead_End_Treatment_Symbol_Data_Example_VB.htm)
+- [Get Weld Bead Symbol Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Weld_Bead_End_Treatment_Symbol_Data_Example_VBNET.htm)
+- [Get Weld Bead Symbol Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Weld_Bead_End_Treatment_Symbol_Data_Example_CSharp.htm)
 
 ## See Also
 
-- `IView.GetWeldBeads`
-- `IView.IGetWeldBeads`
 - `IWeldBead.GetNext`
+- `IView.IGetWeldBeads`
+- `IView.GetWeldBeads`

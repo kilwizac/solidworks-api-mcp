@@ -3,23 +3,11 @@ type: property
 interface: INote
 member: ToBoundingBox
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - note
-  - see
-  - also
-  - inote
-  - bounding
-  - box
-  - toboundingbox
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # INote.ToBoundingBox
@@ -31,9 +19,6 @@ Gets and sets whether to select the To bounding box option for leaders in this n
 ```csharp
 System.Boolean ToBoundingBox {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,8 @@ True to select the To bounding box option, false to not
 
 ## Remarks
 
-See the SOLIDWORKS Help for information about the
-To bounding box
-option.
+See the SOLIDWORKS Help for information about the To bounding box option.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

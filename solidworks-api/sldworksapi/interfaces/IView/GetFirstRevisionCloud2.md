@@ -3,30 +3,10 @@ type: method
 interface: IView
 member: GetFirstRevisionCloud2
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetRevisionCloudCount
-  - IView.GetRevisionClouds
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - revision
-  - clouds
-  - irevisioncloud
-  - view
-  - getfirstrevisioncloud2
-  - first
-  - cloud2
-  - object
+since_version: 2025 SP1
+categories: [drawings, ui]
 ---
 
 # IView.GetFirstRevisionCloud2
@@ -38,9 +18,6 @@ Gets the first revision cloud annotation in this view.
 ```csharp
 System.Object GetFirstRevisionCloud2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,6 +26,10 @@ IRevisionCloud
 ## Remarks
 
 This method obsoletes IView::GetFirstRevisionCloud by supporting inactive sheets.
+
+## Availability
+
+SOLIDWORKS 2025 SP1 and later
 
 ## See Also
 

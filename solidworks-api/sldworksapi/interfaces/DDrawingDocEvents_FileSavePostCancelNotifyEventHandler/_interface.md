@@ -1,20 +1,26 @@
 ---
-type: interface
+type: event
 interface: DDrawingDocEvents_FileSavePostCancelNotifyEventHandler
-inherits: null
-description: Fired if
-FileSavePostNotify
-is not fired.
-member_count: 0
 docset: sldworksapi
-categories:
-  - drawings
-  - file-io
-common_members: []
+deprecated: false
+since_version: 2005 SP0
+categories: [drawings, file-io]
 ---
 
 # DDrawingDocEvents_FileSavePostCancelNotifyEventHandler
 
-Fired if
-FileSavePostNotify
-is not fired.
+Fired if FileSavePostNotify is not fired.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DDrawingDocEvents_FileSavePostCancelNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swDrawingFileSavePostCancelNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

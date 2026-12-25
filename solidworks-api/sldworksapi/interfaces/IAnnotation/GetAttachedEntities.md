@@ -3,20 +3,10 @@ type: method
 interface: IAnnotation
 member: GetAttachedEntities
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getattachedentities
-  - iannotation
-  - annotation
-  - attached
-  - entities
-  - object
+since_version: 2004 SP0
+categories: [dimensions]
 ---
 
 # IAnnotation.GetAttachedEntities
@@ -28,10 +18,7 @@ Obsolete. Superseded by IAnnotation::GetAttachedEntities2.
 ```csharp
 System.Object GetAttachedEntities()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2004 SP0 and later

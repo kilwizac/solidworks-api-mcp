@@ -1,61 +1,33 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISecondaryMemberUpToMembersFeatureData",
-    "member": "SetPointMemberPairs",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "Points",
-        "type": "System.Object",
-        "description": "Array of IVertex es or ISketchPoint s"
-      },
-      {
-        "name": "Members",
-        "type": "System.Object",
-        "description": "Array of IStructureSystemMemberFeatureData s"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "setpointmemberpairs",
-      "isecondarymemberuptomembersfeaturedata",
-      "secondary",
-      "member",
-      "up",
-      "members",
-      "feature",
-      "data",
-      "point",
-      "pairs",
-      "points",
-      "object",
-      "boolean"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISecondaryMemberUpToMembersFeatureData",
+  "member": "SetPointMemberPairs",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2023 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "ISecondaryMemberUpToMembersFeatureData.SetPointMemberPairs",
+ "description": "Sets the point-member pair(s) used to create one or more secondary structure system up-to members.",
+ "signature": "System.Boolean SetPointMemberPairs(System.Object Points, System.Object Members)",
+ "parameters": [
+  {
+   "name": "Points",
+   "type": "System.Object",
+   "description": "Array of IVertexes or ISketchPoints"
   },
-  "title": "ISecondaryMemberUpToMembersFeatureData.SetPointMemberPairs",
-  "description": "Sets the point-member pair(s) used to create one or more secondary structure system up-to members.",
-  "signature": "System.Boolean SetPointMemberPairs( \n   System.Object\nPoints\n,\n   System.Object\nMembers\n)",
-  "parameters": [
-    {
-      "name": "Points",
-      "type": "System.Object",
-      "description": "Array of IVertex es or ISketchPoint s"
-    },
-    {
-      "name": "Members",
-      "type": "System.Object",
-      "description": "Array of IStructureSystemMemberFeatureData s"
-    }
-  ],
-  "returns": "",
-  "remarks": "Points and Members arrays must be ordered to create point-member pairs.\nThis method is valid only if\nISecondaryMemberUpToMembersFeatureData::MemberPointParametersType\nis set to\nswSecondaryMemberUpToMembersMemberPointParameters_e\n.swSecondaryMemberUpToMembersMemberPointParameters_PointMemberPair.",
-  "examples": [],
-  "related": []
+  {
+   "name": "Members",
+   "type": "System.Object",
+   "description": "Array of IStructureSystemMemberFeatureDatas"
+  }
+ ],
+ "returns": "",
+ "remarks": "Points and Members arrays must be ordered to create point-member pairs.\n\nThis method is valid only if ISecondaryMemberUpToMembersFeatureData::MemberPointParametersType is set to swSecondaryMemberUpToMembersMemberPointParameters_e.swSecondaryMemberUpToMembersMemberPointParameters_PointMemberPair.",
+ "examples": [],
+ "related": []
 }

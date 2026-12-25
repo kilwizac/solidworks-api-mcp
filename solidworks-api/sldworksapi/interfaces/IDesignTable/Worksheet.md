@@ -3,26 +3,10 @@ type: property
 interface: IDesignTable
 member: Worksheet
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IDesignTable.Detach
-  - IDesignTable.FileName
-  - IDesignTable.SaveAsExcelFile
-  - IDesignTable.SourceType
-keywords:
-  - worksheet
-  - idesigntable
-  - design
-  - table
-  - object
-  - microsoft
-  - excel
-  - vba
+since_version: 2007 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -35,9 +19,6 @@ Gets the Microsoft Excel worksheet for this design table.
 ```csharp
 System.Object Worksheet {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,17 +26,19 @@ Microsoft Excel worksheet for this design table
 
 ## Remarks
 
-Before you can call this method, you must call
-IDesignTable::Attach
-.
+Before you can call this method, you must call IDesignTable::Attach.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Get Microsoft Excel Design Table Worksheet (VBA) (Get_Excel_Design_Table_Worksheet_Example_VB.htm)
+- [Get Microsoft Excel Design Table Worksheet (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Excel_Design_Table_Worksheet_Example_VB.htm)
 
 ## See Also
 
-- `IDesignTable.Detach`
 - `IDesignTable.FileName`
 - `IDesignTable.SaveAsExcelFile`
+- `IDesignTable.Detach`
 - `IDesignTable.SourceType`

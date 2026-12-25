@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_DestroyNotifyEventHandler",
-    "inherits": null,
-    "description": "Sent to an MFC-based or a COM-based DLL add-in when the SOLIDWORKS session is about to be destroyed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_DestroyNotifyEventHandler",
-  "description": "Sent to an MFC-based or a COM-based DLL add-in when the SOLIDWORKS session is about to be destroyed.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_DestroyNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_DestroyNotifyEventHandler",
+ "description": "Sent to an MFC-based or a COM-based DLL add-in when the SOLIDWORKS session is about to be destroyed.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_DestroyNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "This is a pre-notification. Add-ins should not perform any cleanup inside this event.\n\nUse ISwAddin::DisconnectFromSw to perform any cleanup of COM-based DLL add-ins.\n\nIf developing a C++ application, use swAppDestroyNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

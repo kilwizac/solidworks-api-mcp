@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInContextEditTransparencyType_e
-description: In-context edit transparency types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swInContextEditTransparencyType_e

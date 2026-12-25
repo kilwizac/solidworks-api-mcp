@@ -3,35 +3,11 @@ type: property
 interface: IWizardHoleFeatureData2
 member: AutoSelect
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related:
-  - IWizardHoleFeatureData2.AutoSelectComponents
-  - IWizardHoleFeatureData2.FeatureScope
-  - IWizardHoleFeatureData2.GetFeatureScopeBodiesCount
-  - IWizardHoleFeatureData2.IGetFeatureScopeBodies
-keywords:
-  - holes
-  - see
-  - also
-  - isimpleholefeaturedata2
-  - iwizardholefeaturedata2
-  - interfaces
-  - feature
-  - scope
-  - autoselect
-  - wizard
-  - hole
-  - data2
-  - auto
-  - select
-  - boolean
-readonly: null
+since_version: 2006 SP0
+categories: [features, selections]
+readonly: false
 ---
 
 # IWizardHoleFeatureData2.AutoSelect
@@ -43,9 +19,6 @@ Gets or sets whether to automatically select all or only specific bodies for the
 ```csharp
 System.Boolean AutoSelect {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -53,13 +26,15 @@ True to automatically select all bodies, false to select specific bodies for IWi
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 
-- `IWizardHoleFeatureData2.AutoSelectComponents`
-- `IWizardHoleFeatureData2.FeatureScope`
 - `IWizardHoleFeatureData2.GetFeatureScopeBodiesCount`
 - `IWizardHoleFeatureData2.IGetFeatureScopeBodies`
+- `IWizardHoleFeatureData2.FeatureScope`
+- `IWizardHoleFeatureData2.AutoSelectComponents`

@@ -3,24 +3,11 @@ type: property
 interface: IEndCapFeatureData
 member: ChamferDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - chamferdistance
-  - iendcapfeaturedata
-  - end
-  - cap
-  - feature
-  - data
-  - chamfer
-  - distance
-  - double
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IEndCapFeatureData.ChamferDistance
@@ -32,9 +19,6 @@ Gets or sets the chamfer distance or fillet radius of the corner of this end-cap
 ```csharp
 System.Double ChamferDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,10 +26,12 @@ Chamfer distance if IEndCapFeatureData::UseChamferCorners is true; fillet radius
 
 ## Remarks
 
-This property is valid only if
-IEndCapFeatureData::UseCornerTreatment
-is true.
+This property is valid only if IEndCapFeatureData::UseCornerTreatment is true.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- IEndCapFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEndCapFeatureData)
+- [IEndCapFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IEndCapFeatureData.html)

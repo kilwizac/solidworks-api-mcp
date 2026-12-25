@@ -3,26 +3,10 @@ type: method
 interface: ILoftFeatureData
 member: GetFeatureScopeBodiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILoftFeatureData.AutoSelect
-  - ILoftFeatureData.FeatureScopeBodies
-  - ILoftFeatureData.ISetFeatureScopeBodies
-keywords:
-  - feature
-  - scope
-  - getfeaturescopebodiescount
-  - iloftfeaturedata
-  - loft
-  - data
-  - bodies
-  - count
-  - int32
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # ILoftFeatureData.GetFeatureScopeBodiesCount
@@ -34,9 +18,6 @@ Gets the number of solid bodies affected by the loft feature in a multibody part
 ```csharp
 System.Int32 GetFeatureScopeBodiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,15 +25,16 @@ Number of solid bodies affected by the loft feature in a multibody part
 
 ## Remarks
 
-Call this method before calling
-ILoftFeatureData::IGetFeatureScopeBodies
-to determine the size of the array for that method.
-If
-ILoftFeatureData::FeatureScope
-is false, then the return value will be 0.
+Call this method before calling ILoftFeatureData::IGetFeatureScopeBodies to determine the size of the array for that method.
+
+If ILoftFeatureData::FeatureScope is false, then the return value will be 0.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 
-- `ILoftFeatureData.AutoSelect`
-- `ILoftFeatureData.FeatureScopeBodies`
 - `ILoftFeatureData.ISetFeatureScopeBodies`
+- `ILoftFeatureData.FeatureScopeBodies`
+- `ILoftFeatureData.AutoSelect`

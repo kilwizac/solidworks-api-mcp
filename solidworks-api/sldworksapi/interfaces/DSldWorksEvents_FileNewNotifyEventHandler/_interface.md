@@ -1,19 +1,23 @@
 ---
-type: interface
+type: event
 interface: DSldWorksEvents_FileNewNotifyEventHandler
-inherits: null
-description: Obsolete. Superseded by
-DSldWorksEvents_FileNewNotify2EventHandler
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - file-io
-common_members: []
+deprecated: true
+since_version: unknown
+categories: [file-io]
 ---
 
 # DSldWorksEvents_FileNewNotifyEventHandler
 
-Obsolete. Superseded by
-DSldWorksEvents_FileNewNotify2EventHandler
-.
+Obsolete. Superseded by DSldWorksEvents_FileNewNotify2EventHandler.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DSldWorksEvents_FileNewNotifyEventHandler(System.Object NewDoc, System.Int32 DocType)
+```
+
+## Parameters
+
+- `NewDoc` (System.Object)
+- `DocType` (System.Int32)

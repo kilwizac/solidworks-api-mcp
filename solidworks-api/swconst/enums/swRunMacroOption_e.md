@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRunMacroOption_e
-description: VBA macro options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swRunMacroOption_e
@@ -19,3 +16,7 @@ VBA macro options.
 |---|---|---|
 | `swRunMacroDefault` | 0 |  |
 | `swRunMacroUnloadAfterRun` | 1 |  |
+
+## Remarks
+
+VSTA macro options not yet implementd.

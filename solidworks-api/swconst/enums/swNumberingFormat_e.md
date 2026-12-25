@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swNumberingFormat_e
-description: Format of numbered list items.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swNumberingFormat_e

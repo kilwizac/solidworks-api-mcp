@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWeldSymbolSymmetric_e
-description: Symmetric characteristics of weld symbols.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swWeldSymbolSymmetric_e

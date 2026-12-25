@@ -3,36 +3,10 @@ type: method
 interface: IFeatMgrView
 member: GetControl
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IFeatMgrView.IGetControl
-keywords:
-  - featuremanager
-  - design
-  - tree
-  - see
-  - also
-  - ifeaturemanager
-  - ifeatmgrview
-  - interfaces
-  - controls
-  - getcontrol
-  - feat
-  - mgr
-  - view
-  - control
-  - object
-  - add
-  - activex
-  - tabs
-  - vb
-  - net
-  - vba
+since_version: 2003 SP0
+categories: [ui]
 ---
 
 # IFeatMgrView.GetControl
@@ -44,19 +18,20 @@ Gets the control associated with this FeatureManager design tree view.
 ```csharp
 System.Object GetControl()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Control object
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## Examples
 
-- Add ActiveX Tabs to FeatureManager Design Tree (C#) (Add_ActiveX_Tabs_to_FeatureManager_Design_Tree_Example_CSharp.htm)
-- Add ActiveX Tabs to FeatureManager Design Tree (VB.NET) (Add_ActiveX_Tabs_to_FeatureManager_Design_Tree_Example_VBNET.htm)
-- Add ActiveX Tabs to FeatureManager Design Tree (VBA) (Add_ActiveX_Tabs_to_FeatureManager_Design_Tree_Example_VB.htm)
+- [Add ActiveX Tabs to FeatureManager Design Tree (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_ActiveX_Tabs_to_FeatureManager_Design_Tree_Example_CSharp.htm)
+- [Add ActiveX Tabs to FeatureManager Design Tree (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_ActiveX_Tabs_to_FeatureManager_Design_Tree_Example_VBNET.htm)
+- [Add ActiveX Tabs to FeatureManager Design Tree (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_ActiveX_Tabs_to_FeatureManager_Design_Tree_Example_VB.htm)
 
 ## See Also
 

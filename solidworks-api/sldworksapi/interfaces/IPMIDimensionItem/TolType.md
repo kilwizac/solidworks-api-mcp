@@ -3,50 +3,36 @@ type: property
 interface: IPMIDimensionItem
 member: TolType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IPMIDimensionItem.MaxVariation
-  - IPMIDimensionItem.MinVariation
-  - IPMIDimensionItem.TolerancePrecision
-keywords:
-  - toltype
-  - ipmidimensionitem
-  - ipmi
-  - dimension
-  - item
-  - tol
-  - type
-  - int32
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIDimensionItem.TolType
 
 Gets the tolerance type of this PMI dimension item.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Int32 TolType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Tolerance type as defined in swTolType_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
 
 ## See Also
 

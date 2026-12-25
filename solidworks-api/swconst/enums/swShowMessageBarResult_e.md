@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swShowMessageBarResult_e
-description: Message bar display result codes.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swShowMessageBarResult_e

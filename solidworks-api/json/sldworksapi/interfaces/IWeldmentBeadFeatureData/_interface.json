@@ -1,35 +1,40 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IWeldmentBeadFeatureData",
-    "inherits": null,
-    "description": "Allows access to a weldment bead feature.",
-    "member_count": 18,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "BeadLength",
-      "BeadPitch",
-      "BeadSize",
-      "BeadType",
-      "GetFaces",
-      "GetFacesCount",
-      "GetVirtualEdges"
-    ]
-  },
-  "title": "IWeldmentBeadFeatureData",
-  "description": "Allows access to a weldment bead feature.",
-  "common_members": [
-    "AccessSelections",
-    "BeadLength",
-    "BeadPitch",
-    "BeadSize",
-    "BeadType",
-    "GetFaces",
-    "GetFacesCount",
-    "GetVirtualEdges"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IWeldmentBeadFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IWeldmentBeadFeatureData",
+ "description": "Allows access to a weldment bead feature.",
+ "remarks": "A bead can be applied to two sides: arrow or other. All of these methods and properties use one of these sides as input. A staggered type of weld bead requires applying the weld bead to both sides.",
+ "examples": [
+  {
+   "title": "Modify Fillet Weld Bead (VBA)",
+   "href": "Modify_Fillet_Weld_Bead_Example_VB.htm"
+  },
+  {
+   "title": "Modify Fillet Weld Bead (VB.NET)",
+   "href": "Modify_Fillet_Weld_Bead_Example_VBNET.htm"
+  },
+  {
+   "title": "Modify Fillet Weld Bead (C#)",
+   "href": "Modify_Fillet_Weld_Bead_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertFilletBeadFeature",
+  "IWeldBead",
+  "IFeatureManager.InsertFilletBeadFeature3",
+  "IAssemblyDoc.InsertWeld",
+  "IAssemblyDoc.InsertWeld2"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

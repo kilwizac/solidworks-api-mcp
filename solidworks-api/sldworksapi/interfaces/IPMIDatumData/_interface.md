@@ -1,24 +1,33 @@
 ---
 type: interface
 interface: IPMIDatumData
-inherits: null
-description: Allows access to the Product and Manufacturing Information (PMI) for a datum annotation in a STEP 242 model.
-member_count: 3
 docset: sldworksapi
-categories:
-  - dimensions
-common_members:
-  - GetDatumFeature
-  - GetDatumTarget
-  - GetDatumType
+deprecated: false
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIDatumData
 
 Allows access to the Product and Manufacturing Information (PMI) for a datum annotation in a STEP 242 model.
 
-## Common Members
+## Remarks
 
-- `GetDatumFeature`
-- `GetDatumTarget`
-- `GetDatumType`
+This interface is valid only if IAnnotation::GetPMIType returns swPMIType_e.swPMIType_Datum.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
+## Examples
+
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
+
+## See Also
+
+- `IPMIDimensionData`
+- `IPMIGtolData`
+
+## Accessors
+
+- `IAnnotation.GetPMIData`

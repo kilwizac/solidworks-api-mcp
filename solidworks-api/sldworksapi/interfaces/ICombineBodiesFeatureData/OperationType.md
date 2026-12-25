@@ -3,27 +3,11 @@ type: property
 interface: ICombineBodiesFeatureData
 member: OperationType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - operationtype
-  - icombinebodiesfeaturedata
-  - combine
-  - bodies
-  - feature
-  - data
-  - operation
-  - type
-  - int32
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICombineBodiesFeatureData.OperationType
@@ -35,16 +19,17 @@ Gets or sets how to combine multiple solid bodies for a combine feature.
 ```csharp
 System.Int32 OperationType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of combination as defined in swCombineBodiesOperationType_e
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## Examples
 
-- Combine Bodies (C#) (Combine_Bodies_Example_CSharp.htm)
-- Combine Bodies (VB.NET) (Combine_Bodies_Example_VBNET.htm)
-- Combine Bodies (VBA) (Combine_Bodies_Example_VB.htm)
+- [Combine Bodies (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Combine_Bodies_Example_CSharp.htm)
+- [Combine Bodies (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Combine_Bodies_Example_VBNET.htm)
+- [Combine Bodies (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Combine_Bodies_Example_VB.htm)

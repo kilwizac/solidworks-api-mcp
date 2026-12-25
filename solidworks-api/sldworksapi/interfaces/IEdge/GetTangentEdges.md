@@ -3,29 +3,10 @@ type: method
 interface: IEdge
 member: GetTangentEdges
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IEdge.GetTangentEdgesCount
-  - IEdge.IGetTangentEdges
-  - IModelDoc2.SelectTangency
-keywords:
-  - edge
-  - see
-  - also
-  - iedge
-  - tangent
-  - edges
-  - gettangentedges
-  - object
-  - select
-  - topologically
-  - vba
+since_version: 2001Plus SP1
+categories: [documents, geometry]
 ---
 
 # IEdge.GetTangentEdges
@@ -37,20 +18,21 @@ Gets all of the edges tangent to this edge.
 ```csharp
 System.Object GetTangentEdges()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of tangent edges
 
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
+
 ## Examples
 
-- Select Tangent Edges Topologically (VBA) (Select_Tangent_Edges_Topologically_Example_VB.htm)
+- [Select Tangent Edges Topologically (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Select_Tangent_Edges_Topologically_Example_VB.htm)
 
 ## See Also
 
-- `IEdge.GetTangentEdgesCount`
 - `IEdge.IGetTangentEdges`
+- `IEdge.GetTangentEdgesCount`
 - `IModelDoc2.SelectTangency`

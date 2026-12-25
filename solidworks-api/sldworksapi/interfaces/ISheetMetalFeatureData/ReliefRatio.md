@@ -3,30 +3,11 @@ type: property
 interface: ISheetMetalFeatureData
 member: ReliefRatio
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBaseFlangeFeatureData.Initialize
-  - ISheetMetalFeatureData.AutoReliefType
-  - ISheetMetalFeatureData.UseAutoRelief
-keywords:
-  - sheet
-  - metal
-  - see
-  - also
-  - isheetmetalfeaturedata
-  - relief
-  - ratio
-  - reliefratio
-  - feature
-  - data
-  - double
-  - ibaseflangefeaturedata
-readonly: null
+since_version: 2001 SP1
+categories: [features]
+readonly: false
 ---
 
 # ISheetMetalFeatureData.ReliefRatio
@@ -38,20 +19,21 @@ Gets or sets the relief ratio for this sheet metal feature.
 ```csharp
 System.Double ReliefRatio {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Value of the relief ratio
 
+## Availability
+
+SOLIDWORKS 2001 SP1 and later
+
 ## Examples
 
-- IBaseFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData)
+- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)
 
 ## See Also
 
-- `IBaseFlangeFeatureData.Initialize`
-- `ISheetMetalFeatureData.AutoReliefType`
 - `ISheetMetalFeatureData.UseAutoRelief`
+- `ISheetMetalFeatureData.AutoReliefType`
+- `IBaseFlangeFeatureData.Initialize`

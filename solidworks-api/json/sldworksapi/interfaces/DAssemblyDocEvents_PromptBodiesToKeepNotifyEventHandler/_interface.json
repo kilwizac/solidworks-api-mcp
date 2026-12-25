@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_PromptBodiesToKeepNotifyEventHandler",
-    "inherits": null,
-    "description": "Generated when a body is cut into multiple bodies.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_PromptBodiesToKeepNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_PromptBodiesToKeepNotifyEventHandler",
+ "description": "Generated when a body is cut into multiple bodies.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_PromptBodiesToKeepNotifyEventHandler(System.Object Feature, ref System.Object Bodies)",
+ "parameters": [
+  {
+   "name": "Feature",
+   "type": "System.Object",
+   "description": "Feature"
   },
-  "title": "DAssemblyDocEvents_PromptBodiesToKeepNotifyEventHandler",
-  "description": "Generated when a body is cut into multiple bodies.",
-  "common_members": []
+  {
+   "name": "Bodies",
+   "type": "System.Object",
+   "description": "Array of bodies"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyPromptBodiesToKeepNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

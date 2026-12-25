@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSpringTorsionEndType_e
-description: Spring torsion end types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSpringTorsionEndType_e

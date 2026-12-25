@@ -3,25 +3,11 @@ type: property
 interface: IEdgeFlangeFeatureData
 member: GapDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - gapdistance
-  - iedgeflangefeaturedata
-  - edge
-  - flange
-  - feature
-  - data
-  - gap
-  - distance
-  - double
-readonly: null
+since_version: 2007 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IEdgeFlangeFeatureData.GapDistance
@@ -33,14 +19,15 @@ Gets or sets the gap distance of the tear for this edge flange.
 ```csharp
 System.Double GapDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Distance in meters between the edges in the flange; default value is 0.001 m
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- IEdgeFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData)
+- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)

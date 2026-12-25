@@ -3,28 +3,11 @@ type: property
 interface: ICurveDrivenPatternFeatureData
 member: D2ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICurveDrivenPatternFeatureData.D1ReverseDirection
-  - ICurveDrivenPatternFeatureData.Dir2Specified
-keywords:
-  - d2reversedirection
-  - icurvedrivenpatternfeaturedata
-  - curve
-  - driven
-  - pattern
-  - feature
-  - data
-  - d2
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ICurveDrivenPatternFeatureData.D2ReverseDirection
@@ -36,13 +19,14 @@ Gets or sets whether to reverse Direction 2 for this bidirectional curve-driven 
 ```csharp
 System.Boolean D2ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True reverses Direction 2, false does not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

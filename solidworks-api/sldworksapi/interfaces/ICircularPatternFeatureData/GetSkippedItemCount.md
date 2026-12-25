@@ -3,27 +3,10 @@ type: method
 interface: ICircularPatternFeatureData
 member: GetSkippedItemCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICircularPatternFeatureData.IGetSkippedItemArray
-  - ICircularPatternFeatureData.ISetSkippedItemArray
-  - ICircularPatternFeatureData.SkippedItemArray
-keywords:
-  - getskippeditemcount
-  - icircularpatternfeaturedata
-  - circular
-  - pattern
-  - feature
-  - data
-  - skipped
-  - item
-  - count
-  - int32
+since_version: 2001 SP0
+categories: [features]
 ---
 
 # ICircularPatternFeatureData.GetSkippedItemCount
@@ -35,9 +18,6 @@ Gets the number of items skipped in this circular pattern.
 ```csharp
 System.Int32 GetSkippedItemCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +25,11 @@ Number of skipped items
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

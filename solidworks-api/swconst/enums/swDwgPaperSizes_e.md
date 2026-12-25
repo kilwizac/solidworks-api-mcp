@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDwgPaperSizes_e
-description: Drawing paper sizes.
-member_count: 13
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 13
+categories: [constants]
 ---
 
 # swDwgPaperSizes_e

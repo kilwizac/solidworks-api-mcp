@@ -3,21 +3,10 @@ type: method
 interface: IDimension
 member: GetToleranceValues
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-  - documents
-related: []
-keywords:
-  - gettolerancevalues
-  - idimension
-  - dimension
-  - tolerance
-  - values
-  - object
+categories: [dimensions, documents]
 ---
 
 # IDimension.GetToleranceValues
@@ -29,10 +18,3 @@ Obsolete. Superseded by IDimensionTolerance::GetMaxValue and IDimensionTolerance
 ```csharp
 System.Object GetToleranceValues()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

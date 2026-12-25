@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swViewportDisplay_e
-description: Viewport arrangements.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swViewportDisplay_e

@@ -1,37 +1,37 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swSmartDimensionDirection_e",
-    "description": "Smart dimension extension line directions or rapid dimensioning selector quadrants.",
-    "member_count": 4,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swSmartDimensionDirection_e",
-  "description": "Smart dimension extension line directions or rapid dimensioning selector quadrants.",
-  "values": [
-    {
-      "member": "swSmartDimensionDirection_Down",
-      "value": "3",
-      "description": ""
-    },
-    {
-      "member": "swSmartDimensionDirection_Left",
-      "value": "2",
-      "description": ""
-    },
-    {
-      "member": "swSmartDimensionDirection_Right",
-      "value": "0",
-      "description": ""
-    },
-    {
-      "member": "swSmartDimensionDirection_Up",
-      "value": "1",
-      "description": ""
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swSmartDimensionDirection_e",
+  "docset": "swconst",
+  "member_count": 4,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swSmartDimensionDirection_e",
+ "description": "Smart dimension extension line directions or rapid dimensioning selector quadrants.",
+ "values": [
+  {
+   "member": "swSmartDimensionDirection_Down",
+   "value": "3",
+   "description": ""
+  },
+  {
+   "member": "swSmartDimensionDirection_Left",
+   "value": "2",
+   "description": ""
+  },
+  {
+   "member": "swSmartDimensionDirection_Right",
+   "value": "0",
+   "description": ""
+  },
+  {
+   "member": "swSmartDimensionDirection_Up",
+   "value": "1",
+   "description": ""
+  }
+ ],
+ "remarks": "In parts, this enumerator is used to specify the extension line that is needed to unambiguously define the angle to dimension. In the user interface, a direction manipulator appears during dimensioning if selected entities do not fully specify the angle to dimension. This enumerator specifies the directions of that manipulator.\n\nIn drawings that have Rapid dimensioning turned on, this enumerator may be used to specify the quadrant or side of the entities to which to add the display dimension.\n\nSee IModelDocExtension::AddDimension.",
+ "related": []
 }

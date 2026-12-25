@@ -1,34 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IDistanceMateFeatureData",
-    "inherits": null,
-    "description": "Allows access to a distance mate or a limit distance mate feature.",
-    "member_count": 7,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": [
-      "Distance",
-      "EntitiesToMate",
-      "FlipDimension",
-      "IsAdvancedMate",
-      "MateAlignment",
-      "MaximumDistance",
-      "MinimumDistance"
-    ]
-  },
-  "title": "IDistanceMateFeatureData",
-  "description": "Allows access to a distance mate or a limit distance mate feature.",
-  "common_members": [
-    "Distance",
-    "EntitiesToMate",
-    "FlipDimension",
-    "IsAdvancedMate",
-    "MateAlignment",
-    "MaximumDistance",
-    "MinimumDistance"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IDistanceMateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IDistanceMateFeatureData",
+ "description": "Allows access to a distance mate or a limit distance mate feature.",
+ "remarks": "A distance mate places selected items at a specified distance. A limit distance mate is an advanced mate that allows components to move within a range of distances. Use IDistanceMateFeatureData::IsAdvancedMate to determine whether this is a limit distance mate.\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create either a distance mate or a limit distance mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify IDistanceMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities using Mark = 1.\n3. Specify other properties of the DistanceMateFeatureData object.\n\nTo edit a distance mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a DistanceMateFeatureData object.\n3. Modify the DistanceMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete a distance mate, use IModelDocExtension::DeleteSelection2.",
+ "examples": [
+  {
+   "title": "Create and Edit Limit Distance Mate (VBA)",
+   "href": "Create_Limit_Distance_Mate_Example_VB.htm"
+  },
+  {
+   "title": "Create and Edit Limit Distance Mate (C#)",
+   "href": "Create_Limit_Distance_Mate_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

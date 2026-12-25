@@ -3,30 +3,10 @@ type: method
 interface: IDrawingDoc
 member: IEditSelectedGtol
 returns: Gtol
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - drawings
-  - selections
-  - ui
-related:
-  - IDrawingDoc.EditSelectedGtol
-keywords:
-  - geometric
-  - tolerancing
-  - see
-  - also
-  - igtol
-  - ieditselectedgtol
-  - idrawingdoc
-  - drawing
-  - doc
-  - edit
-  - selected
-  - gtol
+categories: [core, drawings, selections, ui]
 ---
 
 # IDrawingDoc.IEditSelectedGtol
@@ -38,9 +18,6 @@ Gets the selected GTol to edit.
 ```csharp
 Gtol IEditSelectedGtol()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

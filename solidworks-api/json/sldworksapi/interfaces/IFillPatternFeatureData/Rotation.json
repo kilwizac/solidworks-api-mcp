@@ -1,40 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IFillPatternFeatureData",
-    "member": "Rotation",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "rotation",
-      "ifillpatternfeaturedata",
-      "fill",
-      "pattern",
-      "feature",
-      "data",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IFillPatternFeatureData.Rotation",
-  "description": "Gets or sets the counterclockwise rotation of the seed instance of this fill pattern feature.",
-  "signature": "System.Double Rotation {get; set;}",
-  "parameters": [],
-  "returns": "Counterclockwise rotation of the seed instance",
-  "remarks": "This property is valid only if both are true:\nIFillPatternFeatureData::FeaturesToPatternType\n=\nswFeaturesToPatternType_e\n.swFeaturesToPatternCreateSeedCut\nAnd:\nIFillPatternFeatureData::CreateSeedCutType\nis set to one of the following:\nswCreateSeedCutType_e\n.swCreateSeedCutDiamond\nswCreateSeedCutType_e.swCreateSeedCutPolygon\nswCreateSeedCutType_e.swCreateSeedCutSquare",
-  "examples": [
-    {
-      "title": "IFillPatternFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IFillPatternFeatureData",
+  "member": "Rotation",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2014 SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "IFillPatternFeatureData.Rotation",
+ "description": "Gets or sets the counterclockwise rotation of the seed instance of this fill pattern feature.",
+ "signature": "System.Double Rotation {get; set;}",
+ "parameters": [],
+ "returns": "Counterclockwise rotation of the seed instance",
+ "remarks": "This property is valid only if both are true:\n- IFillPatternFeatureData::FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut\n\nAnd:\n- IFillPatternFeatureData::CreateSeedCutType is set to one of the following:\n  - swCreateSeedCutType_e.swCreateSeedCutDiamond\n  - swCreateSeedCutType_e.swCreateSeedCutPolygon\n  - swCreateSeedCutType_e.swCreateSeedCutSquare",
+ "examples": [
+  {
+   "title": "IFillPatternFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html"
+  }
+ ],
+ "related": []
 }

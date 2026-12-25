@@ -3,28 +3,11 @@ type: property
 interface: IReplaceFaceFeatureData
 member: ReplacementSurfaces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IReplaceFaceFeatureData.GetReplacementSurfacesCount
-  - IReplaceFaceFeatureData.IGetReplacementSurfaces
-  - IReplaceFaceFeatureData.ISetReplacementSurfaces
-keywords:
-  - replacementsurfaces
-  - ireplacefacefeaturedata
-  - replace
-  - face
-  - feature
-  - data
-  - replacement
-  - surfaces
-  - object
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IReplaceFaceFeatureData.ReplacementSurfaces
@@ -36,9 +19,6 @@ Gets or sets the replacement surfaces for this feature.
 ```csharp
 System.Object ReplacementSurfaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,9 +26,11 @@ Array of replacement surfaces
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

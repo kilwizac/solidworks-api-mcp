@@ -1,0 +1,31 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ICosmosMotionStudyResults",
+  "member": "IGetPlotFeatures",
+  "returns": "System.Object",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "documents",
+   "features"
+  ]
+ },
+ "title": "ICosmosMotionStudyResults.IGetPlotFeatures",
+ "description": "Gets the plot features in this motion study.",
+ "signature": "System.Object IGetPlotFeatures(System.Int32 Count)",
+ "parameters": [
+  {
+   "name": "Count",
+   "type": "System.Int32",
+   "description": "Number of plots"
+  }
+ ],
+ "returns": "- in-process, unmanaged C++: Pointer to an array of plot features\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "remarks": "Before calling this method, call ICosmosMotionStudyResults::GetPlotCount to get the value of Count.",
+ "examples": [],
+ "related": [
+  "ICosmosMotionStudyResults.GetPlotFeatures"
+ ]
+}

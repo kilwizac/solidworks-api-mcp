@@ -3,22 +3,11 @@ type: property
 interface: ISketchSpline
 member: Proportional
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - proportional
-  - isketchspline
-  - sketch
-  - spline
-  - boolean
-  - properties
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchSpline.Proportional
@@ -30,14 +19,15 @@ Gets or sets whether the spline resizes proportionally when you drag an endpoint
 ```csharp
 System.Boolean Proportional {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to resize the spline proportionally, false to not
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get and Set Spline Properties (VBA) (Get_and_Set_Spline_Properties_Example_VB.htm)
+- [Get and Set Spline Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Spline_Properties_Example_VB.htm)

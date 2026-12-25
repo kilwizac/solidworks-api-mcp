@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTaskpaneViewStatus_e
-description: Task Pane view statuses.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTaskpaneViewStatus_e

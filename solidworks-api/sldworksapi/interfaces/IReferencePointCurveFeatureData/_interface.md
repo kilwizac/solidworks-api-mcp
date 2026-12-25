@@ -1,34 +1,23 @@
 ---
 type: interface
 interface: IReferencePointCurveFeatureData
-inherits: null
-description: Allows access to reference-point curve feature data.
-member_count: 8
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - ClosedCurve
-  - GetThroughPointCount
-  - GetThroughPoints
-  - IGetThroughPoints
-  - ISetThroughPoints
-  - ReleaseSelectionAccess
-  - SetThroughPoints
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IReferencePointCurveFeatureData
 
 Allows access to reference-point curve feature data.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `ClosedCurve`
-- `GetThroughPointCount`
-- `GetThroughPoints`
-- `IGetThroughPoints`
-- `ISetThroughPoints`
-- `ReleaseSelectionAccess`
-- `SetThroughPoints`
+- [Create Curve Through Reference Points (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Curve_Through_Reference_Points_Example_VB.htm)
+- [Create Curve Through Reference Points (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Curve_Through_Reference_Points_Example_VBNET.htm)
+- [Create Curve Through Reference Points (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Curve_Through_Reference_Points_Example_CSharp.htm)
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

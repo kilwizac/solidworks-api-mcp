@@ -3,32 +3,10 @@ type: method
 interface: IView
 member: IsBroken
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.BreakLineGap
-  - IView.GetBreakLineCount
-  - IView.GetBreakLineInfo
-  - IView.IGetBreakLineInfo
-  - IView.InsertBreak
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - break
-  - lines
-  - view
-  - ibreakline
-  - isbroken
-  - broken
-  - boolean
+since_version: 2003 SP0
+categories: [drawings, ui]
 ---
 
 # IView.IsBroken
@@ -40,9 +18,6 @@ Gets whether the drawing view is displayed with a break.
 ```csharp
 System.Boolean IsBroken()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,18 +26,17 @@ True if the view is displayed with a break, false if not
 ## Remarks
 
 This method indicates if the view is displayed broken, not if the view has break lines.
-A drawing view can have break lines without the break being applied. To determine if a view has break lines, use
-IView::GetBreakLineCount
-or
-IView::GetBreakLines
-or
-IView::IGetBreakLines
-.
+
+A drawing view can have break lines without the break being applied. To determine if a view has break lines, use IView::GetBreakLineCount or IView::GetBreakLines or IView::IGetBreakLines.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 
-- `IView.BreakLineGap`
+- `IView.IGetBreakLineInfo`
 - `IView.GetBreakLineCount`
 - `IView.GetBreakLineInfo`
-- `IView.IGetBreakLineInfo`
+- `IView.BreakLineGap`
 - `IView.InsertBreak`

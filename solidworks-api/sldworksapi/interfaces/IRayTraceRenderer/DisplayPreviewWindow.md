@@ -3,30 +3,10 @@ type: method
 interface: IRayTraceRenderer
 member: DisplayPreviewWindow
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRayTraceRenderer.CloseFinalRenderWindow
-  - IRayTraceRendererOptions.PreviewRenderQuality
-keywords:
-  - displaypreviewwindow
-  - iraytracerenderer
-  - ray
-  - trace
-  - renderer
-  - display
-  - preview
-  - window
-  - boolean
-  - render
-  - model
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [ui]
 ---
 
 # IRayTraceRenderer.DisplayPreviewWindow
@@ -38,21 +18,22 @@ Displays the preview render window.
 ```csharp
 System.Boolean DisplayPreviewWindow()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if preview render window is displayed, false if not
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Render Model (C#) (Render_Model_Example_CSharp.htm)
-- Render Model (VB.NET) (Render_Model_Example_VBNET.htm)
-- Render Model (VBA) (Render_Model_Example_VB.htm)
+- [Render Model (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_CSharp.htm)
+- [Render Model (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VBNET.htm)
+- [Render Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VB.htm)
 
 ## See Also
 
-- `IRayTraceRenderer.CloseFinalRenderWindow`
 - `IRayTraceRendererOptions.PreviewRenderQuality`
+- `IRayTraceRenderer.CloseFinalRenderWindow`

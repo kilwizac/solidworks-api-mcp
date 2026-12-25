@@ -1,36 +1,56 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IImportDxfDwgData",
-    "inherits": null,
-    "description": "Allows you to specify values when importing or inserting DXF/DWG data.",
-    "member_count": 21,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents",
-      "file-io"
-    ],
-    "common_members": [
-      "AddSketchConstraints",
-      "DocumentTemplate",
-      "GetImportLayerToSheetFormat",
-      "GetImportLayerVisibility",
-      "GetMergeDistance",
-      "GetMergePoints",
-      "GetPaperSize",
-      "GetPosition"
-    ]
-  },
-  "title": "IImportDxfDwgData",
-  "description": "Allows you to specify values when importing or inserting DXF/DWG data.",
-  "common_members": [
-    "AddSketchConstraints",
-    "DocumentTemplate",
-    "GetImportLayerToSheetFormat",
-    "GetImportLayerVisibility",
-    "GetMergeDistance",
-    "GetMergePoints",
-    "GetPaperSize",
-    "GetPosition"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IImportDxfDwgData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents",
+   "file-io"
   ]
+ },
+ "title": "IImportDxfDwgData",
+ "description": "Allows you to specify values when importing or inserting DXF/DWG data.",
+ "remarks": "When importing DXF/DWG data, you can:\n- Let SOLIDWORKS determine the default values:\n  - Paper size and sheet scale are computed to fit the input data.\n  - Length unit is determined from the header of the input DXF/DWG file.\n  - Sheet name is the same as the layout name in the input DXF/DWG file.\n\n- or -\n\n- Set your own values by using:\n  1. ISldWorks::GetImportFileData to obtain the IImportDxfDwgData interface.\n  2. Use the following methods with a Sheet argument of \"\" (an empty string), to set up your defaults before importing or inserting the file:\n     - IImportDxfDwgData::GetPaperSize\n     - IImportDxfDwgData::GetPosition\n     - IImportDxfDwgData::GetSheetScale\n     - IImportDxfDwgData::ImportMethod\n     - IImportDxfDwgData::LengthUnit\n     - IImportDxfDwgData::SetPaperSize\n     - IImportDxfDwgData::SetPosition\n     - IImportDxfDwgData::SetSheetScale\n     - IImportDxfDwgData::SheetName\n\nNOTES:\n- Getting the IImportDxfDwgData interface does not get default values from the input file. Any values not set by you are set to the values computed by SOLIDWORKS.\n- If the DWG/DXF file has multiple sheets, use these methods with a valid layout name in the Sheet argument to set up sheet specific settings, which override the default settings. If any of the individual items are not specified for a given layout name, the value used is from the defaults (layout name \"\"). If the default value is not specified, SOLIDWORKS computes and uses a meaningful value for that item.\n\nWhen inserting DXF/DWG data as a feature into the current model document, first select a plane or planar surface and then call IFeatureManager::InsertDwgOrDxfFile2.\n\nCall ISldWorks::LoadFile4 to import the DXF/DWG file as a new SOLIDWORKS model document.",
+ "examples": [
+  {
+   "title": "Import DXF File into Part Sketch (VBA)",
+   "href": "Import_DXF_File_into_Part_Sketch_Example_VB.htm"
+  },
+  {
+   "title": "Import DXF File into Drawing (VBA)",
+   "href": "Import_DXF_File_to_Drawing_Example_VB.htm"
+  },
+  {
+   "title": "Insert and Position DXF/DWG File in Drawing (VBA)",
+   "href": "Insert_and_Position_DXF_File_in_Drawing_Example_VB.htm"
+  },
+  {
+   "title": "Insert and Position DXF/DWG File in Drawing (VB.NET)",
+   "href": "Insert_and_Position_DXF_File_in_Drawing_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert and Position DXF/DWG File in Drawing (C#)",
+   "href": "Insert_and_Position_DXF_File_in_Drawing_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert DXF/DWG File and Add Dimensions (VBA)",
+   "href": "Insert_DXF_File_and_Add_Dimension_Example_VB.htm"
+  },
+  {
+   "title": "Insert DXF/DWG File and Add Dimensions (VB.NET)",
+   "href": "Insert_DXF_File_and_Add_Dimensions_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert DXF/DWG File and Add Dimensions (C#)",
+   "href": "Insert_DXF_File_and_Add_Dimensions_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IImportIgesData"
+ ],
+ "accessors": [
+  "ISldWorks.GetImportFileData"
+ ]
 }

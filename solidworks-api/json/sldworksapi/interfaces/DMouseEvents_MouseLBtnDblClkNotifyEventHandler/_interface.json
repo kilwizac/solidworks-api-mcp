@@ -1,17 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DMouseEvents_MouseLBtnDblClkNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the left-mouse button is double-clicked.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DMouseEvents_MouseLBtnDblClkNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DMouseEvents_MouseLBtnDblClkNotifyEventHandler",
+ "description": "Fired when the left-mouse button is double-clicked.",
+ "signature": "public delegate System.Int32 DMouseEvents_MouseLBtnDblClkNotifyEventHandler(System.Int32 X, System.Int32 Y, System.Int32 WParam)",
+ "parameters": [
+  {
+   "name": "X",
+   "type": "System.Int32",
+   "description": "x coordinate of the pointer in the window space"
   },
-  "title": "DMouseEvents_MouseLBtnDblClkNotifyEventHandler",
-  "description": "Fired when the left-mouse button is double-clicked.",
-  "common_members": []
+  {
+   "name": "Y",
+   "type": "System.Int32",
+   "description": "y coordinate of the pointer in the window space"
+  },
+  {
+   "name": "WParam",
+   "type": "System.Int32",
+   "description": "Data about the state of the keyboard at the time the event was sent; see MSDN for details on how to decode this data"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swMouseLBtnDblClkNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

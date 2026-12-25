@@ -3,31 +3,10 @@ type: method
 interface: IModelDoc2
 member: SketchCenterline
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related:
-  - ICenterLine
-keywords:
-  - centerlines
-  - see
-  - also
-  - icenterline
-  - create
-  - sketch
-  - entities
-  - sketchcenterline
-  - imodeldoc2
-  - model
-  - doc2
-  - centerline
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.SketchCenterline
@@ -39,13 +18,10 @@ Adds a centerline to the current model document.
 ```csharp
 void SketchCenterline()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

@@ -1,34 +1,33 @@
 ---
 type: interface
 interface: IBeltChainFeatureData
-inherits: null
-description: Allows access to a Belt/Chain assembly feature.
-member_count: 15
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessBeltPart
-  - AccessSelections
-  - BeltLength
-  - BeltLocationPlane
-  - BeltThickness
-  - CreateBeltPart
-  - DrivingLength
-  - EngageBelt
+deprecated: false
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IBeltChainFeatureData
 
 Allows access to a Belt/Chain assembly feature.
 
-## Common Members
+## Remarks
 
-- `AccessBeltPart`
-- `AccessSelections`
-- `BeltLength`
-- `BeltLocationPlane`
-- `BeltThickness`
-- `CreateBeltPart`
-- `DrivingLength`
-- `EngageBelt`
+For more information, see the SOLIDWORKS Design user-interface help > Assemblies > Other Assembly Techniques > Assembly Features > Creating Assembly Features >
+
+- Creating a Belt/Chain Assembly Feature
+- Belt/Chain PropertyManager (Assemblies)
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [Create Belt/Chain Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Belt_Chain_Feature_Example_VBNET.htm)
+- [Create Belt/Chain Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Belt_Chain_Feature_Example_CSharp.htm)
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

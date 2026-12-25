@@ -3,37 +3,10 @@ type: method
 interface: IComponent2
 member: GetTotalTransform
 returns: MathTransform
-parameters:
-  -
-    name: IncludePresentationXform
-    type: System.Boolean
-    description: True to combine the transforms, false to not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IAssemblyDoc.EnablePresentation
-  - IComponent2.GetSpecificTransform
-  - IComponent2.PresentationTransform
-  - IComponent2.RemovePresentationTransform
-  - IComponent2.SetTransformAndSolve2
-  - IComponent2.Transform2
-keywords:
-  - transform
-  - components
-  - see
-  - also
-  - icomponent2
-  - gettotaltransform
-  - component2
-  - total
-  - include
-  - presentation
-  - xform
-  - boolean
-  - math
+since_version: 2003 SP0
+categories: [assemblies]
 ---
 
 # IComponent2.GetTotalTransform
@@ -43,11 +16,9 @@ Combines the original transform of this component with the presentation transfor
 ## Signature
 
 ```csharp
-MathTransform GetTotalTransform( 
-   System.Boolean
-IncludePresentationXform
-)
+MathTransform GetTotalTransform(System.Boolean IncludePresentationXform)
 ```
+
 ## Parameters
 
 - `IncludePresentationXform` (System.Boolean): True to combine the transforms, false to not
@@ -56,11 +27,15 @@ IncludePresentationXform
 
 Pointer to the IMathTransform object
 
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
+
 ## See Also
 
 - `IAssemblyDoc.EnablePresentation`
-- `IComponent2.GetSpecificTransform`
 - `IComponent2.PresentationTransform`
 - `IComponent2.RemovePresentationTransform`
 - `IComponent2.SetTransformAndSolve2`
 - `IComponent2.Transform2`
+- `IComponent2.GetSpecificTransform`

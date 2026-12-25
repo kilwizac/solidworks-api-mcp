@@ -3,18 +3,10 @@ type: method
 interface: IEntity
 member: IGetComponent
 returns: Component
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - igetcomponent
-  - ientity
-  - entity
-  - component
+categories: [documents]
 ---
 
 # IEntity.IGetComponent
@@ -26,10 +18,3 @@ Obsolete. Superseded by IEntity::IGetComponent2.
 ```csharp
 Component IGetComponent()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -1,42 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IFillPatternFeatureData",
-    "member": "PatternLayoutType",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "patternlayouttype",
-      "ifillpatternfeaturedata",
-      "fill",
-      "pattern",
-      "feature",
-      "data",
-      "layout",
-      "type",
-      "int32"
-    ],
-    "readonly": null
-  },
-  "title": "IFillPatternFeatureData.PatternLayoutType",
-  "description": "Gets or sets the layout of the pattern instances within the fill boundary of this fill pattern feature.",
-  "signature": "System.Int32 PatternLayoutType {get; set;}",
-  "parameters": [],
-  "returns": "Fill pattern layout type as defined in swPatternLayoutType_e",
-  "remarks": "After specifying this property, specify the following:\nIFillPatternFeatureData::Margins\nIFillPatternFeatureData::PatternDirection\nIFillPatternFeatureData::GeometryPattern\nIFillPatternFeatureData::PropagateVisualProperty\nIFillPatternFeatureData::FeaturesToPatternType\nSpecify other properties as required by the settings above.",
-  "examples": [
-    {
-      "title": "IFillPatternFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IFillPatternFeatureData",
+  "member": "PatternLayoutType",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2014 SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "IFillPatternFeatureData.PatternLayoutType",
+ "description": "Gets or sets the layout of the pattern instances within the fill boundary of this fill pattern feature.",
+ "signature": "System.Int32 PatternLayoutType {get; set;}",
+ "parameters": [],
+ "returns": "Fill pattern layout type as defined in swPatternLayoutType_e",
+ "remarks": "After specifying this property, specify the following:\n- IFillPatternFeatureData::Margins\n- IFillPatternFeatureData::PatternDirection\n- IFillPatternFeatureData::GeometryPattern\n- IFillPatternFeatureData::PropagateVisualProperty\n- IFillPatternFeatureData::FeaturesToPatternType\n\nSpecify other properties as required by the settings above.",
+ "examples": [
+  {
+   "title": "IFillPatternFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html"
+  }
+ ],
+ "related": []
 }

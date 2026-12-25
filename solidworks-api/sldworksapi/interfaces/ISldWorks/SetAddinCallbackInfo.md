@@ -3,45 +3,10 @@ type: method
 interface: ISldWorks
 member: SetAddinCallbackInfo
 returns: System.Boolean
-parameters:
-  -
-    name: ModuleHandle
-    type: System.Int32
-    description: Instance handle of the add-in
-  -
-    name: AddinCallbacks
-    type: System.Object
-    description: Object that includes the add-in callback methods
-  -
-    name: Cookie
-    type: System.Int32
-    description: Add-in ID; this is the same Cookie you specified in ISwAddin::ConnectToSW
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - ISldWorks.AddCallback
-  - ISldWorks.CallBack
-  - ISldWorks.RemoveCallback
-keywords:
-  - setaddincallbackinfo
-  - isldworks
-  - sld
-  - works
-  - addin
-  - callback
-  - info
-  - module
-  - handle
-  - int32
-  - callbacks
-  - object
-  - cookie
-  - boolean
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.SetAddinCallbackInfo
@@ -51,17 +16,9 @@ Obsolete. Superseded by ISldWorks::SetAddinCallbackInfo2.
 ## Signature
 
 ```csharp
-System.Boolean SetAddinCallbackInfo( 
-   System.Int32
-ModuleHandle
-,
-   System.Object
-AddinCallbacks
-,
-   System.Int32
-Cookie
-)
+System.Boolean SetAddinCallbackInfo(System.Int32 ModuleHandle, System.Object AddinCallbacks, System.Int32 Cookie)
 ```
+
 ## Parameters
 
 - `ModuleHandle` (System.Int32): Instance handle of the add-in
@@ -71,6 +28,10 @@ Cookie
 ## Return Value
 
 True if the add-in callback commands are set, false if if not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

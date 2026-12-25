@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMeasureArcCircleOption_e
-description: Distance to display when arcs or circles are selected using the Measure tool.
-member_count: 12
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 12
+categories: [constants]
 ---
 
 # swMeasureArcCircleOption_e

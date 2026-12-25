@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCustomInfoAddResult_e
-description: Result codes when adding custom properties.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swCustomInfoAddResult_e

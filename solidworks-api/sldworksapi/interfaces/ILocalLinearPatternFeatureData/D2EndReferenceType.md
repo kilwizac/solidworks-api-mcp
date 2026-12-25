@@ -3,26 +3,10 @@ type: property
 interface: ILocalLinearPatternFeatureData
 member: D2EndReferenceType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - d2endreferencetype
-  - ilocallinearpatternfeaturedata
-  - local
-  - linear
-  - pattern
-  - feature
-  - data
-  - d2
-  - end
-  - reference
-  - type
-  - int32
+since_version: 2020 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -35,10 +19,11 @@ Gets the type ILocalLinearPatternFeatureData::D2EndReference.
 ```csharp
 System.Int32 D2EndReferenceType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type as defined in swSelectType_e
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later

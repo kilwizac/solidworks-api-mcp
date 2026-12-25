@@ -1,34 +1,32 @@
 ---
 type: interface
 interface: IManipulator
-inherits: null
-description: Allows access to a manipulator, which is similar to the triad or the drag arrow (also called a handle), in a SOLIDWORKS part or assembly document.
-member_count: 8
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - GetSpecificManipulator
-  - Name
-  - Options
-  - Remove
-  - Select
-  - Selectable
-  - Show
-  - Visible
+deprecated: false
+since_version: unknown
+categories: [documents]
 ---
 
 # IManipulator
 
 Allows access to a manipulator, which is similar to the triad or the drag arrow (also called a handle), in a SOLIDWORKS part or assembly document.
 
-## Common Members
+## Remarks
 
-- `GetSpecificManipulator`
-- `Name`
-- `Options`
-- `Remove`
-- `Select`
-- `Selectable`
-- `Show`
-- `Visible`
+An add-in application must create the handler for the manipulator. See ISwManipulatorHandler2 and Manipulators for details.
+
+## Examples
+
+- [Insert and Use Plane with Manipulator (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Use_Plane_with_Manipulator_Example_CSharp.htm)
+- [Insert and Use Plane with Manipulator (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Use_Plane_with_Manipulator_Example_VBNET.htm)
+- [Insert and Use Plane with Manipulator (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Use_Plane_with_Manipulator_Example_VB.htm)
+
+## See Also
+
+- `IDragArrowManipulator`
+- `ITriadManipulator`
+- `IPlaneManipulator`
+
+## Accessors
+
+- `IModelViewManager.CreateManipulator`

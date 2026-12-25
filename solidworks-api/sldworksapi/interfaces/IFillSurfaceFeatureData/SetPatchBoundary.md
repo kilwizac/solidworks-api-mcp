@@ -3,36 +3,10 @@ type: method
 interface: IFillSurfaceFeatureData
 member: SetPatchBoundary
 returns: System.Boolean
-parameters:
-  -
-    name: PatchVar
-    type: System.Object
-    description: Array of entities to use as the patch boundary of size count; valid entities are: Edges Sketches
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFillSurfaceFeatureData.GetAlternateFace
-  - IFillSurfaceFeatureData.GetCurvatureControl
-  - IFillSurfaceFeatureData.GetPatchBoundary
-  - IFillSurfaceFeatureData.GetPatchBoundaryCount
-  - IFillSurfaceFeatureData.IGetPatchBoundary
-  - IFillSurfaceFeatureData.ToggleAlternateFace
-  - IFillSurfaceFeatureData.TryToFormSolid
-keywords:
-  - setpatchboundary
-  - ifillsurfacefeaturedata
-  - fill
-  - surface
-  - feature
-  - data
-  - patch
-  - boundary
-  - var
-  - object
-  - boolean
+since_version: 2005 SP0
+categories: [features]
 ---
 
 # IFillSurfaceFeatureData.SetPatchBoundary
@@ -42,24 +16,24 @@ Sets the patch boundary for this fill-surface feature.
 ## Signature
 
 ```csharp
-System.Boolean SetPatchBoundary( 
-   System.Object
-PatchVar
-)
+System.Boolean SetPatchBoundary(System.Object PatchVar)
 ```
+
 ## Parameters
 
-- `PatchVar` (System.Object): Array of entities to use as the patch boundary of size count; valid entities are: Edges Sketches
+- `PatchVar` (System.Object):
 
-## Return Value
-
-Unknown.
+  Array of entities to use as the patch boundary of size count; valid entities are:
+  - Edges
+  - Sketches
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

@@ -3,26 +3,10 @@ type: property
 interface: IExplodeStep
 member: ExplodeStepType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IExplodeStep.DivergeDirection
-  - IExplodeStep.DivergeFromAxis
-  - IExplodeStep.ReverseRotationDirection
-  - IExplodeStep.ReverseTranslationDirection
-  - IExplodeStep.RotateAboutEachComponentOrigin
-  - IExplodeStep.RotationAngle
-keywords:
-  - explodesteptype
-  - iexplodestep
-  - explode
-  - step
-  - type
-  - int32
+since_version: 2018 SP0
+categories: [assemblies]
 readonly: true
 ---
 
@@ -35,17 +19,18 @@ Gets the type of this explode step.
 ```csharp
 System.Int32 ExplodeStepType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Explode step type as defined in swAssemblyExplodeStepType_e
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep)
+- [IExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep.html)
 
 ## See Also
 

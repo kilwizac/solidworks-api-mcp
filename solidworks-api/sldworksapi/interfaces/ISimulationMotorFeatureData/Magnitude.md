@@ -3,23 +3,11 @@ type: property
 interface: ISimulationMotorFeatureData
 member: Magnitude
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - magnitude
-  - isimulationmotorfeaturedata
-  - simulation
-  - motor
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationMotorFeatureData.Magnitude
@@ -31,10 +19,11 @@ Get or set the magnitude for this motor feature.
 ```csharp
 System.Double Magnitude {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Magnitude
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

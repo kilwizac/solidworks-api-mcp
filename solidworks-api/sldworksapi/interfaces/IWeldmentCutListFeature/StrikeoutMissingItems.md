@@ -3,27 +3,11 @@ type: property
 interface: IWeldmentCutListFeature
 member: StrikeoutMissingItems
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IWeldmentCutListFeature.KeepCurrentItemNumbers
-  - IWeldmentCutListFeature.SequenceStartNumber
-keywords:
-  - strikeoutmissingitems
-  - iweldmentcutlistfeature
-  - weldment
-  - cut
-  - list
-  - feature
-  - strikeout
-  - missing
-  - items
-  - boolean
-readonly: null
+since_version: 2007 SP0
+categories: [features]
+readonly: false
 ---
 
 # IWeldmentCutListFeature.StrikeoutMissingItems
@@ -35,9 +19,6 @@ Gets or sets whether to strike out missing items in the weldment cut list table.
 ```csharp
 System.Boolean StrikeoutMissingItems {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,13 +26,15 @@ True to strike out missing items in the weldment cut list table, false to not
 
 ## Remarks
 
-Use
-IWeldmentCutListFeature::KeepMissingItems
-to determine if missing cut list items are to be shown in the weldment cut list table.
+Use IWeldmentCutListFeature::KeepMissingItems to determine if missing cut list items are to be shown in the weldment cut list table.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- IWeldmentCutListFeature (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldmentCutListFeature)
+- [IWeldmentCutListFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldmentCutListFeature.html)
 
 ## See Also
 

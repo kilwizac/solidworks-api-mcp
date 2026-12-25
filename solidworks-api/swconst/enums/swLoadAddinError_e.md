@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLoadAddinError_e
-description: Add-in load errors.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swLoadAddinError_e

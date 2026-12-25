@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMIDatumAnchorStyle_e
-description: PMI datum anchor styles.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPMIDatumAnchorStyle_e

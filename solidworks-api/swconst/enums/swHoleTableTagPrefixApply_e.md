@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHoleTableTagPrefixApply_e
-description: Options for applying prefixes to manual table tags of holes.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swHoleTableTagPrefixApply_e

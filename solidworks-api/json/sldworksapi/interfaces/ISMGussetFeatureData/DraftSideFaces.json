@@ -1,44 +1,29 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISMGussetFeatureData",
-    "member": "DraftSideFaces",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [],
-    "keywords": [
-      "draftsidefaces",
-      "ismgussetfeaturedata",
-      "ism",
-      "gusset",
-      "feature",
-      "data",
-      "draft",
-      "side",
-      "faces",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "ISMGussetFeatureData.DraftSideFaces",
-  "description": "Gets or sets whether to draft the side faces of this gusset.",
-  "signature": "System.Boolean DraftSideFaces {get; set;}",
-  "parameters": [],
-  "returns": "True to draft the gusset side faces, false to not",
-  "remarks": "After setting this property to true, set\nISMGussetFeatureData::DraftAngle\n.",
-  "examples": [
-    {
-      "title": "ISMGussetFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISMGussetFeatureData",
+  "member": "DraftSideFaces",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2014 SP0",
+  "categories": [
+   "features",
+   "geometry"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "ISMGussetFeatureData.DraftSideFaces",
+ "description": "Gets or sets whether to draft the side faces of this gusset.",
+ "signature": "System.Boolean DraftSideFaces {get; set;}",
+ "parameters": [],
+ "returns": "True to draft the gusset side faces, false to not",
+ "remarks": "After setting this property to true, set ISMGussetFeatureData::DraftAngle.",
+ "examples": [
+  {
+   "title": "ISMGussetFeatureData",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html"
+  }
+ ],
+ "related": []
 }

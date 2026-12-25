@@ -3,21 +3,10 @@ type: method
 interface: ISilhouetteEdge
 member: GetFace
 returns: Face2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - geometry
-related: []
-keywords:
-  - getface
-  - isilhouetteedge
-  - silhouette
-  - edge
-  - face
-  - face2
+since_version: 2008 SP0
+categories: [drawings, geometry]
 ---
 
 # ISilhouetteEdge.GetFace
@@ -29,10 +18,11 @@ Gets the face for this silhouette edge.
 ```csharp
 Face2 GetFace()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Face
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

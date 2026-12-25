@@ -1,35 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICommandManager",
-    "inherits": null,
-    "description": "Allows add-in applications to add and remove\nCommandGroups\n(menus and toolbars) to the CommandManager.",
-    "member_count": 24,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "AddCommandTab",
-      "AddContextMenu",
-      "CommandTabs",
-      "CreateCommandGroup",
-      "CreateCommandGroup2",
-      "CreateFlyoutGroup",
-      "CreateFlyoutGroup2",
-      "GetCommandGroup"
-    ]
-  },
-  "title": "ICommandManager",
-  "description": "Allows add-in applications to add and remove\nCommandGroups\n(menus and toolbars) to the CommandManager.",
-  "common_members": [
-    "AddCommandTab",
-    "AddContextMenu",
-    "CommandTabs",
-    "CreateCommandGroup",
-    "CreateCommandGroup2",
-    "CreateFlyoutGroup",
-    "CreateFlyoutGroup2",
-    "GetCommandGroup"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICommandManager",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "ICommandManager",
+ "description": "Allows add-in applications to add and remove CommandGroups (menus and toolbars) to the CommandManager.",
+ "remarks": "Only one CommandManager can exist in an add-in application.\n\nSee CommandManager and CommandGroups to learn how to create a CommandManager and add and remove CommandGroups.",
+ "examples": [
+  {
+   "title": "Create Flyouts in the CommandManager (C#)",
+   "href": "Create_Flyouts_in_the_CommandManager_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Flyouts in the CommandManager (VB.NET)",
+   "href": "Create_Flyouts_in_the_CommandManager_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Submenus in the CommandManager (C#)",
+   "href": "Create_Submenus_in_the_CommandManager_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "ISldWorks.GetCommandManager"
+ ]
 }

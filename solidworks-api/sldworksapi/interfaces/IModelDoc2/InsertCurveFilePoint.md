@@ -3,50 +3,10 @@ type: method
 interface: IModelDoc2
 member: InsertCurveFilePoint
 returns: System.Boolean
-parameters:
-  -
-    name: X
-    type: System.Double
-    description: X value for the point
-  -
-    name: Y
-    type: System.Double
-    description: Y value for the point
-  -
-    name: Z
-    type: System.Double
-    description: Z value for the point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - file-io
-  - ui
-related:
-  - IModelDoc2.InsertCurveFile
-keywords:
-  - curve
-  - see
-  - also
-  - icurve
-  - reference
-  - geometry
-  - insertcurvefilepoint
-  - imodeldoc2
-  - model
-  - doc2
-  - insert
-  - file
-  - point
-  - double
-  - boolean
-  - free
-  - feature
-  - vb
-  - net
-  - vba
+since_version: 2001Plus SP0
+categories: [core, documents, file-io, ui]
 ---
 
 # IModelDoc2.InsertCurveFilePoint
@@ -56,17 +16,9 @@ Creates a point for a curve.
 ## Signature
 
 ```csharp
-System.Boolean InsertCurveFilePoint( 
-   System.Double
-X
-,
-   System.Double
-Y
-,
-   System.Double
-Z
-)
+System.Boolean InsertCurveFilePoint(System.Double X, System.Double Y, System.Double Z)
 ```
+
 ## Parameters
 
 - `X` (System.Double): X value for the point
@@ -80,19 +32,20 @@ True if this call is successful, false if not
 ## Remarks
 
 This method:
-sets a point for a curve.
-is called multiple times after
-IModelDoc2::InsertCurveFileBegin
-and before
-IModelDoc2::InsertCurveFileEnd
-.
+- sets a point for a curve.
+- is called multiple times after IModelDoc2::InsertCurveFileBegin and before IModelDoc2::InsertCurveFileEnd.
+
 See the examples.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Insert Free Point Curve Feature (C#) (Insert_Free_Point_Curve_Feature_Example_CSharp.htm)
-- Insert Free Point Curve Feature (VB.NET) (Insert_Free_Point_Curve_Feature_Example_VBNET.htm)
-- Insert Free Point Curve Feature (VBA) (Insert_Free_Point_Curve_Feature_Example_VB.htm)
+- [Insert Free Point Curve Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Free_Point_Curve_Feature_Example_CSharp.htm)
+- [Insert Free Point Curve Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Free_Point_Curve_Feature_Example_VBNET.htm)
+- [Insert Free Point Curve Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Free_Point_Curve_Feature_Example_VB.htm)
 
 ## See Also
 

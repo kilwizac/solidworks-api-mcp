@@ -3,27 +3,11 @@ type: property
 interface: ISMCornerReliefData
 member: AddFilletedCorners
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISMCornerReliefData.CornerFilletDiameter
-keywords:
-  - addfilletedcorners
-  - ismcornerreliefdata
-  - ism
-  - corner
-  - relief
-  - data
-  - add
-  - filleted
-  - corners
-  - boolean
-  - icornerrelieffeaturedata
-readonly: null
+since_version: 2022 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMCornerReliefData.AddFilletedCorners
@@ -35,9 +19,6 @@ Gets and sets whether to fillet the corner relief corners.
 ```csharp
 System.Boolean AddFilletedCorners {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,15 +26,15 @@ True to fillet the corner relief corners, false to not
 
 ## Remarks
 
-This property is valid only if
-ISMCornerReliefData::ReliefType
-is set to
-swCornerReliefType_e
-.swCornerRectangularRelief.
+This property is valid only if ISMCornerReliefData::ReliefType is set to swCornerReliefType_e.swCornerRectangularRelief.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- ICornerReliefFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerReliefFeatureData)
+- [ICornerReliefFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerReliefFeatureData.html)
 
 ## See Also
 

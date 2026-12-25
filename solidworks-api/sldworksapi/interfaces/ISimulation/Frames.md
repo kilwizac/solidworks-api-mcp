@@ -3,18 +3,10 @@ type: property
 interface: ISimulation
 member: Frames
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - frames
-  - isimulation
-  - simulation
-  - int32
+since_version: 2006 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -27,9 +19,6 @@ Obsolete. Not superseded.
 ```csharp
 System.Int32 Frames {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,3 +27,7 @@ Number of steps
 ## Remarks
 
 If the Physical Simulation is not yet calculated, then the return value is 0.0.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

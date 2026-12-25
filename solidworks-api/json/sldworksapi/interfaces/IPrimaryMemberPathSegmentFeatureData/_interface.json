@@ -1,27 +1,30 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPrimaryMemberPathSegmentFeatureData",
-    "inherits": null,
-    "description": "Allows access to a structure system member created along path segments in a sketch.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "GetPathSegments",
-      "GetPathSegmentsTypes",
-      "MergeTangentMembers",
-      "SetPathSegments"
-    ]
-  },
-  "title": "IPrimaryMemberPathSegmentFeatureData",
-  "description": "Allows access to a structure system member created along path segments in a sketch.",
-  "common_members": [
-    "GetPathSegments",
-    "GetPathSegmentsTypes",
-    "MergeTangentMembers",
-    "SetPathSegments"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPrimaryMemberPathSegmentFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IPrimaryMemberPathSegmentFeatureData",
+ "description": "Allows access to a structure system member created along path segments in a sketch.",
+ "remarks": "See the IStructureSystemFolder Remarks.\n\nFor more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > PrimaryMember PropertyManager topic.",
+ "examples": [
+  {
+   "title": "Create Path Segment Structure System Member (VB.NET)",
+   "href": "Create_Path_Segment_SSMember_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Path Segment Structure System Member (C#)",
+   "href": "Create_Path_Segment_SSMember_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IPrimaryStructuralMemberFeatureData",
+  "IStructureSystemMemberFeatureData"
+ ]
 }

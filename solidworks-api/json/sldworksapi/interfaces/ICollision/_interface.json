@@ -1,25 +1,28 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICollision",
-    "inherits": null,
-    "description": "Allows access to collision data.",
-    "member_count": 3,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": [
-      "GetComponents",
-      "GetTransforms",
-      "IsPenetrating"
-    ]
-  },
-  "title": "ICollision",
-  "description": "Allows access to collision data.",
-  "common_members": [
-    "GetComponents",
-    "GetTransforms",
-    "IsPenetrating"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICollision",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "assemblies"
   ]
+ },
+ "title": "ICollision",
+ "description": "Allows access to collision data.",
+ "remarks": "See the ICollisionDetectionManager remarks.",
+ "examples": [
+  {
+   "title": "ICollisionDetectionManager",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICollisionDetectionManager.html"
+  }
+ ],
+ "related": [
+  "ICollisionDetectionGroup",
+  "IInterference"
+ ],
+ "accessors": [
+  "ICollisionDetectionManager.GetCollisions"
+ ]
 }

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMoveFreezeBarTo_e
-description: Move options for freeze bar.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swMoveFreezeBarTo_e

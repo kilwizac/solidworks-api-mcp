@@ -3,30 +3,10 @@ type: method
 interface: IModelDoc2
 member: DebugCheckIgesGeom
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - iges
-  - files
-  - see
-  - also
-  - iimportigesdata
-  - dump
-  - debugcheckigesgeom
-  - imodeldoc2
-  - model
-  - doc2
-  - debug
-  - check
-  - geom
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.DebugCheckIgesGeom
@@ -38,10 +18,7 @@ Dumps a IGES geometry check.
 ```csharp
 void DebugCheckIgesGeom()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later

@@ -3,24 +3,11 @@ type: property
 interface: ISimpleHoleFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reversedirection
-  - isimpleholefeaturedata
-  - simple
-  - hole
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # ISimpleHoleFeatureData.ReverseDirection
@@ -32,10 +19,3 @@ Obsolete. Superseded by ISimpleHoleFeatureData2::ReverseDirection.
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

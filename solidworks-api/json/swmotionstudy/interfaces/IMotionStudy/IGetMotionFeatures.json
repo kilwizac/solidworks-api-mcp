@@ -1,0 +1,31 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMotionStudy",
+  "member": "IGetMotionFeatures",
+  "returns": "System.Object",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "documents",
+   "features"
+  ]
+ },
+ "title": "IMotionStudy.IGetMotionFeatures",
+ "description": "Gets the motion features in this motion study.",
+ "signature": "System.Object IGetMotionFeatures(System.Int32 Count)",
+ "parameters": [
+  {
+   "name": "Count",
+   "type": "System.Int32",
+   "description": "Number of motion features in this motion study"
+  }
+ ],
+ "returns": "Array of motion features in this motion study",
+ "remarks": "Before calling this method, call IMotionStudy::GetMotionFeaturesCount to get the value of Count.",
+ "examples": [],
+ "related": [
+  "IMotionStudy.GetMotionFeatures"
+ ]
+}

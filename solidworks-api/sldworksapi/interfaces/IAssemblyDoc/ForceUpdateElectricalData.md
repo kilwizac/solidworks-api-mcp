@@ -3,31 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: ForceUpdateElectricalData
 returns: void
-parameters:
-  -
-    name: Stream
-    type: System.Int32
-    description: 
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related: []
-keywords:
-  - forceupdateelectricaldata
-  - iassemblydoc
-  - assembly
-  - doc
-  - force
-  - update
-  - electrical
-  - data
-  - stream
-  - int32
-  - void
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.ForceUpdateElectricalData
@@ -37,15 +16,9 @@ Obsolete. Superseded by IAssemblyDoc::ForceUpdateElectricalData2.
 ## Signature
 
 ```csharp
-void ForceUpdateElectricalData( 
-   System.Int32
-Stream
-)
+void ForceUpdateElectricalData(System.Int32 Stream)
 ```
+
 ## Parameters
 
-- `Stream` (System.Int32): 
-
-## Return Value
-
-Unknown.
+- `Stream` (System.Int32)

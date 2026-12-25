@@ -3,23 +3,10 @@ type: property
 interface: ISketchSlot
 member: CenterArcDirection
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchSlot.CreationType
-keywords:
-  - centerarcdirection
-  - isketchslot
-  - sketch
-  - slot
-  - center
-  - arc
-  - direction
-  - int32
+since_version: 2009 SP0
+categories: [sketches]
 readonly: true
 ---
 
@@ -32,13 +19,14 @@ Gets the direction of the slot.
 ```csharp
 System.Int32 CenterArcDirection {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 -1 for clockwise, 1 for counter-clockwise
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

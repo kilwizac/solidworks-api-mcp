@@ -1,0 +1,41 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMotionStudy",
+  "member": "CreateDefinition",
+  "returns": "System.Object",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2009 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IMotionStudy.CreateDefinition",
+ "description": "Creates the definition for the simulation feature data object.",
+ "signature": "System.Object CreateDefinition(System.Int32 Type)",
+ "parameters": [
+  {
+   "name": "Type",
+   "type": "System.Int32",
+   "description": "Type of simulation feature as defined in swFeatureNameID_e:\n- swFmAEMGravity (ISimulationGravityFeatureData)\n- swFmAEMLinearForce (ISimulationForceFeatureData)\n- swFmAEMTorque (ISimulationForceFeatureData)\n- swFmAEMLinearMotor (ISimulationMotorFeatureData)\n- swFmAEMRotationalMotor (ISimulationMotorFeatureData)\n- swFmAEMLinearDamper (ISimulationDamperFeatureData)\n- swFmAEMTorsionalDamper (ISimulationDamperFeatureData)\n- swFmAEM3DContact (ISimulation3DContactFeatureData)\n- swFmAEMLinearMotionSpring (ISimulationSpringFeatureData)\n- swFmAEMTorsionalMotionSpring (ISimulationSpringFeatureData)\n- swFmAEMLinearSpring (ISimulationLinearSpringFeatureData)"
+  }
+ ],
+ "returns": "Feature data object",
+ "remarks": "You can use this method to define a simulation feature data object that is used by IMotionStudy::CreateFeature to create these simulation features:\n- 3DContact\n- Damper\n- Force\n- Gravity\n- Motor\n- Spring\n\nA motion study must be active when defining and creating a simulation feature. If a motion study is not active, then this method returns null or Nothing.",
+ "examples": [
+  {
+   "title": "Add Spring to Motion Study (C#)",
+   "href": "Add_Spring_to_Motion_Study_Example_CSharp.htm"
+  },
+  {
+   "title": "Add Spring to Motion Study (VB.NET)",
+   "href": "Add_Spring_to_Motion_Study_Example_VBNET.htm"
+  },
+  {
+   "title": "Add Spring to Motion Study (VBA)",
+   "href": "Add_Spring_to_Motion_Study_Example_VB.htm"
+  }
+ ],
+ "related": []
+}

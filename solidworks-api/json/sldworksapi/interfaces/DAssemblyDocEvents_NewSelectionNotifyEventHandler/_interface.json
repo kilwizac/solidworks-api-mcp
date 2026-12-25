@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_NewSelectionNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when the selection list has changed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "selections"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_NewSelectionNotifyEventHandler",
-  "description": "Post-notifies the user program when the selection list has changed.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_NewSelectionNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies",
+   "selections"
+  ]
+ },
+ "title": "DAssemblyDocEvents_NewSelectionNotifyEventHandler",
+ "description": "Post-notifies the user program when the selection list has changed.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_NewSelectionNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyNewSelectionNotify to register for this notification.\n\nThis notification is generated when items are added, removed, or reordered in the selection list.",
+ "examples": [],
+ "related": []
 }

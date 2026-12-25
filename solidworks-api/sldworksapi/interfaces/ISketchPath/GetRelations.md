@@ -3,22 +3,10 @@ type: method
 interface: ISketchPath
 member: GetRelations
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchPath.GetRelationsCount
-  - ISketchPath.IGetRelations
-keywords:
-  - relations
-  - getrelations
-  - isketchpath
-  - sketch
-  - path
-  - object
+since_version: 2007 SP4
+categories: [sketches]
 ---
 
 # ISketchPath.GetRelations
@@ -30,17 +18,18 @@ Gets the sketch relations for this sketch path.
 ```csharp
 System.Object GetRelations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of sketch relations
 
+## Availability
+
+SOLIDWORKS 2007 SP4 and later
+
 ## Examples
 
-- ISketchPath (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath)
+- [ISketchPath](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPath.html)
 
 ## See Also
 

@@ -1,38 +1,25 @@
 ---
 type: interface
 interface: IPropertyManagerPageLabel
-inherits: null
-description: Allows you to access a
-PropertyManager page
-label control.
-member_count: 11
 docset: sldworksapi
-categories:
-  - ui
-common_members:
-  - Bold
-  - Caption
-  - CharacterBackgroundColor
-  - CharacterColor
-  - Font
-  - Height
-  - Italic
-  - LineOffset
+deprecated: false
+since_version: unknown
+categories: [ui]
 ---
 
 # IPropertyManagerPageLabel
 
-Allows you to access a
-PropertyManager page
-label control.
+Allows you to access a PropertyManager page label control.
 
-## Common Members
+## Remarks
 
-- `Bold`
-- `Caption`
-- `CharacterBackgroundColor`
-- `CharacterColor`
-- `Font`
-- `Height`
-- `Italic`
-- `LineOffset`
+See Using PropertyManagerPage2 and the Related Objects for more information.
+
+## Examples
+
+- [IPropertyManagerPage2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPage2.html)
+
+## Accessors
+
+- `IPropertyManagerPage2.AddControl`
+- `IPropertyManagerPage2.IAddControl`

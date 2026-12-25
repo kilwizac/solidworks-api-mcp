@@ -3,30 +3,10 @@ type: method
 interface: ISketchSpline
 member: ResetAllHandles
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchSpline.GetSplineHandleCount
-  - ISketchSpline.GetSplineHandles
-  - ISketchSpline.IGetSplineHandles
-  - ISketchSpline.ShowSplineHandles
-keywords:
-  - resetallhandles
-  - isketchspline
-  - sketch
-  - spline
-  - reset
-  - all
-  - handles
-  - void
-  - tangency
-  - curvature
-  - controls
-  - vba
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchSpline.ResetAllHandles
@@ -38,17 +18,18 @@ Resets all handles to their initial state.
 ```csharp
 void ResetAllHandles()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Use SplineHandle::Reset to reset one handle to its initial state.
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Set Spline Tangency and Curvature Controls (VBA) (Set_Spline_Tangency_and_Curvature_Controls_Example_VB.htm)
+- [Set Spline Tangency and Curvature Controls (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Spline_Tangency_and_Curvature_Controls_Example_VB.htm)
 
 ## See Also
 

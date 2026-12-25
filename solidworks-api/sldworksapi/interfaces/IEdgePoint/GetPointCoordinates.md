@@ -3,40 +3,10 @@ type: method
 interface: IEdgePoint
 member: GetPointCoordinates
 returns: void
-parameters:
-  -
-    name: X
-    type: System.Double
-    description: x coordinate for this midpoint or endpoint
-  -
-    name: Y
-    type: System.Double
-    description: y coordinate for this midpoint or endpoint
-  -
-    name: Z
-    type: System.Double
-    description: z coordinate for this midpoint or endpoint
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - getpointcoordinates
-  - iedgepoint
-  - edge
-  - point
-  - coordinates
-  - double
-  - void
-  - create
-  - reference
-  - curve
-  - vb
-  - net
-  - vba
+since_version: 2004 SP0
+categories: [documents, geometry]
 ---
 
 # IEdgePoint.GetPointCoordinates
@@ -46,29 +16,21 @@ Gets the coordinates for this midpoint on an edge or an endpoint or midpoint on 
 ## Signature
 
 ```csharp
-void GetPointCoordinates( 
-   out System.Double
-X
-,
-   out System.Double
-Y
-,
-   out System.Double
-Z
-)
+void GetPointCoordinates(out System.Double X, out System.Double Y, out System.Double Z)
 ```
+
 ## Parameters
 
 - `X` (System.Double): x coordinate for this midpoint or endpoint
 - `Y` (System.Double): y coordinate for this midpoint or endpoint
 - `Z` (System.Double): z coordinate for this midpoint or endpoint
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- Create Reference Curve (C#) (Create_Reference_Curve_Example_CSharp.htm)
-- Create Reference Curve (VB.NET) (Create_Reference_Curve_Example_VBNET.htm)
-- Create Reference Curve (VBA) (Create_Reference_Curve_Example_VB.htm)
+- [Create Reference Curve (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Reference_Curve_Example_CSharp.htm)
+- [Create Reference Curve (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Reference_Curve_Example_VBNET.htm)
+- [Create Reference Curve (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Reference_Curve_Example_VB.htm)

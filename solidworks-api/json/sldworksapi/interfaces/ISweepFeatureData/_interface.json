@@ -1,35 +1,53 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISweepFeatureData",
-    "inherits": null,
-    "description": "Allows access to a sweep feature.",
-    "member_count": 53,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "AdvancedSmoothing",
-      "AlignWithEndFaces",
-      "AssemblyFeatureScope",
-      "AutoSelect",
-      "AutoSelectComponents",
-      "CircularProfile",
-      "CircularProfileDiameter"
-    ]
-  },
-  "title": "ISweepFeatureData",
-  "description": "Allows access to a sweep feature.",
-  "common_members": [
-    "AccessSelections",
-    "AdvancedSmoothing",
-    "AlignWithEndFaces",
-    "AssemblyFeatureScope",
-    "AutoSelect",
-    "AutoSelectComponents",
-    "CircularProfile",
-    "CircularProfileDiameter"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISweepFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ISweepFeatureData",
+ "description": "Allows access to a sweep feature.",
+ "remarks": "To create a sweep feature, see Sweep Features and SweepFeatureData Objects.",
+ "examples": [
+  {
+   "title": "Insert Swept-surface Feature (VBA)",
+   "href": "Insert_Swept-surface_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Insert Swept-boss Feature (VBA)",
+   "href": "Insert_Swept-boss_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Insert Swept-cut Feature Using Sketch Profile (VBA)",
+   "href": "Insert_Swept_Cut_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Insert Swept-cut Feature Using Circular Profile (VBA)",
+   "href": "Insert_Swept-cut_Feature_Using_Circular_Profile_Example_VB.htm"
+  },
+  {
+   "title": "Insert Swept-cut Feature Using Tool Body (VBA)",
+   "href": "Insert_Swept-cut_Feature_Using_Tool_Body_Example_VB.htm"
+  },
+  {
+   "title": "Insert Swept-cut Feature with Bidirectional Twist (VBA)",
+   "href": "Insert_Bidirectional_Swept-cut_Feature_Example_VB.htm"
+  },
+  {
+   "title": "Insert Swept-cut Thin-walled Feature (VBA)",
+   "href": "Insert_Swept-cut_Thin-walled_Feature_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.CreateFeature"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

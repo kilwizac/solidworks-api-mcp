@@ -3,43 +3,10 @@ type: method
 interface: ISimulationSpringFeatureData
 member: SetEndPoints
 returns: System.Boolean
-parameters:
-  -
-    name: PDirDisp1
-    type: System.Object
-    description: Feature
-  -
-    name: PDirDisp2
-    type: System.Object
-    description: Feature
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationSpringFeatureData.GetEndPoints
-keywords:
-  - setendpoints
-  - isimulationspringfeaturedata
-  - simulation
-  - spring
-  - feature
-  - data
-  - end
-  - points
-  - dir
-  - disp1
-  - object
-  - disp2
-  - boolean
-  - add
-  - motion
-  - study
-  - vb
-  - net
-  - vba
+since_version: 2009 SP0
+categories: [documents, features]
 ---
 
 # ISimulationSpringFeatureData.SetEndPoints
@@ -49,28 +16,23 @@ Sets the end points for this simulation spring feature.
 ## Signature
 
 ```csharp
-System.Boolean SetEndPoints( 
-   System.Object
-PDirDisp1
-,
-   System.Object
-PDirDisp2
-)
+System.Boolean SetEndPoints(System.Object PDirDisp1, System.Object PDirDisp2)
 ```
+
 ## Parameters
 
 - `PDirDisp1` (System.Object): Feature
 - `PDirDisp2` (System.Object): Feature
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- Add Spring to Motion Study (C#) (Add_Spring_to_Motion_Study_Example_CSharp.htm)
-- Add Spring to Motion Study (VB.NET) (Add_Spring_to_Motion_Study_Example_VBNET.htm)
-- Add Spring to Motion Study (VBA) (Add_Spring_to_Motion_Study_Example_VB.htm)
+- [Add Spring to Motion Study (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Spring_to_Motion_Study_Example_CSharp.htm)
+- [Add Spring to Motion Study (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Spring_to_Motion_Study_Example_VBNET.htm)
+- [Add Spring to Motion Study (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Spring_to_Motion_Study_Example_VB.htm)
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSimulationDamperType_e
-description: Simulation damper types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSimulationDamperType_e

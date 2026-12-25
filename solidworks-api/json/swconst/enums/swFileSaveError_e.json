@@ -1,92 +1,102 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swFileSaveError_e",
-    "description": "File save errors. Bitmask.",
-    "member_count": 15,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swFileSaveError_e",
-  "description": "File save errors. Bitmask.",
-  "values": [
-    {
-      "member": "swFileLockError",
-      "value": "16",
-      "description": ""
-    },
-    {
-      "member": "swFileNameContainsAtSign",
-      "value": "8",
-      "description": "File name cannot contain the at symbol (@)"
-    },
-    {
-      "member": "swFileNameEmpty",
-      "value": "4",
-      "description": "File name cannot be empty"
-    },
-    {
-      "member": "swFileSaveAsBadEDrawingsVersion",
-      "value": "1024",
-      "description": ""
-    },
-    {
-      "member": "swFileSaveAsDetachedDrawingsNotSupported",
-      "value": "16384",
-      "description": "Detached drawing save as options is not supported"
-    },
-    {
-      "member": "swFileSaveAsDoNotOverwrite",
-      "value": "128",
-      "description": "Do not overwrite an existing file"
-    },
-    {
-      "member": "swFileSaveAsInvalidFileExtension",
-      "value": "256",
-      "description": "File name extension does not match the SOLIDWORKS document type"
-    },
-    {
-      "member": "swFileSaveAsNameExceedsMaxPathLength",
-      "value": "2048",
-      "description": "File name cannot exceed 255 characters"
-    },
-    {
-      "member": "swFileSaveAsNoSelection",
-      "value": "512",
-      "description": "Save the selected bodies in a part document. Valid option for IPartDoc::SaveToFile2 ; however, not a valid option for IModelDocExtension::SaveAs"
-    },
-    {
-      "member": "swFileSaveAsNotSupported",
-      "value": "4096",
-      "description": "Save As operation: is not supported was executed is such a way that the resulting file might not be complete, possibly because SOLIDWORKS is hidden; if the error persists after setting SOLIDWORKS to visible and re-attempting the Save As operation, contact SOLIDWORKS API support ."
-    },
-    {
-      "member": "swFileSaveFormatNotAvailable",
-      "value": "32",
-      "description": "Save As file type is not valid"
-    },
-    {
-      "member": "swFileSaveRequiresSavingReferences",
-      "value": "8192",
-      "description": "Saving an assembly with renamed components requires saving the references"
-    },
-    {
-      "member": "swFileSaveWithRebuildError",
-      "value": "",
-      "description": "Obsolete = See swFileSaveWarning_e"
-    },
-    {
-      "member": "swGenericSaveError",
-      "value": "1",
-      "description": ""
-    },
-    {
-      "member": "swReadOnlySaveError",
-      "value": "2",
-      "description": ""
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swFileSaveError_e",
+  "docset": "swconst",
+  "member_count": 17,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swFileSaveError_e",
+ "description": "File save errors. Bitmask.",
+ "values": [
+  {
+   "member": "swFileLockError",
+   "value": "16",
+   "description": ""
+  },
+  {
+   "member": "swFileNameContainsAtSign",
+   "value": "8",
+   "description": "File name cannot contain the at symbol (@)"
+  },
+  {
+   "member": "swFileNameEmpty",
+   "value": "4",
+   "description": "File name cannot be empty"
+  },
+  {
+   "member": "swFileSaveAsBadEDrawingsVersion",
+   "value": "1024",
+   "description": ""
+  },
+  {
+   "member": "swFileSaveAsDetachedDrawingsNotSupported",
+   "value": "16384",
+   "description": "Detached drawing save as options is not supported"
+  },
+  {
+   "member": "swFileSaveAsDoNotOverwrite",
+   "value": "128",
+   "description": "Do not overwrite an existing file"
+  },
+  {
+   "member": "swFileSaveAsInvalidFileExtension",
+   "value": "256",
+   "description": "File name extension does not match the SOLIDWORKS document type"
+  },
+  {
+   "member": "swFileSaveAsNameExceedsMaxPathLength",
+   "value": "2048",
+   "description": "File name cannot exceed 255 characters"
+  },
+  {
+   "member": "swFileSaveAsNoSelection",
+   "value": "512",
+   "description": "Save the selected bodies in a part document. Valid option for IPartDoc::SaveToFile2; however, not a valid option for IModelDocExtension::SaveAs"
+  },
+  {
+   "member": "swFileSaveAsNotSupported",
+   "value": "4096",
+   "description": "Save As operation:\n- is not supported\n- was executed is such a way that the resulting file might not be complete, possibly because SOLIDWORKS is hidden; if the error persists after setting SOLIDWORKS to visible and re-attempting the Save As operation, contact SOLIDWORKS API support."
+  },
+  {
+   "member": "swFileSaveDoNotUpgradeError",
+   "value": "32768",
+   "description": "Attempt to save a file too many versions behind with \"Do Not Upgrade\" enabled."
+  },
+  {
+   "member": "swFileSaveFormatNotAvailable",
+   "value": "32",
+   "description": "Save As file type is not valid"
+  },
+  {
+   "member": "swFileSaveIncompatibleItemsError",
+   "value": "65536",
+   "description": "Cannot save to previous version due to incompatible features."
+  },
+  {
+   "member": "swFileSaveRequiresSavingReferences",
+   "value": "8192",
+   "description": "Saving an assembly with renamed components requires saving the references"
+  },
+  {
+   "member": "swFileSaveWithRebuildError",
+   "value": "",
+   "description": "Obsolete = See swFileSaveWarning_e"
+  },
+  {
+   "member": "swGenericSaveError",
+   "value": "1",
+   "description": ""
+  },
+  {
+   "member": "swReadOnlySaveError",
+   "value": "2",
+   "description": ""
+  }
+ ],
+ "remarks": "Not all of these return codes are fatal errors. The return code is a bitmask of different conditions that can occur during the operation, some of which are fatal and some are informational or warnings.",
+ "related": []
 }

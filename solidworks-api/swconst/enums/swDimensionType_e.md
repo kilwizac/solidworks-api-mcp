@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimensionType_e
-description: Types of dimensions.
-member_count: 17
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 17
+categories: [constants]
 ---
 
 # swDimensionType_e

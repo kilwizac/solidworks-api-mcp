@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPatternFeatureImportExportError_e
-description: Variable pattern feature errors when importing or exporting Microsoft Excel data.
-member_count: 21
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 21
+categories: [constants]
 ---
 
 # swPatternFeatureImportExportError_e

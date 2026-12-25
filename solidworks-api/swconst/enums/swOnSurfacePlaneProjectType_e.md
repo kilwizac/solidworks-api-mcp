@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swOnSurfacePlaneProjectType_e
-description: Types of planes on surfaces.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swOnSurfacePlaneProjectType_e

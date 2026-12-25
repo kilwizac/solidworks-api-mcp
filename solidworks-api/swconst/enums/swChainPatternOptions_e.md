@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swChainPatternOptions_e
-description: Chain pattern options.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swChainPatternOptions_e

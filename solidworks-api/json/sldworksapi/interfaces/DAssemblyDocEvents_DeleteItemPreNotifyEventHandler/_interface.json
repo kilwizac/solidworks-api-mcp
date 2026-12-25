@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_DeleteItemPreNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when an item is about to be deleted from one of the SOLIDWORKS tree structures (for example, the FeatureManager design tree or the ConfigurationManager tree).",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_DeleteItemPreNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP1",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_DeleteItemPreNotifyEventHandler",
+ "description": "Notifies the user program when an item is about to be deleted from one of the SOLIDWORKS tree structures (for example, the FeatureManager design tree or the ConfigurationManager tree).",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_DeleteItemPreNotifyEventHandler(System.Int32 EntityType, System.String itemName)",
+ "parameters": [
+  {
+   "name": "EntityType",
+   "type": "System.Int32",
+   "description": "Type of entity to delete as defined in swNotifyEntityType_e"
   },
-  "title": "DAssemblyDocEvents_DeleteItemPreNotifyEventHandler",
-  "description": "Notifies the user program when an item is about to be deleted from one of the SOLIDWORKS tree structures (for example, the FeatureManager design tree or the ConfigurationManager tree).",
-  "common_members": []
+  {
+   "name": "itemName",
+   "type": "System.String",
+   "description": "Name of the entity to delete"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyDeleteSelectionPreNotify to register for this notification.\n\nUse IAssemblyDoc::FeatureByName or IAssemblyDoc::IFeatureByName or IModelDoc2::GetConfigurationByName and IModelDoc2::IGetConfigurationByName to get the object being deleted. Use IFeature::GetSpecificFeature2 to get the component.",
+ "examples": [],
+ "related": []
 }

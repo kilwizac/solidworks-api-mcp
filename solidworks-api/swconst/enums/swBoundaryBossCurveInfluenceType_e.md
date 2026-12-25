@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBoundaryBossCurveInfluenceType_e
-description: Boundary feature curve influence types. Bitmask.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swBoundaryBossCurveInfluenceType_e

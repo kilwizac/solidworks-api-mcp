@@ -3,23 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: OffsetDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - offsetdistance
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - offset
-  - distance
-  - double
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.OffsetDistance
@@ -31,9 +19,6 @@ Gets or sets the offset of the starting location of the helix of this thread fea
 ```csharp
 System.Double OffsetDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,10 +26,12 @@ None.
 
 ## Remarks
 
-This property is valid only if
-IThreadFeatureData::Offset
-is set to true.
+This property is valid only if IThreadFeatureData::Offset is set to true.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)

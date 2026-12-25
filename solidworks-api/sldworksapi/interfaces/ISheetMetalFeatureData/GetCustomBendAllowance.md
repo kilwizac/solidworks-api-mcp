@@ -3,27 +3,10 @@ type: method
 interface: ISheetMetalFeatureData
 member: GetCustomBendAllowance
 returns: CustomBendAllowance
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISheetMetalFeatureData.SetCustomBendAllowance
-keywords:
-  - custom
-  - bend
-  - allowance
-  - sheet
-  - metal
-  - see
-  - also
-  - isheetmetalfeaturedata
-  - getcustombendallowance
-  - feature
-  - data
-  - ibaseflangefeaturedata
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # ISheetMetalFeatureData.GetCustomBendAllowance
@@ -35,9 +18,6 @@ Gets custom bend allowance for this sheet metal feature.
 ```csharp
 CustomBendAllowance GetCustomBendAllowance()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,14 +25,16 @@ Custom bend allowance
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- ISheetMetalFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalFeatureData)
-- IBaseFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData)
+- [ISheetMetalFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISheetMetalFeatureData.html)
+- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)
 
 ## See Also
 

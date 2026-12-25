@@ -3,30 +3,11 @@ type: property
 interface: ISensor
 member: SensorAlertEnabled
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - DAssemblyDocEvents_SensorAlertPreNotifyEventHandler
-  - DPartDocEvents_SensorAlertPreNotifyEventHandler
-  - ISensor.SensorAlertState
-  - ISensor.SensorAlertType
-  - ISensor.SensorAlertValue1
-  - ISensor.SensorAlertValue2
-keywords:
-  - sensoralertenabled
-  - isensor
-  - sensor
-  - alert
-  - enabled
-  - boolean
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2009 SP2
+categories: [ui]
+readonly: false
 ---
 
 # ISensor.SensorAlertEnabled
@@ -38,25 +19,26 @@ Gets or sets whether an alert is triggered when the limits of the sensor deviate
 ```csharp
 System.Boolean SensorAlertEnabled {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True for an alert to be triggered when the limits of the sensor deviate from its specified values, false for it to not
 
+## Availability
+
+SOLIDWORKS 2009 SP2 and later
+
 ## Examples
 
-- Get and Set Sensor (C#) (Get_and_Set_Sensor_Example_CSharp.htm)
-- Get and Set Sensor (VB.NET) (Get_and_Set_Sensor_Example_VBNET.htm)
-- Get and Set Sensor (VBA) (Get_and_Set_Sensor_Example_VB.htm)
+- [Get and Set Sensor (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_CSharp.htm)
+- [Get and Set Sensor (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VBNET.htm)
+- [Get and Set Sensor (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Sensor_Example_VB.htm)
 
 ## See Also
 
-- `DAssemblyDocEvents_SensorAlertPreNotifyEventHandler`
-- `DPartDocEvents_SensorAlertPreNotifyEventHandler`
 - `ISensor.SensorAlertState`
 - `ISensor.SensorAlertType`
 - `ISensor.SensorAlertValue1`
 - `ISensor.SensorAlertValue2`
+- `DAssemblyDocEvents_SensorAlertPreNotifyEventHandler`
+- `DPartDocEvents_SensorAlertPreNotifyEventHandler`

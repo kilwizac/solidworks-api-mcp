@@ -1,38 +1,12 @@
 ---
 type: interface
 interface: IExtrudeFeatureData
-inherits: null
-description: Obsolete. Superseded by
-IExtrudeFeatureData2
-.
-member_count: 32
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BothDirections
-  - CapEnds
-  - CapThickness
-  - FlipSideToCut
-  - GetDepth
-  - GetDraftAngle
-  - GetDraftOutward
+deprecated: true
+since_version: unknown
+categories: [features]
 ---
 
 # IExtrudeFeatureData
 
-Obsolete. Superseded by
-IExtrudeFeatureData2
-.
-
-## Common Members
-
-- `AccessSelections`
-- `BothDirections`
-- `CapEnds`
-- `CapThickness`
-- `FlipSideToCut`
-- `GetDepth`
-- `GetDraftAngle`
-- `GetDraftOutward`
+Obsolete. Superseded by IExtrudeFeatureData2.

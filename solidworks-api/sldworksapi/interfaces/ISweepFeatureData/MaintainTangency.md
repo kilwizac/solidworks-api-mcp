@@ -3,29 +3,11 @@ type: property
 interface: ISweepFeatureData
 member: MaintainTangency
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISweepFeatureData.EndTangencyType
-  - ISweepFeatureData.StartTangencyType
-keywords:
-  - tangent
-  - sweeps
-  - see
-  - also
-  - isweepfeaturedata
-  - tangency
-  - maintaintangency
-  - sweep
-  - feature
-  - data
-  - maintain
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ISweepFeatureData.MaintainTangency
@@ -37,24 +19,24 @@ Gets or sets whether to merge tangent faces in this sweep feature.
 ```csharp
 System.Boolean MaintainTangency {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to merge tangent faces, false to not (see Remarks )
+True to merge tangent faces, false to not (see Remarks)
 
 ## Remarks
 
 If the sweep profile has tangent segments, true causes the corresponding surfaces in the resulting sweep to be tangent. Faces that can be represented as a plane, cylinder, or cone are maintained. Other adjacent faces are merged, and the profiles are approximated. Sketch arcs may be converted to splines.
-See
-Accessing Selections that Define Features
-for additional details.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- ISweepFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData)
+- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)
 
 ## See Also
 

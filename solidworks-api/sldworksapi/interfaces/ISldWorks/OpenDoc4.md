@@ -3,52 +3,10 @@ type: method
 interface: ISldWorks
 member: OpenDoc4
 returns: System.Object
-parameters:
-  -
-    name: FileName
-    type: System.String
-    description: 
-  -
-    name: Type
-    type: System.Int32
-    description: 
-  -
-    name: Options
-    type: System.Int32
-    description: 
-  -
-    name: Configuration
-    type: System.String
-    description: 
-  -
-    name: Errors
-    type: System.Int32
-    description: 
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - documents
-  - file-io
-  - ui
-related: []
-keywords:
-  - opendoc4
-  - isldworks
-  - sld
-  - works
-  - open
-  - doc4
-  - file
-  - name
-  - string
-  - type
-  - int32
-  - options
-  - configuration
-  - errors
-  - object
+categories: [core, documents, file-io, ui]
 ---
 
 # ISldWorks.OpenDoc4
@@ -58,31 +16,13 @@ Obsolete. Superseded by ISldWorks::OpenDoc6.
 ## Signature
 
 ```csharp
-System.Object OpenDoc4( 
-   System.String
-FileName
-,
-   System.Int32
-Type
-,
-   System.Int32
-Options
-,
-   System.String
-Configuration
-,
-   out System.Int32
-Errors
-)
+System.Object OpenDoc4(System.String FileName, System.Int32 Type, System.Int32 Options, System.String Configuration, out System.Int32 Errors)
 ```
+
 ## Parameters
 
-- `FileName` (System.String): 
-- `Type` (System.Int32): 
-- `Options` (System.Int32): 
-- `Configuration` (System.String): 
-- `Errors` (System.Int32): 
-
-## Return Value
-
-Unknown.
+- `FileName` (System.String)
+- `Type` (System.Int32)
+- `Options` (System.Int32)
+- `Configuration` (System.String)
+- `Errors` (System.Int32)

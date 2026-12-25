@@ -1,62 +1,34 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IModelDocExtension",
-    "member": "GetStream",
-    "returns": "System.Object",
-    "parameters": [
-      {
-        "name": "StreamType",
-        "type": "System.Int32",
-        "description": "1 = material stream"
-      },
-      {
-        "name": "ReadOnly",
-        "type": "System.Boolean",
-        "description": "True if the stream is read-only, false if not"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "stream",
-      "handle",
-      "getstream",
-      "imodeldocextension",
-      "model",
-      "doc",
-      "extension",
-      "type",
-      "int32",
-      "read",
-      "only",
-      "boolean",
-      "object"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDocExtension",
+  "member": "GetStream",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP0",
+  "categories": [
+   "core",
+   "ui"
+  ]
+ },
+ "title": "IModelDocExtension.GetStream",
+ "description": "Gets the handle for the specified stream.",
+ "signature": "System.Object GetStream(System.Int32 StreamType, out System.Boolean ReadOnly)",
+ "parameters": [
+  {
+   "name": "StreamType",
+   "type": "System.Int32",
+   "description": "1 = material stream"
   },
-  "title": "IModelDocExtension.GetStream",
-  "description": "Gets the handle for the specified stream.",
-  "signature": "System.Object GetStream( \n   System.Int32\nStreamType\n,\n   out System.Boolean\nReadOnly\n)",
-  "parameters": [
-    {
-      "name": "StreamType",
-      "type": "System.Int32",
-      "description": "1 = material stream"
-    },
-    {
-      "name": "ReadOnly",
-      "type": "System.Boolean",
-      "description": "True if the stream is read-only, false if not"
-    }
-  ],
-  "returns": "Pointer to the IUnknown interface for this stream",
-  "remarks": "To release the stream, call\nIModelDocExtension::ReleaseStream\n.\nVB Example\nThis example illustrates attaching an XML document to a stream, and then releasing the stream.\nDim swApp As Object\nSub main()\nSet swApp = Application.SldWorks\nDim docext As SldWorks.ModelDocExtension\nSet docext = swApp.ActiveDoc.Extension\nDim xmldoc As MSXML2.DOMDocument\nSet xmldoc = CreateObject(\"MSXML2.DOMDocument\")\nDim stat As Boolean\nDim stream\nSet stream = docext.\nGetStream\n(1, stat)\nxmldoc.Load (stream)\ndocext.\nReleaseStream\n(1)\nxmldoc.Save (\"C:\\temp\\xmlmat.xml\")\nEnd Sub\nC++ Example\n//--------\nCComPtr<IModelDocExtension> ext;\nm_iModelDoc2->get_Extension(&ext);\nLPSTREAM stream = NULL;\nVARIANT_BOOL access = 0;\next->\nIGetStream\n(1, &access, &stream);\n// Your code\nif (stream)\n{\nVARIANT_BOOL status;\next->\nIReleaseStream\n(1, &status);\nstream->Release();\n}\n//--------",
-  "examples": [],
-  "related": []
+  {
+   "name": "ReadOnly",
+   "type": "System.Boolean",
+   "description": "True if the stream is read-only, false if not"
+  }
+ ],
+ "returns": "Pointer to the IUnknown interface for this stream",
+ "remarks": "To release the stream, call IModelDocExtension::ReleaseStream.\n\nVB Example\n\nThis example illustrates attaching an XML document to a stream, and then releasing the stream.\n\nDim swApp As Object\n\nSub main()\n\nSet swApp = Application.SldWorks\n\nDim docext As SldWorks.ModelDocExtension\n\nSet docext = swApp.ActiveDoc.Extension\n\nDim xmldoc As MSXML2.DOMDocument\n\nSet xmldoc = CreateObject(\"MSXML2.DOMDocument\")\n\nDim stat As Boolean\n\nDim stream\n\nSet stream = docext.GetStream(1, stat)\n\nxmldoc.Load (stream)\n\ndocext.ReleaseStream (1)\n\nxmldoc.Save (\"C:\\temp\\xmlmat.xml\")\n\nEnd Sub\n\nC++ Example\n\n//--------\n\nCComPtr<IModelDocExtension> ext;\n\nm_iModelDoc2->get_Extension(&ext);\n\nLPSTREAM stream = NULL;\n\nVARIANT_BOOL access = 0;\n\next->IGetStream(1, &access, &stream);\n\n// Your code\n\nif (stream)\n\n{\n\nVARIANT_BOOL status;\n\next->IReleaseStream(1, &status);\n\nstream->Release();\n\n}\n\n//--------",
+ "examples": [],
+ "related": []
 }

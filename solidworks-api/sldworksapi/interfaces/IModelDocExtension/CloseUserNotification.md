@@ -3,30 +3,10 @@ type: method
 interface: IModelDocExtension
 member: CloseUserNotification
 returns: void
-parameters:
-  -
-    name: Handler
-    type: System.Object
-    description: IUserNotificationHandler
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related: []
-keywords:
-  - closeusernotification
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - close
-  - user
-  - notification
-  - handler
-  - object
-  - void
+since_version: 2022 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.CloseUserNotification
@@ -36,15 +16,13 @@ Closes the specified user notification in this document's window.
 ## Signature
 
 ```csharp
-void CloseUserNotification( 
-   System.Object
-Handler
-)
+void CloseUserNotification(System.Object Handler)
 ```
+
 ## Parameters
 
 - `Handler` (System.Object): IUserNotificationHandler
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2022 SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBlockingStates_e
-description: Blocking states.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swBlockingStates_e
@@ -17,7 +14,7 @@ Blocking states.
 
 | Member | Value | Description |
 |---|---|---|
-| `swEditorBlock` | 4 | A valid return value for IModelDoc2::GetBlockingState , but it is not a valid input for IModelDoc2::SetBlockingState ; editing or inserting blocks are blocked |
+| `swEditorBlock` | 4 | A valid return value for IModelDoc2::GetBlockingState, but it is not a valid input for IModelDoc2::SetBlockingState; editing or inserting blocks are blocked |
 | `swEditSketchAllowExitBlock` | 8 | Block model changes but allow sketching and exiting sketch edit mode |
 | `swEditSketchBlock` | 5 | A block is being edited in the drawing |
 | `swFullBlock` | 1 | Most actions are blocked; you cannot edit features, add features, change views (rotate, pan, and so on), exit the SOLIDWORKS software, or change a document; however, you can open a document |

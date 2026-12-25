@@ -3,24 +3,10 @@ type: method
 interface: IDimension
 member: GetReferencePointsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-related:
-  - IDimension.ISetReferencePoints
-  - IDimension.ReferencePoints
-keywords:
-  - getreferencepointscount
-  - idimension
-  - dimension
-  - reference
-  - points
-  - count
-  - int32
+since_version: 2004
+categories: [dimensions, documents]
 ---
 
 # IDimension.GetReferencePointsCount
@@ -32,9 +18,6 @@ Gets the number of reference points for this dimension.
 ```csharp
 System.Int32 GetReferencePointsCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,9 +25,11 @@ Number of dimension reference points
 
 ## Remarks
 
-Call this method before calling
-IDimension::IGetReferencePoints
-.
+Call this method before calling IDimension::IGetReferencePoints.
+
+## Availability
+
+SOLIDWORKS 2004 and later
 
 ## See Also
 

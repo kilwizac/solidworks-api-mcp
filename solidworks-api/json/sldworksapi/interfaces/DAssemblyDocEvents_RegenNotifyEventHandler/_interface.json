@@ -1,17 +1,33 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_RegenNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when an assembly document is about to be rebuilt.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_RegenNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies"
+  ]
+ },
+ "title": "DAssemblyDocEvents_RegenNotifyEventHandler",
+ "description": "Pre-notifies the user program when an assembly document is about to be rebuilt.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_RegenNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyRegenNotify to register for this notification.\n\nUse DAssemblyDocEvents RegenPostNotify2EventHandler to fire an event after the assembly is rebuilt.\n\nYou can also use IModelDoc2::GetUpdateStamp to determine when changes take place in this document.",
+ "examples": [
+  {
+   "title": "Fire Assembly Rebuild Events (C#)",
+   "href": "Regen_Post_Notify2_Event_Handler_Example_CSharp.htm"
   },
-  "title": "DAssemblyDocEvents_RegenNotifyEventHandler",
-  "description": "Pre-notifies the user program when an assembly document is about to be rebuilt.",
-  "common_members": []
+  {
+   "title": "Fire Assembly Rebuild Events (VB.NET)",
+   "href": "Regen_Post_Notify2_Event_Handler_Example_VBNET.htm"
+  },
+  {
+   "title": "Fire Assembly Rebuild Events (VBA)",
+   "href": "Regen_Post_Notify2_Event_Handler_Example_VB.htm"
+  }
+ ],
+ "related": []
 }

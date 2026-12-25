@@ -3,26 +3,10 @@ type: method
 interface: IModelDoc2
 member: ChangeSketchPlane
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related: []
-keywords:
-  - changesketchplane
-  - imodeldoc2
-  - model
-  - doc2
-  - change
-  - sketch
-  - plane
-  - boolean
-  - vba
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.ChangeSketchPlane
@@ -34,9 +18,6 @@ Obsolete. Superseded by IModelDocExtension::ChangeSketchPlane.
 ```csharp
 System.Boolean ChangeSketchPlane()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,6 +27,10 @@ True if the change was successful, false otherwise
 
 Every sketch is associated with a plane (for example, a reference plane or a planar face). You must preselect the sketch and the new plane or face before using this method.
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Change Plane of Sketch (VBA) (Change_Sketch_of_Plane_Example.htm)
+- [Change Plane of Sketch (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Sketch_of_Plane_Example.htm)

@@ -3,30 +3,10 @@ type: method
 interface: IFeatureManager
 member: InsertWeldmentFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - folders
-  - weldments
-  - feature
-  - see
-  - also
-  - ifeature
-  - weldment
-  - folder
-  - insertweldmentfeature
-  - ifeaturemanager
-  - manager
-  - insert
-  - structural
-  - vb
-  - net
-  - vba
+since_version: 2004 SP0
+categories: [features]
 ---
 
 # IFeatureManager.InsertWeldmentFeature
@@ -38,16 +18,17 @@ Inserts a weldment feature.
 ```csharp
 Feature InsertWeldmentFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the IFeature object
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Insert Structural Weldment (C#) (Insert_Structural_Weldment_Example_CSharp.htm)
-- Insert Structural Weldment (VB.NET) (Insert_Structural_Weldment_Example_VBNET.htm)
-- Insert Structural Weldment (VBA) (Insert_Structural_Weldment_Example_VB.htm)
+- [Insert Structural Weldment (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Structural_Weldment_Example_CSharp.htm)
+- [Insert Structural Weldment (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Structural_Weldment_Example_VBNET.htm)
+- [Insert Structural Weldment (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Structural_Weldment_Example_VB.htm)

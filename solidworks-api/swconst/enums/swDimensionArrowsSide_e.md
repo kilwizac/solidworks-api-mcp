@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimensionArrowsSide_e
-description: Dimension arrow directions.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swDimensionArrowsSide_e

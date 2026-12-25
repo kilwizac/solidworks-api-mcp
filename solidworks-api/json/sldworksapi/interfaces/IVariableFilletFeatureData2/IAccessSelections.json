@@ -1,64 +1,34 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IVariableFilletFeatureData2",
-    "member": "IAccessSelections",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "TopDoc",
-        "type": "ModelDoc2",
-        "description": "Top-level document"
-      },
-      {
-        "name": "Component",
-        "type": "Component2",
-        "description": "Component in which the feature is to be modified"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "selections"
-    ],
-    "related": [],
-    "keywords": [
-      "iaccessselections",
-      "ivariablefilletfeaturedata2",
-      "variable",
-      "fillet",
-      "feature",
-      "data2",
-      "access",
-      "selections",
-      "top",
-      "doc",
-      "model",
-      "doc2",
-      "component",
-      "component2",
-      "boolean"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IVariableFilletFeatureData2",
+  "member": "IAccessSelections",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "features",
+   "selections"
+  ]
+ },
+ "title": "IVariableFilletFeatureData2.IAccessSelections",
+ "description": "Gains access to the selections used to define the variable fillet feature.",
+ "signature": "System.Boolean IAccessSelections(ModelDoc2 TopDoc, Component2 Component)",
+ "parameters": [
+  {
+   "name": "TopDoc",
+   "type": "ModelDoc2",
+   "description": "Top-level document"
   },
-  "title": "IVariableFilletFeatureData2.IAccessSelections",
-  "description": "Gains access to the selections used to define the variable fillet feature.",
-  "signature": "System.Boolean IAccessSelections( \n   ModelDoc2\nTopDoc\n,\n   Component2\nComponent\n)",
-  "parameters": [
-    {
-      "name": "TopDoc",
-      "type": "ModelDoc2",
-      "description": "Top-level document"
-    },
-    {
-      "name": "Component",
-      "type": "Component2",
-      "description": "Component in which the feature is to be modified"
-    }
-  ],
-  "returns": "TRUE if the selections are successfully accessed, FALSE if not",
-  "remarks": "To modify a feature in a...\nThen...\nPart\nTopDoc argument is the\nIModelDoc2\nfor the part\nComponent argument is NULL\nAssembly\nTopDoc is the IModelDoc2 object for the assembly\nComponent argument is the\nIComponent2\nobject in which the feature is to be modified\nThis method puts the model into a rollback state to allow access to the selections that define this feature. You must use either of the following methods to restore the rollback state:\nIFeature::ModifyDefinition\nor\nIFeature::IModifyDefinition2\nif you modified the feature\nIVariableFilletFeatureData2::ReleaseSelectionAccess\nif you did not",
-  "examples": [],
-  "related": []
+  {
+   "name": "Component",
+   "type": "Component2",
+   "description": "Component in which the feature is to be modified"
+  }
+ ],
+ "returns": "TRUE if the selections are successfully accessed, FALSE if not",
+ "remarks": "| To modify a feature in a... | Then... |\n|---|---|\n| Part | TopDoc argument is the IModelDoc2 for the part; Component argument is NULL |\n| Assembly | TopDoc is the IModelDoc2 object for the assembly; Component argument is the IComponent2 object in which the feature is to be modified |\n\nThis method puts the model into a rollback state to allow access to the selections that define this feature. You must use either of the following methods to restore the rollback state:\n- IFeature::ModifyDefinition or IFeature::IModifyDefinition2 if you modified the feature\n- IVariableFilletFeatureData2::ReleaseSelectionAccess if you did not",
+ "examples": [],
+ "related": []
 }

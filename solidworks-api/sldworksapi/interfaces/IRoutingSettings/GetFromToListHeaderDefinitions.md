@@ -3,84 +3,10 @@ type: method
 interface: IRoutingSettings
 member: GetFromToListHeaderDefinitions
 returns: System.Boolean
-parameters:
-  -
-    name: WireNameHdr
-    type: System.String
-    description: Wire name header
-  -
-    name: FromRefHdr
-    type: System.String
-    description: "From" reference header
-  -
-    name: FromPinHdr
-    type: System.String
-    description: "From" pin header
-  -
-    name: FromPartnoHdr
-    type: System.String
-    description: "From" part number header
-  -
-    name: ToRefHdr
-    type: System.String
-    description: "To" reference header
-  -
-    name: ToPinHdr
-    type: System.String
-    description: "To" pin header
-  -
-    name: ToPartnoHdr
-    type: System.String
-    description: "To" part number header
-  -
-    name: CableNameHdr
-    type: System.String
-    description: Cable name header
-  -
-    name: CoreNameHdr
-    type: System.String
-    description: Core name header
-  -
-    name: ColourHdr
-    type: System.String
-    description: Color header
-  -
-    name: WireSpecHdr
-    type: System.String
-    description: Wire specification header
-  -
-    name: OtherAttribHdr
-    type: System.String
-    description: Miscellaneous header
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IRoutingSettings.SetFromToListHeaderDefinitions
-keywords:
-  - getfromtolistheaderdefinitions
-  - iroutingsettings
-  - routing
-  - settings
-  - list
-  - header
-  - definitions
-  - wire
-  - name
-  - hdr
-  - string
-  - ref
-  - pin
-  - partno
-  - cable
-  - core
-  - colour
-  - spec
-  - other
-  - attrib
-  - boolean
+since_version: 2011 SP0
+categories: [documents]
 ---
 
 # IRoutingSettings.GetFromToListHeaderDefinitions
@@ -90,44 +16,9 @@ Gets the headers from a routing from-to list.
 ## Signature
 
 ```csharp
-System.Boolean GetFromToListHeaderDefinitions( 
-   out System.String
-WireNameHdr
-,
-   out System.String
-FromRefHdr
-,
-   out System.String
-FromPinHdr
-,
-   out System.String
-FromPartnoHdr
-,
-   out System.String
-ToRefHdr
-,
-   out System.String
-ToPinHdr
-,
-   out System.String
-ToPartnoHdr
-,
-   out System.String
-CableNameHdr
-,
-   out System.String
-CoreNameHdr
-,
-   out System.String
-ColourHdr
-,
-   out System.String
-WireSpecHdr
-,
-   out System.String
-OtherAttribHdr
-)
+System.Boolean GetFromToListHeaderDefinitions(out System.String WireNameHdr, out System.String FromRefHdr, out System.String FromPinHdr, out System.String FromPartnoHdr, out System.String ToRefHdr, out System.String ToPinHdr, out System.String ToPartnoHdr, out System.String CableNameHdr, out System.String CoreNameHdr, out System.String ColourHdr, out System.String WireSpecHdr, out System.String OtherAttribHdr)
 ```
+
 ## Parameters
 
 - `WireNameHdr` (System.String): Wire name header
@@ -147,9 +38,13 @@ OtherAttribHdr
 
 True if successful, false if not
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- IRoutingSettings (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRoutingSettings)
+- [IRoutingSettings](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRoutingSettings.html)
 
 ## See Also
 

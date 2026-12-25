@@ -3,25 +3,11 @@ type: property
 interface: IPartExplodeStep
 member: ReverseTranslationDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - parts
-related: []
-keywords:
-  - reversetranslationdirection
-  - ipartexplodestep
-  - part
-  - explode
-  - step
-  - reverse
-  - translation
-  - direction
-  - boolean
-readonly: null
+since_version: 2020 SP0
+categories: [documents, parts]
+readonly: false
 ---
 
 # IPartExplodeStep.ReverseTranslationDirection
@@ -33,14 +19,15 @@ Gets or sets whether to reverse the direction of explode in this explode step.
 ```csharp
 System.Boolean ReverseTranslationDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to reverse the direction of explode, false to not
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IPartExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep)
+- [IPartExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep.html)

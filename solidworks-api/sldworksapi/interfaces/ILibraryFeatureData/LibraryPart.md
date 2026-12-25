@@ -3,27 +3,10 @@ type: property
 interface: ILibraryFeatureData
 member: LibraryPart
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - ILibraryFeatureData.Initialize
-  - ILibraryFeatureData.LinkToLibraryPart
-keywords:
-  - library
-  - feature
-  - see
-  - also
-  - ilibraryfeaturedata
-  - design
-  - librarypart
-  - data
-  - part
-  - string
+since_version: 2006 SP0
+categories: [features, parts]
 readonly: true
 ---
 
@@ -36,13 +19,14 @@ Gets the path and filename of the library feature.
 ```csharp
 System.String LibraryPart {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Path and filename of the library feature
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

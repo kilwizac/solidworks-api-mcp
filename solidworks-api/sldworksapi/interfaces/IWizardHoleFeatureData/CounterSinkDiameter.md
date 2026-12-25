@@ -3,25 +3,11 @@ type: property
 interface: IWizardHoleFeatureData
 member: CounterSinkDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - countersinkdiameter
-  - iwizardholefeaturedata
-  - wizard
-  - hole
-  - feature
-  - data
-  - counter
-  - sink
-  - diameter
-  - double
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData.CounterSinkDiameter
@@ -33,10 +19,3 @@ Obsolete. Superseded by IWizardHoleFeatureData2::CounterSinkDiameter.
 ```csharp
 System.Double CounterSinkDiameter {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

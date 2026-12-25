@@ -1,34 +1,30 @@
 ---
 type: interface
 interface: ICornerReliefFeatureData
-inherits: null
-description: Allows access to sheet metal corner relief feature data.
-member_count: 12
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - AddNewCorner
-  - CollectAllCorners
-  - CornerCount
-  - CornerType
-  - GetBodyScope
-  - GetCornerAtIndex
-  - GetCorners
+deprecated: false
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # ICornerReliefFeatureData
 
 Allows access to sheet metal corner relief feature data.
 
-## Common Members
+## Remarks
 
-- `AccessSelections`
-- `AddNewCorner`
-- `CollectAllCorners`
-- `CornerCount`
-- `CornerType`
-- `GetBodyScope`
-- `GetCornerAtIndex`
-- `GetCorners`
+For more information see the SOLIDWORKS Design user-interface help > Sheet Metal > Using Sheet Metal Tools > Corner Reliefs and Bend Transitions topics.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+- [Create Sheet Metal Corner Relief Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_SM_Corner_Relief_Feature_Example_VBNET.htm)
+- [Create Sheet Metal Corner Relief Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_SM_Corner_Relief_Feature_Example_CSharp.htm)
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

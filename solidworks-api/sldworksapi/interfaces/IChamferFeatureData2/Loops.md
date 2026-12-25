@@ -3,28 +3,11 @@ type: property
 interface: IChamferFeatureData2
 member: Loops
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IChamferFeatureData2.IGetLoops
-  - IChamferFeatureData2.ISetLoops
-  - IChamferFeatureData2.LoopCount
-keywords:
-  - loops
-  - ichamferfeaturedata2
-  - chamfer
-  - feature
-  - data2
-  - object
-  - distances
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IChamferFeatureData2.Loops
@@ -36,9 +19,6 @@ Gets and sets the loops to which a chamfer is applied.
 ```csharp
 System.Object Loops {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,15 +26,17 @@ Array of chamfered loops
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Get Chamfer Distances (C#) (Get_Chamfer_Distances_Example_CSharp.htm)
-- Get Chamfer Distances (VB.NET) (Get_Chamfer_Distances_Example_VBNET.htm)
-- Get Chamfer Distances (VBA) (Get_Chamfer_Distances_Example_VB.htm)
+- [Get Chamfer Distances (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Distances_Example_CSharp.htm)
+- [Get Chamfer Distances (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Distances_Example_VBNET.htm)
+- [Get Chamfer Distances (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Distances_Example_VB.htm)
 
 ## See Also
 

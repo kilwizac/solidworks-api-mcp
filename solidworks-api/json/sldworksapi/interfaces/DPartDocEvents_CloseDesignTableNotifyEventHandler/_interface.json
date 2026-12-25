@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_CloseDesignTableNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies your application that a design table that was opened for editing is about to be closed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_CloseDesignTableNotifyEventHandler",
-  "description": "Pre-notifies your application that a design table that was opened for editing is about to be closed.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_CloseDesignTableNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP4",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_CloseDesignTableNotifyEventHandler",
+ "description": "Pre-notifies your application that a design table that was opened for editing is about to be closed.",
+ "signature": "public delegate System.Int32 DPartDocEvents_CloseDesignTableNotifyEventHandler(System.Object DesignTable)",
+ "parameters": [
+  {
+   "name": "DesignTable",
+   "type": "System.Object",
+   "description": "Design table"
+  }
+ ],
+ "returns": "",
+ "remarks": "The IPartDoc event OpenDesignTableNotify post-notifies when a design table has been opened for editing.\n\nIf developing a C++ application, use swPartOpenDesignTableNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

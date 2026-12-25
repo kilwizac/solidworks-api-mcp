@@ -3,23 +3,11 @@ type: property
 interface: IRenderMaterial
 member: TextureFilename
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - file-io
-  - ui
-related: []
-keywords:
-  - texturefilename
-  - irendermaterial
-  - render
-  - material
-  - texture
-  - filename
-  - string
-readonly: null
+since_version: 2008 SP0
+categories: [file-io, ui]
+readonly: false
 ---
 
 # IRenderMaterial.TextureFilename
@@ -31,14 +19,15 @@ Gets or sets the path and filename of the texture for this appearance.
 ```csharp
 System.String TextureFilename {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Path and filename of the texture
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- IRenderMaterial::FileName (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRenderMaterial~FileName)
+- [IRenderMaterial::FileName](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRenderMaterial~FileName.html)

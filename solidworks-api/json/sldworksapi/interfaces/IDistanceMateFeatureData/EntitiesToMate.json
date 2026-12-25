@@ -1,42 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IDistanceMateFeatureData",
-    "member": "EntitiesToMate",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "entitiestomate",
-      "idistancematefeaturedata",
-      "distance",
-      "mate",
-      "feature",
-      "data",
-      "entities",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "IDistanceMateFeatureData.EntitiesToMate",
-  "description": "Gets or sets the entities to mate in this distance mate.",
-  "signature": "System.Object EntitiesToMate {get; set;}",
-  "parameters": [],
-  "returns": "Array of entities to mate (see Remarks )",
-  "remarks": "You can create distance mates with the following mate entity combinations:\nMate entity/Mate entity\nIRefAxis\n,\nIFace2\n(cone)\nICurve\n(arc, spline, helix)\nIRefAxis,\nIFace2\n(cylinder)\nIEdge\n,\nIRefAxis,\nICenterLine\n,\nISketchLine\n(line)\nIRefPlane\n,\nIFace2\nIRefPoint\n,\nIVertex\n,\nISketchPoint\nISurface\n,\nIFace2\n(sphere)\nIRefAxis, IFace2 (cone)\n\u25cf Both cones must be of the same half angle\nICurve (arc, spline, helix)\n\u25cf\nIRefAxis, IFace2 (cylinder)\n\u25cf\n\u25cf\n\u25cf\n\u25cf\nIEdge, IRefAxis, ICenterLine, ISketchLine (line)\n\u25cf\n\u25cf\n\u25cf\n\u25cf\n\u25cf\nIRefPlane, IFace2\n\u25cf\n\u25cf\n\u25cf\n\u25cf\n\u25cf\nIRefPoint, IVertex, ISketchPoint\n\u25cf\n\u25cf\n\u25cf\n\u25cf\n\u25cf\n\u25cf\nISurface, IFace2 (sphere)\n\u25cf\n\u25cf\n\u25cf\n\u25cf",
-  "examples": [
-    {
-      "title": "IDistanceMateFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IDistanceMateFeatureData",
+  "member": "EntitiesToMate",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2018 SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "IDistanceMateFeatureData.EntitiesToMate",
+ "description": "Gets or sets the entities to mate in this distance mate.",
+ "signature": "System.Object EntitiesToMate {get; set;}",
+ "parameters": [],
+ "returns": "Array of entities to mate (see Remarks)",
+ "remarks": "You can create distance mates with the following mate entity combinations:\n\n| Mate entity/Mate entity | IRefAxis, IFace2; (cone) | ICurve; (arc, spline, helix) | IRefAxis, IFace2; (cylinder) | IEdge, IRefAxis, ICenterLine, ISketchLine; (line) | IRefPlane, IFace2 | IRefPoint, IVertex, ISketchPoint | ISurface, IFace2; (sphere) |\n|---|---|---|---|---|---|---|---|\n| IRefAxis, IFace2 (cone) | ● Both cones must be of the same half angle |  |  |  |  |  |  |\n| ICurve (arc, spline, helix) |  |  |  |  |  | ● |  |\n| IRefAxis, IFace2 (cylinder) |  |  | ● | ● | ● | ● |  |\n| IEdge, IRefAxis, ICenterLine, ISketchLine (line) |  |  | ● | ● | ● | ● | ● |\n| IRefPlane, IFace2 |  |  | ● | ● | ● | ● | ● |\n| IRefPoint, IVertex, ISketchPoint |  | ● | ● | ● | ● | ● | ● |\n| ISurface, IFace2 (sphere) |  |  |  | ● | ● | ● | ● |",
+ "examples": [
+  {
+   "title": "IDistanceMateFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData.html"
+  }
+ ],
+ "related": []
 }

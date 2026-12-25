@@ -1,20 +1,18 @@
 ---
-type: interface
+type: event
 interface: DAssemblyDocEvents_ViewNewNotifyEventHandler
-inherits: null
-description: Obsolete. Superseded by
-DAssemblyDocEvents_ViewNewNotify2EventHandler
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - assemblies
-  - ui
-common_members: []
+deprecated: true
+since_version: unknown
+categories: [assemblies, ui]
 ---
 
 # DAssemblyDocEvents_ViewNewNotifyEventHandler
 
-Obsolete. Superseded by
-DAssemblyDocEvents_ViewNewNotify2EventHandler
-.
+Obsolete. Superseded by DAssemblyDocEvents_ViewNewNotify2EventHandler.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DAssemblyDocEvents_ViewNewNotifyEventHandler()
+```

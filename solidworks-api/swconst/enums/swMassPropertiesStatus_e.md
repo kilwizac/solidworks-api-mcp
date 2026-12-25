@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMassPropertiesStatus_e
-description: Mass property result codes.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMassPropertiesStatus_e

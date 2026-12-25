@@ -3,34 +3,11 @@ type: property
 interface: IModelDoc2
 member: MaterialUserName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.IMaterialPropertyValues
-  - IModelDoc2.MaterialIdName
-  - IModelDoc2.MaterialPropertyValues
-  - IModelDocExtension.GetMaterialPropertyValues
-  - IModelDocExtension.IGetMaterialPropertyValues
-  - IModelDocExtension.IRemoveMaterialProperty
-  - IModelDocExtension.ISetMaterialPropertyValues
-  - IModelDocExtension.RemoveMaterialProperty
-  - IModelDocExtension.SetMaterialPropertyValues
-keywords:
-  - material
-  - user
-  - name
-  - materialusername
-  - imodeldoc2
-  - model
-  - doc2
-  - string
-readonly: null
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
+readonly: false
 ---
 
 # IModelDoc2.MaterialUserName
@@ -42,13 +19,14 @@ Gets or sets the material name.
 ```csharp
 System.String MaterialUserName {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Material's name property
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

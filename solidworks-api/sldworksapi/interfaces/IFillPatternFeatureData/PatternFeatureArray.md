@@ -3,23 +3,11 @@ type: property
 interface: IFillPatternFeatureData
 member: PatternFeatureArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - patternfeaturearray
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - array
-  - object
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFillPatternFeatureData.PatternFeatureArray
@@ -31,18 +19,15 @@ Gets or sets the array of features to pattern in this fill pattern feature.
 ```csharp
 System.Object PatternFeatureArray {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IFeature s to pattern
+Array of IFeatures to pattern
 
 ## Remarks
 
-This property is valid only if
-IFillPatternFeatureData::PatternElement
-is
-swPatternElementSelection_e
-.swFeatureFaces.
+This property is valid only if IFillPatternFeatureData::PatternElement is swPatternElementSelection_e.swFeatureFaces.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

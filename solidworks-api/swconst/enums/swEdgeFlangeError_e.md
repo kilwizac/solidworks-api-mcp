@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEdgeFlangeError_e
-description: Edge flange error codes.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swEdgeFlangeError_e
@@ -25,3 +22,7 @@ Edge flange error codes.
 | `swEdgeFlangeError_NoError` | 0 | No error |
 | `swEdgeFlangeError_NumberOfEdgesAndSketchesNotEqual` | 3 | Number of edges must equal the number of sketches |
 | `swEdgeFlangeError_SketchNotSpecified` | 2 | Input array of sketches is empty |
+
+## Remarks
+
+These error codes are returned by IEdgeFlangeFeatureData::AddEdges and IEdgeFlangeFeatureData::RemoveEdges.

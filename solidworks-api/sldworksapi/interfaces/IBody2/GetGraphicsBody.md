@@ -3,22 +3,10 @@ type: method
 interface: IBody2
 member: GetGraphicsBody
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - getgraphicsbody
-  - ibody2
-  - body2
-  - graphics
-  - body
-  - object
-  - ifacet
+since_version: 2022 SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.GetGraphicsBody
@@ -30,9 +18,6 @@ Gets the graphics body associated with this body.
 ```csharp
 System.Object GetGraphicsBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,10 +25,12 @@ IGraphicsBody
 
 ## Remarks
 
-This method is valid only if
-IBody2::IsGraphicsBody
-is true.
+This method is valid only if IBody2::IsGraphicsBody is true.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IFacet (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet)
+- [IFacet](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet.html)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTaskPaneTab_e
-description: Task Pane tabs.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swTaskPaneTab_e

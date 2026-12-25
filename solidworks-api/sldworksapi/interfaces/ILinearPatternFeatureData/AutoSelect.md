@@ -3,24 +3,10 @@ type: property
 interface: ILinearPatternFeatureData
 member: AutoSelect
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related: []
-keywords:
-  - autoselect
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - auto
-  - select
-  - boolean
+since_version: 2020 SP0
+categories: [features, selections]
 readonly: true
 ---
 
@@ -33,9 +19,6 @@ Gets whether to automatically select all bodies in a multibody part intersected 
 ```csharp
 System.Boolean AutoSelect {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,12 +26,12 @@ True to automatically select all bodies intersected by this linear pattern featu
 
 ## Remarks
 
-This property is valid only if
-ILinearPatternFeatureData::GeometryPattern
-is true.
-Call
-ILinearPatternFeatureData::SetFeatureScope
-to set this property.
-For more information, see the
-Linear Patterns and the Linear Pattern PropertyManager
-topic in the SOLIDWORKS Design user-interface help.
+This property is valid only if ILinearPatternFeatureData::GeometryPattern is true.
+
+Call ILinearPatternFeatureData::SetFeatureScope to set this property.
+
+For more information, see the Linear Patterns and the Linear Pattern PropertyManager topic in the SOLIDWORKS Design user-interface help.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later

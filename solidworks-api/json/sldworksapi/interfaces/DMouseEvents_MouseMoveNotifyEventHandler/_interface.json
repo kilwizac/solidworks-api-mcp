@@ -1,17 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DMouseEvents_MouseMoveNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the mouse pointer is moved.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DMouseEvents_MouseMoveNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DMouseEvents_MouseMoveNotifyEventHandler",
+ "description": "Fired when the mouse pointer is moved.",
+ "signature": "public delegate System.Int32 DMouseEvents_MouseMoveNotifyEventHandler(System.Int32 X, System.Int32 Y, System.Int32 WParam)",
+ "parameters": [
+  {
+   "name": "X",
+   "type": "System.Int32",
+   "description": "x coordinate of the pointer in the window space"
   },
-  "title": "DMouseEvents_MouseMoveNotifyEventHandler",
-  "description": "Fired when the mouse pointer is moved.",
-  "common_members": []
+  {
+   "name": "Y",
+   "type": "System.Int32",
+   "description": "y coordinate of the pointer in the window space"
+  },
+  {
+   "name": "WParam",
+   "type": "System.Int32",
+   "description": "Data about the state of the keyboard at the time the event was sent; see MSDN for details on how to decode this data"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swMouseMoveNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

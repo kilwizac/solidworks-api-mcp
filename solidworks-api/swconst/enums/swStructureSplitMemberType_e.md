@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStructureSplitMemberType_e
-description: Structure system split member types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swStructureSplitMemberType_e

@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPunchTable",
-    "inherits": null,
-    "description": "Allows access to punch table information and values.",
-    "member_count": 10,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": [
-      "CombineSameSize",
-      "CombineTags",
-      "DualDimensions",
-      "GetFeature",
-      "GetTableAnnotationCount",
-      "GetTableAnnotations",
-      "IGetTableAnnotations",
-      "ShowUnits"
-    ]
-  },
-  "title": "IPunchTable",
-  "description": "Allows access to punch table information and values.",
-  "common_members": [
-    "CombineSameSize",
-    "CombineTags",
-    "DualDimensions",
-    "GetFeature",
-    "GetTableAnnotationCount",
-    "GetTableAnnotations",
-    "IGetTableAnnotations",
-    "ShowUnits"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPunchTable",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "drawings"
   ]
+ },
+ "title": "IPunchTable",
+ "description": "Allows access to punch table information and values.",
+ "remarks": "Punch tables contain information about the punches that are created by forming tools in sheet metal parts. A punch table contains the following information about pre-selected punches:\n\n| Column | Description |\n|---|---|\n| TAG | Datum tag added to each punch in the flat pattern view |\n| PUNCH ID | Property of the forming tool or library feature |\n| X Location | Distance from the x-axis to the point of insertion of the forming tool in the flat pattern view |\n| Y Location | Distance from the y-axis to the point of insertion of the forming tool in the flat pattern view |\n| ANGLE | Angle between the x-axis and the forming tool |\n| QUANTITY | Number of times that the forming tool is used in the flat pattern view |",
+ "examples": [
+  {
+   "title": "Insert Punch Table (C#)",
+   "href": "Insert_Punch_Table_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert Punch Table (VB.NET)",
+   "href": "Insert_Punch_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Punch Table (VBA)",
+   "href": "Insert_Punch_Table_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IPunchTableAnnotation",
+  "ITableAnnotation"
+ ],
+ "accessors": [
+  "IPunchTableAnnotation.PunchTable"
+ ]
 }

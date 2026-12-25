@@ -3,33 +3,10 @@ type: method
 interface: IDisplayDimension
 member: GetAnnotation
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.IGetAnnotation
-keywords:
-  - getannotation
-  - idisplaydimension
-  - display
-  - dimension
-  - annotation
-  - object
-  - values
-  - drawing
-  - vba
-  - iterate
-  - through
-  - dimensions
-  - model
-  - unlink
-  - vb
-  - net
-  - traverse
-  - annotations
+since_version: 1999
+categories: [dimensions]
 ---
 
 # IDisplayDimension.GetAnnotation
@@ -41,9 +18,6 @@ Gets the IAnnotation object for this specific annotation.
 ```csharp
 System.Object GetAnnotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -53,17 +27,21 @@ Annotation
 
 The IAnnotation object is a higher-level object that contains methods that are available to all types of annotations.
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Get Dimension Values in Drawing (VBA) (Get_Dimension_Values_in_Drawing_Example_VB.htm)
-- Iterate Through Dimensions in Model (VBA) (Iterate_Through_Dimensions_in_Model_Example_VB.htm)
-- Unlink Dimensions (VBA) (Unlink_Dimensions_Example_VB.htm)
-- Get Annotation Object (VBA) (Get_Annotation_Object_Example_VB.htm)
-- Get Annotation Object (VB.NET) (Get_Annotation_Object_Example_VBNET.htm)
-- Get Annotation Object (C#) (Get_Annotation_Object_Example_CSharp.htm)
-- Traverse Annotations (C#) (Traverse_Annotations_Example_CSharp.htm)
-- Traverse Annotations (VB.NET) (Traverse_Annotations_Example_VBNET.htm)
-- Traverse Annotations (VBA) (Traverse_Annotations_Example_VB.htm)
+- [Get Dimension Values in Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dimension_Values_in_Drawing_Example_VB.htm)
+- [Iterate Through Dimensions in Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Iterate_Through_Dimensions_in_Model_Example_VB.htm)
+- [Unlink Dimensions (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Unlink_Dimensions_Example_VB.htm)
+- [Get Annotation Object (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotation_Object_Example_VB.htm)
+- [Get Annotation Object (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotation_Object_Example_VBNET.htm)
+- [Get Annotation Object (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Annotation_Object_Example_CSharp.htm)
+- [Traverse Annotations (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Annotations_Example_CSharp.htm)
+- [Traverse Annotations (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Annotations_Example_VBNET.htm)
+- [Traverse Annotations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Annotations_Example_VB.htm)
 
 ## See Also
 

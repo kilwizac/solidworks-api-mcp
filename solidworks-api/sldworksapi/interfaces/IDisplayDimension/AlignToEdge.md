@@ -3,30 +3,10 @@ type: method
 interface: IDisplayDimension
 member: AlignToEdge
 returns: System.Boolean
-parameters:
-  -
-    name: AlignmentEdge
-    type: System.Object
-    description: IEdge
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - geometry
-related:
-  - IDisplayDimension.SetHorizontal
-  - IDisplayDimension.SetVertical
-keywords:
-  - aligntoedge
-  - idisplaydimension
-  - display
-  - dimension
-  - align
-  - edge
-  - alignment
-  - object
-  - boolean
+since_version: 2024 SP3
+categories: [dimensions, geometry]
 ---
 
 # IDisplayDimension.AlignToEdge
@@ -36,11 +16,9 @@ Aligns this linear dimension with the specified edge.
 ## Signature
 
 ```csharp
-System.Boolean AlignToEdge( 
-   System.Object
-AlignmentEdge
-)
+System.Boolean AlignToEdge(System.Object AlignmentEdge)
 ```
+
 ## Parameters
 
 - `AlignmentEdge` (System.Object): IEdge
@@ -48,6 +26,10 @@ AlignmentEdge
 ## Return Value
 
 True if successful, false if not
+
+## Availability
+
+SOLIDWORKS 2024 SP3 and later
 
 ## See Also
 

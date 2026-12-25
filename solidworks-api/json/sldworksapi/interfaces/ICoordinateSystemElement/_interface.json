@@ -1,23 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICoordinateSystemElement",
-    "inherits": null,
-    "description": "Allows access to a coordinate system element.",
-    "member_count": 2,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "GetCoordinateSystem",
-      "GetElementType"
-    ]
-  },
-  "title": "ICoordinateSystemElement",
-  "description": "Allows access to a coordinate system element.",
-  "common_members": [
-    "GetCoordinateSystem",
-    "GetElementType"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICoordinateSystemElement",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2025 SP1",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "ICoordinateSystemElement",
+ "description": "Allows access to a coordinate system element.",
+ "remarks": "The normal channel of feature editing (IFeature::CreateDefinition, IFeature::ModifyDefinition) will not work for features created with coordinate system elements. In order to edit a feature created with a coordinate system element, you must:\n1. Select the feature created with a coordinate system element.\n2. Call the IModelDocExtension::RunCommand swCommands_e.swCommands_EditFeature to open a PropertyManager dialog for the selected object.\n3. Call ISelectionMgr::GetSelectedObjectType3 to obtain the selection.\n4. Test whether the selection is a coordinate system element.\n5. If the selection is a coordinate system element, obtain the CoordinateSystemElement object.\n\n'VBA\n\n'---------------------------------------------------------------------\n' Preconditions:\n' 1. Open a part that contains an Axis1 created using a coordinate system element.\n' 2. Open the Immediate window.\n'\n' Postconditions:\n' 1. Examine the Immediate window to see the coordinate system element type as defined by swCoordSysElementType_e.\n' 2. Examine the user interface. The specified coordinate system element should be selected.\n'\n'---------------------------------------------------------------------\nOption Explicit\nDim swApp As SldWorks.SldWorks\nDim swModel As SldWorks.ModelDoc2\nDim swSelMgr As SldWorks.SelectionMgr\nDim iSelType As Long\nDim isCoordSysElmSelected As Boolean\nDim swCordSysElement As SldWorks.CoordinateSystemElement\nDim boolstatus As Boolean\n\nSub main()\n\nSet swApp = Application.SldWorks\n\nSet swModel = swApp.ActiveDoc\nboolstatus = swModel.Extension.SelectByID2(\"Axis1\", \"AXIS\", 0, 0, 0, False, 0, Nothing, 0)\nswModel.Extension.RunCommand swCommands_e.swCommands_EditFeature, \"\"\n\nSet swSelMgr = swModel.SelectionManager\niSelType = swSelMgr.GetSelectedObjectType3(1, -1)\n\nIf iSelType = swSelCOORDSYS Then\n\nisCoordSysElmSelected = swSelMgr.IsCoordSysElementSelected(1, -1)\n\nIf isCoordSysElmSelected Then\n\nSet swCordSysElement = swSelMgr.GetSelectedCoordSysElement(1, -1)\nDebug.Print \"Element type: \" & swCordSysElement.GetElementType\n\nEnd If\n\nEnd If\nswModel.Extension.RunCommand swCommands_e.swCommands_Dve_Rmb_Cancel, \"\"\nSet swCordSysElement = Nothing\n\nEnd Sub",
+ "examples": [],
+ "related": [],
+ "accessors": [
+  "ISelectionMgr.GetSelectedCoordSysElement"
+ ]
 }

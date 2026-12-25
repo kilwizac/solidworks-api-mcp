@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swStep242Error_e
-description: Status codes for exporting SOLIDWORKS MBD 3D PDF files to STEP 242.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swStep242Error_e

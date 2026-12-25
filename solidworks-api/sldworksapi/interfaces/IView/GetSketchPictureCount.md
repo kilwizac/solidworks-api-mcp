@@ -3,31 +3,10 @@ type: method
 interface: IView
 member: GetSketchPictureCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - sketches
-  - ui
-related:
-  - IView.GetSketchPictures
-  - IView.IGetSketchPictures
-keywords:
-  - view
-  - see
-  - also
-  - iview
-  - sketch
-  - pictures
-  - drawing
-  - views
-  - isketch
-  - getsketchpicturecount
-  - picture
-  - count
-  - int32
+since_version: 2010 SP0
+categories: [drawings, sketches, ui]
 ---
 
 # IView.GetSketchPictureCount
@@ -39,9 +18,6 @@ Gets the number of sketch pictures imported to this view when a drawing is creat
 ```csharp
 System.Int32 GetSketchPictureCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,6 +26,10 @@ Number of sketch pictures in the view
 ## Remarks
 
 Only sketch pictures orthogonal to this view are counted.
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
 
 ## See Also
 

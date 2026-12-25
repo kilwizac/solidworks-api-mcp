@@ -1,47 +1,30 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IEndCapFeatureData",
-    "member": "ThicknessRatioForOffset",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "IEndCapFeatureData.Thickness"
-    ],
-    "keywords": [
-      "thicknessratioforoffset",
-      "iendcapfeaturedata",
-      "end",
-      "cap",
-      "feature",
-      "data",
-      "thickness",
-      "ratio",
-      "offset",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IEndCapFeatureData.ThicknessRatioForOffset",
-  "description": "Gets or sets the offset distance of the end cap as a ratio of the thickness of the structural member being capped.",
-  "signature": "System.Double ThicknessRatioForOffset {get; set;}",
-  "parameters": [],
-  "returns": "Ratio of the thickness",
-  "remarks": "IEndCapFeatureData::UseThicknessRatioForOffset\nmust be set to true for this property to have an effect.",
-  "examples": [
-    {
-      "title": "IEndCapFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEndCapFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IEndCapFeatureData",
+  "member": "ThicknessRatioForOffset",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "features"
   ],
-  "related": [
-    "IEndCapFeatureData.Thickness"
-  ]
+  "readonly": false
+ },
+ "title": "IEndCapFeatureData.ThicknessRatioForOffset",
+ "description": "Gets or sets the offset distance of the end cap as a ratio of the thickness of the structural member being capped.",
+ "signature": "System.Double ThicknessRatioForOffset {get; set;}",
+ "parameters": [],
+ "returns": "Ratio of the thickness",
+ "remarks": "IEndCapFeatureData::UseThicknessRatioForOffset must be set to true for this property to have an effect.",
+ "examples": [
+  {
+   "title": "IEndCapFeatureData",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IEndCapFeatureData.html"
+  }
+ ],
+ "related": [
+  "IEndCapFeatureData.Thickness"
+ ]
 }

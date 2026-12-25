@@ -3,37 +3,10 @@ type: property
 interface: IShutOffSurfaceFeatureData
 member: LoopEdges
 returns: System.Object
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: Index of the loop
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IShutOffSurfaceFeatureData.Edges
-  - IShutOffSurfaceFeatureData.GetLoopCount
-  - IShutOffSurfaceFeatureData.GetLoopEdgeCount
-  - IShutOffSurfaceFeatureData.IGetEdges
-  - IShutOffSurfaceFeatureData.IGetLoopEdges
-  - IShutOffSurfaceFeatureData.SetAllPatchTypes
-keywords:
-  - loopedges
-  - ishutoffsurfacefeaturedata
-  - shut
-  - off
-  - surface
-  - feature
-  - data
-  - loop
-  - edges
-  - index
-  - int32
-  - object
+since_version: 2005 SP0
+categories: [features, geometry]
 readonly: true
 ---
 
@@ -44,11 +17,9 @@ Gets the edges in the specified loop in this shut-off surface feature.
 ## Signature
 
 ```csharp
-System.Object LoopEdges( 
-   System.Int32
-Index
-) {get;}
+System.Object LoopEdges(System.Int32 Index) {get;}
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): Index of the loop
@@ -59,24 +30,23 @@ Array of edges
 
 ## Remarks
 
-Use
-IShutOffSurfaceFeatureData::Edges
-or
-IShutOffSurfaceFeatureData::ISetEdges
-to set the edges for the loops.
-See
-Accessing Selections that Define Features
-for additional details.
+Use IShutOffSurfaceFeatureData::Edges or IShutOffSurfaceFeatureData::ISetEdges to set the edges for the loops.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- IShutOffSurfaceFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShutOffSurfaceFeatureData)
+- [IShutOffSurfaceFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IShutOffSurfaceFeatureData.html)
 
 ## See Also
 
-- `IShutOffSurfaceFeatureData.Edges`
+- `IShutOffSurfaceFeatureData.SetAllPatchTypes`
 - `IShutOffSurfaceFeatureData.GetLoopCount`
 - `IShutOffSurfaceFeatureData.GetLoopEdgeCount`
 - `IShutOffSurfaceFeatureData.IGetEdges`
 - `IShutOffSurfaceFeatureData.IGetLoopEdges`
-- `IShutOffSurfaceFeatureData.SetAllPatchTypes`
+- `IShutOffSurfaceFeatureData.Edges`

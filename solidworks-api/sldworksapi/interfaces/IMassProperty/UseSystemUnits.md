@@ -3,27 +3,11 @@ type: property
 interface: IMassProperty
 member: UseSystemUnits
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - usesystemunits
-  - imassproperty
-  - mass
-  - use
-  - units
-  - boolean
-  - override
-  - properties
-  - vba
-  - propeties
-  - vb
-  - net
-readonly: null
+since_version: 2003 SP2
+categories: [documents]
+readonly: false
 ---
 
 # IMassProperty.UseSystemUnits
@@ -35,9 +19,6 @@ Gets and sets whether to use system units or document units when calculating mas
 ```csharp
 System.Boolean UseSystemUnits {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,8 +28,12 @@ True to use system units, false to use document units
 
 The default value is True. Thus, system units (meters, radians, and kilograms) are used. All properties returning a value are adjusted accordingly.
 
+## Availability
+
+SOLIDWORKS 2003 SP2 and later
+
 ## Examples
 
-- Get and Override Mass Properties (VBA) (Get_Mass_Properties_using_MassProperty_Object_Example_VB.htm)
-- Get and Override Mass Propeties (VB.NET) (Get_Mass_Properties_Using_IMassProperty_Example_VBNET.htm)
-- Get and Override Mass Propeties (C#) (Get_Mass_Properties_Using_IMassProperty_Example_CSharp.htm)
+- [Get and Override Mass Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mass_Properties_using_MassProperty_Object_Example_VB.htm)
+- [Get and Override Mass Propeties (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mass_Properties_Using_IMassProperty_Example_VBNET.htm)
+- [Get and Override Mass Propeties (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mass_Properties_Using_IMassProperty_Example_CSharp.htm)

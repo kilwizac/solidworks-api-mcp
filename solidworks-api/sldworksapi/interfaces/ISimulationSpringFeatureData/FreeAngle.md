@@ -3,29 +3,11 @@ type: property
 interface: ISimulationSpringFeatureData
 member: FreeAngle
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationSpringFeatureData.ExponentOfDamperForceExpression
-  - ISimulationSpringFeatureData.ExponentOfSpringForceExpression
-  - ISimulationSpringFeatureData.FreeLength
-  - ISimulationSpringFeatureData.SpringConstant
-keywords:
-  - freeangle
-  - isimulationspringfeaturedata
-  - simulation
-  - spring
-  - feature
-  - data
-  - free
-  - angle
-  - double
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationSpringFeatureData.FreeAngle
@@ -37,13 +19,14 @@ Gets or sets the free angle for the functional expression for this simulation sp
 ```csharp
 System.Double FreeAngle {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Free angle
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

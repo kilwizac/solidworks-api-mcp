@@ -1,0 +1,23 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Bodies in Body Folders",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Bodies in Body Folders",
+ "body": "The IBodyFolder interface lets you access bodies in solid, surface, and various weldment body folders.\n\n1. If traversing the FeatureManager design tree, then use IFeature::GetTypeName to determine the type of feature. If the feature is any of the following types, then you have a body folder feature:\n  - SolidBodyFolder\n  - SurfaceBodyFolder\n  - CutListFolder\n  - SubWeldFolder\n  - SubAtomFolder\n\n- or -\n\nIf you selected a folder and it is any of the following types of folders, then you have a body folder feature:\n- swSelBODYFOLDER\n- swSelSUBATOMFOLDER\n- swSelSUBWELDFOLDER\n\nNOTE: A top-level folder feature named Cut list is identified as SolidBodyFolder, a solid body folder feature. Any subfolder feature named Cut-List-Item is identified CutListFolder, a cut list subfolder feature.\n\n2. Call IFeature::GetSpecificFeature2 to get the BodyFolder interface.\n3. Call IBodyFolder::Type to get the type of body folder.\n4. Call IBodyFolder::GetBodyCount to get the number of bodies in the folder and call IBodyFolder::GetBodies to get the bodies in the folder in the order in which they appear in the FeatureManager design tree.\n   NOTE: These methods deal only with the bodies in the folder; they do not include the bodies within any subfolders. You must call IFeature::GetFirstSubFeature and IFeature::GetNextSubFeature to traverse through the subfolders.\n5. To get the feature for a body, call IBodyFolder::GetFeature.",
+ "members": [
+  "IBodyFolder",
+  "IFeature.GetTypeName",
+  "IFeature.GetSpecificFeature2",
+  "IBodyFolder.Type",
+  "IBodyFolder.GetBodyCount",
+  "IBodyFolder.GetBodies",
+  "IFeature.GetFirstSubFeature",
+  "IFeature.GetNextSubFeature",
+  "IBodyFolder.GetFeature"
+ ],
+ "related": []
+}

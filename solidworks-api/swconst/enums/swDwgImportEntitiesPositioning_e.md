@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDwgImportEntitiesPositioning_e
-description: Drawing import entities positionings.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swDwgImportEntitiesPositioning_e

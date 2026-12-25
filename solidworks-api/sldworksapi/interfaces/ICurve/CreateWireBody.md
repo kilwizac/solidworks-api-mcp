@@ -3,30 +3,10 @@ type: method
 interface: ICurve
 member: CreateWireBody
 returns: Body2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IEdge.CreateWireBody
-  - IImportedCurveFeatureData.SetBody
-  - IModeler.CreateWireBody
-  - IModeler.ICreateWireBody
-keywords:
-  - wire
-  - bodies
-  - see
-  - also
-  - ibody2
-  - createwirebody
-  - icurve
-  - curve
-  - create
-  - body
-  - body2
+since_version: 2003 SP0
+categories: [documents, geometry]
 ---
 
 # ICurve.CreateWireBody
@@ -38,9 +18,6 @@ Creates a wire body from this curve.
 ```csharp
 Body2 CreateWireBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,6 +26,10 @@ Pointer to the newly body
 ## Remarks
 
 Wire bodies contain wires, loops, coedges, edges, and vertices. Wires typically represent profiles, construction lines, and center lines of swept shapes. Wires can also represent wire frames that, when surfaced, form shells.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

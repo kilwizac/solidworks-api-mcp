@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_SketchSolveNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired whenever the sketch is solved; for example, when dragging a sketch entity, adding or editing relations, changing dimensions, and so on.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "sketches"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_SketchSolveNotifyEventHandler",
-  "description": "Fired whenever the sketch is solved; for example, when dragging a sketch entity, adding or editing relations, changing dimensions, and so on.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_SketchSolveNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "assemblies",
+   "sketches"
+  ]
+ },
+ "title": "DAssemblyDocEvents_SketchSolveNotifyEventHandler",
+ "description": "Fired whenever the sketch is solved; for example, when dragging a sketch entity, adding or editing relations, changing dimensions, and so on.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_SketchSolveNotifyEventHandler(System.String featName)",
+ "parameters": [
+  {
+   "name": "featName",
+   "type": "System.String",
+   "description": "Name of the sketch feature being updated"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblySketchSolveNotify to register for this notification.\n\nThis event returns the name of the sketch feature being updated.\n\nPressing the Ctrl+Q keys in an assembly-level sketch does not always result in a sketch being solved. A sketch is only solved if it needs to be updated. If the sketch is not solved, then this event is not fired.",
+ "examples": [],
+ "related": []
 }

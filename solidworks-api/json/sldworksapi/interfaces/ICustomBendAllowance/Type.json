@@ -1,45 +1,48 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ICustomBendAllowance",
-    "member": "Type",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "type",
-      "icustombendallowance",
-      "custom",
-      "bend",
-      "allowance",
-      "int32",
-      "ibaseflangefeaturedata"
-    ],
-    "readonly": null
-  },
-  "title": "ICustomBendAllowance.Type",
-  "description": "Gets or sets the bend allowance type.",
-  "signature": "System.Int32 Type {get; set;}",
-  "parameters": [],
-  "returns": "Bend allowance type as defined in swBendAllowanceTypes_e",
-  "remarks": "After setting\nICustomBendAllowance::BendAllowance\n,\nICustomBendAllowance::BendDeduction\n,\nICustomBendAllowance::BendTableFile\n,\nICustomBendAllowance::BendCalculationTableFile\n, and\nICustomBendAllowance::KFactor\nuse this property to set the value for the type. If you do not set this property last, the ICustomBendAllowance property set last automatically overrides any previously set custom bend allowance type.\nSee the ICustomBendAllowance Remarks.\nSee\nAccessing Selections that Define Features\nfor additional details on using this property.",
-  "examples": [
-    {
-      "title": "ICustomBendAllowance",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICustomBendAllowance",
-      "code_blocks": []
-    },
-    {
-      "title": "IBaseFlangeFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ICustomBendAllowance",
+  "member": "Type",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2003 SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "ICustomBendAllowance.Type",
+ "description": "Gets or sets the bend allowance type.",
+ "signature": "System.Int32 Type {get; set;}",
+ "parameters": [],
+ "returns": "Bend allowance type as defined in swBendAllowanceTypes_e",
+ "remarks": "After setting ICustomBendAllowance::BendAllowance, ICustomBendAllowance::BendDeduction, ICustomBendAllowance::BendTableFile, ICustomBendAllowance::BendCalculationTableFile, and ICustomBendAllowance::KFactor use this property to set the value for the type. If you do not set this property last, the ICustomBendAllowance property set last automatically overrides any previously set custom bend allowance type.\n\nSee the ICustomBendAllowance Remarks.\n\nSee Accessing Selections that Define Features for additional details on using this property.",
+ "examples": [
+  {
+   "title": "ICustomBendAllowance",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICustomBendAllowance.html"
+  },
+  {
+   "title": "IBaseFlangeFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html"
+  },
+  {
+   "title": "Change Bend Radius of Sketch Bend (VBA)",
+   "href": "Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm"
+  },
+  {
+   "title": "Set Custom Bend Deduction (VBA)",
+   "href": "Set_Custom_Bend_Deduction_Example_VB.htm"
+  },
+  {
+   "title": "Set Custom Bend Deduction (VB.NET)",
+   "href": "Set_Custom_Bend_Deduction_Example_VBNET.htm"
+  },
+  {
+   "title": "Set Custom Bend Deduction (C#)",
+   "href": "Set_Custom_Bend_Deduction_Example_CSharp.htm"
+  }
+ ],
+ "related": []
 }

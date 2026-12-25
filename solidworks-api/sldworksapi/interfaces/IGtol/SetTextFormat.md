@@ -3,31 +3,10 @@ type: method
 interface: IGtol
 member: SetTextFormat
 returns: System.Boolean
-parameters:
-  -
-    name: TextFormatType
-    type: System.Int32
-    description: 
-  -
-    name: TextFormat
-    type: System.Object
-    description: 
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - settextformat
-  - igtol
-  - gtol
-  - text
-  - format
-  - type
-  - int32
-  - object
-  - boolean
+categories: [dimensions]
 ---
 
 # IGtol.SetTextFormat
@@ -37,19 +16,10 @@ Obsolete. Superseded by IAnnotation::SetTextFormat.
 ## Signature
 
 ```csharp
-System.Boolean SetTextFormat( 
-   System.Int32
-TextFormatType
-,
-   System.Object
-TextFormat
-)
+System.Boolean SetTextFormat(System.Int32 TextFormatType, System.Object TextFormat)
 ```
+
 ## Parameters
 
-- `TextFormatType` (System.Int32): 
-- `TextFormat` (System.Object): 
-
-## Return Value
-
-Unknown.
+- `TextFormatType` (System.Int32)
+- `TextFormat` (System.Object)

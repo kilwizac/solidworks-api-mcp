@@ -3,24 +3,10 @@ type: property
 interface: IConnectionPointFeatureData
 member: Location
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - connection
-  - point
-  - location
-  - iconnectionpointfeaturedata
-  - feature
-  - data
-  - object
-  - vba
-  - vb
-  - net
+since_version: 2010 SP1
+categories: [features]
 readonly: true
 ---
 
@@ -33,16 +19,17 @@ Gets the x,y,z coordinates of this connection point feature.
 ```csharp
 System.Object Location {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Coordinates of this feature
 
+## Availability
+
+SOLIDWORKS 2010 SP1 and later
+
 ## Examples
 
-- Get and Set Connection Point Feature Data (VBA) (Get_and_Set_Connection_Point_Feature_Data_Example_VB.htm)
-- Get and Set Connection Point Feature Data (VB.NET) (Get_and_Set_Connection_Point_Feature_Data_Example_VBNET.htm)
-- Get and Set Connection Point Feature Data (C#) (Get_and_Set_Connection_Point_Feature_Data_Example_CSharp.htm)
+- [Get and Set Connection Point Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_VB.htm)
+- [Get and Set Connection Point Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_VBNET.htm)
+- [Get and Set Connection Point Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Connection_Point_Feature_Data_Example_CSharp.htm)

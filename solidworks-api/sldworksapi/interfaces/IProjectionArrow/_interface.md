@@ -1,34 +1,25 @@
 ---
 type: interface
 interface: IProjectionArrow
-inherits: null
-description: Allows access to a projection arrow.
-member_count: 12
 docset: sldworksapi
-categories:
-  - drawings
-common_members:
-  - GetCoordinates
-  - GetLabel
-  - GetProjectedView
-  - GetTextFormat
-  - GetUseDocTextFormat
-  - GetView
-  - IGetCoordinates
-  - IGetProjectedView
+deprecated: false
+since_version: unknown
+categories: [drawings]
 ---
 
 # IProjectionArrow
 
 Allows access to a projection arrow.
 
-## Common Members
+## Examples
 
-- `GetCoordinates`
-- `GetLabel`
-- `GetProjectedView`
-- `GetTextFormat`
-- `GetUseDocTextFormat`
-- `GetView`
-- `IGetCoordinates`
-- `IGetProjectedView`
+- [Get Arrow in Projected View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Arrow_in_Projected_View_Example_CSharp.htm)
+- [Get Arrow in Projected View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Arrow_in_Projected_View_Example_VBNET.htm)
+- [Get Arrow in Projected View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Arrow_in_Projected_View_Example_VB.htm)
+
+## Accessors
+
+- `IView.GetProjectionArrow`
+- `IView.IGetProjectionArrow`
+- `IView.GetProjectionLines`
+- `IView.IGetProjectionLines`

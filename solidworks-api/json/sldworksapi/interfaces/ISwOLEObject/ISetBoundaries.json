@@ -1,53 +1,31 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISwOLEObject",
-    "member": "ISetBoundaries",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "Boundary",
-        "type": "System.Double",
-        "description": "in-process, unmanaged C++: Pointer to an array of doubles of these coordinates: Drawings: sheet coordinates Parts or assemblies: screen pixel coordinates VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method."
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [
-      "ISwOLEObject.Boundaries",
-      "ISwOLEObject.IGetBoundaries"
-    ],
-    "keywords": [
-      "isetboundaries",
-      "iswoleobject",
-      "sw",
-      "ole",
-      "object",
-      "boundaries",
-      "boundary",
-      "double",
-      "void"
-    ]
-  },
-  "title": "ISwOLEObject.ISetBoundaries",
-  "description": "Sets the boundaries of this OLE object.",
-  "signature": "void ISetBoundaries( \n   ref System.Double\nBoundary\n)",
-  "parameters": [
-    {
-      "name": "Boundary",
-      "type": "System.Double",
-      "description": "in-process, unmanaged C++: Pointer to an array of doubles of these coordinates: Drawings: sheet coordinates Parts or assemblies: screen pixel coordinates VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method."
-    }
-  ],
-  "returns": "",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "ISwOLEObject.Boundaries",
-    "ISwOLEObject.IGetBoundaries"
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwOLEObject",
+  "member": "ISetBoundaries",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ISwOLEObject.ISetBoundaries",
+ "description": "Sets the boundaries of this OLE object.",
+ "signature": "void ISetBoundaries(ref System.Double Boundary)",
+ "parameters": [
+  {
+   "name": "Boundary",
+   "type": "System.Double",
+   "description": "- in-process, unmanaged C++: Pointer to an array of doubles of these coordinates:\n  - Drawings: sheet coordinates\n  - Parts or assemblies: screen pixel coordinates\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method."
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "ISwOLEObject.IGetBoundaries",
+  "ISwOLEObject.Boundaries"
+ ]
 }

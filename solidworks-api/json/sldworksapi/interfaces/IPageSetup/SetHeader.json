@@ -1,86 +1,46 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IPageSetup",
-    "member": "SetHeader",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "Left",
-        "type": "System.String",
-        "description": "Left-header text"
-      },
-      {
-        "name": "Center",
-        "type": "System.String",
-        "description": "Center-header text"
-      },
-      {
-        "name": "Right",
-        "type": "System.String",
-        "description": "Right-header text"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [
-      "IPageSetup.CenterFooter",
-      "IPageSetup.FooterTextFormat",
-      "IPageSetup.GetHeaderFooterString",
-      "IPageSetup.HeaderTextFormat",
-      "IPageSetup.LeftFooter",
-      "IPageSetup.RightFooter",
-      "IPageSetup.SetFooter"
-    ],
-    "keywords": [
-      "headers",
-      "footers",
-      "setheader",
-      "ipagesetup",
-      "page",
-      "setup",
-      "header",
-      "left",
-      "string",
-      "center",
-      "right",
-      "boolean"
-    ]
-  },
-  "title": "IPageSetup.SetHeader",
-  "description": "Sets the entire page header.",
-  "signature": "System.Boolean SetHeader( \n   System.String\nLeft\n,\n   System.String\nCenter\n,\n   System.String\nRight\n)",
-  "parameters": [
-    {
-      "name": "Left",
-      "type": "System.String",
-      "description": "Left-header text"
-    },
-    {
-      "name": "Center",
-      "type": "System.String",
-      "description": "Center-header text"
-    },
-    {
-      "name": "Right",
-      "type": "System.String",
-      "description": "Right-header text"
-    }
-  ],
-  "returns": "True if the header is successfully changed, false if not",
-  "remarks": "This method is equivalent to setting\nIPageSetup:LeftHeader\n,\nIPageSetup::CenterHeader\n, and\nIPageSetup::RightHeader\n.",
-  "examples": [],
-  "related": [
-    "IPageSetup.CenterFooter",
-    "IPageSetup.FooterTextFormat",
-    "IPageSetup.GetHeaderFooterString",
-    "IPageSetup.HeaderTextFormat",
-    "IPageSetup.LeftFooter",
-    "IPageSetup.RightFooter",
-    "IPageSetup.SetFooter"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPageSetup",
+  "member": "SetHeader",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IPageSetup.SetHeader",
+ "description": "Sets the entire page header.",
+ "signature": "System.Boolean SetHeader(System.String Left, System.String Center, System.String Right)",
+ "parameters": [
+  {
+   "name": "Left",
+   "type": "System.String",
+   "description": "Left-header text"
+  },
+  {
+   "name": "Center",
+   "type": "System.String",
+   "description": "Center-header text"
+  },
+  {
+   "name": "Right",
+   "type": "System.String",
+   "description": "Right-header text"
+  }
+ ],
+ "returns": "True if the header is successfully changed, false if not",
+ "remarks": "This method is equivalent to setting IPageSetup:LeftHeader, IPageSetup::CenterHeader, and IPageSetup::RightHeader.",
+ "examples": [],
+ "related": [
+  "IPageSetup.GetHeaderFooterString",
+  "IPageSetup.SetFooter",
+  "IPageSetup.CenterFooter",
+  "IPageSetup.FooterTextFormat",
+  "IPageSetup.HeaderTextFormat",
+  "IPageSetup.LeftFooter",
+  "IPageSetup.RightFooter"
+ ]
 }

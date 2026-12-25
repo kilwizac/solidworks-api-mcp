@@ -3,25 +3,11 @@ type: property
 interface: ISimulation3DContactFeatureData
 member: RestitutionCoefficient
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related: []
-keywords:
-  - restitutioncoefficient
-  - isimulation3dcontactfeaturedata
-  - simulation3
-  - contact
-  - feature
-  - data
-  - restitution
-  - coefficient
-  - double
-readonly: null
+since_version: 2009 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulation3DContactFeatureData.RestitutionCoefficient
@@ -33,9 +19,6 @@ Gets or sets the coefficient of restitution in a 3D Contact feature.
 ```csharp
 System.Double RestitutionCoefficient {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,11 +26,14 @@ Coefficient of restitution
 
 ## Remarks
 
-Available only when
-ISimulation3DContactFeatureData::UseRestitutionCoefficient
-is true.
+Available only when ISimulation3DContactFeatureData::UseRestitutionCoefficient is true.
+
 The restitution coefficient is the ratio of relative velocities of two elastic spheres before and after impact.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- ISimulation3DContactFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulation3DContactFeatureData)
+- [ISimulation3DContactFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulation3DContactFeatureData.html)

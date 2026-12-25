@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAnnotationOwner_e
-description: Types of owners of annotations.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swAnnotationOwner_e

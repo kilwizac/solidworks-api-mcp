@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISurfaceParameterizationData",
-    "inherits": null,
-    "description": "Allows access to the parameterization data of a surface.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "UMax",
-      "UMaxBoundType",
-      "UMin",
-      "UMinBoundType",
-      "UProperties",
-      "UPropertyNumber",
-      "VMax",
-      "VMaxBoundType"
-    ]
-  },
-  "title": "ISurfaceParameterizationData",
-  "description": "Allows access to the parameterization data of a surface.",
-  "common_members": [
-    "UMax",
-    "UMaxBoundType",
-    "UMin",
-    "UMinBoundType",
-    "UProperties",
-    "UPropertyNumber",
-    "VMax",
-    "VMaxBoundType"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISurfaceParameterizationData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ISurfaceParameterizationData",
+ "description": "Allows access to the parameterization data of a surface.",
+ "remarks": "If a surface is periodic in one direction (cylinder, cone, torus, sphere), then U is the periodic direction.\n\nThe -10000 to 10000 parameter range is the modeling limit for the modeler. This means that the values are effectively infinite in size. To get the parameter range from a given face, use IFace2::GetBox or IFace2::IGetBox, ISurface::GetClosestPointOn or ISurface::IGetClosestPointOn, and ISurface::ReverseEvaluate or ISurface::IReverseEvaluate. These methods provide a true parameter range that the face is using on the surface.",
+ "examples": [
+  {
+   "title": "Get B-Spline Surface Parameterization Data (C#)",
+   "href": "Get_B-Spline_Surface_Parameterization_Data_Example_CSharp.htm"
+  },
+  {
+   "title": "Get B-Spline Surface Parameterization Data (VB.NET)",
+   "href": "Get_B-Spline_Surface_Parameterization_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get B-Spline Surface Parameterization Data (VBA)",
+   "href": "Get_B-Spline_Surface_Parameterization_Data_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IBSurfParamData",
+  "ISurface.GetBSurfParams3"
+ ],
+ "accessors": [
+  "ISurface.Parameterization2"
+ ]
 }

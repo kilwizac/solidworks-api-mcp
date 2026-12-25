@@ -1,18 +1,32 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_FeatureManagerTabActivatedNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when the active tab in the Manager Pane changes.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings",
-      "features"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_FeatureManagerTabActivatedNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2017 SP0",
+  "categories": [
+   "drawings",
+   "features"
+  ]
+ },
+ "title": "DDrawingDocEvents_FeatureManagerTabActivatedNotifyEventHandler",
+ "description": "Fired when the active tab in the Manager Pane changes.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_FeatureManagerTabActivatedNotifyEventHandler(System.Int32 CommandIndex, System.String CommandTabName)",
+ "parameters": [
+  {
+   "name": "CommandIndex",
+   "type": "System.Int32",
+   "description": "Index of the active tab in the Manager Pane"
   },
-  "title": "DDrawingDocEvents_FeatureManagerTabActivatedNotifyEventHandler",
-  "description": "Fired when the active tab in the Manager Pane changes.",
-  "common_members": []
+  {
+   "name": "CommandTabName",
+   "type": "System.String",
+   "description": "Name of the active tab in the Manager Pane"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingFeatureManagerTabActivatedNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

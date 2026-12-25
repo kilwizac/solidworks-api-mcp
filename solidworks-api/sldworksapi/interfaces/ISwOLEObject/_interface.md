@@ -1,34 +1,26 @@
 ---
 type: interface
 interface: ISwOLEObject
-inherits: null
-description: Allows access to an OLE object.
-member_count: 13
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - Aspect
-  - Boundaries
-  - Buffer
-  - BufferSize
-  - Clsid
-  - FileName
-  - IGetBoundaries
-  - IGetBuffer
+deprecated: false
+since_version: unknown
+categories: [documents]
 ---
 
 # ISwOLEObject
 
 Allows access to an OLE object.
 
-## Common Members
+## Examples
 
-- `Aspect`
-- `Boundaries`
-- `Buffer`
-- `BufferSize`
-- `Clsid`
-- `FileName`
-- `IGetBoundaries`
-- `IGetBuffer`
+- [Get OLE Object Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_OLE_Object_Data_Example_VB.htm)
+- [Get OLE Object Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_OLE_Object_Data_Example_VBNET.htm)
+- [Get OLE Object Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_OLE_Object_Data_Example_CSharp.htm)
+
+## Accessors
+
+- `IModelDocExtension.CreateOLEObject`
+- `IModelDocExtension.ICreateOLEObject`
+- `IModelDocExtension.GetOLEObjects`
+- `IModelDocExtension.IGetOLEObjects`
+- `IModelDocExtension.InsertObjectFromFile`

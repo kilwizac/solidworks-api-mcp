@@ -3,26 +3,11 @@ type: property
 interface: IUniversalJointMateFeatureData
 member: DefineJointPoint
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - definejointpoint
-  - iuniversaljointmatefeaturedata
-  - universal
-  - joint
-  - mate
-  - feature
-  - data
-  - define
-  - point
-  - boolean
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IUniversalJointMateFeatureData.DefineJointPoint
@@ -34,9 +19,6 @@ Gets or sets whether to define a joint point.
 ```csharp
 System.Boolean DefineJointPoint {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,10 +26,12 @@ True to define a joint point, false to not
 
 ## Remarks
 
-If this property is set to true, then specify
-IUniversalJointMateFeatureData::JointPoint
-.
+If this property is set to true, then specify IUniversalJointMateFeatureData::JointPoint.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- IUniversalJointMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUniversalJointMateFeatureData)
+- [IUniversalJointMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUniversalJointMateFeatureData.html)

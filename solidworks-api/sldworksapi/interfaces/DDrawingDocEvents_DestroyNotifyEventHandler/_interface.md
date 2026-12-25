@@ -1,19 +1,26 @@
 ---
-type: interface
+type: event
 interface: DDrawingDocEvents_DestroyNotifyEventHandler
-inherits: null
-description: Obsolete. Superseded by
-DDrawingDocEvents_DestroyNotify2EventHandler
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - drawings
-common_members: []
+deprecated: true
+since_version: 2001Plus SP1
+categories: [drawings]
 ---
 
 # DDrawingDocEvents_DestroyNotifyEventHandler
 
-Obsolete. Superseded by
-DDrawingDocEvents_DestroyNotify2EventHandler
-.
+Obsolete. Superseded by DDrawingDocEvents_DestroyNotify2EventHandler.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DDrawingDocEvents_DestroyNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swDrawingDestroyNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later

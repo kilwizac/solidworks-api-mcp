@@ -1,34 +1,29 @@
 ---
 type: interface
 interface: ISurfExtrudeFeatureData
-inherits: null
-description: Allows access to an extruded surface feature.
-member_count: 31
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BothDirections
-  - D1CapEnd
-  - D1DraftAngle
-  - D1DraftOn
-  - D1DraftOutward
-  - D2CapEnd
-  - D2DraftAngle
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ISurfExtrudeFeatureData
 
 Allows access to an extruded surface feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `BothDirections`
-- `D1CapEnd`
-- `D1DraftAngle`
-- `D1DraftOn`
-- `D1DraftOutward`
-- `D2CapEnd`
-- `D2DraftAngle`
+- [Insert Extruded Surface (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Extruded_Reference_Surface_Example_VB.htm)
+- [Insert Extruded Surface (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Extruded_Reference_Surface_Example_VBNET.htm)
+- [Insert Extruded Surface (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Extruded_Reference_Surface_Example_CSharp.htm)
+
+## See Also
+
+- `IModeler.CreateExtrusionSurface`
+- `IModeler.ICreateExtrusionSurface`
+- `IFeatureManager.FeatureExtruRefSurface2`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

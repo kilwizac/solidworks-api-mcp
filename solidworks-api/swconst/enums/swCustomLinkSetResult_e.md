@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCustomLinkSetResult_e
-description: Error codes when linking and unlinking custom properties.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swCustomLinkSetResult_e

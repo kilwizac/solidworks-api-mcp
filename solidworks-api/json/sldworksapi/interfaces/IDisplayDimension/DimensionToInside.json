@@ -1,33 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IDisplayDimension",
-    "member": "DimensionToInside",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "dimensions"
-    ],
-    "related": [],
-    "keywords": [
-      "dimensiontoinside",
-      "idisplaydimension",
-      "display",
-      "dimension",
-      "inside",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "IDisplayDimension.DimensionToInside",
-  "description": "Gets or sets whether dimensions to arcs are always to the inside of the arc.",
-  "signature": "System.Boolean DimensionToInside {get; set;}",
-  "parameters": [],
-  "returns": "True dimension to the inside of arc, false does not dimension to the inside of the arc",
-  "remarks": "This property applies only to radius dimensions. This property does not affect other types of dimensions.\nAfter using this property, use\nIModelDoc2::GraphicsRedraw2\nto redraw the graphics window to see your changes.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "IDisplayDimension",
+  "member": "DimensionToInside",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "1999",
+  "categories": [
+   "dimensions"
+  ],
+  "readonly": false
+ },
+ "title": "IDisplayDimension.DimensionToInside",
+ "description": "Gets or sets whether dimensions to arcs are always to the inside of the arc.",
+ "signature": "System.Boolean DimensionToInside {get; set;}",
+ "parameters": [],
+ "returns": "True dimension to the inside of arc, false does not dimension to the inside of the arc",
+ "remarks": "This property applies only to radius dimensions. This property does not affect other types of dimensions.\n\nAfter using this property, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window to see your changes.",
+ "examples": [],
+ "related": []
 }

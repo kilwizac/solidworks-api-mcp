@@ -3,37 +3,10 @@ type: method
 interface: IBody2
 member: ICreateBodyFromFaces
 returns: Body2
-parameters:
-  -
-    name: NumOfFaces
-    type: System.Int32
-    description: Number of faces to use to create the body
-  -
-    name: FaceList
-    type: System.Object
-    description: Array containing the faces to use to create the body
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.CreateBodyFromFaces
-keywords:
-  - temporary
-  - bodies
-  - icreatebodyfromfaces
-  - ibody2
-  - body2
-  - create
-  - body
-  - faces
-  - num
-  - int32
-  - face
-  - list
-  - object
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.ICreateBodyFromFaces
@@ -43,14 +16,9 @@ Creates a temporary body from the faces.
 ## Signature
 
 ```csharp
-Body2 ICreateBodyFromFaces( 
-   System.Int32
-NumOfFaces
-,
-   System.Object
-FaceList
-)
+Body2 ICreateBodyFromFaces(System.Int32 NumOfFaces, System.Object FaceList)
 ```
+
 ## Parameters
 
 - `NumOfFaces` (System.Int32): Number of faces to use to create the body
@@ -59,6 +27,10 @@ FaceList
 ## Return Value
 
 IBody2 object
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

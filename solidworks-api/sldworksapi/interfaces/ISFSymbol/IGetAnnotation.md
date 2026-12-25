@@ -3,20 +3,10 @@ type: method
 interface: ISFSymbol
 member: IGetAnnotation
 returns: Annotation
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ISFSymbol.GetAnnotation
-keywords:
-  - igetannotation
-  - isfsymbol
-  - isf
-  - symbol
-  - annotation
+since_version: 1999
+categories: [dimensions]
 ---
 
 # ISFSymbol.IGetAnnotation
@@ -28,9 +18,6 @@ Gets the annotation for this surface finish symbol.
 ```csharp
 Annotation IGetAnnotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,9 +25,11 @@ Annotation
 
 ## Remarks
 
-This method gets the owning
-IAnnotation
-object, which is a higher-level object that contains methods that are general to all types of annotations.
+This method gets the owning IAnnotation object, which is a higher-level object that contains methods that are general to all types of annotations.
+
+## Availability
+
+SOLIDWORKS 1999 and later
 
 ## See Also
 

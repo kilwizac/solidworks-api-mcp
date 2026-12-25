@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBomType_e
-description: Types of BOM tables.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swBomType_e

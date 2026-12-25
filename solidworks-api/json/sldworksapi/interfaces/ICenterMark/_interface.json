@@ -1,35 +1,51 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ICenterMark",
-    "inherits": null,
-    "description": "Allows access to a center mark or center mark set in a\ndrawing view\n.",
-    "member_count": 21,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "AddToCenterMarkGroup",
-      "CenterLineFont",
-      "ConnectionLines",
-      "Gap",
-      "GetAnnotation",
-      "GetExtendedLength",
-      "GetNext",
-      "GetPosition"
-    ]
-  },
-  "title": "ICenterMark",
-  "description": "Allows access to a center mark or center mark set in a\ndrawing view\n.",
-  "common_members": [
-    "AddToCenterMarkGroup",
-    "CenterLineFont",
-    "ConnectionLines",
-    "Gap",
-    "GetAnnotation",
-    "GetExtendedLength",
-    "GetNext",
-    "GetPosition"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ICenterMark",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "ICenterMark",
+ "description": "Allows access to a center mark or center mark set in a drawing view.",
+ "remarks": "Center marks are now annotations. Previously, center marks were features.\n\nUse ICenterMark::GetAnnotation to access the IAnnotation APIs. If you use ISelectionMgr::GetSelectedObject6 or ISelectionMgr::GetSelectedObjectType3 to retrieve center marks, then these values are returned:\n- swSelCENTERMARKSSYMS = 100 for the center marks that are annotations\n- swSelCENTERMARKS = 28 for the center marks that are features\n\nBoth methods retrieve the ICenterMark object.\n\n| To... | Use... |\n|---|---|\n| Traverse center marks that are annotations | IView::GetFirstAnnotation3, IAnnotation::GetNext3 or IView::GetFirstCenterMark, and ICenterMark::GetNext |\n| Retrieve center marks that are features | IView::GetCenterMarkCount2 and IView::GetCenterMarks |\n\nCenter marks are displayed using the document's default display attribute settings. If you want the setting to be local to this symbol, then set the ICenterMark::UseDocDisplaySettings property to false and modify the ICenterMark::ShowLines, ICenterMark::Size, and ICenterMark::CenterLineFont properties as needed.\n\nA center mark set is a linear or circular pattern.",
+ "examples": [
+  {
+   "title": "Select All Center Marks (C#)",
+   "href": "Select_All_Center_Marks_Example_CSharp.htm"
+  },
+  {
+   "title": "Select All Center Marks (VB.NET)",
+   "href": "Select_All_Center_Marks_Example_VBNET.htm"
+  },
+  {
+   "title": "Select All Center Marks (VBA)",
+   "href": "Select_All_Center_Marks_Example_VB.htm"
+  },
+  {
+   "title": "Get and Set Center Mark Set (C#)",
+   "href": "Get_and_Set_Center_Marks_Set_Example_CSharp.htm"
+  },
+  {
+   "title": "Get and Set Center Mark Set (VB.NET)",
+   "href": "Get_and_Set_Center_Marks_Set_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Center Mark Set (VBA)",
+   "href": "Get_and_Set_Center_Marks_Set_Example_VBA.htm"
+  }
+ ],
+ "related": [
+  "IView.AutoInsertCenterMarks"
+ ],
+ "accessors": [
+  "ICenterMark.GetNext",
+  "IDrawingDoc.InsertCenterMark3",
+  "IView.GetCenterMarks",
+  "IView.IGetCenterMarks",
+  "IView.GetFirstCenterMark"
+ ]
 }

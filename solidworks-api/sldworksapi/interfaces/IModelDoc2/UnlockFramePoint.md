@@ -3,24 +3,10 @@ type: method
 interface: IModelDoc2
 member: UnlockFramePoint
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - unlockframepoint
-  - imodeldoc2
-  - model
-  - doc2
-  - unlock
-  - frame
-  - point
-  - void
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.UnlockFramePoint
@@ -32,10 +18,3 @@ Obsolete. Not superseded.
 ```csharp
 void UnlockFramePoint()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

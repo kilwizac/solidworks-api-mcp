@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swEdgeUntrimType_e
-description: Untrimmed edge types.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swEdgeUntrimType_e

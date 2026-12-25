@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: GetActiveSketch
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - getactivesketch
-  - imodeldoc
-  - model
-  - doc
-  - active
-  - sketch
-  - object
+categories: [sketches]
 ---
 
 # IModelDoc.GetActiveSketch
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::GetActiveSketch.
 ```csharp
 System.Object GetActiveSketch()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

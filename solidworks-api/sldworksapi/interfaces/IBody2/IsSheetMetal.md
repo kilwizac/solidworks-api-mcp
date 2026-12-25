@@ -3,26 +3,10 @@ type: method
 interface: IBody2
 member: IsSheetMetal
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - sheet
-  - metal
-  - see
-  - also
-  - isheetmetalfeaturedata
-  - body
-  - bodies
-  - ibody2
-  - issheetmetal
-  - body2
-  - boolean
+since_version: 2009 SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.IsSheetMetal
@@ -34,9 +18,6 @@ Gets whether this body was created by a sheet metal feature.
 ```csharp
 System.Boolean IsSheetMetal()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,6 +25,8 @@ True if this body was created by a sheet metal feature, false if not
 
 ## Remarks
 
-This method returns false for sheet metal bodies that are obtained from lightweight components using
-IComponent2::GetBodies3
-.
+This method returns false for sheet metal bodies that are obtained from lightweight components using IComponent2::GetBodies3.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

@@ -3,23 +3,10 @@ type: property
 interface: ICircularPatternFeatureData
 member: FeatureScopeBodies
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - featurescopebodies
-  - icircularpatternfeaturedata
-  - circular
-  - pattern
-  - feature
-  - data
-  - scope
-  - bodies
-  - object
+since_version: 2020 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -32,9 +19,6 @@ Gets the bodies in this multibody part that are affected by this circular patter
 ```csharp
 System.Object FeatureScopeBodies {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,12 +26,12 @@ Array of bodies to be affected
 
 ## Remarks
 
-This property is valid only if
-ICircularPatternFeatureData::GeometryPattern
-is true.
-Call
-ICircularPatternFeatureData::SetFeatureScope
-to set this property.
-For more information, see the
-Circular Pattern PropertyManager
-topic in the SOLIDWORKS Design user-interface help.
+This property is valid only if ICircularPatternFeatureData::GeometryPattern is true.
+
+Call ICircularPatternFeatureData::SetFeatureScope to set this property.
+
+For more information, see the Circular Pattern PropertyManager topic in the SOLIDWORKS Design user-interface help.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later

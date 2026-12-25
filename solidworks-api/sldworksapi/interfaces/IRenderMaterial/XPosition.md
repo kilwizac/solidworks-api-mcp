@@ -3,21 +3,11 @@ type: property
 interface: IRenderMaterial
 member: XPosition
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - xposition
-  - irendermaterial
-  - render
-  - material
-  - position
-  - double
-readonly: null
+since_version: 2008 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRenderMaterial.XPosition
@@ -29,9 +19,6 @@ Gets or sets the X offset direction for the appearance.
 ```csharp
 System.Double XPosition {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,6 +27,9 @@ X offset direction
 ## Remarks
 
 This property offsets the appearance from its original position.
-Call
-IRenderMaterial::YPosition
-to set the Y offset direction for the appearance.
+
+Call IRenderMaterial::YPosition to set the Y offset direction for the appearance.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

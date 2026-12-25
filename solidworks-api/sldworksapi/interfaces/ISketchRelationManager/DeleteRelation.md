@@ -3,26 +3,10 @@ type: method
 interface: ISketchRelationManager
 member: DeleteRelation
 returns: System.Boolean
-parameters:
-  -
-    name: ThisRelation
-    type: SketchRelation
-    description: Sketch relation
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchRelationManager.DeleteAllRelations
-keywords:
-  - deleterelation
-  - isketchrelationmanager
-  - sketch
-  - relation
-  - manager
-  - delete
-  - boolean
+since_version: 2004 SP0
+categories: [sketches]
 ---
 
 # ISketchRelationManager.DeleteRelation
@@ -32,11 +16,9 @@ Deletes the specified logical sketch relation in sketch.
 ## Signature
 
 ```csharp
-System.Boolean DeleteRelation( 
-   SketchRelation
-ThisRelation
-)
+System.Boolean DeleteRelation(SketchRelation ThisRelation)
 ```
+
 ## Parameters
 
 - `ThisRelation` (SketchRelation): Sketch relation
@@ -44,6 +26,10 @@ ThisRelation
 ## Return Value
 
 True if the sketch relation is deleted, false if not
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

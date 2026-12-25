@@ -3,40 +3,10 @@ type: method
 interface: IModelDocExtension
 member: CreateDecal
 returns: Decal
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IDecal
-  - IModelDocExtension.AddDecal
-  - IModelDocExtension.DeleteAllDecals
-  - IModelDocExtension.DeleteDecal
-  - IModelDocExtension.GetDecal
-  - IModelDocExtension.GetDecals
-  - IModelDocExtension.GetDecalsCount
-  - IModelDocExtension.HideDecal
-  - IModelDocExtension.IGetDecals
-  - IModelDocExtension.MoveDecal
-  - IModelDocExtension.ReverseDecalsOrder
-keywords:
-  - decal
-  - see
-  - also
-  - idecal
-  - create
-  - createdecal
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - add
-  - vba
-  - vb
-  - net
+since_version: 2008 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.CreateDecal
@@ -48,19 +18,20 @@ Creates a decal for this model.
 ```csharp
 Decal CreateDecal()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Decal
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- Add Decal (VBA) (Add_Decal_Example_VB.htm)
-- Add Decal (VB.NET) (Add_Decal_Example_VBNET.htm)
-- Add Decal (C#) (Add_Decal_Example_CSharp.htm)
+- [Add Decal (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Decal_Example_VB.htm)
+- [Add Decal (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Decal_Example_VBNET.htm)
+- [Add Decal (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Decal_Example_CSharp.htm)
 
 ## See Also
 

@@ -3,32 +3,10 @@ type: property
 interface: IOneBendFeatureData
 member: FlatPatternSketchSegments2
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - IOneBendFeatureData.GetFlatPatternSketchSegmentCount2
-  - IOneBendFeatureData.IFlatPatternSketchSegments2
-keywords:
-  - bends
-  - flat
-  - pattern
-  - flatpatternsketchsegments2
-  - ionebendfeaturedata
-  - one
-  - bend
-  - feature
-  - data
-  - sketch
-  - segments2
-  - object
-  - names
-  - segments
-  - vba
+since_version: 2012 SP2
+categories: [features, sketches]
 readonly: true
 ---
 
@@ -41,31 +19,28 @@ Gets the sketch segments and bend lines for this bend.
 ```csharp
 System.Object FlatPatternSketchSegments2 {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of ISketchSegment s
+Array of ISketchSegments
 
 ## Remarks
 
-The sketch segments are calculated in the flattened model. Before calling this method, flatten the model either by unsuppressing the flat pattern in the FeatureManager design tree or by calling
-IModelDoc2::SetBendState
-to set BendState to
-swSMBendState_e
-.swSMBendStateFlattened.
+The sketch segments are calculated in the flattened model. Before calling this method, flatten the model either by unsuppressing the flat pattern in the FeatureManager design tree or by calling IModelDoc2::SetBendState to set BendState to swSMBendState_e.swSMBendStateFlattened.
+
 This property returns the bend lines for older parts that do not have flat patterns.
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2012 SP2 and later
 
 ## Examples
 
-- Get Names of Sketch Segments (VBA) (Get_Names_of_Sketch_Segments_Example_VB.htm)
+- [Get Names of Sketch Segments (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Names_of_Sketch_Segments_Example_VB.htm)
 
 ## See Also
 
-- `IOneBendFeatureData.GetFlatPatternSketchSegmentCount2`
 - `IOneBendFeatureData.IFlatPatternSketchSegments2`
+- `IOneBendFeatureData.GetFlatPatternSketchSegmentCount2`

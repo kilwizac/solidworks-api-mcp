@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPatternLayoutType_e
-description: Pattern layout types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPatternLayoutType_e

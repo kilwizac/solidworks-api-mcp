@@ -3,33 +3,10 @@ type: method
 interface: IDrawingDoc
 member: InsertRefDim
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related:
-  - IDimension.IsReference
-  - IDisplayDimension.IsReferenceDim
-keywords:
-  - reference
-  - dimensions
-  - drawings
-  - see
-  - also
-  - idrawingdoc
-  - dimension
-  - idimension
-  - insertrefdim
-  - drawing
-  - doc
-  - insert
-  - ref
-  - dim
-  - void
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.InsertRefDim
@@ -41,13 +18,6 @@ Inserts reference dimensions in this drawing.
 ```csharp
 void InsertRefDim()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 

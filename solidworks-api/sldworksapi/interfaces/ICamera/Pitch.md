@@ -3,24 +3,11 @@ type: property
 interface: ICamera
 member: Pitch
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - pitch
-  - icamera
-  - camera
-  - double
-  - insert
-  - rotate
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2009 SP4
+categories: [features]
+readonly: false
 ---
 
 # ICamera.Pitch
@@ -32,16 +19,17 @@ Gets or sets the pitch (up or down angle) of a floating camera.
 ```csharp
 System.Double Pitch {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pitch
 
+## Availability
+
+SOLIDWORKS 2009 SP4 and later
+
 ## Examples
 
-- Insert and Rotate Camera (C#) (Insert_and_Rotate_Camera_Example_CSharp.htm)
-- Insert and Rotate Camera (VB.NET) (Insert_and_Rotate_Camera_Example_VBNET.htm)
-- Insert and Rotate Camera (VBA) (Insert_and_Rotate_Camera_Example_VB.htm)
+- [Insert and Rotate Camera (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Rotate_Camera_Example_CSharp.htm)
+- [Insert and Rotate Camera (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Rotate_Camera_Example_VBNET.htm)
+- [Insert and Rotate Camera (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Rotate_Camera_Example_VB.htm)

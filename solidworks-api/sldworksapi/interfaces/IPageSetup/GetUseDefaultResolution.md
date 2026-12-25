@@ -3,24 +3,10 @@ type: method
 interface: IPageSetup
 member: GetUseDefaultResolution
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IPageSetup.GetResolution
-  - IPageSetup.SetResolution
-keywords:
-  - getusedefaultresolution
-  - ipagesetup
-  - page
-  - setup
-  - use
-  - default
-  - resolution
-  - boolean
+since_version: 2004 SP0
+categories: [documents]
 ---
 
 # IPageSetup.GetUseDefaultResolution
@@ -32,13 +18,14 @@ Gets whether the printer default resolution is in use on documents and drawing s
 ```csharp
 System.Boolean GetUseDefaultResolution()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if printer default resolution is in use, false if not
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

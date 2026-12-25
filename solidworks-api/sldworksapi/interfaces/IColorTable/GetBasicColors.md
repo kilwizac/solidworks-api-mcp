@@ -3,24 +3,10 @@ type: method
 interface: IColorTable
 member: GetBasicColors
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IColorTable.GetBasicColorCount
-  - IColorTable.GetCustomColors
-  - IColorTable.IGetBasicColors
-keywords:
-  - getbasiccolors
-  - icolortable
-  - color
-  - table
-  - basic
-  - colors
-  - object
+since_version: 2001 SP0
+categories: [documents]
 ---
 
 # IColorTable.GetBasicColors
@@ -32,16 +18,17 @@ Gets the basic colors in the color table.
 ```csharp
 System.Object GetBasicColors()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array containing the basic colors
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## See Also
 
 - `IColorTable.GetBasicColorCount`
-- `IColorTable.GetCustomColors`
 - `IColorTable.IGetBasicColors`
+- `IColorTable.GetCustomColors`

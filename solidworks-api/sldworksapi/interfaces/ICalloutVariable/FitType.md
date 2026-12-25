@@ -3,24 +3,11 @@ type: property
 interface: ICalloutVariable
 member: FitType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICalloutVariable.HoleFit
-  - ICalloutVariable.ShaftFit
-keywords:
-  - fittype
-  - icalloutvariable
-  - callout
-  - variable
-  - fit
-  - type
-  - int32
-readonly: null
+since_version: 2016 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # ICalloutVariable.FitType
@@ -32,9 +19,6 @@ Gets or sets the fit type for this hole callout.
 ```csharp
 System.Int32 FitType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,14 +26,14 @@ Fit type as defined in swFitType_e
 
 ## Remarks
 
-This property is only available when the
-type of tolerance
-is
-swTolType_e
-:
-swTolFIT,
-swTolFITTOLONLY, or
-swTolFITWITHTOL.
+This property is only available when the type of tolerance is swTolType_e:
+- swTolFIT,
+- swTolFITTOLONLY, or
+- swTolFITWITHTOL.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

@@ -3,34 +3,10 @@ type: method
 interface: IModelView
 member: DrawTransparentFeatureTree
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - ui
-related:
-  - IModelDoc2.GraphicsRedraw2
-  - IModelDoc2.WindowRedraw
-keywords:
-  - featuremanager
-  - design
-  - tree
-  - see
-  - also
-  - ifeaturemanager
-  - ifeatmgrview
-  - interfaces
-  - transparent
-  - transparency
-  - drawtransparentfeaturetree
-  - imodelview
-  - model
-  - view
-  - draw
-  - feature
-  - void
+since_version: 2004 SP0
+categories: [features, ui]
 ---
 
 # IModelView.DrawTransparentFeatureTree
@@ -42,17 +18,14 @@ Draws a transparent FeatureManager design tree.
 ```csharp
 void DrawTransparentFeatureTree()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 You can use this method to redraw the flyout FeatureManager design tree after rendering a model.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 

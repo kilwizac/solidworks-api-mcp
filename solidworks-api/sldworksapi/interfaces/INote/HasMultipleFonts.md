@@ -3,34 +3,10 @@ type: property
 interface: INote
 member: HasMultipleFonts
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - INote.GetFontInfo
-  - INote.GetTextFontAtIndex
-  - INote.IGetFontInfo
-keywords:
-  - note
-  - see
-  - also
-  - inote
-  - fonts
-  - notes
-  - properties
-  - hasmultiplefonts
-  - has
-  - multiple
-  - boolean
-  - whether
-  - contains
-  - rich
-  - embedded
-  - text
-  - vba
+since_version: 2007 SP0
+categories: [dimensions]
 readonly: true
 ---
 
@@ -43,20 +19,21 @@ Gets whether a note contains multiple fonts.
 ```csharp
 System.Boolean HasMultipleFonts {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the note contains multiple fonts, false if not
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Get Whether Note Contains Rich Embedded Text (VBA) (Get_Whether_Note_Contains_Rich-embedded_Text_Example_VB.htm)
+- [Get Whether Note Contains Rich Embedded Text (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Whether_Note_Contains_Rich-embedded_Text_Example_VB.htm)
 
 ## See Also
 
 - `INote.GetFontInfo`
-- `INote.GetTextFontAtIndex`
 - `INote.IGetFontInfo`
+- `INote.GetTextFontAtIndex`

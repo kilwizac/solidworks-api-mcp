@@ -3,25 +3,10 @@ type: method
 interface: IRipFeatureData
 member: GetEdgesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IRipFeatureData.Edges
-  - IRipFeatureData.ISetEdges
-keywords:
-  - getedgescount
-  - iripfeaturedata
-  - rip
-  - feature
-  - data
-  - edges
-  - count
-  - int32
+since_version: 2001Plus SP1
+categories: [features, geometry]
 ---
 
 # IRipFeatureData.GetEdgesCount
@@ -33,9 +18,6 @@ Gets the number of edges for this rip feature.
 ```csharp
 System.Int32 GetEdgesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,15 +25,17 @@ Number of edges
 
 ## Remarks
 
-Call this method before calling
-IRipFeatureData::IGetEdges
-to get the size of the array for that method.
+Call this method before calling IRipFeatureData::IGetEdges to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- IRipFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRipFeatureData)
+- [IRipFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRipFeatureData.html)
 
 ## See Also
 
-- `IRipFeatureData.Edges`
 - `IRipFeatureData.ISetEdges`
+- `IRipFeatureData.Edges`

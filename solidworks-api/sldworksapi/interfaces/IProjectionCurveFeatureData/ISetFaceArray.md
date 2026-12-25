@@ -3,38 +3,10 @@ type: method
 interface: IProjectionCurveFeatureData
 member: ISetFaceArray
 returns: void
-parameters:
-  -
-    name: FaceCount
-    type: System.Int32
-    description: Number of target faces
-  -
-    name: ArrayDataIn
-    type: System.Object
-    description: in-process, unmanaged C++: Pointer to an array of target faces of size FaceCount VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IProjectionCurveFeatureData.FaceArray
-  - IProjectionCurveFeatureData.GetFaceArrayCount
-  - IProjectionCurveFeatureData.IGetFaceArray
-keywords:
-  - isetfacearray
-  - iprojectioncurvefeaturedata
-  - projection
-  - curve
-  - feature
-  - data
-  - face
-  - array
-  - count
-  - int32
-  - object
-  - void
+since_version: 2001 SP0
+categories: [features, geometry]
 ---
 
 # IProjectionCurveFeatureData.ISetFaceArray
@@ -44,31 +16,30 @@ Sets the target faces for the projected curve.
 ## Signature
 
 ```csharp
-void ISetFaceArray( 
-   System.Int32
-FaceCount
-,
-   ref System.Object
-ArrayDataIn
-)
+void ISetFaceArray(System.Int32 FaceCount, ref System.Object ArrayDataIn)
 ```
+
 ## Parameters
 
 - `FaceCount` (System.Int32): Number of target faces
-- `ArrayDataIn` (System.Object): in-process, unmanaged C++: Pointer to an array of target faces of size FaceCount VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- `ArrayDataIn` (System.Object):
 
-## Return Value
+  - in-process, unmanaged C++: Pointer to an array of target faces of size FaceCount
 
-Unknown.
+  VBA, VB.NET, C#, and C++/CLI: Not supported
+
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 
-- `IProjectionCurveFeatureData.FaceArray`
 - `IProjectionCurveFeatureData.GetFaceArrayCount`
 - `IProjectionCurveFeatureData.IGetFaceArray`
+- `IProjectionCurveFeatureData.FaceArray`

@@ -3,30 +3,10 @@ type: method
 interface: ISldWorks
 member: EnablePhotoWorksProgressiveRender
 returns: void
-parameters:
-  -
-    name: BEnable
-    type: System.Boolean
-    description: True to enable PhotoWorks progressive rendering, false to not
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - enablephotoworksprogressiverender
-  - isldworks
-  - sld
-  - works
-  - enable
-  - photo
-  - progressive
-  - render
-  - boolean
-  - void
+since_version: 2009 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.EnablePhotoWorksProgressiveRender
@@ -36,15 +16,13 @@ Obsolete. Not superseded.
 ## Signature
 
 ```csharp
-void EnablePhotoWorksProgressiveRender( 
-   System.Boolean
-BEnable
-)
+void EnablePhotoWorksProgressiveRender(System.Boolean BEnable)
 ```
+
 ## Parameters
 
 - `BEnable` (System.Boolean): True to enable PhotoWorks progressive rendering, false to not
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2009 SP0 and later

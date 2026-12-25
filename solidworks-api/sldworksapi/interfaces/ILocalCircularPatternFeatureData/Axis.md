@@ -3,25 +3,11 @@ type: property
 interface: ILocalCircularPatternFeatureData
 member: Axis
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILocalCircularPatternFeatureData.GetAxisType
-  - ILocalCircularPatternFeatureData.ReverseDirection
-keywords:
-  - axis
-  - ilocalcircularpatternfeaturedata
-  - local
-  - circular
-  - pattern
-  - feature
-  - data
-  - object
-readonly: null
+since_version: 2001 SP2
+categories: [features]
+readonly: false
 ---
 
 # ILocalCircularPatternFeatureData.Axis
@@ -33,9 +19,6 @@ Gets or sets the circular axis for this circular component pattern feature.
 ```csharp
 System.Object Axis {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +26,11 @@ Circular axis entity
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

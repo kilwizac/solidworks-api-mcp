@@ -3,23 +3,10 @@ type: method
 interface: IMacroFeatureData
 member: IsCOMFeature
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IMacroFeatureData.GetProgId
-  - IMacroFeatureData.SetProgId
-keywords:
-  - iscomfeature
-  - imacrofeaturedata
-  - macro
-  - feature
-  - data
-  - com
-  - boolean
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IMacroFeatureData.IsCOMFeature
@@ -31,13 +18,14 @@ Gets whether the feature is a COM feature.
 ```csharp
 System.Boolean IsCOMFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the feature is a COM feature, false if not
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

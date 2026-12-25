@@ -1,35 +1,30 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IBeltChainFeatureData",
-    "inherits": null,
-    "description": "Allows access to a Belt/Chain assembly feature.",
-    "member_count": 15,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessBeltPart",
-      "AccessSelections",
-      "BeltLength",
-      "BeltLocationPlane",
-      "BeltThickness",
-      "CreateBeltPart",
-      "DrivingLength",
-      "EngageBelt"
-    ]
-  },
-  "title": "IBeltChainFeatureData",
-  "description": "Allows access to a Belt/Chain assembly feature.",
-  "common_members": [
-    "AccessBeltPart",
-    "AccessSelections",
-    "BeltLength",
-    "BeltLocationPlane",
-    "BeltThickness",
-    "CreateBeltPart",
-    "DrivingLength",
-    "EngageBelt"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IBeltChainFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IBeltChainFeatureData",
+ "description": "Allows access to a Belt/Chain assembly feature.",
+ "remarks": "For more information, see the SOLIDWORKS Design user-interface help > Assemblies > Other Assembly Techniques > Assembly Features > Creating Assembly Features >\n\n- Creating a Belt/Chain Assembly Feature\n- Belt/Chain PropertyManager (Assemblies)",
+ "examples": [
+  {
+   "title": "Create Belt/Chain Feature (VB.NET)",
+   "href": "Create_Belt_Chain_Feature_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Belt/Chain Feature (C#)",
+   "href": "Create_Belt_Chain_Feature_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeatureManager.CreateDefinition"
+ ]
 }

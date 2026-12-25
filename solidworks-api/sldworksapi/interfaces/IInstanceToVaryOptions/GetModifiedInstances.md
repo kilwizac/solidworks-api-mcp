@@ -3,32 +3,10 @@ type: method
 interface: IInstanceToVaryOptions
 member: GetModifiedInstances
 returns: System.Object
-parameters:
-  -
-    name: ModificationType
-    type: System.Int32
-    description: Modification type as defined by swInstanceToVaryModificationType_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IInstanceToVaryOptions.GetD1ModifiedSpacingValue
-  - IInstanceToVaryOptions.GetD2ModifiedSpacingValue
-  - IInstanceToVaryOptions.GetModifiedDimensions
-keywords:
-  - getmodifiedinstances
-  - iinstancetovaryoptions
-  - instance
-  - vary
-  - options
-  - modified
-  - instances
-  - modification
-  - type
-  - int32
-  - object
+since_version: 2021 SP0
+categories: [features]
 ---
 
 # IInstanceToVaryOptions.GetModifiedInstances
@@ -38,11 +16,9 @@ Gets instance numbers of modified pattern instances of the specified type.
 ## Signature
 
 ```csharp
-System.Object GetModifiedInstances( 
-   System.Int32
-ModificationType
-)
+System.Object GetModifiedInstances(System.Int32 ModificationType)
 ```
+
 ## Parameters
 
 - `ModificationType` (System.Int32): Modification type as defined by swInstanceToVaryModificationType_e
@@ -51,8 +27,12 @@ ModificationType
 
 Array of pattern instance numbers
 
+## Availability
+
+SOLIDWORKS 2021 SP0 and later
+
 ## See Also
 
+- `IInstanceToVaryOptions.GetModifiedDimensions`
 - `IInstanceToVaryOptions.GetD1ModifiedSpacingValue`
 - `IInstanceToVaryOptions.GetD2ModifiedSpacingValue`
-- `IInstanceToVaryOptions.GetModifiedDimensions`

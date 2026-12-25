@@ -3,23 +3,11 @@ type: property
 interface: IAutoBalloonOptions
 member: IgnoreMultiple
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - ignoremultiple
-  - iautoballoonoptions
-  - auto
-  - balloon
-  - options
-  - ignore
-  - multiple
-  - boolean
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IAutoBalloonOptions.IgnoreMultiple
@@ -31,9 +19,6 @@ Gets and sets whether to create balloons for multiple instances of an item.
 ```csharp
 System.Boolean IgnoreMultiple {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,10 +26,12 @@ True to create a balloon for only one instance of an item, false to create multi
 
 ## Remarks
 
-See the SOLIDWORKS Help for additional details about
-autoballoons
-.
+See the SOLIDWORKS Help for additional details about autoballoons.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- IAutoBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAutoBalloonOptions)
+- [IAutoBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IAutoBalloonOptions.html)

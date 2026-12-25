@@ -3,20 +3,10 @@ type: method
 interface: IEnumSketchSegments
 member: Reset
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - sketches
-related: []
-keywords:
-  - reset
-  - ienumsketchsegments
-  - sketch
-  - segments
-  - void
+since_version: 1999
+categories: [core, sketches]
 ---
 
 # IEnumSketchSegments.Reset
@@ -28,14 +18,11 @@ Resets the sequence to the beginning of the sketch segments enumeration.
 ```csharp
 void Reset()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
 For use in in-process DLLs only.
+
+## Availability
+
+SOLIDWORKS 1999 and later

@@ -3,22 +3,10 @@ type: method
 interface: IDisplayDimension
 member: SetHorizontal
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.AlignToEdge
-  - IDisplayDimension.SetVertical
-keywords:
-  - sethorizontal
-  - idisplaydimension
-  - display
-  - dimension
-  - horizontal
-  - boolean
+since_version: 2024 SP3
+categories: [dimensions]
 ---
 
 # IDisplayDimension.SetHorizontal
@@ -30,13 +18,14 @@ Displays this linear dimension on the horizontal.
 ```csharp
 System.Boolean SetHorizontal()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if successful, false if not
+
+## Availability
+
+SOLIDWORKS 2024 SP3 and later
 
 ## See Also
 

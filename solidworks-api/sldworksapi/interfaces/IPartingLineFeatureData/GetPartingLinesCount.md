@@ -3,26 +3,10 @@ type: method
 interface: IPartingLineFeatureData
 member: GetPartingLinesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related:
-  - IPartingLineFeatureData.ISetPartingLines
-  - IPartingLineFeatureData.PartingLines
-keywords:
-  - getpartinglinescount
-  - ipartinglinefeaturedata
-  - parting
-  - line
-  - feature
-  - data
-  - lines
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [features, parts]
 ---
 
 # IPartingLineFeatureData.GetPartingLinesCount
@@ -34,9 +18,6 @@ Gets the number of edges used as parting lines.
 ```csharp
 System.Int32 GetPartingLinesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,9 +25,11 @@ Number of edges
 
 ## Remarks
 
-Call this method before calling
-IPartingLineFeatureData::IGetPartingLines
-.
+Call this method before calling IPartingLineFeatureData::IGetPartingLines.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

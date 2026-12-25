@@ -3,22 +3,10 @@ type: method
 interface: IMBD3DPdfData
 member: GetAttachments
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IMBD3DPdfData.SetAttachments
-keywords:
-  - getattachments
-  - imbd3dpdfdata
-  - imbd3
-  - pdf
-  - data
-  - attachments
-  - object
+since_version: 2017 SP0
+categories: [ui]
 ---
 
 # IMBD3DPdfData.GetAttachments
@@ -30,13 +18,14 @@ Gets the fully qualified paths of the files to include as attachments when publi
 ```csharp
 System.Object GetAttachments()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of strings of the fully qualified paths of the files to include as attachments
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## See Also
 

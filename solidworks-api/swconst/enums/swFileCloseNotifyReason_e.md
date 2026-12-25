@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFileCloseNotifyReason_e
-description: Reasons for the FileCloseNotify event.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swFileCloseNotifyReason_e

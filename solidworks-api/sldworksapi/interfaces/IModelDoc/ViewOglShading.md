@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc
 member: ViewOglShading
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - viewoglshading
-  - imodeldoc
-  - model
-  - doc
-  - view
-  - ogl
-  - shading
-  - void
+categories: [ui]
 ---
 
 # IModelDoc.ViewOglShading
@@ -30,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ViewOglShading.
 ```csharp
 void ViewOglShading()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

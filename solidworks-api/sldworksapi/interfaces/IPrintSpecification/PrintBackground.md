@@ -3,21 +3,11 @@ type: property
 interface: IPrintSpecification
 member: PrintBackground
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - print
-  - specification
-  - printbackground
-  - iprintspecification
-  - background
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IPrintSpecification.PrintBackground
@@ -29,14 +19,15 @@ Gets or sets whether to print the background.
 ```csharp
 System.Boolean PrintBackground {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to print the background, false to not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IPrintSpecification (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrintSpecification)
+- [IPrintSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IPrintSpecification.html)

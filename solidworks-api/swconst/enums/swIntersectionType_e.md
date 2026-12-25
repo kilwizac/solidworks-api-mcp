@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swIntersectionType_e
-description: Curve intersections types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swIntersectionType_e

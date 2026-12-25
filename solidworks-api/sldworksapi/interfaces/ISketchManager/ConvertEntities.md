@@ -3,21 +3,10 @@ type: method
 interface: ISketchManager
 member: ConvertEntities
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - convertentities
-  - isketchmanager
-  - sketch
-  - manager
-  - convert
-  - entities
-  - void
+since_version: 2009 SP0
+categories: [sketches]
 ---
 
 # ISketchManager.ConvertEntities
@@ -29,10 +18,7 @@ Not implemented. Use ISketchManager::SketchUseEdge2.
 ```csharp
 void ConvertEntities()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2009 SP0 and later

@@ -3,24 +3,10 @@ type: method
 interface: ISimpleFilletFeatureData2
 member: GetFeatureCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISimpleFilletFeatureData2.Features
-  - ISimpleFilletFeatureData2.ISetFeatures
-keywords:
-  - getfeaturecount
-  - isimplefilletfeaturedata2
-  - simple
-  - fillet
-  - feature
-  - data2
-  - count
-  - int32
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # ISimpleFilletFeatureData2.GetFeatureCount
@@ -32,9 +18,6 @@ Gets the number of features on which to create a simple radius fillet.
 ```csharp
 System.Int32 GetFeatureCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,11 +25,13 @@ Number of features
 
 ## Remarks
 
-Call this method before calling
-ISimpleFilletFeatureData2::IGetFeatures
-to get the size of the array for that method.
+Call this method before calling ISimpleFilletFeatureData2::IGetFeatures to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 
-- `ISimpleFilletFeatureData2.Features`
 - `ISimpleFilletFeatureData2.ISetFeatures`
+- `ISimpleFilletFeatureData2.Features`

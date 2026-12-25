@@ -3,37 +3,11 @@ type: property
 interface: IShutOffSurfaceFeatureData
 member: LoopPatchType
 returns: System.Int32
-parameters:
-  -
-    name: Index
-    type: System.Int32
-    description: Index of the loop for which to set the type of patch
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IShutOffSurfaceFeatureData.GetLoopCount
-  - IShutOffSurfaceFeatureData.GetLoopEdgeCount
-  - IShutOffSurfaceFeatureData.IGetLoopEdges
-  - IShutOffSurfaceFeatureData.Knit
-  - IShutOffSurfaceFeatureData.LoopEdges
-  - IShutOffSurfaceFeatureData.SetAllPatchTypes
-keywords:
-  - looppatchtype
-  - ishutoffsurfacefeaturedata
-  - shut
-  - off
-  - surface
-  - feature
-  - data
-  - loop
-  - patch
-  - type
-  - index
-  - int32
-readonly: null
+since_version: 2005 SP0
+categories: [features]
+readonly: false
 ---
 
 # IShutOffSurfaceFeatureData.LoopPatchType
@@ -43,11 +17,9 @@ Gets and sets the type of patch for the specified loop for this shut-off surface
 ## Signature
 
 ```csharp
-System.Int32 LoopPatchType( 
-   System.Int32
-Index
-) {get; set;}
+System.Int32 LoopPatchType(System.Int32 Index) {get; set;}
 ```
+
 ## Parameters
 
 - `Index` (System.Int32): Index of the loop for which to set the type of patch
@@ -58,15 +30,17 @@ Type of patch as defined in swShutOffSurfacePatchType_e
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 
+- `IShutOffSurfaceFeatureData.SetAllPatchTypes`
+- `IShutOffSurfaceFeatureData.Knit`
 - `IShutOffSurfaceFeatureData.GetLoopCount`
 - `IShutOffSurfaceFeatureData.GetLoopEdgeCount`
 - `IShutOffSurfaceFeatureData.IGetLoopEdges`
-- `IShutOffSurfaceFeatureData.Knit`
 - `IShutOffSurfaceFeatureData.LoopEdges`
-- `IShutOffSurfaceFeatureData.SetAllPatchTypes`

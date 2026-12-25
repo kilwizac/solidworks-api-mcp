@@ -3,26 +3,11 @@ type: property
 interface: IWizardHoleFeatureData
 member: ThruTapDrillDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - thrutapdrilldiameter
-  - iwizardholefeaturedata
-  - wizard
-  - hole
-  - feature
-  - data
-  - thru
-  - tap
-  - drill
-  - diameter
-  - double
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData.ThruTapDrillDiameter
@@ -34,10 +19,3 @@ Obsolete. Superseded by IWizardHoleFeatureData2::ThruTapDrillDiameter.
 ```csharp
 System.Double ThruTapDrillDiameter {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

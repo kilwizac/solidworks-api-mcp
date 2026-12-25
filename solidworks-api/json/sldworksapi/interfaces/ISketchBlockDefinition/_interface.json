@@ -1,35 +1,54 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchBlockDefinition",
-    "inherits": null,
-    "description": "Allows access to information about a block definition.",
-    "member_count": 41,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "FileName",
-      "GetArcCount",
-      "GetArcs",
-      "GetDisplayDimensionCount",
-      "GetDisplayDimensions",
-      "GetEllipseCount",
-      "GetEllipses",
-      "GetFeature"
-    ]
-  },
-  "title": "ISketchBlockDefinition",
-  "description": "Allows access to information about a block definition.",
-  "common_members": [
-    "FileName",
-    "GetArcCount",
-    "GetArcs",
-    "GetDisplayDimensionCount",
-    "GetDisplayDimensions",
-    "GetEllipseCount",
-    "GetEllipses",
-    "GetFeature"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchBlockDefinition",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchBlockDefinition",
+ "description": "Allows access to information about a block definition.",
+ "remarks": "Using this interface, you can:\n- Get and set:\n  - Name of the block\n  - Whether the block links to a file, and get or set the name of that file\n- Get:\n  - All instances of the block\n  - Sketch of this block definition\n  - All notes and dimensions and the number of all notes and dimensions\n\nSee Block Definitions and Block Instances for details.",
+ "examples": [
+  {
+   "title": "Get and Set Blocks Data in Any Document (VBA)",
+   "href": "Get_and_Set_Blocks_Data_in_Any_Document_Example_VB.htm"
+  },
+  {
+   "title": "Get Block Instance in Part or Assembly (VBA)",
+   "href": "Get_Block_Instance_in_Part_or_Assembly_Example_VB.htm"
+  },
+  {
+   "title": "Get Blocks in Drawing (VBA)",
+   "href": "Get_Blocks_in_Drawing_Example_VB.htm"
+  },
+  {
+   "title": "Create Block Definition and Insert Block Instance (C#)",
+   "href": "Create_Block_Definition_and_Insert_Block_Instance_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Block Definition and Insert Block Instance (VBA)",
+   "href": "Create_Block_Definition_and_Insert_Block_Instance_Example_VB.htm"
+  },
+  {
+   "title": "Create Block Definition and Insert Block Instance (VB.NET)",
+   "href": "Create_Block_Definition_and_Insert_Block_Instance_Example_VBNET.htm"
+  }
+ ],
+ "related": [
+  "ISketchManager",
+  "ISketchBlockInstance"
+ ],
+ "accessors": [
+  "IFeature.GetSpecificFeature2",
+  "ISketchBlockInstance.Definition",
+  "ISketchManager.GetSketchBlockDefinitions",
+  "ISketchManager.IGetSketchBlockDefinitions",
+  "ISketchManager.MakeSketchBlockFromFile",
+  "ISketchManager.MakeSketchBlockFromSelected",
+  "ISketchManager.MakeSketchBlockFromSketch"
+ ]
 }

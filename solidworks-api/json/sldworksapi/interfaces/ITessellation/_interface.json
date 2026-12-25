@@ -1,35 +1,34 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ITessellation",
-    "inherits": null,
-    "description": "Used to gather tessellation information from a SOLIDWORKS body.",
-    "member_count": 46,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "CurveChordAngleTolerance",
-      "CurveChordTolerance",
-      "GetEdgeFins",
-      "GetErrorList",
-      "GetFaceFacets",
-      "GetFacetCount",
-      "GetFacetFace",
-      "GetFacetFins"
-    ]
-  },
-  "title": "ITessellation",
-  "description": "Used to gather tessellation information from a SOLIDWORKS body.",
-  "common_members": [
-    "CurveChordAngleTolerance",
-    "CurveChordTolerance",
-    "GetEdgeFins",
-    "GetErrorList",
-    "GetFaceFacets",
-    "GetFacetCount",
-    "GetFacetFace",
-    "GetFacetFins"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ITessellation",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "ITessellation",
+ "description": "Used to gather tessellation information from a SOLIDWORKS body.",
+ "remarks": "Allows you to specify certain tolerances to adjust the information that is returned that describes the tessellation of this body.",
+ "examples": [
+  {
+   "title": "Tessellate a Body (C#)",
+   "href": "Tessellate_a_Body_Example_CSharp.htm"
+  },
+  {
+   "title": "Tessellate a Body (VB.NET)",
+   "href": "Tessellate_a_Body_Example_VBNET.htm"
+  },
+  {
+   "title": "Tessellate a Body (VBA)",
+   "href": "Tessellate_a_Body_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IBody2.GetTessellation",
+  "IBody2.IGetTessellation"
+ ]
 }

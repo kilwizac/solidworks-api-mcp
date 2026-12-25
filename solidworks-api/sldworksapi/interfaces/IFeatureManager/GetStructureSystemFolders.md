@@ -3,21 +3,10 @@ type: method
 interface: IFeatureManager
 member: GetStructureSystemFolders
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getstructuresystemfolders
-  - ifeaturemanager
-  - feature
-  - manager
-  - structure
-  - folders
-  - object
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IFeatureManager.GetStructureSystemFolders
@@ -29,21 +18,17 @@ Gets the structure system folders.
 ```csharp
 System.Object GetStructureSystemFolders()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of IFeature s
+Array of IFeatures
 
 ## Remarks
 
-The features returned are
-IStructureSystemFolder
-s. Use
-IFeature::GetSpecificFeature2
-after calling this method to get the IStructureSystemFolders.
-See the
-IStructureSystemFolder
-Remarks.
+The features returned are IStructureSystemFolders. Use IFeature::GetSpecificFeature2 after calling this method to get the IStructureSystemFolders.
+
+See the IStructureSystemFolder Remarks.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

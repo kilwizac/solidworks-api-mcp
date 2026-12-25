@@ -3,44 +3,33 @@ type: property
 interface: IPMIGtolData
 member: LeaderModifier
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - leadermodifier
-  - ipmigtoldata
-  - ipmi
-  - gtol
-  - data
-  - leader
-  - modifier
-  - int32
-  - iannotation
-  - getpmidata
-readonly: null
+since_version: 2019 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IPMIGtolData.LeaderModifier
 
 Gets the leader modifier of this PMI Gtol.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Int32 LeaderModifier {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Leader modifier as defined in swPMILeaderModifier_e
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)

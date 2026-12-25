@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchEntityType_e
-description: Sketch entity types.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swSketchEntityType_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMirrorProfileOrAlignmentAxis_e
-description: Axis options for mirroring the profile of or aligning a sweep cut feature.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swMirrorProfileOrAlignmentAxis_e

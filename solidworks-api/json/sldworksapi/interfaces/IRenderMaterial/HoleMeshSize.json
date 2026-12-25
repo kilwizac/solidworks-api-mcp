@@ -1,35 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IRenderMaterial",
-    "member": "HoleMeshSize",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "holemeshsize",
-      "irendermaterial",
-      "render",
-      "material",
-      "hole",
-      "mesh",
-      "size",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IRenderMaterial.HoleMeshSize",
-  "description": "Gets or sets the hole mesh size.",
-  "signature": "System.Double HoleMeshSize {get; set;}",
-  "parameters": [],
-  "returns": "Hole mesh size",
-  "remarks": "This property is valid only if\nIRenderMaterial::SurfaceFinishShaderType\nis set to:\nswAppearanceSurfaceFinishShaderTypes_e\n.swAppearanceSurfaceFinishShaderType_DiamondHoleMesh\n- or -\nswAppearanceSurfaceFinishShaderTypes_e.swAppearanceSurfaceFinishShaderType_CircularHoleMesh.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "IRenderMaterial",
+  "member": "HoleMeshSize",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2025 SP0",
+  "categories": [
+   "ui"
+  ],
+  "readonly": false
+ },
+ "title": "IRenderMaterial.HoleMeshSize",
+ "description": "Gets or sets the hole mesh size.",
+ "signature": "System.Double HoleMeshSize {get; set;}",
+ "parameters": [],
+ "returns": "Hole mesh size",
+ "remarks": "This property is valid only if IRenderMaterial::SurfaceFinishShaderType is set to:\n- swAppearanceSurfaceFinishShaderTypes_e.swAppearanceSurfaceFinishShaderType_DiamondHoleMesh\n\n- or -\n\n- swAppearanceSurfaceFinishShaderTypes_e.swAppearanceSurfaceFinishShaderType_CircularHoleMesh.",
+ "examples": [],
+ "related": []
 }

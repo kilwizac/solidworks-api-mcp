@@ -3,22 +3,11 @@ type: property
 interface: ISurfaceExtendFeatureData
 member: Distance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - distance
-  - isurfaceextendfeaturedata
-  - surface
-  - extend
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # ISurfaceExtendFeatureData.Distance
@@ -30,9 +19,6 @@ Gets or sets the extended distance for this surface-extend feature.
 ```csharp
 System.Double Distance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,10 +26,12 @@ Extended distance
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- ISurfaceExtendFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceExtendFeatureData)
+- [ISurfaceExtendFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISurfaceExtendFeatureData.html)

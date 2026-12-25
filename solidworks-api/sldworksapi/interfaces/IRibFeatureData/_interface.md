@@ -1,38 +1,12 @@
 ---
 type: interface
 interface: IRibFeatureData
-inherits: null
-description: Obsolete. Superseded by
-IRibFeatureData2
-.
-member_count: 9
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - DraftAngle
-  - DraftOutward
-  - EnableDraft
-  - FlipSide
-  - IsTwoSided
-  - NextReference
-  - RefSketchIndex
-  - ReverseThicknessDir
+deprecated: true
+since_version: unknown
+categories: [features]
 ---
 
 # IRibFeatureData
 
-Obsolete. Superseded by
-IRibFeatureData2
-.
-
-## Common Members
-
-- `DraftAngle`
-- `DraftOutward`
-- `EnableDraft`
-- `FlipSide`
-- `IsTwoSided`
-- `NextReference`
-- `RefSketchIndex`
-- `ReverseThicknessDir`
+Obsolete. Superseded by IRibFeatureData2.

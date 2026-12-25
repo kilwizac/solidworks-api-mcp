@@ -3,27 +3,10 @@ type: method
 interface: ILinearPatternFeatureData
 member: GetSkippedItemCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILinearPatternFeatureData.IGetSkippedItemArray
-  - ILinearPatternFeatureData.ISetSkippedItemArray
-  - ILinearPatternFeatureData.SkippedItemArray
-keywords:
-  - getskippeditemcount
-  - ilinearpatternfeaturedata
-  - linear
-  - pattern
-  - feature
-  - data
-  - skipped
-  - item
-  - count
-  - int32
+since_version: 2001 SP0
+categories: [features]
 ---
 
 # ILinearPatternFeatureData.GetSkippedItemCount
@@ -35,13 +18,14 @@ Gets the number of instances skipped in this linear pattern feature.
 ```csharp
 System.Int32 GetSkippedItemCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of skipped instances
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

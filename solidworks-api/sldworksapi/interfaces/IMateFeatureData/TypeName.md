@@ -3,24 +3,11 @@ type: property
 interface: IMateFeatureData
 member: TypeName
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - typename
-  - imatefeaturedata
-  - mate
-  - feature
-  - data
-  - type
-  - name
-  - int32
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # IMateFeatureData.TypeName
@@ -32,14 +19,15 @@ Gets or sets the type of this mate.
 ```csharp
 System.Int32 TypeName {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Mate type as defined in swMateType_e
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMateFeatureData)
+- [IMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMateFeatureData.html)

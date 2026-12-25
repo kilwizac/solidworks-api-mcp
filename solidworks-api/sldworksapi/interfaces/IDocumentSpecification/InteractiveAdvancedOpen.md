@@ -3,36 +3,11 @@ type: property
 interface: IDocumentSpecification
 member: InteractiveAdvancedOpen
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - file-io
-related: []
-keywords:
-  - advanced
-  - open
-  - assemblies
-  - see
-  - also
-  - iassemblydoc
-  - document
-  - drawings
-  - idrawingdoc
-  - parts
-  - ipartdoc
-  - interactiveadvancedopen
-  - idocumentspecification
-  - specification
-  - interactive
-  - boolean
-  - dialog
-  - vba
-  - vb
-  - net
-readonly: null
+since_version: 2010 SP0
+categories: [documents, file-io]
+readonly: false
 ---
 
 # IDocumentSpecification.InteractiveAdvancedOpen
@@ -44,9 +19,6 @@ Gets whether to display an intermediate dialog, which allows the interactive use
 ```csharp
 System.Boolean InteractiveAdvancedOpen {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -54,14 +26,14 @@ True to display an intermediate dialog to the interactive user, false to not (de
 
 ## Remarks
 
-This property is not valid for opening
-3D
-EXPERIENCE files using
-SOLIDWORKS Design Augmented
-.
+This property is not valid for opening 3DEXPERIENCE files using SOLIDWORKS Design connected to the 3DEXPERIENCE platform.
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
 
 ## Examples
 
-- Open Advanced Dialog On Document Open (VBA) (Open_Advanced_Dialog_On_Open_Example_VB.htm)
-- Open Advanced Dialog On Document Open (VB.NET) (Open_Advanced_Dialog_On_Open_Example_VBNET.htm)
-- Open Advanced Dialog On Document Open (C#) (Open_Advanced_Dialog_On_Open_Example_CSharp.htm)
+- [Open Advanced Dialog On Document Open (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Open_Advanced_Dialog_On_Open_Example_VB.htm)
+- [Open Advanced Dialog On Document Open (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Open_Advanced_Dialog_On_Open_Example_VBNET.htm)
+- [Open Advanced Dialog On Document Open (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Open_Advanced_Dialog_On_Open_Example_CSharp.htm)

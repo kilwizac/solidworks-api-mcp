@@ -3,30 +3,11 @@ type: property
 interface: IHoleTable
 member: CombineTags
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IHoleTable.CombineSameSize
-  - IHoleTable.HoleTag
-  - IHoleTable.HoleTagsVisible
-  - IHoleTable.ShowANSIInchLetterNumberDrillSizes
-  - IHoleTable.TagStyle
-keywords:
-  - hole
-  - tables
-  - see
-  - also
-  - iholetable
-  - tags
-  - combinetags
-  - table
-  - combine
-  - boolean
-readonly: null
+since_version: 2004 SP0
+categories: [drawings]
+readonly: false
 ---
 
 # IHoleTable.CombineTags
@@ -38,9 +19,6 @@ Gets or sets whether to combine tags for same-size holes.
 ```csharp
 System.Boolean CombineTags {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,10 +28,14 @@ True to combine tags for same-size holes, false to not
 
 This property appears in the Scheme section of the Hole Table PropertyManager page in SOLIDWORKS.
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## See Also
 
-- `IHoleTable.CombineSameSize`
 - `IHoleTable.HoleTag`
 - `IHoleTable.HoleTagsVisible`
-- `IHoleTable.ShowANSIInchLetterNumberDrillSizes`
 - `IHoleTable.TagStyle`
+- `IHoleTable.CombineSameSize`
+- `IHoleTable.ShowANSIInchLetterNumberDrillSizes`

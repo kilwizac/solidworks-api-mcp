@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAreaHatchingScope_e
-description: Areas for hatching.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swAreaHatchingScope_e

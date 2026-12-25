@@ -1,35 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISplineHandle",
-    "inherits": null,
-    "description": "Provides access to spline handles.",
-    "member_count": 15,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "Curvature",
-      "CurvatureControlled",
-      "Editable",
-      "Parameter",
-      "RadiusOfCurvature",
-      "Reset",
-      "Select",
-      "SplinePointNumber"
-    ]
-  },
-  "title": "ISplineHandle",
-  "description": "Provides access to spline handles.",
-  "common_members": [
-    "Curvature",
-    "CurvatureControlled",
-    "Editable",
-    "Parameter",
-    "RadiusOfCurvature",
-    "Reset",
-    "Select",
-    "SplinePointNumber"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISplineHandle",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISplineHandle",
+ "description": "Provides access to spline handles.",
+ "remarks": "To enable spline tangency and curvature handles, set ISldWorks::SetUserPreferenceToggle swDisplayAllSplineHandles to True.\n\nNOTE: ISelectionMgr::GetSelectedObjectType3 returns swSelMANIPULATORS for a spline handle.",
+ "examples": [
+  {
+   "title": "Get and Set Spline Handles (VBA)",
+   "href": "Get_and_Set_Spline_Handles_Example_VB.htm"
+  },
+  {
+   "title": "Get and Set Spline Handles (VB.NET)",
+   "href": "Get_and_Set_Spline_Handles_Example_VBNET.htm"
+  },
+  {
+   "title": "Get and Set Spline Handles (C#)",
+   "href": "Get_and_Set_Spline_Handles_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ISketchSpline"
+ ],
+ "accessors": [
+  "ISketchSpline.AddCurvatureControl",
+  "ISketchSpline.AddTangencyControl",
+  "ISketchSpline.GetSplineHandles",
+  "ISketchSpline.IGetSplineHandles"
+ ]
 }

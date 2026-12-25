@@ -1,35 +1,76 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "INote",
-    "inherits": null,
-    "description": "Allows you to get standard note information.",
-    "member_count": 127,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "AddText",
-      "AllUpperCase",
-      "Angle",
-      "BeginSketchEdit",
-      "BehindSheet",
-      "EndSketchEdit",
-      "GetAnnotation",
-      "GetArcAtIndex"
-    ]
-  },
-  "title": "INote",
-  "description": "Allows you to get standard note information.",
-  "common_members": [
-    "AddText",
-    "AllUpperCase",
-    "Angle",
-    "BeginSketchEdit",
-    "BehindSheet",
-    "EndSketchEdit",
-    "GetAnnotation",
-    "GetArcAtIndex"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "INote",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "INote",
+ "description": "Allows you to get standard note information.",
+ "remarks": "Important: Compound notes are no longer creatable through the SOLIDWORKS Design user interface. As such, they are a legacy annotation type. SOLIDWORKS APIs that work on compound notes should only be used with legacy SOLIDWORKS files. ISketchBlockDefinition and ISketchBlockInstance can be used to mimic the functionality of compound notes. See Block Definitions and Block Instances.",
+ "examples": [
+  {
+   "title": "Get Notes from New or Existing Title Block (C#)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Notes from New or Existing Title Block (VB.NET)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Notes from New or Existing Title Block (VBA)",
+   "href": "Get_Notes_from_New_or_Existing_Title_Block_Example_VB.htm"
+  },
+  {
+   "title": "Anchor a Note (VBA)",
+   "href": "Anchor_a_Note_Example_VB.htm"
+  },
+  {
+   "title": "Anchor a Note (VB.NET)",
+   "href": "Anchor_a_Note_Example_VBNET.htm"
+  },
+  {
+   "title": "Anchor a Note (C#)",
+   "href": "Anchor_a_Note_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.InsertNewNote3",
+  "IAnnotation"
+ ],
+ "accessors": [
+  "IAnnotation.GetSpecificAnnotation",
+  "IAnnotation.IGetSpecificAnnotation",
+  "IBalloonStack.AddTo",
+  "IBalloonStack.IGetStack",
+  "IBalloonStack.Master",
+  "IBalloonStack.Stack",
+  "ICThread.ThreadCallout",
+  "IDrawingDoc.AutoBalloon5",
+  "IDrawingDoc.CreateText2",
+  "IDrawingDoc.ICreateText2",
+  "IDrawingDoc.InsertRevisionSymbol",
+  "IFeatureManager.InsertSecurityNote",
+  "IModelDoc2.InsertNote",
+  "IModelDoc2.IInsertNote",
+  "IModelDocExtension.EditBalloonProperties2",
+  "IModelDocExtension.InsertBOMBalloon2",
+  "IModelDocExtension.InsertStackedBalloon2",
+  "INote.GetNext",
+  "INote.IGetNext",
+  "IPartDoc.InsertBendNotes",
+  "IRevisionTableAnnotation.GetRevisionSymbols",
+  "IRevisionTableAnnotation.IGetRevisionSymbols",
+  "ISketchBlockDefinition.GetNotes",
+  "ISketchBlockDefinition.IGetNotes",
+  "ISketchBlockInstance.GetAttributes",
+  "ISketchBlockInstance.IGetAttributes",
+  "IView.GetFirstNote",
+  "IView.IGetFirstNote",
+  "IView.GetNotes"
+ ]
 }

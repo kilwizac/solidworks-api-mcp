@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAutoMateRepairErrors_e
-description: Automatic mate repair errors.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swAutoMateRepairErrors_e

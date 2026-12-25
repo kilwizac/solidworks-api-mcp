@@ -3,24 +3,10 @@ type: property
 interface: IFaceDecalProperties
 member: TextureTranslationY
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-  - ui
-related:
-  - IFaceDecalProperties.TextureTranslationX
-keywords:
-  - texturetranslationy
-  - ifacedecalproperties
-  - face
-  - decal
-  - properties
-  - texture
-  - translation
-  - double
+since_version: 2008 SP0
+categories: [geometry, ui]
 readonly: true
 ---
 
@@ -33,17 +19,18 @@ Gets the translation of the decal texture in the Y direction.
 ```csharp
 System.Double TextureTranslationY {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Translation of the decal texture in the Y direction
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## Examples
 
-- IFaceDecalProperties (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties)
+- [IFaceDecalProperties](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties.html)
 
 ## See Also
 

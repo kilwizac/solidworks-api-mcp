@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swHandleActiveXCreationFailure_e
-description: Actions on failure to create an ActiveX control on a PropertyManager page.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swHandleActiveXCreationFailure_e

@@ -3,35 +3,21 @@ type: property
 interface: IFace
 member: INormal
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - inormal
-  - iface
-  - face
-  - normal
-  - double
-readonly: null
+categories: [geometry]
+readonly: false
 ---
 
 # IFace.INormal
 
 Obsolete. Superseded by IFace2::INormal.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Double INormal {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

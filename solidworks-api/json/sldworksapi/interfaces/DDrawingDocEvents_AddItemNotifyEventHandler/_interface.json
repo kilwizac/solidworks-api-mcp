@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_AddItemNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program when an item is added to one of the SOLIDWORKS tree structures (for example, FeatureManager design tree, ConfigurationManager tree, and so on).",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_AddItemNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_AddItemNotifyEventHandler",
+ "description": "Notifies the user program when an item is added to one of the SOLIDWORKS tree structures (for example, FeatureManager design tree, ConfigurationManager tree, and so on).",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_AddItemNotifyEventHandler(System.Int32 EntityType, System.String itemName)",
+ "parameters": [
+  {
+   "name": "EntityType",
+   "type": "System.Int32",
+   "description": "Type of the new item as defined in swNotifyEntityType_e"
   },
-  "title": "DDrawingDocEvents_AddItemNotifyEventHandler",
-  "description": "Notifies the user program when an item is added to one of the SOLIDWORKS tree structures (for example, FeatureManager design tree, ConfigurationManager tree, and so on).",
-  "common_members": []
+  {
+   "name": "itemName",
+   "type": "System.String",
+   "description": "Name of the new item"
+  }
+ ],
+ "returns": "",
+ "remarks": "This method supports the addition of configurations.\n\nIf developing a C++ application, use swDrawingAddItemNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

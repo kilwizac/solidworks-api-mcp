@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWeldSymbolTextTypes_e
-description: Types of weld symbol text.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swWeldSymbolTextTypes_e

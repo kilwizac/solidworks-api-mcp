@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFlangeOffsetTypes_e
-description: End conditions for both flange length and flange position offset for sheet metal edge and base flanges.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swFlangeOffsetTypes_e

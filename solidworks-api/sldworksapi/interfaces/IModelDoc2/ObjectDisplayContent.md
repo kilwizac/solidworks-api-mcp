@@ -3,35 +3,10 @@ type: method
 interface: IModelDoc2
 member: ObjectDisplayContent
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.ObjectDisplayAsIcon
-  - IModelDoc2.ObjectResetsize
-  - IModelDocExtension.CreateOLEObject
-  - IModelDocExtension.GetOLEObjectCount
-  - IModelDocExtension.GetOLEObjects
-  - IModelDocExtension.ICreateOLEObject
-  - IModelDocExtension.IGetOLEObjects
-  - IModelDocExtension.InsertObjectFromFile
-  - ISwOLEObject
-keywords:
-  - ole
-  - objects
-  - objectdisplaycontent
-  - imodeldoc2
-  - model
-  - doc2
-  - object
-  - display
-  - content
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ObjectDisplayContent
@@ -43,13 +18,10 @@ Shows the current OLE object's content.
 ```csharp
 void ObjectDisplayContent()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

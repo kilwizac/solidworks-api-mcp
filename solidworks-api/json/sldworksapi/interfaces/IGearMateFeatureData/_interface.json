@@ -1,28 +1,24 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IGearMateFeatureData",
-    "inherits": null,
-    "description": "Allows access to gear mate features.",
-    "member_count": 4,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "common_members": [
-      "EntitiesToMate",
-      "GearRatioDenominator",
-      "GearRatioNumerator",
-      "Reverse"
-    ]
-  },
-  "title": "IGearMateFeatureData",
-  "description": "Allows access to gear mate features.",
-  "common_members": [
-    "EntitiesToMate",
-    "GearRatioDenominator",
-    "GearRatioNumerator",
-    "Reverse"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IGearMateFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "assemblies",
+   "features"
   ]
+ },
+ "title": "IGearMateFeatureData",
+ "description": "Allows access to gear mate features.",
+ "remarks": "A gear mate forces two components to rotate relative to one another about selected axes.\n\nIMateFeatureData is the parent of this mate interface.\n\nTo create a gear mate:\n1. Follow general instructions in the IAssemblyDoc::CreateMate Remarks.\n2. Specify IGearMateFeatureData::EntitiesToMate or use IModelDocExtension::SelectByID2 to pre-select the entities using Mark = 1.\n3. Specify other properties of the GearMateFeatureData object.\n\nTo edit a gear mate:\n1. Access its feature and call IFeature::GetDefinition to get the MateFeatureData object.\n2. Cast the MateFeatureData object to a GearMateFeatureData object.\n3. Modify the GearMateFeatureData object.\n4. Call IFeature::ModifyDefinition.\n\nTo delete a gear mate, use IModelDocExtension::DeleteSelection2.",
+ "examples": [
+  {
+   "title": "Create Gear Mate (C#)",
+   "href": "Create_Gear_Mate_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
 }

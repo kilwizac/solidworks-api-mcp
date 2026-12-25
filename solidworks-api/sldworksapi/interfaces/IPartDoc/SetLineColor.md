@@ -3,36 +3,10 @@ type: method
 interface: IPartDoc
 member: SetLineColor
 returns: void
-parameters:
-  -
-    name: Color
-    type: System.Int32
-    description: Color definition as a COLORREF
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - parts
-  - ui
-related:
-  - IPartDoc.SetLineStyle
-  - IPartDoc.SetLineWidth
-keywords:
-  - lines
-  - colors
-  - color
-  - parts
-  - see
-  - also
-  - ipartdoc
-  - style
-  - setlinecolor
-  - part
-  - doc
-  - line
-  - int32
-  - void
+since_version: 2003 SP0
+categories: [core, parts, ui]
 ---
 
 # IPartDoc.SetLineColor
@@ -42,18 +16,16 @@ Sets the color for the lines in the part document.
 ## Signature
 
 ```csharp
-void SetLineColor( 
-   System.Int32
-Color
-)
+void SetLineColor(System.Int32 Color)
 ```
+
 ## Parameters
 
 - `Color` (System.Int32): Color definition as a COLORREF
 
-## Return Value
+## Availability
 
-Unknown.
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

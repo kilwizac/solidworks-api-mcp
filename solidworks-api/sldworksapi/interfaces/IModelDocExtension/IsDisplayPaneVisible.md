@@ -3,29 +3,10 @@ type: method
 interface: IModelDocExtension
 member: IsDisplayPaneVisible
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - ISldWorks.GetActiveDisplayPane
-keywords:
-  - isdisplaypanevisible
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - display
-  - pane
-  - visible
-  - boolean
-  - create
-  - task
-  - view
-  - add
+since_version: 2024 SP2
+categories: [core, ui]
 ---
 
 # IModelDocExtension.IsDisplayPaneVisible
@@ -37,17 +18,18 @@ Gets whether the Display Pane is visible in this active document.
 ```csharp
 System.Boolean IsDisplayPaneVisible()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the Display Pane is visible, false if not
 
+## Availability
+
+SOLIDWORKS 2024 SP2 and later
+
 ## Examples
 
-- Create Task Pane View Add-in (C#) (Create_TaskPaneView_Add-in_Example_CSharp.htm)
+- [Create Task Pane View Add-in (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_TaskPaneView_Add-in_Example_CSharp.htm)
 
 ## See Also
 

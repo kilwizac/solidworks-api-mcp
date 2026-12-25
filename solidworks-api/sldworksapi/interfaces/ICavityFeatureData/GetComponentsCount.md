@@ -3,24 +3,10 @@ type: method
 interface: ICavityFeatureData
 member: GetComponentsCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICavityFeatureData.Components
-  - ICavityFeatureData.ISetComponents
-keywords:
-  - getcomponentscount
-  - icavityfeaturedata
-  - cavity
-  - feature
-  - data
-  - components
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [features]
 ---
 
 # ICavityFeatureData.GetComponentsCount
@@ -32,21 +18,16 @@ Gets the number of design components in this cavity feature.
 ```csharp
 System.Int32 GetComponentsCount()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-Call this method before calling
-ICavityFeatureData::IGetComponents
-.
+Call this method before calling ICavityFeatureData::IGetComponents.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 
-- `ICavityFeatureData.Components`
 - `ICavityFeatureData.ISetComponents`
+- `ICavityFeatureData.Components`

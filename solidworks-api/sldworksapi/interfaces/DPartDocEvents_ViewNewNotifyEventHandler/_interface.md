@@ -1,20 +1,18 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_ViewNewNotifyEventHandler
-inherits: null
-description: Obsolete. Superseded by
-DPartDocEvents_ViewNewNotify2EventHandler
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - parts
-  - ui
-common_members: []
+deprecated: true
+since_version: unknown
+categories: [parts, ui]
 ---
 
 # DPartDocEvents_ViewNewNotifyEventHandler
 
-Obsolete. Superseded by
-DPartDocEvents_ViewNewNotify2EventHandler
-.
+Obsolete. Superseded by DPartDocEvents_ViewNewNotify2EventHandler.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_ViewNewNotifyEventHandler()
+```

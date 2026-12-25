@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_On3DExperienceStateChangeNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when 3DExperience changes state.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_On3DExperienceStateChangeNotifyEventHandler",
-  "description": "Fired when 3DExperience changes state.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_On3DExperienceStateChangeNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2025 SP1",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_On3DExperienceStateChangeNotifyEventHandler",
+ "description": "Fired when 3DExperience changes state.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_On3DExperienceStateChangeNotifyEventHandler(System.Int32 newState)",
+ "parameters": [
+  {
+   "name": "newState",
+   "type": "System.Int32",
+   "description": "New state as defined by sw3DExperienceState_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAppOn3DExperienceStateChangeNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

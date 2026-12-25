@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDetailingDimXpertFilletInstanceStyle_e
-description: DimXpert fillet options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDetailingDimXpertFilletInstanceStyle_e

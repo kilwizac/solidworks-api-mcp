@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swInterfaceBrightnessTheme_e
-description: Background themes.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swInterfaceBrightnessTheme_e

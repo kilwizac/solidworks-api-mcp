@@ -3,36 +3,10 @@ type: method
 interface: ISketchManager
 member: CreateSplineParamData
 returns: SplineParamData
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetSplineParams4
-  - ISketchManager.CreateSplinesByEqnParams2
-keywords:
-  - sketch
-  - entities
-  - splines
-  - curve
-  - see
-  - also
-  - isketch
-  - splineparamdata
-  - isplineparamdata
-  - createsplineparamdata
-  - isketchmanager
-  - manager
-  - create
-  - spline
-  - param
-  - data
-  - parameters
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [sketches]
 ---
 
 # ISketchManager.CreateSplineParamData
@@ -44,21 +18,22 @@ Creates an empty spline parameter data object.
 ```csharp
 SplineParamData CreateSplineParamData()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 ISplineParamData
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Get Spline's Parameters (C#) (Get_Spline's_Parameters_Example_CSharp.htm)
-- Get Spline's Parameters (VB.NET) (Get_Spline's_Parameters_Example_VBNET.htm)
-- Get Spline's Parameters (VBA) (Get_Spline's_Parameters_Example_VB.htm)
+- [Get Spline's Parameters (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Spline's_Parameters_Example_CSharp.htm)
+- [Get Spline's Parameters (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Spline's_Parameters_Example_VBNET.htm)
+- [Get Spline's Parameters (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Spline's_Parameters_Example_VB.htm)
 
 ## See Also
 
-- `ISketch.GetSplineParams4`
 - `ISketchManager.CreateSplinesByEqnParams2`
+- `ISketch.GetSplineParams4`

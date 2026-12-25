@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWzdHoleStandards_e
-description: Hole Wizard standards.
-member_count: 19
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 19
+categories: [constants]
 ---
 
 # swWzdHoleStandards_e

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCreateFeatureError_e
-description: Error codes that may occur when creating a feature.
-member_count: 9
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 9
+categories: [constants]
 ---
 
 # swCreateFeatureError_e

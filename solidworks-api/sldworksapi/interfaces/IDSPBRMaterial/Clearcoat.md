@@ -3,20 +3,11 @@ type: property
 interface: IDSPBRMaterial
 member: Clearcoat
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - clearcoat
-  - idspbrmaterial
-  - idspbr
-  - material
-  - double
-readonly: null
+since_version: 2026 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IDSPBRMaterial.Clearcoat
@@ -28,9 +19,6 @@ Gets or sets the clearcoat reflectivity of this material.
 ```csharp
 System.Double Clearcoat {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,7 +27,10 @@ None.
 ## Remarks
 
 For more information about this property:
-Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Clearcoat" in the pop up. Click
-Next result
-repeatedly.
-Search for "clearcoat" on the web.
+- Open https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2025x.md.html in an internet browser, click CTRL-F and type "Clearcoat" in the pop up. Click Next result repeatedly.
+
+- Search for "clearcoat" on the web.
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

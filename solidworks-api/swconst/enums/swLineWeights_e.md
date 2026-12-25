@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLineWeights_e
-description: Line weights used in layers.
-member_count: 12
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 12
+categories: [constants]
 ---
 
 # swLineWeights_e

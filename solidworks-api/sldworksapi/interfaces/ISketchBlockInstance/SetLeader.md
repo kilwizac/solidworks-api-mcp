@@ -3,43 +3,10 @@ type: method
 interface: ISketchBlockInstance
 member: SetLeader
 returns: System.Boolean
-parameters:
-  -
-    name: LeaderStyle
-    type: System.Int32
-    description: Leader style as defined in swLeaderStyle_e
-  -
-    name: ArrowHeadStyle
-    type: System.Int32
-    description: Arrowhead style as defined in swArrowStyle_e
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchBlockInstance.GetArrowHeadStyle
-  - ISketchBlockInstance.GetLeaderPoints
-  - ISketchBlockInstance.GetLeaderStyle
-  - ISketchBlockInstance.IGetLeaderPoints
-keywords:
-  - leaders
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - setleader
-  - sketch
-  - block
-  - instance
-  - leader
-  - style
-  - int32
-  - arrow
-  - head
-  - boolean
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchBlockInstance.SetLeader
@@ -49,14 +16,9 @@ Sets the leader style for this block instance.
 ## Signature
 
 ```csharp
-System.Boolean SetLeader( 
-   System.Int32
-LeaderStyle
-,
-   System.Int32
-ArrowHeadStyle
-)
+System.Boolean SetLeader(System.Int32 LeaderStyle, System.Int32 ArrowHeadStyle)
 ```
+
 ## Parameters
 
 - `LeaderStyle` (System.Int32): Leader style as defined in swLeaderStyle_e
@@ -65,6 +27,10 @@ ArrowHeadStyle
 ## Return Value
 
 True if the leader style is set, false if not
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCreateOrdDimError_e
-description: Errors when inserting an ordinate dimension.
-member_count: 11
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 11
+categories: [constants]
 ---
 
 # swCreateOrdDimError_e

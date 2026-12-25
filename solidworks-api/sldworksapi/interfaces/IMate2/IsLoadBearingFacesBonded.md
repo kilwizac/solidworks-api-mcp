@@ -3,27 +3,10 @@ type: property
 interface: IMate2
 member: IsLoadBearingFacesBonded
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - geometry
-related:
-  - IMate2.HasLoadBearingFaces
-keywords:
-  - mates
-  - see
-  - also
-  - imate2
-  - load
-  - bearing
-  - faces
-  - isloadbearingfacesbonded
-  - mate2
-  - bonded
-  - boolean
+since_version: 2009 SP0
+categories: [assemblies, geometry]
 readonly: true
 ---
 
@@ -36,13 +19,14 @@ Get whether the load bearing faces of this mate are bonded.
 ```csharp
 System.Boolean IsLoadBearingFacesBonded {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the load-bearing faces of this mate are bonded, false if not
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

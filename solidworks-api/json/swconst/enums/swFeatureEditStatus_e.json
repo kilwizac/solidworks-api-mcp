@@ -1,32 +1,32 @@
 {
-  "frontmatter": {
-    "type": "enum",
-    "name": "swFeatureEditStatus_e",
-    "description": "Editing status of feature. Bitmask.",
-    "member_count": 3,
-    "docset": "swconst",
-    "categories": [
-      "constants"
-    ],
-    "used_by": []
-  },
-  "title": "swFeatureEditStatus_e",
-  "description": "Editing status of feature. Bitmask.",
-  "values": [
-    {
-      "member": "swFeature_Editable",
-      "value": "0",
-      "description": "Feature can be edited"
-    },
-    {
-      "member": "swFeature_NonEditable",
-      "value": "1",
-      "description": "Feature cannot be edited"
-    },
-    {
-      "member": "swFeature_UnderEditing",
-      "value": "2",
-      "description": "If the feature is a sketch, then the sketch is already being edited"
-    }
+ "frontmatter": {
+  "type": "enum",
+  "name": "swFeatureEditStatus_e",
+  "docset": "swconst",
+  "member_count": 3,
+  "categories": [
+   "constants"
   ]
+ },
+ "title": "swFeatureEditStatus_e",
+ "description": "Editing status of feature. Bitmask.",
+ "values": [
+  {
+   "member": "swFeature_Editable",
+   "value": "0",
+   "description": "Feature can be edited"
+  },
+  {
+   "member": "swFeature_NonEditable",
+   "value": "1",
+   "description": "Feature cannot be edited"
+  },
+  {
+   "member": "swFeature_UnderEditing",
+   "value": "2",
+   "description": "If the feature is a sketch, then the sketch is already being edited"
+  }
+ ],
+ "remarks": "Although swFeatureEditStatus_e is a bitmask, you currently cannot combine its mutually exclusive enumerators.",
+ "related": []
 }

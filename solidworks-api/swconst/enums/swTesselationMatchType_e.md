@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTesselationMatchType_e
-description: Tessellation match types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swTesselationMatchType_e

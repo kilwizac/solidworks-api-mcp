@@ -1,54 +1,35 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IShutOffSurfaceFeatureData",
-    "member": "Edges",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "geometry"
-    ],
-    "related": [
-      "IShutOffSurfaceFeatureData.GetEdgeCount",
-      "IShutOffSurfaceFeatureData.GetLoopEdgeCount",
-      "IShutOffSurfaceFeatureData.IGetEdges",
-      "IShutOffSurfaceFeatureData.ISetEdges",
-      "IShutOffSurfaceFeatureData.LoopEdges"
-    ],
-    "keywords": [
-      "edges",
-      "ishutoffsurfacefeaturedata",
-      "shut",
-      "off",
-      "surface",
-      "feature",
-      "data",
-      "object"
-    ],
-    "readonly": null
-  },
-  "title": "IShutOffSurfaceFeatureData.Edges",
-  "description": "Gets or sets the edges that form closed loops for the patches.",
-  "signature": "System.Object Edges {get; set;}",
-  "parameters": [],
-  "returns": "Array of edges",
-  "remarks": "See\nAccessing Selections that Define Features\nfor additional details.",
-  "examples": [
-    {
-      "title": "IShutOffSurfaceFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShutOffSurfaceFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IShutOffSurfaceFeatureData",
+  "member": "Edges",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2005 SP0",
+  "categories": [
+   "features",
+   "geometry"
   ],
-  "related": [
-    "IShutOffSurfaceFeatureData.GetEdgeCount",
-    "IShutOffSurfaceFeatureData.GetLoopEdgeCount",
-    "IShutOffSurfaceFeatureData.IGetEdges",
-    "IShutOffSurfaceFeatureData.ISetEdges",
-    "IShutOffSurfaceFeatureData.LoopEdges"
-  ]
+  "readonly": false
+ },
+ "title": "IShutOffSurfaceFeatureData.Edges",
+ "description": "Gets or sets the edges that form closed loops for the patches.",
+ "signature": "System.Object Edges {get; set;}",
+ "parameters": [],
+ "returns": "Array of edges",
+ "remarks": "See Accessing Selections that Define Features for additional details.",
+ "examples": [
+  {
+   "title": "IShutOffSurfaceFeatureData",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IShutOffSurfaceFeatureData.html"
+  }
+ ],
+ "related": [
+  "IShutOffSurfaceFeatureData.GetEdgeCount",
+  "IShutOffSurfaceFeatureData.GetLoopEdgeCount",
+  "IShutOffSurfaceFeatureData.IGetEdges",
+  "IShutOffSurfaceFeatureData.ISetEdges",
+  "IShutOffSurfaceFeatureData.LoopEdges"
+ ]
 }

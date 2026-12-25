@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWeldSymbolContourTypes_e
-description: Weld symbol contour types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swWeldSymbolContourTypes_e

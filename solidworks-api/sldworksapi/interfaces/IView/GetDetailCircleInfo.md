@@ -3,22 +3,10 @@ type: method
 interface: IView
 member: GetDetailCircleInfo
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - getdetailcircleinfo
-  - iview
-  - view
-  - detail
-  - circle
-  - info
-  - object
+categories: [drawings, ui]
 ---
 
 # IView.GetDetailCircleInfo
@@ -30,10 +18,3 @@ Obsolete. Superseded by IView::GetDetailCircleInfo2 and IView::IGetDetailCircleI
 ```csharp
 System.Object GetDetailCircleInfo()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

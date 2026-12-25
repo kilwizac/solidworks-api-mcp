@@ -3,31 +3,10 @@ type: property
 interface: ITreeControlItem
 member: ObjectType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - objecttype
-  - itreecontrolitem
-  - tree
-  - control
-  - item
-  - object
-  - type
-  - int32
-  - traverse
-  - featuremanager
-  - design
-  - vba
-  - expand
-  - collapse
-  - nodes
-  - vb
-  - net
+since_version: 2008 SP2
+categories: [ui]
 readonly: true
 ---
 
@@ -40,9 +19,6 @@ Gets the type of SOLIDWORKS object for this item in the FeatureManager design tr
 ```csharp
 System.Int32 ObjectType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -50,18 +26,17 @@ Type of SOLIDWORKS object for this item in the FeatureManager design tree as def
 
 ## Remarks
 
-Currently only
-features
-and
-components
-are supported. Null is returned for sub-components of an assembly loaded hidden with a selective open.
-Use
-ITreeControlItem::Object
-to get the SOLIDWORKS object associated with this item.
+Currently only features and components are supported. Null is returned for sub-components of an assembly loaded hidden with a selective open.
+
+Use ITreeControlItem::Object to get the SOLIDWORKS object associated with this item.
+
+## Availability
+
+SOLIDWORKS 2008 SP2 and later
 
 ## Examples
 
-- Traverse FeatureManager Design Tree (VBA) (Traverse_FeatureManager_Design_Tree_VB.htm)
-- Expand or Collapse FeatureManager Design Tree Nodes (VBA) (Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_VB.htm)
-- Expand or Collapse FeatureManager Design Tree Nodes (VB.NET) (Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_Example_VBNET.htm)
-- Expand or Collapse FeatureManager Design Tree Nodes (C#) (Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_Example_CSharp.htm)
+- [Traverse FeatureManager Design Tree (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_FeatureManager_Design_Tree_VB.htm)
+- [Expand or Collapse FeatureManager Design Tree Nodes (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_VB.htm)
+- [Expand or Collapse FeatureManager Design Tree Nodes (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_Example_VBNET.htm)
+- [Expand or Collapse FeatureManager Design Tree Nodes (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_Example_CSharp.htm)

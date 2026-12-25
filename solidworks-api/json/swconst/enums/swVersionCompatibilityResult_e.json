@@ -1,0 +1,37 @@
+{
+ "frontmatter": {
+  "type": "enum",
+  "name": "swVersionCompatibilityResult_e",
+  "docset": "swconst",
+  "member_count": 4,
+  "categories": [
+   "constants"
+  ]
+ },
+ "title": "swVersionCompatibilityResult_e",
+ "description": "Results for file version compatibility checks.",
+ "values": [
+  {
+   "member": "swVersionCompatibilityResult_Completed",
+   "value": "0",
+   "description": "Success. No incompatibility found."
+  },
+  {
+   "member": "swVersionCompatibilityResult_FailFileNotResolved",
+   "value": "2",
+   "description": "Failure. The file could not be resolved."
+  },
+  {
+   "member": "swVersionCompatibilityResult_FailInvalidVersion",
+   "value": "3",
+   "description": "Failure. The requested version is not valid for compatibility checks. (See swSaveToVersion_e)"
+  },
+  {
+   "member": "swVersionCompatibilityResult_FailUnknown",
+   "value": "1",
+   "description": "Failure. The file contains features incompatible with the specified version, or could not be checked."
+  }
+ ],
+ "remarks": "",
+ "related": []
+}

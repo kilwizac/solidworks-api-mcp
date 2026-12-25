@@ -3,28 +3,11 @@ type: property
 interface: ISketchSpline
 member: ShowSplineHandles
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchSpline.GetSplineHandleCount
-  - ISketchSpline.GetSplineHandles
-  - ISketchSpline.IGetSplineHandles
-  - ISketchSpline.ResetAllHandles
-keywords:
-  - showsplinehandles
-  - isketchspline
-  - sketch
-  - spline
-  - show
-  - handles
-  - boolean
-  - properties
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchSpline.ShowSplineHandles
@@ -36,23 +19,22 @@ Gets or sets whether to show the handles for this spline.
 ```csharp
 System.Boolean ShowSplineHandles {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to show spline handles, false to not EndOLEPropertyRow
+True to show spline handles, false to not
 
 ## Remarks
 
-If setting this property to True, then use
-IModelDoc2::WindowRedraw
-after to see the spline handles.
+If setting this property to True, then use IModelDoc2::WindowRedraw after to see the spline handles.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- Get and Set Spline Properties (VBA) (Get_and_Set_Spline_Properties_Example_VB.htm)
+- [Get and Set Spline Properties (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Spline_Properties_Example_VB.htm)
 
 ## See Also
 

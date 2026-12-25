@@ -1,19 +1,22 @@
 ---
-type: interface
+type: event
 interface: DSldWorksEvents_FileOpenNotifyEventHandler
-inherits: null
-description: Obsolete. Superseded by
-DSldWorksEvents_FileOpenNotify2EventHandler
-.
-member_count: 0
 docset: sldworksapi
-categories:
-  - file-io
-common_members: []
+deprecated: true
+since_version: unknown
+categories: [file-io]
 ---
 
 # DSldWorksEvents_FileOpenNotifyEventHandler
 
-Obsolete. Superseded by
-DSldWorksEvents_FileOpenNotify2EventHandler
-.
+Obsolete. Superseded by DSldWorksEvents_FileOpenNotify2EventHandler.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DSldWorksEvents_FileOpenNotifyEventHandler(System.String FileName)
+```
+
+## Parameters
+
+- `FileName` (System.String)

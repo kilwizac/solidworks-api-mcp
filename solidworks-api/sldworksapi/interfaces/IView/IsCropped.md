@@ -3,29 +3,10 @@ type: method
 interface: IView
 member: IsCropped
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.Crop2
-  - IView.CropViewJaggedOutline
-  - IView.CropViewJaggedShapeIntensity
-  - IView.CropViewNoOutline
-keywords:
-  - view
-  - see
-  - also
-  - iview
-  - crop
-  - drawing
-  - views
-  - iscropped
-  - cropped
-  - boolean
+since_version: 2001 SP0
+categories: [drawings, ui]
 ---
 
 # IView.IsCropped
@@ -37,13 +18,14 @@ Get whether this drawing view is cropped.
 ```csharp
 System.Boolean IsCropped()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the drawing view is cropped, false if not
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

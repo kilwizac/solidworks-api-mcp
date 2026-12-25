@@ -3,28 +3,10 @@ type: method
 interface: ISelectionSet
 member: GetSelectionSetItems
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - selections
-  - ui
-related: []
-keywords:
-  - selection
-  - iselectionsetitem
-  - getselectionsetitems
-  - iselectionset
-  - items
-  - object
-  - create
-  - delete
-  - vb
-  - net
-  - vba
-  - dispatch
-  - objects
+since_version: 2017 SP0
+categories: [selections, ui]
 ---
 
 # ISelectionSet.GetSelectionSetItems
@@ -36,9 +18,6 @@ Gets the selection set items in this selection set.
 ```csharp
 System.Object GetSelectionSetItems()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -46,15 +25,17 @@ Array of selection set items
 
 ## Remarks
 
-To get the types of entities in the selection set, call
-ISelectionSet::GetSelectionSetItemTypes
-.
+To get the types of entities in the selection set, call ISelectionSet::GetSelectionSetItemTypes.
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- Create and Delete Selection Sets (C#) (Create_and_Delete_Selection_Sets_Example_CSharp.htm)
-- Create and Delete Selection Sets (VB.NET) (Create_and_Delete_Selection_Sets_Example_VBNET.htm)
-- Create and Delete Selection Sets (VBA) (Create_and_Delete_Selection_Sets_Example_VB.htm)
-- Get Dispatch Objects for Selection Set Items (C#) (Get_Dispatch_Objects_for_Selection_Set_Items_Example_CSharp.htm)
-- Get Dispatch Objects for Selection Set Items (VB.NET) (Get_Dispatch_Objects_for_Selection_Set_Items_Example_VBNET.htm)
-- Get Dispatch Objects for Selection Set Items (VBA) (Get_Dispatch_Objects_for_Selection_Set_Items_Example_VB.htm)
+- [Create and Delete Selection Sets (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Delete_Selection_Sets_Example_CSharp.htm)
+- [Create and Delete Selection Sets (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Delete_Selection_Sets_Example_VBNET.htm)
+- [Create and Delete Selection Sets (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_and_Delete_Selection_Sets_Example_VB.htm)
+- [Get Dispatch Objects for Selection Set Items (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dispatch_Objects_for_Selection_Set_Items_Example_CSharp.htm)
+- [Get Dispatch Objects for Selection Set Items (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dispatch_Objects_for_Selection_Set_Items_Example_VBNET.htm)
+- [Get Dispatch Objects for Selection Set Items (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Dispatch_Objects_for_Selection_Set_Items_Example_VB.htm)

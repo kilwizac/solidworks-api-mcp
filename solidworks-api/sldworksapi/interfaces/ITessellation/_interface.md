@@ -1,34 +1,27 @@
 ---
 type: interface
 interface: ITessellation
-inherits: null
-description: Used to gather tessellation information from a SOLIDWORKS body.
-member_count: 46
 docset: sldworksapi
-categories:
-  - documents
-common_members:
-  - CurveChordAngleTolerance
-  - CurveChordTolerance
-  - GetEdgeFins
-  - GetErrorList
-  - GetFaceFacets
-  - GetFacetCount
-  - GetFacetFace
-  - GetFacetFins
+deprecated: false
+since_version: unknown
+categories: [documents]
 ---
 
 # ITessellation
 
 Used to gather tessellation information from a SOLIDWORKS body.
 
-## Common Members
+## Remarks
 
-- `CurveChordAngleTolerance`
-- `CurveChordTolerance`
-- `GetEdgeFins`
-- `GetErrorList`
-- `GetFaceFacets`
-- `GetFacetCount`
-- `GetFacetFace`
-- `GetFacetFins`
+Allows you to specify certain tolerances to adjust the information that is returned that describes the tessellation of this body.
+
+## Examples
+
+- [Tessellate a Body (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Tessellate_a_Body_Example_CSharp.htm)
+- [Tessellate a Body (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Tessellate_a_Body_Example_VBNET.htm)
+- [Tessellate a Body (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Tessellate_a_Body_Example_VB.htm)
+
+## Accessors
+
+- `IBody2.GetTessellation`
+- `IBody2.IGetTessellation`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAnnotationType_e
-description: Annotation types.
-member_count: 19
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 19
+categories: [constants]
 ---
 
 # swAnnotationType_e

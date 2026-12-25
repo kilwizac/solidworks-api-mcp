@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPartingLineFeatureStatus_e
-description: Statuses of parting line features.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPartingLineFeatureStatus_e

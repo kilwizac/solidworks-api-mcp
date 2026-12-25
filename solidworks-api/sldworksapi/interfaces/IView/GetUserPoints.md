@@ -3,21 +3,10 @@ type: method
 interface: IView
 member: GetUserPoints
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - drawings
-  - ui
-related: []
-keywords:
-  - getuserpoints
-  - iview
-  - view
-  - user
-  - points
-  - object
+categories: [drawings, ui]
 ---
 
 # IView.GetUserPoints
@@ -29,10 +18,3 @@ Obsolete. Superseded by IView::GetUserPoints2 and IView::IGetUserPoints2.
 ```csharp
 System.Object GetUserPoints()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

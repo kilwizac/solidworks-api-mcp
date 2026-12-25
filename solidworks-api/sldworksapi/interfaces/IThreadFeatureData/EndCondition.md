@@ -3,32 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: EndCondition
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IThreadFeatureData.BlindDepth
-  - IThreadFeatureData.EndConditionOffset
-  - IThreadFeatureData.EndConditionOffsetDistance
-  - IThreadFeatureData.EndConditionOffsetReverse
-  - IThreadFeatureData.GetEndConditionReference
-  - IThreadFeatureData.MaintainThreadLength
-  - IThreadFeatureData.ReverseDirection
-  - IThreadFeatureData.Revolutions
-  - IThreadFeatureData.SetEndConditionReference
-keywords:
-  - endcondition
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - end
-  - condition
-  - int32
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.EndCondition
@@ -40,26 +19,27 @@ Gets or sets the end condition for this thread feature.
 ```csharp
 System.Int32 EndCondition {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Thread end condition as defined in swThreadEndCondition_e ; default is swThreadEndCondition_e.swThreadEndCondition_Blind
+Thread end condition as defined in swThreadEndCondition_e; default is swThreadEndCondition_e.swThreadEndCondition_Blind
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)
 
 ## See Also
 
+- `IThreadFeatureData.GetEndConditionReference`
+- `IThreadFeatureData.SetEndConditionReference`
 - `IThreadFeatureData.BlindDepth`
 - `IThreadFeatureData.EndConditionOffset`
 - `IThreadFeatureData.EndConditionOffsetDistance`
 - `IThreadFeatureData.EndConditionOffsetReverse`
-- `IThreadFeatureData.GetEndConditionReference`
 - `IThreadFeatureData.MaintainThreadLength`
 - `IThreadFeatureData.ReverseDirection`
 - `IThreadFeatureData.Revolutions`
-- `IThreadFeatureData.SetEndConditionReference`

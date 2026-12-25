@@ -1,16 +1,30 @@
 ---
-type: interface
+type: event
 interface: DPartDocEvents_AutoSaveNotifyEventHandler
-inherits: null
-description: Fired when the part document is automatically saved.
-member_count: 0
 docset: sldworksapi
-categories:
-  - file-io
-  - parts
-common_members: []
+deprecated: false
+since_version: 2009 SP0
+categories: [file-io, parts]
 ---
 
 # DPartDocEvents_AutoSaveNotifyEventHandler
 
 Fired when the part document is automatically saved.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DPartDocEvents_AutoSaveNotifyEventHandler(System.String FileName)
+```
+
+## Parameters
+
+- `FileName` (System.String): File name to which to save the part document
+
+## Remarks
+
+If developing a C++ application, use swPartAutoSaveNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

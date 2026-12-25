@@ -3,27 +3,10 @@ type: method
 interface: IConfiguration
 member: UpdateSpeedPak
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IAssemblyDoc.UpdateSpeedPak
-  - IConfiguration.IsSpeedPak
-  - IConfigurationManager.AddSpeedPak
-keywords:
-  - configuration
-  - see
-  - also
-  - iconfiguration
-  - speedpak
-  - updatespeedpak
-  - update
-  - speed
-  - pak
-  - boolean
+since_version: 2009 SP0
+categories: [documents]
 ---
 
 # IConfiguration.UpdateSpeedPak
@@ -35,16 +18,17 @@ Updates the SpeedPak configuration for this configuration.
 ```csharp
 System.Boolean UpdateSpeedPak()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to update the SpeedPak configuration, false to not
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `IAssemblyDoc.UpdateSpeedPak`
 - `IConfiguration.IsSpeedPak`
 - `IConfigurationManager.AddSpeedPak`
+- `IAssemblyDoc.UpdateSpeedPak`

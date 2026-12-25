@@ -1,0 +1,43 @@
+{
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISwManipulatorHandler2",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwManipulatorHandler2",
+ "description": "Must be implemented by an add-in application to interact with a manipulator.",
+ "remarks": "To use this interface in a SOLIDWORKS VB.NET or C# macro or add-in, see ComVisibleAttribute in VB.NET and C# Macros and Add-ins.\n\nThe add-in application performs such actions as:\n- Defining how a manipulator moves. For example, the add-in application has the manipulator follow a surface in order to place an image on that surface.\n- Providing any temporary graphics associated with manipulator. For example, to display a temporary body in a part, the add-in application must call IBody2::Display3.\n- Applying transforms using IBody2::ApplyTransform.\n\nTo create a manipulator, first create the SwManipulatorHandler2 object and then create the IManipulator object.\n\nSee Manipulators for details.",
+ "examples": [
+  {
+   "title": "Insert and Use Plane with Manipulator (VBA)",
+   "href": "Insert_and_Use_Plane_with_Manipulator_Example_VB.htm"
+  },
+  {
+   "title": "Insert and Use Plane with Manipulator (VB.NET)",
+   "href": "Insert_and_Use_Plane_with_Manipulator_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert and Use Plane with Manipulator (C#)",
+   "href": "Insert_and_Use_Plane_with_Manipulator_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Triad Manipulator (VBA)",
+   "href": "Create_Triad_Manipulator_Example_VB.htm"
+  },
+  {
+   "title": "Create Triad Manipulator (VB.NET)",
+   "href": "Create_Triad_Manipulator_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Triad Manipulator (C#)",
+   "href": "Create_Triad_Manipulator_Example_CSharp.htm"
+  }
+ ],
+ "related": [],
+ "accessors": []
+}

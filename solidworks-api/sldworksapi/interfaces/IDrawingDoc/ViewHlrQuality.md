@@ -3,39 +3,10 @@ type: method
 interface: IDrawingDoc
 member: ViewHlrQuality
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - drawings
-  - ui
-related:
-  - IDrawingDoc.ViewDisplayHidden
-  - IDrawingDoc.ViewDisplayHiddengreyed
-  - IDrawingDoc.ViewDisplayShaded
-  - IDrawingDoc.ViewDisplayWireframe
-  - IDrawingDoc.ViewFullPage
-  - IDrawingDoc.ViewModelEdges
-  - IDrawingDoc.ViewTangentEdges
-keywords:
-  - drawings
-  - see
-  - also
-  - idrawingdoc
-  - display
-  - modes
-  - hidden
-  - lines
-  - removed
-  - viewhlrquality
-  - drawing
-  - doc
-  - view
-  - hlr
-  - quality
-  - void
+since_version: 2003 SP0
+categories: [core, drawings, ui]
 ---
 
 # IDrawingDoc.ViewHlrQuality
@@ -47,13 +18,10 @@ Toggles the Hidden Lines Removed mode for the drawing view.
 ```csharp
 void ViewHlrQuality()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

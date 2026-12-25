@@ -3,20 +3,10 @@ type: method
 interface: ICustomSymbol
 member: GetAnnotation
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getannotation
-  - icustomsymbol
-  - custom
-  - symbol
-  - annotation
-  - object
+categories: [dimensions]
 ---
 
 # ICustomSymbol.GetAnnotation
@@ -28,10 +18,3 @@ Obsolete. Not superseded.
 ```csharp
 System.Object GetAnnotation()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

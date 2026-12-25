@@ -1,16 +1,26 @@
 ---
-type: interface
+type: event
 interface: DDrawingDocEvents_AutoSaveToStorageStoreNotifyEventHandler
-inherits: null
-description: Fired when the drawing document is automatically saved to third-party IStorage storage.
-member_count: 0
 docset: sldworksapi
-categories:
-  - drawings
-  - file-io
-common_members: []
+deprecated: false
+since_version: 2010 SP0
+categories: [drawings, file-io]
 ---
 
 # DDrawingDocEvents_AutoSaveToStorageStoreNotifyEventHandler
 
 Fired when the drawing document is automatically saved to third-party IStorage storage.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DDrawingDocEvents_AutoSaveToStorageStoreNotifyEventHandler()
+```
+
+## Remarks
+
+If developing a C++ application, use swDrawingAutoSaveToStorageStoreNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later

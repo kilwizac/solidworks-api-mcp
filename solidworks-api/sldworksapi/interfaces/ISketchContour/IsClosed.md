@@ -3,28 +3,10 @@ type: method
 interface: ISketchContour
 member: IsClosed
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - isclosed
-  - isketchcontour
-  - sketch
-  - contour
-  - closed
-  - boolean
-  - contours
-  - vba
-  - create
-  - extrude
-  - feature
-  - using
-  - vb
-  - net
+since_version: 2009 SP0
+categories: [sketches]
 ---
 
 # ISketchContour.IsClosed
@@ -36,9 +18,6 @@ Gets whether this sketch contour is open or closed.
 ```csharp
 System.Boolean IsClosed()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,9 +27,13 @@ True if the sketch contour is open, false if closed
 
 This method works even if the sketch is suppressed.
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Get Sketch Contours (VBA) (Get_Sketch_Contours_Example_VB.htm)
-- Create Extrude Feature Using Sketch Contours (C#) (Create_Extrude_Feature_Using_Sketch_Contours_Example_CSharp.htm)
-- Create Extrude Feature Using Sketch Contours (VB.NET) (Create_Extrude_Feature_Using_Sketch_Contours_Example_VBNET.htm)
-- Create Extrude Feature Using Sketch Contours (VBA) (Create_Extrude_Feature_Using_Sketch_Contours_Example_VB.htm)
+- [Get Sketch Contours (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Contours_Example_VB.htm)
+- [Create Extrude Feature Using Sketch Contours (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Extrude_Feature_Using_Sketch_Contours_Example_CSharp.htm)
+- [Create Extrude Feature Using Sketch Contours (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Extrude_Feature_Using_Sketch_Contours_Example_VBNET.htm)
+- [Create Extrude Feature Using Sketch Contours (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Extrude_Feature_Using_Sketch_Contours_Example_VB.htm)

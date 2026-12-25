@@ -3,22 +3,10 @@ type: method
 interface: IBody2
 member: GetMeshBody
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related: []
-keywords:
-  - getmeshbody
-  - ibody2
-  - body2
-  - mesh
-  - body
-  - object
-  - ifacet
+since_version: 2022 SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.GetMeshBody
@@ -30,9 +18,6 @@ Gets the mesh body associated with this body.
 ```csharp
 System.Object GetMeshBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,10 +25,12 @@ IMeshBody
 
 ## Remarks
 
-This method is valid only if
-IBody2::IsMeshBody
-is true.
+This method is valid only if IBody2::IsMeshBody is true.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- IFacet (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet)
+- [IFacet](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet.html)

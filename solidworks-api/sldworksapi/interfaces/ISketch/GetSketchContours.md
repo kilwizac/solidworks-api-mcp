@@ -3,35 +3,10 @@ type: method
 interface: ISketch
 member: GetSketchContours
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetSketchContourCount
-  - ISketch.IGetSketchContours
-keywords:
-  - contours
-  - sketch
-  - entities
-  - see
-  - also
-  - isketch
-  - isketchcontour
-  - segments
-  - isketchsegment
-  - sketchcontour
-  - getsketchcontours
-  - object
-  - vba
-  - corresponding
-  - objects
-  - assembly
-  - component
-  - vb
-  - net
+since_version: 2009 SP0
+categories: [sketches]
 ---
 
 # ISketch.GetSketchContours
@@ -43,9 +18,6 @@ Gets the sketch contours in this sketch.
 ```csharp
 System.Object GetSketchContours()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -55,12 +27,16 @@ Array of sketch contours
 
 This method works even if the sketch is suppressed.
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## Examples
 
-- Get Sketch Contours (VBA) (Get_Sketch_Contours_Example_VB.htm)
-- Get Corresponding Objects in Assembly Component (C#) (Get_Corresponding_Objects_in_Assembly_Component_Example_CSharp.htm)
-- Get Corresponding Objects in Assembly Component (VB.NET) (Get_Corresponding_Objects_in_Assembly_Component_Example_VBNET.htm)
-- Get Corresponding Objects in Assembly Component (VBA) (Get_Corresponding_Objects_in_Assembly_Component_Example_VB.htm)
+- [Get Sketch Contours (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Contours_Example_VB.htm)
+- [Get Corresponding Objects in Assembly Component (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Corresponding_Objects_in_Assembly_Component_Example_CSharp.htm)
+- [Get Corresponding Objects in Assembly Component (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Corresponding_Objects_in_Assembly_Component_Example_VBNET.htm)
+- [Get Corresponding Objects in Assembly Component (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Corresponding_Objects_in_Assembly_Component_Example_VB.htm)
 
 ## See Also
 

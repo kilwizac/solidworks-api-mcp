@@ -1,34 +1,29 @@
 ---
 type: interface
 interface: IFlatPatternFeatureData
-inherits: null
-description: Allows access to a Flat-Pattern feature.
-member_count: 24
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BreakCornerRadius
-  - BreakCornerType
-  - CornerTreatment
-  - CornerTrimRatioToThickness
-  - CornerTrimReliefDistance
-  - CornerTrimReliefType
-  - ExcludedFaces
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IFlatPatternFeatureData
 
 Allows access to a Flat-Pattern feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `BreakCornerRadius`
-- `BreakCornerType`
-- `CornerTreatment`
-- `CornerTrimRatioToThickness`
-- `CornerTrimReliefDistance`
-- `CornerTrimReliefType`
-- `ExcludedFaces`
+- [Get Fixed Face of Flat-Pattern Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Fixed_Face_of_Flat-Pattern_Feature_Example_VB.htm)
+- [Exclude Faces Before Flattening (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Exclude_Faces_Before_Flattening_Example_VB.htm)
+- [Exclude Faces Before Flattening (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Exclude_Faces_Before_Flattening_Example_VBNET.htm)
+- [Exclude Faces Before Flattening (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Exclude_Faces_Before_Flattening_Example_CSharp.htm)
+
+## See Also
+
+- `ISheetMetalFeatureData`
+- `IFeatureManager.FinishCornerRelief`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

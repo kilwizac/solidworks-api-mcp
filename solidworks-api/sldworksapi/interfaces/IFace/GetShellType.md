@@ -3,20 +3,10 @@ type: method
 interface: IFace
 member: GetShellType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - getshelltype
-  - iface
-  - face
-  - shell
-  - type
-  - int32
+categories: [geometry]
 ---
 
 # IFace.GetShellType
@@ -28,10 +18,3 @@ Obsolete. Superseded by IFace2::GetShellType.
 ```csharp
 System.Int32 GetShellType()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

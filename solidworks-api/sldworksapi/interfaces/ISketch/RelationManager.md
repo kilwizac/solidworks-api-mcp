@@ -3,25 +3,10 @@ type: property
 interface: ISketch
 member: RelationManager
 returns: SketchRelationManager
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - sketch
-  - see
-  - also
-  - isketch
-  - relations
-  - relationmanager
-  - relation
-  - manager
-  - vba
-  - vb
-  - net
+since_version: 2004 SP0
+categories: [sketches]
 readonly: true
 ---
 
@@ -29,21 +14,24 @@ readonly: true
 
 Gets the sketch relation manager.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 SketchRelationManager RelationManager {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch relation manager
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Get Sketch Relations (VBA) (Get_Sketch_Relations_Example_VB.htm)
-- Get Sketch Relations (VB.NET) (Get_Sketch_Relations_Example_VBNET.htm)
-- Get Sketch Relations (C#) (Get_Sketch_Relations_Example_CSharp.htm)
+- [Get Sketch Relations (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Relations_Example_VB.htm)
+- [Get Sketch Relations (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Relations_Example_VBNET.htm)
+- [Get Sketch Relations (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Relations_Example_CSharp.htm)

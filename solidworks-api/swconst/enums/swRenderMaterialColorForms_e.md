@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRenderMaterialColorForms_e
-description: Number of render material (appearance) colors.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swRenderMaterialColorForms_e

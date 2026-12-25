@@ -3,30 +3,10 @@ type: method
 interface: IAnnotation
 member: GetStyleName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IAnnotation.AddOrUpdateStyle
-  - IAnnotation.ApplyDefaultStyleAttributes
-  - IAnnotation.DeleteStyle
-  - IAnnotation.LoadStyle
-  - IAnnotation.SaveStyle
-  - IAnnotation.SetStyleName
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - styles
-  - style
-  - annotations
-  - getstylename
-  - name
-  - string
+since_version: 2009 SP0
+categories: [dimensions]
 ---
 
 # IAnnotation.GetStyleName
@@ -38,13 +18,14 @@ Gets the name of the style applied to this annotation.
 ```csharp
 System.String GetStyleName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of style
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

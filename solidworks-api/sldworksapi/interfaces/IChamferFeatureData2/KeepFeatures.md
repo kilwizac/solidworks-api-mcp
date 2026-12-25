@@ -3,28 +3,11 @@ type: property
 interface: IChamferFeatureData2
 member: KeepFeatures
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - keepfeatures
-  - ichamferfeaturedata2
-  - chamfer
-  - feature
-  - data2
-  - keep
-  - features
-  - boolean
-  - edge
-  - distances
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IChamferFeatureData2.KeepFeatures
@@ -36,16 +19,17 @@ Gets or sets whether to keep existing features on the entities selected for the 
 ```csharp
 System.Boolean KeepFeatures {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True keeps the existing features, false does not
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Edge Chamfer Distances (C#) (Get_Edge_Chamfer_Distances_Example_CSharp.htm)
-- Get Edge Chamfer Distances (VB.NET) (Get_Edge_Chamfer_Distances_Example_VBNET.htm)
-- Get Edge Chamfer Distances (VBA) (Get_Edge_Chamfer_Distances_Example_VB.htm)
+- [Get Edge Chamfer Distances (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_CSharp.htm)
+- [Get Edge Chamfer Distances (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_VBNET.htm)
+- [Get Edge Chamfer Distances (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Chamfer_Distances_Example_VB.htm)

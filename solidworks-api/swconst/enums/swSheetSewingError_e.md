@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSheetSewingError_e
-description: Sheet sewing errors.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swSheetSewingError_e

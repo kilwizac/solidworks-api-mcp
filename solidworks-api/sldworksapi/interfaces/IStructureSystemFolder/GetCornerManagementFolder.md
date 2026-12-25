@@ -3,21 +3,10 @@ type: method
 interface: IStructureSystemFolder
 member: GetCornerManagementFolder
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getcornermanagementfolder
-  - istructuresystemfolder
-  - structure
-  - folder
-  - corner
-  - management
-  - object
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # IStructureSystemFolder.GetCornerManagementFolder
@@ -29,9 +18,6 @@ Gets the corner management folder in this structure system folder.
 ```csharp
 System.Object GetCornerManagementFolder()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,8 +25,8 @@ IFeature
 
 ## Remarks
 
-After calling this method to get the IFeature, use
-IFeature::GetSpecificFeature2
-to get an
-ICornerManagementFolder
-.
+After calling this method to get the IFeature, use IFeature::GetSpecificFeature2 to get an ICornerManagementFolder.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later

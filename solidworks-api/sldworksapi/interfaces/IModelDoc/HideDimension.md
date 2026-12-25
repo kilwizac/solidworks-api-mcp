@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: HideDimension
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - hidedimension
-  - imodeldoc
-  - model
-  - doc
-  - hide
-  - dimension
-  - void
+categories: [dimensions]
 ---
 
 # IModelDoc.HideDimension
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::HideDimension.
 ```csharp
 void HideDimension()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

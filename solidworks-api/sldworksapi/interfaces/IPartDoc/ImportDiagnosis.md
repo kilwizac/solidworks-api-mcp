@@ -3,59 +3,10 @@ type: method
 interface: IPartDoc
 member: ImportDiagnosis
 returns: System.Int32
-parameters:
-  -
-    name: CloseAllGaps
-    type: System.Boolean
-    description: True to repair any gaps, false to not
-  -
-    name: RemoveFaces
-    type: System.Boolean
-    description: True to remove any bad faces and create gaps in the feature, false to not
-  -
-    name: FixFaces
-    type: System.Boolean
-    description: True to fix the bad faces, false to not
-  -
-    name: Options
-    type: System.Int32
-    description: Not used
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - file-io
-  - parts
-  - ui
-related:
-  - IBody2.Diagnose
-  - IDiagnoseResult
-  - IPartDoc.ImportDiagnosisGapCloser
-keywords:
-  - diagnostic
-  - tools
-  - import
-  - diagnostics
-  - importdiagnosis
-  - ipartdoc
-  - part
-  - doc
-  - diagnosis
-  - close
-  - all
-  - gaps
-  - boolean
-  - remove
-  - faces
-  - fix
-  - options
-  - int32
-  - step
-  - file
-  - vb
-  - net
-  - vba
+since_version: 1999
+categories: [core, file-io, parts, ui]
 ---
 
 # IPartDoc.ImportDiagnosis
@@ -65,20 +16,9 @@ Diagnoses and repairs any gaps or bad faces on imported features.
 ## Signature
 
 ```csharp
-System.Int32 ImportDiagnosis( 
-   System.Boolean
-CloseAllGaps
-,
-   System.Boolean
-RemoveFaces
-,
-   System.Boolean
-FixFaces
-,
-   System.Int32
-Options
-)
+System.Int32 ImportDiagnosis(System.Boolean CloseAllGaps, System.Boolean RemoveFaces, System.Boolean FixFaces, System.Int32 Options)
 ```
+
 ## Parameters
 
 - `CloseAllGaps` (System.Boolean): True to repair any gaps, false to not
@@ -94,14 +34,18 @@ Options
 
 Use this method for an imported solid body that has rebuild errors or for an imported surface that did not knit into a solid body.
 
+## Availability
+
+SOLIDWORKS 1999 and later
+
 ## Examples
 
-- Import STEP File (C#) (Import_STEP_File_Example_CSharp.htm)
-- Import STEP File (VB.NET) (Import_STEP_File_Example_VBNET.htm)
-- Import STEP File (VBA) (Import_STEP_File_Example_VB.htm)
+- [Import STEP File (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Import_STEP_File_Example_CSharp.htm)
+- [Import STEP File (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Import_STEP_File_Example_VBNET.htm)
+- [Import STEP File (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Import_STEP_File_Example_VB.htm)
 
 ## See Also
 
+- `IPartDoc.ImportDiagnosisGapCloser`
 - `IBody2.Diagnose`
 - `IDiagnoseResult`
-- `IPartDoc.ImportDiagnosisGapCloser`

@@ -3,20 +3,11 @@ type: property
 interface: ISketchPoint
 member: Status
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - status
-  - isketchpoint
-  - sketch
-  - point
-  - int32
-readonly: null
+since_version: 1999
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchPoint.Status
@@ -28,10 +19,11 @@ Gets or sets the status of the associated relation for this sketch point.
 ```csharp
 System.Int32 Status {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch point relation status as defined in swConstrainedStatus_e
+
+## Availability
+
+SOLIDWORKS 1999 and later

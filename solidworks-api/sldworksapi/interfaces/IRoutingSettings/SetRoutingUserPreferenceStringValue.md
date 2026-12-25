@@ -3,33 +3,10 @@ type: method
 interface: IRoutingSettings
 member: SetRoutingUserPreferenceStringValue
 returns: System.Boolean
-parameters:
-  -
-    name: UserPreference
-    type: System.Int32
-    description: User preference as defined in swUserPreferenceRoutingFileLocations_e
-  -
-    name: Value
-    type: System.String
-    description: String value of the specified user preference
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRoutingSettings.GetRoutingUserPreferenceStringValue
-keywords:
-  - setroutinguserpreferencestringvalue
-  - iroutingsettings
-  - routing
-  - settings
-  - user
-  - preference
-  - string
-  - value
-  - int32
-  - boolean
+since_version: 2011 SP0
+categories: [ui]
 ---
 
 # IRoutingSettings.SetRoutingUserPreferenceStringValue
@@ -39,14 +16,9 @@ Sets a string value for the specified routing user preference.
 ## Signature
 
 ```csharp
-System.Boolean SetRoutingUserPreferenceStringValue( 
-   System.Int32
-UserPreference
-,
-   System.String
-Value
-)
+System.Boolean SetRoutingUserPreferenceStringValue(System.Int32 UserPreference, System.String Value)
 ```
+
 ## Parameters
 
 - `UserPreference` (System.Int32): User preference as defined in swUserPreferenceRoutingFileLocations_e
@@ -55,6 +27,10 @@ Value
 ## Return Value
 
 True if successful, false if not
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## See Also
 

@@ -1,35 +1,46 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IWeldSymbol",
-    "inherits": null,
-    "description": "Allows access to weld symbols.",
-    "member_count": 45,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "GetAnnotation",
-      "GetArcAtIndex",
-      "GetArcCount",
-      "GetArrowHeadAtIndex",
-      "GetArrowHeadCount",
-      "GetArrowHeadInfo",
-      "GetContour",
-      "GetFieldWeld"
-    ]
-  },
-  "title": "IWeldSymbol",
-  "description": "Allows access to weld symbols.",
-  "common_members": [
-    "GetAnnotation",
-    "GetArcAtIndex",
-    "GetArcCount",
-    "GetArrowHeadAtIndex",
-    "GetArrowHeadCount",
-    "GetArrowHeadInfo",
-    "GetContour",
-    "GetFieldWeld"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IWeldSymbol",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IWeldSymbol",
+ "description": "Allows access to weld symbols.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert Weld Symbol Example (VBA)",
+   "href": "Insert_Weld_Symbol_Example_VB.htm"
+  },
+  {
+   "title": "Insert Weld Symbol Example (VB.NET)",
+   "href": "Insert_Weld_Symbol_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert Weld Symbol Example (C#)",
+   "href": "Insert_Weld_Symbol_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelDoc2.InsertWeldSymbol3",
+  "IAnnotation"
+ ],
+ "accessors": [
+  "IAnnotation.GetSpecificAnnotation",
+  "IAnnotation.IGetSpecificAnnotation",
+  "ICosmeticWeldBeadFeatureData.WeldSymbol",
+  "IModelDoc2.InsertWeldSymbol3",
+  "IModelDoc2.IInsertWeldSymbol3",
+  "IView.GetFirstWeldSymbol",
+  "IView.IGetFirstWeldSymbol",
+  "IView.GetWeldSymbols",
+  "IView.IGetWeldSymbols",
+  "IWeldSymbol.GetNext",
+  "IWeldSymbol.IGetNext"
+ ]
 }

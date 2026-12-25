@@ -3,34 +3,10 @@ type: method
 interface: IGussetFeatureData
 member: SetSupportingFaces
 returns: System.Boolean
-parameters:
-  -
-    name: PFace1
-    type: Face2
-    description: Pointer to the first IFace2 object
-  -
-    name: PFace2
-    type: Face2
-    description: Pointer to the second IFace2 object
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IGussetFeatureData.GetSupportingFaces
-keywords:
-  - setsupportingfaces
-  - igussetfeaturedata
-  - gusset
-  - feature
-  - data
-  - supporting
-  - faces
-  - face1
-  - face2
-  - boolean
+since_version: 2005 SP0
+categories: [features, geometry]
 ---
 
 # IGussetFeatureData.SetSupportingFaces
@@ -40,14 +16,9 @@ Sets the two, adjacent, supporting faces for this gusset feature.
 ## Signature
 
 ```csharp
-System.Boolean SetSupportingFaces( 
-   Face2
-PFace1
-,
-   Face2
-PFace2
-)
+System.Boolean SetSupportingFaces(Face2 PFace1, Face2 PFace2)
 ```
+
 ## Parameters
 
 - `PFace1` (Face2): Pointer to the first IFace2 object
@@ -56,6 +27,10 @@ PFace2
 ## Return Value
 
 True if the supporting faces are set, false if not
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

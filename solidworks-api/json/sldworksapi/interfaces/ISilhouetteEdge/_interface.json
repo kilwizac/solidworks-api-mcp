@@ -1,34 +1,44 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISilhouetteEdge",
-    "inherits": null,
-    "description": "Allows you to access silhouette edges in drawing documents.",
-    "member_count": 7,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings",
-      "geometry"
-    ],
-    "common_members": [
-      "GetCurve",
-      "GetEndPoint",
-      "GetFace",
-      "GetStartPoint",
-      "GetView",
-      "Select",
-      "Select2"
-    ]
-  },
-  "title": "ISilhouetteEdge",
-  "description": "Allows you to access silhouette edges in drawing documents.",
-  "common_members": [
-    "GetCurve",
-    "GetEndPoint",
-    "GetFace",
-    "GetStartPoint",
-    "GetView",
-    "Select",
-    "Select2"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISilhouetteEdge",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "drawings",
+   "geometry"
   ]
+ },
+ "title": "ISilhouetteEdge",
+ "description": "Allows you to access silhouette edges in drawing documents.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Select Silhouette Edge Attached to Note (C#)",
+   "href": "Select_Silhouette_Edge_Attached_to_Note_Example_CSharp.htm"
+  },
+  {
+   "title": "Select Silhouette Edge Attached to Note (VB.NET)",
+   "href": "Select_Silhouette_Edge_Attached_to_Note_Example_VBNET.htm"
+  },
+  {
+   "title": "Select Silhouette Edge Attached to Note (VBA)",
+   "href": "Select_Silhouette_Edge_Attached_to_Note_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISelectionMgr.GetSelectedObjectsFace",
+  "IView"
+ ],
+ "accessors": [
+  "IAnnotation.GetAttachedEntities3",
+  "ISelectionMgr.GetSelectedObject6",
+  "IView.GetPolylines7",
+  "IView.IGetPolylines7",
+  "IView.GetVisibleComponents",
+  "IView.IGetVisibleComponents",
+  "IView.GetVisibleEntities",
+  "IView.IGetVisibleEntities"
+ ]
 }

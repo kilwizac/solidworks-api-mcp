@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: IGussetFeatureData
-inherits: null
-description: Allows access to a weldment gusset feature.
-member_count: 18
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - FlipOffsetDirection
-  - FlipProfileDistanceParameters
-  - GetSupportingFaces
-  - OffsetUsed
-  - ProfileAngle
-  - ProfileDistance1
-  - ProfileDistance2
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # IGussetFeatureData
 
 Allows access to a weldment gusset feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `FlipOffsetDirection`
-- `FlipProfileDistanceParameters`
-- `GetSupportingFaces`
-- `OffsetUsed`
-- `ProfileAngle`
-- `ProfileDistance1`
-- `ProfileDistance2`
+- [Get Gusset Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Gusset_Feature_Data_Example_CSharp.htm)
+- [Get Gusset Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Gusset_Feature_Data_Example_VBNET.htm)
+- [Get Gusset Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Gusset_Feature_Data_Example_VB.htm)
+
+## See Also
+
+- `IFeatureManager.InsertGussetFeature`
+- `IFeatureManager.InsertGussetFeature2`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

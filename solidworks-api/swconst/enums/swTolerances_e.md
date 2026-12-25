@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTolerances_e
-description: Tolerance types.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swTolerances_e

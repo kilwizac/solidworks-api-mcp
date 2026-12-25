@@ -1,0 +1,56 @@
+{
+ "frontmatter": {
+  "type": "event",
+  "interface": "DMotionStudyEvents_PartCollideNotifyEventHandler",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP1",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DMotionStudyEvents_PartCollideNotifyEventHandler",
+ "description": "Fired when a collision between two components occurs.",
+ "signature": "public delegate System.Int32 DMotionStudyEvents_PartCollideNotifyEventHandler(System.Double Time, System.Object Component1, System.Object Component2, System.Object Vector1, System.Object Vector2, System.Object SurfaceNormal1, System.Object SurfaceNormal2)",
+ "parameters": [
+  {
+   "name": "Time",
+   "type": "System.Double",
+   "description": "Time of collision"
+  },
+  {
+   "name": "Component1",
+   "type": "System.Object",
+   "description": "Component 1"
+  },
+  {
+   "name": "Component2",
+   "type": "System.Object",
+   "description": "Component 2"
+  },
+  {
+   "name": "Vector1",
+   "type": "System.Object",
+   "description": "Point on Component1"
+  },
+  {
+   "name": "Vector2",
+   "type": "System.Object",
+   "description": "Point on Component 2"
+  },
+  {
+   "name": "SurfaceNormal1",
+   "type": "System.Object",
+   "description": "Surface normal of Component 1"
+  },
+  {
+   "name": "SurfaceNormal2",
+   "type": "System.Object",
+   "description": "Surface normal of Component 2"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, then use swMotionStudyPartCollideNotify to register for this notification.",
+ "examples": [],
+ "related": []
+}

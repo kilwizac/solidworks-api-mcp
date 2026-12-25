@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLoftedBendFacetOptions_e
-description: Faceting options for lofted bend facet features.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swLoftedBendFacetOptions_e

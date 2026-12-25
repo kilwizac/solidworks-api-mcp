@@ -3,22 +3,10 @@ type: method
 interface: IAnnotation
 member: GetPMIType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IAnnotation.GetPMIData
-keywords:
-  - pmi
-  - getpmitype
-  - iannotation
-  - annotation
-  - type
-  - int32
-  - getpmidata
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IAnnotation.GetPMIType
@@ -30,9 +18,6 @@ Gets the type of Product and Manufacturing Information (PMI) associated with thi
 ```csharp
 System.Int32 GetPMIType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,9 +27,13 @@ PMI type for this annotation as defined in swPMIType_e
 
 This API does not yet support note annotations.
 
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
+
 ## Examples
 
-- IAnnotation::GetPMIData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData)
+- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
 
 ## See Also
 

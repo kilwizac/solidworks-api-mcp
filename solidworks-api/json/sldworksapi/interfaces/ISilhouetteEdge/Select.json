@@ -1,57 +1,35 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ISilhouetteEdge",
-    "member": "Select",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "Append",
-        "type": "System.Boolean",
-        "description": "True appends this selection to the selection list, false replaces the selection list with this selection"
-      },
-      {
-        "name": "Data",
-        "type": "SelectData",
-        "description": "SelectData object"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": true,
-    "since_version": "unknown",
-    "categories": [
-      "drawings",
-      "geometry",
-      "selections"
-    ],
-    "related": [],
-    "keywords": [
-      "select",
-      "isilhouetteedge",
-      "silhouette",
-      "edge",
-      "append",
-      "boolean",
-      "data"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISilhouetteEdge",
+  "member": "Select",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2008 SP0",
+  "categories": [
+   "drawings",
+   "geometry",
+   "selections"
+  ]
+ },
+ "title": "ISilhouetteEdge.Select",
+ "description": "Obsolete. Superseded by ISilhouetteEdge::Select2.",
+ "signature": "System.Boolean Select(System.Boolean Append, SelectData Data)",
+ "parameters": [
+  {
+   "name": "Append",
+   "type": "System.Boolean",
+   "description": "True appends this selection to the selection list, false replaces the selection list with this selection"
   },
-  "title": "ISilhouetteEdge.Select",
-  "description": "Obsolete. Superseded by ISilhouetteEdge::Select2.",
-  "signature": "System.Boolean Select( \n   System.Boolean\nAppend\n,\n   SelectData\nData\n)",
-  "parameters": [
-    {
-      "name": "Append",
-      "type": "System.Boolean",
-      "description": "True appends this selection to the selection list, false replaces the selection list with this selection"
-    },
-    {
-      "name": "Data",
-      "type": "SelectData",
-      "description": "SelectData object"
-    }
-  ],
-  "returns": "True if the selection is successful, false if not",
-  "remarks": "",
-  "examples": [],
-  "related": []
+  {
+   "name": "Data",
+   "type": "SelectData",
+   "description": "SelectData object"
+  }
+ ],
+ "returns": "True if the selection is successful, false if not",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

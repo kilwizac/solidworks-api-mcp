@@ -3,25 +3,10 @@ type: method
 interface: IFamilyTableFeature
 member: GetFollowConfigTreeOrder
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - getfollowconfigtreeorder
-  - ifamilytablefeature
-  - family
-  - table
-  - feature
-  - follow
-  - config
-  - tree
-  - order
-  - boolean
+since_version: 2026 SP0
+categories: [drawings, features]
 ---
 
 # IFamilyTableFeature.GetFollowConfigTreeOrder
@@ -33,10 +18,11 @@ Gets whether the configuration tree order is used in this family table feature.
 ```csharp
 System.Boolean GetFollowConfigTreeOrder()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if uses the configuration tree order, false if not
+
+## Availability
+
+SOLIDWORKS 2026 SP0 and later

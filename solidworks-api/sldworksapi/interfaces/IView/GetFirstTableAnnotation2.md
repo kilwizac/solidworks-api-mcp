@@ -3,28 +3,10 @@ type: method
 interface: IView
 member: GetFirstTableAnnotation2
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-  - ui
-related:
-  - ITableAnnotation.GetNext
-  - IView.GetTableAnnotations
-keywords:
-  - getfirsttableannotation2
-  - iview
-  - view
-  - first
-  - table
-  - annotation2
-  - object
-  - annotation
-  - contents
-  - vba
+since_version: 2025 SP1
+categories: [dimensions, drawings, ui]
 ---
 
 # IView.GetFirstTableAnnotation2
@@ -36,9 +18,6 @@ Gets the first table annotation in this view.
 ```csharp
 System.Object GetFirstTableAnnotation2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,11 +27,15 @@ First table annotation
 
 This method obsoletes IView::GetFirstTableAnnotation by supporting inactive sheets.
 
+## Availability
+
+SOLIDWORKS 2025 SP1 and later
+
 ## Examples
 
-- Get Table Annotation and Contents (VBA) (Get_Table_Annotation_and_Contents_Example_VB.htm)
+- [Get Table Annotation and Contents (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Table_Annotation_and_Contents_Example_VB.htm)
 
 ## See Also
 
-- `ITableAnnotation.GetNext`
 - `IView.GetTableAnnotations`
+- `ITableAnnotation.GetNext`

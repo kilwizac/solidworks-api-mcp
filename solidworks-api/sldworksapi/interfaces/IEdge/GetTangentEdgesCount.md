@@ -3,25 +3,10 @@ type: method
 interface: IEdge
 member: GetTangentEdgesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IEdge.GetTangentEdges
-keywords:
-  - edge
-  - see
-  - also
-  - iedge
-  - tangent
-  - edges
-  - gettangentedgescount
-  - count
-  - int32
+since_version: 2001Plus SP1
+categories: [documents, geometry]
 ---
 
 # IEdge.GetTangentEdgesCount
@@ -33,9 +18,6 @@ Gets the number of edges tangent to this edge.
 ```csharp
 System.Int32 GetTangentEdgesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,8 +25,11 @@ Number of tangent edges
 
 ## Remarks
 
-Call this method before calling
-IEdge::IGetTangentEdges.
+Call this method before calling IEdge::IGetTangentEdges.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## See Also
 

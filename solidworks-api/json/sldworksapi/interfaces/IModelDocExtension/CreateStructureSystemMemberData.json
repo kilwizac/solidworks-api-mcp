@@ -1,88 +1,54 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IModelDocExtension",
-    "member": "CreateStructureSystemMemberData",
-    "returns": "System.Object",
-    "parameters": [
-      {
-        "name": "MemberType",
-        "type": "System.Int32",
-        "description": "Type of member as defined by swStructureSystemMemberCreationType_e"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "ui"
-    ],
-    "related": [],
-    "keywords": [
-      "createstructuresystemmemberdata",
-      "imodeldocextension",
-      "model",
-      "doc",
-      "extension",
-      "create",
-      "structure",
-      "member",
-      "data",
-      "type",
-      "int32",
-      "object",
-      "icornermanagementfolder",
-      "iprimarymemberfaceplaneintersectionfeaturedata",
-      "iprimarymemberpointlengthfeaturedata",
-      "iprimarymemberpathsegmentfeaturedata",
-      "iprimarymemberrefplanefeaturedata",
-      "isecondarymemberbetweenpointsfeaturedata"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDocExtension",
+  "member": "CreateStructureSystemMemberData",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "core",
+   "ui"
+  ]
+ },
+ "title": "IModelDocExtension.CreateStructureSystemMemberData",
+ "description": "Creates the specified structure system member.",
+ "signature": "System.Object CreateStructureSystemMemberData(System.Int32 MemberType)",
+ "parameters": [
+  {
+   "name": "MemberType",
+   "type": "System.Int32",
+   "description": "Type of member as defined by swStructureSystemMemberCreationType_e"
+  }
+ ],
+ "returns": "IStructureSystemMemberFeatureData",
+ "remarks": "See the IStructureSystemFolder Remarks.",
+ "examples": [
+  {
+   "title": "ICornerManagementFolder",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html"
   },
-  "title": "IModelDocExtension.CreateStructureSystemMemberData",
-  "description": "Creates the specified structure system member.",
-  "signature": "System.Object CreateStructureSystemMemberData( \n   System.Int32\nMemberType\n)",
-  "parameters": [
-    {
-      "name": "MemberType",
-      "type": "System.Int32",
-      "description": "Type of member as defined by swStructureSystemMemberCreationType_e"
-    }
-  ],
-  "returns": "IStructureSystemMemberFeatureData",
-  "remarks": "See the\nIStructureSystemFolder\nRemarks.",
-  "examples": [
-    {
-      "title": "ICornerManagementFolder",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder",
-      "code_blocks": []
-    },
-    {
-      "title": "IPrimaryMemberFacePlaneIntersectionFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData",
-      "code_blocks": []
-    },
-    {
-      "title": "IPrimaryMemberPointLengthFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData",
-      "code_blocks": []
-    },
-    {
-      "title": "IPrimaryMemberPathSegmentFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData",
-      "code_blocks": []
-    },
-    {
-      "title": "IPrimaryMemberRefPlaneFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberRefPlaneFeatureData",
-      "code_blocks": []
-    },
-    {
-      "title": "ISecondaryMemberBetweenPointsFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData",
-      "code_blocks": []
-    }
-  ],
-  "related": []
+  {
+   "title": "IPrimaryMemberFacePlaneIntersectionFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData.html"
+  },
+  {
+   "title": "IPrimaryMemberPointLengthFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData.html"
+  },
+  {
+   "title": "IPrimaryMemberPathSegmentFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData.html"
+  },
+  {
+   "title": "IPrimaryMemberRefPlaneFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberRefPlaneFeatureData.html"
+  },
+  {
+   "title": "ISecondaryMemberBetweenPointsFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html"
+  }
+ ],
+ "related": []
 }

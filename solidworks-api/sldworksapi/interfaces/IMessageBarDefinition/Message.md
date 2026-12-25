@@ -3,20 +3,11 @@ type: property
 interface: IMessageBarDefinition
 member: Message
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - message
-  - imessagebardefinition
-  - bar
-  - definition
-  - string
-readonly: null
+since_version: 2022 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IMessageBarDefinition.Message
@@ -28,9 +19,6 @@ Gets or sets the message displayed on this message bar.
 ```csharp
 System.String Message {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,3 +27,7 @@ Non-empty message string
 ## Remarks
 
 This property must be set.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

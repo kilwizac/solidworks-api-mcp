@@ -3,23 +3,10 @@ type: method
 interface: ISilhouetteEdge
 member: GetStartPoint
 returns: MathPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - geometry
-related:
-  - ISilhouetteEdge.GetEndPoint
-keywords:
-  - getstartpoint
-  - isilhouetteedge
-  - silhouette
-  - edge
-  - start
-  - point
-  - math
+since_version: 2008 SP0
+categories: [drawings, geometry]
 ---
 
 # ISilhouetteEdge.GetStartPoint
@@ -31,13 +18,14 @@ Gets the start point of this silhouette edge.
 ```csharp
 MathPoint GetStartPoint()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Start point
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

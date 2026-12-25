@@ -3,26 +3,10 @@ type: method
 interface: IComplexCornerTreatmentFeatureData
 member: GetPlanarTrimMembers
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getplanartrimmembers
-  - icomplexcornertreatmentfeaturedata
-  - complex
-  - corner
-  - treatment
-  - feature
-  - data
-  - planar
-  - trim
-  - members
-  - object
-  - icornermanagementfolder
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # IComplexCornerTreatmentFeatureData.GetPlanarTrimMembers
@@ -34,14 +18,15 @@ Gets the planar trim member of this complex corner treatment feature.
 ```csharp
 System.Object GetPlanarTrimMembers()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of planar trim IStructureSystemMemberFeatureData s
+Array of planar trim IStructureSystemMemberFeatureDatas
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

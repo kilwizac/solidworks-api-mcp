@@ -3,22 +3,10 @@ type: property
 interface: ICornerReliefFeatureData
 member: CornerCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - cornercount
-  - icornerrelieffeaturedata
-  - corner
-  - relief
-  - feature
-  - data
-  - count
-  - int32
+since_version: 2022 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -31,10 +19,11 @@ Gets the number of corner objects in this corner relief feature.
 ```csharp
 System.Int32 CornerCount {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of ISMCornerReliefData objects
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

@@ -3,23 +3,11 @@ type: property
 interface: ITessellation
 member: SurfacePlaneTolerance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ITessellation.SurfacePlaneAngleTolerance
-keywords:
-  - surfaceplanetolerance
-  - itessellation
-  - tessellation
-  - surface
-  - plane
-  - tolerance
-  - double
-readonly: null
+since_version: 2001 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ITessellation.SurfacePlaneTolerance
@@ -31,13 +19,14 @@ Gets or sets the surface plane tolerance.
 ```csharp
 System.Double SurfacePlaneTolerance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Surface plane tolerance
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 

@@ -1,17 +1,41 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_PromptForMultipleFileNamesNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired when any dependent documents are missing from the file being opened.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_PromptForMultipleFileNamesNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2008 SP1",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_PromptForMultipleFileNamesNotifyEventHandler",
+ "description": "Fired when any dependent documents are missing from the file being opened.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_PromptForMultipleFileNamesNotifyEventHandler(System.Int32 openOrSave, ref System.Object suggestedFileNames, ref System.Object DocTypes, System.Int32 cause)",
+ "parameters": [
+  {
+   "name": "openOrSave",
+   "type": "System.Int32",
+   "description": "- 0 = save\n- 1 = open"
   },
-  "title": "DSldWorksEvents_PromptForMultipleFileNamesNotifyEventHandler",
-  "description": "Fired when any dependent documents are missing from the file being opened.",
-  "common_members": []
+  {
+   "name": "suggestedFileNames",
+   "type": "System.Object",
+   "description": "Array of names of the missing SOLIDWORKS documents"
+  },
+  {
+   "name": "DocTypes",
+   "type": "System.Object",
+   "description": "Types of the missing documents as defined in swDocumentTypes_e"
+  },
+  {
+   "name": "cause",
+   "type": "System.Int32",
+   "description": "Cause as defined in swPrompForFilenameCause_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "Use this event with the ISldWorks::SetMultipleFilenamesPrompt method.\n\nIf developing a C++ application, use swAppPromptForMultipleFileNameNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

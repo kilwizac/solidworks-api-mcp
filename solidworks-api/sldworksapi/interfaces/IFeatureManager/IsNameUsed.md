@@ -3,40 +3,10 @@ type: method
 interface: IFeatureManager
 member: IsNameUsed
 returns: System.Boolean
-parameters:
-  -
-    name: Type
-    type: System.Int32
-    description: Type of entity or entities whose names to check as defined by swNameType_e
-  -
-    name: Name
-    type: System.String
-    description: Name of entity
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - featuremanager
-  - design
-  - tree
-  - see
-  - also
-  - ifeaturemanager
-  - ifeatmgrview
-  - interfaces
-  - names
-  - name
-  - isnameused
-  - feature
-  - manager
-  - used
-  - type
-  - int32
-  - string
-  - boolean
+since_version: 2005 SP0
+categories: [features]
 ---
 
 # IFeatureManager.IsNameUsed
@@ -46,14 +16,9 @@ Checks to see whether the specified name is unique in the FeatureManager design 
 ## Signature
 
 ```csharp
-System.Boolean IsNameUsed( 
-   System.Int32
-Type
-,
-   System.String
-Name
-)
+System.Boolean IsNameUsed(System.Int32 Type, System.String Name)
 ```
+
 ## Parameters
 
 - `Type` (System.Int32): Type of entity or entities whose names to check as defined by swNameType_e
@@ -65,6 +30,8 @@ True if name is in use (i.e., not valid to use again); false if the name is not 
 
 ## Remarks
 
-Call this method before calling
-IBody2::Name
-to check to see if the new name specified for the selected body is valid.
+Call this method before calling IBody2::Name to check to see if the new name specified for the selected body is valid.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

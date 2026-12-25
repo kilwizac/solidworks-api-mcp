@@ -3,25 +3,11 @@ type: property
 interface: IMirrorPartFeatureData
 member: HoleWizardData
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - parts
-related: []
-keywords:
-  - holewizarddata
-  - imirrorpartfeaturedata
-  - mirror
-  - part
-  - feature
-  - data
-  - hole
-  - wizard
-  - boolean
-readonly: null
+since_version: 2014 SP0
+categories: [features, parts]
+readonly: false
 ---
 
 # IMirrorPartFeatureData.HoleWizardData
@@ -33,10 +19,11 @@ Gets or sets whether to import hole wizard data.
 ```csharp
 System.Boolean HoleWizardData {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to import hole wizard data, false to not
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

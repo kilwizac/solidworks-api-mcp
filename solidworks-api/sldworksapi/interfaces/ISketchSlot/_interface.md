@@ -1,34 +1,26 @@
 ---
 type: interface
 interface: ISketchSlot
-inherits: null
-description: Accesses a sketch slot.
-member_count: 8
 docset: sldworksapi
-categories:
-  - sketches
-common_members:
-  - CenterArcDirection
-  - CreationType
-  - GetCenterPoint
-  - GetCenterPointHandle
-  - GetSlotPoints
-  - Length
-  - LengthType
-  - Width
+deprecated: false
+since_version: unknown
+categories: [sketches]
 ---
 
 # ISketchSlot
 
 Accesses a sketch slot.
 
-## Common Members
+## Examples
 
-- `CenterArcDirection`
-- `CreationType`
-- `GetCenterPoint`
-- `GetCenterPointHandle`
-- `GetSlotPoints`
-- `Length`
-- `LengthType`
-- `Width`
+- [Insert and Resize Sketch Slot (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Resize_Sketch_Slot_Example_CSharp.htm)
+- [Insert and Resize Sketch Slot (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Resize_Sketch_Slot_Example_VBNET.htm)
+- [Insert and Resize Sketch Slot (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_and_Resize_Sketch_Slot_Example_VB.htm)
+
+## Accessors
+
+- `ISketch.GetSketchSlots`
+- `ISketch.IGetSketchSlots`
+- `ISketchManager.CreateSketchSlot`
+- `ISketchPoint.GetSketchSlot`
+- `ISketchSegment.GetSketchSlot`

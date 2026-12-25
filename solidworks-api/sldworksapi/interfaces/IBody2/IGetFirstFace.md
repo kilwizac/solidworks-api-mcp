@@ -3,32 +3,10 @@ type: method
 interface: IBody2
 member: IGetFirstFace
 returns: Face2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.EnumFaces
-  - IBody2.GetFaceCount
-  - IBody2.GetFirstFace
-  - IBody2.IDeleteBlends2
-keywords:
-  - bodies
-  - see
-  - also
-  - ibody2
-  - faces
-  - face
-  - iface2
-  - body
-  - igetfirstface
-  - body2
-  - first
-  - face2
-  - traverse
+since_version: 2001Plus SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.IGetFirstFace
@@ -40,21 +18,22 @@ Finds the first face in a body and returns the face.
 ```csharp
 Face2 IGetFirstFace()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 First face in the body
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Traverse Bodies (C++) (Traverse_Bodies_Example_CPlusPlusCLI.htm)
+- [Traverse Bodies (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_Bodies_Example_CPlusPlusCLI.htm)
 
 ## See Also
 
-- `IBody2.EnumFaces`
 - `IBody2.GetFaceCount`
 - `IBody2.GetFirstFace`
+- `IBody2.EnumFaces`
 - `IBody2.IDeleteBlends2`

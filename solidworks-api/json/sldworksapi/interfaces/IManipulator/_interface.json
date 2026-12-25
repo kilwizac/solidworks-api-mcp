@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IManipulator",
-    "inherits": null,
-    "description": "Allows access to a manipulator, which is similar to the triad or the drag arrow (also called a handle), in a SOLIDWORKS part or assembly document.",
-    "member_count": 8,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": [
-      "GetSpecificManipulator",
-      "Name",
-      "Options",
-      "Remove",
-      "Select",
-      "Selectable",
-      "Show",
-      "Visible"
-    ]
-  },
-  "title": "IManipulator",
-  "description": "Allows access to a manipulator, which is similar to the triad or the drag arrow (also called a handle), in a SOLIDWORKS part or assembly document.",
-  "common_members": [
-    "GetSpecificManipulator",
-    "Name",
-    "Options",
-    "Remove",
-    "Select",
-    "Selectable",
-    "Show",
-    "Visible"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IManipulator",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IManipulator",
+ "description": "Allows access to a manipulator, which is similar to the triad or the drag arrow (also called a handle), in a SOLIDWORKS part or assembly document.",
+ "remarks": "An add-in application must create the handler for the manipulator. See ISwManipulatorHandler2 and Manipulators for details.",
+ "examples": [
+  {
+   "title": "Insert and Use Plane with Manipulator (C#)",
+   "href": "Insert_and_Use_Plane_with_Manipulator_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert and Use Plane with Manipulator (VB.NET)",
+   "href": "Insert_and_Use_Plane_with_Manipulator_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert and Use Plane with Manipulator (VBA)",
+   "href": "Insert_and_Use_Plane_with_Manipulator_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IDragArrowManipulator",
+  "ITriadManipulator",
+  "IPlaneManipulator"
+ ],
+ "accessors": [
+  "IModelViewManager.CreateManipulator"
+ ]
 }

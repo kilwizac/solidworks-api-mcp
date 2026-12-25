@@ -3,21 +3,10 @@ type: method
 interface: IBody
 member: CreateNewSurface
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - createnewsurface
-  - ibody
-  - body
-  - create
-  - new
-  - surface
-  - object
+categories: [geometry]
 ---
 
 # IBody.CreateNewSurface
@@ -29,10 +18,3 @@ Obsolete. Superseded by IBody2::CreateNewSurface.
 ```csharp
 System.Object CreateNewSurface()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swNotifyEntityType_e
-description: Notification entity types.
-member_count: 8
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 8
+categories: [constants]
 ---
 
 # swNotifyEntityType_e

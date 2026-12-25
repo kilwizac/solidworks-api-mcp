@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swTrackingIDError_e
-description: Tracking ID errors.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swTrackingIDError_e

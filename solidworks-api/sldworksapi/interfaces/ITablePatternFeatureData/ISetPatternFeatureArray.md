@@ -3,39 +3,10 @@ type: method
 interface: ITablePatternFeatureData
 member: ISetPatternFeatureArray
 returns: void
-parameters:
-  -
-    name: FeatCount
-    type: System.Int32
-    description: Number of seed features that to use to create this table-driven pattern feature
-  -
-    name: ArrayDataIn
-    type: System.Object
-    description: in-process, unmanaged C++: Pointer to an array of seed features to use to create the table-driven pattern feature VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ITablePatternFeatureData.GetPatternFeatureCount
-  - ITablePatternFeatureData.IGetPatternFeatureArray
-  - ITablePatternFeatureData.PatternFeatureArray
-keywords:
-  - pattern
-  - seed
-  - features
-  - isetpatternfeaturearray
-  - itablepatternfeaturedata
-  - table
-  - feature
-  - data
-  - array
-  - feat
-  - count
-  - int32
-  - object
-  - void
+since_version: 2001 SP0
+categories: [features]
 ---
 
 # ITablePatternFeatureData.ISetPatternFeatureArray
@@ -45,31 +16,30 @@ Sets the seed features used to create the table-driven pattern feature.
 ## Signature
 
 ```csharp
-void ISetPatternFeatureArray( 
-   System.Int32
-FeatCount
-,
-   ref System.Object
-ArrayDataIn
-)
+void ISetPatternFeatureArray(System.Int32 FeatCount, ref System.Object ArrayDataIn)
 ```
+
 ## Parameters
 
 - `FeatCount` (System.Int32): Number of seed features that to use to create this table-driven pattern feature
-- `ArrayDataIn` (System.Object): in-process, unmanaged C++: Pointer to an array of seed features to use to create the table-driven pattern feature VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- `ArrayDataIn` (System.Object):
 
-## Return Value
+  - in-process, unmanaged C++: Pointer to an array of seed features to use to create the table-driven pattern feature
 
-Unknown.
+  VBA, VB.NET, C#, and C++/CLI: Not supported
+
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
 
 ## See Also
 
-- `ITablePatternFeatureData.GetPatternFeatureCount`
 - `ITablePatternFeatureData.IGetPatternFeatureArray`
 - `ITablePatternFeatureData.PatternFeatureArray`
+- `ITablePatternFeatureData.GetPatternFeatureCount`

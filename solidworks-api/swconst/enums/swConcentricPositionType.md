@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConcentricPositionType
-description: Misaligned concentric mate positions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swConcentricPositionType

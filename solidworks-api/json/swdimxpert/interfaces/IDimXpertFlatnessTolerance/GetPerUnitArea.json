@@ -1,0 +1,62 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertFlatnessTolerance",
+  "member": "GetPerUnitArea",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IDimXpertFlatnessTolerance.GetPerUnitArea",
+ "description": "Gets the per unit area for this flatness tolerance.",
+ "signature": "System.Boolean GetPerUnitArea(out System.Boolean Enabled, out System.Double Length, out System.Double Width, out System.Double I, out System.Double J, out System.Double K)",
+ "parameters": [
+  {
+   "name": "Enabled",
+   "type": "System.Boolean",
+   "description": "True if enabled; false otherwise"
+  },
+  {
+   "name": "Length",
+   "type": "System.Double",
+   "description": "Length of the area"
+  },
+  {
+   "name": "Width",
+   "type": "System.Double",
+   "description": "Width of the area"
+  },
+  {
+   "name": "I",
+   "type": "System.Double",
+   "description": "I component of the unit vector"
+  },
+  {
+   "name": "J",
+   "type": "System.Double",
+   "description": "J component of the unit vector"
+  },
+  {
+   "name": "K",
+   "type": "System.Double",
+   "description": "K component of the unit vector"
+  }
+ ],
+ "returns": "True if the method call was successful; false otherwise",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get DimXpert Tolerance Example (VBA)",
+   "href": "Get_DimXpert_Tolerance_Example_VB.htm"
+  },
+  {
+   "title": "Get DimXpert Tolerance Example (VB.NET)",
+   "href": "Get_DimXpert_Tolerance_Example_VBNET.htm"
+  }
+ ],
+ "related": []
+}

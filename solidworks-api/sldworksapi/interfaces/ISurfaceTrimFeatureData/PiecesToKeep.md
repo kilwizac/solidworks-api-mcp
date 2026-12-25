@@ -3,41 +3,24 @@ type: property
 interface: ISurfaceTrimFeatureData
 member: PiecesToKeep
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfaceTrimFeatureData.GetPiecesToKeepCount
-  - ISurfaceTrimFeatureData.IGetPiecesToKeep
-  - ISurfaceTrimFeatureData.ISetPiecesToKeep
-keywords:
-  - piecestokeep
-  - isurfacetrimfeaturedata
-  - surface
-  - trim
-  - feature
-  - data
-  - pieces
-  - keep
-  - object
-readonly: null
+since_version: 2001Plus SP2
+categories: [features]
+readonly: false
 ---
 
 # ISurfaceTrimFeatureData.PiecesToKeep
 
 Gets the pieces to keep for this surface trim feature.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 System.Object PiecesToKeep {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,9 +28,11 @@ Array of pieces to keep
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details.
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP2 and later
 
 ## See Also
 

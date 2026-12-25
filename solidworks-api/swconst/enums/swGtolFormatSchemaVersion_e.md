@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swGtolFormatSchemaVersion_e
-description: Gtol format schema versions.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swGtolFormatSchemaVersion_e

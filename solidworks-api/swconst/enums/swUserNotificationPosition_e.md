@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserNotificationPosition_e
-description: User notification display positions.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swUserNotificationPosition_e

@@ -3,57 +3,10 @@ type: method
 interface: ISimulationForceFeatureData
 member: SetFunctionStepValues
 returns: System.Boolean
-parameters:
-  -
-    name: F1InitialValue
-    type: System.Double
-    description: Value of the function before the step
-  -
-    name: T1StartStepTime
-    type: System.Double
-    description: Time at which the step begins
-  -
-    name: F2InitialValue
-    type: System.Double
-    description: Value of the function after the step
-  -
-    name: T2EndStepTime
-    type: System.Double
-    description: Time at which the step ends
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationForceFeatureData.ForceFunctionType
-  - ISimulationForceFeatureData.FunctionConstantValue
-  - ISimulationForceFeatureData.FunctionExpression
-  - ISimulationForceFeatureData.GetFunctionHarmonicValues
-  - ISimulationForceFeatureData.GetFunctionStepValues
-  - ISimulationForceFeatureData.SetFunctionHarmonicValues
-keywords:
-  - setfunctionstepvalues
-  - isimulationforcefeaturedata
-  - simulation
-  - force
-  - feature
-  - data
-  - function
-  - step
-  - values
-  - f1
-  - initial
-  - value
-  - double
-  - t1
-  - start
-  - time
-  - f2
-  - t2
-  - end
-  - boolean
+since_version: 2009 SP0
+categories: [documents, features]
 ---
 
 # ISimulationForceFeatureData.SetFunctionStepValues
@@ -63,20 +16,9 @@ Sets the step function, whose magnitude transitions smoothly from one value to a
 ## Signature
 
 ```csharp
-System.Boolean SetFunctionStepValues( 
-   System.Double
-F1InitialValue
-,
-   System.Double
-T1StartStepTime
-,
-   System.Double
-F2InitialValue
-,
-   System.Double
-T2EndStepTime
-)
+System.Boolean SetFunctionStepValues(System.Double F1InitialValue, System.Double T1StartStepTime, System.Double F2InitialValue, System.Double T2EndStepTime)
 ```
+
 ## Parameters
 
 - `F1InitialValue` (System.Double): Value of the function before the step
@@ -88,11 +30,15 @@ T2EndStepTime
 
 True if the operation succeeds, false if it fails
 
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
+
 ## See Also
 
-- `ISimulationForceFeatureData.ForceFunctionType`
+- `ISimulationForceFeatureData.GetFunctionStepValues`
+- `ISimulationForceFeatureData.GetFunctionHarmonicValues`
+- `ISimulationForceFeatureData.SetFunctionHarmonicValues`
 - `ISimulationForceFeatureData.FunctionConstantValue`
 - `ISimulationForceFeatureData.FunctionExpression`
-- `ISimulationForceFeatureData.GetFunctionHarmonicValues`
-- `ISimulationForceFeatureData.GetFunctionStepValues`
-- `ISimulationForceFeatureData.SetFunctionHarmonicValues`
+- `ISimulationForceFeatureData.ForceFunctionType`

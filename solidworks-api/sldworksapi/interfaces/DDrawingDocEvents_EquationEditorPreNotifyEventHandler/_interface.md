@@ -1,15 +1,28 @@
 ---
-type: interface
+type: event
 interface: DDrawingDocEvents_EquationEditorPreNotifyEventHandler
-inherits: null
-description: Notifies your application that an the equation editor has been constructed.
-member_count: 0
 docset: sldworksapi
-categories:
-  - drawings
-common_members: []
+deprecated: false
+since_version: 2007 SP4
+categories: [drawings]
 ---
 
 # DDrawingDocEvents_EquationEditorPreNotifyEventHandler
 
 Notifies your application that an the equation editor has been constructed.
+
+## Signature
+
+```csharp
+public delegate System.Int32 DDrawingDocEvents_EquationEditorPreNotifyEventHandler()
+```
+
+## Remarks
+
+The IDrawingDoc event EquationEditorPostNotify notifies your application that is being destroyed.
+
+If developing a C++ application, use swDrawingEquationEditorPreNotify to register for this notification.
+
+## Availability
+
+SOLIDWORKS 2007 SP4 and later

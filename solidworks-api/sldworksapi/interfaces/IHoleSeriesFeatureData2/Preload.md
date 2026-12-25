@@ -3,21 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData2
 member: Preload
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - preload
-  - iholeseriesfeaturedata2
-  - hole
-  - series
-  - feature
-  - data2
-  - string
+since_version: 2014 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -30,9 +19,6 @@ Gets the preload information for this hole series.
 ```csharp
 System.String Preload {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,6 +28,10 @@ Preload information
 
 The preload value is not available in the SOLIDWORKS Toolbox database.
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- IHoleSeriesFeatureData2 (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleSeriesFeatureData2)
+- [IHoleSeriesFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html)

@@ -3,26 +3,10 @@ type: property
 interface: IRefPlane
 member: CornerPoints
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IRefPlane.IGetCornerPoints
-keywords:
-  - cornerpoints
-  - irefplane
-  - ref
-  - plane
-  - corner
-  - points
-  - object
-  - reference
-  - vba
-  - vb
-  - net
+since_version: 2009 SP5
+categories: [features]
 readonly: true
 ---
 
@@ -35,19 +19,20 @@ Gets the corner points of this reference plane.
 ```csharp
 System.Object CornerPoints {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of four (4) IMathpoint objects
 
+## Availability
+
+SOLIDWORKS 2009 SP5 and later
+
 ## Examples
 
-- Get Corner Points of Reference Plane (VBA) (Get_Corner_Points_of_Reference_Plane_Example_VB.htm)
-- Get Corner Points of Reference Plane (VB.NET) (Get_Corner_Points_of_Reference_Plane_Example_VBNET.htm)
-- Get Corner Points of Reference Plane (C#) (Get_Corner_Points_of_Reference_Plane_Example_CSharp.htm)
+- [Get Corner Points of Reference Plane (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Corner_Points_of_Reference_Plane_Example_VB.htm)
+- [Get Corner Points of Reference Plane (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Corner_Points_of_Reference_Plane_Example_VBNET.htm)
+- [Get Corner Points of Reference Plane (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Corner_Points_of_Reference_Plane_Example_CSharp.htm)
 
 ## See Also
 

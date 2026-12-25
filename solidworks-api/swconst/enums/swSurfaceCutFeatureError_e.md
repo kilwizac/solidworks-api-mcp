@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSurfaceCutFeatureError_e
-description: Types of surface-cut errors.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSurfaceCutFeatureError_e

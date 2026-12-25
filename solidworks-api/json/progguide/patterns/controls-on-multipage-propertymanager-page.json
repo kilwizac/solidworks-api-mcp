@@ -1,0 +1,17 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Controls on Multipage PropertyManager Page",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Controls on Multipage PropertyManager Page",
+ "body": "All of the controls for a multipage PropertyManager page must be contained on a single page.\n\nYour add-in must simulate the appearance of multipage controls by showing and hiding the appropriate controls (the add-in must know which controls to show on each page) as the user moves from page to page. This means that your implementation of IPropertyManagerPage2Handler8 must know which page is currently in use and act accordingly within the IPropertyManagerPage2Handler8::OnNextPage and IPropertyManagerPage2Handler8::OnPreviousPage callbacks.\n\nYour add-in must not respond to the next page handler by trying to show a second page because:\n- The first page will close.\n- When the next page handler returns control to the SOLIDWORKS Design application and your code, the first page is gone and a memory error occurs.",
+ "members": [
+  "IPropertyManagerPage2Handler8",
+  "IPropertyManagerPage2Handler8.OnNextPage",
+  "IPropertyManagerPage2Handler8.OnPreviousPage"
+ ],
+ "related": []
+}

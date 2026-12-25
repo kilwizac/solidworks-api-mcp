@@ -1,0 +1,15 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Setup Project to Distribute SOLIDWORKS Add-in",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Setup Project to Distribute SOLIDWORKS Add-in",
+ "body": "## To create a Windows Installer setup project and deployment files:\n1. Create, build, save, and close a new add-in using a SOLIDWORKS API SDK template in Microsoft Visual Studio 2015, 2017, or 2019.\n2. If using:\n- Microsoft Visual Studio 2015, see Microsoft Visual Studio 2015 Installer Projects for information on creating or adding a setup project.\n- Microsoft Visual Studio 2017 or 2019, see Microsoft Visual Studio Installer Projects for information on creating or adding a setup project.\n\n## To display your add-in in the SOLIDWORKS Add-ins dialog:\n1. In Windows 7, run regedit.exe.\n2. Expand HKEY_LOCAL_MACHINE.\n3. Right-click Software, select New > Key, and type SOLIDWORKS as the new key’s name, if SOLIDWORKS does not already exist.\n4. Right-click SOLIDWORKS, select New > Key, and type AddIns as the new key’s name, if AddIns does not already exist.\n5. Right-click AddIns, select New > Key, and type {Your add-in’s GUID} as the new key’s name.\n   NOTE: You must enclose your GUID in curly braces.\n6. Right-click the GUID key, select New > DWORD Value.\n7. Type (Default).\n8. Double-click (Default) and type the value set by your add-in’s RegisterFunction function in Value data, and click OK.\n9. Right-click the GUID key, select New > String Value.\n10. Type Description.\n11. Double-click Description, type the value set by your add-in’s RegisterFunction function in Value data (e.g., “MyNewAddin description”), and click OK.\n12. Right-click the GUID key, select New > String Value.\n13. Type Title.\n14. Double-click Title, type the value set by your add-in’s RegisterFunction function in Value data (e.g., “MyNewAddin”), and click OK.",
+ "members": [],
+ "related": [
+  "Add-in Templates and Wizards"
+ ]
+}

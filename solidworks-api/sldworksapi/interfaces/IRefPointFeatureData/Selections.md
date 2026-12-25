@@ -3,26 +3,11 @@ type: property
 interface: IRefPointFeatureData
 member: Selections
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related:
-  - IRefPointFeatureData.GetSelectionsCount
-  - IRefPointFeatureData.IGetSelections
-  - IRefPointFeatureData.ISetSelections
-keywords:
-  - selections
-  - irefpointfeaturedata
-  - ref
-  - point
-  - feature
-  - data
-  - object
-readonly: null
+since_version: 2004 SP0
+categories: [features, selections]
+readonly: false
 ---
 
 # IRefPointFeatureData.Selections
@@ -34,9 +19,6 @@ Gets the entities selected to create the reference point or sets the entities to
 ```csharp
 System.Object Selections {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,13 +26,15 @@ Array of selected entities
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- IRefPointFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRefPointFeatureData)
+- [IRefPointFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRefPointFeatureData.html)
 
 ## See Also
 

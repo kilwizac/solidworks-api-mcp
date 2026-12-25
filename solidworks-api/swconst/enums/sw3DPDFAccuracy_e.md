@@ -1,12 +1,9 @@
 ---
 type: enum
 name: sw3DPDFAccuracy_e
-description: Levels of SOLIDWORKS MBD 3D PDF accuracies
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # sw3DPDFAccuracy_e

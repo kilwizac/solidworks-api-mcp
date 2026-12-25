@@ -3,29 +3,10 @@ type: property
 interface: IBrokenOutSectionFeatureData
 member: SketchSegment
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related:
-  - IBrokenOutSectionFeatureData.GetSketchSegmentCount
-keywords:
-  - sketchsegment
-  - ibrokenoutsectionfeaturedata
-  - broken
-  - out
-  - section
-  - feature
-  - data
-  - sketch
-  - segment
-  - object
-  - vba
-  - vb
-  - net
+since_version: 2012 SP0
+categories: [features, sketches]
 readonly: true
 ---
 
@@ -38,27 +19,26 @@ Gets the sketch segments that form the border of this broken-out section feature
 ```csharp
 System.Object SketchSegment {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of ISketchSegment s
+Array of ISketchSegments
 
 ## Remarks
 
 To get the sketch segments that form the border of this broken-out section feature:
-Set the property
-IBrokenOutSectionFeatureData::EditSketch
-to true.
-Call this property.
+1. Set the property IBrokenOutSectionFeatureData::EditSketch to true.
+2. Call this property.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- Get Broken-Out Section Feature Data (VBA) (Get_Broken_Out_Section_Feature_Data_Example_VB.htm)
-- Get Broken-Out Section Feature Data (VB.NET) (Get_Broken_Out_Section_Feature_Data_Example_VBNET.htm)
-- Get Broken-Out Section Feature Data (C#) (Get_Broken_Out_Section_Feature_Data_Example_CSharp.htm)
+- [Get Broken-Out Section Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Broken_Out_Section_Feature_Data_Example_VB.htm)
+- [Get Broken-Out Section Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Broken_Out_Section_Feature_Data_Example_VBNET.htm)
+- [Get Broken-Out Section Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Broken_Out_Section_Feature_Data_Example_CSharp.htm)
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDimensionDrivenState_e
-description: Driven or driving state of dimensions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swDimensionDrivenState_e

@@ -3,26 +3,10 @@ type: method
 interface: IModelDoc2
 member: GetCurrentCoordinateSystemName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IModelDoc2.InsertCoordinateSystem
-  - IModelDocExtension.GetCoordinateSystemTransformByName
-keywords:
-  - coordinate
-  - name
-  - getcurrentcoordinatesystemname
-  - imodeldoc2
-  - model
-  - doc2
-  - current
-  - string
+since_version: 2001Plus SP0
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.GetCurrentCoordinateSystemName
@@ -34,13 +18,14 @@ Gets the name of the current coordinate system or an empty string for the defaul
 ```csharp
 System.String GetCurrentCoordinateSystemName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of the current coordinate system
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

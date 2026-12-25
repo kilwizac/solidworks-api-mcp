@@ -3,40 +3,10 @@ type: method
 interface: IFeatureManager
 member: CreateFormTool2
 returns: Feature
-parameters:
-  -
-    name: OriginX
-    type: System.Double
-    description: x coordinate of insertion point
-  -
-    name: OriginY
-    type: System.Double
-    description: y coordinate of insertion point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - forming
-  - tools
-  - feature
-  - see
-  - also
-  - ifeature
-  - createformtool2
-  - ifeaturemanager
-  - manager
-  - create
-  - form
-  - tool2
-  - origin
-  - double
-  - tool
-  - vba
-  - vb
-  - net
+since_version: 2013 SP0
+categories: [features]
 ---
 
 # IFeatureManager.CreateFormTool2
@@ -46,14 +16,9 @@ Creates a forming tool feature with the specified point of insertion in a sheet 
 ## Signature
 
 ```csharp
-Feature CreateFormTool2( 
-   System.Double
-OriginX
-,
-   System.Double
-OriginY
-)
+Feature CreateFormTool2(System.Double OriginX, System.Double OriginY)
 ```
+
 ## Parameters
 
 - `OriginX` (System.Double): x coordinate of insertion point
@@ -65,17 +30,18 @@ IFeature
 
 ## Remarks
 
-Before calling this method, call
-IModelDocExtension::SelectByID2
-:
-with Append = True and Mark = 1 to select the stopping face.
-(optional) one or more times with Append = True and Mark = 2 to select the faces to remove.
-To insert a forming tool from the Design Library, call
-IFeatureManager::InsertFormToolFeature
-.
+Before calling this method, call IModelDocExtension::SelectByID2:
+1. with Append = True and Mark = 1 to select the stopping face.
+2. (optional) one or more times with Append = True and Mark = 2 to select the faces to remove.
+
+To insert a forming tool from the Design Library, call IFeatureManager::InsertFormToolFeature.
+
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
 
 ## Examples
 
-- Create Forming Tool (VBA) (Create_Forming_Tool_Example_VB.htm)
-- Create Forming Tool (VB.NET) (Create_Forming_Tool_Example_VBNET.htm)
-- Create Forming Tool (C#) (Create_Forming_Tool_Example_CSharp.htm)
+- [Create Forming Tool (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Forming_Tool_Example_VB.htm)
+- [Create Forming Tool (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Forming_Tool_Example_VBNET.htm)
+- [Create Forming Tool (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Forming_Tool_Example_CSharp.htm)

@@ -3,35 +3,11 @@ type: property
 interface: IMBD3DPdfData
 member: CreateAttachSTEP242
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IModelDocExtension.PublishSTEP242File
-keywords:
-  - step
-  - files
-  - 242
-  - export
-  - solidworks
-  - mbd
-  - 3d
-  - pdf
-  - createattachstep242
-  - imbd3dpdfdata
-  - imbd3
-  - data
-  - create
-  - attach
-  - step242
-  - boolean
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2017 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IMBD3DPdfData.CreateAttachSTEP242
@@ -43,19 +19,20 @@ Gets or sets whether to export SOLIDWORKS parts and assemblies to STEP 242 forma
 ```csharp
 System.Boolean CreateAttachSTEP242 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to export SOLIDWORKS parts and assemblies to STEP 242 format and attach the STEP 242 file to SOLIDWORKS MBD 3D PDF, false to not
 
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
+
 ## Examples
 
-- Attach Files to MBD 3D PDF (C#) (Attach_Files_to_MBD_3D_PDF_Example_CSharp.htm)
-- Attach Files to MBD 3D PDF (VB.NET) (Attach_Files_to_MBD_3D_PDF_Example_VBNET.htm)
-- Attach Files to MBD 3D PDF (VBA) (Attach_Files_to_MBD_3D_PDF_Example_VB.htm)
+- [Attach Files to MBD 3D PDF (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Attach_Files_to_MBD_3D_PDF_Example_CSharp.htm)
+- [Attach Files to MBD 3D PDF (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Attach_Files_to_MBD_3D_PDF_Example_VBNET.htm)
+- [Attach Files to MBD 3D PDF (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Attach_Files_to_MBD_3D_PDF_Example_VB.htm)
 
 ## See Also
 

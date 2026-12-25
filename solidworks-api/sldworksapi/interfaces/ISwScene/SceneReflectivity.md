@@ -3,21 +3,11 @@ type: property
 interface: ISwScene
 member: SceneReflectivity
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scenereflectivity
-  - iswscene
-  - sw
-  - scene
-  - reflectivity
-  - double
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISwScene.SceneReflectivity
@@ -29,9 +19,6 @@ Gets or sets the amount of reflectivity provided by the high dynamic range imagi
 ```csharp
 System.Double SceneReflectivity {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -40,3 +27,7 @@ Reflectivity
 ## Remarks
 
 This property is valid only when a ray-trace rendering engine is activated.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

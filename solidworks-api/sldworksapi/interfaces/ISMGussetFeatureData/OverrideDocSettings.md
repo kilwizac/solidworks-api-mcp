@@ -3,27 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: OverrideDocSettings
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISMGussetFeatureData.ShowCenter
-  - ISMGussetFeatureData.ShowProfile
-keywords:
-  - overridedocsettings
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - override
-  - doc
-  - settings
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMGussetFeatureData.OverrideDocSettings
@@ -35,17 +19,18 @@ Gets or sets whether to override the document flat pattern properties.
 ```csharp
 System.Boolean OverrideDocSettings {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to override the document flat pattern settings, false to not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData.html)
 
 ## See Also
 

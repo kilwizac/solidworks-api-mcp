@@ -3,24 +3,11 @@ type: property
 interface: ICircularPatternFeatureData
 member: InstancesToVary
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - instancestovary
-  - icircularpatternfeaturedata
-  - circular
-  - pattern
-  - feature
-  - data
-  - instances
-  - vary
-  - boolean
-readonly: null
+since_version: 2021 SP0
+categories: [features]
+readonly: false
 ---
 
 # ICircularPatternFeatureData.InstancesToVary
@@ -32,9 +19,6 @@ Gets or sets whether to vary the spacing of pattern instances in this circular p
 ```csharp
 System.Boolean InstancesToVary {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,25 +27,18 @@ True to vary the spacing of pattern instances, false to not
 ## Remarks
 
 This property is valid only when editing the circular pattern feature. You cannot set this property during creation of the feature.
+
 To vary instances in a circular pattern feature:
-Call
-IFeature::GetDefinition
-.
-Call
-ICircularPatternFeatureData::AccessSelections
-.
-Set this property to true.
-Call
-IFeature::ModifyDefinition
-.
-Call ICircularPatternFeatureData::AccessSelections.
-Call
-ICircularPatternFeatureData::GetInstanceToVaryOptions
-.
-Modify
-IInstanceToVaryOptions
-properties.
-Call
-ICircularPatternFeatureData::SetInstanceToVaryOptions
-.
-Call IFeature::ModifyDefinition.
+1. Call IFeature::GetDefinition.
+2. Call ICircularPatternFeatureData::AccessSelections.
+3. Set this property to true.
+4. Call IFeature::ModifyDefinition.
+5. Call ICircularPatternFeatureData::AccessSelections.
+6. Call ICircularPatternFeatureData::GetInstanceToVaryOptions.
+7. Modify IInstanceToVaryOptions properties.
+8. Call ICircularPatternFeatureData::SetInstanceToVaryOptions.
+9. Call IFeature::ModifyDefinition.
+
+## Availability
+
+SOLIDWORKS 2021 SP0 and later

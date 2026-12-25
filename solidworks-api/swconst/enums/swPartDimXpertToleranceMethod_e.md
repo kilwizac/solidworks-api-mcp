@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPartDimXpertToleranceMethod_e
-description: DimXpert tolerance methods.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swPartDimXpertToleranceMethod_e

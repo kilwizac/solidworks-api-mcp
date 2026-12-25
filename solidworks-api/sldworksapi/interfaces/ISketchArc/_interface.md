@@ -1,34 +1,29 @@
 ---
 type: interface
 interface: ISketchArc
-inherits: null
-description: Provides access to properties and methods for sketched arc entities.
-member_count: 18
 docset: sldworksapi
-categories:
-  - sketches
-common_members:
-  - GetCenterPoint
-  - GetCenterPoint2
-  - GetEndPoint
-  - GetEndPoint2
-  - GetNormalVector
-  - GetRadius
-  - GetRotationDir
-  - GetStartPoint
+deprecated: false
+since_version: unknown
+categories: [sketches]
 ---
 
 # ISketchArc
 
 Provides access to properties and methods for sketched arc entities.
 
-## Common Members
+## Examples
 
-- `GetCenterPoint`
-- `GetCenterPoint2`
-- `GetEndPoint`
-- `GetEndPoint2`
-- `GetNormalVector`
-- `GetRadius`
-- `GetRotationDir`
-- `GetStartPoint`
+- [Get Sketch Arc Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Arc_Data_Example_VB.htm)
+- [Get Sketch Arc Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Arc_Data_Example_VBNET.htm)
+- [Get Sketch Arc Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Sketch_Arc_Data_Example_CSharp.htm)
+
+## See Also
+
+- `IModelDoc2.SketchArc`
+
+## Accessors
+
+- `IRackPinionMateFeatureData.EntitiesToMate`
+- `ISketchManager.CreateArc`
+- `ISketchManager.PerimeterCircle`
+- `ISweepFeatureData.GuideCurves`

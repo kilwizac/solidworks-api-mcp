@@ -3,26 +3,11 @@ type: property
 interface: ITaperedTapElementData
 member: UseStandardDepth
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IAdvancedHoleElementData.OffsetReverseDirection
-keywords:
-  - usestandarddepth
-  - itaperedtapelementdata
-  - tapered
-  - tap
-  - element
-  - data
-  - use
-  - standard
-  - depth
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # ITaperedTapElementData.UseStandardDepth
@@ -34,22 +19,20 @@ Gets or sets whether to use the standard offset distance for the end condition o
 ```csharp
 System.Boolean UseStandardDepth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to use the standard offset distance, false to not (see Remarks )
+True to use the standard offset distance, false to not (see Remarks)
 
 ## Remarks
 
-This property is valid only if
-IAdvancedHoleFeatureData::UseBaselineDimensions
-is set to true.
-If this property is set to false, then use
-IAdvancedHoleElementData::OffsetDistance
-to set the custom offset distance.
+This property is valid only if IAdvancedHoleFeatureData::UseBaselineDimensions is set to true.
+
+If this property is set to false, then use IAdvancedHoleElementData::OffsetDistance to set the custom offset distance.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## See Also
 

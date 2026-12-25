@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMoveCopyBodyFeatureTransformType_e
-description: Move/copy body transform types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMoveCopyBodyFeatureTransformType_e

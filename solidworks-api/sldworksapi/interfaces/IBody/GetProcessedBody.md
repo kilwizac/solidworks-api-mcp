@@ -3,19 +3,10 @@ type: method
 interface: IBody
 member: GetProcessedBody
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - getprocessedbody
-  - ibody
-  - body
-  - processed
-  - object
+categories: [geometry]
 ---
 
 # IBody.GetProcessedBody
@@ -27,10 +18,3 @@ Obsolete. Superseded by IBody2::GetProcessedBody2.
 ```csharp
 System.Object GetProcessedBody()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,35 +3,10 @@ type: method
 interface: ISplineParamData
 member: SetKnotPoints
 returns: System.Boolean
-parameters:
-  -
-    name: KnotPoints
-    type: System.Object
-    description: Array of doubles between 0 and 1, inclusive
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISketchSpline.ModifyKnot
-  - ISplineParamData.GetKnotPoints
-  - ISplineParamData.IGetKnotPoints
-  - ISplineParamData.KnotPointsCount
-keywords:
-  - setknotpoints
-  - isplineparamdata
-  - spline
-  - param
-  - data
-  - knot
-  - points
-  - object
-  - boolean
-  - parameters
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [documents]
 ---
 
 # ISplineParamData.SetKnotPoints
@@ -41,11 +16,9 @@ Sets the knot vector for a spline.
 ## Signature
 
 ```csharp
-System.Boolean SetKnotPoints( 
-   System.Object
-KnotPoints
-)
+System.Boolean SetKnotPoints(System.Object KnotPoints)
 ```
+
 ## Parameters
 
 - `KnotPoints` (System.Object): Array of doubles between 0 and 1, inclusive
@@ -56,19 +29,21 @@ True if successful, false if not
 
 ## Remarks
 
-Together with
-control points
-knots determine the shape and smoothness of a spline. The knot vector divides the parametric space into intervals or knot spans. These intervals may be uniform or non-uniform. Each interval governs a different control point.
+Together with control points knots determine the shape and smoothness of a spline. The knot vector divides the parametric space into intervals or knot spans. These intervals may be uniform or non-uniform. Each interval governs a different control point.
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## Examples
 
-- Get Spline's Parameters (C#) (Get_Spline's_Parameters_Example_CSharp.htm)
-- Get Spline's Parameters (VB.NET) (Get_Spline's_Parameters_Example_VBNET.htm)
-- Get Spline's Parameters (VBA) (Get_Spline's_Parameters_Example_VB.htm)
+- [Get Spline's Parameters (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Spline's_Parameters_Example_CSharp.htm)
+- [Get Spline's Parameters (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Spline's_Parameters_Example_VBNET.htm)
+- [Get Spline's Parameters (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Spline's_Parameters_Example_VB.htm)
 
 ## See Also
 
-- `ISketchSpline.ModifyKnot`
 - `ISplineParamData.GetKnotPoints`
 - `ISplineParamData.IGetKnotPoints`
 - `ISplineParamData.KnotPointsCount`
+- `ISketchSpline.ModifyKnot`

@@ -1,31 +1,21 @@
 ---
 type: interface
 interface: IEnumFaces2
-inherits: null
-description: Allows access to a
-faces
-enumeration.
-member_count: 4
 docset: sldworksapi
-categories:
-  - core
-  - geometry
-common_members:
-  - Clone
-  - Next
-  - Reset
-  - Skip
+deprecated: false
+since_version: unknown
+categories: [core, geometry]
 ---
 
 # IEnumFaces2
 
-Allows access to a
-faces
-enumeration.
+Allows access to a faces enumeration.
 
-## Common Members
+## Remarks
 
-- `Clone`
-- `Next`
-- `Reset`
-- `Skip`
+For use in in-process DLLs only.
+
+## Accessors
+
+- `IBody2.EnumFaces`
+- `IEnumFaces2.Clone`

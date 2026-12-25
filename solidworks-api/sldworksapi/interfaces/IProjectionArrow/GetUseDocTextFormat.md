@@ -3,30 +3,10 @@ type: method
 interface: IProjectionArrow
 member: GetUseDocTextFormat
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related:
-  - IProjectionArrow.GetTextFormat
-  - IProjectionArrow.IGetTextFormat
-keywords:
-  - getusedoctextformat
-  - iprojectionarrow
-  - projection
-  - arrow
-  - use
-  - doc
-  - text
-  - format
-  - boolean
-  - projected
-  - view
-  - vb
-  - net
-  - vba
+since_version: 2001 SP0
+categories: [drawings]
 ---
 
 # IProjectionArrow.GetUseDocTextFormat
@@ -38,19 +18,20 @@ Gets whether the document default auxiliary text format is being used.
 ```csharp
 System.Boolean GetUseDocTextFormat()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the documents auxiliary text formatting is used, false if not
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- Get Arrow in Projected View (C#) (Get_Arrow_in_Projected_View_Example_CSharp.htm)
-- Get Arrow in Projected View (VB.NET) (Get_Arrow_in_Projected_View_Example_VBNET.htm)
-- Get Arrow in Projected View (VBA) (Get_Arrow_in_Projected_View_Example_VB.htm)
+- [Get Arrow in Projected View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Arrow_in_Projected_View_Example_CSharp.htm)
+- [Get Arrow in Projected View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Arrow_in_Projected_View_Example_VBNET.htm)
+- [Get Arrow in Projected View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Arrow_in_Projected_View_Example_VB.htm)
 
 ## See Also
 

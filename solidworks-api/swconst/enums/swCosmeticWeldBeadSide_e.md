@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCosmeticWeldBeadSide_e
-description: Cosmetic weld bead options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCosmeticWeldBeadSide_e

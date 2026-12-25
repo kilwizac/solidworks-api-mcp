@@ -1,39 +1,12 @@
 ---
-type: property
+type: method
 interface: IPropertyManagerPageListbox
 member: IAddItems
 returns: void
-parameters:
-  -
-    name: TextCount
-    type: System.Int16
-    description: Number of items to add to the listbox
-  -
-    name: Texts
-    type: System.String
-    description: in-process, unmanaged C++: Pointer to an array of strings of items of size TextCount VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IPropertyManagerPageListbox.AddItems
-keywords:
-  - iadditems
-  - ipropertymanagerpagelistbox
-  - manager
-  - page
-  - listbox
-  - add
-  - items
-  - text
-  - count
-  - int16
-  - texts
-  - string
-  - void
-readonly: null
+since_version: 2001Plus SP0
+categories: [ui]
 ---
 
 # IPropertyManagerPageListbox.IAddItems
@@ -43,22 +16,22 @@ Adds items to the attached drop-down list for this list box.
 ## Signature
 
 ```csharp
-void IAddItems( 
-   System.Int16
-TextCount
-,
-   ref System.String
-Texts
-)
+void IAddItems(System.Int16 TextCount, ref System.String Texts)
 ```
+
 ## Parameters
 
 - `TextCount` (System.Int16): Number of items to add to the listbox
-- `Texts` (System.String): in-process, unmanaged C++: Pointer to an array of strings of items of size TextCount VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- `Texts` (System.String):
 
-## Return Value
+  - in-process, unmanaged C++: Pointer to an array of strings of items of size TextCount
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
 
-Unknown.
+  See In-process Methods for details about this type of method.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

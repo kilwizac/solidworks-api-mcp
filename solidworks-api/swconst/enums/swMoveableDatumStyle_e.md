@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMoveableDatumStyle_e
-description: Moveable datum target symbol styles.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMoveableDatumStyle_e

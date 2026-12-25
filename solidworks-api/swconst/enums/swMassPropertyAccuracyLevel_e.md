@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMassPropertyAccuracyLevel_e
-description: Mass property accuracy level options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swMassPropertyAccuracyLevel_e

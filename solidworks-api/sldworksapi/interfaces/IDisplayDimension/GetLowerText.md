@@ -3,33 +3,10 @@ type: method
 interface: IDisplayDimension
 member: GetLowerText
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.GetText
-  - IDisplayDimension.SetLowerText
-  - IDisplayDimension.SetText
-  - IModelDocExtension.EditDimensionProperties
-  - IModelDocExtension.IEditDimensionProperties
-keywords:
-  - display
-  - dimensions
-  - see
-  - also
-  - idisplaydimension
-  - text
-  - getlowertext
-  - dimension
-  - lower
-  - string
-  - chamfer
-  - vb
-  - net
-  - vba
+since_version: 2014 SP0
+categories: [dimensions]
 ---
 
 # IDisplayDimension.GetLowerText
@@ -41,24 +18,25 @@ Gets the text below the dimension line in a display dimension.
 ```csharp
 System.String GetLowerText()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Text below the dimension line
 
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
+
 ## Examples
 
-- Get Chamfer Display Dimension (C#) (Get_Chamfer_Display_Dimension_Example_CSharp.htm)
-- Get Chamfer Display Dimension (VB.NET) (Get_Chamfer_Display_Dimension_Example_VBNET.htm)
-- Get Chamfer Display Dimension (VBA) (Get_Chamfer_Display_Dimension_Example_VB.htm)
+- [Get Chamfer Display Dimension (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Display_Dimension_Example_CSharp.htm)
+- [Get Chamfer Display Dimension (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Display_Dimension_Example_VBNET.htm)
+- [Get Chamfer Display Dimension (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Chamfer_Display_Dimension_Example_VB.htm)
 
 ## See Also
 
-- `IDisplayDimension.GetText`
 - `IDisplayDimension.SetLowerText`
-- `IDisplayDimension.SetText`
 - `IModelDocExtension.EditDimensionProperties`
 - `IModelDocExtension.IEditDimensionProperties`
+- `IDisplayDimension.GetText`
+- `IDisplayDimension.SetText`

@@ -3,31 +3,10 @@ type: method
 interface: IDesignTable
 member: IsActive
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - IDesignTable.EditFeature
-  - IDesignTable.EditTable2
-  - IDesignTable.Updatable
-  - IDesignTable.UpdateFeature
-  - IDesignTable.UpdateModel
-  - IDesignTable.UpdateTable
-keywords:
-  - isactive
-  - idesigntable
-  - design
-  - table
-  - active
-  - boolean
-  - save
-  - microsoft
-  - excel
-  - file
-  - vba
+since_version: 2005 SP1
+categories: [documents]
 ---
 
 # IDesignTable.IsActive
@@ -39,23 +18,24 @@ Gets whether the design table is currently being edited.
 ```csharp
 System.Boolean IsActive()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True If design table is currently being edited, false if not
 
+## Availability
+
+SOLIDWORKS 2005 SP1 and later
+
 ## Examples
 
-- Save Design Table as Microsoft Excel File (VBA) (Save_Design_Table_as_Microsoft_Excel_File_Example_VB.htm)
+- [Save Design Table as Microsoft Excel File (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Save_Design_Table_as_Microsoft_Excel_File_Example_VB.htm)
 
 ## See Also
 
 - `IDesignTable.EditFeature`
 - `IDesignTable.EditTable2`
-- `IDesignTable.Updatable`
 - `IDesignTable.UpdateFeature`
 - `IDesignTable.UpdateModel`
 - `IDesignTable.UpdateTable`
+- `IDesignTable.Updatable`

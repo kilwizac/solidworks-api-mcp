@@ -1,35 +1,24 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISlotMateFeatureData",
-    "member": "Distance",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "assemblies",
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "distance",
-      "islotmatefeaturedata",
-      "slot",
-      "mate",
-      "feature",
-      "data",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "ISlotMateFeatureData.Distance",
-  "description": "Gets or sets the distance from the end of the slot where to place the component axis in this slot mate.",
-  "signature": "System.Double Distance {get; set;}",
-  "parameters": [],
-  "returns": "Distance from the end of the slot",
-  "remarks": "This property is valid only if\nISlotMateFeatureData::Constraint\nis set to\nswSlotMateConstraintOptions_e\n.swSlotMateConstraintOption_Distance.\nTo change the endpoint from which the distance is measured, set\nISlotMateFeatureData::FlipDirection\nto true.",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISlotMateFeatureData",
+  "member": "Distance",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2019 SP0",
+  "categories": [
+   "assemblies",
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "ISlotMateFeatureData.Distance",
+ "description": "Gets or sets the distance from the end of the slot where to place the component axis in this slot mate.",
+ "signature": "System.Double Distance {get; set;}",
+ "parameters": [],
+ "returns": "Distance from the end of the slot",
+ "remarks": "This property is valid only if ISlotMateFeatureData::Constraint is set to swSlotMateConstraintOptions_e.swSlotMateConstraintOption_Distance.\n\nTo change the endpoint from which the distance is measured, set ISlotMateFeatureData::FlipDirection to true.",
+ "examples": [],
+ "related": []
 }

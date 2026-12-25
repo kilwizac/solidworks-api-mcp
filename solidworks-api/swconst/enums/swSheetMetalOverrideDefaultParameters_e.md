@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSheetMetalOverrideDefaultParameters_e
-description: Types of default parameters to override in a sheet metal feature in a multibody sheet metal part.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSheetMetalOverrideDefaultParameters_e

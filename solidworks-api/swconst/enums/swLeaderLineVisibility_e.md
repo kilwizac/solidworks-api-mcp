@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swLeaderLineVisibility_e
-description: Visibility of leader lines.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swLeaderLineVisibility_e

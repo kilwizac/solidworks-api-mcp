@@ -3,27 +3,11 @@ type: property
 interface: IMiterFlangeFeatureData
 member: ReliefWidth
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IMiterFlangeFeatureData.ReliefType
-  - IMiterFlangeFeatureData.UseDefaultBendRelief
-keywords:
-  - reliefs
-  - reliefwidth
-  - imiterflangefeaturedata
-  - miter
-  - flange
-  - feature
-  - data
-  - relief
-  - width
-  - double
-readonly: null
+since_version: 2001Plus SP1
+categories: [features]
+readonly: false
 ---
 
 # IMiterFlangeFeatureData.ReliefWidth
@@ -35,9 +19,6 @@ Gets or sets the relief width for this miter flange.
 ```csharp
 System.Double ReliefWidth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,15 +26,11 @@ Relief width for this miter flange
 
 ## Remarks
 
-SOLIDWORKS uses this property with
-IMiterFlangeFeatureData::ReliefDepth
-only if
-IMiterMiterFlangeFeatureData::UseReliefRatio
-is false. If
-IMiterMiterFlangeFeatureData::UseReliefRatio
-is True, then SOLIDWORKS uses
-IMiterMiterFlangeFeatureData::ReliefRatio
-.
+SOLIDWORKS uses this property with IMiterFlangeFeatureData::ReliefDepth only if IMiterMiterFlangeFeatureData::UseReliefRatio is false. If IMiterMiterFlangeFeatureData::UseReliefRatio is True, then SOLIDWORKS uses IMiterMiterFlangeFeatureData::ReliefRatio.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP1 and later
 
 ## See Also
 

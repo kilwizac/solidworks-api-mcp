@@ -1,0 +1,43 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IPropertyManagerPage2Handler7",
+  "member": "OnSubmitSelection",
+  "returns": "System.Boolean",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "selections"
+  ]
+ },
+ "title": "IPropertyManagerPage2Handler7.OnSubmitSelection",
+ "description": "Obsoleted. Superseded by IPropertyManagerPage2Handler8::OnSubmitSelection.",
+ "signature": "System.Boolean OnSubmitSelection(System.Int32 Id, System.Object Selection, System.Int32 SelType, out System.String ItemText)",
+ "parameters": [
+  {
+   "name": "Id",
+   "type": "System.Int32",
+   "description": "ID of the active selection box, where this selection is being made"
+  },
+  {
+   "name": "Selection",
+   "type": "System.Object",
+   "description": "Object being selected"
+  },
+  {
+   "name": "SelType",
+   "type": "System.Int32",
+   "description": "Entity type of the selection as defined in swSelectType_e"
+  },
+  {
+   "name": "ItemText",
+   "type": "System.String",
+   "description": "Item for selection list box (see Remarks)"
+  }
+ ],
+ "returns": "True if the selection is accepted, false if the selection is rejected",
+ "remarks": "If writing a macro, you must set this method to true for the user to select something. If this method is not set to true, then the user cannot select anything. This method is set to false by default.\n\nThis method is called by SOLIDWORKS when an add-in has a PropertyManager page displayed and a selection is made that passes the selection filter criteria set up for a selection list box. The add-in can then:\n- Take the Dispatch pointer and the selection type.\n- QueryInterface the Dispatch pointer to get the specific interface.\n- Use APIs of that interface to determine if the selection should be allowed or not.\n  - If the selection is accepted, return True, and processing will continue normally.\n    - or -\n  - If the selection is rejected, return false, and SOLIDWORKS will not accept the selection, just as if the selection did not pass the selection filter criteria of the selection list box.\n\nThe add-in should not Release() the Dispatch pointer. SOLIDWORKS will Release() the Dispatch pointer upon return from this method.\n\nThe method is called during the process of SOLIDWORKS selection. It is neither a pre-notification nor post-notification. The add-in should not be taking any action that might affect the model or the selection list. The add-in should only be querying information and then returning true/VARIANT_TRUE or false/VARIANT_FALSE.\n\nItemText is returned to SOLIDWORKS and stored on the selected object and can be used by your PropertyManager page selection list boxes for the life of that selection.",
+ "examples": [],
+ "related": []
+}

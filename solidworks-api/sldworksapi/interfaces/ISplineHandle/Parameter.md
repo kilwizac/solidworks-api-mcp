@@ -3,19 +3,10 @@ type: property
 interface: ISplineHandle
 member: Parameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - parameter
-  - isplinehandle
-  - spline
-  - handle
-  - double
+since_version: 2007 SP0
+categories: [sketches]
 readonly: true
 ---
 
@@ -28,9 +19,6 @@ Gets value in the parameter space of the curve underlying the spline handle.
 ```csharp
 System.Double Parameter {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -38,5 +26,8 @@ Value in the parameter space of the curve underlying the spline handle
 
 ## Remarks
 
-There is no user-interface equivalent for this property as it is typically only useful for API client
-code.
+There is no user-interface equivalent for this property as it is typically only useful for API client code.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

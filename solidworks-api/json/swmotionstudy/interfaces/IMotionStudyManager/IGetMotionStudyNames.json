@@ -1,0 +1,34 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMotionStudyManager",
+  "member": "IGetMotionStudyNames",
+  "returns": "System.String",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "2008 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IMotionStudyManager.IGetMotionStudyNames",
+ "description": "Gets the names of the studies for this model.",
+ "signature": "System.String IGetMotionStudyNames(System.Int32 Count)",
+ "parameters": [
+  {
+   "name": "Count",
+   "type": "System.Int32",
+   "description": "Number of studies for this model"
+  }
+ ],
+ "returns": "Names of the studies for this model",
+ "remarks": "This method gets the names of both SOLIDWORKS Simulation and SOLIDWORKS Motion studies. Use IMotionStudy::StudyType to ensure that a given study is a motion study before using other Motion APIs.\n\nBefore calling this method, call IMotionStudyManager::GetMotionStudyCount to get the size of Count.",
+ "examples": [],
+ "related": [
+  "IMotionStudyManager.GetMotionStudyNames",
+  "IMotionStudyManager.GetMotionStudy",
+  "IMotionStudyManager.DeleteMotionStudy",
+  "IMotionStudyManager.CreateMotionStudy",
+  "IMotionStudyManager.ActivateMotionStudy"
+ ]
+}

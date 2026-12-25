@@ -3,44 +3,10 @@ type: method
 interface: IFeature
 member: SetTexture
 returns: System.Boolean
-parameters:
-  -
-    name: BAllConfig
-    type: System.Boolean
-    description: True to apply texture to this feature all configurations, false to apply texture to this feature in the configuration specified in config_name only
-  -
-    name: Config_name
-    type: System.String
-    description: Name of configuration
-  -
-    name: TextureIn
-    type: Texture
-    description: Pointer to the ITexture object
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.GetTexture
-  - IFeature.RemoveTexture
-  - IFeature.RemoveTextureByDisplayState
-  - IFeature.SetTextureByDisplayState
-  - IModelDocExtension.CreateTexture
-keywords:
-  - texture
-  - see
-  - also
-  - itexture
-  - features
-  - feature
-  - ifeature
-  - settexture
-  - all
-  - config
-  - boolean
-  - name
-  - string
+since_version: 2005 SP0
+categories: [features]
 ---
 
 # IFeature.SetTexture
@@ -50,17 +16,9 @@ Applies texture to this feature in either all configurations or only the specifi
 ## Signature
 
 ```csharp
-System.Boolean SetTexture( 
-   System.Boolean
-BAllConfig
-,
-   System.String
-Config_name
-,
-   Texture
-TextureIn
-)
+System.Boolean SetTexture(System.Boolean BAllConfig, System.String Config_name, Texture TextureIn)
 ```
+
 ## Parameters
 
 - `BAllConfig` (System.Boolean): True to apply texture to this feature all configurations, false to apply texture to this feature in the configuration specified in config_name only
@@ -71,10 +29,14 @@ TextureIn
 
 True if texture is applied, false if not
 
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
+
 ## See Also
 
 - `IFeature.GetTexture`
 - `IFeature.RemoveTexture`
-- `IFeature.RemoveTextureByDisplayState`
-- `IFeature.SetTextureByDisplayState`
 - `IModelDocExtension.CreateTexture`
+- `IFeature.SetTextureByDisplayState`
+- `IFeature.RemoveTextureByDisplayState`

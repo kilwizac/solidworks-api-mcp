@@ -3,29 +3,11 @@ type: property
 interface: ICurveDrivenPatternFeatureData
 member: PatternFaceArray
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - ICurveDrivenPatternFeatureData.GetPatternFaceCount
-  - ICurveDrivenPatternFeatureData.IGetPatternFaceArray
-  - ICurveDrivenPatternFeatureData.ISetPatternFaceArray
-keywords:
-  - patternfacearray
-  - icurvedrivenpatternfeaturedata
-  - curve
-  - driven
-  - pattern
-  - feature
-  - data
-  - face
-  - array
-  - object
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # ICurveDrivenPatternFeatureData.PatternFaceArray
@@ -37,9 +19,6 @@ Gets or sets the list of faces to include in this curve-driven pattern feature.
 ```csharp
 System.Object PatternFaceArray {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -47,12 +26,13 @@ Array of pattern faces
 
 ## Remarks
 
-This property is valid only if
-ICurveDrivenPatternFeatureData::BodyPattern
-is false.
-See
-Accessing Selections that Define Features
-for additional details on using this property.
+This property is valid only if ICurveDrivenPatternFeatureData::BodyPattern is false.
+
+See Accessing Selections that Define Features for additional details on using this property.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

@@ -1,34 +1,23 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISwScene",
-    "member": "BackgroundBrightness",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [],
-    "keywords": [
-      "backgroundbrightness",
-      "iswscene",
-      "sw",
-      "scene",
-      "background",
-      "brightness",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "ISwScene.BackgroundBrightness",
-  "description": "Gets or sets the brightness of the background.",
-  "signature": "System.Double BackgroundBrightness {get; set;}",
-  "parameters": [],
-  "returns": "Brightness",
-  "remarks": "This property is valid only when:\na ray-trace rendering engine is activated\nISwScene::BackgroundType\nis not\nswSceneBackgroundType_e\n.swBackgroundType_None",
-  "examples": [],
-  "related": []
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISwScene",
+  "member": "BackgroundBrightness",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2015 SP0",
+  "categories": [
+   "documents"
+  ],
+  "readonly": false
+ },
+ "title": "ISwScene.BackgroundBrightness",
+ "description": "Gets or sets the brightness of the background.",
+ "signature": "System.Double BackgroundBrightness {get; set;}",
+ "parameters": [],
+ "returns": "Brightness",
+ "remarks": "This property is valid only when:\n- a ray-trace rendering engine is activated\n- ISwScene::BackgroundType is not swSceneBackgroundType_e.swBackgroundType_None",
+ "examples": [],
+ "related": []
 }

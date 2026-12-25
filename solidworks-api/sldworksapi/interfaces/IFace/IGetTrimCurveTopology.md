@@ -2,22 +2,11 @@
 type: method
 interface: IFace
 member: IGetTrimCurveTopology
-returns: System.Intptr
-parameters: []
+returns: System.IntPtr
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - igettrimcurvetopology
-  - iface
-  - face
-  - trim
-  - curve
-  - topology
-  - intptr
+categories: [geometry]
 ---
 
 # IFace.IGetTrimCurveTopology
@@ -29,10 +18,3 @@ Obsolete. Superseded by IFace2::IGetTrimCurveTopology.
 ```csharp
 System.IntPtr IGetTrimCurveTopology()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

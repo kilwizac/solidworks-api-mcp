@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAddToRecentDocumentList_e
-description: Recent Documents list actions for a document opened using ISldWorks::OpenDoc7 and IDocumentSpecification::AddToRecentDocumentList.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swAddToRecentDocumentList_e

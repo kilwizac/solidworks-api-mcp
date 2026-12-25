@@ -3,41 +3,11 @@ type: property
 interface: IInterferenceDetectionMgr
 member: NonInterferingComponentDisplay
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IInterference.Components
-  - IInterference.GetComponentCount
-  - IInterference.IGetComponents
-  - IInterferenceDetectionMgr.GetInterferenceComponentCount
-  - IInterferenceDetectionMgr.GetInterferenceComponents
-  - IInterferenceDetectionMgr.IGetInterferenceComponents
-  - IInterferenceDetectionMgr.MakeInterferingPartsTransparent
-  - IInterferenceDetectionMgr.TreatSubAssembliesAsComponents
-keywords:
-  - components
-  - see
-  - also
-  - icomponent2
-  - interfering
-  - noninterferingcomponentdisplay
-  - iinterferencedetectionmgr
-  - interference
-  - detection
-  - mgr
-  - non
-  - component
-  - display
-  - int32
-  - run
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2007 SP0
+categories: [assemblies]
+readonly: false
 ---
 
 # IInterferenceDetectionMgr.NonInterferingComponentDisplay
@@ -49,27 +19,28 @@ Gets or sets the mode to display non-interfering components.
 ```csharp
 System.Int32 NonInterferingComponentDisplay {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Mode to display non-interfering components as defined in swNonInterferingComponentDisplay_e
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Run Interference Detection (C#) (Run_Interference_Detection_Example_CSharp.htm)
-- Run Interference Detection (VB.NET) (Run_Interference_Detection_Example_VBNET.htm)
-- Run Interference Detection (VBA) (Run_Interference_Detection_Example_VB.htm)
+- [Run Interference Detection (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_CSharp.htm)
+- [Run Interference Detection (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VBNET.htm)
+- [Run Interference Detection (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_Interference_Detection_Example_VB.htm)
 
 ## See Also
 
-- `IInterference.Components`
-- `IInterference.GetComponentCount`
-- `IInterference.IGetComponents`
 - `IInterferenceDetectionMgr.GetInterferenceComponentCount`
 - `IInterferenceDetectionMgr.GetInterferenceComponents`
 - `IInterferenceDetectionMgr.IGetInterferenceComponents`
 - `IInterferenceDetectionMgr.MakeInterferingPartsTransparent`
 - `IInterferenceDetectionMgr.TreatSubAssembliesAsComponents`
+- `IInterference.GetComponentCount`
+- `IInterference.IGetComponents`
+- `IInterference.Components`

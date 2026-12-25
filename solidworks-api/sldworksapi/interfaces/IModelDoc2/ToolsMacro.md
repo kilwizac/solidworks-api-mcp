@@ -3,23 +3,10 @@ type: method
 interface: IModelDoc2
 member: ToolsMacro
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related: []
-keywords:
-  - toolsmacro
-  - imodeldoc2
-  - model
-  - doc2
-  - tools
-  - macro
-  - void
+categories: [core, documents, ui]
 ---
 
 # IModelDoc2.ToolsMacro
@@ -31,10 +18,3 @@ Not implemented.
 ```csharp
 void ToolsMacro()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

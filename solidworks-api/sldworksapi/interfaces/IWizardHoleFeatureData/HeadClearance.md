@@ -3,24 +3,11 @@ type: property
 interface: IWizardHoleFeatureData
 member: HeadClearance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - headclearance
-  - iwizardholefeaturedata
-  - wizard
-  - hole
-  - feature
-  - data
-  - head
-  - clearance
-  - double
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData.HeadClearance
@@ -32,10 +19,3 @@ Obsolete. Superseded by IWizardHoleFeatureData2::HeadClearance.
 ```csharp
 System.Double HeadClearance {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

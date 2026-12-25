@@ -18,6 +18,8 @@ export interface ApiMember {
   parameters: number;
   obsolete: boolean;
   supersededBy: string[];
+  /** The release that introduced it, such as "2024 SP1", where the documentation tells. */
+  since?: string | undefined;
   /** The interface the signature names as its type. */
   returns?: string | undefined;
   /** The interface the page describes where the signature only says System.Object. */
@@ -43,7 +45,7 @@ export interface ApiLookup {
 
 export interface CodeIssue {
   line: number;
-  kind: "unknown_member" | "unknown_constant" | "unknown_type" | "obsolete" | "argument_count" | "case";
+  kind: "unknown_member" | "unknown_constant" | "unknown_type" | "obsolete" | "not_available" | "argument_count" | "case";
   symbol: string;
   message: string;
   use?: string[];
@@ -67,7 +69,7 @@ interface TypeInfo {
 }
 
 const MAX_SUGGESTIONS = 3;
-const NAMESPACE_WORDS = new Set(["solidworks", "interop", "sldworks", "swconst"]);
+const NAMESPACE_WORDS = new Set(["solidworks", "interop", "sldworks", "swconst", "swpublished", "swcommands", "swdimxpert", "swmotionstudy"]);
 /** Members every .NET, COM or Python object has. */
 const COMMON_MEMBERS = new Set(["tostring", "equals", "gethashcode", "queryinterface", "release", "addref", "_oleobj_"]);
 /** Members of the arrays and lists that late-bound objects may come in. */
@@ -82,6 +84,13 @@ const KEYWORDS = new Set([
   "set", "sizeof", "step", "switch", "then", "throw", "to", "typeof", "until", "using", "wend", "when", "while", "xor",
 ]);
 const FOREIGN: TypeInfo = { name: undefined, declared: true };
+
+/** Turns a release ("2022 SP3", "2001Plus") into a number that sorts by age; a bare year is its first release. */
+export function releaseNumber(release: string): number | undefined {
+  const [, year, plus, pack = "0"] =
+    /^\s*(?:SOLIDWORKS\s*)?((?:19|20)\d\d)\s*(Plus)?(?:\s*SP\s*(\d+(?:\.\d+)?))?\s*$/i.exec(release) ?? [];
+  return year === undefined ? undefined : Number(year) * 100 + (plus ? 50 : 0) + Number(pack);
+}
 
 export function detectLanguage(code: string): CodeLanguage {
   if (/^\s*#include\b|\bCCom(?:QI)?Ptr\s*<|\w->\w|\bHRESULT\b/m.test(code)) {
@@ -166,6 +175,8 @@ class CodeChecker {
     private readonly code: string,
     private readonly language: CodeLanguage,
     private readonly api: ApiLookup,
+    /** The oldest release the code must run on (see releaseNumber). */
+    private readonly version: number | undefined,
   ) {
     this.text = maskCode(code, language);
     this.isVb = language === "vba" || language === "vbnet";
@@ -501,6 +512,7 @@ class CodeChecker {
     if (found.obsolete) {
       this.reportObsolete(found, at);
     }
+    this.checkRelease(found, at);
     this.checkCount(found, at, count, style, accessor?.[1]);
     const next = found.returns ?? found.describedReturns;
     if (!next) {
@@ -516,6 +528,17 @@ class CodeChecker {
       message: `${member.id} is obsolete.`,
       ...(member.supersededBy.length > 0 ? { use: member.supersededBy } : {}),
     });
+  }
+
+  private checkRelease(member: ApiMember, at: number): void {
+    const introduced = releaseNumber(member.since ?? "");
+    if (this.version !== undefined && introduced !== undefined && introduced > this.version) {
+      this.report(at, {
+        kind: "not_available",
+        symbol: member.id,
+        message: `${member.id} was introduced in SOLIDWORKS ${member.since}.`,
+      });
+    }
   }
 
   private checkCount(
@@ -657,6 +680,10 @@ class CodeChecker {
   }
 }
 
-export function checkCode(code: string, api: ApiLookup, language?: CodeLanguage): CodeReport {
-  return new CodeChecker(code, language ?? detectLanguage(code), api).run();
+export function checkCode(
+  code: string,
+  api: ApiLookup,
+  options: { language?: CodeLanguage | undefined; version?: string | undefined } = {},
+): CodeReport {
+  return new CodeChecker(code, options.language ?? detectLanguage(code), api, releaseNumber(options.version ?? "")).run();
 }

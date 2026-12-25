@@ -3,31 +3,10 @@ type: method
 interface: IModelDoc2
 member: ToolsSketchScale
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related:
-  - IModelDoc2.SketchModifyScale
-keywords:
-  - scale
-  - see
-  - also
-  - iscalefeaturedata
-  - sketches
-  - sketch
-  - isketch
-  - toolssketchscale
-  - imodeldoc2
-  - model
-  - doc2
-  - tools
-  - void
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.ToolsSketchScale
@@ -39,13 +18,10 @@ Scales a sketch.
 ```csharp
 void ToolsSketchScale()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 

@@ -3,19 +3,10 @@ type: method
 interface: ICustomSymbol
 member: IGetSketch
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - igetsketch
-  - icustomsymbol
-  - custom
-  - symbol
-  - sketch
+categories: [sketches]
 ---
 
 # ICustomSymbol.IGetSketch
@@ -27,10 +18,3 @@ Obsolete. Superseded by ISketchBlockDefinition::GetSketch.
 ```csharp
 Sketch IGetSketch()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

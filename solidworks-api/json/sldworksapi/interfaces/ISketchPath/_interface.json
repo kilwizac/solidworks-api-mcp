@@ -1,35 +1,38 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchPath",
-    "inherits": null,
-    "description": "Provides access to the methods and properties for paths in sketches.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "GetConstraints",
-      "GetConstraintsCount",
-      "GetLength",
-      "GetRelations",
-      "GetRelationsCount",
-      "GetSketch",
-      "GetSketchSegmentCount",
-      "GetSketchSegments"
-    ]
-  },
-  "title": "ISketchPath",
-  "description": "Provides access to the methods and properties for paths in sketches.",
-  "common_members": [
-    "GetConstraints",
-    "GetConstraintsCount",
-    "GetLength",
-    "GetRelations",
-    "GetRelationsCount",
-    "GetSketch",
-    "GetSketchSegmentCount",
-    "GetSketchSegments"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchPath",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchPath",
+ "description": "Provides access to the methods and properties for paths in sketches.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create Sketch Path (VBA)",
+   "href": "Create_Sketch_Path_Example_VB.htm"
+  },
+  {
+   "title": "Create Sketch Path (VB.NET)",
+   "href": "Create_Sketch_Path_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Sketch Path (C#)",
+   "href": "Create_Sketch_Path_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "ISketchManager.MakeSketchBlockFromFile"
+ ],
+ "accessors": [
+  "ISketch.GetSketchPaths",
+  "ISketch.IGetSketchPaths",
+  "ISketchSegment.GetSketchPaths",
+  "ISketchSegment.IGetSketchPaths"
+ ]
 }

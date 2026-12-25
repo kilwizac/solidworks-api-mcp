@@ -1,51 +1,33 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IDesignTable",
-    "member": "Worksheet",
-    "returns": "System.Object",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [
-      "IDesignTable.Detach",
-      "IDesignTable.FileName",
-      "IDesignTable.SaveAsExcelFile",
-      "IDesignTable.SourceType"
-    ],
-    "keywords": [
-      "worksheet",
-      "idesigntable",
-      "design",
-      "table",
-      "object",
-      "microsoft",
-      "excel",
-      "vba"
-    ],
-    "readonly": true
-  },
-  "title": "IDesignTable.Worksheet",
-  "description": "Gets the Microsoft Excel worksheet for this design table.",
-  "signature": "System.Object Worksheet {get;}",
-  "parameters": [],
-  "returns": "Microsoft Excel worksheet for this design table",
-  "remarks": "Before you can call this method, you must call\nIDesignTable::Attach\n.",
-  "examples": [
-    {
-      "title": "Get Microsoft Excel Design Table Worksheet (VBA)",
-      "href": "Get_Excel_Design_Table_Worksheet_Example_VB.htm",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IDesignTable",
+  "member": "Worksheet",
+  "returns": "System.Object",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "documents"
   ],
-  "related": [
-    "IDesignTable.Detach",
-    "IDesignTable.FileName",
-    "IDesignTable.SaveAsExcelFile",
-    "IDesignTable.SourceType"
-  ]
+  "readonly": true
+ },
+ "title": "IDesignTable.Worksheet",
+ "description": "Gets the Microsoft Excel worksheet for this design table.",
+ "signature": "System.Object Worksheet {get;}",
+ "parameters": [],
+ "returns": "Microsoft Excel worksheet for this design table",
+ "remarks": "Before you can call this method, you must call IDesignTable::Attach.",
+ "examples": [
+  {
+   "title": "Get Microsoft Excel Design Table Worksheet (VBA)",
+   "href": "Get_Excel_Design_Table_Worksheet_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IDesignTable.FileName",
+  "IDesignTable.SaveAsExcelFile",
+  "IDesignTable.Detach",
+  "IDesignTable.SourceType"
+ ]
 }

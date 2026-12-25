@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMacroFeatureEntityIdType_e
-description: Macro feature entity ID types.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swMacroFeatureEntityIdType_e

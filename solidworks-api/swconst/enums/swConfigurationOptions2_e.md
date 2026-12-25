@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConfigurationOptions2_e
-description: Option bits used when setting configuration options. Bitmask.
-member_count: 10
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 10
+categories: [constants]
 ---
 
 # swConfigurationOptions2_e

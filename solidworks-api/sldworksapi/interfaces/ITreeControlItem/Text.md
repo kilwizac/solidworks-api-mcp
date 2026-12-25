@@ -3,29 +3,10 @@ type: property
 interface: ITreeControlItem
 member: Text
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - text
-  - itreecontrolitem
-  - tree
-  - control
-  - item
-  - string
-  - traverse
-  - featuremanager
-  - design
-  - vba
-  - expand
-  - collapse
-  - nodes
-  - vb
-  - net
+since_version: 2008 SP2
+categories: [ui]
 readonly: true
 ---
 
@@ -38,17 +19,18 @@ Gets the text for this item in the FeatureManager design tree.
 ```csharp
 System.String Text {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Text for this item in the FeatureManager design tree
 
+## Availability
+
+SOLIDWORKS 2008 SP2 and later
+
 ## Examples
 
-- Traverse FeatureManager Design Tree (VBA) (Traverse_FeatureManager_Design_Tree_VB.htm)
-- Expand or Collapse FeatureManager Design Tree Nodes (VBA) (Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_VB.htm)
-- Expand or Collapse FeatureManager Design Tree Nodes (VB.NET) (Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_Example_VBNET.htm)
-- Expand or Collapse FeatureManager Design Tree Nodes (C#) (Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_Example_CSharp.htm)
+- [Traverse FeatureManager Design Tree (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Traverse_FeatureManager_Design_Tree_VB.htm)
+- [Expand or Collapse FeatureManager Design Tree Nodes (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_VB.htm)
+- [Expand or Collapse FeatureManager Design Tree Nodes (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_Example_VBNET.htm)
+- [Expand or Collapse FeatureManager Design Tree Nodes (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Expand_and_Collapse_FeatureManager_Design_Tree_Nodes_Example_CSharp.htm)

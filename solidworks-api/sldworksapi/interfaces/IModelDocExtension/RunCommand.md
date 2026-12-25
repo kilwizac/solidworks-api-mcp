@@ -3,50 +3,10 @@ type: method
 interface: IModelDocExtension
 member: RunCommand
 returns: System.Boolean
-parameters:
-  -
-    name: CommandID
-    type: System.Int32
-    description: SOLIDWORKS command as defined in swCommands_e
-  -
-    name: NewTitle
-    type: System.String
-    description: Your title for the SOLIDWORKS PropertyManager page, if invoked by this command
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - ISldWorks.IsCommandEnabled
-  - ISldWorks.RunCommand
-keywords:
-  - solidworks
-  - commands
-  - runcommand
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - run
-  - command
-  - id
-  - int32
-  - new
-  - title
-  - string
-  - boolean
-  - vba
-  - fire
-  - events
-  - when
-  - propertymanager
-  - page
-  - opened
-  - canceled
-  - vb
-  - net
+since_version: 2007 SP0
+categories: [core, ui]
 ---
 
 # IModelDocExtension.RunCommand
@@ -56,14 +16,9 @@ Runs the specified SOLIDWORKS command.
 ## Signature
 
 ```csharp
-System.Boolean RunCommand( 
-   System.Int32
-CommandID
-,
-   System.String
-NewTitle
-)
+System.Boolean RunCommand(System.Int32 CommandID, System.String NewTitle)
 ```
+
 ## Parameters
 
 - `CommandID` (System.Int32): SOLIDWORKS command as defined in swCommands_e
@@ -73,14 +28,18 @@ NewTitle
 
 True if the SOLIDWORKS command ran, false if not
 
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
+
 ## Examples
 
-- Run SOLIDWORKS Commands (VBA) (Run_SOLIDWORKS_Commands_Example_VB.htm)
-- Fire Events When PropertyManager Page Opened and Canceled (C#) (Fire_Events_When_PropertyManager_Page_Opened_and_Canceled_Example_CSharp.htm)
-- Fire Events When PropertyManager Page Opened and Canceled (VB.NET) (Fire_Events_When_PropertyManager_Page_Opened_and_Canceled_Example_VBNET.htm)
-- Fire Events When PropertyManager Page Opened and Canceled (VBA) (Fire_Events_When_PropertyManager_Page_Opened_and_Canceled_Example_VB.htm)
+- [Run SOLIDWORKS Commands (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Run_SOLIDWORKS_Commands_Example_VB.htm)
+- [Fire Events When PropertyManager Page Opened and Canceled (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Fire_Events_When_PropertyManager_Page_Opened_and_Canceled_Example_CSharp.htm)
+- [Fire Events When PropertyManager Page Opened and Canceled (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Fire_Events_When_PropertyManager_Page_Opened_and_Canceled_Example_VBNET.htm)
+- [Fire Events When PropertyManager Page Opened and Canceled (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Fire_Events_When_PropertyManager_Page_Opened_and_Canceled_Example_VB.htm)
 
 ## See Also
 
-- `ISldWorks.IsCommandEnabled`
 - `ISldWorks.RunCommand`
+- `ISldWorks.IsCommandEnabled`

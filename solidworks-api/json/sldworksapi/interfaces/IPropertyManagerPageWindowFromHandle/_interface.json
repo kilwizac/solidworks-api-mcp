@@ -1,25 +1,30 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IPropertyManagerPageWindowFromHandle",
-    "inherits": null,
-    "description": "Allows you to access a\nPropertyManager page\n.NET control.",
-    "member_count": 3,
-    "docset": "sldworksapi",
-    "categories": [
-      "ui"
-    ],
-    "common_members": [
-      "Height",
-      "SetWindowHandle",
-      "SetWindowHandlex64"
-    ]
-  },
-  "title": "IPropertyManagerPageWindowFromHandle",
-  "description": "Allows you to access a\nPropertyManager page\n.NET control.",
-  "common_members": [
-    "Height",
-    "SetWindowHandle",
-    "SetWindowHandlex64"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IPropertyManagerPageWindowFromHandle",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "ui"
   ]
+ },
+ "title": "IPropertyManagerPageWindowFromHandle",
+ "description": "Allows you to access a PropertyManager page .NET control.",
+ "remarks": "The add-in that deploys a .NET control in a PropertyManager page must implement the event handler IPropertyManagerPage2Handler8::OnWindowFromHandleControlCreated. SOLIDWORKS populates the arguments of this handler when it attempts to create a .NET control on the PropertyManager page.\n\nIf SOLIDWORKS is unable to create a .NET control, it passes Status = false in the handler. When Status = false, the handler must return an action to take as defined in swHandleWindowFromHandleCreationFailure_e.\n\nSee Using PropertyManagerPage2 and the Related Objects for more information.",
+ "examples": [
+  {
+   "title": "Add .NET Controls to SOLIDWORKS using an Add-in (C#)",
+   "href": "Add_.NET_Controls_to_SOLIDWORKS_Using_an_Add-in_Example_CSharp.htm"
+  },
+  {
+   "title": "Add .NET Controls to SOLIDWORKS using an Add-in (VB.NET)",
+   "href": "Add_.NET_Controls_to_SolidWorks_Using_an_Add-in_Example_VBNET.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IPropertyManagerPage2.AddControl",
+  "IPropertyManagerPage2.IAddControl"
+ ]
 }

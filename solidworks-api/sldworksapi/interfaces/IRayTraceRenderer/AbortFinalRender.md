@@ -3,28 +3,10 @@ type: method
 interface: IRayTraceRenderer
 member: AbortFinalRender
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRayTraceRenderer.InvokeFinalRender
-keywords:
-  - abortfinalrender
-  - iraytracerenderer
-  - ray
-  - trace
-  - renderer
-  - abort
-  - final
-  - render
-  - boolean
-  - model
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [ui]
 ---
 
 # IRayTraceRenderer.AbortFinalRender
@@ -36,19 +18,20 @@ Aborts the final render window.
 ```csharp
 System.Boolean AbortFinalRender()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the final render window is aborted, false if not
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Render Model (C#) (Render_Model_Example_CSharp.htm)
-- Render Model (VB.NET) (Render_Model_Example_VBNET.htm)
-- Render Model (VBA) (Render_Model_Example_VB.htm)
+- [Render Model (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_CSharp.htm)
+- [Render Model (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VBNET.htm)
+- [Render Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VB.htm)
 
 ## See Also
 

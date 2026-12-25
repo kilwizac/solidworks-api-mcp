@@ -3,23 +3,11 @@ type: property
 interface: IUserUnit
 member: SeparatorCharacter
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - ui
-related: []
-keywords:
-  - separatorcharacter
-  - iuserunit
-  - user
-  - unit
-  - separator
-  - character
-  - string
-readonly: null
+since_version: 2001 SP0
+categories: [documents, ui]
+readonly: false
 ---
 
 # IUserUnit.SeparatorCharacter
@@ -31,14 +19,15 @@ Gets the decimal separator character.
 ```csharp
 System.String SeparatorCharacter {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Character passed as a string to represent the decimal separator
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## Examples
 
-- IUserUnit (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit)
+- [IUserUnit](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit.html)

@@ -1,44 +1,27 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ILoftFeatureData",
-    "member": "ThinWallType",
-    "returns": "System.Int16",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [
-      "ILoftFeatureData.GetWallThickness",
-      "ILoftFeatureData.IsThinFeature",
-      "ILoftFeatureData.SetWallThickness"
-    ],
-    "keywords": [
-      "thinwalltype",
-      "iloftfeaturedata",
-      "loft",
-      "feature",
-      "data",
-      "thin",
-      "wall",
-      "type",
-      "int16"
-    ],
-    "readonly": null
-  },
-  "title": "ILoftFeatureData.ThinWallType",
-  "description": "Gets or sets the thin wall type for this loft feature.",
-  "signature": "System.Int16 ThinWallType {get; set;}",
-  "parameters": [],
-  "returns": "Thin feature type: 0 = One direction 1 = One direction reverse 2 = Midplane 3 = Two direction",
-  "remarks": "",
-  "examples": [],
-  "related": [
-    "ILoftFeatureData.GetWallThickness",
-    "ILoftFeatureData.IsThinFeature",
-    "ILoftFeatureData.SetWallThickness"
-  ]
+ "frontmatter": {
+  "type": "property",
+  "interface": "ILoftFeatureData",
+  "member": "ThinWallType",
+  "returns": "System.Int16",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "features"
+  ],
+  "readonly": false
+ },
+ "title": "ILoftFeatureData.ThinWallType",
+ "description": "Gets or sets the thin wall type for this loft feature.",
+ "signature": "System.Int16 ThinWallType {get; set;}",
+ "parameters": [],
+ "returns": "Thin feature type:\n- 0 = One direction\n- 1 = One direction reverse\n- 2 = Midplane\n- 3 = Two direction",
+ "remarks": "",
+ "examples": [],
+ "related": [
+  "ILoftFeatureData.IsThinFeature",
+  "ILoftFeatureData.GetWallThickness",
+  "ILoftFeatureData.SetWallThickness"
+ ]
 }

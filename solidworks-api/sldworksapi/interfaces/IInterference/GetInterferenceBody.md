@@ -3,26 +3,10 @@ type: method
 interface: IInterference
 member: GetInterferenceBody
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - geometry
-related: []
-keywords:
-  - interfering
-  - volume
-  - bodies
-  - see
-  - also
-  - ibody2
-  - getinterferencebody
-  - iinterference
-  - interference
-  - body
-  - object
+since_version: 2009 SP0
+categories: [assemblies, geometry]
 ---
 
 # IInterference.GetInterferenceBody
@@ -34,10 +18,11 @@ Gets the interfering volume.
 ```csharp
 System.Object GetInterferenceBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Interfering volume
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later

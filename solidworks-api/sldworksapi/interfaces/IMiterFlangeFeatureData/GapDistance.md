@@ -3,24 +3,11 @@ type: property
 interface: IMiterFlangeFeatureData
 member: GapDistance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - gapdistance
-  - imiterflangefeaturedata
-  - miter
-  - flange
-  - feature
-  - data
-  - gap
-  - distance
-  - double
-readonly: null
+since_version: 2001 SP2
+categories: [features]
+readonly: false
 ---
 
 # IMiterFlangeFeatureData.GapDistance
@@ -32,10 +19,11 @@ Gets or sets the gap distance of the tear for this miter flange feature.
 ```csharp
 System.Double GapDistance {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Distance in meters between edges in the miter flange
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later

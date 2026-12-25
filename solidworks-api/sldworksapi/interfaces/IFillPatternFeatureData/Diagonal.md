@@ -3,22 +3,11 @@ type: property
 interface: IFillPatternFeatureData
 member: Diagonal
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - diagonal
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # IFillPatternFeatureData.Diagonal
@@ -30,9 +19,6 @@ Gets or sets the length of the diagonal of a diamond-cut seed instance of this f
 ```csharp
 System.Double Diagonal {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,15 +27,13 @@ Length of the diagonal of a diamond-cut seed instance
 ## Remarks
 
 This property is valid only if both are true:
-IFillPatternFeatureData::FeaturesToPatternType
-=
-swFeaturesToPatternType_e
-.swFeaturesToPatternCreateSeedCut
-IFillPatternFeatureData::CreateSeedCutType
-=
-swCreateSeedCutType_e
-.swCreateSeedCutDiamond
+- IFillPatternFeatureData::FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut
+- IFillPatternFeatureData::CreateSeedCutType = swCreateSeedCutType_e.swCreateSeedCutDiamond
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- IFillPatternFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData)
+- [IFillPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html)

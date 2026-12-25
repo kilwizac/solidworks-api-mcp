@@ -3,25 +3,10 @@ type: method
 interface: IFeature
 member: GetMaterialUserName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - features
-  - ui
-related:
-  - IFeature.GetMaterialIdName
-  - IFeature.SetMaterialIdName
-  - IFeature.SetMaterialUserName
-keywords:
-  - material
-  - user
-  - name
-  - getmaterialusername
-  - ifeature
-  - feature
-  - string
+categories: [features, ui]
 ---
 
 # IFeature.GetMaterialUserName
@@ -33,9 +18,6 @@ Gets the material name for this feature, which is visible to the user.
 ```csharp
 System.String GetMaterialUserName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

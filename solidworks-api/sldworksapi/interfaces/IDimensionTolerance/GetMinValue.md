@@ -3,21 +3,10 @@ type: method
 interface: IDimensionTolerance
 member: GetMinValue
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - getminvalue
-  - idimensiontolerance
-  - dimension
-  - tolerance
-  - min
-  - value
-  - double
+since_version: 2006 SP0
+categories: [dimensions]
 ---
 
 # IDimensionTolerance.GetMinValue
@@ -29,9 +18,6 @@ Obsolete. Superseded by IDimensionTolerance::GetMinValue2.
 ```csharp
 System.Double GetMinValue()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,13 +25,12 @@ Tolerance minimum value
 
 ## Remarks
 
-Depending on the
-tolerance type
-, the tolerance minimum and maximum values might not be visible.
+Depending on the tolerance type, the tolerance minimum and maximum values might not be visible.
+
 To:
-get the tolerance maximum value, use
-IDimensionTolerance::GetMaxValue
-.
-set the tolerance values, use
-IDimensionTolerance::SetValues
-.
+- get the tolerance maximum value, use IDimensionTolerance::GetMaxValue.
+- set the tolerance values, use IDimensionTolerance::SetValues.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

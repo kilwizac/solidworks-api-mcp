@@ -1,74 +1,38 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "ILocalCircularPatternFeatureData",
-    "member": "ModifyInstance",
-    "returns": "System.Boolean",
-    "parameters": [
-      {
-        "name": "Instance",
-        "type": "System.Int32",
-        "description": "Pattern instance number (see Remarks )"
-      },
-      {
-        "name": "AngleFromSeed",
-        "type": "System.Double",
-        "description": "Angle from the pattern seed"
-      },
-      {
-        "name": "IsOffsetFromNominal",
-        "type": "System.Boolean",
-        "description": "True if AngleFromSeed is the offset from the nominal position of Instance, false if not"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "modifyinstance",
-      "ilocalcircularpatternfeaturedata",
-      "local",
-      "circular",
-      "pattern",
-      "feature",
-      "data",
-      "modify",
-      "instance",
-      "int32",
-      "angle",
-      "seed",
-      "double",
-      "offset",
-      "nominal",
-      "boolean"
-    ]
+ "frontmatter": {
+  "type": "method",
+  "interface": "ILocalCircularPatternFeatureData",
+  "member": "ModifyInstance",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2021 SP0",
+  "categories": [
+   "features"
+  ]
+ },
+ "title": "ILocalCircularPatternFeatureData.ModifyInstance",
+ "description": "Modifies the specified pattern instance with the specified angle in this circular component pattern feature.",
+ "signature": "System.Boolean ModifyInstance(System.Int32 Instance, System.Double AngleFromSeed, System.Boolean IsOffsetFromNominal)",
+ "parameters": [
+  {
+   "name": "Instance",
+   "type": "System.Int32",
+   "description": "Pattern instance number (see Remarks)"
   },
-  "title": "ILocalCircularPatternFeatureData.ModifyInstance",
-  "description": "Modifies the specified pattern instance with the specified angle in this circular component pattern feature.",
-  "signature": "System.Boolean ModifyInstance( \n   System.Int32\nInstance\n,\n   System.Double\nAngleFromSeed\n,\n   System.Boolean\nIsOffsetFromNominal\n)",
-  "parameters": [
-    {
-      "name": "Instance",
-      "type": "System.Int32",
-      "description": "Pattern instance number (see Remarks )"
-    },
-    {
-      "name": "AngleFromSeed",
-      "type": "System.Double",
-      "description": "Angle from the pattern seed"
-    },
-    {
-      "name": "IsOffsetFromNominal",
-      "type": "System.Boolean",
-      "description": "True if AngleFromSeed is the offset from the nominal position of Instance, false if not"
-    }
-  ],
-  "returns": "True if the pattern instance is modified successfully, false if not",
-  "remarks": "To calculate Instance:\nCalculate:\nFor a bi-directional pattern:\nI\n=\nn2\n* (\ni\n- 1) + (\nj\n- 1)\nFor a uni-directional pattern:\nI\n=\ni\n- 1\nwhere:\nI\n= pattern instance number\nn2\n= number of instances in Direction 2\ni\n= index for Direction 1\nj\n= index for Direction 2\nIn the pattern's PropertyManager, find\nn2\nin the\nDirection 2\n> Spacing and Instances > Number of instances\nfield and find [\ni,j\n] in the\nModified Instances\nsection.",
-  "examples": [],
-  "related": []
+  {
+   "name": "AngleFromSeed",
+   "type": "System.Double",
+   "description": "Angle from the pattern seed"
+  },
+  {
+   "name": "IsOffsetFromNominal",
+   "type": "System.Boolean",
+   "description": "True if AngleFromSeed is the offset from the nominal position of Instance, false if not"
+  }
+ ],
+ "returns": "True if the pattern instance is modified successfully, false if not",
+ "remarks": "To calculate Instance:\n\nCalculate:\n\nFor a bi-directional pattern:\n\nI = n2 * (i - 1) + (j - 1)\n\nFor a uni-directional pattern:\n\nI = i - 1\n\nwhere:\n- I = pattern instance number\n- n2 = number of instances in Direction 2\n- i = index for Direction 1\n- j = index for Direction 2\n\nIn the pattern's PropertyManager, find n2 in the Direction 2 > Spacing and Instances > Number of instances field and find [i,j] in the Modified Instances section.",
+ "examples": [],
+ "related": []
 }

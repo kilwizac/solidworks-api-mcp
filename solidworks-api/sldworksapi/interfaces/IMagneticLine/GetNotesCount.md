@@ -3,27 +3,10 @@ type: method
 interface: IMagneticLine
 member: GetNotesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IMagneticLine.GetNotes
-  - IMagneticLine.IGetNotes
-keywords:
-  - getnotescount
-  - imagneticline
-  - magnetic
-  - line
-  - notes
-  - count
-  - int32
-  - insert
-  - vba
-  - vb
-  - net
+since_version: 2012 SP0
+categories: [dimensions]
 ---
 
 # IMagneticLine.GetNotesCount
@@ -35,19 +18,20 @@ Gets the number of notes attached to this magnetic line.
 ```csharp
 System.Int32 GetNotesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of attached notes
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- Insert Magnetic Line (VBA) (Insert_Magnetic_Line_Example_VB.htm)
-- Insert Magnetic Line (VB.NET) (Insert_Magnetic_Line_Example_VBNET.htm)
-- Insert Magnetic Line (C#) (Insert_Magnetic_Line_Example_CSharp.htm)
+- [Insert Magnetic Line (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Magnetic_Line_Example_VB.htm)
+- [Insert Magnetic Line (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Magnetic_Line_Example_VBNET.htm)
+- [Insert Magnetic Line (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Magnetic_Line_Example_CSharp.htm)
 
 ## See Also
 

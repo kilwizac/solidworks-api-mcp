@@ -3,32 +3,10 @@ type: method
 interface: IPackAndGo
 member: GetDocumentNames
 returns: System.Boolean
-parameters:
-  -
-    name: DocumentNames
-    type: System.Object
-    description: Array of strings of the original paths and filenames of all of the model's documents
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IPackAndGo.GetDocumentNamesCount
-  - IPackAndGo.IGetDocumentNames
-keywords:
-  - getdocumentnames
-  - ipackandgo
-  - pack
-  - go
-  - document
-  - names
-  - object
-  - boolean
-  - assembly
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [ui]
 ---
 
 # IPackAndGo.GetDocumentNames
@@ -38,11 +16,9 @@ Gets the original paths and filenames of all of the model's documents for Pack a
 ## Signature
 
 ```csharp
-System.Boolean GetDocumentNames( 
-   out System.Object
-DocumentNames
-)
+System.Boolean GetDocumentNames(out System.Object DocumentNames)
 ```
+
 ## Parameters
 
 - `DocumentNames` (System.Object): Array of strings of the original paths and filenames of all of the model's documents
@@ -53,15 +29,17 @@ True if the original paths and filenames of all of the model's documents are ret
 
 ## Remarks
 
-To get the drawing documents of the model, set
-IPackAndGo::IncludeDrawings
-to true; otherwise, the paths and filenames of the model's drawing documents are not returned.
+To get the drawing documents of the model, set IPackAndGo::IncludeDrawings to true; otherwise, the paths and filenames of the model's drawing documents are not returned.
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## Examples
 
-- Pack and Go an Assembly (C#) (Pack_and_Go_an_Assembly_Example_CSharp.htm)
-- Pack and Go an Assembly (VB.NET) (Pack_and_Go_an_Assembly_Example_VBNET.htm)
-- Pack and Go an Assembly (VBA) (Pack_and_Go_an_Assembly_Example_VB.htm)
+- [Pack and Go an Assembly (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Pack_and_Go_an_Assembly_Example_CSharp.htm)
+- [Pack and Go an Assembly (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Pack_and_Go_an_Assembly_Example_VBNET.htm)
+- [Pack and Go an Assembly (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Pack_and_Go_an_Assembly_Example_VB.htm)
 
 ## See Also
 

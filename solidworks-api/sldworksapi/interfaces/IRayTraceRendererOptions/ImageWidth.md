@@ -3,31 +3,11 @@ type: property
 interface: IRayTraceRendererOptions
 member: ImageWidth
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IRayTraceRendererOptions.DefaultImagePath
-  - IRayTraceRendererOptions.ImageFormat
-keywords:
-  - imagewidth
-  - iraytracerendereroptions
-  - ray
-  - trace
-  - renderer
-  - options
-  - image
-  - width
-  - int32
-  - render
-  - model
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2011 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IRayTraceRendererOptions.ImageWidth
@@ -39,9 +19,6 @@ Gets or sets the width of the image.
 ```csharp
 System.Int32 ImageWidth {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,19 +26,19 @@ Width, in pixels, of the image
 
 ## Remarks
 
-You can override the values set in this property and
-IRayTraceRendererOptions::ImageHeight
-by specifying Width and Height in
-IRayTraceRenderer::RenderToFile
-.
+You can override the values set in this property and IRayTraceRendererOptions::ImageHeight by specifying Width and Height in IRayTraceRenderer::RenderToFile.
+
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
 
 ## Examples
 
-- Render Model (C#) (Render_Model_Example_CSharp.htm)
-- Render Model (VB.NET) (Render_Model_Example_VBNET.htm)
-- Render Model (VBA) (Render_Model_Example_VB.htm)
+- [Render Model (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_CSharp.htm)
+- [Render Model (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VBNET.htm)
+- [Render Model (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Render_Model_Example_VB.htm)
 
 ## See Also
 
-- `IRayTraceRendererOptions.DefaultImagePath`
 - `IRayTraceRendererOptions.ImageFormat`
+- `IRayTraceRendererOptions.DefaultImagePath`

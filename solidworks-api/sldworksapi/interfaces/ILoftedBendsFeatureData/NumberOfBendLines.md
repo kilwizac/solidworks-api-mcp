@@ -3,28 +3,11 @@ type: property
 interface: ILoftedBendsFeatureData
 member: NumberOfBendLines
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ILoftedBendsFeatureData.BendLineControlOption
-  - ILoftedBendsFeatureData.CanCreateBendLines
-  - ILoftedBendsFeatureData.MaximumDeviation
-keywords:
-  - bends
-  - lines
-  - numberofbendlines
-  - iloftedbendsfeaturedata
-  - lofted
-  - feature
-  - data
-  - number
-  - bend
-  - int32
-readonly: null
+since_version: 2008 SP0
+categories: [features]
+readonly: false
 ---
 
 # ILoftedBendsFeatureData.NumberOfBendLines
@@ -36,16 +19,17 @@ Gets or sets the number of bend lines in this lofted bend feature.
 ```csharp
 System.Int32 NumberOfBendLines {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of bend lines in this lofted bend feature
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
-- `ILoftedBendsFeatureData.BendLineControlOption`
 - `ILoftedBendsFeatureData.CanCreateBendLines`
+- `ILoftedBendsFeatureData.BendLineControlOption`
 - `ILoftedBendsFeatureData.MaximumDeviation`

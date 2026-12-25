@@ -1,35 +1,42 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IReferenceCurve",
-    "inherits": null,
-    "description": "Allows access to reference curves.",
-    "member_count": 9,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "GetFirstSegment",
-      "GetNextSegment",
-      "GetSegmentCount",
-      "GetSegments",
-      "IGetFirstSegment",
-      "IGetNextSegment",
-      "IGetSegments",
-      "SetColor"
-    ]
-  },
-  "title": "IReferenceCurve",
-  "description": "Allows access to reference curves.",
-  "common_members": [
-    "GetFirstSegment",
-    "GetNextSegment",
-    "GetSegmentCount",
-    "GetSegments",
-    "IGetFirstSegment",
-    "IGetNextSegment",
-    "IGetSegments",
-    "SetColor"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IReferenceCurve",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IReferenceCurve",
+ "description": "Allows access to reference curves.",
+ "remarks": "This includes the following types of curve features:\n- 3D spline curves\n- Curves from file\n- Helix curves\n- Imported curves\n\nIReferenceCurve does not expose reference curve features (for example, projected curves).",
+ "examples": [
+  {
+   "title": "Get Curve Segments (VBA)",
+   "href": "Get_Curve_Segments_Example_VB.htm"
+  },
+  {
+   "title": "Get Reference Curve Information (VBA)",
+   "href": "Get_Reference_Curve_Information_Example_VB.htm"
+  },
+  {
+   "title": "Create Reference Curve (C#)",
+   "href": "Create_Reference_Curve_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Reference Curve (VB.NET)",
+   "href": "Create_Reference_Curve_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Reference Curve (VBA)",
+   "href": "Create_Reference_Curve_Example_VB.htm"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IFeature.GetSpecificFeature2",
+  "IModelDoc2.FeatureReferenceCurve"
+ ]
 }

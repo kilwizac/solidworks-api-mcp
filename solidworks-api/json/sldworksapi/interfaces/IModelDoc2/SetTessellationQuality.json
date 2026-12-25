@@ -1,57 +1,32 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IModelDoc2",
-    "member": "SetTessellationQuality",
-    "returns": "void",
-    "parameters": [
-      {
-        "name": "QualityNum",
-        "type": "System.Int32",
-        "description": "0 < Shaded-display image quality number < 106 (see Remarks )"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "core",
-      "documents",
-      "ui"
-    ],
-    "related": [
-      "IModelDoc2.GetTessellationQuality"
-    ],
-    "keywords": [
-      "tessellation",
-      "see",
-      "also",
-      "itessellation",
-      "quality",
-      "image",
-      "settessellationquality",
-      "imodeldoc2",
-      "model",
-      "doc2",
-      "num",
-      "int32",
-      "void"
-    ]
-  },
-  "title": "IModelDoc2.SetTessellationQuality",
-  "description": "Sets the shaded-display image quality number for the current document.",
-  "signature": "void SetTessellationQuality( \n   System.Int32\nQualityNum\n)",
-  "parameters": [
-    {
-      "name": "QualityNum",
-      "type": "System.Int32",
-      "description": "0 < Shaded-display image quality number < 106 (see Remarks )"
-    }
-  ],
-  "returns": "",
-  "remarks": "QualityNum is the degree of tessellation of curved surfaces for shaded rendering output.\nTools > Options > Document Properties > Image Quality\nincludes a field that sets the maximum chordal deviation. QualityNum and the maximum chordal deviation (in meters) are coupled and inversely proportional as follows:\nvar\n=\nTessMin\n+\nQualityNum\n*((\nTessMax\n-\nTessMin\n)/100)\nDeviation\n= 0.025 * (\nBodyDiameter\n* 2) /\nvar\n;\nwhere:\nTessMin\n= 6\nTessMax\n= 166\n0 <\nQualityNum\n< 106\nBodyDiameter\nis the diagonal distance across the bounds of the part box. See\nIPartDoc::GetPartBox\nor\nIPartDoc::IGetPartBox\nfor more information.\nThere are two ways to set the image quality for assemblies using the API. You can either:\nCall this method\n- or -\nSet\nswUserPreferenceIntegerValue_e\n.swImageQualityShaded\nSet\nswUserPreferenceDoubleValue_e\n.swImageQualityShadedDeviation\nBefore doing either, you must set\nswUserPreferenceToggle_e\n.swImageQualityApplyToAllReferencedPartDoc to true in order to affect the image quality of the assembly.\nCall\nIModelView::GraphicsRedraw\nafter calling this method to update the part.\nNOTE:\nSetting the degree of tessellation to a higher value results in:\nfiner tessellation,\nincreased file size,\nslower graphics performance, and\nincreased memory usage.",
-  "examples": [],
-  "related": [
-    "IModelDoc2.GetTessellationQuality"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IModelDoc2",
+  "member": "SetTessellationQuality",
+  "returns": "void",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "core",
+   "documents",
+   "ui"
   ]
+ },
+ "title": "IModelDoc2.SetTessellationQuality",
+ "description": "Sets the shaded-display image quality number for the current document.",
+ "signature": "void SetTessellationQuality(System.Int32 QualityNum)",
+ "parameters": [
+  {
+   "name": "QualityNum",
+   "type": "System.Int32",
+   "description": "0 < Shaded-display image quality number < 106 (see Remarks)"
+  }
+ ],
+ "returns": "",
+ "remarks": "QualityNum is the degree of tessellation of curved surfaces for shaded rendering output. Tools > Options > Document Properties > Image Quality includes a field that sets the maximum chordal deviation. QualityNum and the maximum chordal deviation (in meters) are coupled and inversely proportional as follows:\n\nvar = TessMin + QualityNum*((TessMax-TessMin)/100)\n\nDeviation = 0.025 * (BodyDiameter * 2) / var;\n\nwhere:\n- TessMin = 6\n- TessMax = 166\n- 0 < QualityNum < 106\n- BodyDiameter is the diagonal distance across the bounds of the part box. See IPartDoc::GetPartBox or IPartDoc::IGetPartBox for more information.\n\nThere are two ways to set the image quality for assemblies using the API. You can either:\n- Call this method\n\n- or -\n\n- Set swUserPreferenceIntegerValue_e.swImageQualityShaded\n- Set swUserPreferenceDoubleValue_e.swImageQualityShadedDeviation\n\nBefore doing either, you must set swUserPreferenceToggle_e.swImageQualityApplyToAllReferencedPartDoc to true in order to affect the image quality of the assembly.\n\nCall IModelView::GraphicsRedraw after calling this method to update the part.\n\nNOTE: Setting the degree of tessellation to a higher value results in:\n- finer tessellation,\n- increased file size,\n- slower graphics performance, and\n- increased memory usage.",
+ "examples": [],
+ "related": [
+  "IModelDoc2.GetTessellationQuality"
+ ]
 }

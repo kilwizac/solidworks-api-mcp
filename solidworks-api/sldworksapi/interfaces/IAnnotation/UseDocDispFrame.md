@@ -3,31 +3,11 @@ type: property
 interface: IAnnotation
 member: UseDocDispFrame
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IAnnotation.FrameLineStyle
-  - IAnnotation.FrameThickness
-  - IAnnotation.FrameThicknessCustom
-keywords:
-  - annotation
-  - see
-  - also
-  - iannotation
-  - frames
-  - frame
-  - iframe
-  - annotations
-  - usedocdispframe
-  - use
-  - doc
-  - disp
-  - boolean
-readonly: null
+since_version: 2009 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IAnnotation.UseDocDispFrame
@@ -39,13 +19,14 @@ Gets or sets whether to use the document's frame's line style and thickness or a
 ```csharp
 System.Boolean UseDocDispFrame {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to use the document's frame's line style and thickness, false to use a specified line style and thickness
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSketchSegments_e
-description: Types of ISketchSegment objects.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swSketchSegments_e
@@ -23,3 +20,7 @@ Types of ISketchSegment objects.
 | `swSketchPARABOLA` | 5 |  |
 | `swSketchSPLINE` | 3 |  |
 | `swSketchTEXT` | 4 |  |
+
+## Remarks
+
+Based on these types, you can obtain the appropriate derived class (that is, ISketchLine, ISketchArc, and so on) and call the appropriate derived class functions.

@@ -3,22 +3,10 @@ type: property
 interface: ITableAnchor
 member: Type
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - type
-  - itableanchor
-  - table
-  - anchor
-  - int32
-  - vba
-  - vb
-  - net
+since_version: 2006 SP0
+categories: [drawings]
 readonly: true
 ---
 
@@ -31,16 +19,17 @@ Gets the type of table anchor.
 ```csharp
 System.Int32 Type {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of table anchor as defined in swTableAnnotationType_e
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Get Table Anchor (VBA) (Get_Table_Anchor_Example_VB.htm)
-- Get Table Anchor (VB.NET) (Get_Table_Anchor_Example_VBNET.htm)
-- Get Table Anchor (C#) (Get_Table_Anchor_Example_CSharp.htm)
+- [Get Table Anchor (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Table_Anchor_Example_VB.htm)
+- [Get Table Anchor (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Table_Anchor_Example_VBNET.htm)
+- [Get Table Anchor (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Table_Anchor_Example_CSharp.htm)

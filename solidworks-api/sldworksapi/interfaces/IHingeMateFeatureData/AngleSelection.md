@@ -3,26 +3,11 @@ type: property
 interface: IHingeMateFeatureData
 member: AngleSelection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-  - selections
-related: []
-keywords:
-  - angleselection
-  - ihingematefeaturedata
-  - hinge
-  - mate
-  - feature
-  - data
-  - angle
-  - selection
-  - boolean
-readonly: null
+since_version: 2019 SP0
+categories: [assemblies, features, selections]
+readonly: false
 ---
 
 # IHingeMateFeatureData.AngleSelection
@@ -34,9 +19,6 @@ Gets or sets whether to specify angle limits.
 ```csharp
 System.Boolean AngleSelection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,10 +27,14 @@ True to specify angle limits, false to not
 ## Remarks
 
 After setting this property to true, also set:
-IHingeMateFeatureData::Angle
-IHingeMateFeatureData::MaxVal
-IHingeMateFeatureData::MinVal
+- IHingeMateFeatureData::Angle
+- IHingeMateFeatureData::MaxVal
+- IHingeMateFeatureData::MinVal
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- IHingeMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHingeMateFeatureData)
+- [IHingeMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHingeMateFeatureData.html)

@@ -3,28 +3,10 @@ type: method
 interface: ICombineBodiesFeatureData
 member: ReleaseSelectionAccess
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related: []
-keywords:
-  - releaseselectionaccess
-  - icombinebodiesfeaturedata
-  - combine
-  - bodies
-  - feature
-  - data
-  - release
-  - selection
-  - access
-  - void
-  - vb
-  - net
-  - vba
+since_version: 2005 SP0
+categories: [features, selections]
 ---
 
 # ICombineBodiesFeatureData.ReleaseSelectionAccess
@@ -36,24 +18,19 @@ Releases access to the selections that define this combine feature.
 ```csharp
 void ReleaseSelectionAccess()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-ICombineBodiesFeatureData::AccessSelections
-puts the model into a rollback state to allow access to the selections that define this feature.
-Use this method to restore the rollback state if you did not modify the feature or use
-IFeature::ModifyDefinition
-if you did.
+ICombineBodiesFeatureData::AccessSelections puts the model into a rollback state to allow access to the selections that define this feature.
+
+Use this method to restore the rollback state if you did not modify the feature or use IFeature::ModifyDefinition if you did.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- Combine Bodies (C#) (Combine_Bodies_Example_CSharp.htm)
-- Combine Bodies (VB.NET) (Combine_Bodies_Example_VBNET.htm)
-- Combine Bodies (VBA) (Combine_Bodies_Example_VB.htm)
+- [Combine Bodies (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Combine_Bodies_Example_CSharp.htm)
+- [Combine Bodies (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Combine_Bodies_Example_VBNET.htm)
+- [Combine Bodies (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Combine_Bodies_Example_VB.htm)

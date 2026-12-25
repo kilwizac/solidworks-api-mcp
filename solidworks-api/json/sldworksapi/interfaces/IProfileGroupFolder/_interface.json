@@ -1,35 +1,29 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IProfileGroupFolder",
-    "inherits": null,
-    "description": "Allows access to a structure system profile group folder.",
-    "member_count": 8,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "GetFeature",
-      "GetPlane",
-      "GetSketch",
-      "GetStructureSystemMemberCount",
-      "GetStructureSystemMembers",
-      "ProfileSize",
-      "ProfileStandard",
-      "ProfileType"
-    ]
-  },
-  "title": "IProfileGroupFolder",
-  "description": "Allows access to a structure system profile group folder.",
-  "common_members": [
-    "GetFeature",
-    "GetPlane",
-    "GetSketch",
-    "GetStructureSystemMemberCount",
-    "GetStructureSystemMembers",
-    "ProfileSize",
-    "ProfileStandard",
-    "ProfileType"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IProfileGroupFolder",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2022 SP0",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IProfileGroupFolder",
+ "description": "Allows access to a structure system profile group folder.",
+ "remarks": "See the IStructureSystemFolder Remarks.",
+ "examples": [
+  {
+   "title": "IPrimaryMemberFacePlaneIntersectionFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData.html"
+  },
+  {
+   "title": "IPrimaryMemberPointLengthFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData.html"
+  }
+ ],
+ "related": [],
+ "accessors": [
+  "IStructureSystemFolder.GetProfileGroupFolders"
+ ]
 }

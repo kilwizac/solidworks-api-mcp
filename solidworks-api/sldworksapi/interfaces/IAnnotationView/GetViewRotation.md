@@ -3,25 +3,10 @@ type: method
 interface: IAnnotationView
 member: GetViewRotation
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - documents
-  - ui
-related:
-  - IAnnotation.GetPlane
-  - IAnnotationView.IGetViewRotation
-keywords:
-  - rotation
-  - matrix
-  - getviewrotation
-  - iannotationview
-  - annotation
-  - view
-  - object
+since_version: 2008 SP0
+categories: [dimensions, documents, ui]
 ---
 
 # IAnnotationView.GetViewRotation
@@ -33,15 +18,16 @@ Gets the rotation matrix of the annotation view relative to the X-Y plane of the
 ```csharp
 System.Object GetViewRotation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of 9 doubles of the rotation matrix of the annotation view relative to the X-Y plane of the model
 
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
+
 ## See Also
 
-- `IAnnotation.GetPlane`
 - `IAnnotationView.IGetViewRotation`
+- `IAnnotation.GetPlane`

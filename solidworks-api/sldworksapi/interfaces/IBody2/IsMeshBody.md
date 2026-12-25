@@ -3,26 +3,10 @@ type: method
 interface: IBody2
 member: IsMeshBody
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IBody2.GetMeshBody
-keywords:
-  - bodies
-  - see
-  - also
-  - ibody2
-  - mesh
-  - ismeshbody
-  - body2
-  - body
-  - boolean
-  - ifacet
+since_version: 2018 SP0
+categories: [documents, geometry]
 ---
 
 # IBody2.IsMeshBody
@@ -34,17 +18,18 @@ Gets whether this body is a mesh body.
 ```csharp
 System.Boolean IsMeshBody()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if a mesh body, false if not
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IFacet (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet)
+- [IFacet](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet.html)
 
 ## See Also
 

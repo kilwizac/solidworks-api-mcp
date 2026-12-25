@@ -3,31 +3,10 @@ type: method
 interface: IView
 member: IGetFirstMultiJogLeader
 returns: MultiJogLeader
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IMultiJogLeader.GetNext
-  - IMultiJogLeader.IGetNext
-  - IView.GetFirstMultiJogLeader
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - multi
-  - jog
-  - leaders
-  - imultijogleader
-  - view
-  - igetfirstmultijogleader
-  - first
-  - leader
+since_version: 2001Plus SP0
+categories: [drawings, ui]
 ---
 
 # IView.IGetFirstMultiJogLeader
@@ -39,16 +18,17 @@ Gets the first multi-jog leader in the view.
 ```csharp
 MultiJogLeader IGetFirstMultiJogLeader()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 First multi-jog leader
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
+- `IView.GetFirstMultiJogLeader`
 - `IMultiJogLeader.GetNext`
 - `IMultiJogLeader.IGetNext`
-- `IView.GetFirstMultiJogLeader`

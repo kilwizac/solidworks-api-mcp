@@ -3,35 +3,10 @@ type: method
 interface: IPartDoc
 member: IGetProcessedBodyWithSelFace2
 returns: Body2
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - geometry
-  - parts
-  - ui
-related:
-  - IBody2.GetProcessedBody2
-  - IBody2.GetProcessedBodyWithSelFace
-  - IBody2.IGetProcessedBody
-  - IBody2.IGetProcessedBodyWithSelFace
-  - IPartDoc.IGetProcessedBody2
-keywords:
-  - bodies
-  - see
-  - also
-  - ibody2
-  - processed
-  - igetprocessedbodywithselface2
-  - ipartdoc
-  - part
-  - doc
-  - body
-  - sel
-  - face2
-  - body2
+since_version: 2001Plus SP0
+categories: [core, geometry, parts, ui]
 ---
 
 # IPartDoc.IGetProcessedBodyWithSelFace2
@@ -43,22 +18,23 @@ Gets a processed body.
 ```csharp
 Body2 IGetProcessedBodyWithSelFace2()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Processed body , which is a copy of the body for this part
+Processed body, which is a copy of the body for this part
 
 ## Remarks
 
 This method requires that you preselect a face.
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## See Also
 
+- `IPartDoc.IGetProcessedBody2`
 - `IBody2.GetProcessedBody2`
 - `IBody2.GetProcessedBodyWithSelFace`
 - `IBody2.IGetProcessedBody`
 - `IBody2.IGetProcessedBodyWithSelFace`
-- `IPartDoc.IGetProcessedBody2`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swWzdHoleCosmeticThreadTypes_e
-description: Hole Wizard cosmetic thread types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swWzdHoleCosmeticThreadTypes_e

@@ -3,23 +3,10 @@ type: property
 interface: IMateEntity2
 member: ReferenceType2
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related:
-  - IMateEntity2.Reference
-  - IMateEntity2.ReferenceComponent
-keywords:
-  - referencetype2
-  - imateentity2
-  - mate
-  - entity2
-  - reference
-  - type2
-  - int32
+since_version: 2006 SP4
+categories: [assemblies]
 readonly: true
 ---
 
@@ -32,13 +19,14 @@ Gets the mate entity reference type for this mate entity.
 ```csharp
 System.Int32 ReferenceType2 {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Type of mate reference as defined in swSelectType_e }}end!kadov
+Type of mate reference as defined in swSelectType_e
+
+## Availability
+
+SOLIDWORKS 2006 SP4 and later
 
 ## See Also
 

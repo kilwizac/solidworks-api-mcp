@@ -3,23 +3,11 @@ type: property
 interface: IDimXpertManager
 member: SchemaDescription
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - schemadescription
-  - idimxpertmanager
-  - dim
-  - xpert
-  - manager
-  - schema
-  - description
-  - string
-readonly: null
+since_version: 2010 SP0
+categories: [documents]
+readonly: false
 ---
 
 # IDimXpertManager.SchemaDescription
@@ -31,9 +19,6 @@ Gets the description of the DimXpert schema.
 ```csharp
 System.String SchemaDescription {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,3 +27,7 @@ The description of the DimXpert schema
 ## Remarks
 
 This property corresponds to a Properties menu item when the right-mouse-button is clicked on a schema in the DimXpertManager tab.
+
+## Availability
+
+SOLIDWORKS 2010 SP0 and later

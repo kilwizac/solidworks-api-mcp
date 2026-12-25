@@ -3,25 +3,11 @@ type: property
 interface: ISpring
 member: Revolution
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related:
-  - ISpring.EndingPitch
-  - ISpring.EndingRevolution
-  - ISpring.Height
-  - ISpring.Pitch
-  - ISpring.StartingPitch
-  - ISpring.StartingRevolution
-keywords:
-  - revolution
-  - ispring
-  - spring
-  - double
-readonly: null
+since_version: 2005 SP1
+categories: [documents]
+readonly: false
 ---
 
 # ISpring.Revolution
@@ -33,13 +19,14 @@ Gets or sets the number of revolutions for the spring.
 ```csharp
 System.Double Revolution {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of revolutions
+
+## Availability
+
+SOLIDWORKS 2005 SP1 and later
 
 ## See Also
 

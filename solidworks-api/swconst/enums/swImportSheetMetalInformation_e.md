@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swImportSheetMetalInformation_e
-description: Derived part sheet metal information import options.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swImportSheetMetalInformation_e

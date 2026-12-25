@@ -3,27 +3,11 @@ type: property
 interface: IDrSection
 member: DisplaySurfaceBodies
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-related: []
-keywords:
-  - section
-  - views
-  - see
-  - also
-  - idrsection
-  - surfaces
-  - displaysurfacebodies
-  - dr
-  - display
-  - surface
-  - bodies
-  - boolean
-readonly: null
+since_version: 2015 SP0
+categories: [drawings]
+readonly: false
 ---
 
 # IDrSection.DisplaySurfaceBodies
@@ -35,14 +19,15 @@ Gets or sets whether to display surface bodies in this section view.
 ```csharp
 System.Boolean DisplaySurfaceBodies {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to display surface bodies, false to not
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- IDrSection (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDrSection)
+- [IDrSection](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDrSection.html)

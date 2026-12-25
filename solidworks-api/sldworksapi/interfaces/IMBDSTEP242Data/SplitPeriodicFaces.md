@@ -3,23 +3,11 @@ type: property
 interface: IMBDSTEP242Data
 member: SplitPeriodicFaces
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - splitperiodicfaces
-  - imbdstep242data
-  - imbdstep242
-  - data
-  - split
-  - periodic
-  - faces
-  - boolean
-readonly: null
+since_version: 2025 SP3
+categories: [geometry]
+readonly: false
 ---
 
 # IMBDSTEP242Data.SplitPeriodicFaces
@@ -31,14 +19,15 @@ Gets or sets whether to split periodic faces into two.
 ```csharp
 System.Boolean SplitPeriodicFaces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to split periodic faces, false to not
 
+## Availability
+
+SOLIDWORKS 2025 SP3 and later
+
 ## Examples
 
-- IMBDSTEP242Data (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBDSTEP242Data)
+- [IMBDSTEP242Data](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBDSTEP242Data.html)

@@ -3,23 +3,11 @@ type: property
 interface: IOneBendFeatureData
 member: BendAllowance
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - bendallowance
-  - ionebendfeaturedata
-  - one
-  - bend
-  - feature
-  - data
-  - allowance
-  - double
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IOneBendFeatureData.BendAllowance
@@ -31,10 +19,3 @@ Obsolete. Superseded by IOneBendFeatureData::GetCustomBendAllowance and IOneBend
 ```csharp
 System.Double BendAllowance {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,30 +3,10 @@ type: method
 interface: IDimPatternFeatureData
 member: GetInstanceIndex
 returns: System.Int32
-parameters:
-  -
-    name: InstanceName
-    type: System.String
-    description: Name of the pattern instance (see Remarks )
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IDimPatternFeatureData.GetInstanceCount
-keywords:
-  - getinstanceindex
-  - idimpatternfeaturedata
-  - dim
-  - pattern
-  - feature
-  - data
-  - instance
-  - index
-  - name
-  - string
-  - int32
+since_version: 2015 SP0
+categories: [features]
 ---
 
 # IDimPatternFeatureData.GetInstanceIndex
@@ -36,14 +16,12 @@ Gets the index of the pattern instance in the FeatureManager design tree in the 
 ## Signature
 
 ```csharp
-System.Int32 GetInstanceIndex( 
-   System.String
-InstanceName
-)
+System.Int32 GetInstanceIndex(System.String InstanceName)
 ```
+
 ## Parameters
 
-- `InstanceName` (System.String): Name of the pattern instance (see Remarks )
+- `InstanceName` (System.String): Name of the pattern instance (see Remarks)
 
 ## Return Value
 
@@ -51,9 +29,11 @@ Index of InstanceName in the FeatureManager design tree
 
 ## Remarks
 
-Use
-IDimPatternFeatureData::GetInstanceNameByIndex
-to get InstanceName.
+Use IDimPatternFeatureData::GetInstanceNameByIndex to get InstanceName.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
 
 ## See Also
 

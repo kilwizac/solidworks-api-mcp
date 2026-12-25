@@ -3,23 +3,10 @@ type: method
 interface: IBomFeature
 member: GetReferencedModelName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - features
-related: []
-keywords:
-  - getreferencedmodelname
-  - ibomfeature
-  - bom
-  - feature
-  - referenced
-  - model
-  - name
-  - string
+since_version: 2007 SP5
+categories: [drawings, features]
 ---
 
 # IBomFeature.GetReferencedModelName
@@ -31,10 +18,11 @@ Gets the name of the model referenced by this BOM feature.
 ```csharp
 System.String GetReferencedModelName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of the model referenced by this BOM feature
+
+## Availability
+
+SOLIDWORKS 2007 SP5 and later

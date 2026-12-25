@@ -3,25 +3,11 @@ type: property
 interface: IDisplayDimension
 member: VerticalJustification
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.AddDisplayText
-  - IDisplayDimension.HorizontalJustification
-  - IDisplayDimension.IAddDisplayText
-keywords:
-  - verticaljustification
-  - idisplaydimension
-  - display
-  - dimension
-  - vertical
-  - justification
-  - int32
-readonly: null
+since_version: 2004 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IDisplayDimension.VerticalJustification
@@ -33,9 +19,6 @@ Gets the dimension text's vertical justification.
 ```csharp
 System.Int32 VerticalJustification {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,12 +26,14 @@ Vertical justification as defined in swVerticalJustification_e
 
 ## Remarks
 
-After using this property, use
-IModelDoc2::GraphicsRedraw2
-to redraw the graphics window to see your changes.
+After using this property, use IModelDoc2::GraphicsRedraw2 to redraw the graphics window to see your changes.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## See Also
 
-- `IDisplayDimension.AddDisplayText`
 - `IDisplayDimension.HorizontalJustification`
+- `IDisplayDimension.AddDisplayText`
 - `IDisplayDimension.IAddDisplayText`

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swApiToolboxItemExportStatus_e
-description: Return codes for toolbox item export.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swApiToolboxItemExportStatus_e

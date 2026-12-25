@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSecondaryMemberBetweenPointsDistanceFromEndType_e
-description: Distance types of structure system secondary members created between end points of primary members.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swSecondaryMemberBetweenPointsDistanceFromEndType_e

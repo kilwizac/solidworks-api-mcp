@@ -3,29 +3,10 @@ type: method
 interface: IFeature
 member: GetOwnerFeature
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.GetChildren
-  - IFeature.GetFirstSubFeature
-  - IFeature.GetNextSubFeature
-  - IFeature.GetParents
-  - IFeature.IGetChildren
-  - IFeature.IGetFirstSubFeature
-  - IFeature.IGetNextSubFeature
-  - IFeature.IGetParents
-keywords:
-  - child
-  - parent
-  - relations
-  - getownerfeature
-  - ifeature
-  - feature
-  - owner
+since_version: 2006 SP0
+categories: [features]
 ---
 
 # IFeature.GetOwnerFeature
@@ -37,13 +18,14 @@ Gets the feature that owns this feature.
 ```csharp
 Feature GetOwnerFeature()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to the feature that owns this feature
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 

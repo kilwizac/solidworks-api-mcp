@@ -3,22 +3,10 @@ type: method
 interface: IModelDoc
 member: ShowSolidBody
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - geometry
-related: []
-keywords:
-  - showsolidbody
-  - imodeldoc
-  - model
-  - doc
-  - show
-  - solid
-  - body
-  - void
+categories: [geometry]
 ---
 
 # IModelDoc.ShowSolidBody
@@ -30,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::ShowSolidBody.
 ```csharp
 void ShowSolidBody()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

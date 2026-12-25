@@ -3,33 +3,10 @@ type: method
 interface: IRevisionTableAnnotation
 member: GetAllCustomPropertiesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IRevisionTableAnnotation.GetAllCustomProperties
-  - IRevisionTableAnnotation.GetColumnCustomProperty
-  - IRevisionTableAnnotation.SetColumnCustomProperty
-keywords:
-  - custom
-  - properties
-  - see
-  - also
-  - icustompropertymanager
-  - revision
-  - tables
-  - irevisiontableannotation
-  - irevisiontablefeature
-  - interfaces
-  - getallcustompropertiescount
-  - table
-  - annotation
-  - all
-  - count
-  - int32
+since_version: 2005 SP0
+categories: [dimensions]
 ---
 
 # IRevisionTableAnnotation.GetAllCustomPropertiesCount
@@ -41,9 +18,6 @@ Gets the number of items in the list of available custom properties that can be 
 ```csharp
 System.Int32 GetAllCustomPropertiesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,10 +25,13 @@ Number of available custom properties
 
 ## Remarks
 
-Call this method before calling
-IRevisionTableAnnotation::IGetAllCustomProperties
-to get the value of Count.
+Call this method before calling IRevisionTableAnnotation::IGetAllCustomProperties to get the value of Count.
+
 The list of available custom properties includes all of the items in the revision table, which includes items from the file summary items and file custom properties that have been set.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

@@ -3,28 +3,10 @@ type: method
 interface: ITitleBlockTableFeature
 member: GetTableAnnotations
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-  - features
-related: []
-keywords:
-  - gettableannotations
-  - ititleblocktablefeature
-  - title
-  - block
-  - table
-  - feature
-  - annotations
-  - object
-  - tables
-  - vba
-  - vb
-  - net
+since_version: 2010 SP0
+categories: [dimensions, drawings, features]
 ---
 
 # ITitleBlockTableFeature.GetTableAnnotations
@@ -36,16 +18,17 @@ Gets all of the title block table annotations in this title block table feature.
 ```csharp
 System.Object GetTableAnnotations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of table annotations in this title block table feature
 
+## Availability
+
+SOLIDWORKS 2010 SP0 and later
+
 ## Examples
 
-- Get Title Block Tables (VBA) (Get_Title_Block_Tables_Example_VB6.htm)
-- Get Title Block Tables (VB.NET) (Get_Title_Block_Tables_Example_VBNET.htm)
-- Get Title Block Tables (C#) (Get_Title_Block_Tables_Example_CSharp.htm)
+- [Get Title Block Tables (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Title_Block_Tables_Example_VB6.htm)
+- [Get Title Block Tables (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Title_Block_Tables_Example_VBNET.htm)
+- [Get Title Block Tables (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Title_Block_Tables_Example_CSharp.htm)

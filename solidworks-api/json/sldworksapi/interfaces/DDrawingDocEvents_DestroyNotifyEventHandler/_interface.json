@@ -1,17 +1,20 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DDrawingDocEvents_DestroyNotifyEventHandler",
-    "inherits": null,
-    "description": "Obsolete. Superseded by\nDDrawingDocEvents_DestroyNotify2EventHandler\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "drawings"
-    ],
-    "common_members": []
-  },
-  "title": "DDrawingDocEvents_DestroyNotifyEventHandler",
-  "description": "Obsolete. Superseded by\nDDrawingDocEvents_DestroyNotify2EventHandler\n.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DDrawingDocEvents_DestroyNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "drawings"
+  ]
+ },
+ "title": "DDrawingDocEvents_DestroyNotifyEventHandler",
+ "description": "Obsolete. Superseded by DDrawingDocEvents_DestroyNotify2EventHandler.",
+ "signature": "public delegate System.Int32 DDrawingDocEvents_DestroyNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swDrawingDestroyNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

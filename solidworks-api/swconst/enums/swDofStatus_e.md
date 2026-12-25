@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swDofStatus_e
-description: Dof status.
-member_count: 7
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 7
+categories: [constants]
 ---
 
 # swDofStatus_e

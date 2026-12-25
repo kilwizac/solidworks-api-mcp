@@ -3,26 +3,11 @@ type: property
 interface: ISurfaceCutFeatureData
 member: Flip
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - flip
-  - isurfacecutfeaturedata
-  - surface
-  - cut
-  - feature
-  - data
-  - boolean
-  - modify
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # ISurfaceCutFeatureData.Flip
@@ -34,9 +19,6 @@ Gets or sets the flip setting for this surface cut.
 ```csharp
 System.Boolean Flip {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,12 +27,15 @@ True if the surface is flipped, false if not
 ## Remarks
 
 To access this interface, you must declare it as SurfCutFeatureData or ISurfCutFeatureData. See the examples for details.
-See
-Accessing Selections that Define Features
-for additional details.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Modify Surface-cut Feature (C#) (Modify_Surface_Cut_Feature_Example_CSharp.htm)
-- Modify Surface-cut Feature (VB.NET) (Modify_Surface_Cut_Feature_Example_VBNET.htm)
-- Modify Surface-cut Feature (VBA) (Modify_Surface_Cut_Feature_Example_VB.htm)
+- [Modify Surface-cut Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Surface_Cut_Feature_Example_CSharp.htm)
+- [Modify Surface-cut Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Surface_Cut_Feature_Example_VBNET.htm)
+- [Modify Surface-cut Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Modify_Surface_Cut_Feature_Example_VB.htm)

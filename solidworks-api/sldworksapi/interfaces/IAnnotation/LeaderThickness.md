@@ -3,38 +3,11 @@ type: property
 interface: IAnnotation
 member: LeaderThickness
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IAnnotation.BentLeaderLength
-  - IAnnotation.GetDashedLeader
-  - IAnnotation.GetLeaderAllAround
-  - IAnnotation.GetLeaderCount
-  - IAnnotation.GetLeaderPerpendicular
-  - IAnnotation.GetLeaderPointsAtIndex
-  - IAnnotation.GetLeaderSide
-  - IAnnotation.GetLeaderStyle
-  - IAnnotation.GetMultiJogLeaderCount
-  - IAnnotation.GetMultiJogLeaders
-  - IAnnotation.LeaderLineStyle
-  - IAnnotation.LeaderThicknessCustom
-  - IAnnotation.SetLeader3
-keywords:
-  - leaders
-  - annotations
-  - annotation
-  - see
-  - also
-  - iannotation
-  - leaderthickness
-  - leader
-  - thickness
-  - int32
-readonly: null
+since_version: 2009 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IAnnotation.LeaderThickness
@@ -46,9 +19,6 @@ Gets or sets the leader's line thickness for this annotation.
 ```csharp
 System.Int32 LeaderThickness {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -56,12 +26,14 @@ Leader's line thickness as defined by swLineWeights_e
 
 ## Remarks
 
-IAnnotation::UseDocDispLeader
-must be false for this property to have any effect.
+IAnnotation::UseDocDispLeader must be false for this property to have any effect.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## See Also
 
-- `IAnnotation.BentLeaderLength`
 - `IAnnotation.GetDashedLeader`
 - `IAnnotation.GetLeaderAllAround`
 - `IAnnotation.GetLeaderCount`
@@ -71,6 +43,7 @@ must be false for this property to have any effect.
 - `IAnnotation.GetLeaderStyle`
 - `IAnnotation.GetMultiJogLeaderCount`
 - `IAnnotation.GetMultiJogLeaders`
+- `IAnnotation.SetLeader3`
+- `IAnnotation.BentLeaderLength`
 - `IAnnotation.LeaderLineStyle`
 - `IAnnotation.LeaderThicknessCustom`
-- `IAnnotation.SetLeader3`

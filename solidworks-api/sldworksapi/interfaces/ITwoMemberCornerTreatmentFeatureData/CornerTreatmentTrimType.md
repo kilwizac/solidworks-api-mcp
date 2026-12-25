@@ -3,27 +3,11 @@ type: property
 interface: ITwoMemberCornerTreatmentFeatureData
 member: CornerTreatmentTrimType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - cornertreatmenttrimtype
-  - itwomembercornertreatmentfeaturedata
-  - two
-  - member
-  - corner
-  - treatment
-  - feature
-  - data
-  - trim
-  - type
-  - int32
-  - icornermanagementfolder
-readonly: null
+since_version: 2023 SP0
+categories: [features]
+readonly: false
 ---
 
 # ITwoMemberCornerTreatmentFeatureData.CornerTreatmentTrimType
@@ -35,14 +19,15 @@ Gets and sets the corner treatment trim type for this two member corner treatmen
 ```csharp
 System.Int32 CornerTreatmentTrimType {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Corner treatment trim type as defined by swCornerTreatmentTrimType_e
 
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
 ## Examples
 
-- ICornerManagementFolder (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder)
+- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swModelRebuildStatus_e
-description: Rebuild status of model. Bitmask.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swModelRebuildStatus_e

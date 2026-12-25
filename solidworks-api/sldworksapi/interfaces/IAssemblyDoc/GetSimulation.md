@@ -3,21 +3,10 @@ type: method
 interface: IAssemblyDoc
 member: GetSimulation
 returns: Simulation
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - assemblies
-  - core
-  - ui
-related: []
-keywords:
-  - getsimulation
-  - iassemblydoc
-  - assembly
-  - doc
-  - simulation
+since_version: 2006 SP0
+categories: [assemblies, core, ui]
 ---
 
 # IAssemblyDoc.GetSimulation
@@ -29,9 +18,6 @@ Obsolete. Not superseded.
 ```csharp
 Simulation GetSimulation()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -39,6 +25,8 @@ ISimulation
 
 ## Remarks
 
-The
-Simulation
-folder is returned even if the folder does not yet exist or does not currently appear in the FeatureManager design tree.
+The Simulation folder is returned even if the folder does not yet exist or does not currently appear in the FeatureManager design tree.
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later

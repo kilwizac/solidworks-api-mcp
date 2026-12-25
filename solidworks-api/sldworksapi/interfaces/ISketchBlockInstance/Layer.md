@@ -3,28 +3,11 @@ type: property
 interface: ISketchBlockInstance
 member: Layer
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - layer
-  - ilayer
-  - ilayermgr
-  - sketch
-  - block
-  - instance
-  - string
-readonly: null
+since_version: 2007 SP0
+categories: [sketches]
+readonly: false
 ---
 
 # ISketchBlockInstance.Layer
@@ -36,10 +19,11 @@ Gets or sets the name of the layer where this block is located.
 ```csharp
 System.String Layer {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of layer
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later

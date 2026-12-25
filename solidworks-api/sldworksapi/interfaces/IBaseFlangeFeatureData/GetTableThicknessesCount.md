@@ -3,30 +3,10 @@ type: method
 interface: IBaseFlangeFeatureData
 member: GetTableThicknessesCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBaseFlangeFeatureData.GaugeTablePath
-  - IBaseFlangeFeatureData.GetTableThicknesses
-  - IBaseFlangeFeatureData.OverrideThickness
-  - IBaseFlangeFeatureData.TableThickness
-  - IBaseFlangeFeatureData.ThicknessTableName
-  - IBaseFlangeFeatureData.UseGaugeTable
-keywords:
-  - gettablethicknessescount
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - table
-  - thicknesses
-  - count
-  - int32
+since_version: 2008 SP0
+categories: [features]
 ---
 
 # IBaseFlangeFeatureData.GetTableThicknessesCount
@@ -38,9 +18,6 @@ Gets the number of names of the thicknesses in the gauge table for this base fla
 ```csharp
 System.Int32 GetTableThicknessesCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -48,14 +25,16 @@ Number of names of the thicknesses
 
 ## Remarks
 
-Call this method before calling
-IBaseFlangeFeatureData::IGetTableThicknesses
-to get the size of the array for that method.
+Call this method before calling IBaseFlangeFeatureData::IGetTableThicknesses to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 
-- `IBaseFlangeFeatureData.GaugeTablePath`
 - `IBaseFlangeFeatureData.GetTableThicknesses`
+- `IBaseFlangeFeatureData.GaugeTablePath`
 - `IBaseFlangeFeatureData.OverrideThickness`
 - `IBaseFlangeFeatureData.TableThickness`
 - `IBaseFlangeFeatureData.ThicknessTableName`

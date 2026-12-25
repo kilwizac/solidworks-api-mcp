@@ -1,62 +1,39 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IModelViewManager",
-    "member": "LinkedViews",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "ui"
-    ],
-    "related": [
-      "IModelView.Linked",
-      "IModelViewManager.ViewportDisplay"
-    ],
-    "keywords": [
-      "viewports",
-      "link",
-      "linkedviews",
-      "imodelviewmanager",
-      "model",
-      "view",
-      "manager",
-      "linked",
-      "views",
-      "boolean",
-      "vb",
-      "net",
-      "vba"
-    ],
-    "readonly": null
-  },
-  "title": "IModelViewManager.LinkedViews",
-  "description": "Gets or sets whether linking of viewports is enabled in this document.",
-  "signature": "System.Boolean LinkedViews {get; set;}",
-  "parameters": [],
-  "returns": "True if linking of viewports is enabled in this document, false if not",
-  "remarks": "",
-  "examples": [
-    {
-      "title": "Set Viewports (VB.NET)",
-      "href": "Set_Viewports_Example_VBNET.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Set Viewports (VBA)",
-      "href": "Set_Viewports_Example_VB.htm",
-      "code_blocks": []
-    },
-    {
-      "title": "Set Viewports (C#)",
-      "href": "Set_Viewports_Example_CSharp.htm",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IModelViewManager",
+  "member": "LinkedViews",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2006 SP0",
+  "categories": [
+   "ui"
   ],
-  "related": [
-    "IModelView.Linked",
-    "IModelViewManager.ViewportDisplay"
-  ]
+  "readonly": false
+ },
+ "title": "IModelViewManager.LinkedViews",
+ "description": "Gets or sets whether linking of viewports is enabled in this document.",
+ "signature": "System.Boolean LinkedViews {get; set;}",
+ "parameters": [],
+ "returns": "True if linking of viewports is enabled in this document, false if not",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Set Viewports (VB.NET)",
+   "href": "Set_Viewports_Example_VBNET.htm"
+  },
+  {
+   "title": "Set Viewports (VBA)",
+   "href": "Set_Viewports_Example_VB.htm"
+  },
+  {
+   "title": "Set Viewports (C#)",
+   "href": "Set_Viewports_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IModelView.Linked",
+  "IModelViewManager.ViewportDisplay"
+ ]
 }

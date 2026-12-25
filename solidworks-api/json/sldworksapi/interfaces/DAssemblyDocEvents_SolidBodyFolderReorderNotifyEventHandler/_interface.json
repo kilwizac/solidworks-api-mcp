@@ -1,18 +1,42 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_SolidBodyFolderReorderNotifyEventHandler",
-    "inherits": null,
-    "description": "Fired with a solid body folder is reordered, e.g., using\nIModelDocExtension::ReorderFeature2\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "geometry"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_SolidBodyFolderReorderNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP0",
+  "categories": [
+   "assemblies",
+   "geometry"
+  ]
+ },
+ "title": "DAssemblyDocEvents_SolidBodyFolderReorderNotifyEventHandler",
+ "description": "Fired with a solid body folder is reordered, e.g., using IModelDocExtension::ReorderFeature2.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_SolidBodyFolderReorderNotifyEventHandler(System.String Component, System.String Source, System.String Target, System.Int32 ReorderLocation)",
+ "parameters": [
+  {
+   "name": "Component",
+   "type": "System.String",
+   "description": "Name of component"
   },
-  "title": "DAssemblyDocEvents_SolidBodyFolderReorderNotifyEventHandler",
-  "description": "Fired with a solid body folder is reordered, e.g., using\nIModelDocExtension::ReorderFeature2\n.",
-  "common_members": []
+  {
+   "name": "Source",
+   "type": "System.String",
+   "description": "Item to move to a location with respect to the Target item"
+  },
+  {
+   "name": "Target",
+   "type": "System.String",
+   "description": "Item around which to move the Source item; could be a body folder"
+  },
+  {
+   "name": "ReorderLocation",
+   "type": "System.Int32",
+   "description": "Move location as defined by swMoveLocation_e"
+  }
+ ],
+ "returns": "",
+ "remarks": "The Source and Target items can be these types:\n- swSelectType_e.swSelBODYFOLDER\n- swSelectType_e.swSelSUBWELDFOLDER\n- swSelectType_e.swSelSUBATOMFOLDER\n- swSelectType_e.swSelSOLIDBODIES\n\nIf developing a C++ application, use swAssemblySolidBodyFolderReorderNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

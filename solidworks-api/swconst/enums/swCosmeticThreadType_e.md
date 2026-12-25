@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swCosmeticThreadType_e
-description: Cosmetic thread types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swCosmeticThreadType_e

@@ -3,22 +3,10 @@ type: method
 interface: IFeatureManager
 member: FeatureAdvancedTableDrivenPattern
 returns: Feature
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - featureadvancedtabledrivenpattern
-  - ifeaturemanager
-  - feature
-  - manager
-  - advanced
-  - table
-  - driven
-  - pattern
+since_version: 2015 SP0
+categories: [features]
 ---
 
 # IFeatureManager.FeatureAdvancedTableDrivenPattern
@@ -30,9 +18,6 @@ Obsolete. See IFeatureManager::CreateFeature and the Remarks in IDimPatternFeatu
 ```csharp
 Feature FeatureAdvancedTableDrivenPattern()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,9 @@ Feature
 ## Remarks
 
 This method inserts a variable pattern feature, which uses a table to store the dimensions and values of the pattern instances.
-Call this method after calling
-IFeatureManager::InsertVaryInstanceOverride
-to create an advanced variable pattern feature.
+
+Call this method after calling IFeatureManager::InsertVaryInstanceOverride to create an advanced variable pattern feature.
+
+## Availability
+
+SOLIDWORKS 2015 SP0 and later

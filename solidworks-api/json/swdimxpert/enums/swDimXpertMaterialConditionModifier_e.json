@@ -1,0 +1,42 @@
+{
+ "frontmatter": {
+  "type": "enum",
+  "name": "swDimXpertMaterialConditionModifier_e",
+  "docset": "swdimxpert",
+  "member_count": 5,
+  "categories": [
+   "constants"
+  ]
+ },
+ "title": "swDimXpertMaterialConditionModifier_e",
+ "description": "DimXpert material condition modifiers.",
+ "values": [
+  {
+   "member": "swDimXpertMaterialConditionModifier_unknown",
+   "value": "0",
+   "description": ""
+  },
+  {
+   "member": "swDimXpertMCM_LMC",
+   "value": "1",
+   "description": "Least material condition"
+  },
+  {
+   "member": "swDimXpertMCM_MMC",
+   "value": "2",
+   "description": "Maximum material condition"
+  },
+  {
+   "member": "swDimXpertMCM_NoMCM",
+   "value": "3",
+   "description": "No material condition modifier"
+  },
+  {
+   "member": "swDimXpertMCM_RFS",
+   "value": "4",
+   "description": "Regardless of feature size"
+  }
+ ],
+ "remarks": "The material condition modifiers of this enumeration can be applied to the tolerance or datums of a geometric tolerance to set the least, maximum, and RFS material conditions for a feature. MMC, LMC, and RFS can be applied only to features of size, such as holes. Material condition modifiers of geometric tolerances are set by clicking the Geometric Tolerances icon on the DimXpert tool bar and selecting MCM symbols that map to the members of this enumeration as follows:\n\n| DimXpert MCM Symbol | Enumeration member |\n|---|---|\n| L | swDimXpertMCM_LMC |\n| M | swDimXpertMCM_MMC |\n| (blank) | swDimXpertMCM_NoMCM |\n| S | swDimXpertMCM_RFS |",
+ "related": []
+}

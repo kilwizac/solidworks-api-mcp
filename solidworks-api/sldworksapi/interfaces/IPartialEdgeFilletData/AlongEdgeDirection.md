@@ -3,25 +3,10 @@ type: property
 interface: IPartialEdgeFilletData
 member: AlongEdgeDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-  - parts
-related: []
-keywords:
-  - alongedgedirection
-  - ipartialedgefilletdata
-  - partial
-  - edge
-  - fillet
-  - data
-  - along
-  - direction
-  - boolean
+since_version: 2020 SP0
+categories: [features, geometry, parts]
 readonly: true
 ---
 
@@ -34,9 +19,6 @@ Gets which end of the edge to start the fillet.
 ```csharp
 System.Boolean AlongEdgeDirection {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,6 +26,8 @@ True to start the fillet at the start point of the edge, false to start the fill
 
 ## Remarks
 
-To modify the starting point of the fillet after creation, you must call
-IPartialEdgeFilletData::SetPartialFilletParameters
-.
+To modify the starting point of the fillet after creation, you must call IPartialEdgeFilletData::SetPartialFilletParameters.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later

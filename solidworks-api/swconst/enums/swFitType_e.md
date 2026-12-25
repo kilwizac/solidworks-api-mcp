@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swFitType_e
-description: Fit types.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swFitType_e

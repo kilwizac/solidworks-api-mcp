@@ -3,26 +3,10 @@ type: method
 interface: IModelView
 member: GetBkgdImageDisplayAreaAspectRatio
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
 since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - background
-  - image
-  - getbkgdimagedisplayareaaspectratio
-  - imodelview
-  - model
-  - view
-  - bkgd
-  - display
-  - area
-  - aspect
-  - ratio
-  - double
+categories: [ui]
 ---
 
 # IModelView.GetBkgdImageDisplayAreaAspectRatio
@@ -34,9 +18,6 @@ Gets the aspect ratio (width/height) of the area of the window where the backgro
 ```csharp
 System.Double GetBkgdImageDisplayAreaAspectRatio()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 

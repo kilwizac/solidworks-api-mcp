@@ -3,24 +3,11 @@ type: property
 interface: IBaseFlangeFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - reversedirection
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2001 SP1
+categories: [features]
+readonly: false
 ---
 
 # IBaseFlangeFeatureData.ReverseDirection
@@ -32,14 +19,15 @@ Gets or sets whether to reverse the direction of extension of this base flange f
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True reverses the direction of the feature's extension, false does not
 
+## Availability
+
+SOLIDWORKS 2001 SP1 and later
+
 ## Examples
 
-- IBaseFlangeFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData)
+- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)

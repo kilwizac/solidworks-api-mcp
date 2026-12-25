@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSMCommandStatus_e
-description: Return conditions for various sheet metal APIs that attempt to do set operations.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swSMCommandStatus_e

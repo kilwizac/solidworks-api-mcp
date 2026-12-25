@@ -3,23 +3,11 @@ type: property
 interface: IExtrudeFeatureData2
 member: BothDirections
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - bothdirections
-  - iextrudefeaturedata2
-  - extrude
-  - feature
-  - data2
-  - both
-  - directions
-  - boolean
-readonly: null
+since_version: 2001Plus SP0
+categories: [features]
+readonly: false
 ---
 
 # IExtrudeFeatureData2.BothDirections
@@ -31,10 +19,11 @@ Gets or sets whether the extrusion is in both directions.
 ```csharp
 System.Boolean BothDirections {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if extrusion is in both directions, false if not
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later

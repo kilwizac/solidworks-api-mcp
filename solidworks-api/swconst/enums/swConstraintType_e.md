@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swConstraintType_e
-description: Sketch constraints.
-member_count: 86
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 86
+categories: [constants]
 ---
 
 # swConstraintType_e
@@ -89,7 +86,7 @@ Sketch constraints.
 | `swConstraintType_RADIALOFFSET` | 78 | For routing pipe offsets |
 | `swConstraintType_RADIUS` | 3 |  |
 | `swConstraintType_SAMECURVELENGTH` | 85 | Equal arc/spline length |
-| `swConstraintType_SAMEISOPARAM` | 59 | Common relation for all pieces ( for the face ) of the surface's iso curve |
+| `swConstraintType_SAMEISOPARAM` | 59 | Common relation for all pieces (for the face) of the surface's iso curve |
 | `swConstraintType_SAMELENGTH` | 14 |  |
 | `swConstraintType_SAMESLOTS` | 75 | Same slot width and length |
 | `swConstraintType_SKETCHOFFSET` | 47 | Between entities of the same sketch |

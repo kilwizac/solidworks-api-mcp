@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBoundaryBossDirection_e
-description: Boundary feature directions.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swBoundaryBossDirection_e

@@ -3,31 +3,10 @@ type: method
 interface: IHoleTable
 member: GetTableAnnotations
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-related:
-  - IHoleTable.GetTableAnnotationCount
-  - IHoleTable.IGetTableAnnotations
-keywords:
-  - split
-  - table
-  - gettableannotations
-  - iholetable
-  - hole
-  - annotations
-  - object
-  - hide
-  - show
-  - first
-  - column
-  - vb
-  - net
-  - vba
+since_version: 2004 SP0
+categories: [dimensions, drawings]
 ---
 
 # IHoleTable.GetTableAnnotations
@@ -39,9 +18,6 @@ Gets the hole table annotations for this hole table feature.
 ```csharp
 System.Object GetTableAnnotations()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -49,15 +25,17 @@ Array of IHoleTableAnnotation objects for this hole table feature
 
 ## Remarks
 
-Because many of the
-ITableAnnotation
-APIs apply to all parts of a table annotation that has been split, you might not want all of the table annotations when just one table annotation would be sufficient.
+Because many of the ITableAnnotation APIs apply to all parts of a table annotation that has been split, you might not want all of the table annotations when just one table annotation would be sufficient.
+
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- Hide or Show First Column in Hole Table (VB.NET) (Hide_or_Show_First_Column_in_Hole_Table_Example_VBNET.htm)
-- Hide or Show First Column in Hole Table (VBA) (Hide_or_Show_First_Column_in_Hole_Table_Example_VB.htm)
-- Hide or Show First Column in Hole Table (C#) (Hide_or_Show_First_Column_in_Hole_Table_Example_CSharp.htm)
+- [Hide or Show First Column in Hole Table (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Hide_or_Show_First_Column_in_Hole_Table_Example_VBNET.htm)
+- [Hide or Show First Column in Hole Table (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Hide_or_Show_First_Column_in_Hole_Table_Example_VB.htm)
+- [Hide or Show First Column in Hole Table (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Hide_or_Show_First_Column_in_Hole_Table_Example_CSharp.htm)
 
 ## See Also
 

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMILeaderLocation_e
-description: PMI leader locations.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPMILeaderLocation_e

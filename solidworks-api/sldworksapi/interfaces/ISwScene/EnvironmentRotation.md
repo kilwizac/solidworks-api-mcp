@@ -3,23 +3,11 @@ type: property
 interface: ISwScene
 member: EnvironmentRotation
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - scene
-  - environment
-  - properties
-  - environmentrotation
-  - iswscene
-  - sw
-  - rotation
-  - double
-readonly: null
+since_version: 2015 SP0
+categories: [documents]
+readonly: false
 ---
 
 # ISwScene.EnvironmentRotation
@@ -31,14 +19,15 @@ Gets or sets the rotation of the environment image of this scene.
 ```csharp
 System.Double EnvironmentRotation {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 0.0 <= Rotation in degrees <= 360.0
 
+## Availability
+
+SOLIDWORKS 2015 SP0 and later
+
 ## Examples
 
-- ISwScene (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene)
+- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)

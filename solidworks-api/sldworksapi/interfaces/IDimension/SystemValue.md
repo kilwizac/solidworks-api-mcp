@@ -3,21 +3,11 @@ type: property
 interface: IDimension
 member: SystemValue
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - dimensions
-  - documents
-related: []
-keywords:
-  - systemvalue
-  - idimension
-  - dimension
-  - value
-  - double
-readonly: null
+categories: [dimensions, documents]
+readonly: false
 ---
 
 # IDimension.SystemValue
@@ -29,10 +19,3 @@ Obsolete. Superseded by IDimension::GetSystemValue3, IDimension::IGetSystemValue
 ```csharp
 System.Double SystemValue {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

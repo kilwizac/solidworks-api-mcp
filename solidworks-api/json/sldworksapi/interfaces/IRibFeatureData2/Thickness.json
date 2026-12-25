@@ -1,39 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IRibFeatureData2",
-    "member": "Thickness",
-    "returns": "System.Double",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "thickness",
-      "iribfeaturedata2",
-      "rib",
-      "feature",
-      "data2",
-      "double"
-    ],
-    "readonly": null
-  },
-  "title": "IRibFeatureData2.Thickness",
-  "description": "Gets or set the overall thickness of the rib.",
-  "signature": "System.Double Thickness {get; set;}",
-  "parameters": [],
-  "returns": "Thickness of the rib",
-  "remarks": "Changing the value of this property does not affect geometry until\nIFeature::ModifyDefinition\nor\nIFeature::IModifyDefinition2\nis called.",
-  "examples": [
-    {
-      "title": "IRibFeatureData2",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IRibFeatureData2",
+  "member": "Thickness",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "IRibFeatureData2.Thickness",
+ "description": "Gets or set the overall thickness of the rib.",
+ "signature": "System.Double Thickness {get; set;}",
+ "parameters": [],
+ "returns": "Thickness of the rib",
+ "remarks": "Changing the value of this property does not affect geometry until IFeature::ModifyDefinition or IFeature::IModifyDefinition2 is called.",
+ "examples": [
+  {
+   "title": "IRibFeatureData2",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2.html"
+  }
+ ],
+ "related": []
 }

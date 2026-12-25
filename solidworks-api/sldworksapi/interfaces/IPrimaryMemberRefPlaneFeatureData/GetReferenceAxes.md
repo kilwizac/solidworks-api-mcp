@@ -3,25 +3,10 @@ type: method
 interface: IPrimaryMemberRefPlaneFeatureData
 member: GetReferenceAxes
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - getreferenceaxes
-  - iprimarymemberrefplanefeaturedata
-  - primary
-  - member
-  - ref
-  - plane
-  - feature
-  - data
-  - reference
-  - axes
-  - object
+since_version: 2022 SP0
+categories: [features]
 ---
 
 # IPrimaryMemberRefPlaneFeatureData.GetReferenceAxes
@@ -33,17 +18,17 @@ Gets the direction reference(s) used to create this structure system member.
 ```csharp
 System.Object GetReferenceAxes()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Array of parallel IRefPlane s and/or IFace2 s
+Array of parallel IRefPlanes and/or IFace2s
 
 ## Remarks
 
 The parallel entities returned by this method must be perpendicular to and intersect the start and end references.
-The number of members created = (IPrimaryMemberRefPlaneFeatureData::GetReferenceAxes *
-IPrimaryMemberRefPlaneFeatureData::GetReferenceLocations
-)
+
+The number of members created = (IPrimaryMemberRefPlaneFeatureData::GetReferenceAxes * IPrimaryMemberRefPlaneFeatureData::GetReferenceLocations)
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

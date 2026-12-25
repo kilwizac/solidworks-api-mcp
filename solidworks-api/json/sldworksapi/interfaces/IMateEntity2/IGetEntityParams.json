@@ -1,51 +1,30 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IMateEntity2",
-    "member": "IGetEntityParams",
-    "returns": "System.Double",
-    "parameters": [
-      {
-        "name": "NParamsSize",
-        "type": "System.Int32",
-        "description": "Number of parameters for this mate entity"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "assemblies"
-    ],
-    "related": [
-      "IMateEntity2.EntityParams"
-    ],
-    "keywords": [
-      "igetentityparams",
-      "imateentity2",
-      "mate",
-      "entity2",
-      "entity",
-      "params",
-      "size",
-      "int32",
-      "double"
-    ]
-  },
-  "title": "IMateEntity2.IGetEntityParams",
-  "description": "Gets the parameters of this mate entity.",
-  "signature": "System.Double IGetEntityParams( \n   System.Int32\nNParamsSize\n)",
-  "parameters": [
-    {
-      "name": "NParamsSize",
-      "type": "System.Int32",
-      "description": "Number of parameters for this mate entity"
-    }
-  ],
-  "returns": "in-process, unmanaged C++: Pointer to an array of doubles representing the parameters for this mate entity (see Remarks ) VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
-  "remarks": "Call\nIMateEntity2::GetEntityParamsSize\nto get the value for the size of the array.\nThe return value is the following array of doubles:\n[\npointX, pointY, pointZ, vectorI, vectorJ, vectorK, radius1, radius2\n]\nwhere\npointX\nis the X location of this mate entity in the assembly model space\npointY\nis the Y location of this mate entity in the assembly model space\npointZ\nis the Z location of this mate entity in the assembly model space\nvectorI\nis the i component of the assembly mate vector\nvectorJ\nis the j component of the assembly mate vector\nvectorK\nis the k component of the assembly mate vector\nradius1\nis the value for the first radius\nradius2\nis the value for the second radius\nTo define the mate entity, the following information is returned based on the mate type. All coordinate information is given in terms of the assembly coordinate system where the mate resides.\nMate Type\nReturned\nswMatePoint\npointX, pointY, pointZ\nswMateLine\npointX, pointY, pointZ, vectorI, vectorJ, vectorK\nwhere the point is a point on the line and the vector represents the line direction.\nswMatePlane\npointX, pointY, pointZ, vectorI, vectorJ, vectorK\nwhere the point is a point on the plane and the vector represents the plane normal.\nswMateCylinder\npointX, pointY, pointZ, vectorI, vectorJ, vectorK, radius1\nwhere the point is a point on the cylinder axis and the vector represents the cylinder axis.\nswMateCone\npointX, pointY, pointZ, vectorI, vectorJ, vectorK, radius1, radius2\nwhere the point is a point on the cone axis and the vector represents the cone axis.\nTo get the\nIMateEntity2\ninterface, use\nIMate2::MateEntity\n.",
-  "examples": [],
-  "related": [
-    "IMateEntity2.EntityParams"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IMateEntity2",
+  "member": "IGetEntityParams",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2004 SP0",
+  "categories": [
+   "assemblies"
   ]
+ },
+ "title": "IMateEntity2.IGetEntityParams",
+ "description": "Gets the parameters of this mate entity.",
+ "signature": "System.Double IGetEntityParams(System.Int32 NParamsSize)",
+ "parameters": [
+  {
+   "name": "NParamsSize",
+   "type": "System.Int32",
+   "description": "Number of parameters for this mate entity"
+  }
+ ],
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles representing the parameters for this mate entity (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "remarks": "Call IMateEntity2::GetEntityParamsSize to get the value for the size of the array.\n\nThe return value is the following array of doubles:\n\n[ pointX, pointY, pointZ, vectorI, vectorJ, vectorK, radius1, radius2 ]\n\nwhere\n\n- pointX is the X location of this mate entity in the assembly model space\n- pointY is the Y location of this mate entity in the assembly model space\n- pointZ is the Z location of this mate entity in the assembly model space\n- vectorI is the i component of the assembly mate vector\n- vectorJ is the j component of the assembly mate vector\n- vectorK is the k component of the assembly mate vector\n- radius1 is the value for the first radius\n- radius2 is the value for the second radius\n\nTo define the mate entity, the following information is returned based on the mate type. All coordinate information is given in terms of the assembly coordinate system where the mate resides.\n\n| Mate Type | Returned |\n|---|---|\n| swMatePoint | pointX, pointY, pointZ |\n| swMateLine | pointX, pointY, pointZ, vectorI, vectorJ, vectorK where the point is a point on the line and the vector represents the line direction. |\n| swMatePlane | pointX, pointY, pointZ, vectorI, vectorJ, vectorK where the point is a point on the plane and the vector represents the plane normal. |\n| swMateCylinder | pointX, pointY, pointZ, vectorI, vectorJ, vectorK, radius1 where the point is a point on the cylinder axis and the vector represents the cylinder axis. |\n| swMateCone | pointX, pointY, pointZ, vectorI, vectorJ, vectorK, radius1, radius2 where the point is a point on the cone axis and the vector represents the cone axis. |\n\nTo get the IMateEntity2 interface, use IMate2::MateEntity.",
+ "examples": [],
+ "related": [
+  "IMateEntity2.EntityParams"
+ ]
 }

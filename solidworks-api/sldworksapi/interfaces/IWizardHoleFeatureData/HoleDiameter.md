@@ -3,23 +3,11 @@ type: property
 interface: IWizardHoleFeatureData
 member: HoleDiameter
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - holediameter
-  - iwizardholefeaturedata
-  - wizard
-  - hole
-  - feature
-  - data
-  - diameter
-  - double
-readonly: null
+categories: [features]
+readonly: false
 ---
 
 # IWizardHoleFeatureData.HoleDiameter
@@ -31,10 +19,3 @@ Obsolete. Superseded by IWizardHoleFeatureData2::HoleDiameter.
 ```csharp
 System.Double HoleDiameter {get; set;}
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

@@ -3,26 +3,10 @@ type: property
 interface: ICurveParamData
 member: CurveTag
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - curvetag
-  - icurveparamdata
-  - curve
-  - param
-  - data
-  - tag
-  - int32
-  - edge
-  - parameterization
-  - vb
-  - net
-  - vba
+since_version: 2011 SP0
+categories: [documents]
 readonly: true
 ---
 
@@ -35,16 +19,17 @@ Gets the ID for this curve.
 ```csharp
 System.Int32 CurveTag {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 ID of the curve
 
+## Availability
+
+SOLIDWORKS 2011 SP0 and later
+
 ## Examples
 
-- Get Edge Curve Parameterization (C#) (Get_Edge_Curve_Parameterization_Example_CSharp.htm)
-- Get Edge Curve Parameterization (VB.NET) (Get_Edge_Curve_Parameterization_Example_VBNET.htm)
-- Get Edge Curve Parameterization (VBA) (Get_Edge_Curve_Parameterization_Example_VB.htm)
+- [Get Edge Curve Parameterization (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Curve_Parameterization_Example_CSharp.htm)
+- [Get Edge Curve Parameterization (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Curve_Parameterization_Example_VBNET.htm)
+- [Get Edge Curve Parameterization (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Edge_Curve_Parameterization_Example_VB.htm)

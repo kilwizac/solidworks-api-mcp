@@ -3,30 +3,10 @@ type: method
 interface: IMirrorPatternFeatureData
 member: GetMirrorFaceCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IMirrorPatternFeatureData.IGetMirrorFaceArray
-  - IMirrorPatternFeatureData.ISetMirrorFaceArray
-  - IMirrorPatternFeatureData.MirrorFaceArray
-keywords:
-  - getmirrorfacecount
-  - imirrorpatternfeaturedata
-  - mirror
-  - pattern
-  - feature
-  - data
-  - face
-  - count
-  - int32
-  - vb
-  - net
-  - vba
+since_version: 2001Plus SP0
+categories: [features, geometry]
 ---
 
 # IMirrorPatternFeatureData.GetMirrorFaceCount
@@ -38,19 +18,20 @@ Gets the number of mirrored faces.
 ```csharp
 System.Int32 GetMirrorFaceCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of mirrored faces
 
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
+
 ## Examples
 
-- Get Mirror Pattern Feature Data (C#) (Get_Mirror_Pattern_Feature_Data_Example_CSharp.htm)
-- Get Mirror Pattern Feature Data (VB.NET) (Get_Mirror_Pattern_Feature_Data_Example_VBNET.htm)
-- Get Mirror Pattern Feature Data (VBA) (Get_Mirror_Feature_Data_Example_VB.htm)
+- [Get Mirror Pattern Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Pattern_Feature_Data_Example_CSharp.htm)
+- [Get Mirror Pattern Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Pattern_Feature_Data_Example_VBNET.htm)
+- [Get Mirror Pattern Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Mirror_Feature_Data_Example_VB.htm)
 
 ## See Also
 

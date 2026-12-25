@@ -3,21 +3,11 @@ type: property
 interface: IStackedBalloonOptions
 member: Layername
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - layername
-  - istackedballoonoptions
-  - stacked
-  - balloon
-  - options
-  - string
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IStackedBalloonOptions.Layername
@@ -29,9 +19,6 @@ Gets and sets the name of the layer on which to create the balloon stack.
 ```csharp
 System.String Layername {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +28,10 @@ Layer name
 
 See the SOLIDWORKS Help for additional details about stacked balloons.
 
+## Availability
+
+SOLIDWORKS 2012 SP0 and later
+
 ## Examples
 
-- IStackedBalloonOptions (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IStackedBalloonOptions)
+- [IStackedBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IStackedBalloonOptions.html)

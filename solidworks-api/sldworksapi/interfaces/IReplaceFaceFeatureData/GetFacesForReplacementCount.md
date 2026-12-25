@@ -3,27 +3,10 @@ type: method
 interface: IReplaceFaceFeatureData
 member: GetFacesForReplacementCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IReplaceFaceFeatureData.FacesForReplacement
-  - IReplaceFaceFeatureData.ISetFacesForReplacement
-keywords:
-  - getfacesforreplacementcount
-  - ireplacefacefeaturedata
-  - replace
-  - face
-  - feature
-  - data
-  - faces
-  - replacement
-  - count
-  - int32
+since_version: 2001Plus SP0
+categories: [features, geometry]
 ---
 
 # IReplaceFaceFeatureData.GetFacesForReplacementCount
@@ -35,9 +18,6 @@ Gets the number of faces to replace in this feature.
 ```csharp
 System.Int32 GetFacesForReplacementCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,15 +25,17 @@ Number of faces to replace
 
 ## Remarks
 
-Call this method before calling
-IReplaceFaceFeatureData::IGetFacesForReplacement
-.
+Call this method before calling IReplaceFaceFeatureData::IGetFacesForReplacement.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- IReplaceFaceFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IReplaceFaceFeatureData)
+- [IReplaceFaceFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IReplaceFaceFeatureData.html)
 
 ## See Also
 
-- `IReplaceFaceFeatureData.FacesForReplacement`
 - `IReplaceFaceFeatureData.ISetFacesForReplacement`
+- `IReplaceFaceFeatureData.FacesForReplacement`

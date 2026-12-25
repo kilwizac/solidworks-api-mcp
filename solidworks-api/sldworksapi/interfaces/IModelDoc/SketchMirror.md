@@ -3,21 +3,10 @@ type: method
 interface: IModelDoc
 member: SketchMirror
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - sketches
-related: []
-keywords:
-  - sketchmirror
-  - imodeldoc
-  - model
-  - doc
-  - sketch
-  - mirror
-  - void
+categories: [sketches]
 ---
 
 # IModelDoc.SketchMirror
@@ -29,10 +18,3 @@ Obsolete. Superseded by IModelDoc2::SketchMirror.
 ```csharp
 void SketchMirror()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

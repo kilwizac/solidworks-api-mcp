@@ -3,22 +3,11 @@ type: property
 interface: IPartExplodeStep
 member: Name
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - parts
-related: []
-keywords:
-  - name
-  - ipartexplodestep
-  - part
-  - explode
-  - step
-  - string
-readonly: null
+since_version: 2020 SP0
+categories: [documents, parts]
+readonly: false
 ---
 
 # IPartExplodeStep.Name
@@ -30,14 +19,15 @@ Gets or sets the name of this explode step.
 ```csharp
 System.String Name {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Name of this explode step
 
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
+
 ## Examples
 
-- IPartExplodeStep (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep)
+- [IPartExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep.html)

@@ -1,35 +1,36 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IRuledSurfaceFeatureData",
-    "inherits": null,
-    "description": "Allows access to a ruled-surface feature.",
-    "member_count": 16,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "Angle",
-      "Connect",
-      "DirectionVector",
-      "Distance",
-      "GetDirectionReference",
-      "GetEdges",
-      "GetEdgesCount"
-    ]
-  },
-  "title": "IRuledSurfaceFeatureData",
-  "description": "Allows access to a ruled-surface feature.",
-  "common_members": [
-    "AccessSelections",
-    "Angle",
-    "Connect",
-    "DirectionVector",
-    "Distance",
-    "GetDirectionReference",
-    "GetEdges",
-    "GetEdgesCount"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IRuledSurfaceFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IRuledSurfaceFeatureData",
+ "description": "Allows access to a ruled-surface feature.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Ruled-Surface Feature Data (VBA)",
+   "href": "Get_Ruled_Surface_Feature_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get Ruled-Surface Feature Data (VB.NET)",
+   "href": "Get_Ruled_Surface_Feature_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Ruled-Surface Feature Data (C#)",
+   "href": "Get_Ruled_Surface_Feature_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertRuledSurfaceFromEdge2"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

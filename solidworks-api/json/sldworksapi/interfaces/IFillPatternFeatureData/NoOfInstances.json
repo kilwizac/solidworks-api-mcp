@@ -1,42 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IFillPatternFeatureData",
-    "member": "NoOfInstances",
-    "returns": "System.Int32",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "noofinstances",
-      "ifillpatternfeaturedata",
-      "fill",
-      "pattern",
-      "feature",
-      "data",
-      "no",
-      "instances",
-      "int32"
-    ],
-    "readonly": null
-  },
-  "title": "IFillPatternFeatureData.NoOfInstances",
-  "description": "Gets or sets the number of instances per loop or side of the layout of this fill pattern feature.",
-  "signature": "System.Int32 NoOfInstances {get; set;}",
-  "parameters": [],
-  "returns": "Number of instances per loop or side of the pattern layout",
-  "remarks": "This property is valid only if both are true:\nIFillPatternFeatureData::LayoutSpacingType\n=\nswPatternLayoutSpacingType_e\n.swPatternLayoutInstances\nAnd:\nIFillPatternFeatureData::PatternLayoutType\nis set to one of the following:\nswPatternLayoutType_e\n.swPatternLayoutCircular\nswPatternLayoutType_e.swPatternLayoutPolygon\nswPatternLayoutType_e.swPatternLayoutSquare",
-  "examples": [
-    {
-      "title": "IFillPatternFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IFillPatternFeatureData",
+  "member": "NoOfInstances",
+  "returns": "System.Int32",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2014 SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "IFillPatternFeatureData.NoOfInstances",
+ "description": "Gets or sets the number of instances per loop or side of the layout of this fill pattern feature.",
+ "signature": "System.Int32 NoOfInstances {get; set;}",
+ "parameters": [],
+ "returns": "Number of instances per loop or side of the pattern layout",
+ "remarks": "This property is valid only if both are true:\n- IFillPatternFeatureData::LayoutSpacingType = swPatternLayoutSpacingType_e.swPatternLayoutInstances\n\nAnd:\n- IFillPatternFeatureData::PatternLayoutType is set to one of the following:\n  - swPatternLayoutType_e.swPatternLayoutCircular\n  - swPatternLayoutType_e.swPatternLayoutPolygon\n  - swPatternLayoutType_e.swPatternLayoutSquare",
+ "examples": [
+  {
+   "title": "IFillPatternFeatureData",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html"
+  }
+ ],
+ "related": []
 }

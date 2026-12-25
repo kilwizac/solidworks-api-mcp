@@ -3,37 +3,10 @@ type: method
 interface: IModelDoc2
 member: DeriveSketch
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - sketches
-  - ui
-related:
-  - IModelDoc2.UnderiveSketch
-  - ISketch.IsDerived
-keywords:
-  - derived
-  - sketches
-  - sketch
-  - see
-  - also
-  - isketch
-  - derive
-  - derivesketch
-  - imodeldoc2
-  - model
-  - doc2
-  - void
-  - create
-  - underived
-  - vb
-  - net
-  - vba
-  - reate
+since_version: 2001Plus SP0
+categories: [core, documents, sketches, ui]
 ---
 
 # IModelDoc2.DeriveSketch
@@ -45,19 +18,16 @@ Creates a derived sketch.
 ```csharp
 void DeriveSketch()
 ```
-## Parameters
 
-None.
+## Availability
 
-## Return Value
-
-Unknown.
+SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- Create Derived or Underived Sketch (VB.NET) (Create_Derived_or_Underived_Sketch_Example_VBNET.htm)
-- Create Derived or Underived Sketch (VBA) (Create_Derived_or_Underived_Sketch_Example_VB.htm)
-- reate Derived or Underived Sketch (C#) (Create_Derived_or_Underived_Sketch_Example_CSharp.htm)
+- [Create Derived or Underived Sketch (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Derived_or_Underived_Sketch_Example_VBNET.htm)
+- [Create Derived or Underived Sketch (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Derived_or_Underived_Sketch_Example_VB.htm)
+- [reate Derived or Underived Sketch (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Derived_or_Underived_Sketch_Example_CSharp.htm)
 
 ## See Also
 

@@ -1,34 +1,28 @@
 ---
 type: interface
 interface: ILoftedBendsFeatureData
-inherits: null
-description: Allows access to display information for a lofted bends feature.
-member_count: 18
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - AccessSelections
-  - BendLineControlOption
-  - CanCreateBendLines
-  - Direction
-  - FacetValue
-  - FacetingOption
-  - FormedMethod
-  - GetProfileCount
+deprecated: false
+since_version: unknown
+categories: [features]
 ---
 
 # ILoftedBendsFeatureData
 
 Allows access to display information for a lofted bends feature.
 
-## Common Members
+## Examples
 
-- `AccessSelections`
-- `BendLineControlOption`
-- `CanCreateBendLines`
-- `Direction`
-- `FacetValue`
-- `FacetingOption`
-- `FormedMethod`
-- `GetProfileCount`
+- [Insert Lofted Bend Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Lofted_Bend_Feature_Example_VB.htm)
+- [Insert Lofted Bend Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Lofted_Bend_Feature_Example_VBNET.htm)
+- [Insert Lofted Bend Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Lofted_Bend_Feature_Example_CSharp.htm)
+
+## See Also
+
+- `IFeatureManager.InsertSheetMetalLoftedBend`
+- `ISheetMetalFeatureData`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeature.IGetDefinition`

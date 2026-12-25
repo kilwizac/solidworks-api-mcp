@@ -3,25 +3,10 @@ type: method
 interface: ISketch
 member: GetSketchPictureCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketch.GetSketchPictures
-  - ISketchPicture
-keywords:
-  - sketch
-  - see
-  - also
-  - isketch
-  - pictures
-  - getsketchpicturecount
-  - picture
-  - count
-  - int32
+since_version: 2008 SP0
+categories: [sketches]
 ---
 
 # ISketch.GetSketchPictureCount
@@ -33,9 +18,6 @@ Gets the number of pictures on this sketch.
 ```csharp
 System.Int32 GetSketchPictureCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +25,11 @@ Number of pictures on this sketch
 
 ## Remarks
 
-Call this method before calling
-ISketch::IGetSketchPcitures
-to get the size of the array for that method.
+Call this method before calling ISketch::IGetSketchPcitures to get the size of the array for that method.
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later
 
 ## See Also
 

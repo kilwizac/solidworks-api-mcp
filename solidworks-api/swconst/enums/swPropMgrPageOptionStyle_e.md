@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPropMgrPageOptionStyle_e
-description: PropertyManage page group option styles. Bitmask.
-member_count: 1
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 1
+categories: [constants]
 ---
 
 # swPropMgrPageOptionStyle_e

@@ -3,22 +3,10 @@ type: method
 interface: IDisplayDimension
 member: SetVertical
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IDisplayDimension.AlignToEdge
-  - IDisplayDimension.SetHorizontal
-keywords:
-  - setvertical
-  - idisplaydimension
-  - display
-  - dimension
-  - vertical
-  - boolean
+since_version: 2024 SP3
+categories: [dimensions]
 ---
 
 # IDisplayDimension.SetVertical
@@ -30,13 +18,14 @@ Displays this linear dimension on the vertical.
 ```csharp
 System.Boolean SetVertical()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if successful, false if not
+
+## Availability
+
+SOLIDWORKS 2024 SP3 and later
 
 ## See Also
 

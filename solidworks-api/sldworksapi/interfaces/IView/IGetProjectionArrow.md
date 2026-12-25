@@ -3,33 +3,10 @@ type: method
 interface: IView
 member: IGetProjectionArrow
 returns: ProjectionArrow
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IProjectionArrow.GetProjectedView
-  - IProjectionArrow.IGetProjectedView
-  - IView.GetProjectionArrow
-  - IView.GetProjectionLineCount
-  - IView.GetProjectionLines
-  - IView.IGetProjectionLines
-keywords:
-  - arrows
-  - projected
-  - views
-  - drawing
-  - see
-  - also
-  - iview
-  - view
-  - lines
-  - projection
-  - igetprojectionarrow
-  - arrow
+since_version: 2001 SP0
+categories: [drawings, ui]
 ---
 
 # IView.IGetProjectionArrow
@@ -41,19 +18,20 @@ Gets the projection arrow for this projected view.
 ```csharp
 ProjectionArrow IGetProjectionArrow()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Projection arrow
 
+## Availability
+
+SOLIDWORKS 2001 SP0 and later
+
 ## See Also
 
-- `IProjectionArrow.GetProjectedView`
-- `IProjectionArrow.IGetProjectedView`
 - `IView.GetProjectionArrow`
 - `IView.GetProjectionLineCount`
 - `IView.GetProjectionLines`
 - `IView.IGetProjectionLines`
+- `IProjectionArrow.IGetProjectedView`
+- `IProjectionArrow.GetProjectedView`

@@ -3,47 +3,24 @@ type: property
 interface: IWizardHoleFeatureData2
 member: IVertex
 returns: Vertex
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IWizardHoleFeatureData2.EndCondition
-  - IWizardHoleFeatureData2.GetEndConditionReference
-  - IWizardHoleFeatureData2.Vertex
-keywords:
-  - end
-  - conditions
-  - holes
-  - see
-  - also
-  - isimpleholefeaturedata2
-  - iwizardholefeaturedata2
-  - interfaces
-  - vertex
-  - ivertex
-  - wizard
-  - hole
-  - feature
-  - data2
-readonly: null
+since_version: 2001Plus SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IWizardHoleFeatureData2.IVertex
 
 Gets the end-condition vertex for the Hole Wizard feature.
 
+NOTE: This property is a get-only property. Set is not implemented.
+
 ## Signature
 
 ```csharp
 Vertex IVertex {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -51,12 +28,14 @@ Vertex
 
 ## Remarks
 
-To if end condition is to a vertex, use
-IWizardHoleFeatureData2::SetEndConditionReference
-.
+To if end condition is to a vertex, use IWizardHoleFeatureData2::SetEndConditionReference.
+
+## Availability
+
+SOLIDWORKS 2001Plus SP0 and later
 
 ## See Also
 
+- `IWizardHoleFeatureData2.Vertex`
 - `IWizardHoleFeatureData2.EndCondition`
 - `IWizardHoleFeatureData2.GetEndConditionReference`
-- `IWizardHoleFeatureData2.Vertex`

@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IWeldmentTrimExtendFeatureData",
-    "inherits": null,
-    "description": "Allows access to the data that defines a weldment trim extend feature.",
-    "member_count": 12,
-    "docset": "sldworksapi",
-    "categories": [
-      "features"
-    ],
-    "common_members": [
-      "AccessSelections",
-      "BodiesToBeTrimmed",
-      "CornerType",
-      "GetBodiesToBeTrimmedCount",
-      "GetTrimmingBoundary",
-      "GetTrimmingBoundaryCount",
-      "IGetBodiesToBeTrimmed",
-      "IGetTrimmingBoundary"
-    ]
-  },
-  "title": "IWeldmentTrimExtendFeatureData",
-  "description": "Allows access to the data that defines a weldment trim extend feature.",
-  "common_members": [
-    "AccessSelections",
-    "BodiesToBeTrimmed",
-    "CornerType",
-    "GetBodiesToBeTrimmedCount",
-    "GetTrimmingBoundary",
-    "GetTrimmingBoundaryCount",
-    "IGetBodiesToBeTrimmed",
-    "IGetTrimmingBoundary"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IWeldmentTrimExtendFeatureData",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "features"
   ]
+ },
+ "title": "IWeldmentTrimExtendFeatureData",
+ "description": "Allows access to the data that defines a weldment trim extend feature.",
+ "remarks": "Only bodies created by weldment features can be trimmed and extended. Only End Trim corner types can have multiple target and boundary bodies to trim. All other corner types can have only one target and boundary body to trim. For all other corner types, first valid body specified is used if more than one body is specified.",
+ "examples": [
+  {
+   "title": "Get Weldment Trim Extend Corner Type (VBA)",
+   "href": "Get_Weldment_Trim_Extend_Corner_Type_Example_VB.htm"
+  },
+  {
+   "title": "Get Weldment Trim Extend Corner Type (VB.NET)",
+   "href": "Get_Weldment_Trim_Extend_Corner_Type_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Weldment Trim Extend Corner Type (C#)",
+   "href": "Get_Weldment_Trim_Extend_Corner_Type_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IFeatureManager.InsertWeldmentTrimFeature2",
+  "IFeatureManager.InsertWeldmentTrimFeature"
+ ],
+ "accessors": [
+  "IFeature.GetDefinition",
+  "IFeature.IGetDefinition"
+ ]
 }

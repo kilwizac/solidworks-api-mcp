@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swMateReferenceAlignment_e
-description: Mate reference alignments.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swMateReferenceAlignment_e

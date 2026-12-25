@@ -3,27 +3,10 @@ type: method
 interface: ICutListSortOptions
 member: GetFacesOrFeaturesToExclude
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-  - geometry
-related:
-  - ICutListSortOptions.SetFacesOrFeaturesToExclude
-keywords:
-  - getfacesorfeaturestoexclude
-  - icutlistsortoptions
-  - cut
-  - list
-  - sort
-  - options
-  - faces
-  - features
-  - exclude
-  - object
+since_version: 2020 SP0
+categories: [documents, features, geometry]
 ---
 
 # ICutListSortOptions.GetFacesOrFeaturesToExclude
@@ -35,13 +18,14 @@ Gets the faces or features to exclude from cut list sorting.
 ```csharp
 System.Object GetFacesOrFeaturesToExclude()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of IFace2 or IFeature to exclude
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## See Also
 

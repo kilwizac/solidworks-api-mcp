@@ -3,24 +3,10 @@ type: method
 interface: IBendsFeatureData
 member: GetCustomBendAllowance
 returns: CustomBendAllowance
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBendsFeatureData.SetCustomBendAllowance
-  - IBendsFeatureData.UseDefaultBendAllowance
-keywords:
-  - bend
-  - allowance
-  - getcustombendallowance
-  - ibendsfeaturedata
-  - bends
-  - feature
-  - data
-  - custom
+since_version: 2003 SP0
+categories: [features]
 ---
 
 # IBendsFeatureData.GetCustomBendAllowance
@@ -32,9 +18,6 @@ Gets the custom bend allowance for this Flatten-Bends/Process-Bends feature.
 ```csharp
 CustomBendAllowance GetCustomBendAllowance()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,9 +25,11 @@ ICustomBendAllowance
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

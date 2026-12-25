@@ -3,22 +3,10 @@ type: method
 interface: IMidSurface
 member: GetNextNeutralSheet
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
 since_version: unknown
-categories:
-  - documents
-related: []
-keywords:
-  - getnextneutralsheet
-  - imidsurface
-  - mid
-  - surface
-  - next
-  - neutral
-  - sheet
-  - object
+categories: [documents]
 ---
 
 # IMidSurface.GetNextNeutralSheet
@@ -30,10 +18,3 @@ Obsolete. Superseded by IMidSurface2::GetNextNeutralSheet.
 ```csharp
 System.Object GetNextNeutralSheet()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.

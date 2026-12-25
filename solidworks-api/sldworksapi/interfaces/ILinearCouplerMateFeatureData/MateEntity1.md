@@ -3,25 +3,11 @@ type: property
 interface: ILinearCouplerMateFeatureData
 member: MateEntity1
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-  - features
-related: []
-keywords:
-  - mateentity1
-  - ilinearcouplermatefeaturedata
-  - linear
-  - coupler
-  - mate
-  - feature
-  - data
-  - entity1
-  - object
-readonly: null
+since_version: 2018 SP0
+categories: [assemblies, features]
+readonly: false
 ---
 
 # ILinearCouplerMateFeatureData.MateEntity1
@@ -33,14 +19,15 @@ Gets or sets the entity of the first mated component of this linear/linear coupl
 ```csharp
 System.Object MateEntity1 {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-First mated component entity ( face or edge )
+First mated component entity (face or edge)
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- ILinearCouplerMateFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearCouplerMateFeatureData)
+- [ILinearCouplerMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearCouplerMateFeatureData.html)

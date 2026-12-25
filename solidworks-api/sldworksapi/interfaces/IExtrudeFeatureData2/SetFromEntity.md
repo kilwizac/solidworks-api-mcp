@@ -3,31 +3,10 @@ type: method
 interface: IExtrudeFeatureData2
 member: SetFromEntity
 returns: void
-parameters:
-  -
-    name: FromEntity
-    type: System.Object
-    description: Entity from which to create the extrusion: Surface Face Plane Vertex Sketch point
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IExtrudeFeatureData2.GetFromEntity
-keywords:
-  - extrude
-  - see
-  - also
-  - iextrudefeaturedata2
-  - starting
-  - plane
-  - setfromentity
-  - feature
-  - data2
-  - entity
-  - object
-  - void
+since_version: 2005 SP0
+categories: [features]
 ---
 
 # IExtrudeFeatureData2.SetFromEntity
@@ -37,24 +16,27 @@ Sets the entity from which to create an extrusion.
 ## Signature
 
 ```csharp
-void SetFromEntity( 
-   System.Object
-FromEntity
-)
+void SetFromEntity(System.Object FromEntity)
 ```
+
 ## Parameters
 
-- `FromEntity` (System.Object): Entity from which to create the extrusion: Surface Face Plane Vertex Sketch point
+- `FromEntity` (System.Object):
 
-## Return Value
-
-Unknown.
+  Entity from which to create the extrusion:
+  - Surface
+  - Face
+  - Plane
+  - Vertex
+  - Sketch point
 
 ## Remarks
 
-You must also set the type of entity using
-IExtrudeFeatureData2::FromType
-.
+You must also set the type of entity using IExtrudeFeatureData2::FromType.
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later
 
 ## See Also
 

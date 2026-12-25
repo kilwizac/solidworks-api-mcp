@@ -3,28 +3,10 @@ type: method
 interface: IConfiguration
 member: GetCurrentPartExplodeViewName
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - parts
-  - ui
-related:
-  - IConfiguration.AddPartExplodeStep
-  - IConfiguration.GetNumberOfPartExplodeSteps
-  - IConfiguration.GetPartExplodeStep
-keywords:
-  - getcurrentpartexplodeviewname
-  - iconfiguration
-  - configuration
-  - current
-  - part
-  - explode
-  - view
-  - name
-  - string
+since_version: 2020 SP0
+categories: [documents, parts, ui]
 ---
 
 # IConfiguration.GetCurrentPartExplodeViewName
@@ -36,13 +18,14 @@ Gets the explode view name in the current configuration.
 ```csharp
 System.String GetCurrentPartExplodeViewName()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Explode view name
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## See Also
 

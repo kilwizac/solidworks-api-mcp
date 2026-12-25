@@ -3,23 +3,10 @@ type: property
 interface: IFillPatternFeatureData
 member: PatternDirectionType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - patterndirectiontype
-  - ifillpatternfeaturedata
-  - fill
-  - pattern
-  - feature
-  - data
-  - direction
-  - type
-  - int32
+since_version: 2014 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -32,10 +19,11 @@ Gets the type of pattern direction reference returned by IFillPatternFeatureData
 ```csharp
 System.Int32 PatternDirectionType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of pattern direction reference as defined in swSelectType_e
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later

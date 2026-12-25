@@ -1,26 +1,33 @@
 ---
 type: interface
 interface: ICornerManagementFolder
-inherits: null
-description: Allows access to a corner management folder in a structure system.
-member_count: 4
 docset: sldworksapi
-categories:
-  - features
-common_members:
-  - GetFeature
-  - GetStructureSystemFolder
-  - GetTreatmentGroupFolderCount
-  - GetTreatmentGroupFolders
+deprecated: false
+since_version: 2023 SP0
+categories: [features]
 ---
 
 # ICornerManagementFolder
 
 Allows access to a corner management folder in a structure system.
 
-## Common Members
+## Remarks
 
-- `GetFeature`
-- `GetStructureSystemFolder`
-- `GetTreatmentGroupFolderCount`
-- `GetTreatmentGroupFolders`
+A Corner Management folder is automatically created in the FeatureManager design tree when a structure system is created.
+
+For more information, see the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Corner Management topic.
+
+## Availability
+
+SOLIDWORKS 2023 SP0 and later
+
+## Examples
+
+- [Access Structure System Corner Treatments (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Access_Structure_System_Corner_Treatments_Example_VB.htm)
+- [Access Structure System Corner Treatments (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Access_Structure_System_Corner_Treatments_Example_VB.htm)
+- [Access Structure System Corner Treatments (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Access_Structure_System_Corner_Treatments__Example_CSharp.htm)
+
+## Accessors
+
+- `IFeatureManager.GetCornerManagementFolders`
+- `IFeature.GetSpecificFeature2`

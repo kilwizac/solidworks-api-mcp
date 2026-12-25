@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMIDatumTargetMovableStyle_e
-description: PMI datum target movable styles.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swPMIDatumTargetMovableStyle_e

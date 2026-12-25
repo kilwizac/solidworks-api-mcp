@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserPreferenceTextFormat_e
-description: User-preference enumerators for system options and document properties.
-member_count: 49
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 49
+categories: [constants]
 ---
 
 # swUserPreferenceTextFormat_e
@@ -66,3 +63,15 @@ User-preference enumerators for system options and document properties.
 | `swPointAxisCoordSystemNameFontTextFormat` |  | See System Options and Document Properties. |
 | `swSheetMetalBendNotesTextFormat` |  | See System Options and Document Properties. |
 | `swSheetMetalMBDTextFormat` |  | See System Options and Document Properties. |
+
+## Remarks
+
+Use these user-preference enumerations with IModelDocExtension::GetUserPreferenceTextFormat and IModelDocExtension::SetUserPreferenceTextFormat to get and set detailing text formats at the document level.
+
+## See Also
+
+- `swUserPreferenceDoubleValue_e`
+- `swUserPreferenceIntegerValue_e`
+- `swUserPreferenceStringListValue_e`
+- `swUserPreferenceStringValue_e`
+- `swUserPreferenceToggle_e`

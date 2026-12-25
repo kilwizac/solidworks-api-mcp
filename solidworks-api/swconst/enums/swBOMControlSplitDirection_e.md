@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swBOMControlSplitDirection_e
-description: Direction where to split new sections in BOM tables.
-member_count: 2
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 2
+categories: [constants]
 ---
 
 # swBOMControlSplitDirection_e

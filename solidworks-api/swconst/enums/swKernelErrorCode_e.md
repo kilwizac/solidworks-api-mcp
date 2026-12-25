@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swKernelErrorCode_e
-description: Kernel error codes.
-member_count: 34
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 34
+categories: [constants]
 ---
 
 # swKernelErrorCode_e

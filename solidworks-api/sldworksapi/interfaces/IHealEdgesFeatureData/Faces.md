@@ -3,25 +3,11 @@ type: property
 interface: IHealEdgesFeatureData
 member: Faces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IHealEdgesFeatureData.IGetFaces
-  - IHealEdgesFeatureData.ISetFaces
-keywords:
-  - faces
-  - ihealedgesfeaturedata
-  - heal
-  - edges
-  - feature
-  - data
-  - object
-readonly: null
+since_version: 2007 SP0
+categories: [features, geometry]
+readonly: false
 ---
 
 # IHealEdgesFeatureData.Faces
@@ -33,13 +19,14 @@ Gets the faces whose edges were healed or sets the faces whose edges you want he
 ```csharp
 System.Object Faces {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Array of faces
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

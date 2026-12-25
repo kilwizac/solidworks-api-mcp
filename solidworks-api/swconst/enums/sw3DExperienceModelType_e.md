@@ -1,12 +1,9 @@
 ---
 type: enum
 name: sw3DExperienceModelType_e
-description: Types of 3DEXPERIENCE component icons.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # sw3DExperienceModelType_e

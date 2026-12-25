@@ -1,54 +1,31 @@
 {
-  "frontmatter": {
-    "type": "method",
-    "interface": "IDisplayData",
-    "member": "IGetLineAtIndex3",
-    "returns": "System.Double",
-    "parameters": [
-      {
-        "name": "Index",
-        "type": "System.Int32",
-        "description": "Index of the desired line where the index begins at 0"
-      }
-    ],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "documents"
-    ],
-    "related": [
-      "IDisplayData.GetLineAtIndex3",
-      "IDisplayData.GetLineCount"
-    ],
-    "keywords": [
-      "lines",
-      "display",
-      "data",
-      "igetlineatindex3",
-      "idisplaydata",
-      "line",
-      "index3",
-      "index",
-      "int32",
-      "double"
-    ]
-  },
-  "title": "IDisplayData.IGetLineAtIndex3",
-  "description": "Gets information for the specified line.",
-  "signature": "System.Double IGetLineAtIndex3( \n   System.Int32\nIndex\n)",
-  "parameters": [
-    {
-      "name": "Index",
-      "type": "System.Int32",
-      "description": "Index of the desired line where the index begins at 0"
-    }
-  ],
-  "returns": "in-process, unmanaged C++: Pointer to an array of doubles (see Remarks ) VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.",
-  "remarks": "The return value is the following array of doubles:\n[\ncolor, lineType, lineStyle, lineWeight, startPt[3], endPt[3]\n]\nwhere:\ncolor\nCOLORREF returned as an integer; return value can be 0 or -1 for default color\nlineType\nLine type as defined in\nswLineTypes_e\nlineStyle\nLine style as defined in\nswLineStyles_e\nlineWeight\nLine thickness as defined in\nswLineWeights_e\nstartPt[3]\nx, y, z\nline start point\nendPt[3]\nx, y, z line end point",
-  "examples": [],
-  "related": [
-    "IDisplayData.GetLineAtIndex3",
-    "IDisplayData.GetLineCount"
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDisplayData",
+  "member": "IGetLineAtIndex3",
+  "returns": "System.Double",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2008 SP3",
+  "categories": [
+   "documents"
   ]
+ },
+ "title": "IDisplayData.IGetLineAtIndex3",
+ "description": "Gets information for the specified line.",
+ "signature": "System.Double IGetLineAtIndex3(System.Int32 Index)",
+ "parameters": [
+  {
+   "name": "Index",
+   "type": "System.Int32",
+   "description": "Index of the desired line where the index begins at 0"
+  }
+ ],
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "remarks": "The return value is the following array of doubles:\n\n[ color, lineType, lineStyle, lineWeight, startPt[3], endPt[3] ]\n\nwhere:\n\n| color | COLORREF returned as an integer; return value can be 0 or -1 for default color |\n|---|---|\n| lineType | Line type as defined in swLineTypes_e |\n| lineStyle | Line style as defined in swLineStyles_e |\n| lineWeight | Line thickness as defined in swLineWeights_e |\n| startPt[3] | x, y, z line start point |\n| endPt[3] | x, y, z line end point |",
+ "examples": [],
+ "related": [
+  "IDisplayData.GetLineAtIndex3",
+  "IDisplayData.GetLineCount"
+ ]
 }

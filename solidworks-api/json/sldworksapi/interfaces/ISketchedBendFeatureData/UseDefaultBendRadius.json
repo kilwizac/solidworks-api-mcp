@@ -1,49 +1,35 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "ISketchedBendFeatureData",
-    "member": "UseDefaultBendRadius",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features",
-      "sketches"
-    ],
-    "related": [
-      "ISketchedBendFeatureData.BendRadius"
-    ],
-    "keywords": [
-      "bends",
-      "radius",
-      "sketched",
-      "usedefaultbendradius",
-      "isketchedbendfeaturedata",
-      "bend",
-      "feature",
-      "data",
-      "use",
-      "default",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "ISketchedBendFeatureData.UseDefaultBendRadius",
-  "description": "Gets or sets whether to use the default bend radius of this sketched bend.",
-  "signature": "System.Boolean UseDefaultBendRadius {get; set;}",
-  "parameters": [],
-  "returns": "True to use the default bend radius, false to specify another bend radius",
-  "remarks": "This property takes precedence over\nISketchedBendFeatureData::UseGaugeTable\n. If this property is set to true, then ISketchedBendFeatureData::UseGaugeTable is set to false and cannot be changed.",
-  "examples": [
-    {
-      "title": "ISketchedBendFeatureData",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "ISketchedBendFeatureData",
+  "member": "UseDefaultBendRadius",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001 SP2",
+  "categories": [
+   "features",
+   "sketches"
   ],
-  "related": [
-    "ISketchedBendFeatureData.BendRadius"
-  ]
+  "readonly": false
+ },
+ "title": "ISketchedBendFeatureData.UseDefaultBendRadius",
+ "description": "Gets or sets whether to use the default bend radius of this sketched bend.",
+ "signature": "System.Boolean UseDefaultBendRadius {get; set;}",
+ "parameters": [],
+ "returns": "True to use the default bend radius, false to specify another bend radius",
+ "remarks": "This property takes precedence over ISketchedBendFeatureData::UseGaugeTable. If this property is set to true, then ISketchedBendFeatureData::UseGaugeTable is set to false and cannot be changed.",
+ "examples": [
+  {
+   "title": "ISketchedBendFeatureData",
+   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISketchedBendFeatureData.html"
+  },
+  {
+   "title": "Change Bend Radius of Sketched Bend (VBA)",
+   "href": "Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISketchedBendFeatureData.BendRadius"
+ ]
 }

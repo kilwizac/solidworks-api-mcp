@@ -3,26 +3,10 @@ type: method
 interface: IClosedCornerFeatureData
 member: IGetFaces
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-related:
-  - IClosedCornerFeatureData.Faces
-  - IClosedCornerFeatureData.IGetFacesCount
-  - IClosedCornerFeatureData.ISetFaces
-keywords:
-  - igetfaces
-  - iclosedcornerfeaturedata
-  - closed
-  - corner
-  - feature
-  - data
-  - faces
-  - object
+since_version: 2001 SP2
+categories: [features, geometry]
 ---
 
 # IClosedCornerFeatureData.IGetFaces
@@ -34,22 +18,24 @@ Gets the faces for this closed corner feature.
 ```csharp
 System.Object IGetFaces()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-in-process, unmanaged C++: Pointer to an array of faces that describe the closed corner VBA, VB.NET, C#, and C++/CLI: Not supported See In-process Methods for details about this type of method.
+- in-process, unmanaged C++: Pointer to an array of faces that describe the closed corner
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+
+See In-process Methods for details about this type of method.
 
 ## Remarks
 
-See
-Accessing Selections that Define Features
-for additional details on using this method.
+See Accessing Selections that Define Features for additional details on using this method.
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 
-- `IClosedCornerFeatureData.Faces`
 - `IClosedCornerFeatureData.IGetFacesCount`
 - `IClosedCornerFeatureData.ISetFaces`
+- `IClosedCornerFeatureData.Faces`

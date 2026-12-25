@@ -1,0 +1,43 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "ISwManipulatorHandler2",
+  "member": "OnUpdateDrag",
+  "returns": "void",
+  "docset": "swpublished",
+  "deprecated": false,
+  "since_version": "2007 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "ISwManipulatorHandler2.OnUpdateDrag",
+ "description": "Called when the pointer moves while the left-mouse or right-mouse button is held down.",
+ "signature": "void OnUpdateDrag(System.Object pManipulator, System.Int32 handleIndex, System.Object newPosMathPt)",
+ "parameters": [
+  {
+   "name": "pManipulator",
+   "type": "System.Object",
+   "description": "IManipulator object"
+  },
+  {
+   "name": "handleIndex",
+   "type": "System.Int32",
+   "description": "| If the manipulator is a... | Then use... |\n|---|---|\n| Drag arrow | swDragArrowManipulatorOptions_e |\n| Triad | swTriadManipulatorControlPoints_e |"
+  },
+  {
+   "name": "newPosMathPt",
+   "type": "System.Object",
+   "description": "Math point indicating the pointer's new position"
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "ISwManipulatorHandler2",
+   "href": "SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.ISwManipulatorHandler2.html"
+  }
+ ],
+ "related": []
+}

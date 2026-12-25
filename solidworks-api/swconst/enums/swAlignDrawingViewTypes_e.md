@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAlignDrawingViewTypes_e
-description: Types of auxiliary drawing view alignment.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swAlignDrawingViewTypes_e

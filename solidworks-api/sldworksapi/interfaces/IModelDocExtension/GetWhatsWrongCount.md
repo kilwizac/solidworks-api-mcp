@@ -3,30 +3,10 @@ type: method
 interface: IModelDocExtension
 member: GetWhatsWrongCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - ui
-related:
-  - IFeature.GetErrorCode2
-  - IModelDocExtension.GetWhatsWrong
-keywords:
-  - what
-  - wrong
-  - getwhatswrongcount
-  - imodeldocextension
-  - model
-  - doc
-  - extension
-  - whats
-  - count
-  - int32
-  - vb
-  - net
-  - vba
+since_version: 2009 SP3
+categories: [core, ui]
 ---
 
 # IModelDocExtension.GetWhatsWrongCount
@@ -38,19 +18,20 @@ Gets the number of items in the What's Wrong dialog.
 ```csharp
 System.Int32 GetWhatsWrongCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of items in the What's Wrong dialog
 
+## Availability
+
+SOLIDWORKS 2009 SP3 and later
+
 ## Examples
 
-- Get What's Wrong (C#) (Get_What's_Wrong_Example_CSharp.htm)
-- Get What's Wrong (VB.NET) (Get_What's_Wrong_Example_VBNET.htm)
-- Get What's Wrong (VBA) (Get_What's_Wrong_Example_VB.htm)
+- [Get What's Wrong (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_What's_Wrong_Example_CSharp.htm)
+- [Get What's Wrong (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_What's_Wrong_Example_VBNET.htm)
+- [Get What's Wrong (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_What's_Wrong_Example_VB.htm)
 
 ## See Also
 

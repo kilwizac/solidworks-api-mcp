@@ -1,0 +1,52 @@
+{
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMotionStudyManager",
+  "docset": "swmotionstudy",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IMotionStudyManager",
+ "description": "Allows access to the MotionManager.",
+ "remarks": "The getters of this interface return all studies currently defined, SOLIDWORKS Motion studies as well as SOLIDWORKS Simulation studies. Use IMotionStudy::StudyType to ensure that a given study is a motion study before using other Motion APIs.",
+ "examples": [
+  {
+   "title": "Create Motion Studies (VBA)",
+   "href": "Create_Motion_Studies_Example_VB.htm"
+  },
+  {
+   "title": "Create Plots and Get Values (C#)",
+   "href": "Create_Plots_and_Get_Values_Example_CSharp.htm"
+  },
+  {
+   "title": "Create Plots and Get Values (VB.NET)",
+   "href": "Create_Plots_and_Get_Values_Example_VBNET.htm"
+  },
+  {
+   "title": "Create Plots and Get Values (VBA)",
+   "href": "Create_Plots_and_Get_Values_Example_VB.htm"
+  },
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (C#)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_CSharp.htm"
+  },
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (VB.NET)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_VBNET.htm"
+  },
+  {
+   "title": "Duplicate, Delete, and Create Motion Study (VBA)",
+   "href": "Duplicate,_Delete,_and_Create_Motion_Study_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IAVIParameter",
+  "IMotionStudy"
+ ],
+ "accessors": [
+  "IModelDocExtension.GetMotionStudyManager"
+ ]
+}

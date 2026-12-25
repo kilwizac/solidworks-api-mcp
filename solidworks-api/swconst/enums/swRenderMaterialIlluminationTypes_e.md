@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swRenderMaterialIlluminationTypes_e
-description: Render material (appearance) illumination types.
-member_count: 21
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 21
+categories: [constants]
 ---
 
 # swRenderMaterialIlluminationTypes_e

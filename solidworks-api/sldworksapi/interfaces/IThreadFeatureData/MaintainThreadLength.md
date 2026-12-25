@@ -3,23 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: MaintainThreadLength
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - maintainthreadlength
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - maintain
-  - length
-  - boolean
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.MaintainThreadLength
@@ -31,9 +19,6 @@ Gets or sets whether to keep the thread a constant length from the starting surf
 ```csharp
 System.Boolean MaintainThreadLength {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,16 +27,18 @@ True to maintain a constant thread length, false to not (default)
 ## Remarks
 
 This property is valid only if:
-IThreadFeatureData::Offset
-is set to true.
-IThreadFeatureData::EndCondition
-is set to
-swThreadEndCondition_e
-:
-swThreadEndCondition_Blind
+- IThreadFeatureData::Offset is set to true.
+- IThreadFeatureData::EndCondition is set to swThreadEndCondition_e:
+- swThreadEndCondition_Blind
+
 - or -
-swThreadEndCondition_Revolutions
+
+- swThreadEndCondition_Revolutions
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)

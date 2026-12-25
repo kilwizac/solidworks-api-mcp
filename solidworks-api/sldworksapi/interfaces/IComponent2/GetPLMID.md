@@ -3,34 +3,26 @@ type: method
 interface: IComponent2
 member: GetPLMID
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - assemblies
-related: []
-keywords:
-  - getplmid
-  - icomponent2
-  - component2
-  - plmid
-  - string
+since_version: 2024 SP1
+categories: [assemblies]
 ---
 
 # IComponent2.GetPLMID
 
-Gets the ID of this SOLIDWORKS Design Augmented document.
+Gets the ID of this SOLIDWORKS Design connected to the 3DEXPERIENCE platform document.
 
 ## Signature
 
 ```csharp
 System.String GetPLMID()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 ID of this document
+
+## Availability
+
+SOLIDWORKS 2024 SP1 and later

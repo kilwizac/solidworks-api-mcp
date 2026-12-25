@@ -1,18 +1,21 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DPartDocEvents_NewSelectionNotifyEventHandler",
-    "inherits": null,
-    "description": "Post-notifies the user program when the selection list has changed.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "parts",
-      "selections"
-    ],
-    "common_members": []
-  },
-  "title": "DPartDocEvents_NewSelectionNotifyEventHandler",
-  "description": "Post-notifies the user program when the selection list has changed.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_NewSelectionNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "parts",
+   "selections"
+  ]
+ },
+ "title": "DPartDocEvents_NewSelectionNotifyEventHandler",
+ "description": "Post-notifies the user program when the selection list has changed.",
+ "signature": "public delegate System.Int32 DPartDocEvents_NewSelectionNotifyEventHandler()",
+ "parameters": [],
+ "returns": "",
+ "remarks": "This notification is generated when items are added, removed, or reordered in the selection list.\n\nIf developing a C++ application, use swPartNewSelectionNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

@@ -3,21 +3,11 @@ type: property
 interface: IThreadFeatureData
 member: Size
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - size
-  - ithreadfeaturedata
-  - thread
-  - feature
-  - data
-  - string
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IThreadFeatureData.Size
@@ -29,20 +19,19 @@ Gets or sets the size of the thread of this thread feature.
 ```csharp
 System.String Size {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Thread size (see Remarks )
+Thread size (see Remarks)
 
 ## Remarks
 
-This property corresponds to a Size selected in the Thread PropertyManager for a selected
-IThreadFeatureData::Type
-.
+This property corresponds to a Size selected in the Thread PropertyManager for a selected IThreadFeatureData::Type.
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IThreadFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData)
+- [IThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThreadFeatureData.html)

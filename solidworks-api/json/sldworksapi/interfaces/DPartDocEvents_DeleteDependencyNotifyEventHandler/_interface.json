@@ -1,0 +1,26 @@
+{
+ "frontmatter": {
+  "type": "event",
+  "interface": "DPartDocEvents_DeleteDependencyNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2026 SP3",
+  "categories": [
+   "parts"
+  ]
+ },
+ "title": "DPartDocEvents_DeleteDependencyNotifyEventHandler",
+ "description": "Fired when the part no longer references the specified document.",
+ "signature": "public delegate System.Int32 DPartDocEvents_DeleteDependencyNotifyEventHandler(System.String PathName)",
+ "parameters": [
+  {
+   "name": "PathName",
+   "type": "System.String",
+   "description": "The full name and path of the document no longer referenced."
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swPartDeleteDependencyNotify to register for this notification.",
+ "examples": [],
+ "related": []
+}

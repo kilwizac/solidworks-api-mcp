@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swPMIType_e
-description: Types of PMI annotations.
-member_count: 5
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 5
+categories: [constants]
 ---
 
 # swPMIType_e

@@ -3,34 +3,10 @@ type: method
 interface: IView
 member: GetBendNoteTextFormat
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.GetBendNoteAttributeString
-  - IView.SetBendNoteTextFormat
-  - IView.ShowSheetMetalBendNotes
-keywords:
-  - bend
-  - line
-  - notes
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - note
-  - inote
-  - view
-  - bends
-  - getbendnotetextformat
-  - text
-  - format
-  - string
+since_version: 2013 SP0
+categories: [drawings, ui]
 ---
 
 # IView.GetBendNoteTextFormat
@@ -42,16 +18,17 @@ Gets the text format of all bend notes in this drawing view of a sheet metal par
 ```csharp
 System.String GetBendNoteTextFormat()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Format of all bend notes in this drawing view
 
+## Availability
+
+SOLIDWORKS 2013 SP0 and later
+
 ## See Also
 
-- `IView.GetBendNoteAttributeString`
 - `IView.SetBendNoteTextFormat`
+- `IView.GetBendNoteAttributeString`
 - `IView.ShowSheetMetalBendNotes`

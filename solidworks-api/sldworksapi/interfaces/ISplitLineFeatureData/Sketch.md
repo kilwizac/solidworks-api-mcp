@@ -3,22 +3,11 @@ type: property
 interface: ISplitLineFeatureData
 member: Sketch
 returns: Sketch
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - sketches
-related: []
-keywords:
-  - sketch
-  - isplitlinefeaturedata
-  - split
-  - line
-  - feature
-  - data
-readonly: null
+since_version: 2005 SP0
+categories: [features, sketches]
+readonly: false
 ---
 
 # ISplitLineFeatureData.Sketch
@@ -30,10 +19,11 @@ Gets the seed sketch for this split line feature.
 ```csharp
 Sketch Sketch {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Sketch
+
+## Availability
+
+SOLIDWORKS 2005 SP0 and later

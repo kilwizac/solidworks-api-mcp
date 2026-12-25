@@ -3,22 +3,10 @@ type: property
 interface: IFeature
 member: DateModified
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IFeature.CreatedBy
-  - IFeature.DateCreated
-keywords:
-  - datemodified
-  - ifeature
-  - feature
-  - date
-  - modified
-  - string
+since_version: 2003 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -31,13 +19,14 @@ Gets the date on which the feature was last modified.
 ```csharp
 System.String DateModified {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Date on which the feature was last modified
+
+## Availability
+
+SOLIDWORKS 2003 SP0 and later
 
 ## See Also
 

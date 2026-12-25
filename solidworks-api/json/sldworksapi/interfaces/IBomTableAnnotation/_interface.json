@@ -1,35 +1,62 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IBomTableAnnotation",
-    "inherits": null,
-    "description": "Allows access to the\nIBomFeature\nobject for this table annotation.",
-    "member_count": 25,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "ApplySavedSortScheme",
-      "BomFeature",
-      "Collapse",
-      "Dissolve",
-      "Expand",
-      "GetAllCustomProperties",
-      "GetAllCustomPropertiesCount",
-      "GetBomTableSortData"
-    ]
-  },
-  "title": "IBomTableAnnotation",
-  "description": "Allows access to the\nIBomFeature\nobject for this table annotation.",
-  "common_members": [
-    "ApplySavedSortScheme",
-    "BomFeature",
-    "Collapse",
-    "Dissolve",
-    "Expand",
-    "GetAllCustomProperties",
-    "GetAllCustomPropertiesCount",
-    "GetBomTableSortData"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IBomTableAnnotation",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IBomTableAnnotation",
+ "description": "Allows access to the IBomFeature object for this table annotation.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Insert and Show BOM Table and BOM Balloon (C#)",
+   "href": "Insert_and_Show_BOM_Table_and_BOM_Balloon_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert and Show BOM Table and BOM Balloon (VB.NET)",
+   "href": "Insert_and_Show_BOM_Table_and_BOM_Balloon_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert and Show BOM Table and BOM Balloon (VBA)",
+   "href": "Insert_and_Show_BOM_Table_and_BOM_Balloon_Example_VB.htm"
+  },
+  {
+   "title": "Get Components in Each BOM Table Row (VB.NET)",
+   "href": "Get_Components_in_Each_BOM_Table_Row_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Components in Each BOM Table Row (C#)",
+   "href": "Get_Components_in_Each_BOM_Table_Row_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Components in Each BOM Table Row (VBA)",
+   "href": "Get_Components_in_Each_BOM_Table_Row_VB.htm"
+  },
+  {
+   "title": "Sort Table (VBA)",
+   "href": "Sort_Table_Example_VB.htm"
+  },
+  {
+   "title": "Sort Table (VB.NET)",
+   "href": "Sort_Table_Example_VBNET.htm"
+  },
+  {
+   "title": "Sort Table (C#)",
+   "href": "Sort_Table_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IBomTableSortData"
+ ],
+ "accessors": [
+  "IBomFeature.GetTableAnnotations",
+  "IBomFeature.IGetTableAnnotations",
+  "IModelDocExtension.InsertBomTable",
+  "IView.InsertBomTable2"
+ ]
 }

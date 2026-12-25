@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSceneBackgroundType_e
-description: Scene background options.
-member_count: 6
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 6
+categories: [constants]
 ---
 
 # swSceneBackgroundType_e

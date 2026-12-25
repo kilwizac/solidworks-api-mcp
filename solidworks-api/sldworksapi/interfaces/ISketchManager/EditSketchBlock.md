@@ -3,30 +3,10 @@ type: method
 interface: ISketchManager
 member: EditSketchBlock
 returns: void
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - sketches
-related:
-  - ISketchBlockDefinition
-keywords:
-  - blocks
-  - see
-  - also
-  - isketchblockdefinition
-  - isketchblockinstance
-  - interfaces
-  - definitions
-  - sketch
-  - isketch
-  - editsketchblock
-  - isketchmanager
-  - manager
-  - edit
-  - block
-  - void
+since_version: 2007 SP0
+categories: [sketches]
 ---
 
 # ISketchManager.EditSketchBlock
@@ -38,22 +18,16 @@ Puts the block definition in edit mode.
 ```csharp
 void EditSketchBlock()
 ```
-## Parameters
-
-None.
-
-## Return Value
-
-Unknown.
 
 ## Remarks
 
-When done editing the block definition, use
-ISketchManager::EndEditSketchBlock
-.
-See
-Block Definitions and Block Instances
-for details.
+When done editing the block definition, use ISketchManager::EndEditSketchBlock.
+
+See Block Definitions and Block Instances for details.
+
+## Availability
+
+SOLIDWORKS 2007 SP0 and later
 
 ## See Also
 

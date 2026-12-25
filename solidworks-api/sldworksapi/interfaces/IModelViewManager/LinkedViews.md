@@ -3,30 +3,11 @@ type: property
 interface: IModelViewManager
 member: LinkedViews
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related:
-  - IModelView.Linked
-  - IModelViewManager.ViewportDisplay
-keywords:
-  - viewports
-  - link
-  - linkedviews
-  - imodelviewmanager
-  - model
-  - view
-  - manager
-  - linked
-  - views
-  - boolean
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2006 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IModelViewManager.LinkedViews
@@ -38,19 +19,20 @@ Gets or sets whether linking of viewports is enabled in this document.
 ```csharp
 System.Boolean LinkedViews {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if linking of viewports is enabled in this document, false if not
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- Set Viewports (VB.NET) (Set_Viewports_Example_VBNET.htm)
-- Set Viewports (VBA) (Set_Viewports_Example_VB.htm)
-- Set Viewports (C#) (Set_Viewports_Example_CSharp.htm)
+- [Set Viewports (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Viewports_Example_VBNET.htm)
+- [Set Viewports (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Viewports_Example_VB.htm)
+- [Set Viewports (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Viewports_Example_CSharp.htm)
 
 ## See Also
 

@@ -1,17 +1,31 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_FileNewNotifyEventHandler",
-    "inherits": null,
-    "description": "Obsolete. Superseded by\nDSldWorksEvents_FileNewNotify2EventHandler\n.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "file-io"
-    ],
-    "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_FileNewNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": true,
+  "since_version": "unknown",
+  "categories": [
+   "file-io"
+  ]
+ },
+ "title": "DSldWorksEvents_FileNewNotifyEventHandler",
+ "description": "Obsolete. Superseded by DSldWorksEvents_FileNewNotify2EventHandler.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_FileNewNotifyEventHandler(System.Object NewDoc, System.Int32 DocType)",
+ "parameters": [
+  {
+   "name": "NewDoc",
+   "type": "System.Object",
+   "description": ""
   },
-  "title": "DSldWorksEvents_FileNewNotifyEventHandler",
-  "description": "Obsolete. Superseded by\nDSldWorksEvents_FileNewNotify2EventHandler\n.",
-  "common_members": []
+  {
+   "name": "DocType",
+   "type": "System.Int32",
+   "description": ""
+  }
+ ],
+ "returns": "",
+ "remarks": "",
+ "examples": [],
+ "related": []
 }

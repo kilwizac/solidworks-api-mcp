@@ -3,26 +3,11 @@ type: property
 interface: ISimulationGravityFeatureData
 member: ReverseDirection
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - features
-related:
-  - ISimulationGravityFeatureData.DirectionReference
-keywords:
-  - reversedirection
-  - isimulationgravityfeaturedata
-  - simulation
-  - gravity
-  - feature
-  - data
-  - reverse
-  - direction
-  - boolean
-readonly: null
+since_version: 2006 SP0
+categories: [documents, features]
+readonly: false
 ---
 
 # ISimulationGravityFeatureData.ReverseDirection
@@ -34,17 +19,18 @@ Gets or sets whether to reverse the direction of gravity.
 ```csharp
 System.Boolean ReverseDirection {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True to reverse the direction of gravity, false to not
 
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
+
 ## Examples
 
-- ISimulationGravityFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulationGravityFeatureData)
+- [ISimulationGravityFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulationGravityFeatureData.html)
 
 ## See Also
 

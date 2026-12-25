@@ -3,25 +3,11 @@ type: property
 interface: IStructureSystemMemberProfile
 member: PiercePointSelectionObject
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - selections
-related: []
-keywords:
-  - piercepointselectionobject
-  - istructuresystemmemberprofile
-  - structure
-  - member
-  - profile
-  - pierce
-  - point
-  - selection
-  - object
-readonly: null
+since_version: 2022 SP0
+categories: [features, selections]
+readonly: false
 ---
 
 # IStructureSystemMemberProfile.PiercePointSelectionObject
@@ -33,9 +19,6 @@ Gets and sets the selected pierce point object for the sketch of this member pro
 ```csharp
 System.Object PiercePointSelectionObject {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,8 +26,8 @@ ISketchPoint
 
 ## Remarks
 
-This property is valid only if
-IStructureSystemMemberProfile::ProfilePiercePointType
-is set to
-swStructureProfilePiercePointType_e
-.Selection.
+This property is valid only if IStructureSystemMemberProfile::ProfilePiercePointType is set to swStructureProfilePiercePointType_e.Selection.
+
+## Availability
+
+SOLIDWORKS 2022 SP0 and later

@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swUserPreferencesLanguages_e
-description: Supported FeatureManager design tree language translations.
-member_count: 14
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 14
+categories: [constants]
 ---
 
 # swUserPreferencesLanguages_e

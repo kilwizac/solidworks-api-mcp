@@ -1,35 +1,85 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IGtol",
-    "inherits": null,
-    "description": "Allows you to get and set geometric tolerance (GTol) parameters.",
-    "member_count": 119,
-    "docset": "sldworksapi",
-    "categories": [
-      "dimensions"
-    ],
-    "common_members": [
-      "AddFrame",
-      "Angle",
-      "CanConvertFormat",
-      "ConvertFormat",
-      "DeleteBelowFrameTextAt",
-      "DeleteFrame",
-      "GetAllAround",
-      "GetAllAroundThisSide"
-    ]
-  },
-  "title": "IGtol",
-  "description": "Allows you to get and set geometric tolerance (GTol) parameters.",
-  "common_members": [
-    "AddFrame",
-    "Angle",
-    "CanConvertFormat",
-    "ConvertFormat",
-    "DeleteBelowFrameTextAt",
-    "DeleteFrame",
-    "GetAllAround",
-    "GetAllAroundThisSide"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IGtol",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "dimensions"
   ]
+ },
+ "title": "IGtol",
+ "description": "Allows you to get and set geometric tolerance (GTol) parameters.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Text Items in GTol Frame (VBA)",
+   "href": "Get_Text_Items_in_GTol_Frame_VB.htm"
+  },
+  {
+   "title": "Get Text Items in GTol Frame (VB.NET)",
+   "href": "Get_Text_Items_in_GTol_Frame_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Text Items in GTol Frame (C#)",
+   "href": "Get_Text_Items_in_GTol_Frame_Example_CSharp.htm"
+  },
+  {
+   "title": "Get GTol Witness Line (VBA)",
+   "href": "Get_GTol_Witness_Line_Example_VB.htm"
+  },
+  {
+   "title": "Get GTol Witness Line (VB.NET)",
+   "href": "Get_GTol_Witness_Line_Example_VBNET.htm"
+  },
+  {
+   "title": "Get GTol Witness Line (C#)",
+   "href": "Get_GTol_Witness_Line_Example_CSharp.htm"
+  },
+  {
+   "title": "Set Text in Datum Tags and GTols (VBA)",
+   "href": "Set_Text_in_Datum_Tags_and_GTols_Example_VB.htm"
+  },
+  {
+   "title": "Set Text in Datum Tags and GTols (VB.NET)",
+   "href": "Set_Text_in_Datum_Tags_and_GTols_Example_VBNET.htm"
+  },
+  {
+   "title": "Set Text in Datum Tags and GTols (C#)",
+   "href": "Set_Text_in_Datum_Tags_and_GTols_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert GTol (C#)",
+   "href": "Insert_GTol_Example_CSharp.htm"
+  },
+  {
+   "title": "Insert GTol (VB.NET)",
+   "href": "Insert_GTol_Example_VBNET.htm"
+  },
+  {
+   "title": "Insert GTol (VBA)",
+   "href": "Insert_GTol_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IAnnotation",
+  "IModelDoc2.InsertGtol"
+ ],
+ "accessors": [
+  "IAnnotation.GetSpecificAnnotation",
+  "IAnnotation.IGetSpecificAnnotation",
+  "IDrawingDoc.EditSelectedGtol",
+  "IDrawingDoc.IEditSelectedGtol",
+  "IDrawingDoc.NewGtol",
+  "IDrawingDoc.INewGtol",
+  "IGtol.GetNextGTOL",
+  "IGtol.IGetNextGTOL",
+  "IModelDoc2.InsertGtol",
+  "IModelDoc2.IInsertGtol",
+  "IView.GetFirstGTOL",
+  "IView.IGetFirstGTOL",
+  "IView.GetGTols",
+  "IView.IGetGTols"
+ ]
 }

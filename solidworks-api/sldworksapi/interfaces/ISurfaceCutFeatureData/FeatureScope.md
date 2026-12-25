@@ -3,32 +3,11 @@ type: property
 interface: ISurfaceCutFeatureData
 member: FeatureScope
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISurfaceCutFeatureData.AutoSelect
-  - ISurfaceCutFeatureData.FeatureScopeBodies
-  - ISurfaceCutFeatureData.GetFeatureScopeBodiesCount
-  - ISurfaceCutFeatureData.IGetFeatureScopeBodies
-  - ISurfaceCutFeatureData.ISetFeatureScopeBodies
-keywords:
-  - feature
-  - scope
-  - featurescope
-  - isurfacecutfeaturedata
-  - surface
-  - cut
-  - data
-  - boolean
-  - insert
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2013 SP1
+categories: [features]
+readonly: false
 ---
 
 # ISurfaceCutFeatureData.FeatureScope
@@ -40,31 +19,33 @@ Gets or sets whether to use scope for the surface-cut feature in a multibody par
 ```csharp
 System.Boolean FeatureScope {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-When: true, only the specified bodies in a multibody part are affected by the surface-cut feature false, all of the bodies in a multibody part are affected by the surface-cut feature
+When:
+- true, only the specified bodies in a multibody part are affected by the surface-cut feature
+- false, all of the bodies in a multibody part are affected by the surface-cut feature
 
 ## Remarks
 
 To access this interface, you must declare it as SurfCutFeatureData or ISurfCutFeatureData.
-See
-Accessing Selections that Define Features
-for additional details.
+
+See Accessing Selections that Define Features for additional details.
+
+## Availability
+
+SOLIDWORKS 2013 SP1 and later
 
 ## Examples
 
-- Insert Surface-cut Feature (C#) (Insert_Surface-cut_Feature_Example_CSharp.htm)
-- Insert Surface-cut Feature (VB.NET) (Insert_Surface-cut_Feature_Example_VBNET.htm)
-- Insert Surface-cut Feature (VBA) (Insert_Surface-cut_Feature_Example_VB.htm)
+- [Insert Surface-cut Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Surface-cut_Feature_Example_CSharp.htm)
+- [Insert Surface-cut Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Surface-cut_Feature_Example_VBNET.htm)
+- [Insert Surface-cut Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Surface-cut_Feature_Example_VB.htm)
 
 ## See Also
 
-- `ISurfaceCutFeatureData.AutoSelect`
-- `ISurfaceCutFeatureData.FeatureScopeBodies`
 - `ISurfaceCutFeatureData.GetFeatureScopeBodiesCount`
 - `ISurfaceCutFeatureData.IGetFeatureScopeBodies`
 - `ISurfaceCutFeatureData.ISetFeatureScopeBodies`
+- `ISurfaceCutFeatureData.AutoSelect`
+- `ISurfaceCutFeatureData.FeatureScopeBodies`

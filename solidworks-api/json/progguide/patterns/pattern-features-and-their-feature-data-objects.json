@@ -1,0 +1,32 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Pattern Features and their Feature Data Objects",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Pattern Features and their Feature Data Objects",
+ "body": "## To create a pattern feature:\n1. Open a part (or an assembly for a local pattern).\n2. Pre-selection of entities may be supported for some pattern features. Refer to the remarks and examples in the pattern-specific feature data interfaces.\n   | To create an instance of... | Call IFeatureManager::CreateDefinition(swFeatureNameID_e...) |\n   |---|---|\n   | IChainPatternFeatureData | swFmLocalChainPattern |\n   | ICircularPatternFeatureData | swFmCirPattern |\n   | ILocalCircularPatternFeatureData | swFmLocalCirPattern |\n   | ICurveDrivenPatternFeatureData | swFmCurvePattern |\n   | ILocalCurvePatternFeatureData | swFmLocalCurvePattern |\n   | IDerivedPatternFeatureData | swFmDerivedLPattern |\n   | IDimPatternFeatureData | swFmDimPattern |\n   | IFillPatternFeatureData | swFmFillPattern |\n   | ILinearPatternFeatureData | swFmLPattern |\n   | ILocalLinearPatternFeatureData | swFmLocalLPattern |\n   | ISketchPatternFeatureData | swFmSketchPattern |\n   | ILocalSketchPatternFeatureData | swFmLocalSketchPattern |\n   | ITablePatternFeatureData | swFmTablePattern |\n3. Modify properties on the pattern-specific feature data object.\n4. Create the pattern-specific feature by calling IFeatureManager::CreateFeature.\n\nTo edit a pattern feature:\n1. Call IFeature::GetDefinition to get the pattern-specific feature data object.\n2. Call AccessSelections on the pattern-specific feature data object.\n3. Modify properties on the pattern-specific feature data object.\n4. Call IFeature::ModifyDefinition if you modified the feature or ReleaseSelectionAccess on the pattern-specific feature data object if you did not modify the feature.",
+ "members": [
+  "IFeatureManager.CreateDefinition",
+  "swFeatureNameID_e",
+  "IChainPatternFeatureData",
+  "ICircularPatternFeatureData",
+  "ILocalCircularPatternFeatureData",
+  "ICurveDrivenPatternFeatureData",
+  "ILocalCurvePatternFeatureData",
+  "IDerivedPatternFeatureData",
+  "IDimPatternFeatureData",
+  "IFillPatternFeatureData",
+  "ILinearPatternFeatureData",
+  "ILocalLinearPatternFeatureData",
+  "ISketchPatternFeatureData",
+  "ILocalSketchPatternFeatureData",
+  "ITablePatternFeatureData",
+  "IFeatureManager.CreateFeature",
+  "IFeature.GetDefinition",
+  "IFeature.ModifyDefinition"
+ ],
+ "related": []
+}

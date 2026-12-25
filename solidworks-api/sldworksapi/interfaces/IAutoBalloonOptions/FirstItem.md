@@ -3,23 +3,11 @@ type: property
 interface: IAutoBalloonOptions
 member: FirstItem
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - firstitem
-  - iautoballoonoptions
-  - auto
-  - balloon
-  - options
-  - first
-  - item
-  - object
-readonly: null
+since_version: 2012 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # IAutoBalloonOptions.FirstItem
@@ -31,9 +19,6 @@ Gets and sets the first balloon item.
 ```csharp
 System.Object FirstItem {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -41,6 +26,8 @@ IComponent2
 
 ## Remarks
 
-See the SOLIDWORKS Help for additional details about
-autoballoons
-.
+See the SOLIDWORKS Help for additional details about autoballoons.
+
+## Availability
+
+SOLIDWORKS 2012 SP0 and later

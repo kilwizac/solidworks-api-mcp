@@ -3,23 +3,11 @@ type: property
 interface: ICalloutVariable
 member: ToleranceMin
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - ICalloutVariable.ToleranceMax
-keywords:
-  - tolerancemin
-  - icalloutvariable
-  - callout
-  - variable
-  - tolerance
-  - min
-  - double
-readonly: null
+since_version: 2016 SP0
+categories: [dimensions]
+readonly: false
 ---
 
 # ICalloutVariable.ToleranceMin
@@ -31,13 +19,14 @@ Gets or sets the minimum tolerance for a hole callout.
 ```csharp
 System.Double ToleranceMin {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Minimum tolerance
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## See Also
 

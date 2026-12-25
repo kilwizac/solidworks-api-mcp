@@ -1,17 +1,26 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DSldWorksEvents_ReferenceNotFoundNotifyEventHandler",
-    "inherits": null,
-    "description": "Notifies the user program before SOLIDWORKS displays a dialog box prompting the end-user to browse for the referenced file.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "documents"
-    ],
-    "common_members": []
-  },
-  "title": "DSldWorksEvents_ReferenceNotFoundNotifyEventHandler",
-  "description": "Notifies the user program before SOLIDWORKS displays a dialog box prompting the end-user to browse for the referenced file.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DSldWorksEvents_ReferenceNotFoundNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "DSldWorksEvents_ReferenceNotFoundNotifyEventHandler",
+ "description": "Notifies the user program before SOLIDWORKS displays a dialog box prompting the end-user to browse for the referenced file.",
+ "signature": "public delegate System.Int32 DSldWorksEvents_ReferenceNotFoundNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Path and filename of the referenced file"
+  }
+ ],
+ "returns": "",
+ "remarks": "Use this event with ISldWorks::SetMissingReferencePathName. Returning S_false from your event handler successfully replaces the specified fileName with the filename specified in the call to ISldWorks::SetMissingReferencePathName.\n\nThis event is generated when a document is opened and one of its dependencies is not found.\n\nIf developing a C++ application, use swAppReferenceNotFoundNotify to register for this notification.",
+ "examples": [],
+ "related": []
 }

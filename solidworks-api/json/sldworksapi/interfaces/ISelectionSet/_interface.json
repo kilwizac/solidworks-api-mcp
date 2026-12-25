@@ -1,30 +1,51 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISelectionSet",
-    "inherits": null,
-    "description": "Allows access to a selection set.",
-    "member_count": 5,
-    "docset": "sldworksapi",
-    "categories": [
-      "selections",
-      "ui"
-    ],
-    "common_members": [
-      "GetName",
-      "GetSelectionSetItemTypes",
-      "GetSelectionSetItems",
-      "RemoveSelectionSet",
-      "Select"
-    ]
-  },
-  "title": "ISelectionSet",
-  "description": "Allows access to a selection set.",
-  "common_members": [
-    "GetName",
-    "GetSelectionSetItemTypes",
-    "GetSelectionSetItems",
-    "RemoveSelectionSet",
-    "Select"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISelectionSet",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2017 SP0",
+  "categories": [
+   "selections",
+   "ui"
   ]
+ },
+ "title": "ISelectionSet",
+ "description": "Allows access to a selection set.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Create and Delete Selection Sets (C#)",
+   "href": "Create_and_Delete_Selection_Sets_Example_CSharp.htm"
+  },
+  {
+   "title": "Create and Delete Selection Sets (VB.NET)",
+   "href": "Create_and_Delete_Selection_Sets_Example_VBNET.htm"
+  },
+  {
+   "title": "Create and Delete Selection Sets (VBA)",
+   "href": "Create_and_Delete_Selection_Sets_Example_VB.htm"
+  },
+  {
+   "title": "Get Dispatch Objects for Selection Set Items (C#)",
+   "href": "Get_Dispatch_Objects_for_Selection_Set_Items_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Dispatch Objects for Selection Set Items (VB.NET)",
+   "href": "Get_Dispatch_Objects_for_Selection_Set_Items_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Dispatch Objects for Selection Set Items (VBA)",
+   "href": "Get_Dispatch_Objects_for_Selection_Set_Items_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "ISelectionSetFolder",
+  "ISelectionSetItem"
+ ],
+ "accessors": [
+  "IModelDocExtension.SaveSelection",
+  "ISelectionSetFolder.GetSelectionSetByName",
+  "ISelectionSetFolder.GetSelectionSets"
+ ]
 }

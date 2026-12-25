@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swAppearanceSurfaceFinishShaderTypes_e
-description: Types of surface finish shaders.
-member_count: 21
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 21
+categories: [constants]
 ---
 
 # swAppearanceSurfaceFinishShaderTypes_e

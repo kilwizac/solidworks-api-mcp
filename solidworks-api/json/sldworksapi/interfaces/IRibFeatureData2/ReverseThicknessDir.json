@@ -1,42 +1,28 @@
 {
-  "frontmatter": {
-    "type": "property",
-    "interface": "IRibFeatureData2",
-    "member": "ReverseThicknessDir",
-    "returns": "System.Boolean",
-    "parameters": [],
-    "docset": "sldworksapi",
-    "deprecated": false,
-    "since_version": "unknown",
-    "categories": [
-      "features"
-    ],
-    "related": [],
-    "keywords": [
-      "reversethicknessdir",
-      "iribfeaturedata2",
-      "rib",
-      "feature",
-      "data2",
-      "reverse",
-      "thickness",
-      "dir",
-      "boolean"
-    ],
-    "readonly": null
-  },
-  "title": "IRibFeatureData2.ReverseThicknessDir",
-  "description": "Gets or sets whether the extrusion is on the reverse side of this single-sided rib.",
-  "signature": "System.Boolean ReverseThicknessDir {get; set;}",
-  "parameters": [],
-  "returns": "True if this single-sided rib is extruded on the reverse side, false if not",
-  "remarks": "This property is valid only when\nIRibFeatureData2::IsTwoSided\nis set to false.",
-  "examples": [
-    {
-      "title": "IRibFeatureData2",
-      "href": "ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2",
-      "code_blocks": []
-    }
+ "frontmatter": {
+  "type": "property",
+  "interface": "IRibFeatureData2",
+  "member": "ReverseThicknessDir",
+  "returns": "System.Boolean",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP0",
+  "categories": [
+   "features"
   ],
-  "related": []
+  "readonly": false
+ },
+ "title": "IRibFeatureData2.ReverseThicknessDir",
+ "description": "Gets or sets whether the extrusion is on the reverse side of this single-sided rib.",
+ "signature": "System.Boolean ReverseThicknessDir {get; set;}",
+ "parameters": [],
+ "returns": "True if this single-sided rib is extruded on the reverse side, false if not",
+ "remarks": "This property is valid only when IRibFeatureData2::IsTwoSided is set to false.",
+ "examples": [
+  {
+   "title": "IRibFeatureData2",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2.html"
+  }
+ ],
+ "related": []
 }

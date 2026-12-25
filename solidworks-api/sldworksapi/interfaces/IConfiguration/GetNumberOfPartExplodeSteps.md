@@ -3,25 +3,10 @@ type: method
 interface: IConfiguration
 member: GetNumberOfPartExplodeSteps
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - parts
-related:
-  - IConfiguration.AddPartExplodeStep
-  - IConfiguration.GetCurrentPartExplodeViewName
-keywords:
-  - getnumberofpartexplodesteps
-  - iconfiguration
-  - configuration
-  - number
-  - part
-  - explode
-  - steps
-  - int32
+since_version: 2020 SP0
+categories: [documents, parts]
 ---
 
 # IConfiguration.GetNumberOfPartExplodeSteps
@@ -33,9 +18,6 @@ Gets the number of explode steps in the explode view of a multibody part.
 ```csharp
 System.Int32 GetNumberOfPartExplodeSteps()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -44,12 +26,14 @@ Number of explode steps
 ## Remarks
 
 This method is valid only for the active configuration.
-Before calling this method, call
-IPartDoc::ShowExploded
-to activate the explode view of interest.
-Call this method before calling
-IConfiguration::GetPartExplodeStep
-.
+
+Before calling this method, call IPartDoc::ShowExploded to activate the explode view of interest.
+
+Call this method before calling IConfiguration::GetPartExplodeStep.
+
+## Availability
+
+SOLIDWORKS 2020 SP0 and later
 
 ## See Also
 

@@ -3,24 +3,10 @@ type: method
 interface: IGraphicsBody
 member: GetFacetCount
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - documents
-  - geometry
-related:
-  - IGraphicsBody.GetFacets
-keywords:
-  - getfacetcount
-  - igraphicsbody
-  - graphics
-  - body
-  - facet
-  - count
-  - int32
-  - ifacet
+since_version: 2022 SP0
+categories: [documents, geometry]
 ---
 
 # IGraphicsBody.GetFacetCount
@@ -32,17 +18,18 @@ Gets the number of facets on this graphics body.
 ```csharp
 System.Int32 GetFacetCount()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Number of facets
 
+## Availability
+
+SOLIDWORKS 2022 SP0 and later
+
 ## Examples
 
-- IFacet (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet)
+- [IFacet](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet.html)
 
 ## See Also
 

@@ -3,36 +3,11 @@ type: property
 interface: ISketchPatternFeatureData
 member: BodyPattern
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-  - geometry
-  - sketches
-related:
-  - ISketchPatternFeatureData.GeometryPattern
-  - ISketchPatternFeatureData.IGetPatternBodyArray
-  - ISketchPatternFeatureData.IGetPatternFaceArray
-  - ISketchPatternFeatureData.IGetPatternFeatureArray
-  - ISketchPatternFeatureData.ISetPatternBodyArray
-  - ISketchPatternFeatureData.ISetPatternFaceArray
-  - ISketchPatternFeatureData.ISetPatternFeatureArray
-  - ISketchPatternFeatureData.PatternBodyArray
-  - ISketchPatternFeatureData.PatternElement
-  - ISketchPatternFeatureData.PatternFaceArray
-  - ISketchPatternFeatureData.PatternFeatureArray
-keywords:
-  - bodypattern
-  - isketchpatternfeaturedata
-  - sketch
-  - pattern
-  - feature
-  - data
-  - body
-  - boolean
-readonly: null
+since_version: 2015 SP4
+categories: [features, geometry, sketches]
+readonly: false
 ---
 
 # ISketchPatternFeatureData.BodyPattern
@@ -44,24 +19,25 @@ Gets or sets whether to base this sketch pattern feature on bodies or features a
 ```csharp
 System.Boolean BodyPattern {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True for bodies, false for features and faces
 
+## Availability
+
+SOLIDWORKS 2015 SP4 and later
+
 ## See Also
 
-- `ISketchPatternFeatureData.GeometryPattern`
+- `ISketchPatternFeatureData.PatternElement`
+- `ISketchPatternFeatureData.PatternBodyArray`
+- `ISketchPatternFeatureData.PatternFaceArray`
+- `ISketchPatternFeatureData.PatternFeatureArray`
 - `ISketchPatternFeatureData.IGetPatternBodyArray`
 - `ISketchPatternFeatureData.IGetPatternFaceArray`
 - `ISketchPatternFeatureData.IGetPatternFeatureArray`
 - `ISketchPatternFeatureData.ISetPatternBodyArray`
 - `ISketchPatternFeatureData.ISetPatternFaceArray`
 - `ISketchPatternFeatureData.ISetPatternFeatureArray`
-- `ISketchPatternFeatureData.PatternBodyArray`
-- `ISketchPatternFeatureData.PatternElement`
-- `ISketchPatternFeatureData.PatternFaceArray`
-- `ISketchPatternFeatureData.PatternFeatureArray`
+- `ISketchPatternFeatureData.GeometryPattern`

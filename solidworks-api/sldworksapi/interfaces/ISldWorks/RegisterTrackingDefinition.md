@@ -3,50 +3,10 @@ type: method
 interface: ISldWorks
 member: RegisterTrackingDefinition
 returns: System.Int32
-parameters:
-  -
-    name: Name
-    type: System.String
-    description: Prefixed name that uniquely identifies tracking definitions
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - core
-  - documents
-  - ui
-related:
-  - IBody2.GetTrackingIDs
-  - IBody2.RemoveTrackingID
-  - IBody2.SetTrackingID
-  - IEdge.GetTrackingIDs
-  - IEdge.RemoveTrackingID
-  - IEdge.SetTrackingID
-  - IFace2.GetTrackingIDs
-  - IFace2.RemoveTrackingID
-  - IFace2.SetTrackingID
-  - ILoop2.GetTrackingIDs
-  - ILoop2.RemoveTrackingID
-  - ILoop2.SetTrackingID
-  - IVertex.GetTrackingIDs
-  - IVertex.RemoveTrackingID
-  - IVertex.SetTrackingID
-keywords:
-  - tracking
-  - ids
-  - register
-  - definitions
-  - registertrackingdefinition
-  - isldworks
-  - sld
-  - works
-  - definition
-  - name
-  - string
-  - int32
-  - remove
-  - body
-  - vba
+since_version: 2009 SP0
+categories: [core, documents, ui]
 ---
 
 # ISldWorks.RegisterTrackingDefinition
@@ -56,11 +16,9 @@ Registers a tracking definition.
 ## Signature
 
 ```csharp
-System.Int32 RegisterTrackingDefinition( 
-   System.String
-Name
-)
+System.Int32 RegisterTrackingDefinition(System.String Name)
 ```
+
 ## Parameters
 
 - `Name` (System.String): Prefixed name that uniquely identifies tracking definitions
@@ -71,22 +29,17 @@ Cookie that represents the tracking definition for use in other methods; a retur
 
 ## Remarks
 
-Applications can use the same prefix as for an
-IAttribute
-,
-IAttributeDef
-, and third-party storage. The same application can register mutiple tracking definitions; for example,
-abcMyTrackingDefinition1
-and
-abcMyTrackingDefinition2
-.
-This method should typically be called when an application is starting up. See
-Tracking IDs
-for more information.
+Applications can use the same prefix as for an IAttribute, IAttributeDef, and third-party storage. The same application can register mutiple tracking definitions; for example, abcMyTrackingDefinition1 and abcMyTrackingDefinition2.
+
+This method should typically be called when an application is starting up. See Tracking IDs for more information.
+
+## Availability
+
+SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- Get, Set, and Remove Tracking IDs on Body (VBA) (Get_Set_And_Remove_Tracking_IDs_On_Body_Example_VB.htm)
+- [Get, Set, and Remove Tracking IDs on Body (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Set_And_Remove_Tracking_IDs_On_Body_Example_VB.htm)
 
 ## See Also
 

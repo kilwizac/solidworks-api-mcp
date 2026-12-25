@@ -1,35 +1,37 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "ISketchHatch",
-    "inherits": null,
-    "description": "Represents an area hatch, which is inserted into a SOLIDWORKS drawing polygon or component face when you click\nInsert > Annotations > Area Hatch/Fill\nin a SOLIDWORKS drawing.",
-    "member_count": 21,
-    "docset": "sldworksapi",
-    "categories": [
-      "sketches"
-    ],
-    "common_members": [
-      "Angle",
-      "Color",
-      "DeSelect",
-      "GetFace",
-      "GetID",
-      "GetSketch",
-      "IGetFace",
-      "IGetFace2"
-    ]
-  },
-  "title": "ISketchHatch",
-  "description": "Represents an area hatch, which is inserted into a SOLIDWORKS drawing polygon or component face when you click\nInsert > Annotations > Area Hatch/Fill\nin a SOLIDWORKS drawing.",
-  "common_members": [
-    "Angle",
-    "Color",
-    "DeSelect",
-    "GetFace",
-    "GetID",
-    "GetSketch",
-    "IGetFace",
-    "IGetFace2"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "ISketchHatch",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "sketches"
   ]
+ },
+ "title": "ISketchHatch",
+ "description": "Represents an area hatch, which is inserted into a SOLIDWORKS drawing polygon or component face when you click Insert > Annotations > Area Hatch/Fill in a SOLIDWORKS drawing.",
+ "remarks": "",
+ "examples": [
+  {
+   "title": "Get Area Hatch Data (VBA)",
+   "href": "Get_Area_Hatch_Data_Example_VB.htm"
+  },
+  {
+   "title": "Get Area Hatch Data (VB.NET)",
+   "href": "Get_Area_Hatch_Data_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Area Hatch Data (C#)",
+   "href": "Get_Area_Hatch_Data_Example_CSharp.htm"
+  }
+ ],
+ "related": [
+  "IEnumSketchHatches"
+ ],
+ "accessors": [
+  "IEnumSketchHatches.Next",
+  "ILayer.GetItems",
+  "ISketch.GetSketchHatches"
+ ]
 }

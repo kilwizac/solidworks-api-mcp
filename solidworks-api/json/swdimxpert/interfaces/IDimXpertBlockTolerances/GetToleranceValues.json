@@ -1,0 +1,67 @@
+{
+ "frontmatter": {
+  "type": "method",
+  "interface": "IDimXpertBlockTolerances",
+  "member": "GetToleranceValues",
+  "returns": "System.Boolean",
+  "docset": "swdimxpert",
+  "deprecated": false,
+  "since_version": "2010 SP0",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "IDimXpertBlockTolerances.GetToleranceValues",
+ "description": "Gets block tolerance settings for a given document.",
+ "signature": "System.Boolean GetToleranceValues(out System.Double Linear1, out System.Int32 Linear1Prec, out System.Double Linear2, out System.Int32 Linear2Prec, out System.Double Linear3, out System.Int32 Linear3Prec, out System.Double Angular)",
+ "parameters": [
+  {
+   "name": "Linear1",
+   "type": "System.Double",
+   "description": "Length unit dimension for Tolerance 1"
+  },
+  {
+   "name": "Linear1Prec",
+   "type": "System.Int32",
+   "description": "Number of decimal places for Tolerance 1"
+  },
+  {
+   "name": "Linear2",
+   "type": "System.Double",
+   "description": "Length unit dimension for Tolerance 2"
+  },
+  {
+   "name": "Linear2Prec",
+   "type": "System.Int32",
+   "description": "Number of decimal places for Tolerance 2"
+  },
+  {
+   "name": "Linear3",
+   "type": "System.Double",
+   "description": "Length unit dimension for Tolerance 3"
+  },
+  {
+   "name": "Linear3Prec",
+   "type": "System.Int32",
+   "description": "Number of decimal places for Tolerance 3"
+  },
+  {
+   "name": "Angular",
+   "type": "System.Double",
+   "description": "Angular unit dimensions"
+  }
+ ],
+ "returns": "True if the method call is successful; false otherwise",
+ "remarks": "This method gets the DimXpert block tolerance values that are set in the SOLIDWORKS System Options and Document Properties dialog (Tools > Options > Document Properties > DimXpert).",
+ "examples": [
+  {
+   "title": "Get DimXpert Block Tolerance Example (VBA)",
+   "href": "Get_DimXpert_Block_Tolerance_Example_VB.htm"
+  },
+  {
+   "title": "Get DimXpert Block Tolerance Example (VB.NET)",
+   "href": "Get_DimXpert_Block_Tolerance_Example_VBNET.htm"
+  }
+ ],
+ "related": []
+}

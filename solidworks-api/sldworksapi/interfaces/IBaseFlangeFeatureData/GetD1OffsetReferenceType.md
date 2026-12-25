@@ -3,26 +3,10 @@ type: method
 interface: IBaseFlangeFeatureData
 member: GetD1OffsetReferenceType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IBaseFlangeFeatureData.GetD2OffsetReferenceType
-keywords:
-  - getd1offsetreferencetype
-  - ibaseflangefeaturedata
-  - base
-  - flange
-  - feature
-  - data
-  - d1
-  - offset
-  - reference
-  - type
-  - int32
+since_version: 2001 SP2
+categories: [features]
 ---
 
 # IBaseFlangeFeatureData.GetD1OffsetReferenceType
@@ -34,13 +18,14 @@ Gets the type of reference geometry for Direction 1 for this base flange feature
 ```csharp
 System.Int32 GetD1OffsetReferenceType()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Type of reference geometry as defined in swSelectionReferenceTypes_e
+
+## Availability
+
+SOLIDWORKS 2001 SP2 and later
 
 ## See Also
 

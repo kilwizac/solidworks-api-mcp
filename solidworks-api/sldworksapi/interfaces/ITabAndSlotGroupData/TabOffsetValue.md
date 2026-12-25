@@ -3,24 +3,11 @@ type: property
 interface: ITabAndSlotGroupData
 member: TabOffsetValue
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - taboffsetvalue
-  - itabandslotgroupdata
-  - tab
-  - slot
-  - group
-  - data
-  - offset
-  - value
-  - double
-readonly: null
+since_version: 2019 SP0
+categories: [features]
+readonly: false
 ---
 
 # ITabAndSlotGroupData.TabOffsetValue
@@ -32,9 +19,6 @@ Gets or sets the tab offset value.
 ```csharp
 System.Double TabOffsetValue {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,11 +27,12 @@ Tab offset value
 ## Remarks
 
 This property is:
-measured from
-ITabAndSlotGroupData::SelectionSlotFace
+- measured from ITabAndSlotGroupData::SelectionSlotFace
+
 -and-
-valid only if
-ITabAndSlotGroupData::TabHeightType
-is set to
-swTabSlotFeatureHeightType_e
-.OffsetFromSurface.
+
+- valid only if ITabAndSlotGroupData::TabHeightType is set to swTabSlotFeatureHeightType_e.OffsetFromSurface.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later

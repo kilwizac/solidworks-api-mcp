@@ -3,27 +3,11 @@ type: property
 interface: ISMGussetFeatureData
 member: InnerCornerFilletRadius
 returns: System.Double
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ISMGussetFeatureData.OuterCornerFilletRadius
-keywords:
-  - innercornerfilletradius
-  - ismgussetfeaturedata
-  - ism
-  - gusset
-  - feature
-  - data
-  - inner
-  - corner
-  - fillet
-  - radius
-  - double
-readonly: null
+since_version: 2014 SP0
+categories: [features]
+readonly: false
 ---
 
 # ISMGussetFeatureData.InnerCornerFilletRadius
@@ -35,9 +19,6 @@ Gets or sets the fillet radius for the inner corners of this gusset.
 ```csharp
 System.Double InnerCornerFilletRadius {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -45,13 +26,15 @@ Inner corner fillet radius
 
 ## Remarks
 
-This property is valid only if
-ISMGussetFeatureData::FilletInnerCorners
-is true.
+This property is valid only if ISMGussetFeatureData::FilletInnerCorners is true.
+
+## Availability
+
+SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- ISMGussetFeatureData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData)
+- [ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISMGussetFeatureData.html)
 
 ## See Also
 

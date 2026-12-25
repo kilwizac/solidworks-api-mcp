@@ -3,25 +3,10 @@ type: method
 interface: ICamera
 member: GetPosition
 returns: MathPoint
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - ICamera.GetPositionCartesian
-  - ICamera.GetPositionEntity
-  - ICamera.GetPositionSpherical
-  - ICamera.LockCameraPosition
-  - ICamera.PositionType
-keywords:
-  - getposition
-  - icamera
-  - camera
-  - position
-  - math
-  - point
+since_version: 2006 SP0
+categories: [features]
 ---
 
 # ICamera.GetPosition
@@ -33,18 +18,19 @@ Gets the current position of the camera.
 ```csharp
 MathPoint GetPosition()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Pointer to IMathPoint object
+
+## Availability
+
+SOLIDWORKS 2006 SP0 and later
 
 ## See Also
 
 - `ICamera.GetPositionCartesian`
 - `ICamera.GetPositionEntity`
 - `ICamera.GetPositionSpherical`
-- `ICamera.LockCameraPosition`
 - `ICamera.PositionType`
+- `ICamera.LockCameraPosition`

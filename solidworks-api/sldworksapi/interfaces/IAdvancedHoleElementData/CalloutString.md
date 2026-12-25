@@ -3,23 +3,11 @@ type: property
 interface: IAdvancedHoleElementData
 member: CalloutString
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related: []
-keywords:
-  - calloutstring
-  - iadvancedholeelementdata
-  - advanced
-  - hole
-  - element
-  - data
-  - callout
-  - string
-readonly: null
+since_version: 2018 SP0
+categories: [features]
+readonly: false
 ---
 
 # IAdvancedHoleElementData.CalloutString
@@ -31,52 +19,33 @@ Gets or sets the hole callout string for this Advanced Hole element.
 ```csharp
 System.String CalloutString {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-Hole callout string (see Remarks )
+Hole callout string (see Remarks)
 
 ## Remarks
 
-This property is valid only if
-IAdvancedHoleFeatureData::CustomizeCallout
-is set to true.
+This property is valid only if IAdvancedHoleFeatureData::CustomizeCallout is set to true.
+
 The hole callout string is formatted as follows:
-<
-LibraryName
--
-SymbolName
-> <
-callout_var1
-> <
-callout_var2
->... <
-callout_varn
->
+
+<LibraryName-SymbolName> <callout_var1> <callout_var2>... <callout_varn>
+
 where:
-LibraryName
-and
-SymbolName
-are defined in
-c:\ProgramData\SolidWorks\SolidWorks 20
-nn
-\lang\english\gtol.sym
-.
-callout_var1-n
-are callout variables. Use
-IModelDocExtension::GetCalloutVariableString
-to get the strings for hole callout variables defined in
-swCalloutVariable_e
-. You can also find the hole callout variable strings by clicking
-Hole Callout > Callout Variables
-in the Advanced Hole PropertyManager.
-Note
-: You must include the right- and left-angle brackets and the hyphens when setting the elements of this property string:
-"<HOLE-SPOT><MOD-DIAM> <ah-cboredia> <HOLE-DEPTH> <ah-cboredepth><ah-cboreside>"
+- LibraryName and SymbolName are defined in c:\ProgramData\SolidWorks\SolidWorks 20nn\lang\english\gtol.sym.
+- callout_var1-n are callout variables. Use IModelDocExtension::GetCalloutVariableString to get the strings for hole callout variables defined in swCalloutVariable_e. You can also find the hole callout variable strings by clicking Hole Callout > Callout Variables in the Advanced Hole PropertyManager.
+
+Note: You must include the right- and left-angle brackets and the hyphens when setting the elements of this property string:
+
+```
+   "<HOLE-SPOT><MOD-DIAM> <ah-cboredia> <HOLE-DEPTH> <ah-cboredepth><ah-cboreside>"
+```
+
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- IAdvancedHoleElementData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleElementData)
+- [IAdvancedHoleElementData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleElementData.html)

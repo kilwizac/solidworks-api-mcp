@@ -3,23 +3,10 @@ type: property
 interface: IAdvancedHoleElementData
 member: ElementType
 returns: System.Int32
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - features
-related:
-  - IAdvancedHoleElementData.Orientation
-keywords:
-  - elementtype
-  - iadvancedholeelementdata
-  - advanced
-  - hole
-  - element
-  - data
-  - type
-  - int32
+since_version: 2018 SP0
+categories: [features]
 readonly: true
 ---
 
@@ -32,17 +19,18 @@ Gets the type of this Advanced Hole element.
 ```csharp
 System.Int32 ElementType {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Advanced Hole element type as defined in swAdvWzdGeneralHoleTypes_e
 
+## Availability
+
+SOLIDWORKS 2018 SP0 and later
+
 ## Examples
 
-- IAdvancedHoleElementData (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleElementData)
+- [IAdvancedHoleElementData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleElementData.html)
 
 ## See Also
 

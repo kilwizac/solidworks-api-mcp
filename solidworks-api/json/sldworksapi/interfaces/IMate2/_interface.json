@@ -1,35 +1,48 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "IMate2",
-    "inherits": null,
-    "description": "Allows access to various assembly mate parameters.",
-    "member_count": 33,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies"
-    ],
-    "common_members": [
-      "Alignment",
-      "CanBeFlipped",
-      "DisplayDimension",
-      "DisplayDimension2",
-      "DistanceFirstArcCondition",
-      "DistanceSecondArcCondition",
-      "Flipped",
-      "ForceMisalignment"
-    ]
-  },
-  "title": "IMate2",
-  "description": "Allows access to various assembly mate parameters.",
-  "common_members": [
-    "Alignment",
-    "CanBeFlipped",
-    "DisplayDimension",
-    "DisplayDimension2",
-    "DistanceFirstArcCondition",
-    "DistanceSecondArcCondition",
-    "Flipped",
-    "ForceMisalignment"
+ "frontmatter": {
+  "type": "interface",
+  "interface": "IMate2",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "unknown",
+  "categories": [
+   "assemblies"
   ]
+ },
+ "title": "IMate2",
+ "description": "Allows access to various assembly mate parameters.",
+ "remarks": "To get the IMate2 object, you must first get it as a IFeature object and then use IFeature::GetSpecificFeature2 or QueryInterface to return the IMate2 interface.\n\nThe IMate2 object is actually a subfeature beneath a MateGroup feature. To access the IMate2 subfeature by traversing the FeatureManager design tree, you can call IFeature::GetFirstSubFeature or IFeature::IGetFirstSubFeature and then IFeature::GetNextSubFeature or IFeature::IGetNextSubFeature when the current feature type is MateGroup.",
+ "examples": [
+  {
+   "title": "Get Mates and Mate Entities (C#)",
+   "href": "Get_Mates_and_Mate_Entities_Example_CSharp.htm"
+  },
+  {
+   "title": "Get Mates and Mate Entities (VB.NET)",
+   "href": "Get_Mates_and_Mate_Entities_Example_VBNET.htm"
+  },
+  {
+   "title": "Get Mates and Mate Entities (VBA)",
+   "href": "Get_Mates_and_Mate_Entities_Example_VB.htm"
+  }
+ ],
+ "related": [
+  "IMateEntity2",
+  "IMateLoadReference",
+  "IAssemblyDoc"
+ ],
+ "accessors": [
+  "IAssemblyDoc.AddConcentricMateWithTolerance",
+  "IAssemblyDoc.AddDistanceMate",
+  "IAssemblyDoc.AddMate3",
+  "IAssemblyDoc.AutoMateRepair",
+  "IAssemblyDoc.CollectAllSupportiveMates",
+  "IComponent2.GetMates",
+  "IFeature.GetSpecificFeature2",
+  "IMate2.GetLinkedMate",
+  "IMateControllerFeatureData.Mates",
+  "IMateLoadReference.Mate",
+  "IMoveCopyBodyFeatureData.AddMate",
+  "IMoveCopyBodyFeatureData.IAddMate"
+ ]
 }

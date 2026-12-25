@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSheetMetalAutoReliefTypes_e
-description: Sheet metal auto relief types.
-member_count: 3
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 3
+categories: [constants]
 ---
 
 # swSheetMetalAutoReliefTypes_e

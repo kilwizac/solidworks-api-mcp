@@ -3,25 +3,11 @@ type: property
 interface: IDisplayDimension
 member: MarkedForDrawing
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-  - drawings
-related: []
-keywords:
-  - markedfordrawing
-  - idisplaydimension
-  - display
-  - dimension
-  - marked
-  - drawing
-  - boolean
-  - determine
-  - vba
-readonly: null
+since_version: 2004 SP0
+categories: [dimensions, drawings]
+readonly: false
 ---
 
 # IDisplayDimension.MarkedForDrawing
@@ -33,14 +19,15 @@ Gets or sets whether this display dimension is marked to include in a drawing do
 ```csharp
 System.Boolean MarkedForDrawing {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 True if the display dimension is marked to include in the drawing document, false if not
 
+## Availability
+
+SOLIDWORKS 2004 SP0 and later
+
 ## Examples
 
-- Determine if Display Dimension Marked for Drawing (VBA) (Determine_if_Display_Dimension_Marked_for_Drawing_Example_VB.htm)
+- [Determine if Display Dimension Marked for Drawing (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Determine_if_Display_Dimension_Marked_for_Drawing_Example_VB.htm)

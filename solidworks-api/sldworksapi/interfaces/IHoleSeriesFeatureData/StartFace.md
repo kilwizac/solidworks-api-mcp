@@ -3,24 +3,10 @@ type: property
 interface: IHoleSeriesFeatureData
 member: StartFace
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: true
-since_version: unknown
-categories:
-  - features
-  - geometry
-related: []
-keywords:
-  - startface
-  - iholeseriesfeaturedata
-  - hole
-  - series
-  - feature
-  - data
-  - start
-  - face
-  - object
+since_version: 2008 SP0
+categories: [features, geometry]
 readonly: true
 ---
 
@@ -33,10 +19,11 @@ Obsolete. Superseded by IHoleSeriesFeatureData2::StartFace.
 ```csharp
 System.Object StartFace {get;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
 Start face
+
+## Availability
+
+SOLIDWORKS 2008 SP0 and later

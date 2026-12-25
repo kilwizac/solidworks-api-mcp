@@ -3,32 +3,11 @@ type: property
 interface: IView
 member: CropViewJaggedOutline
 returns: System.Boolean
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - drawings
-  - ui
-related:
-  - IView.Crop2
-keywords:
-  - drawing
-  - views
-  - see
-  - also
-  - iview
-  - crop
-  - view
-  - cropviewjaggedoutline
-  - jagged
-  - outline
-  - boolean
-  - using
-  - vb
-  - net
-  - vba
-readonly: null
+since_version: 2017 SP0
+categories: [drawings, ui]
+readonly: false
 ---
 
 # IView.CropViewJaggedOutline
@@ -40,31 +19,28 @@ Gets or sets whether to use a jagged outline in this cropped drawing view.
 ```csharp
 System.Boolean CropViewJaggedOutline {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
-True to use a jagged outline, false to not (see Remarks )
+True to use a jagged outline, false to not (see Remarks)
 
 ## Remarks
 
-Call
-IView::IsCropped
-to find out if this drawing view is cropped.
-IView::CropViewJaggedOutline is only available when
-IView::CropViewNoOutline
-is false.
-To set the intensity of the jagged outline, call
-IView::CropViewJaggedShapeIntensity
-.
+Call IView::IsCropped to find out if this drawing view is cropped.
+
+IView::CropViewJaggedOutline is only available when IView::CropViewNoOutline is false.
+
+To set the intensity of the jagged outline, call IView::CropViewJaggedShapeIntensity.
+
+## Availability
+
+SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- Crop Drawing View Using Jagged Outline (C#) (Crop_Drawing_View_Using_Jagged_Outline_Example_CSharp.htm)
-- Crop Drawing View Using Jagged Outline (VB.NET) (Crop_Drawing_View_Using_Jagged_Outline_Example_VBNET.htm)
-- Crop Drawing View Using Jagged Outline (VBA) (Crop_Drawing_View_Using_Jagged_Outline_Example_VB.htm)
+- [Crop Drawing View Using Jagged Outline (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Crop_Drawing_View_Using_Jagged_Outline_Example_CSharp.htm)
+- [Crop Drawing View Using Jagged Outline (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Crop_Drawing_View_Using_Jagged_Outline_Example_VBNET.htm)
+- [Crop Drawing View Using Jagged Outline (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Crop_Drawing_View_Using_Jagged_Outline_Example_VB.htm)
 
 ## See Also
 

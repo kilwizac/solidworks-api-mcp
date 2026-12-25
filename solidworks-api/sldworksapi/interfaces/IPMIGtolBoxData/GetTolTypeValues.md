@@ -3,25 +3,10 @@ type: method
 interface: IPMIGtolBoxData
 member: GetTolTypeValues
 returns: System.Object
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related:
-  - IPMIGtolBoxData.Unit
-keywords:
-  - gettoltypevalues
-  - ipmigtolboxdata
-  - ipmi
-  - gtol
-  - box
-  - data
-  - tol
-  - type
-  - values
-  - object
+since_version: 2019 SP0
+categories: [dimensions]
 ---
 
 # IPMIGtolBoxData.GetTolTypeValues
@@ -33,9 +18,6 @@ Gets the tolerance zone values in this PMI Gtol frame box.
 ```csharp
 System.Object GetTolTypeValues()
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -43,9 +25,11 @@ Array of tolerance zone values
 
 ## Remarks
 
-The array returned by this method maps one-to-one and onto with the array returned by
-IPMIGtolBoxData::GetTolTypes
-.
+The array returned by this method maps one-to-one and onto with the array returned by IPMIGtolBoxData::GetTolTypes.
+
+## Availability
+
+SOLIDWORKS 2019 SP0 and later
 
 ## See Also
 

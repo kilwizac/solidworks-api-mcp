@@ -3,27 +3,10 @@ type: method
 interface: IParagraphs
 member: GetText
 returns: System.String
-parameters:
-  -
-    name: ShowWordWrap
-    type: System.Boolean
-    description: True to show word wrap, false to not
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - dimensions
-related: []
-keywords:
-  - gettext
-  - iparagraphs
-  - paragraphs
-  - text
-  - show
-  - word
-  - wrap
-  - boolean
-  - string
+since_version: 2016 SP0
+categories: [dimensions]
 ---
 
 # IParagraphs.GetText
@@ -33,11 +16,9 @@ Gets the text of the current paragraph.
 ## Signature
 
 ```csharp
-System.String GetText( 
-   System.Boolean
-ShowWordWrap
-)
+System.String GetText(System.Boolean ShowWordWrap)
 ```
+
 ## Parameters
 
 - `ShowWordWrap` (System.Boolean): True to show word wrap, false to not
@@ -48,10 +29,12 @@ Text of the current paragraph
 
 ## Remarks
 
-Before calling this method, set the current paragraph using
-IParagraphs::CurrentParagraph
-.
+Before calling this method, set the current paragraph using IParagraphs::CurrentParagraph.
+
+## Availability
+
+SOLIDWORKS 2016 SP0 and later
 
 ## Examples
 
-- IParagraphs (ms-xhelp:///?id=SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IParagraphs)
+- [IParagraphs](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IParagraphs.html)

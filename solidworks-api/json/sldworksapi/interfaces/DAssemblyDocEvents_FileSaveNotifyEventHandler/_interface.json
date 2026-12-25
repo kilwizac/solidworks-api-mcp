@@ -1,18 +1,27 @@
 {
-  "frontmatter": {
-    "type": "interface",
-    "interface": "DAssemblyDocEvents_FileSaveNotifyEventHandler",
-    "inherits": null,
-    "description": "Pre-notifies the user program when a file is about to be saved and passes the current document name.",
-    "member_count": 0,
-    "docset": "sldworksapi",
-    "categories": [
-      "assemblies",
-      "file-io"
-    ],
-    "common_members": []
-  },
-  "title": "DAssemblyDocEvents_FileSaveNotifyEventHandler",
-  "description": "Pre-notifies the user program when a file is about to be saved and passes the current document name.",
-  "common_members": []
+ "frontmatter": {
+  "type": "event",
+  "interface": "DAssemblyDocEvents_FileSaveNotifyEventHandler",
+  "docset": "sldworksapi",
+  "deprecated": false,
+  "since_version": "2001Plus SP1",
+  "categories": [
+   "assemblies",
+   "file-io"
+  ]
+ },
+ "title": "DAssemblyDocEvents_FileSaveNotifyEventHandler",
+ "description": "Pre-notifies the user program when a file is about to be saved and passes the current document name.",
+ "signature": "public delegate System.Int32 DAssemblyDocEvents_FileSaveNotifyEventHandler(System.String FileName)",
+ "parameters": [
+  {
+   "name": "FileName",
+   "type": "System.String",
+   "description": "Name of the saved file"
+  }
+ ],
+ "returns": "",
+ "remarks": "If developing a C++ application, use swAssemblyFileSaveNotify to register for this notification.\n\nWhen a user saves a document for the first time, SOLIDWORKS generates a FileSaveAsNotify2 event instead of a FileSaveNotify event.\n\nIf the user attempts to close the document and S_false is returned, then the document does not close; it remains open and is not saved.",
+ "examples": [],
+ "related": []
 }

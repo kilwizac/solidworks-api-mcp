@@ -1,12 +1,9 @@
 ---
 type: enum
 name: swSkOffsetMakeConstructionType_e
-description: Convert original and offset sketch entities to construction sketch entities.
-member_count: 4
 docset: swconst
-categories:
-  - constants
-used_by: []
+member_count: 4
+categories: [constants]
 ---
 
 # swSkOffsetMakeConstructionType_e

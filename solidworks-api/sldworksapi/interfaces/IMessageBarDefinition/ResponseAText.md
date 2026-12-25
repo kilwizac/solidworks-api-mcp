@@ -3,24 +3,11 @@ type: property
 interface: IMessageBarDefinition
 member: ResponseAText
 returns: System.String
-parameters: []
 docset: sldworksapi
 deprecated: false
-since_version: unknown
-categories:
-  - ui
-related: []
-keywords:
-  - responseatext
-  - imessagebardefinition
-  - message
-  - bar
-  - definition
-  - response
-  - text
-  - string
-  - imessagebarhandler
-readonly: null
+since_version: 2022 SP0
+categories: [ui]
+readonly: false
 ---
 
 # IMessageBarDefinition.ResponseAText
@@ -32,9 +19,6 @@ Gets or sets the text displayed on the first button or command link of this mess
 ```csharp
 System.String ResponseAText {get; set;}
 ```
-## Parameters
-
-None.
 
 ## Return Value
 
@@ -42,12 +26,8 @@ Text displayed on first user response control; default is an empty string
 
 ## Remarks
 
-This property must be set to a non-empty string if
-IMessageBarDefinition::ResponseAType
-is not
-swUserMessageBarResponseType_e
-.swUserMessageBarResponseType_None.
+This property must be set to a non-empty string if IMessageBarDefinition::ResponseAType is not swUserMessageBarResponseType_e.swUserMessageBarResponseType_None.
 
-## Examples
+## Availability
 
-- IMessageBarHandler (ms-its:swpublishedapi.chm::/SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.IMessageBarHandler.html)
+SOLIDWORKS 2022 SP0 and later
