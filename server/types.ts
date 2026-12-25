@@ -48,6 +48,12 @@ export interface ExampleEntry {
   members: string[];
 }
 
+/** How a member relates to an interface or enum: it returns it, takes it as a parameter, or refers to it. */
+export type UsageRole = "returns" | "accepts" | "mentions";
+
+/** Interface or enum name -> the ids of the members using it, by role, most used in examples first. */
+export type UsageIndex = Record<string, Partial<Record<UsageRole, string[]>>>;
+
 export interface ToolAnnotations {
   title?: string;
   readOnlyHint?: boolean;

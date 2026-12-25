@@ -39,9 +39,16 @@ function continuesSentence(line: string, current: string, inSentence: boolean): 
   return inSentence && /^[a-z(]/.test(line) && !FIELD_ONLY_RE.test(line) && !/[.:;!?]$/.test(current);
 }
 
+const ENTITIES: Record<string, string> = { amp: "&", gt: ">", lt: "<", nbsp: " ", quot: '"' };
+
+export function decodeEntities(text: string): string {
+  return text.replace(/&(amp|gt|lt|nbsp|quot);/g, (_entity, name: string) => ENTITIES[name] ?? "");
+}
+
 /**
  * Puts sentences that were split at links back on one line. Only ever changes
- * whitespace, and keeps lists (lines after one ending in a colon) as lists.
+ * whitespace and HTML entities, and keeps lists (lines after one ending in a
+ * colon) as lists.
  */
 export function joinProse(text: string): string {
   const joined: string[] = [];
@@ -67,8 +74,7 @@ export function joinProse(text: string): string {
     }
     previous = line;
   }
-  return joined
-    .join("\n")
+  return decodeEntities(joined.join("\n"))
     .replace(/\( +/g, "(")
     .replace(/ +([,;)])/g, "$1")
     .replace(/ +\.(?=\s|$)/g, ".")

@@ -1,11 +1,12 @@
 import path from "node:path";
 
 import { catalogFor, type Catalog } from "./catalog";
+import { CODE_LANGUAGES, checkCode, type ApiLookup, type ApiMember } from "./check";
 import { currentReplacements, isObsolete } from "./obsolete";
 import { describeExamples, exampleUrl, helpUrl, joinProse, renderJsonPage, renderPage } from "./render";
 import type { DataStoreLike } from "./store";
 import { suggestNames } from "./suggest";
-import type { DocFormat, SearchDocument, SearchResult, ToolDefinition } from "./types";
+import type { DocFormat, SearchDocument, SearchResult, ToolDefinition, UsageRole } from "./types";
 import {
   asRecord,
   getString,
@@ -34,6 +35,16 @@ const MAX_PAGE_CHARS = 40_000;
 /** Members listed per example hit; enough to see what it demonstrates. */
 const MAX_EXAMPLE_MEMBERS = 8;
 const MAX_SUGGESTIONS = 5;
+const DEFAULT_USAGES_LIMIT = 25;
+const MAX_USAGES_LIMIT = 200;
+/** Members named on an interface or enum page as its source or users; the rest are a tool call away. */
+const MAX_PAGE_USAGES = 8;
+
+const MAX_CODE_CHARS = 200_000;
+const MAX_ISSUES = 100;
+const MAX_UNRESOLVED = 20;
+
+const USAGE_ROLES = ["returns", "accepts", "mentions"] as const satisfies readonly UsageRole[];
 
 /** The `type` values found in the search index. */
 const DOC_TYPES = ["method", "property", "interface", "enum", "pattern"] as const;
@@ -254,6 +265,54 @@ const TOOL_DEFINITIONS: readonly ToolDefinition[] = [
     annotations: { title: "Find related members", ...READ_ONLY },
   },
   {
+    name: "solidworks_find_usages",
+    title: "Find how to get or use an object",
+    description:
+      "Find the members that work with an interface or enum: which ones return an 'IFace2' (how to get one), which " +
+      "take it as a parameter, and which only refer to it. Signatures often say no more than System.Object; this " +
+      "looks through that. Members used most in the published examples come first; obsolete ones are left out " +
+      "unless include_obsolete is set.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        name: { type: "string", description: "Interface or enum name, e.g. 'IFace2' or 'swSelectType_e'." },
+        role: {
+          type: "string",
+          enum: USAGE_ROLES,
+          description:
+            "'returns' (members that give you one), 'accepts' (members that take one) or 'mentions' (other " +
+            "members whose description refers to it). Defaults to returns and accepts.",
+        },
+        include_obsolete: { type: "boolean", description: "Also list obsolete members (default false)." },
+        limit: limitProperty("members of each role", DEFAULT_USAGES_LIMIT, MAX_USAGES_LIMIT),
+        offset: OFFSET_PROPERTY,
+      },
+      required: ["name"],
+      additionalProperties: false,
+    },
+    annotations: { title: "Find how to get or use an object", ...READ_ONLY },
+  },
+  {
+    name: "solidworks_check_code",
+    title: "Check code against the API docs",
+    description:
+      "Check SOLIDWORKS API code (VBA, VB.NET, C#, C++ or Python) against the documentation before handing it over. " +
+      "Reports members and constants that don't exist, obsolete calls with what to use instead, and wrong argument " +
+      "counts, each with its line. It reads the code without compiling or running it: 'unresolved' lists objects whose " +
+      "type it couldn't tell, so declare or cast them ('Dim swFeat As SldWorks.Feature', '(IFeature)x') to have their " +
+      "calls checked too.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        code: { type: "string", description: "The code: a whole macro or module, or part of one." },
+        language: { type: "string", enum: CODE_LANGUAGES, description: "Detected from the code by default." },
+      },
+      required: ["code"],
+      additionalProperties: false,
+    },
+    annotations: { title: "Check code against the API docs", ...READ_ONLY },
+  },
+  {
     name: "solidworks_get_examples",
     title: "Find example code",
     description:
@@ -322,6 +381,8 @@ const TOOL_METHODS = {
   solidworks_get_interface_members: "get_interface_members",
   solidworks_get_enum_values: "get_enum_values",
   solidworks_find_related: "find_related",
+  solidworks_find_usages: "find_usages",
+  solidworks_check_code: "check_code",
   solidworks_get_examples: "get_examples",
   solidworks_list_docsets: "list_docsets",
   solidworks_list_names: "list_names",
@@ -632,8 +693,43 @@ export class SolidWorksTools {
       return null;
     }
     const raw = read_text(found.path);
-    const content = found.doc.type === "interface" ? this.withMembers(found.doc, raw) : renderPage(raw);
-    return { ...found, content };
+    if (found.doc.type === "interface") {
+      return { ...found, content: this.withMembers(found.doc, raw) };
+    }
+    const content = renderPage(raw);
+    return {
+      ...found,
+      content:
+        found.doc.type === "enum"
+          ? `${content.trimEnd()}${this.usageSection("Used by", getString(found.doc.title), ["accepts", "returns"])}\n`
+          : content,
+    };
+  }
+
+  /** Members with a role towards an interface or enum, split into current and obsolete ones. */
+  private usagesOf(name: string, role: UsageRole): { current: SearchDocument[]; obsolete: SearchDocument[] } {
+    const index = this.store.usages?.() ?? {};
+    const ids = Object.hasOwn(index, name) ? (index[name]?.[role] ?? []) : [];
+    const docs = ids
+      .map((id) => this.store.resolve_page?.(id)?.doc)
+      .filter((doc): doc is SearchDocument => doc !== undefined);
+    const outdated = (doc: SearchDocument): boolean => isObsolete(getString(doc.summary));
+    return { current: docs.filter((doc) => !outdated(doc)), obsolete: docs.filter(outdated) };
+  }
+
+  private usageSection(heading: string, name: string, roles: readonly UsageRole[]): string {
+    const found = [
+      ...new Map(roles.flatMap((role) => this.usagesOf(name, role).current).map((doc) => [doc.id, doc])).values(),
+    ];
+    if (found.length === 0) {
+      return "";
+    }
+    const lines = found.slice(0, MAX_PAGE_USAGES).map((doc) => `- \`${getString(doc.id)}\`: ${oneLine(doc.summary)}`);
+    const rest = found.length - lines.length;
+    return (
+      `\n\n## ${heading}\n\n${lines.join("\n")}` +
+      (rest > 0 ? `\n- and ${rest} more: solidworks_find_usages lists them` : "")
+    );
   }
 
   private memberDetails(docset: string, interfaceName: string): MemberDetails[] {
@@ -664,6 +760,7 @@ export class SolidWorksTools {
       current.filter(wanted).map(({ name, summary }) => `- \`${name}\`: ${summary}`);
     return (
       intro +
+      this.usageSection("How to get this object", getString(doc.title), ["returns"]) +
       section("Properties", described(({ type }) => type === "property")) +
       section("Methods", described(({ type }) => type !== "property")) +
       section(
@@ -851,6 +948,149 @@ export class SolidWorksTools {
       total: related.length,
       related: page,
       ...more,
+    };
+  }
+
+  find_usages(args: ToolArguments): ToolResult {
+    const requested = str(args.name);
+    const catalog = this.catalog("markdown");
+    const name = catalog
+      .docsets()
+      .map((docset) => catalog.findInterface(docset, requested)?.name ?? catalog.findEnum(docset, requested)?.name)
+      .find((found) => found !== undefined);
+    if (!name) {
+      const names = catalog
+        .docsets()
+        .flatMap((docset) => [...catalog.interfaceNames(docset), ...catalog.enumNames(docset)]);
+      return {
+        error: "Not found",
+        message: `No interface or enum is called '${requested ?? ""}'.`,
+        suggestions: suggestNames(requested, names, MAX_SUGGESTIONS),
+      };
+    }
+
+    const role = USAGE_ROLES.find((known) => known === args.role);
+    const limit = limitArg(args.limit, DEFAULT_USAGES_LIMIT, MAX_USAGES_LIMIT);
+    let hidden = 0;
+    const listing = (wanted: UsageRole): ToolResult => {
+      const { current, obsolete } = this.usagesOf(name, wanted);
+      const docs = args.include_obsolete === true ? [...current, ...obsolete] : current;
+      hidden += current.length + obsolete.length - docs.length;
+      const { page, more } = paginate(docs, args.offset, limit);
+      return {
+        total: docs.length,
+        members: page.map((doc) => ({ id: doc.id, summary: oneLine(doc.summary), ...this.status(doc) })),
+        ...more,
+      };
+    };
+    const found = Object.fromEntries(
+      (role ? [role] : (["returns", "accepts"] as const)).map((wanted) => [wanted, listing(wanted)] as const),
+    );
+    return { name, ...found, ...(hidden > 0 ? { obsolete_not_listed: hidden } : {}) };
+  }
+
+  private _api: ApiLookup | null = null;
+
+  /** The documentation as the code checker sees it. */
+  private api(): ApiLookup {
+    if (this._api) {
+      return this._api;
+    }
+    const catalog = this.catalog("json");
+    const page = (id: string): SearchDocument | undefined => this.store.resolve_page?.(id)?.doc;
+    const interfaceName = (name: string): string | undefined => catalog.findInterface("sldworksapi", name)?.name;
+    const described = new Map<string, string[]>();
+    for (const [name, { returns = [] }] of Object.entries(this.store.usages?.() ?? {})) {
+      if (interfaceName(name) === name) {
+        returns.forEach((id) => described.set(id, [...(described.get(id) ?? []), name]));
+      }
+    }
+    const members = new Map<string, ApiMember | undefined>();
+    const readMember = (owner: string, name: string): ApiMember | undefined => {
+      const found = catalog.findMember("sldworksapi", owner, name);
+      const file = found && this.store.resolve_member_path(found.interface, found.member, "sldworksapi", "json");
+      if (!found || !file) {
+        return undefined;
+      }
+      const id = `${found.interface}.${found.member}`;
+      const { frontmatter, parameters } = asRecord(load_json(file));
+      const { type, returns } = asRecord(frontmatter);
+      const possible = described.get(id) ?? [];
+      const { obsolete = false, superseded_by: supersededBy = [] } = this.status(page(id));
+      return {
+        id,
+        name: found.member,
+        isProperty: type === "property",
+        parameters: Array.isArray(parameters) ? parameters.length : 0,
+        obsolete,
+        supersededBy,
+        returns: /^(?:System\.|void\b)/.test(getString(returns)) ? undefined : interfaceName(getString(returns)),
+        describedReturns: possible.length === 1 ? possible[0] : undefined,
+      };
+    };
+    const constants = new Map<string, Array<{ enum: string; member: string }>>();
+    for (const [name, values] of Object.entries(this.store.enum_members?.() ?? {})) {
+      for (const member of Object.keys(values)) {
+        const key = member.toLowerCase();
+        constants.set(key, [...(constants.get(key) ?? []), { enum: name, member }]);
+      }
+    }
+    const events = new Set(
+      catalog.interfaceNames("sldworksapi").flatMap((name) => /^D\w+?Events_(\w+)EventHandler$/.exec(name)?.[1]?.toLowerCase() ?? []),
+    );
+    this._api = {
+      interface: interfaceName,
+      interfaceStatus: (name) => {
+        const { obsolete = false, superseded_by: supersededBy = [] } = this.status(page(name));
+        return { obsolete, supersededBy };
+      },
+      member: (owner, name) => {
+        const key = `${owner}.${name}`.toLowerCase();
+        if (!members.has(key)) {
+          members.set(key, readMember(owner, name));
+        }
+        return members.get(key);
+      },
+      memberNames: (name) => catalog.memberNames("sldworksapi", name),
+      interfaceNames: () => catalog.interfaceNames("sldworksapi").filter((name) => !EVENT_HANDLER_RE.test(name)),
+      declaredOn: (name) => {
+        const outdated = (owner: string): boolean => isObsolete(getString(page(owner)?.summary));
+        const size = (owner: string): number => catalog.memberNames("sldworksapi", owner).length;
+        return catalog
+          .interfacesWithMember("sldworksapi", name)
+          .filter((owner) => !EVENT_HANDLER_RE.test(owner))
+          .sort((left, right) => Number(outdated(left)) - Number(outdated(right)) || size(right) - size(left));
+      },
+      isEvent: (name) => events.has(name.toLowerCase()),
+      enumeration: (name) => catalog.findEnum("swconst", name)?.name,
+      enumNames: () => catalog.enumNames("swconst"),
+      enumMembers: (name) => Object.keys(this.store.enum_members?.()[name] ?? {}),
+      constant: (name) => constants.get(name.toLowerCase()) ?? [],
+      constantNames: () => Array.from(constants.values(), ([first]) => first?.member ?? ""),
+    };
+    return this._api;
+  }
+
+  check_code(args: ToolArguments): ToolResult {
+    const code = str(args.code);
+    if (!code) {
+      return { error: "Invalid arguments", message: "code must not be blank" };
+    }
+    if (code.length > MAX_CODE_CHARS) {
+      return {
+        error: "Invalid arguments",
+        message: `code is longer than ${MAX_CODE_CHARS} characters; check it one module at a time`,
+      };
+    }
+    const language = CODE_LANGUAGES.find((known) => known === args.language);
+    const { issues, unresolved, ...report } = checkCode(code, this.api(), language);
+    return {
+      ...report,
+      total: issues.length,
+      issues: issues.slice(0, MAX_ISSUES),
+      ...(unresolved.length > 0 ? { unresolved: unresolved.slice(0, MAX_UNRESOLVED) } : {}),
+      note:
+        "Checked against the documentation only, not compiled or run. A clean result doesn't show that the code works.",
     };
   }
 

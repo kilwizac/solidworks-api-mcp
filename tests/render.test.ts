@@ -4,7 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { currentReplacements, isObsolete } from "../server/obsolete";
-import { helpUrl, joinProse, renderJsonPage, renderPage } from "../server/render";
+import { decodeEntities, helpUrl, joinProse, renderJsonPage, renderPage } from "../server/render";
 import { DataStore, SolidWorksTools, resolve_data_root } from "../server/solidworks_mcp_server";
 import type { SearchDocument } from "../server/types";
 
@@ -13,6 +13,7 @@ describe("joinProse", () => {
     expect(joinProse("To get\nIFace2\n,\nIEdge\nor\nIVertex\nobjects by name, use\nIPartDoc::GetEntityByName\n.")).toBe(
       "To get IFace2, IEdge or IVertex objects by name, use IPartDoc::GetEntityByName.",
     );
+    expect(joinProse("the File &gt; Save As dialog")).toBe("the File > Save As dialog");
     expect(joinProse("set to\nswEndConditions_e\n.swEndCondBlind")).toBe("set to swEndConditions_e.swEndCondBlind");
   });
 
@@ -134,7 +135,7 @@ describe.skipIf(!fs.existsSync(root))("pages of the corpus", () => {
         const { remarks = "", description } = JSON.parse(fs.readFileSync(path.join(directory, name, file), "utf8"));
         for (const text of [remarks, description] as string[]) {
           const joined = joinProse(text);
-          if (joined.replace(/\s/g, "") !== text.replace(/\s/g, "") || /\n[,.;)]/.test(joined)) {
+          if (joined.replace(/\s/g, "") !== decodeEntities(text).replace(/\s/g, "") || /\n[,.;)]/.test(joined)) {
             damaged.push(`${name}/${file}`);
           }
         }

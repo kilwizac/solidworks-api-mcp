@@ -11,6 +11,7 @@ import type {
   SearchDocument,
   SearchIndex,
   SearchResult,
+  UsageIndex,
 } from "./types";
 import {
   asRecord,
@@ -62,6 +63,10 @@ export interface DataStoreLike {
   categories?(): string[];
   /** Optional: published examples whose title matches the query, best first. */
   search_examples?(query: string): ExampleEntry[];
+  /** Optional: which members return, take or refer to each interface and enum. */
+  usages?(): UsageIndex;
+  /** Optional: every enum's members with their numeric values. */
+  enum_members?(): EnumMemberIndex;
   /** Optional: pre-build lazy structures so the first query is fast. */
   warmup?(): void;
 }
@@ -77,6 +82,8 @@ export class DataStore implements DataStoreLike {
   private _pages: Map<string, SearchDocument> | null = null;
   private _categories: string[] | null = null;
   private _examples: ExampleEntry[] | null = null;
+  private _enum_members: EnumMemberIndex | null = null;
+  private _usages: UsageIndex | null = null;
   private _engine: SearchEngine | null = null;
   private _example_engine: SearchEngine | null = null;
 
@@ -115,6 +122,16 @@ export class DataStore implements DataStoreLike {
       this._examples = Array.isArray(examples) ? (examples as ExampleEntry[]) : [];
     }
     return this._examples;
+  }
+
+  usages(): UsageIndex {
+    this._usages ??= asRecord(this._derived("_usages.json")) as UsageIndex;
+    return this._usages;
+  }
+
+  enum_members(): EnumMemberIndex {
+    this._enum_members ??= asRecord(this._derived("_enum_members.json")) as EnumMemberIndex;
+    return this._enum_members;
   }
 
   private pages(): Map<string, SearchDocument> {
@@ -269,7 +286,7 @@ export class DataStore implements DataStoreLike {
 
   private engine(): SearchEngine {
     this._engine ??= new SearchEngine(this._search_docs(), {
-      enumMembers: asRecord(this._derived("_enum_members.json")) as EnumMemberIndex,
+      enumMembers: this.enum_members(),
       examples: this.examples(),
     });
     return this._engine;

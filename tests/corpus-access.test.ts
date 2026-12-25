@@ -4,7 +4,7 @@ import path from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { buildEnumMembers, buildExamples } from "../scripts/build_derived_indexes";
+import { buildEnumMembers, buildExamples, buildUsages } from "../scripts/build_derived_indexes";
 import { validateArguments } from "../server/schema";
 import { DataStore, SolidWorksTools, resolve_data_root } from "../server/solidworks_mcp_server";
 import { DOC_CATEGORIES } from "../server/tools";
@@ -40,7 +40,9 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
   it("has derived indexes that match the pages", () => {
     const read = (name: string): unknown => JSON.parse(fs.readFileSync(path.join(root, name), "utf8"));
     expect(read("_enum_members.json")).toEqual(buildEnumMembers(root));
-    expect(read("_examples.json")).toEqual(buildExamples(root));
+    const examples = buildExamples(root);
+    expect(read("_examples.json")).toEqual(examples);
+    expect(read("_usages.json")).toEqual(buildUsages(root, examples));
   }, 60_000);
 
   describe("solidworks_get_page", () => {
@@ -97,6 +99,49 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
       expect(json.total).toBeGreaterThan(0);
       expect(json.total).toBeLessThan(20);
       expect(tools.get_enum_values({ ...filter, format: "markdown" }).values).toEqual(json.values);
+    });
+  });
+
+  describe("solidworks_find_usages", () => {
+    interface Listing {
+      total: number;
+      members: Array<{ id: string; obsolete?: boolean }>;
+      next_offset?: number;
+    }
+    const usages = (args: Record<string, unknown>) =>
+      tools.find_usages(args) as { name: string; obsolete_not_listed?: number } & Record<string, Listing | undefined>;
+    const ids = (listing: Listing | undefined) => listing?.members.map(({ id }) => id) ?? [];
+
+    it("tells how to get an object, looking through System.Object", () => {
+      const faces = usages({ name: "Face2", limit: 200 });
+      expect(faces.name).toBe("IFace2");
+      expect(ids(faces.returns)).toEqual(expect.arrayContaining(["IBody2.GetFaces", "IFeature.GetFaces"]));
+      expect(ids(usages({ name: "ISketch" }).returns)).toContain("IFeature.GetSpecificFeature2");
+      expect(ids(usages({ name: "IExtrudeFeatureData2" }).returns)).toEqual(["IFeature.GetDefinition"]);
+    });
+
+    it("finds the members an enum is for, leaving out obsolete ones unless asked", () => {
+      const { accepts, obsolete_not_listed: hidden } = usages({ name: "swSelectType_e", role: "accepts", limit: 200 });
+      expect(ids(accepts)[0]).toBe("IModelDocExtension.SelectByID2");
+      expect(accepts?.members.some(({ obsolete }) => obsolete)).toBe(false);
+      const all = usages({ name: "swSelectType_e", role: "accepts", limit: 200, include_obsolete: true });
+      expect(all.accepts?.total).toBe((accepts?.total ?? 0) + Number(hidden));
+      expect(all).not.toHaveProperty("obsolete_not_listed");
+    });
+
+    it("pages, and suggests names for a miss", () => {
+      const first = usages({ name: "IFace2", role: "returns", limit: 3 }).returns;
+      const second = usages({ name: "IFace2", role: "returns", limit: 3, offset: first?.next_offset }).returns;
+      expect(ids(second)).toHaveLength(3);
+      expect(ids(second)).not.toEqual(ids(first));
+      expect(tools.find_usages({ name: "IFeatur" }).suggestions).toContain("IFeature");
+    });
+
+    it("is summed up on interface and enum pages", () => {
+      expect(tools.get_page({ id: "ISketch" }).content).toMatch(
+        /## How to get this object\n\n- `IFeature\.GetSpecificFeature2`: /,
+      );
+      expect(tools.get_page({ id: "swDocumentTypes_e" }).content).toMatch(/## Used by\n\n- `ISldWorks\.OpenDoc6`: /);
     });
   });
 
