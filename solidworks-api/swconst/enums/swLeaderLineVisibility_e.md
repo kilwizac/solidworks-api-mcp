@@ -17,7 +17,7 @@ Visibility of leader lines.
 
 | Member | Value | Description |
 |---|---|---|
-| `swLeaderLineBoth` | 0 | = Both leader lines are visible |
-| `swLeaderLineFirst` | 1 | = Only the first leader line is visible |
-| `swLeaderLineNone` | 3 | = Neither leader line is visible |
-| `swLeaderLineSecond` | 2 | = Only the second leader line is visible |
+| `swLeaderLineBoth` | 0 | Both leader lines are visible |
+| `swLeaderLineFirst` | 1 | Only the first leader line is visible |
+| `swLeaderLineNone` | 3 | Neither leader line is visible |
+| `swLeaderLineSecond` | 2 | Only the second leader line is visible |

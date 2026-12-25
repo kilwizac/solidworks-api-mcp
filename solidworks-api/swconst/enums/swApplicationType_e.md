@@ -18,5 +18,5 @@ Types of SOLIDWORKS application.
 | Member | Value | Description |
 |---|---|---|
 | `swApplicationType_3DEXPERIENCE` | 1 |  |
-| `swApplicationType_Desktop` | 0 | = SOLIDWORKS Design |
-| `swApplicationType_WithConnector` | 2 | = SOLIDWORKS Design Augmented |
+| `swApplicationType_Desktop` | 0 | SOLIDWORKS Design |
+| `swApplicationType_WithConnector` | 2 | SOLIDWORKS Design Augmented |

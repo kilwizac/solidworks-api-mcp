@@ -17,6 +17,6 @@ Symmetric characteristics of weld symbols.
 
 | Member | Value | Description |
 |---|---|---|
-| `swWeldDashedLineOnBottom` | 3 | = The symbol is not symmetric, with the dashed horizontal line below |
-| `swWeldDashedLineOnTop` | 2 | = The symbol is not symmetric, with the dashed horizontal line above |
-| `swWeldSymmetric` | 1 | = The symbol is symmetric on this weld annotation |
+| `swWeldDashedLineOnBottom` | 3 | The symbol is not symmetric, with the dashed horizontal line below |
+| `swWeldDashedLineOnTop` | 2 | The symbol is not symmetric, with the dashed horizontal line above |
+| `swWeldSymmetric` | 1 | The symbol is symmetric on this weld annotation |

@@ -17,5 +17,5 @@ Rack and pinion mate distance options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPinionPitchDiameter` | 0 | = Specify the pinion pitch diameter |
-| `swRackTravelPerRevolution` | 1 | = Specify the distance the rack travels for each full rotation of the pinion |
+| `swPinionPitchDiameter` | 0 | Specify the pinion pitch diameter |
+| `swRackTravelPerRevolution` | 1 | Specify the distance the rack travels for each full rotation of the pinion |

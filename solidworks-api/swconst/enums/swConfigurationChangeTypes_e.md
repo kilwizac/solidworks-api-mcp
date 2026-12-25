@@ -21,8 +21,8 @@ Types of configuration changes.
 | `swConfigurationChangeTypes_AddDisplayState` | 6 |  |
 | `swConfigurationChangeTypes_ChangeRepresentationParent` | 14 |  |
 | `swConfigurationChangeTypes_ComponentVisibilityState` | 4 |  |
-| `swConfigurationChangeTypes_ConvertToPhysicalProduct` | 13 | = Change to Physical Product for SOLIDWORKS Design Augmented only; used in DAssemblyDocEvents_ConfigurationChangeNotifyEventHandler |
-| `swConfigurationChangeTypes_ConvertToRepresentation` | 12 | = Change to Representation for SOLIDWORKS Design Augmented only; used in DAssemblyDocEvents_ConfigurationChangeNotifyEventHandler |
+| `swConfigurationChangeTypes_ConvertToPhysicalProduct` | 13 | Change to Physical Product for SOLIDWORKS Design Augmented only; used in DAssemblyDocEvents_ConfigurationChangeNotifyEventHandler |
+| `swConfigurationChangeTypes_ConvertToRepresentation` | 12 | Change to Representation for SOLIDWORKS Design Augmented only; used in DAssemblyDocEvents_ConfigurationChangeNotifyEventHandler |
 | `swConfigurationChangeTypes_CustomProperty` | 5 |  |
 | `swConfigurationChangeTypes_DimensionValue` | 0 |  |
 | `swConfigurationChangeTypes_Feature` | 9 |  |
@@ -31,5 +31,5 @@ Types of configuration changes.
 | `swConfigurationChangeTypes_RenameDisplayState` | 8 |  |
 | `swConfigurationChangeTypes_SuppressionState` | 1 |  |
 | `swConfigurationChangeTypes_Undefined` | -1 |  |
-| `swConfigurationChangeTypes_Unused1` | 10 | = Not used |
-| `swConfigurationChangeTypes_Unused2` | 11 | = Not used |
+| `swConfigurationChangeTypes_Unused1` | 10 | Not used |
+| `swConfigurationChangeTypes_Unused2` | 11 | Not used |

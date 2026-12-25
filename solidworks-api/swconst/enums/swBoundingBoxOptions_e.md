@@ -17,5 +17,5 @@ Bounding box options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBoundingBoxIncludeRefPlanes` | 1 | or 0x1 |
-| `swBoundingBoxIncludeSketches` | 2 | or 0x2 |
+| `swBoundingBoxIncludeRefPlanes` | 1 |  |
+| `swBoundingBoxIncludeSketches` | 2 |  |

@@ -17,11 +17,11 @@ Partner entitlement status.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPEAddinGUIDMismatch` | 4 | or 0x4 |
-| `swPEAddinNameMismatch` | 2 | or 0x2 |
-| `swPEFail` | 1 | or 0x1 |
-| `swPELicenseError` | 64 | or 0x40 |
-| `swPELicenseExpired` | 16 | or 0x10 |
-| `swPESuccess` | 0 | or 0x0 |
-| `swPETierMismatch` | 32 | or 0x20 |
-| `swPEVersionMismatch` | 8 | or 0x8 |
+| `swPEAddinGUIDMismatch` | 4 |  |
+| `swPEAddinNameMismatch` | 2 |  |
+| `swPEFail` | 1 |  |
+| `swPELicenseError` | 64 |  |
+| `swPELicenseExpired` | 16 |  |
+| `swPESuccess` | 0 |  |
+| `swPETierMismatch` | 32 |  |
+| `swPEVersionMismatch` | 8 |  |

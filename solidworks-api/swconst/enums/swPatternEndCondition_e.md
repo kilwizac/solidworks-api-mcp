@@ -17,5 +17,5 @@ Pattern spacing options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPatternEndCondition_SpacingAndInstances` | 0 | = Independently set the pattern instance number and spacing |
-| `swPatternEndCondition_UpToReference` | 1 | = Pattern instance number and spacing is based on a selected up-to-reference geometry and an offset |
+| `swPatternEndCondition_SpacingAndInstances` | 0 | Independently set the pattern instance number and spacing |
+| `swPatternEndCondition_UpToReference` | 1 | Pattern instance number and spacing is based on a selected up-to-reference geometry and an offset |

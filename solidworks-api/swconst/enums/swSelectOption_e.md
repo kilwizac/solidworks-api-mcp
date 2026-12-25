@@ -17,5 +17,5 @@ Selection options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swSelectOptionDefault` | 0 | or 0x0 |
-| `swSelectOptionExtensive` | 1 | or 0x1 |
+| `swSelectOptionDefault` | 0 |  |
+| `swSelectOptionExtensive` | 1 |  |

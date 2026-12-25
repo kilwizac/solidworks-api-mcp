@@ -17,6 +17,6 @@ Feature suppression actions.
 
 | Member | Value | Description |
 |---|---|---|
-| `swSuppressFeature` | 0 | = Suppress the feature |
-| `swUnSuppressDependent` | 2 | = Unsuppress the children of the feature |
-| `swUnSuppressFeature` | 1 | = Unsuppress the feature |
+| `swSuppressFeature` | 0 | Suppress the feature |
+| `swUnSuppressDependent` | 2 | Unsuppress the children of the feature |
+| `swUnSuppressFeature` | 1 | Unsuppress the feature |

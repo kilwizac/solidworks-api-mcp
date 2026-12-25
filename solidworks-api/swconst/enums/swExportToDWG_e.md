@@ -19,4 +19,4 @@ Options for the Action parameter of IPartDoc::ExportToDWG2.
 |---|---|---|
 | `swExportToDWG_ExportAnnotationViews` | 3 |  |
 | `swExportToDWG_ExportSelectedFacesOrLoops` | 2 |  |
-| `swExportToDWG_ExportSheetMetal` | 1 | ; Valid only if the active document contains sheet metal |
+| `swExportToDWG_ExportSheetMetal` | 1 | Valid only if the active document contains sheet metal |

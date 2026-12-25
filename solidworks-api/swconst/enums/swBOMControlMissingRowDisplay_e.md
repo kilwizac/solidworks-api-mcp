@@ -17,6 +17,6 @@ How to handle empty rows in BOM tables.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBOMControlHideMissingRow` | 2 | = Hide the empty row |
-| `swBOMControlShowMissingRow` | 1 | = Show the empty row |
-| `swBOMControlStrikeMissingRow` | 3 | = Show the empty row with strike through te |
+| `swBOMControlHideMissingRow` | 2 | Hide the empty row |
+| `swBOMControlShowMissingRow` | 1 | Show the empty row |
+| `swBOMControlStrikeMissingRow` | 3 | Show the empty row with strike through te |

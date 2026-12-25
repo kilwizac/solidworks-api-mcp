@@ -17,7 +17,7 @@ Tolerance zone modifiers.
 
 | Member | Value | Description |
 |---|---|---|
-| `swToleranceZoneModifier_Diameter` | 2 | = Cylindrical or circular tolerance zone |
+| `swToleranceZoneModifier_Diameter` | 2 | Cylindrical or circular tolerance zone |
 | `swToleranceZoneModifier_None` | 0 |  |
-| `swToleranceZoneModifier_SphericalDiameter` | 3 | = Spherical tolerance zone |
+| `swToleranceZoneModifier_SphericalDiameter` | 3 | Spherical tolerance zone |
 | `swToleranceZoneModifier_Unknown` | 1 |  |

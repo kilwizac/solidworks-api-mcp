@@ -17,6 +17,6 @@ Types of links for errors and trouble-shooting bubbles.
 
 | Member | Value | Description |
 |---|---|---|
-| `swLinkStringNone` | 0 | = None |
-| `swLinkStringTroubleShootTip` | 2 | = Trouble-shooting tip |
-| `swLinkStringUserDefined` | 1 | = User-defined |
+| `swLinkStringNone` | 0 | None |
+| `swLinkStringTroubleShootTip` | 2 | Trouble-shooting tip |
+| `swLinkStringUserDefined` | 1 | User-defined |

@@ -19,7 +19,7 @@ Hole Wizard standards.
 |---|---|---|
 | `swStandardAnsiInch` | 0 |  |
 | `swStandardAnsiMetric` | 1 |  |
-| `swStandardAS` | 16 | = Australian |
+| `swStandardAS` | 16 | Australian |
 | `swStandardBSI` | 2 |  |
 | `swStandardDIN` | 4 |  |
 | `swStandardDME` | 3 |  |
@@ -27,12 +27,12 @@ Hole Wizard standards.
 | `swStandardHascoMetric` | 5 |  |
 | `swStandardHelicoilInch` | 6 |  |
 | `swStandardHelicoilMetric` | 7 |  |
-| `swStandardIS` | 15 | = Indian |
+| `swStandardIS` | 15 | Indian |
 | `swStandardISO` | 8 |  |
 | `swStandardJIS` | 9 |  |
-| `swStandardKS` | 14 | = Korean |
+| `swStandardKS` | 14 | Korean |
 | `swStandardPCS` | 10 |  |
-| `swStandardPEMInch` | 17 | = PEM Inch |
-| `swStandardPEMMetric` | 18 | = PEM Metric |
+| `swStandardPEMInch` | 17 | PEM Inch |
+| `swStandardPEMMetric` | 18 | PEM Metric |
 | `swStandardProgressive` | 11 |  |
 | `swStandardSuperior` | 12 |  |

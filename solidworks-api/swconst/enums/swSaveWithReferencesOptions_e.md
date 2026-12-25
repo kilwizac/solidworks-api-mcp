@@ -17,7 +17,7 @@ Options for saving references while getting the IAdvancedSaveAsOptions object; u
 
 | Member | Value | Description |
 |---|---|---|
-| `swSaveWithReferencesOptions_IncludeBrokenReferences` | 4 | = Reference list contains both normal references and components with broken references |
-| `swSaveWithReferencesOptions_IncludeToolBoxParts` | 2 | = Reference list contains both normal and ToolBox references |
-| `swSaveWithReferencesOptions_IncludeVirtualComponents` | 1 | = Reference list contains both normal and virtual component references |
-| `swSaveWithReferencesOptions_None` | 0 | = Reference list contains only normal references |
+| `swSaveWithReferencesOptions_IncludeBrokenReferences` | 4 | Reference list contains both normal references and components with broken references |
+| `swSaveWithReferencesOptions_IncludeToolBoxParts` | 2 | Reference list contains both normal and ToolBox references |
+| `swSaveWithReferencesOptions_IncludeVirtualComponents` | 1 | Reference list contains both normal and virtual component references |
+| `swSaveWithReferencesOptions_None` | 0 | Reference list contains only normal references |

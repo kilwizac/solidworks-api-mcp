@@ -17,8 +17,8 @@ PropertyManager button types. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPropertyManager_CancelButton` | 2 | or 0x2 |
-| `swPropertyManager_HelpButton` | 4 | or 0x4 |
-| `swPropertyManager_OkayButton` | 1 | or 0x1 |
-| `swPropertyManager_PreviewButton` | 8 | or 0x8 |
-| `swPropertyManager_PushpinButton` | 16 | or 0x10 |
+| `swPropertyManager_CancelButton` | 2 |  |
+| `swPropertyManager_HelpButton` | 4 |  |
+| `swPropertyManager_OkayButton` | 1 |  |
+| `swPropertyManager_PreviewButton` | 8 |  |
+| `swPropertyManager_PushpinButton` | 16 |  |

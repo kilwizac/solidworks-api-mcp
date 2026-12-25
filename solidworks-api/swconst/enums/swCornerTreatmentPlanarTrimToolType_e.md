@@ -17,5 +17,5 @@ Structure system corner treatment planar trim tool types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCornerTreatmentPlanarTrimTool_Automatic` | 0 | = Planar trim options are enabled |
-| `swCornerTreatmentPlanarTrimTool_UserDefined` | 1 | = User defined trim faces are used |
+| `swCornerTreatmentPlanarTrimTool_Automatic` | 0 | Planar trim options are enabled |
+| `swCornerTreatmentPlanarTrimTool_UserDefined` | 1 | User defined trim faces are used |

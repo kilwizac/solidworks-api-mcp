@@ -17,7 +17,7 @@ Levels of SOLIDWORKS MBD 3D PDF accuracies
 
 | Member | Value | Description |
 |---|---|---|
-| `swHigh` | 2 |  |
-| `swLow` | 0 |  |
-| `swMaximum` | 3 |  |
-| `swMedium` | 1 |  |
+| `swHigh` | 1 | The help page says 2; the SOLIDWORKS type library defines 1. |
+| `swLow` | 3 | The help page says 0; the SOLIDWORKS type library defines 3. |
+| `swMaximum` | 0 | The help page says 3; the SOLIDWORKS type library defines 0. |
+| `swMedium` | 2 | The help page says 1; the SOLIDWORKS type library defines 2. |

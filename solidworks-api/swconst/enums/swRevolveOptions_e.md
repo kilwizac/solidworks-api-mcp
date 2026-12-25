@@ -17,5 +17,5 @@ Revolve feature options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swAutoCloseSketch` | 1 | or 0x1 |
-| `swRevolveOptionsNone` | 0 | or 0x0 |
+| `swAutoCloseSketch` | 1 |  |
+| `swRevolveOptionsNone` | 0 |  |

@@ -17,6 +17,6 @@ Mass property accuracy level options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swMassPropertyAccuracyLevel_Higher` | 2 | = More accurate but slower |
-| `swMassPropertyAccuracyLevel_Lower` | 0 | = Least accurate but faster |
+| `swMassPropertyAccuracyLevel_Higher` | 2 | More accurate but slower |
+| `swMassPropertyAccuracyLevel_Lower` | 0 | Least accurate but faster |
 | `swMassPropertyAccuracyLevel_Medium` | 1 |  |

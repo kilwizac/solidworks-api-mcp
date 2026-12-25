@@ -29,11 +29,11 @@ Balloon styles.
 | `swBS_Hexagon` | 3 |  |
 | `swBS_Inspection` | 13 |  |
 | `swBS_None` | 0 |  |
-| `swBS_Pentagon` | 6 | ; Can be used for label location selection Circular Spit Line |
+| `swBS_Pentagon` | 6 | Can be used for label location selection Circular Spit Line |
 | `swBS_RectBracket` | 15 |  |
 | `swBS_SCircle` | 12 |  |
-| `swBS_SplitCirc` | 7 | ; Not valid for notes; only valid for balloons |
-| `swBS_SplitSquare` | 19 | ; Can be used for label location selection Square Spit Line |
+| `swBS_SplitCirc` | 7 | Not valid for notes; only valid for balloons |
+| `swBS_SplitSquare` | 19 | Can be used for label location selection Square Spit Line |
 | `swBS_Square` | 11 |  |
 | `swBS_Triangle` | 2 |  |
 | `swBS_Underline` | 10 |  |

@@ -17,5 +17,5 @@ Rib extrusion directions.
 
 | Member | Value | Description |
 |---|---|---|
-| `swRibNormalToSketch` | 0 |  |
-| `swRibParallelToSketch` | 1 |  |
+| `swRibNormalToSketch` | 1 | The help page says 0; the SOLIDWORKS type library defines 1. |
+| `swRibParallelToSketch` | 0 | The help page says 1; the SOLIDWORKS type library defines 0. |

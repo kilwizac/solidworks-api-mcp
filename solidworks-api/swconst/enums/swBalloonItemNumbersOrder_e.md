@@ -17,7 +17,7 @@ Balloon item ordering options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBalloonItemNumbers_DoNotChangeItemNumbers` | 0 | x1 or 1 |
-| `swBalloonItemNumbers_FollowAssemblyOrder` | 0 | x2 or 2 |
-| `swBalloonItemNumbers_NotApplicable` | -1 |  |
-| `swBalloonItemNumbers_OrderSequentially` | 0 | x4 or 4 |
+| `swBalloonItemNumbers_DoNotChangeItemNumbers` | 1 |  |
+| `swBalloonItemNumbers_FollowAssemblyOrder` | 2 |  |
+| `swBalloonItemNumbers_NotApplicable` | 4096 | The help page says -1; the SOLIDWORKS type library defines 4096. |
+| `swBalloonItemNumbers_OrderSequentially` | 4 |  |

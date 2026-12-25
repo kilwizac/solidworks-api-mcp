@@ -17,6 +17,6 @@ Mass property result codes.
 
 | Member | Value | Description |
 |---|---|---|
-| `swMassPropertiesStatus_NoBody` | 2 | = Mass properties calculation failed because there is no body in the model |
-| `swMassPropertiesStatus_OK` | 0 | = Mass properties calculation successful |
-| `swMassPropertiesStatus_UnknownError` | 1 | = Mass properties calculation failed for an unknown reason |
+| `swMassPropertiesStatus_NoBody` | 2 | Mass properties calculation failed because there is no body in the model |
+| `swMassPropertiesStatus_OK` | 0 | Mass properties calculation successful |
+| `swMassPropertiesStatus_UnknownError` | 1 | Mass properties calculation failed for an unknown reason |

@@ -17,10 +17,10 @@ Triad manipulator control points.
 
 | Member | Value | Description |
 |---|---|---|
-| `swTriadManipulatorOrigin` | 0 | = Origin index |
-| `swTriadManipulatorXAxis` | 1 | = x arrow index |
-| `swTriadManipulatorXYPlane` | 4 | = xy plane index |
-| `swTriadManipulatorYAxis` | 2 | = y arrow index |
-| `swTriadManipulatorYZPlane` | 5 | = yz plane index |
-| `swTriadManipulatorZAxis` | 3 | = z arrow index |
-| `swTriadManipulatorZXPlane` | 6 | = zx plane index |
+| `swTriadManipulatorOrigin` | 0 | Origin index |
+| `swTriadManipulatorXAxis` | 1 | x arrow index |
+| `swTriadManipulatorXYPlane` | 4 | xy plane index |
+| `swTriadManipulatorYAxis` | 2 | y arrow index |
+| `swTriadManipulatorYZPlane` | 5 | yz plane index |
+| `swTriadManipulatorZAxis` | 3 | z arrow index |
+| `swTriadManipulatorZXPlane` | 6 | zx plane index |

@@ -17,6 +17,6 @@ Background processing options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBackgroundProcessing_DeferToApplication` | 2 | = Defer to ISldWorks::EnableBackgroundProcessing setting |
+| `swBackgroundProcessing_DeferToApplication` | 2 | Defer to ISldWorks::EnableBackgroundProcessing setting |
 | `swBackgroundProcessing_Disabled` | 0 |  |
 | `swBackgroundProcessing_Enabled` | 1 |  |

@@ -17,5 +17,5 @@ Seed instance types for patterns.
 
 | Member | Value | Description |
 |---|---|---|
-| `swFeaturesToPatternCreateSeedCut` | 1 | = Pattern using seed cuts defined by swCreateSeedCutType_e |
-| `swFeaturesToPatternSelectedFeatures` | 0 | = Pattern using selected features, bodies, and faces |
+| `swFeaturesToPatternCreateSeedCut` | 1 | Pattern using seed cuts defined by swCreateSeedCutType_e |
+| `swFeaturesToPatternSelectedFeatures` | 0 | Pattern using selected features, bodies, and faces |

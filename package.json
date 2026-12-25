@@ -10,6 +10,7 @@
   "scripts": {
     "solidworks-mcp": "bun run server/solidworks_mcp_server.ts",
     "start": "bun run solidworks-mcp",
+    "repair:enums": "bun run scripts/repair_enums.ts",
     "build:indexes": "bun run scripts/build_derived_indexes.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"

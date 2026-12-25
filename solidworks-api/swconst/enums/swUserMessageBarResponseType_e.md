@@ -17,6 +17,6 @@ Types of user response controls for message bars.
 
 | Member | Value | Description |
 |---|---|---|
-| `swUserMessageBarResponseType_Button` | 1 | = Button control |
-| `swUserMessageBarResponseType_Link` | 2 | = Command link control |
-| `swUserMessageBarResponseType_None` | 0 | = No controls |
+| `swUserMessageBarResponseType_Button` | 1 | Button control |
+| `swUserMessageBarResponseType_Link` | 2 | Command link control |
+| `swUserMessageBarResponseType_None` | 0 | No controls |

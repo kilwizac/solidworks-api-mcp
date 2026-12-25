@@ -17,10 +17,10 @@ Macro feature security options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swMacroFeatureSecurityByDefault` | 0 | or 0x0 |
-| `swMacroFeatureSecurityCannotBeDeleted` | 1 | or 0x1 |
-| `swMacroFeatureSecurityCannotBeReplaced` | 8 | or 0x8 |
-| `swMacroFeatureSecurityCannotBeRolledBack` | 32 | or 0x20 |
-| `swMacroFeatureSecurityCannotBeSuppressed` | 4 | or 0x4 |
-| `swMacroFeatureSecurityEnableNote` | 16 | or 0x10 |
-| `swMacroFeatureSecurityNotEditable` | 2 | or 0x2 |
+| `swMacroFeatureSecurityByDefault` | 0 |  |
+| `swMacroFeatureSecurityCannotBeDeleted` | 1 |  |
+| `swMacroFeatureSecurityCannotBeReplaced` | 8 |  |
+| `swMacroFeatureSecurityCannotBeRolledBack` | 32 |  |
+| `swMacroFeatureSecurityCannotBeSuppressed` | 4 |  |
+| `swMacroFeatureSecurityEnableNote` | 16 |  |
+| `swMacroFeatureSecurityNotEditable` | 2 |  |

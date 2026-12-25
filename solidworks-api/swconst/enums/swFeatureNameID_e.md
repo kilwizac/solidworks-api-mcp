@@ -18,7 +18,7 @@ Feature name IDs.
 | Member | Value | Description |
 |---|---|---|
 | `swFmAbsoluteView` |  | Absolute view |
-| `swFmAEM3DContact` | 3 | D contact |
+| `swFmAEM3DContact` |  | 3D contact |
 | `swFmAEMGravity` |  | Gravity |
 | `swFmAEMLinearDamper` |  | Linear damper |
 | `swFmAEMLinearForce` |  | Linear force |

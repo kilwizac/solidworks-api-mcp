@@ -17,6 +17,6 @@ FeatureManager design tree notifications.
 
 | Member | Value | Description |
 |---|---|---|
-| `swFMViewActivateNotify` | 1 | = ActivateNotify |
-| `swFMViewDeactivateNotify` | 2 | = DeactivateNotify |
-| `swFMViewDestroyNotify` | 3 | = DestroyNotify |
+| `swFMViewActivateNotify` | 1 | ActivateNotify |
+| `swFMViewDeactivateNotify` | 2 | DeactivateNotify |
+| `swFMViewDestroyNotify` | 3 | DestroyNotify |

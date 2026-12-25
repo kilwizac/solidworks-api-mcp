@@ -17,7 +17,7 @@ Errors when setting components in collision groups.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCollisionGroupSetComponentsErrors_ComponentsAddedElsewhere` | 2 | = One or more components have already been added to a different collision group |
-| `swCollisionGroupSetComponentsErrors_GroupRemoved` | 3 | = The specified collision group is no longer available |
-| `swCollisionGroupSetComponentsErrors_InvalidComponents` | 1 | = Components from a different assembly cannot be included in this collision detection |
+| `swCollisionGroupSetComponentsErrors_ComponentsAddedElsewhere` | 2 | One or more components have already been added to a different collision group |
+| `swCollisionGroupSetComponentsErrors_GroupRemoved` | 3 | The specified collision group is no longer available |
+| `swCollisionGroupSetComponentsErrors_InvalidComponents` | 1 | Components from a different assembly cannot be included in this collision detection |
 | `swCollisionGroupSetComponentsErrors_None` | 0 |  |

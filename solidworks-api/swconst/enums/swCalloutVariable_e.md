@@ -20,8 +20,8 @@ Types of specific hole callout variables.
 | `swCalloutVariable_AH_Blind_Msg` | 86 |  |
 | `swCalloutVariable_AH_Counterbore_Depth` | 52 |  |
 | `swCalloutVariable_AH_Counterbore_Diameter` | 51 |  |
-| `swCalloutVariable_AH_Counterbore_Farside_Msg` | 53 |  |
-| `swCalloutVariable_AH_Counterbore_Nearside_Msg` | 54 |  |
+| `swCalloutVariable_AH_Counterbore_Farside_Msg` | 54 | The help page says 53; the SOLIDWORKS type library defines 54. |
+| `swCalloutVariable_AH_Counterbore_Nearside_Msg` | 53 | The help page says 54; the SOLIDWORKS type library defines 53. |
 | `swCalloutVariable_AH_Counterbore_Side` | 55 |  |
 | `swCalloutVariable_AH_Countersink_Angle` | 57 |  |
 | `swCalloutVariable_AH_Countersink_Depth` | 58 |  |

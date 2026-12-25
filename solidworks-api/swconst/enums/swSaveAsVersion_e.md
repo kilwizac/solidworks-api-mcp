@@ -17,7 +17,7 @@ Version of a particular format to save the document.
 
 | Member | Value | Description |
 |---|---|---|
-| `swSaveAsCurrentVersion` | 0 | = This is the typical save behavior. |
+| `swSaveAsCurrentVersion` | 0 | This is the typical save behavior. |
 | `swSaveAsDetachedDrawing` | 4 |  |
 | `swSaveAsFormatProE` | 2 |  |
 | `swSaveAsStandardDrawing` | 3 |  |

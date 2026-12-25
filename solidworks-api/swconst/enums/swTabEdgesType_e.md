@@ -17,6 +17,6 @@ Types of tab edge treatments for Tab and Slot groups.
 
 | Member | Value | Description |
 |---|---|---|
-| `ChamferEdge` | 2 | = Specify a chamfer distance |
-| `FilletEdge` | 1 | = Specify a fillet radius |
+| `ChamferEdge` | 2 | Specify a chamfer distance |
+| `FilletEdge` | 1 | Specify a fillet radius |
 | `SharpEdge` | 0 |  |

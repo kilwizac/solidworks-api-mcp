@@ -17,7 +17,7 @@ Options for replacing components in BOM features.
 
 | Member | Value | Description |
 |---|---|---|
-| `swKeepBothNewItemNumber` | 0 | = Keep both with new item number |
-| `swKeepBothSameItemNumber` | 1 | = Keep both with same item number |
-| `swKeepItemNumber` | 2 | = Keep item number and do not keep replaced component |
-| `swKeepNewItemNumberRemoveReplacedComp` | 3 | = Assign new item number and do not keep replaced component |
+| `swKeepBothNewItemNumber` | 0 | Keep both with new item number |
+| `swKeepBothSameItemNumber` | 1 | Keep both with same item number |
+| `swKeepItemNumber` | 2 | Keep item number and do not keep replaced component |
+| `swKeepNewItemNumberRemoveReplacedComp` | 3 | Assign new item number and do not keep replaced component |

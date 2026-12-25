@@ -17,4 +17,4 @@ Bounding box options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swAddinBrokerBBoxOption_Default` | 0 | or 0x0; Placeholder for future use |
+| `swAddinBrokerBBoxOption_Default` | 0 | Placeholder for future use |

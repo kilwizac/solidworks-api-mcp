@@ -17,6 +17,6 @@ eDrawings Save As options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swEdrawingSaveActive` | 1 | or 0x1; Publish the active configuration or sheet when saving as an eDrawings |
-| `swEdrawingSaveAll` | 2 | or 0x2; Publish all configurations or sheets when saving as an eDrawings |
-| `swEdrawingSaveSelected` | 3 | or 0x3; Publish sheets or configurations specified by swEmodelSelectionList when saving as an eDrawings |
+| `swEdrawingSaveActive` | 1 | Publish the active configuration or sheet when saving as an eDrawings |
+| `swEdrawingSaveAll` | 2 | Publish all configurations or sheets when saving as an eDrawings |
+| `swEdrawingSaveSelected` | 3 | Publish sheets or configurations specified by swEmodelSelectionList when saving as an eDrawings |

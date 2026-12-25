@@ -17,7 +17,7 @@ Text justifications options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swTextJustificationCenter` | 2 | = Text is center-justified |
-| `swTextJustificationLeft` | 1 | = Text is left-justified |
-| `swTextJustificationNone` | 0 | = No text justification |
-| `swTextJustificationRight` | 3 | = Text is right-justified |
+| `swTextJustificationCenter` | 2 | Text is center-justified |
+| `swTextJustificationLeft` | 1 | Text is left-justified |
+| `swTextJustificationNone` | 0 | No text justification |
+| `swTextJustificationRight` | 3 | Text is right-justified |

@@ -17,5 +17,5 @@ Options for creating wire bodies. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCreateWireBodyByDefault` | 0 | or 0x0 |
-| `swCreateWireBodyMergeCurves` | 1 | or 0x1 |
+| `swCreateWireBodyByDefault` | 0 |  |
+| `swCreateWireBodyMergeCurves` | 1 |  |

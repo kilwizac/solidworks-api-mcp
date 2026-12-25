@@ -17,5 +17,5 @@ Options for creating bodies. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCreateFeatureBodyCheck` | 1 | or 0x1; Check body |
-| `swCreateFeatureBodySimplify` | 2 | or 0x2; Simplify body |
+| `swCreateFeatureBodyCheck` | 1 | Check body |
+| `swCreateFeatureBodySimplify` | 2 | Simplify body |

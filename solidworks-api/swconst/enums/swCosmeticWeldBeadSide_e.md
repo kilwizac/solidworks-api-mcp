@@ -17,6 +17,6 @@ Cosmetic weld bead options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCosmeticWeldBeadSide_allAround` | 3 | = Apply the weld bead to the selected face or edge and to all adjacent faces or edges |
-| `swCosmeticWeldBeadSide_bothSides` | 2 | = Apply the weld bead to the selected face or edge and to the opposite face or edge |
-| `swCosmeticWeldBeadSide_selection` | 1 | = Apply the weld bead to the selected face or edge |
+| `swCosmeticWeldBeadSide_allAround` | 3 | Apply the weld bead to the selected face or edge and to all adjacent faces or edges |
+| `swCosmeticWeldBeadSide_bothSides` | 2 | Apply the weld bead to the selected face or edge and to the opposite face or edge |
+| `swCosmeticWeldBeadSide_selection` | 1 | Apply the weld bead to the selected face or edge |

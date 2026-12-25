@@ -17,7 +17,7 @@ Faceting options for lofted bend facet features.
 
 | Member | Value | Description |
 |---|---|---|
-| `swAngleBetweenSegments` | 3 | = Facet by maximum angle between adjacent linear segments |
-| `swBendsPerTransitionSegment` | 1 | = Facet by maximum number of bends per transition segment |
-| `swChordTolerance` | 0 | = Facet by maximum distance between the arc and linear segment of a chord on the lofted bend |
-| `swMaxSegmentLength` | 2 | = Facet by maximum length of a linear segment |
+| `swAngleBetweenSegments` | 3 | Facet by maximum angle between adjacent linear segments |
+| `swBendsPerTransitionSegment` | 1 | Facet by maximum number of bends per transition segment |
+| `swChordTolerance` | 0 | Facet by maximum distance between the arc and linear segment of a chord on the lofted bend |
+| `swMaxSegmentLength` | 2 | Facet by maximum length of a linear segment |

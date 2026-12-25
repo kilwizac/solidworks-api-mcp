@@ -17,8 +17,8 @@ Boundary feature curve influence types. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBoundaryBossCurve_GlobalInfluence` | 32 | or 0x20 |
-| `swBoundaryBossCurve_LinearInfluence` | 144 | or 0x90 |
-| `swBoundaryBossCurve_ToEdgeInfluence` | 64 | or 0x40 |
-| `swBoundaryBossCurve_ToNextCurveInfluence` | 0 | or 0x0 |
-| `swBoundaryBossCurve_ToNextSharpInfluence` | 16 | or 0x10 |
+| `swBoundaryBossCurve_GlobalInfluence` | 32 |  |
+| `swBoundaryBossCurve_LinearInfluence` | 144 |  |
+| `swBoundaryBossCurve_ToEdgeInfluence` | 64 |  |
+| `swBoundaryBossCurve_ToNextCurveInfluence` | 0 |  |
+| `swBoundaryBossCurve_ToNextSharpInfluence` | 16 |  |

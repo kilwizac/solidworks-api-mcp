@@ -17,6 +17,6 @@ End cap thickness directions.
 
 | Member | Value | Description |
 |---|---|---|
-| `swExtendInward` | 1 |  |
-| `swExtendOutward` | 0 |  |
-| `swSpecifyInset` | 2 |  |
+| `swExtendInward` | 2 | The help page says 1; the SOLIDWORKS type library defines 2. |
+| `swExtendOutward` | 1 | The help page says 0; the SOLIDWORKS type library defines 1. |
+| `swSpecifyInset` | 3 | The help page says 2; the SOLIDWORKS type library defines 3. |

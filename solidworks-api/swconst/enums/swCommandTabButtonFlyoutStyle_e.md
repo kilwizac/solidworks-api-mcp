@@ -17,6 +17,6 @@ CommandManager tab button flyout styles. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCommandTabButton_ActionFlyout` | 32 | or 0x20 |
-| `swCommandTabButton_NoFlyout` | 8 | or 0x8 |
-| `swCommandTabButton_SimpleFlyout` | 16 | or 0x10 |
+| `swCommandTabButton_ActionFlyout` | 32 |  |
+| `swCommandTabButton_NoFlyout` | 8 |  |
+| `swCommandTabButton_SimpleFlyout` | 16 |  |

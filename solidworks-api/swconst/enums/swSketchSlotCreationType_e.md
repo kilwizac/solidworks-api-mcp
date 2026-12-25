@@ -17,7 +17,7 @@ Sketch slot creation types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swSketchSlotCreationType_3pointarc` | 3 | = 3-point arc |
-| `swSketchSlotCreationType_arc` | 2 | = Centerpoint arc |
-| `swSketchSlotCreationType_center_line` | 1 | = Centerpoint straight |
-| `swSketchSlotCreationType_line` | 0 | = Straight |
+| `swSketchSlotCreationType_3pointarc` | 3 | 3-point arc |
+| `swSketchSlotCreationType_arc` | 2 | Centerpoint arc |
+| `swSketchSlotCreationType_center_line` | 1 | Centerpoint straight |
+| `swSketchSlotCreationType_line` | 0 | Straight |

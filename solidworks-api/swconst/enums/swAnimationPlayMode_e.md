@@ -17,6 +17,6 @@ Modes to play animations.
 
 | Member | Value | Description |
 |---|---|---|
-| `swAnimationPlayModeLoop` | 2 | = Play from beginning to end, from beginning to end, etc. |
-| `swAnimationPlayModeNormal` | 1 | = Play from beginning to end once. |
-| `swAnimationPlayModeReciprocate` | 3 | = Play from beginning to end, from end to beginning, beginning to end, etc. |
+| `swAnimationPlayModeLoop` | 2 | Play from beginning to end, from beginning to end, etc. |
+| `swAnimationPlayModeNormal` | 1 | Play from beginning to end once. |
+| `swAnimationPlayModeReciprocate` | 3 | Play from beginning to end, from end to beginning, beginning to end, etc. |

@@ -17,7 +17,7 @@ Chamfer feature options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swFeatureChamferFlipDirection` | 1 | or 0x1 |
-| `swFeatureChamferKeepFeature` | 2 | or 0x2 |
-| `swFeatureChamferPropagateFeatToParts` | 8 | or 0x8 |
-| `swFeatureChamferTangentPropagation` | 4 | or 0x4 |
+| `swFeatureChamferFlipDirection` | 1 |  |
+| `swFeatureChamferKeepFeature` | 2 |  |
+| `swFeatureChamferPropagateFeatToParts` | 8 |  |
+| `swFeatureChamferTangentPropagation` | 4 |  |

@@ -17,5 +17,5 @@ Option bits used when setting configuration options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDontShowPartsInBOM` | 2 | or 0x2 |
-| `swUseAlternateName` | 1 | or 0x1 |
+| `swDontShowPartsInBOM` | 2 |  |
+| `swUseAlternateName` | 1 |  |

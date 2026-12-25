@@ -17,6 +17,6 @@ Display state options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swAllDisplayState` | 2 | = All display states |
-| `swSpecifyDisplayState` | 3 | = Specific display state |
-| `swThisDisplayState` | 1 | = This display state |
+| `swAllDisplayState` | 2 | All display states |
+| `swSpecifyDisplayState` | 3 | Specific display state |
+| `swThisDisplayState` | 1 | This display state |

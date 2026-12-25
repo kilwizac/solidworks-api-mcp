@@ -17,10 +17,10 @@ Show draft analsyis options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDraftAnalysisShowDraftRequired` | 4 | or 0x4 |
-| `swDraftAnalysisShowNegative` | 2 | or 0x2 |
-| `swDraftAnalysisShowNegativeSteep` | 32 | or 0x20 |
-| `swDraftAnalysisShowPositive` | 1 | or 0x1 |
-| `swDraftAnalysisShowPositiveSteep` | 16 | or 0x10 |
-| `swDraftAnalysisShowStraddle` | 8 | or 0x8 |
-| `swDraftAnalysisShowSurface` | 64 | or 0x40 |
+| `swDraftAnalysisShowDraftRequired` | 4 |  |
+| `swDraftAnalysisShowNegative` | 2 |  |
+| `swDraftAnalysisShowNegativeSteep` | 32 |  |
+| `swDraftAnalysisShowPositive` | 1 |  |
+| `swDraftAnalysisShowPositiveSteep` | 16 |  |
+| `swDraftAnalysisShowStraddle` | 8 |  |
+| `swDraftAnalysisShowSurface` | 64 |  |

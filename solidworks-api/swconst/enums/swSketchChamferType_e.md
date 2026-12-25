@@ -18,5 +18,5 @@ Chamfer types.
 | Member | Value | Description |
 |---|---|---|
 | `swSketchChamfer_DistanceAngle` | 0 |  |
-| `swSketchChamfer_DistanceDistance` | -1 |  |
+| `swSketchChamfer_DistanceDistance` | 1 | The help page says -1; the SOLIDWORKS type library defines 1. |
 | `swSketchChamfer_DistanceEqual` | 2 |  |

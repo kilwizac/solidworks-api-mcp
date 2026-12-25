@@ -17,6 +17,6 @@ Family table dimension column types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swFamilyTable_MarkedForDrawing` | 0 | x2 |
-| `swFamilyTable_NotMarkedForDrawing` | 0 | x4 |
-| `swFamilyTable_TableControlled` | 0 | x1 |
+| `swFamilyTable_MarkedForDrawing` | 2 |  |
+| `swFamilyTable_NotMarkedForDrawing` | 4 |  |
+| `swFamilyTable_TableControlled` | 1 |  |

@@ -17,7 +17,7 @@ Sources from numbers in BOM tables. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBOMPartNumber_ConfigurationName` | 2 | or 0x2 |
-| `swBOMPartNumber_DocumentName` | 1 | or 0x1 |
-| `swBOMPartNumber_ParentName` | 4 | or 0x4 |
-| `swBOMPartNumber_UserSpecified` | 8 | or 0x8 |
+| `swBOMPartNumber_ConfigurationName` | 2 |  |
+| `swBOMPartNumber_DocumentName` | 1 |  |
+| `swBOMPartNumber_ParentName` | 4 |  |
+| `swBOMPartNumber_UserSpecified` | 8 |  |

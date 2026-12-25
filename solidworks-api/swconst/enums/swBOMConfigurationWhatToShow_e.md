@@ -17,6 +17,6 @@ What to show in BOM tables.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBOMConfiguration_ShowAllInIndentedList` | 3 | = Show all parts and subassemblies in an indented list |
-| `swBOMConfiguration_ShowPartsAndTopLevelAsm` | 2 | = Show only parts and top-level subassemblies |
-| `swBOMConfiguration_ShowPartsOnly` | 1 | = Show only parts |
+| `swBOMConfiguration_ShowAllInIndentedList` | 3 | Show all parts and subassemblies in an indented list |
+| `swBOMConfiguration_ShowPartsAndTopLevelAsm` | 2 | Show only parts and top-level subassemblies |
+| `swBOMConfiguration_ShowPartsOnly` | 1 | Show only parts |

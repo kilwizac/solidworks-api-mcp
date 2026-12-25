@@ -17,7 +17,7 @@ PropertyManager page group box and tab controls. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swGroupBoxOptions_Checkbox` | 1 | or 0x1 |
-| `swGroupBoxOptions_Checked` | 2 | or 0x2 |
-| `swGroupBoxOptions_Expanded` | 8 | or 0x8 |
-| `swGroupBoxOptions_Visible` | 4 | or 0x4 |
+| `swGroupBoxOptions_Checkbox` | 1 |  |
+| `swGroupBoxOptions_Checked` | 2 |  |
+| `swGroupBoxOptions_Expanded` | 8 |  |
+| `swGroupBoxOptions_Visible` | 4 |  |

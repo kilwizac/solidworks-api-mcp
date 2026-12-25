@@ -17,7 +17,7 @@ Values for the visibility of extension lines.
 
 | Member | Value | Description |
 |---|---|---|
-| `swWitnessLineBoth` | 0 | = Both extension lines are visible |
-| `swWitnessLineFirst` | 1 | = Only the first extension line is visible |
-| `swWitnessLineNone` | 3 | = Neither extension line is visible |
-| `swWitnessLineSecond` | 2 | = Only second extension line is visible |
+| `swWitnessLineBoth` | 0 | Both extension lines are visible |
+| `swWitnessLineFirst` | 1 | Only the first extension line is visible |
+| `swWitnessLineNone` | 3 | Neither extension line is visible |
+| `swWitnessLineSecond` | 2 | Only second extension line is visible |

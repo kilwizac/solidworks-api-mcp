@@ -17,9 +17,9 @@ States for component suppression.
 
 | Member | Value | Description |
 |---|---|---|
-| `swComponentFullyLightweight` | 4 | = Fully lightweight - recursively makes the component and any child components lightweight |
-| `swComponentFullyResolved` | 2 | = Fully resolved - recursively resolves the component and any child components |
+| `swComponentFullyLightweight` | 4 | Fully lightweight - recursively makes the component and any child components lightweight |
+| `swComponentFullyResolved` | 2 | Fully resolved - recursively resolves the component and any child components |
 | `swComponentInternalIdMismatch` | 5 |  |
-| `swComponentLightweight` | 1 | = Lightweight - makes only the component lightweight |
-| `swComponentResolved` | 3 | = Resolved - resolves only the component |
-| `swComponentSuppressed` | 0 | = Fully suppressed - recursively suppresses the component and any child components |
+| `swComponentLightweight` | 1 | Lightweight - makes only the component lightweight |
+| `swComponentResolved` | 3 | Resolved - resolves only the component |
+| `swComponentSuppressed` | 0 | Fully suppressed - recursively suppresses the component and any child components |

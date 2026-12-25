@@ -17,8 +17,8 @@ Document template types. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDocTemplateTypeASSEMBLY` | 4 | or 0x4 |
-| `swDocTemplateTypeDRAWING` | 8 | or 0x8 |
-| `swDocTemplateTypeInContext` | 16 | or 0x10 |
-| `swDocTemplateTypeNONE` | 1 | or 0x1 |
-| `swDocTemplateTypePART` | 2 | or 0x2 |
+| `swDocTemplateTypeASSEMBLY` | 4 |  |
+| `swDocTemplateTypeDRAWING` | 8 |  |
+| `swDocTemplateTypeInContext` | 16 |  |
+| `swDocTemplateTypeNONE` | 1 |  |
+| `swDocTemplateTypePART` | 2 |  |

@@ -17,4 +17,4 @@ Inference points options from add-ins. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPointInferenceBrokerOption_IncludeHidden` | 1 | or 0x1; Include hidden inference points |
+| `swPointInferenceBrokerOption_IncludeHidden` | 1 | Include hidden inference points |

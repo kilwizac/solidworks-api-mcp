@@ -17,6 +17,6 @@ Animation axis of rotation.
 
 | Member | Value | Description |
 |---|---|---|
-| `swRotationAboutXAxis` | 0 | = About x axis |
-| `swRotationAboutYAxis` | 1 | = About y axis |
-| `swRotationAboutZAxis` | 2 | = About z axis |
+| `swRotationAboutXAxis` | 0 | About x axis |
+| `swRotationAboutYAxis` | 1 | About y axis |
+| `swRotationAboutZAxis` | 2 | About z axis |

@@ -17,6 +17,6 @@ Large Design Review states.
 
 | Member | Value | Description |
 |---|---|---|
-| `swLargeDesignReviewState_LDR` | 1 | = View only |
-| `swLargeDesignReviewState_LDR_EditAssembly` | 2 | = LDR edit |
+| `swLargeDesignReviewState_LDR` | 1 | View only |
+| `swLargeDesignReviewState_LDR_EditAssembly` | 2 | LDR edit |
 | `swLargeDesignReviewState_None` | 0 |  |

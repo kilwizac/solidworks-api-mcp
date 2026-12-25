@@ -18,5 +18,5 @@ Active display panes.
 | Member | Value | Description |
 |---|---|---|
 | `swDisplayPaneLifeCycleTab` | 1 |  |
-| `swDisplayPaneNone` | 0 | = Display pane is hidden |
+| `swDisplayPaneNone` | 0 | Display pane is hidden |
 | `swDisplayPaneTab` | 2 |  |

@@ -17,6 +17,6 @@ Structure system corner types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCorner_Complex` | 2 | = Three or more members intersect with several trim options |
-| `swCorner_Simple` | 0 | = Two members intersect with two trim options |
-| `swCorner_TwoMember` | 1 | = Two members intersect with three trim options |
+| `swCorner_Complex` | 2 | Three or more members intersect with several trim options |
+| `swCorner_Simple` | 0 | Two members intersect with two trim options |
+| `swCorner_TwoMember` | 1 | Two members intersect with three trim options |

@@ -17,5 +17,5 @@ Placements of the vertical dimensions created by ISketch::AutoDimension2 and IDr
 
 | Member | Value | Description |
 |---|---|---|
-| `swAutodimVerticalPlacementLeft` | -1 | = Place the vertical dimensions left of the sketch |
-| `swAutodimVerticalPlacementRight` | 1 | = Place the vertical dimensions right of the sketch |
+| `swAutodimVerticalPlacementLeft` | -1 | Place the vertical dimensions left of the sketch |
+| `swAutodimVerticalPlacementRight` | 1 | Place the vertical dimensions right of the sketch |

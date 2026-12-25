@@ -17,15 +17,15 @@ Insert assembly into part options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swInsertAssyCoordinateSystems` | 10 | or 0x10 |
-| `swInsertAssyCosmeticThreads` | 20 | or 0x20 |
-| `swInsertAssyCustomProperties` | 100 | or 0x100 |
-| `swInsertAssyGraphicsBodies` | 400 | or 0x400 |
-| `swInsertAssyHoleWizardData` | 200 | or 0x200 |
-| `swInsertAssyMaterials` | 2 | or 0x2 |
-| `swInsertAssyPartCutListProps` | 800 | or 0x800 |
-| `swInsertAssyRefAxes` | 8 | or 0x8 |
-| `swInsertAssyRefPlanes` | 4 | or 0x4 |
-| `swInsertAssySketches` | 80 | or 0x80 |
-| `swInsertAssySurfaceBodies` | 1 | or 0x1 |
-| `swInsertAssyVisualProperties` | 40 | or 0x40 |
+| `swInsertAssyCoordinateSystems` | 16 |  |
+| `swInsertAssyCosmeticThreads` | 32 |  |
+| `swInsertAssyCustomProperties` | 256 |  |
+| `swInsertAssyGraphicsBodies` | 1024 |  |
+| `swInsertAssyHoleWizardData` | 512 |  |
+| `swInsertAssyMaterials` | 2 |  |
+| `swInsertAssyPartCutListProps` | 2048 |  |
+| `swInsertAssyRefAxes` | 8 |  |
+| `swInsertAssyRefPlanes` | 4 |  |
+| `swInsertAssySketches` | 128 |  |
+| `swInsertAssySurfaceBodies` | 1 |  |
+| `swInsertAssyVisualProperties` | 64 |  |

@@ -17,6 +17,6 @@ Move/copy body transform types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swTransformType_None` | 0 | = No transform applied; all transform arguments ignored |
+| `swTransformType_None` | 0 | No transform applied; all transform arguments ignored |
 | `swTransformType_Rotation` | 2 |  |
 | `swTransformType_Translation` | 1 |  |

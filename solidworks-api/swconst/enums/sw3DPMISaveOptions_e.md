@@ -17,7 +17,7 @@ used_by: []
 
 | Member | Value | Description |
 |---|---|---|
-| `swAddReportToDesignBinder` | 1 | or 0x1 |
-| `swDimXpertData` | 4 | or 0x4 |
-| `swReferenceData` | 8 | or 0x8 |
-| `swViewReportOnSave` | 2 | or 0x2 |
+| `swAddReportToDesignBinder` | 1 |  |
+| `swDimXpertData` | 4 |  |
+| `swReferenceData` | 8 |  |
+| `swViewReportOnSave` | 2 |  |

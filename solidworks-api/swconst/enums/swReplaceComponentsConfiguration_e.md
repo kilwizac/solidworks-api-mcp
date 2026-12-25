@@ -17,5 +17,5 @@ Replace components configuration options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swReplaceComponentsConfiguration_ManuallySelect` | 1 | = Use the specified configuration |
-| `swReplaceComponentsConfiguration_MatchName` | 0 | = Let SOLIDWORKS attempt to match the configuration of the old components with a configuration in the replacement component |
+| `swReplaceComponentsConfiguration_ManuallySelect` | 1 | Use the specified configuration |
+| `swReplaceComponentsConfiguration_MatchName` | 0 | Let SOLIDWORKS attempt to match the configuration of the old components with a configuration in the replacement component |

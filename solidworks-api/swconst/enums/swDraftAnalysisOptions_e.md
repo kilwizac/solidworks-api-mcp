@@ -17,5 +17,5 @@ Draft analysis options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDraftAnalysisFindSteep` | 2 | or 0x2 |
-| `swDraftAnalysisFlipDir` | 1 | or 0x1 |
+| `swDraftAnalysisFindSteep` | 2 |  |
+| `swDraftAnalysisFlipDir` | 1 |  |

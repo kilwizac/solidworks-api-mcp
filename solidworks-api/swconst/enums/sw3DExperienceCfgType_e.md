@@ -17,6 +17,6 @@ Types of configurations viewed in SOLIDWORKS Design Augmented.
 
 | Member | Value | Description |
 |---|---|---|
-| `swNot3DExperienceType` | 0 | = Default SOLIDWORKS configuration |
-| `swPhysicalProduct` | 1 | = Family member |
-| `swRepresentation` | 2 | = Break views, section view, or other representation of the Physical Product |
+| `swNot3DExperienceType` | 0 | Default SOLIDWORKS configuration |
+| `swPhysicalProduct` | 1 | Family member |
+| `swRepresentation` | 2 | Break views, section view, or other representation of the Physical Product |

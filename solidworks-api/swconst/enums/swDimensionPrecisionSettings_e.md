@@ -17,6 +17,6 @@ Precision settings for dimensions.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDoNotChangePrecisionSetting` | -1 | = Used by IDisplayDimension::SetPrecision2 only |
-| `swPrecisionFollowsDocumentSetting` | -2 | = Precision equals the document default precision value |
-| `swTolerancePrecisionFollowsNominal` | -3 | = Tolerance precision equals the dimension precision value |
+| `swDoNotChangePrecisionSetting` | -1 | Used by IDisplayDimension::SetPrecision2 only |
+| `swPrecisionFollowsDocumentSetting` | -2 | Precision equals the document default precision value |
+| `swTolerancePrecisionFollowsNominal` | -3 | Tolerance precision equals the dimension precision value |

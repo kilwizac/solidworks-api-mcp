@@ -17,5 +17,5 @@ Edit balloon options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swEditBalloonOption_Replace` | 0 | = Replaces existing balloons |
-| `swEditBalloonOption_Resequence` | 1 | = Resequences existing balloons |
+| `swEditBalloonOption_Replace` | 0 | Replaces existing balloons |
+| `swEditBalloonOption_Resequence` | 1 | Resequences existing balloons |

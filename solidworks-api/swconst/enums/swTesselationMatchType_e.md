@@ -17,6 +17,6 @@ Tessellation match types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swTesselationMatchEdgeCurve` | 2 | = Clipping facet boundaries to model edge curves |
-| `swTesselationMatchFacetGeometry` | 1 | = Clipping facet boundaries to a common edge |
-| `swTesselationMatchFacetTopology` | 0 | = Matching facet vertices across a common edge |
+| `swTesselationMatchEdgeCurve` | 2 | Clipping facet boundaries to model edge curves |
+| `swTesselationMatchFacetGeometry` | 1 | Clipping facet boundaries to a common edge |
+| `swTesselationMatchFacetTopology` | 0 | Matching facet vertices across a common edge |

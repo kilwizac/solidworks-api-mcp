@@ -17,7 +17,7 @@ Layer override types. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swLayerOverrideColor` | 1 | or 0x1 |
-| `swLayerOverrideNone` | 0 | or 0x0 |
-| `swLayerOverrideStyle` | 2 | or 0x2 |
-| `swLayerOverrideWidth` | 4 | or 0x4 |
+| `swLayerOverrideColor` | 1 |  |
+| `swLayerOverrideNone` | 0 |  |
+| `swLayerOverrideStyle` | 2 |  |
+| `swLayerOverrideWidth` | 4 |  |

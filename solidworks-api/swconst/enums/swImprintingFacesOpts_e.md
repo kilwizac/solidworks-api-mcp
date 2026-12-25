@@ -17,6 +17,6 @@ Imprinting faces options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swImprintingFacesOnExtendFace` | 4 | or 0x4 |
-| `swImprintingFacesOnOverlapping` | 2 | or 0x2 |
-| `swImprintingFacesOnTool` | 1 | or 0x1 |
+| `swImprintingFacesOnExtendFace` | 4 |  |
+| `swImprintingFacesOnOverlapping` | 2 |  |
+| `swImprintingFacesOnTool` | 1 |  |

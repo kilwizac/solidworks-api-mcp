@@ -17,7 +17,7 @@ BOM table configuration anchor types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBOMConfigurationAnchor_BottomLeft` | 3 | = Lower-left corner |
-| `swBOMConfigurationAnchor_BottomRight` | 4 | = Lower-right corner |
-| `swBOMConfigurationAnchor_TopLeft` | 1 | = Upper-left corner |
-| `swBOMConfigurationAnchor_TopRight` | 2 | = Upper-right corner |
+| `swBOMConfigurationAnchor_BottomLeft` | 3 | Lower-left corner |
+| `swBOMConfigurationAnchor_BottomRight` | 4 | Lower-right corner |
+| `swBOMConfigurationAnchor_TopLeft` | 1 | Upper-left corner |
+| `swBOMConfigurationAnchor_TopRight` | 2 | Upper-right corner |

@@ -17,8 +17,8 @@ Options for repairing sketches. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swRepairSketchBreakIntersection` | 8 | = Break intersection |
-| `swRepairSketchCleanup` | 0 | = Clean up |
-| `swRepairSketchCloseGaps` | 4 | = Close gaps |
-| `swRepairSketchMergeSegment` | 2 | = Merge segment |
-| `swRepairSketchZeroSegment` | 1 | = Zero segment |
+| `swRepairSketchBreakIntersection` | 8 | Break intersection |
+| `swRepairSketchCleanup` | 0 | Clean up |
+| `swRepairSketchCloseGaps` | 4 | Close gaps |
+| `swRepairSketchMergeSegment` | 2 | Merge segment |
+| `swRepairSketchZeroSegment` | 1 | Zero segment |

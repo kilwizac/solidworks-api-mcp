@@ -17,7 +17,7 @@ Sheet metal feature data errors.
 
 | Member | Value | Description |
 |---|---|---|
-| `swSheetMetalModifierError_GaugeTablePathNotEmpty` | 5 | = ISheetMetalFeatureData::SetUseGaugeTable's GaugeTableFile parameter must be an empty string for derived sheet-metal features |
+| `swSheetMetalModifierError_GaugeTablePathNotEmpty` | 5 | ISheetMetalFeatureData::SetUseGaugeTable's GaugeTableFile parameter must be an empty string for derived sheet-metal features |
 | `swSheetMetalModifierError_InvalidProperty` | 3 |  |
 | `swSheetMetalModifierError_NoError` | 0 |  |
 | `swSheetMetalModifierError_NotEnabledOnTemplate` | 2 |  |

@@ -17,5 +17,5 @@ Library feature entity options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swLibFeatureData_FeatureRespect` | 0 | = Library feature |
-| `swLibFeatureData_PartRespect` | 1 | = Part |
+| `swLibFeatureData_FeatureRespect` | 0 | Library feature |
+| `swLibFeatureData_PartRespect` | 1 | Part |

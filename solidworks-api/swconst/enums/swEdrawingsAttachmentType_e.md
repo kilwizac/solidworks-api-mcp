@@ -19,5 +19,5 @@ Types of STEP file to create and attach when publishing configurations to eDrawi
 |---|---|---|
 | `swAP_203` | 1 |  |
 | `swAP_214` | 2 |  |
-| `swAP_242` | 3 | = SOLIDWORKS MBD license only; supports Product and Manufacturing Information |
+| `swAP_242` | 3 | SOLIDWORKS MBD license only; supports Product and Manufacturing Information |
 | `swAP_Unknown` | 0 |  |

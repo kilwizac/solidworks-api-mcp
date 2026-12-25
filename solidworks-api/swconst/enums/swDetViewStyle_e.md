@@ -17,8 +17,8 @@ Detail view styles.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDetViewBROKEN` | 1 | = Use broken detail view style |
-| `swDetViewCONNECTED` | 4 | = Use connected detail view style |
-| `swDetViewLEADER` | 2 | = Use leader detail view style |
-| `swDetViewNOLEADER` | 3 | = Use no leader detail view style |
-| `swDetViewSTANDARD` | 0 | = Use standard detail view style |
+| `swDetViewBROKEN` | 1 | Use broken detail view style |
+| `swDetViewCONNECTED` | 4 | Use connected detail view style |
+| `swDetViewLEADER` | 2 | Use leader detail view style |
+| `swDetViewNOLEADER` | 3 | Use no leader detail view style |
+| `swDetViewSTANDARD` | 0 | Use standard detail view style |

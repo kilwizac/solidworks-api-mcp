@@ -17,5 +17,5 @@ Animation direction of rotation
 
 | Member | Value | Description |
 |---|---|---|
-| `swRotationClockwise` | 0 | = Clockwise |
-| `swRotationCounterClockwise` | 1 | = Counter-clockwise |
+| `swRotationClockwise` | 0 | Clockwise |
+| `swRotationCounterClockwise` | 1 | Counter-clockwise |

@@ -17,8 +17,8 @@ DXF/DWG import methods.
 
 | Member | Value | Description |
 |---|---|---|
-| `swImportDxfDwg_DoNotImportSheet` | 0 | = Do not import this sheet (layout) |
-| `swImportDxfDwg_ImportToDrawing` | 1 | = Import this sheet (layout) to a sheet in a new drawing |
-| `swImportDxfDwg_ImportToExistingDrawing` | 3 | = Import this sheet (layout) into an existing drawing |
-| `swImportDxfDwg_ImportToExistingPart` | 4 | = Import this sheet (layout) into an existing part |
-| `swImportDxfDwg_ImportToPartSketch` | 2 | = Import this sheet (layout) into a sketch in a new part |
+| `swImportDxfDwg_DoNotImportSheet` | 0 | Do not import this sheet (layout) |
+| `swImportDxfDwg_ImportToDrawing` | 1 | Import this sheet (layout) to a sheet in a new drawing |
+| `swImportDxfDwg_ImportToExistingDrawing` | 3 | Import this sheet (layout) into an existing drawing |
+| `swImportDxfDwg_ImportToExistingPart` | 4 | Import this sheet (layout) into an existing part |
+| `swImportDxfDwg_ImportToPartSketch` | 2 | Import this sheet (layout) into a sketch in a new part |

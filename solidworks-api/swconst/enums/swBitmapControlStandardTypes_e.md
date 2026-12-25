@@ -17,4 +17,4 @@ Bitmap control standard types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBitmapControl_Volume` | 1 | = Gradient bitmap |
+| `swBitmapControl_Volume` | 1 | Gradient bitmap |

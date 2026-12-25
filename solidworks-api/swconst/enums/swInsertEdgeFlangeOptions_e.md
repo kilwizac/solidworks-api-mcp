@@ -17,11 +17,11 @@ Sheet metal edge flange options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swInsertEdgeFlangeDoOffset` | 4 | or 0x4 |
-| `swInsertEdgeFlangeFlipDir` | 2 | or 0x2 |
-| `swInsertEdgeFlangeReverseOffsetDir` | 8 | or 0x8 |
-| `swInsertEdgeFlangeTearClip` | 16 | or 0x10 |
-| `swInsertEdgeFlangeTrimSideBend` | 32 | or 0x20 |
-| `swInsertEdgeFlangeUseDefaultRadius` | 1 | or 0x1 |
-| `swInsertEdgeFlangeUseDefaultRelief` | 128 | or 0x80 |
-| `swInsertEdgeFlangeUseReliefRatio` | 64 | or 0x40 |
+| `swInsertEdgeFlangeDoOffset` | 4 |  |
+| `swInsertEdgeFlangeFlipDir` | 2 |  |
+| `swInsertEdgeFlangeReverseOffsetDir` | 8 |  |
+| `swInsertEdgeFlangeTearClip` | 16 |  |
+| `swInsertEdgeFlangeTrimSideBend` | 32 |  |
+| `swInsertEdgeFlangeUseDefaultRadius` | 1 |  |
+| `swInsertEdgeFlangeUseDefaultRelief` | 128 |  |
+| `swInsertEdgeFlangeUseReliefRatio` | 64 |  |

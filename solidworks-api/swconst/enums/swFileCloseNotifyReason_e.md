@@ -17,5 +17,5 @@ Reasons for the FileCloseNotify event.
 
 | Member | Value | Description |
 |---|---|---|
-| `swFileCloseNotifyReason_CloseForReload` | 1 | = ISldWorks::CloseAndReopen was called |
-| `swFileCloseNotifyReason_Unknown` | 0 | = unknown reason |
+| `swFileCloseNotifyReason_CloseForReload` | 1 | ISldWorks::CloseAndReopen was called |
+| `swFileCloseNotifyReason_Unknown` | 0 | unknown reason |

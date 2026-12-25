@@ -17,6 +17,6 @@ Types of bitmaps for error and trouble-shooting tips bubbles.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBitMapNone` | 0 | = None |
-| `swBitMapTreeError` | 2 | = FeatureManager design tree error bitmap |
-| `swBitMapUserDefined` | 1 | = User-defined bitmap |
+| `swBitMapNone` | 0 | None |
+| `swBitMapTreeError` | 2 | FeatureManager design tree error bitmap |
+| `swBitMapUserDefined` | 1 | User-defined bitmap |

@@ -17,6 +17,6 @@ Options for transferring the cut list when saving a weldment member, surface bod
 
 | Member | Value | Description |
 |---|---|---|
-| `swCutListTransferOptions_CutListProperties` | 2 | = Transfer to a cut list in the new part |
-| `swCutListTransferOptions_FileProperties` | 1 | = Transfer to file properties of the new part |
-| `swCutListTransferOptions_None` | 0 | = No transfer |
+| `swCutListTransferOptions_CutListProperties` | 2 | Transfer to a cut list in the new part |
+| `swCutListTransferOptions_FileProperties` | 1 | Transfer to file properties of the new part |
+| `swCutListTransferOptions_None` | 0 | No transfer |

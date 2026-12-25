@@ -21,6 +21,6 @@ Return values during the activation of a part.
 | `swEditPartCompMustBeResolved` | -4 |  |
 | `swEditPartCompMustBeSelected` | -3 |  |
 | `swEditPartCompMustHaveWriteAccess` | -5 |  |
-| `swEditPartCompNotPositioned` | 1 | or 0x1 |
+| `swEditPartCompNotPositioned` | 1 |  |
 | `swEditPartFailure` | -1 |  |
 | `swEditPartSuccessful` | 0 |  |

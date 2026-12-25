@@ -17,6 +17,6 @@ Window states.
 
 | Member | Value | Description |
 |---|---|---|
-| `swWindowMaximized` | 1 | = The window fills the whole client area |
-| `swWindowMinimized` | 2 | = The window is represented by an icon only |
-| `swWindowNormal` | 0 | = The window is displayed in its normal state |
+| `swWindowMaximized` | 1 | The window fills the whole client area |
+| `swWindowMinimized` | 2 | The window is represented by an icon only |
+| `swWindowNormal` | 0 | The window is displayed in its normal state |

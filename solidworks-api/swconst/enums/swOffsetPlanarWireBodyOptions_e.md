@@ -17,6 +17,6 @@ How to fill the gap between edges.
 
 | Member | Value | Description |
 |---|---|---|
-| `swOffsetPlanarWireBodyOptions_GapFillExtend` | 1 | = Fill with curve extension |
-| `swOffsetPlanarWireBodyOptions_GapFillRound` | 0 | = Fill with circular arc |
-| `swOffsetPlanarWireBodyOptions_GapFillTangent` | 2 | = Fill with tangent extension |
+| `swOffsetPlanarWireBodyOptions_GapFillExtend` | 1 | Fill with curve extension |
+| `swOffsetPlanarWireBodyOptions_GapFillRound` | 0 | Fill with circular arc |
+| `swOffsetPlanarWireBodyOptions_GapFillTangent` | 2 | Fill with tangent extension |

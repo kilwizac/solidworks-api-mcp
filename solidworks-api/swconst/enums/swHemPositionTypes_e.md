@@ -17,5 +17,5 @@ Hem position types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swHemPositionTypeInside` | 1 |  |
-| `swHemPositionTypeOutside` | 2 |  |
+| `swHemPositionTypeInside` | 0 | The help page says 1; the SOLIDWORKS type library defines 0. |
+| `swHemPositionTypeOutside` | 1 | The help page says 2; the SOLIDWORKS type library defines 1. |

@@ -17,5 +17,5 @@ Chain pattern options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swChainPatternDynamic` | 1 | = Calculates the mates between each pattern instance |
-| `swChainPatternStatic` | 0 | = Copies each pattern instance without creating mates |
+| `swChainPatternDynamic` | 1 | Calculates the mates between each pattern instance |
+| `swChainPatternStatic` | 0 | Copies each pattern instance without creating mates |

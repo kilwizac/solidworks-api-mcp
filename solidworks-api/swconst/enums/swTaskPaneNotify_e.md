@@ -17,7 +17,7 @@ Task Pane notifications.
 
 | Member | Value | Description |
 |---|---|---|
-| `swAppTaskPaneActivateNotify` | 1 | = ActivateNotify |
-| `swAppTaskPaneDeactivateNotify` | 2 | = DeactivateNotify |
-| `swAppTaskPaneDestroyNotify` | 3 | = DestroyNotify |
-| `swAppTaskPaneToolbarButtonClicked` | 4 | = ToolbarButtonClicked |
+| `swAppTaskPaneActivateNotify` | 1 | ActivateNotify |
+| `swAppTaskPaneDeactivateNotify` | 2 | DeactivateNotify |
+| `swAppTaskPaneDestroyNotify` | 3 | DestroyNotify |
+| `swAppTaskPaneToolbarButtonClicked` | 4 | ToolbarButtonClicked |

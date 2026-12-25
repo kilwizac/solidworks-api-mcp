@@ -17,6 +17,6 @@ Types of surface-cut errors.
 
 | Member | Value | Description |
 |---|---|---|
-| `swSurfaceCutFeatureError_BodiesNotSpecified` | 1 | = No bodies specified to cut |
-| `swSurfaceCutFeatureError_InvalidVariant` | 2 | = Array passed to IFeatureManager::InsertCutSurface must contain only body objects |
-| `swSurfaceCutFeatureError_NoError` | 0 | = No error |
+| `swSurfaceCutFeatureError_BodiesNotSpecified` | 1 | No bodies specified to cut |
+| `swSurfaceCutFeatureError_InvalidVariant` | 2 | Array passed to IFeatureManager::InsertCutSurface must contain only body objects |
+| `swSurfaceCutFeatureError_NoError` | 0 | No error |

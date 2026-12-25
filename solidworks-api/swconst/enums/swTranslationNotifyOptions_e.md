@@ -17,4 +17,4 @@ Translation notification options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swTranslationNotifySilentMode` | 1 | or 0x1 |
+| `swTranslationNotifySilentMode` | 1 |  |

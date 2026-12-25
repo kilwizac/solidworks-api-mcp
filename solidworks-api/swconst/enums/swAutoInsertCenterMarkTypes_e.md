@@ -17,6 +17,6 @@ Types for which to insert center marks. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swAutoInsertCenterMarkType_Fillets` | 0 | x2 or 2 |
-| `swAutoInsertCenterMarkType_Hole` | 0 | x1 or 1 |
-| `swAutoInsertCenterMarkType_Slots` | 0 | x4 or 4 |
+| `swAutoInsertCenterMarkType_Fillets` | 2 |  |
+| `swAutoInsertCenterMarkType_Hole` | 1 |  |
+| `swAutoInsertCenterMarkType_Slots` | 4 |  |

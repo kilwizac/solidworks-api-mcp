@@ -17,7 +17,7 @@ ProperyManager page control label styles. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPropMgrPageLabelStyle_CenterText` | 2 | or 0x2 |
-| `swPropMgrPageLabelStyle_LeftText` | 1 | or 0x1 |
-| `swPropMgrPageLabelStyle_RightText` | 4 | or 0x4 |
-| `swPropMgrPageLabelStyle_Sunken` | 8 | or 0x8 |
+| `swPropMgrPageLabelStyle_CenterText` | 2 |  |
+| `swPropMgrPageLabelStyle_LeftText` | 1 |  |
+| `swPropMgrPageLabelStyle_RightText` | 4 |  |
+| `swPropMgrPageLabelStyle_Sunken` | 8 |  |

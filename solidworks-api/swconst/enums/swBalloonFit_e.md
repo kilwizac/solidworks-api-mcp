@@ -22,5 +22,5 @@ Types of balloon and label location fits.
 | `swBF_3Chars` | 3 |  |
 | `swBF_4Chars` | 4 |  |
 | `swBF_5Chars` | 5 |  |
-| `swBF_Tightest` | 0 | ; Not available for a label location |
-| `swBF_UserDef` | 6 | ; Can use for label location selection Custom Size |
+| `swBF_Tightest` | 0 | Not available for a label location |
+| `swBF_UserDef` | 6 | Can use for label location selection Custom Size |

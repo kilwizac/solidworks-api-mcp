@@ -17,6 +17,6 @@ Rebuild options during document activation.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDontRebuildActiveDoc` | 1 | = do not rebuild the activated document |
-| `swRebuildActiveDoc` | 2 | = rebuild the activated document |
-| `swUserDecision` | 0 | = prompt the user whether to rebuild the activated document |
+| `swDontRebuildActiveDoc` | 1 | do not rebuild the activated document |
+| `swRebuildActiveDoc` | 2 | rebuild the activated document |
+| `swUserDecision` | 0 | prompt the user whether to rebuild the activated document |

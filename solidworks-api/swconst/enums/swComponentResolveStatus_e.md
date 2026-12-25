@@ -17,7 +17,7 @@ States for resolving components.
 
 | Member | Value | Description |
 |---|---|---|
-| `swResolveAbortedByUser` | 1 | = User aborted resolving the components |
-| `swResolveError` | 3 | = Not used |
-| `swResolveNotPerformed` | 2 | = Some of the components did not get resolved despite the user requesting it |
-| `swResolveOk` | 0 | = Components resolved okay |
+| `swResolveAbortedByUser` | 1 | User aborted resolving the components |
+| `swResolveError` | 3 | Not used |
+| `swResolveNotPerformed` | 2 | Some of the components did not get resolved despite the user requesting it |
+| `swResolveOk` | 0 | Components resolved okay |

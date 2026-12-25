@@ -17,8 +17,8 @@ Layer item types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swLayerItemsOption_Annotations` | 1 | or 0x1 |
-| `swLayerItemsOption_SketchBlockInstance` | 4 | or 0x4 |
-| `swLayerItemsOption_SketchHatch` | 10 | or 0x10 |
-| `swLayerItemsOption_SketchPoint` | 8 | or 0x8 |
-| `swLayerItemsOption_SketchSegments` | 2 | or 0x2 |
+| `swLayerItemsOption_Annotations` | 1 |  |
+| `swLayerItemsOption_SketchBlockInstance` | 4 |  |
+| `swLayerItemsOption_SketchHatch` | 16 |  |
+| `swLayerItemsOption_SketchPoint` | 8 |  |
+| `swLayerItemsOption_SketchSegments` | 2 |  |

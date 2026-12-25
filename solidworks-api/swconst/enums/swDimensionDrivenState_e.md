@@ -17,6 +17,6 @@ Driven or driving state of dimensions.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDimensionDriven` | 1 | = Dimension is a driven dimension |
-| `swDimensionDrivenUnknown` | 0 | = Driven or driving state is unknown |
-| `swDimensionDriving` | 2 | = Dimension is a driving dimension |
+| `swDimensionDriven` | 1 | Dimension is a driven dimension |
+| `swDimensionDrivenUnknown` | 0 | Driven or driving state is unknown |
+| `swDimensionDriving` | 2 | Dimension is a driving dimension |

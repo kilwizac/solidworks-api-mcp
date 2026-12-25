@@ -17,5 +17,5 @@ Placements for the horizontal dimensions created by ISketch::AutoDimension2 and 
 
 | Member | Value | Description |
 |---|---|---|
-| `swAutodimHorizontalPlacementAbove` | 1 | = Place the horizontal dimensions above the sketch. |
-| `swAutodimHorizontalPlacementBelow` | -1 | = Place the horizontal dimensions below the sketch. |
+| `swAutodimHorizontalPlacementAbove` | 1 | Place the horizontal dimensions above the sketch. |
+| `swAutodimHorizontalPlacementBelow` | -1 | Place the horizontal dimensions below the sketch. |

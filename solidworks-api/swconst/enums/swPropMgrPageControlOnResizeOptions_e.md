@@ -17,5 +17,5 @@ PropertyManager page control resize options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swControlOptionsOnResize_LockLeft` | 1 | or 0x1 |
-| `swControlOptionsOnResize_LockRight` | 2 | or 0x2 |
+| `swControlOptionsOnResize_LockLeft` | 1 |  |
+| `swControlOptionsOnResize_LockRight` | 2 |  |

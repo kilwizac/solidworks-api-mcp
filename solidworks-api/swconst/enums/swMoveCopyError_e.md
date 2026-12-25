@@ -17,6 +17,6 @@ Move/copy errors.
 
 | Member | Value | Description |
 |---|---|---|
-| `swMoveCopyErrorFail` | 2 | = Failed to create destination directories or copy operation failed possibly because you do not have proper permissions |
-| `swMoveCopyErrorNone` | 0 | = Successful |
-| `swMoveCopyErrorSourceDoesNotExist` | 1 | = Source file does not exist |
+| `swMoveCopyErrorFail` | 2 | Failed to create destination directories or copy operation failed possibly because you do not have proper permissions |
+| `swMoveCopyErrorNone` | 0 | Successful |
+| `swMoveCopyErrorSourceDoesNotExist` | 1 | Source file does not exist |

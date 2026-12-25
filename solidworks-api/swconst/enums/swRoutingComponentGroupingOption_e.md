@@ -17,7 +17,7 @@ Routing components grouping options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDisplayUnitsInBOM` | 4 | or 0x4 |
-| `swGroupPipesOrTubesWithTheSameDiameterAndSchedule` | 2 | or 0x2 |
-| `swRoutingGroupSpoolComponents` | 8 | or 0x8 |
-| `swShowOnlyRoutingComponentsInBOM` | 1 | or 0x1 |
+| `swDisplayUnitsInBOM` | 4 |  |
+| `swGroupPipesOrTubesWithTheSameDiameterAndSchedule` | 2 |  |
+| `swRoutingGroupSpoolComponents` | 8 |  |
+| `swShowOnlyRoutingComponentsInBOM` | 1 |  |

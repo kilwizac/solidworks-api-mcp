@@ -17,4 +17,4 @@ Options for showing PropertyManager pages. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPropertyManagerShowOptions_StackPage` | 1 | or 0x1 |
+| `swPropertyManagerShowOptions_StackPage` | 1 |  |

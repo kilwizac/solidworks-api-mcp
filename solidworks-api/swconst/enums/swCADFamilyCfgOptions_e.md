@@ -17,6 +17,6 @@ SOLIDWORKS Design Augmented family configuration options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCADFamilyCfgOption_DontActivate` | 0 | x4 or 4 |
-| `swCADFamilyCfgOption_SuppressNewComponents` | 0 | x2 or 2 |
-| `swCADFamilyCfgOption_SuppressNewFeatures` | 0 | x1 or 1 |
+| `swCADFamilyCfgOption_DontActivate` | 4 |  |
+| `swCADFamilyCfgOption_SuppressNewComponents` | 2 |  |
+| `swCADFamilyCfgOption_SuppressNewFeatures` | 1 |  |

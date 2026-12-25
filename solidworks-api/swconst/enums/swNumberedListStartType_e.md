@@ -19,4 +19,4 @@ Numbered list start types.
 |---|---|---|
 | `swStartNumberingFromBottom` | 1 |  |
 | `swStartNumberingFromTop` | 0 |  |
-| `swStartNumberingInvalid` | -1 | = Invalid |
+| `swStartNumberingInvalid` | -1 | Invalid |

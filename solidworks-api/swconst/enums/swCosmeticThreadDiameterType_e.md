@@ -17,6 +17,6 @@ Cosmetic thread diameter types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCosmeticThread_ConicalOffset` | 1 | = Conical hole |
-| `swCosmeticThread_MajorDiameter` | 2 | = Cut or hole |
-| `swCosmeticThread_MinorDiameter` | 3 | = Boss |
+| `swCosmeticThread_ConicalOffset` | 1 | Conical hole |
+| `swCosmeticThread_MajorDiameter` | 2 | Cut or hole |
+| `swCosmeticThread_MinorDiameter` | 3 | Boss |

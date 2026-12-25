@@ -17,8 +17,8 @@ Errors when cropping views.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCropViewErrors_CannotCropDetailOrBrokenView` | 2 | = Cannot crop detail or broken view |
-| `swCropViewErrors_CannotUnfoldView` | 3 | = Cannot unfold view |
-| `swCropViewErrors_IncorrectProfile` | 4 | = Bad spline |
+| `swCropViewErrors_CannotCropDetailOrBrokenView` | 2 | Cannot crop detail or broken view |
+| `swCropViewErrors_CannotUnfoldView` | 3 | Cannot unfold view |
+| `swCropViewErrors_IncorrectProfile` | 4 | Bad spline |
 | `swCropViewErrors_NoError` | 1 |  |
 | `swCropViewErrors_Unknown` | 0 |  |

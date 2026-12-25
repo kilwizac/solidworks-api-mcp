@@ -24,5 +24,5 @@ General Hole Wizard types.
 | `swWzdHole` | 2 |  |
 | `swWzdHoleSlot` | 8 |  |
 | `swWzdLegacy` | 5 |  |
-| `swWzdPipeTap` | 3 | = Tapered tap hole |
-| `swWzdTap` | 4 | = Pipe/straight tap hole |
+| `swWzdPipeTap` | 3 | Tapered tap hole |
+| `swWzdTap` | 4 | Pipe/straight tap hole |

@@ -17,15 +17,15 @@ Values for File, Save warnings that can be returned from the IModelDoc2 Save met
 
 | Member | Value | Description |
 |---|---|---|
-| `swFileSaveWarning_AnimatorCameraViews` | 128 | or 0x80 |
-| `swFileSaveWarning_AnimatorFeatureEdits` | 16 | or 0x10 |
-| `swFileSaveWarning_AnimatorLightEdits` | 64 | or 0x40 |
-| `swFileSaveWarning_AnimatorNeedToSolve` | 8 | or 0x8 |
-| `swFileSaveWarning_AnimatorSectionViews` | 256 | or 0x100 |
-| `swFileSaveWarning_EdrwingsBadSelection` | 32 | or 0x20 |
-| `swFileSaveWarning_MissingOLEObjects` | 512 | or 0x200 |
-| `swFileSaveWarning_NeedsRebuild` | 2 | or 0x2 |
-| `swFileSaveWarning_OpenedViewOnly` | 1024 | or 0x400 |
-| `swFileSaveWarning_RebuildError` | 1 | or 0x1 |
-| `swFileSaveWarning_ViewsNeedUpdate` | 4 | or 0x4 |
-| `swFileSaveWarning_XmlInvalid` | 2048 | or 0x800 |
+| `swFileSaveWarning_AnimatorCameraViews` | 128 |  |
+| `swFileSaveWarning_AnimatorFeatureEdits` | 16 |  |
+| `swFileSaveWarning_AnimatorLightEdits` | 64 |  |
+| `swFileSaveWarning_AnimatorNeedToSolve` | 8 |  |
+| `swFileSaveWarning_AnimatorSectionViews` | 256 |  |
+| `swFileSaveWarning_EdrwingsBadSelection` | 32 |  |
+| `swFileSaveWarning_MissingOLEObjects` | 512 |  |
+| `swFileSaveWarning_NeedsRebuild` | 2 |  |
+| `swFileSaveWarning_OpenedViewOnly` | 1024 |  |
+| `swFileSaveWarning_RebuildError` | 1 |  |
+| `swFileSaveWarning_ViewsNeedUpdate` | 4 |  |
+| `swFileSaveWarning_XmlInvalid` | 2048 |  |

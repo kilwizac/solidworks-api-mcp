@@ -21,4 +21,4 @@ User progress errors.
 | `swUpdateProgressError_OutOfBounds` | 3 |  |
 | `swUpdateProgressError_Success` | 1 |  |
 | `swUpdateProgressError_UnknownError` | 0 |  |
-| `swUpdateProgressError_UserCancel` | 2 | = User pressed the Esc key to cancel the progress indicator |
+| `swUpdateProgressError_UserCancel` | 2 | User pressed the Esc key to cancel the progress indicator |

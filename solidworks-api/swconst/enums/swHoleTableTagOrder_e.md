@@ -17,6 +17,6 @@ Method by which to assign tag numbers to holes of the same size.
 
 | Member | Value | Description |
 |---|---|---|
-| `swHoleTableTagOrder_Radial` | 3 | = Number holes in order of increasing radial angle from the table view origin, starting at -180 degrees in a counterclockwise direction |
-| `swHoleTableTagOrder_ReduceToolPath` | 2 | = Number holes in next nearest order, starting at the table view origin |
-| `swHoleTableTagOrder_XY` | 1 | = Number holes in order of their XLoc and YLoc |
+| `swHoleTableTagOrder_Radial` | 3 | Number holes in order of increasing radial angle from the table view origin, starting at -180 degrees in a counterclockwise direction |
+| `swHoleTableTagOrder_ReduceToolPath` | 2 | Number holes in next nearest order, starting at the table view origin |
+| `swHoleTableTagOrder_XY` | 1 | Number holes in order of their XLoc and YLoc |

@@ -17,5 +17,5 @@ Pattern layout spacing types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPatternLayoutInstances` | 1 | = Specify number of instances per loop or side of the pattern layout |
-| `swPatternLayoutTargetSpacing` | 0 | = Specify distance between pattern instance centers |
+| `swPatternLayoutInstances` | 1 | Specify number of instances per loop or side of the pattern layout |
+| `swPatternLayoutTargetSpacing` | 0 | Specify distance between pattern instance centers |

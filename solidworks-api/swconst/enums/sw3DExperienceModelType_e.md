@@ -19,5 +19,5 @@ Types of 3DEXPERIENCE component icons.
 |---|---|---|
 | `sw3DExperienceModelType_3DExperience` | 2 |  |
 | `sw3DExperienceModelType_PartSupply` | 1 |  |
-| `sw3DExperienceModelType_Standard` | 0 | = SOLIDWORKS Desktop component icon |
+| `sw3DExperienceModelType_Standard` | 0 | SOLIDWORKS Desktop component icon |
 | `sw3DExperienceModelType_xCad` | 3 |  |

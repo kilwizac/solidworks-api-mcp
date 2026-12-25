@@ -17,6 +17,6 @@ User response controls for user notifications.
 
 | Member | Value | Description |
 |---|---|---|
-| `swUserNotificationResponseType_Button` | 1 | = Button control |
-| `swUserNotificationResponseType_Link` | 2 | = Command link control |
-| `swUserNotificationResponseType_None` | 0 | = No control |
+| `swUserNotificationResponseType_Button` | 1 | Button control |
+| `swUserNotificationResponseType_Link` | 2 | Command link control |
+| `swUserNotificationResponseType_None` | 0 | No control |

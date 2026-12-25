@@ -17,8 +17,8 @@ Property sheet notifications.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPropertySheetCreateControlNotify` | 5 | = CreateControlNotify |
-| `swPropertySheetDestroyNotify` | 1 | = DestroyNotify |
-| `swPropertySheetHelpNotify` | 2 | = HelpNotify |
-| `swPropertySheetOnCancelNotify` | 4 | = OnCancelNotify |
-| `swPropertySheetOnOKNotify` | 3 | = OnOKNotify |
+| `swPropertySheetCreateControlNotify` | 5 | CreateControlNotify |
+| `swPropertySheetDestroyNotify` | 1 | DestroyNotify |
+| `swPropertySheetHelpNotify` | 2 | HelpNotify |
+| `swPropertySheetOnCancelNotify` | 4 | OnCancelNotify |
+| `swPropertySheetOnOKNotify` | 3 | OnOKNotify |

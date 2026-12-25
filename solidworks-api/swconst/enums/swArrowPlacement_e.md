@@ -17,6 +17,6 @@ Smart arrow placement.
 
 | Member | Value | Description |
 |---|---|---|
-| `swArrowPlacementLegacy` | 0 | = Vary Smart arrow placement as in SOLIDWORKS 2012 and earlier (see Remarks ) |
+| `swArrowPlacementLegacy` | 0 | Vary Smart arrow placement as in SOLIDWORKS 2012 and earlier (see Remarks ) |
 | `swArrowPlacementSmartArrowFollowText` | 1 |  |
 | `swArrowPlacementSmartArrowRemainAttachedToArc` | 2 |  |

@@ -17,6 +17,6 @@ Toolbox part types. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swNotAToolboxPart` | 0 | x0 = Not a Toolbox part |
-| `swToolboxCopiedPart` | 0 | x2 = Copied part |
-| `swToolboxStandardPart` | 0 | x1 = Standard part |
+| `swNotAToolboxPart` | 0 | Not a Toolbox part |
+| `swToolboxCopiedPart` | 2 | Copied part |
+| `swToolboxStandardPart` | 1 | Standard part |

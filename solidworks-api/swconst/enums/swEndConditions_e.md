@@ -26,5 +26,5 @@ End conditions for creation of a variety of features.
 | `swEndCondUpToBody` | 7 |  |
 | `swEndCondUpToNext` | 11 |  |
 | `swEndCondUpToSelection` | 10 |  |
-| `swEndCondUpToSurface` | 4 | = Do not use; superseded by swEndCondUpToSelection |
-| `swEndCondUpToVertex` | 3 | = Do not use; superseded by swEndCondUpToSelection |
+| `swEndCondUpToSurface` | 4 | Do not use; superseded by swEndCondUpToSelection |
+| `swEndCondUpToVertex` | 3 | Do not use; superseded by swEndCondUpToSelection |

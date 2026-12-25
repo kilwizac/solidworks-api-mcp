@@ -17,7 +17,7 @@ Ray-trace render quality.
 
 | Member | Value | Description |
 |---|---|---|
-| `swRenderQuality_Best` | 2 | = Best |
-| `swRenderQuality_Better` | 1 | = Better |
-| `swRenderQuality_Good` | 0 | = Good |
-| `swRenderQuality_Maximum` | 3 | = Maximum |
+| `swRenderQuality_Best` | 2 | Best |
+| `swRenderQuality_Better` | 1 | Better |
+| `swRenderQuality_Good` | 0 | Good |
+| `swRenderQuality_Maximum` | 3 | Maximum |

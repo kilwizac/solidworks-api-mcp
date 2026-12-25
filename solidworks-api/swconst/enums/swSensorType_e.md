@@ -17,8 +17,8 @@ Types of sensor.
 
 | Member | Value | Description |
 |---|---|---|
-| `swSensorDimension` | 2 | = Measurement (dimension) sensor |
-| `swSensorInterfaceDetection` | 3 | = Interference detection sensor; Obsolete |
-| `swSensorMassProperty` | 1 | = Obsolete |
-| `swSensorProximity` | 5 | = Obsolete |
-| `swSensorSimulation` | 0 | = Obsolete |
+| `swSensorDimension` | 2 | Measurement (dimension) sensor |
+| `swSensorInterfaceDetection` | 3 | Interference detection sensor; Obsolete |
+| `swSensorMassProperty` | 1 | Obsolete |
+| `swSensorProximity` | 5 | Obsolete |
+| `swSensorSimulation` | 0 | Obsolete |

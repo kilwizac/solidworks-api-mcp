@@ -18,5 +18,5 @@ Errors when saving files in SOLIDWORKS Design Augmented.
 | Member | Value | Description |
 |---|---|---|
 | `swFileSaveTo3DExperienceError_swConnectedIsOffline` | 2 |  |
-| `swFileSaveTo3DExperienceError_swFileAlreadyExists` | 3 | = File already in cache folder |
+| `swFileSaveTo3DExperienceError_swFileAlreadyExists` | 3 | File already in cache folder |
 | `swFileSaveTo3DExperienceError_swGenericError` | 1 |  |

@@ -17,5 +17,5 @@ Variable radius fillet transition options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swSmoothTransition` | 0 | = Fillet changes smoothly from one radius to another when matching a fillet edge to an adjacent face |
-| `swStraightTransition` | 1 | = Fillet changes from one radius to another linearly without matching edge tangency with an adjacent fillet |
+| `swSmoothTransition` | 0 | Fillet changes smoothly from one radius to another when matching a fillet edge to an adjacent face |
+| `swStraightTransition` | 1 | Fillet changes from one radius to another linearly without matching edge tangency with an adjacent fillet |

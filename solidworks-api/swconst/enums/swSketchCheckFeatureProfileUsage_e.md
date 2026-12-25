@@ -40,4 +40,4 @@ Types of features to check to see if this sketch is valid for use in creating th
 | `swSketchCheckFeature_SURFACESWEEPSECTION` | 16 |  |
 | `swSketchCheckFeature_SWEEPPATHORGUIDE` | 17 |  |
 | `swSketchCheckFeature_SWEEPSECTION` | 15 |  |
-| `swSketchCheckFeature_UNSET` | 0 | = Check for things that are wrong in any feature usage |
+| `swSketchCheckFeature_UNSET` | 0 | Check for things that are wrong in any feature usage |

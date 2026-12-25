@@ -30,4 +30,4 @@ Units of measure for Product and Manufacturing Information purposes.
 | `swPMIUnit_NANOMETER` | 10 |  |
 | `swPMIUnit_None` | 0 |  |
 | `swPMIUnit_RADIAN` | 13 |  |
-| `swPMIUnit_UIN` | 11 | = Microinch |
+| `swPMIUnit_UIN` | 11 | Microinch |

@@ -22,4 +22,4 @@ Boundary behaviors at the start and end of UV parameter ranges.
 | `swBoundType_Infinite` | 13733 |  |
 | `swBoundType_NotExtendable` | 13735 |  |
 | `swBoundType_Periodic` | 13701 |  |
-| `swBoundType_PeriodicNotDifferentiable` | 13736 | = Not continuously differentiable across the boundary. |
+| `swBoundType_PeriodicNotDifferentiable` | 13736 | Not continuously differentiable across the boundary. |

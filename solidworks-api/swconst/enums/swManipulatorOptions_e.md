@@ -17,5 +17,5 @@ Manipulator options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swManipulatorOpts_Default` | 0 | or 0x0; Manipulators created using the SOLIDWORKS API are deleted when a component is modified or deleted in the context of an assembly NOTE: This is the default behavior. |
-| `swManipulatorOpts_KeepAfterComponentModify` | 1 | or 0x1; Manipulators are not deleted when a component is modified or deleted in the context of an assembly |
+| `swManipulatorOpts_Default` | 0 | Manipulators created using the SOLIDWORKS API are deleted when a component is modified or deleted in the context of an assembly NOTE: This is the default behavior. |
+| `swManipulatorOpts_KeepAfterComponentModify` | 1 | Manipulators are not deleted when a component is modified or deleted in the context of an assembly |

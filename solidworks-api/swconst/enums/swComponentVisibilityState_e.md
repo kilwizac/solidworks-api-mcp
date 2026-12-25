@@ -17,6 +17,6 @@ States for component visibility.
 
 | Member | Value | Description |
 |---|---|---|
-| `swComponentHidden` | 0 | = Component is hidden in the assembly |
-| `swComponentUnknown` | -1 | = Component is unknown |
-| `swComponentVisible` | 1 | = Component is visible in the assembly |
+| `swComponentHidden` | 0 | Component is hidden in the assembly |
+| `swComponentUnknown` | -1 | Component is unknown |
+| `swComponentVisible` | 1 | Component is visible in the assembly |

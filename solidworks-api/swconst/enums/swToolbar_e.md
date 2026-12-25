@@ -56,7 +56,7 @@ Toolbar identifiers.
 | `swStandardViewsToolbar` | 16 |  |
 | `swSurfacesToolbar` | 21 |  |
 | `swTableToolbar` | 34 |  |
-| `swTaskPaneToolbar` | 30 | ; call ISldWorks::SetToolbarVisibility to show or hide the SOLIDWORKS Task Pane |
+| `swTaskPaneToolbar` | 30 | call ISldWorks::SetToolbarVisibility to show or hide the SOLIDWORKS Task Pane |
 | `swTolXpertToolbar` | 33 |  |
 | `swToolsToolbar` | 17 |  |
 | `swViewToolbar` | 3 |  |

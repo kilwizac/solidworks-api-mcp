@@ -17,7 +17,7 @@ IGES systems.
 
 | Member | Value | Description |
 |---|---|---|
-| `swIGES_ALIAS` | 10 | = Apply transform directly to the geometry of each compone |
+| `swIGES_ALIAS` | 10 | Apply transform directly to the geometry of each compone |
 | `swIGES_ALPHACAM` | 8 |  |
 | `swIGES_ANSYS` | 2 |  |
 | `swIGES_COSMOS` | 3 |  |

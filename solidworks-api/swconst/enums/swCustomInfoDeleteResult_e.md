@@ -18,5 +18,5 @@ Result codes when deleting custom properties.
 | Member | Value | Description |
 |---|---|---|
 | `swCustomInfoDeleteResult_LinkedProp` | 2 |  |
-| `swCustomInfoDeleteResult_NotPresent` | 1 | = Custom property does not exist |
-| `swCustomInfoDeleteResult_OK` | 0 | = Success |
+| `swCustomInfoDeleteResult_NotPresent` | 1 | Custom property does not exist |
+| `swCustomInfoDeleteResult_OK` | 0 | Success |

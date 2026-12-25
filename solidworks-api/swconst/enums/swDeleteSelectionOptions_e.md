@@ -17,6 +17,6 @@ Options for deleting features. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDelete_Absorbed` | 2 | or 0x2 |
-| `swDelete_Advanced` | 4 | or 0x4 |
-| `swDelete_Children` | 1 | or 0x1 |
+| `swDelete_Absorbed` | 2 |  |
+| `swDelete_Advanced` | 4 |  |
+| `swDelete_Children` | 1 |  |

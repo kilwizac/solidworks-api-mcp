@@ -17,5 +17,5 @@ Options for letter layouts in drawing sheet zones.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDrawingSheetsZonesLetterLayout_Column` | 1 | = Letters appear in columns from the origin and numbers appear in rows |
-| `swDrawingSheetsZonesLetterLayout_Row` | 0 | = Letters appear in rows from the origin and numbers appear in columns |
+| `swDrawingSheetsZonesLetterLayout_Column` | 0 | Letters appear in columns from the origin and numbers appear in rows. The help page says 1; the SOLIDWORKS type library defines 0. |
+| `swDrawingSheetsZonesLetterLayout_Row` | 1 | Letters appear in rows from the origin and numbers appear in columns. The help page says 0; the SOLIDWORKS type library defines 1. |

@@ -17,5 +17,5 @@ Type of body.
 
 | Member | Value | Description |
 |---|---|---|
-| `swNormalBody_e` | 1 | = Normal body |
-| `swUserBody_e` | 0 | = User body |
+| `swNormalBody_e` | 1 | Normal body |
+| `swUserBody_e` | 0 | User body |

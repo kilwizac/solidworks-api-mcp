@@ -17,6 +17,6 @@ Sunlight information.
 
 | Member | Value | Description |
 |---|---|---|
-| `swSunlight_LengthOfDay` | 3 | ; Minutes of sunlight in a day |
-| `swSunlight_Sunrise` | 1 | ; Hours from midnight to sunrise |
-| `swSunlight_Sunset` | 2 | ; Hours from midnight to sunset |
+| `swSunlight_LengthOfDay` | 3 | Minutes of sunlight in a day |
+| `swSunlight_Sunrise` | 1 | Hours from midnight to sunrise |
+| `swSunlight_Sunset` | 2 | Hours from midnight to sunset |

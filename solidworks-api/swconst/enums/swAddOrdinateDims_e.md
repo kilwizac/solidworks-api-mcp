@@ -17,7 +17,7 @@ Types of ordinate dimensions.
 
 | Member | Value | Description |
 |---|---|---|
-| `swAngularOrdinate` | 4 | = Angular ordinate dimension |
-| `swHorizontalOrdinate` | 3 | = Horizontal ordinate dimension |
-| `swOrdinate` | 1 | = Type of ordinate dimension (horizontal or vertical) is defined by the orientation of the selected points |
-| `swVerticalOrdinate` | 2 | = Vertical ordinate dimension |
+| `swAngularOrdinate` | 4 | Angular ordinate dimension |
+| `swHorizontalOrdinate` | 3 | Horizontal ordinate dimension |
+| `swOrdinate` | 1 | Type of ordinate dimension (horizontal or vertical) is defined by the orientation of the selected points |
+| `swVerticalOrdinate` | 2 | Vertical ordinate dimension |

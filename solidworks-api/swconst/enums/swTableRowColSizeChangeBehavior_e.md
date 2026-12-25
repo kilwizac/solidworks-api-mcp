@@ -17,6 +17,6 @@ Values indicate how the size of the rest of the table should behave when a heigh
 
 | Member | Value | Description |
 |---|---|---|
-| `swTableRowColChange_AbsorbedByNext` | 1 | = The next row or column must absorb the change in size so that the entire table size remains the same |
-| `swTableRowColChange_AbsorbedByPrevious` | 2 | = The next row or column must absorb the change in size so that the entire table size remains the same |
-| `swTableRowColChange_TableSizeCanChange` | 0 | = The remaining rows or columns can shift, so that the entire table width or height changes |
+| `swTableRowColChange_AbsorbedByNext` | 1 | The next row or column must absorb the change in size so that the entire table size remains the same |
+| `swTableRowColChange_AbsorbedByPrevious` | 2 | The next row or column must absorb the change in size so that the entire table size remains the same |
+| `swTableRowColChange_TableSizeCanChange` | 0 | The remaining rows or columns can shift, so that the entire table width or height changes |

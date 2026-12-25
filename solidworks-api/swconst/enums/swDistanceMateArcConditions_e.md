@@ -17,7 +17,7 @@ Arc conditions for cylindrical distance mates.
 
 | Member | Value | Description |
 |---|---|---|
-| `swArcCondition_Center` | 1 | ; Cylindrical axis |
-| `swArcCondition_Maximum` | 3 | ; Furthest arc |
-| `swArcCondition_Minimum` | 2 | ; Nearest arc |
+| `swArcCondition_Center` | 1 | Cylindrical axis |
+| `swArcCondition_Maximum` | 3 | Furthest arc |
+| `swArcCondition_Minimum` | 2 | Nearest arc |
 | `swArcCondition_NotSet` | 0 |  |

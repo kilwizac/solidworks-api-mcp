@@ -17,6 +17,6 @@ PropertyManager page list box styles. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPropMgrPageListBoxStyle_MultipleItemSelect` | 4 | or 0x4; Enable multi-select style listbox |
-| `swPropMgrPageListBoxStyle_NoIntegralHeight` | 2 | or 0x2 |
-| `swPropMgrPageListBoxStyle_Sorted` | 1 | or 0x1; Sort the list in alphabetically |
+| `swPropMgrPageListBoxStyle_MultipleItemSelect` | 4 | Enable multi-select style listbox |
+| `swPropMgrPageListBoxStyle_NoIntegralHeight` | 2 |  |
+| `swPropMgrPageListBoxStyle_Sorted` | 1 | Sort the list in alphabetically |

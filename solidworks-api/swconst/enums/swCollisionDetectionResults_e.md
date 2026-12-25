@@ -18,5 +18,5 @@ Collision detection results.
 | Member | Value | Description |
 |---|---|---|
 | `swCollisionDetectionResult_CollisionDetected` | 1 |  |
-| `swCollisionDetectionResult_FailedNotEnoughGroups` | -1 | = You must define more than one collision group containing two or more unsuppressed components in different collision groups |
+| `swCollisionDetectionResult_FailedNotEnoughGroups` | -1 | You must define more than one collision group containing two or more unsuppressed components in different collision groups |
 | `swCollisionDetectionResult_NoCollision` | 0 |  |

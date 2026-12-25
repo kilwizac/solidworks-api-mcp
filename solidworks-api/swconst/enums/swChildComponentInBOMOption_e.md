@@ -17,6 +17,6 @@ Child component display options in Bills of Materials (BOM) for assemblies and f
 
 | Member | Value | Description |
 |---|---|---|
-| `swChildComponent_Hide` | 1 | = Child components might be listed individually, depending on the properties that you selected when you created the BOM |
-| `swChildComponent_Promote` | 3 | = The model's configuration dissolves when it appears in a BOM; all of its child components are promoted one level |
-| `swChildComponent_Show` | 2 | = Child components appear as single items in the BOM |
+| `swChildComponent_Hide` | 1 | Child components might be listed individually, depending on the properties that you selected when you created the BOM |
+| `swChildComponent_Promote` | 3 | The model's configuration dissolves when it appears in a BOM; all of its child components are promoted one level |
+| `swChildComponent_Show` | 2 | Child components appear as single items in the BOM |

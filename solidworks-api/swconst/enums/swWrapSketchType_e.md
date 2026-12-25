@@ -17,6 +17,6 @@ Wrap sketch types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swWrapSketchType_Emboss` | 0 | = Emboss creates a raised feature on the selected face or faces |
-| `swWrapSketchType_Engrave` | 1 | = Engrave, which appears as Deboss in the user interface, creates an indented feature on the selected face or faces |
-| `swWrapSketchType_Scribe` | 2 | = Scribe creates an imprint of the sketch contours on the selected face or faces |
+| `swWrapSketchType_Emboss` | 0 | Emboss creates a raised feature on the selected face or faces |
+| `swWrapSketchType_Engrave` | 1 | Engrave, which appears as Deboss in the user interface, creates an indented feature on the selected face or faces |
+| `swWrapSketchType_Scribe` | 2 | Scribe creates an imprint of the sketch contours on the selected face or faces |

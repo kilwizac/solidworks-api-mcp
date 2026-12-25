@@ -17,7 +17,7 @@ PMI datum target symbol styles.
 
 | Member | Value | Description |
 |---|---|---|
-| `swPMIDatumTargetSymbolStyle_AreaOutside` | 3 | = Area size appears outside of the target symbol |
+| `swPMIDatumTargetSymbolStyle_AreaOutside` | 3 | Area size appears outside of the target symbol |
 | `swPMIDatumTargetSymbolStyle_None` | 0 |  |
-| `swPMIDatumTargetSymbolStyle_Symbol` | 2 | = Area size appears in the top half of the target symbol |
+| `swPMIDatumTargetSymbolStyle_Symbol` | 2 | Area size appears in the top half of the target symbol |
 | `swPMIDatumTargetSymbolStyle_Unknown` | 1 |  |

@@ -21,12 +21,12 @@ Bend types.
 | `swEdgeFlangeBend` | 8 |  |
 | `swFlat3dBend` | 6 |  |
 | `swFlatBend` | 2 |  |
-| `swFreeFormBend` | 10 | = Obsolete |
+| `swFreeFormBend` | 10 | Obsolete |
 | `swHemBend` | 9 |  |
 | `swLoftedBend` | 12 |  |
 | `swMirrorBend` | 7 |  |
 | `swMiterBend` | 5 |  |
 | `swNoneBend` | 3 |  |
 | `swRoundBend` | 1 |  |
-| `swRuledBend` | 11 | = Obsolete |
+| `swRuledBend` | 11 | Obsolete |
 | `swSharpBend` | 0 |  |

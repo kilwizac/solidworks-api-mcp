@@ -17,5 +17,5 @@ Types of break corners.
 
 | Member | Value | Description |
 |---|---|---|
-| `swBreakCornerTypeChamfer` | 2 |  |
-| `swBreakCornerTypeFillet` | 1 |  |
+| `swBreakCornerTypeChamfer` | 1 | The help page says 2; the SOLIDWORKS type library defines 1. |
+| `swBreakCornerTypeFillet` | 0 | The help page says 1; the SOLIDWORKS type library defines 0. |

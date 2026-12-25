@@ -17,5 +17,5 @@ Arc length dimension leader styles.
 
 | Member | Value | Description |
 |---|---|---|
-| `swArcLengthLeaderParallel` | 1 | = Leaders are parallel to each other |
-| `swArcLengthLeaderRadial` | 2 | = Leaders are radial from the arc center point |
+| `swArcLengthLeaderParallel` | 1 | Leaders are parallel to each other |
+| `swArcLengthLeaderRadial` | 2 | Leaders are radial from the arc center point |

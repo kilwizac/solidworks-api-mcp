@@ -17,6 +17,6 @@ CommandManager tab button text display. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCommandTabButton_NoText` | 1 | or 0x1 |
-| `swCommandTabButton_TextBelow` | 2 | or 0x2 |
-| `swCommandTabButton_TextHorizontal` | 4 | or 0x4 |
+| `swCommandTabButton_NoText` | 1 |  |
+| `swCommandTabButton_TextBelow` | 2 |  |
+| `swCommandTabButton_TextHorizontal` | 4 |  |

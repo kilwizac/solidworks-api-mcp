@@ -19,8 +19,8 @@ Document types.
 |---|---|---|
 | `swDocASSEMBLY` | 2 |  |
 | `swDocDRAWING` | 3 |  |
-| `swDocIMPORTED_ASSEMBLY` | 7 | ; Multi-CAD |
-| `swDocIMPORTED_PART` | 6 | ; Multi-CAD |
+| `swDocIMPORTED_ASSEMBLY` | 7 | Multi-CAD |
+| `swDocIMPORTED_PART` | 6 | Multi-CAD |
 | `swDocLAYOUT` | 5 |  |
 | `swDocNONE` | 0 |  |
 | `swDocPART` | 1 |  |

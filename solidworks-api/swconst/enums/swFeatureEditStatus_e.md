@@ -17,6 +17,6 @@ Editing status of feature. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swFeature_Editable` | 0 | or 0x0; Feature can be edited |
-| `swFeature_NonEditable` | 1 | or 0x1; Feature cannot be edited |
-| `swFeature_UnderEditing` | 2 | or 0x2; If the feature is a sketch, then the sketch is already being edited |
+| `swFeature_Editable` | 0 | Feature can be edited |
+| `swFeature_NonEditable` | 1 | Feature cannot be edited |
+| `swFeature_UnderEditing` | 2 | If the feature is a sketch, then the sketch is already being edited |

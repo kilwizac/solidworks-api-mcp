@@ -17,5 +17,5 @@ Renderer type.
 
 | Member | Value | Description |
 |---|---|---|
-| `swRendererType_Photoworks_Buffer` | 1 | = Valid in documents created in SOLIDWORKS 2010 and earlier |
+| `swRendererType_Photoworks_Buffer` | 1 | Valid in documents created in SOLIDWORKS 2010 and earlier |
 | `swRendererType_Solidworks_Screen` | 0 |  |

@@ -17,10 +17,10 @@ Message box results.
 
 | Member | Value | Description |
 |---|---|---|
-| `swMbHitAbort` | 1 | = Abort was clicked |
-| `swMbHitCancel` | 7 | = Cancel was clicked |
-| `swMbHitIgnore` | 2 | = Ignore was clicked |
-| `swMbHitNo` | 3 | = No was clicked |
-| `swMbHitOk` | 4 | = OK was clicked |
-| `swMbHitRetry` | 5 | = Retry was clicked |
-| `swMbHitYes` | 6 | = Yes was clicked |
+| `swMbHitAbort` | 1 | Abort was clicked |
+| `swMbHitCancel` | 7 | Cancel was clicked |
+| `swMbHitIgnore` | 2 | Ignore was clicked |
+| `swMbHitNo` | 3 | No was clicked |
+| `swMbHitOk` | 4 | OK was clicked |
+| `swMbHitRetry` | 5 | Retry was clicked |
+| `swMbHitYes` | 6 | Yes was clicked |

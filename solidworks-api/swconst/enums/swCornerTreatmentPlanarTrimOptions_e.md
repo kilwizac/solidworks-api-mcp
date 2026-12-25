@@ -17,5 +17,5 @@ Structure system corner treatment planar trim options.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCornerTreatmentPlanarTrim_FirstContact` | 0 | = Trims the member when it first comes into contact with adjacent faces |
-| `swCornerTreatmentPlanarTrim_FullContact` | 1 | = Trims the member flush with adjacent faces |
+| `swCornerTreatmentPlanarTrim_FirstContact` | 0 | Trims the member when it first comes into contact with adjacent faces |
+| `swCornerTreatmentPlanarTrim_FullContact` | 1 | Trims the member flush with adjacent faces |

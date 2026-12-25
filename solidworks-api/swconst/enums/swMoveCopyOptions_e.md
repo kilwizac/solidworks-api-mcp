@@ -17,5 +17,5 @@ Move/copy options. Bitmask.
 
 | Member | Value | Description |
 |---|---|---|
-| `swMoveCopyOptionsCreateNewFolder` | 2 | or 0x2 |
-| `swMoveCopyOptionsOverwriteExistingDocs` | 1 | or 0x1 |
+| `swMoveCopyOptionsCreateNewFolder` | 2 |  |
+| `swMoveCopyOptionsOverwriteExistingDocs` | 1 |  |

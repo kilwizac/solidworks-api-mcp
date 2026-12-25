@@ -17,5 +17,5 @@ Options for when destroying model views.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDestroyNotifyDestroy` | 0 | = View is being destroyed |
-| `swDestroyNotifyHidden` | 1 | = View is being hidden, not destroyed |
+| `swDestroyNotifyDestroy` | 0 | View is being destroyed |
+| `swDestroyNotifyHidden` | 1 | View is being hidden, not destroyed |

@@ -17,6 +17,6 @@ Types of tree display on the DimXpert tab.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDimXpertTreeDisplay_Annotation` | 2 | = Show annotation-based tree. |
-| `swDimXpertTreeDisplay_Feature` | 3 | = Show feature-based tree. |
-| `swDimXpertTreeDisplay_Flat` | 1 | = Show flat tree |
+| `swDimXpertTreeDisplay_Annotation` | 2 | Show annotation-based tree. |
+| `swDimXpertTreeDisplay_Feature` | 3 | Show feature-based tree. |
+| `swDimXpertTreeDisplay_Flat` | 1 | Show flat tree |

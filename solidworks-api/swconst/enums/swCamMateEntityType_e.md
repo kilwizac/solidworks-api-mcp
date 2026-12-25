@@ -17,5 +17,5 @@ Cam-follower mate entity types.
 
 | Member | Value | Description |
 |---|---|---|
-| `swCamMateEntityType_CamFollower` | 1 | = Follower component |
-| `swCamMateEntityType_CamPath` | 0 | = Cam component |
+| `swCamMateEntityType_CamFollower` | 1 | Follower component |
+| `swCamMateEntityType_CamPath` | 0 | Cam component |

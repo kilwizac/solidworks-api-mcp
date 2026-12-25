@@ -17,7 +17,7 @@ Rotation ring manipulator options when creating or editing an explode step.
 
 | Member | Value | Description |
 |---|---|---|
-| `swRotationAxisIndex_Unknown` | -1 | = Use in IExplodeStep::SetRotationAxis to continue using the current enumerator value |
+| `swRotationAxisIndex_Unknown` | -1 | Use in IExplodeStep::SetRotationAxis to continue using the current enumerator value |
 | `swRotationAxisIndex_XYRing` | 0 |  |
 | `swRotationAxisIndex_YZRing` | 1 |  |
 | `swRotationAxisIndex_ZXRing` | 2 |  |
