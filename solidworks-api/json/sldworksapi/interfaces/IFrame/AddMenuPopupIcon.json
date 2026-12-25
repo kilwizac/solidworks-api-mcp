@@ -48,7 +48,12 @@
  ],
  "returns": "True if the context-sensitive menu icon is added, false if not",
  "remarks": "This method is supported in C++ applications only, and it only works for C++ applications implemented as .dll files, not as .exe files. Any function exposed as a callback from an context-sensitive menu icon must be declared as an EXPORT or included in your .def file.\n\nThe CallbackFcnAndModule argument specifies which function to call when the shortcut menu icon is clicked by the user. The syntax is as follows:\n\ndllname@function\n\nwhere:\n\n| dllname | Name of your library as specified in the project .def file. The actual file name and the definition in the .def file must be the same. |\n|---|---|\n| function | Name of the function that gets called when the user clicks the icon. This function must also be declared as an EXPORT in your .def file. See Add-in Callback and Enable Methods to learn how to implement your callback function. |\n\nCustomNames is a semi-colon separated list of the names of the custom feature types. This argument is applicable only if SelectType is a custom feature type (like swSelATTRIBUTES); in the case of swSelATTRIBUTES, set this field to the name of the attribute definition.",
- "examples": [],
+ "examples": [
+  {
+   "title": "Example on the help page of IFrame.AddMenuPopupIcon",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFrame~AddMenuPopupIcon.html"
+  }
+ ],
  "related": [
   "IFrame.RemoveMenuPopupIcon",
   "IFrame.AddMenu",

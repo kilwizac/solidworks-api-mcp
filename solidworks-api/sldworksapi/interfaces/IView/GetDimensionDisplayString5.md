@@ -73,6 +73,10 @@ NOTES:
 
 SOLIDWORKS 2024 SP2 and later
 
+## Examples
+
+- [Example on the help page of IView.GetDimensionDisplayString5](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IView~GetDimensionDisplayString5.html)
+
 ## See Also
 
 - `IView.GetDimensionDisplayInfo5`

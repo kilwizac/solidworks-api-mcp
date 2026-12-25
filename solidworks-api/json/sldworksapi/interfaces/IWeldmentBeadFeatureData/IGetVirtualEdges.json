@@ -32,7 +32,7 @@
    "description": "Number of edges to which weld bead applied"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of edges\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of edges\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Do not perform any operations on the returned edges as they are only temporary to help you decide which edges to keep for this weld bead.\n\nCall IWeldmentBeadFeatureData::GetVirutalEdgesCount to get the number of edges.\n\nAfter using IWeldmentBeadFeatureData::ISetFaces, use IWeldmentBeadFeatureData::IGetVirtualEdges to get the new intersections. Then use IWeldmentBeadFeatureData::ISetVirtualEdges to specify the edges to which you want the weld bead applied. By default, IWeldmentBeadFeatureData::ISetFaces creates the bead on all virtual edges; IWeldmentBeadFeatureData::ISetVirtualEdges lets you exclude any of these edges.",
  "examples": [],
  "related": [

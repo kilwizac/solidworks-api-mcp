@@ -16,7 +16,7 @@ Adds the specified BSTR to a Variant SafeArray of BSTRs.
 ## Signature
 
 ```csharp
-void PutBstr(out System.Object VariantArray, System.Int32 Index, System.String Value)
+void PutBstr(ref System.Object VariantArray, System.Int32 Index, System.String Value)
 ```
 
 ## Parameters

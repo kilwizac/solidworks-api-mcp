@@ -27,7 +27,3 @@ Hem type as defined in swHemTypes_e
 ## Availability
 
 SOLIDWORKS 2001Plus SP1 and later
-
-## Examples
-
-- [IHemFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHemFeatureData.html)

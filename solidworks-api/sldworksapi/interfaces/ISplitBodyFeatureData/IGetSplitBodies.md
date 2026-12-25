@@ -26,9 +26,8 @@ void IGetSplitBodies(System.Int32 Count, out Body2 BodyArr, out System.String Pa
 
   - in-process, unmanaged C++: Pointer to an array of split bodies
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `PathArr` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of paths and file names of part documents to which to save BodyArr bodies

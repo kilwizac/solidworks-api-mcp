@@ -34,3 +34,7 @@ For more information, read SOLIDWORKS Design user-interface help > Detailing and
 ## Availability
 
 SOLIDWORKS 2023 SP0 and later
+
+## Examples
+
+- [Example on the help page of IModelDocExtension.SaveViewToSolidworks](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~SaveViewToSolidworks.html)

@@ -27,3 +27,7 @@ True to enable Instant3D, false to not
 ## Availability
 
 SOLIDWORKS 2008 SP0 and later
+
+## Examples
+
+- [Example on the help page of IFeatureManager.MoveSizeFeatures](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~MoveSizeFeatures.html)

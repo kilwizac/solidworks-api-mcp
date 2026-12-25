@@ -28,6 +28,10 @@ void GetBuildNumbers(out System.String BaseVersion, out System.String CurrentVer
 
 SOLIDWORKS 2009 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.GetBuildNumbers](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~GetBuildNumbers.html)
+
 ## See Also
 
 - `ISldWorks.VersionHistory`

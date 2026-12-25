@@ -16,7 +16,7 @@ Packs the specified native SOLIDWORKS Dispatch-based objects of the same data ty
 ## Signature
 
 ```csharp
-void PackVariant(out System.Object VariantArray, System.Int32 Count, System.Int32 Type, ref System.Int32 Data)
+void PackVariant(ref System.Object VariantArray, System.Int32 Count, System.Int32 Type, ref System.Int32 Data)
 ```
 
 ## Parameters

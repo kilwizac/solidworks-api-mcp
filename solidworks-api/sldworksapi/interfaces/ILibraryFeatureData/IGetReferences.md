@@ -26,17 +26,15 @@ System.Object IGetReferences(System.Int32 Count, out System.Int32 RefType)
 
   - in-process, unmanaged C++: Pointer to an array of type long of reference types as defined by swSelectType_e
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 
 - in-process, unmanaged C++: Pointer to an array of references
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

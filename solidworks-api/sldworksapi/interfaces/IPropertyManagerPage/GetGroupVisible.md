@@ -16,7 +16,7 @@ Obsolete. Not superseded.
 ## Signature
 
 ```csharp
-System.Boolean GetGroupVisible(System.Int32 GroupID, out System.Int32 Status)
+System.Boolean GetGroupVisible(System.Int32 GroupID, ref System.Int32 Status)
 ```
 
 ## Parameters

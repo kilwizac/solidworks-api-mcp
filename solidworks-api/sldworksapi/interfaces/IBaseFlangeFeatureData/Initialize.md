@@ -59,7 +59,7 @@ SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)
+See the examples.
 
 ## See Also
 

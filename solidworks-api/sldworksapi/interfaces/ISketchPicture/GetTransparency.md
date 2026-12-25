@@ -16,7 +16,7 @@ Gets transparency parameters for this picture.
 ## Signature
 
 ```csharp
-void GetTransparency(out System.Int32 Style, out System.Double Transparency, out System.Int32 MatchingColor, out System.Double MatchingTolerance)
+void GetTransparency(ref System.Int32 Style, ref System.Double Transparency, ref System.Int32 MatchingColor, ref System.Double MatchingTolerance)
 ```
 
 ## Parameters

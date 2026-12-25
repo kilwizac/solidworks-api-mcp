@@ -26,17 +26,15 @@ System.String IGetAttachments(System.Int32 NumAttachments, out System.Boolean Li
 
   - in-process, unmanaged C++: Pointer to an array of VARIANT_BOOL values indicating if a document is linked or not
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 
 - in-process, unmanaged C++: Pointer to an array of strings of the names of the attachments for this document
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

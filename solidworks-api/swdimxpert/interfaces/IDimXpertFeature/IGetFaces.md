@@ -25,7 +25,8 @@ System.Object IGetFaces(System.Int32 Count)
 
 ## Return Value
 
-in-process, unmanaged C++: Pointer to an array of faces VBA, VB.NET, C#, and C++/CLI: Not supported
+- in-process, unmanaged C++: Pointer to an array of faces
+- VBA, VB.NET, C#, and C++/CLI: Not supported
 
 ## Remarks
 

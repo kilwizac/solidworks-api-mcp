@@ -29,9 +29,8 @@ System.Double IGetClosestPointOn(System.Double X, System.Double Y, System.Double
 
 - in-process, unmanaged C++: Pointer to an array of five doubles representing the X, Y, Z point on the vertex
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## See Also
 

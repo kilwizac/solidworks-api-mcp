@@ -30,7 +30,7 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [IRayTraceRendererOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRayTraceRendererOptions.html)
+See the examples.
 
 ## See Also
 

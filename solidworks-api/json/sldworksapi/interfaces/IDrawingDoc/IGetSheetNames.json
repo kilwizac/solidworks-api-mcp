@@ -15,7 +15,7 @@
  },
  "title": "IDrawingDoc.IGetSheetNames",
  "description": "Gets a list of the names of the drawing sheets in this drawing.",
- "signature": "System.String IGetSheetNames(out System.Int32 Count)",
+ "signature": "System.String IGetSheetNames(ref System.Int32 Count)",
  "parameters": [
   {
    "name": "Count",
@@ -23,7 +23,7 @@
    "description": "Number of drawing sheets in this drawing (see Remarks)"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array containing the names of the drawing sheets in this drawing of size Count\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array containing the names of the drawing sheets in this drawing of size Count\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The argument Count is used to help prevent memory overwrites. First call IDrawingDoc::GetSheetCount to get the number of sheets in this drawing. Then use its return value to dimension the return value array.\n\nThis method compares the number of sheets in this part with the value passed in.\n\n| If the actual number of sheets is... | Then... |\n|---|---|\n| Larger than the value passed in | no sheets are returned, and status returns S_ERROR. |\n| Smaller than this value | the names of all of the sheets in the return value is returned and changes Count to reflect the actual number of sheets. |",
  "examples": [],
  "related": [

@@ -26,9 +26,8 @@ Component2 GetSelectedObjectsComponent3(System.Int32 Index, System.Int32 Mark)
 
   - -1 = All selections regardless of marks
 
-  0 = Only the selections without marks
-
-  Any other value = Value that was used to mark and select an object
+  - 0 = Only the selections without marks
+  - Any other value = Value that was used to mark and select an object
 
 ## Return Value
 

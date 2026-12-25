@@ -29,9 +29,8 @@ System.Int32 IGetAllowedRelations(System.Int32 NumEntities, ref System.Object En
 
 - in-process, unmanaged C++: Pointer to an array of sketch relation types valid for the specified entities as defined in swConstraintType_e
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

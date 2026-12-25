@@ -35,7 +35,7 @@ System.Object IGetEntitiesToSplit(System.Int32 Count, out System.Int32 TypeArr)
 
 - in-process, unmanaged C++: Pointer to an array of vertices or sketch segments
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
+- VBA, VB.NET, C#, and C++/CLI: Not supported
 
 ## Remarks
 

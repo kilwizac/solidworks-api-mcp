@@ -31,4 +31,4 @@ SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- [IHoleSeriesFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IHoleSeriesFeatureData2.html)
+See the examples in.

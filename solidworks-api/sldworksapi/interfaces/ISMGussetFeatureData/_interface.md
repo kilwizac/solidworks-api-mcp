@@ -39,6 +39,7 @@ SOLIDWORKS 2014 SP0 and later
 
 - [Create Sheet Metal Gusset (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Sheet_Metal_Gusset_Example_VBNET.htm)
 - [Create Sheet Metal Gusset (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Sheet_Metal_Gusset_Example_CSharp.htm)
+- [Example on the help page of ISMGussetFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMGussetFeatureData.html)
 
 ## See Also
 

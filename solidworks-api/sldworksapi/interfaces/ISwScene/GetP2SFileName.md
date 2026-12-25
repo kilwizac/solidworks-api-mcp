@@ -16,7 +16,7 @@ Gets the scene file for this scene.
 ## Signature
 
 ```csharp
-void GetP2SFileName(out System.String Val)
+void GetP2SFileName(ref System.String Val)
 ```
 
 ## Parameters
@@ -29,4 +29,4 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)
+See the examples.

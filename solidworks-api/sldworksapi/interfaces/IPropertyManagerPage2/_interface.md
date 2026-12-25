@@ -34,6 +34,10 @@ See Using PropertyManagerPage2 and the Related Objects for more information.
 
 ## Examples
 
+To create a .NET add-in that implements this interface, start with one of these Visual Studio projects:
+- Visual Basic - SwVBAddin
+- Visual C# - SwCSharpAddin
+
 - [Create PropertyManager Page (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_PropertyManager_Page_Example_VB.htm)
 
 ## See Also

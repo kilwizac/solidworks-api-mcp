@@ -2,7 +2,7 @@
 type: method
 interface: IModelDocExtension
 member: IGetFlattenSheetMetalPersistReference
-returns: System.byte
+returns: System.Byte
 docset: sldworksapi
 deprecated: false
 since_version: 2010 SP0
@@ -16,7 +16,7 @@ Gets a byte array of persistent reference IDs for the specified entity (a face, 
 ## Signature
 
 ```csharp
-System.byte IGetFlattenSheetMetalPersistReference(System.Object DispObj, System.Int32 Count)
+System.Byte IGetFlattenSheetMetalPersistReference(System.Object DispObj, System.Int32 Count)
 ```
 
 ## Parameters
@@ -28,9 +28,8 @@ System.byte IGetFlattenSheetMetalPersistReference(System.Object DispObj, System.
 
 - in-process, unmanaged C++: Pointer to a byte array of persistent reference IDs
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

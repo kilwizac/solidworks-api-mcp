@@ -36,7 +36,7 @@ SOLIDWORKS 2025 SP2 and later
 
 ## Examples
 
-- [ILibraryFormToolFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILibraryFormToolFeatureData.html)
+See the examples.
 
 ## See Also
 

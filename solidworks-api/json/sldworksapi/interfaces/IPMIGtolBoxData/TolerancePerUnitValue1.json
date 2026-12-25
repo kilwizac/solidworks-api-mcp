@@ -18,12 +18,7 @@
  "parameters": [],
  "returns": "Tolerance 1 per unit area",
  "remarks": "This property is valid only if IPMIFrameData::GeometricCharacteristic returns swGeometricCharacteristic_e:\n- swGeometricCharacteristic_Flatness\n- swGeometricCharacteristic_Straightness\n\nUse this property to calculate the unit square or circular area. If IPMIGtolBoxData::TolerancePerUnitType returns swPMITolPerUnitAreaType_e.swPMITolPerUnitType_Rectangular, use this property and IPMIGtolBoxData::TolerancePerUnitValue2 to calculate the unit area value. Then divide IPMIGtolBoxData::TolValue by the unit area value to get the tolerance per unit area value.",
- "examples": [
-  {
-   "title": "IAnnotation::GetPMIData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html"
-  }
- ],
+ "examples": [],
  "related": [
   "IPMIGtolBoxData.Unit"
  ]

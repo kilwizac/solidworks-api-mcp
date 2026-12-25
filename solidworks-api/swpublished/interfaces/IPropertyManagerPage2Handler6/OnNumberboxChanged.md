@@ -4,7 +4,7 @@ interface: IPropertyManagerPage2Handler6
 member: OnNumberboxChanged
 returns: void
 docset: swpublished
-deprecated: false
+deprecated: true
 since_version: 2009 SP0
 categories: [documents]
 ---

@@ -24,7 +24,12 @@ export interface ReferenceTopic {
   returns: string;
   remarks: string;
   examples: Array<{ title: string; href: string }>;
-  accessors: string[];
+  /** What the example section says besides linking to examples. */
+  exampleNotes: string;
+  /** Whether the page has example code of its own. */
+  hasInlineExample: boolean;
+  /** What returns the object, each as the names it may go by, the likeliest first. */
+  accessors: string[][];
   seeAlso: string[];
   since: string;
   /** Enum members with their description, which begins with the number where the help states it. */
@@ -32,8 +37,8 @@ export interface ReferenceTopic {
 }
 
 const SYSTEM_TYPES: Record<string, string> = {
-  bool: "Boolean", decimal: "Decimal", double: "Double", float: "Single", int: "Int32", int16: "Int16", int64: "Int64",
-  long: "Int64", object: "Object", short: "Int16", single: "Single", string: "String", void: "Void",
+  bool: "Boolean", byte: "Byte", char: "Char", decimal: "Decimal", double: "Double", float: "Single", int: "Int32", int16: "Int16", int64: "Int64",
+  long: "Int64", object: "Object", short: "Int16", single: "Single", string: "String", uint: "UInt32", ulong: "UInt64", ushort: "UInt16", void: "Void",
 };
 
 /** C# keywords as the help spells them (`System.bool`) -> the .NET type names. */
@@ -93,7 +98,8 @@ function readParameters($: CheerioAPI, signature: string): Parameter[] {
       if (child.type === "tag" && child.name === "dt") {
         name = cleanText($(child).text());
       } else if (child.type === "tag" && child.name === "dd" && name) {
-        described.set(name.toLowerCase(), toMarkdown($, child.children));
+        const text = [described.get(name.toLowerCase()), toMarkdown($, child.children)];
+        described.set(name.toLowerCase(), text.filter(Boolean).join("\n\n"));
       }
     }
   }
@@ -130,6 +136,42 @@ export function parseAvailability(text: string): string {
   return pack ? `${release} SP${Number(pack)}` : /FCS/i.test(text) ? `${release} SP0` : release;
 }
 
+/** Some accessors aren't links, and some links lead to another member than the one they name. */
+function accessorsIn($: CheerioAPI): string[][] {
+  const element = $("#accessorsSection").first();
+  const named = Array.from(cleanText(element.text()).matchAll(/\b([ID][A-Z]\w+)\s*::\s*(\w+)/g), ([, owner, member]) => [
+    `${owner}.${member}`,
+  ]);
+  const linked = element
+    .find("a[href]")
+    .toArray()
+    .flatMap((link) => {
+      const [, owner, member] = /^([ID][A-Z]\w+)\s*::\s*(\w+)$/.exec(cleanText($(link).text())) ?? [];
+      const target = idFromHref($(link).attr("href") ?? "");
+      const candidates = [owner && member ? `${owner}.${member}` : undefined, target].filter((id) => id !== undefined);
+      return candidates.length > 0 ? [candidates] : [];
+    });
+  return [...linked, ...named];
+}
+
+const CODE = /^\s*(?:Dim|Sub|Public|Private|Set|Option Explicit|using|#include|CComPtr|HRESULT)\b|;\s*$|\bEnd Sub\b/m;
+
+/** The example section holds links, but on some pages also code or rules for using the member. */
+function readExampleSection($: CheerioAPI): { exampleNotes: string; hasInlineExample: boolean } {
+  const element = section($, "exampleSection");
+  if (!element) {
+    return { exampleNotes: "", hasInlineExample: false };
+  }
+  const rest = $(element).clone();
+  rest.find("a[href]").remove();
+  const code = rest.find("pre");
+  const hasPre = cleanText(code.text()) !== "";
+  code.remove();
+  const text = toMarkdown($, rest.get(0)?.children ?? []);
+  const hasInlineExample = hasPre || CODE.test(text);
+  return { exampleNotes: hasInlineExample || !/\w{3,} \w+ \w+/.test(text) ? "" : text, hasInlineExample };
+}
+
 function readValues($: CheerioAPI): ReferenceTopic["values"] {
   return $("#enummembersSection table.FilteredItemListTable tr")
     .toArray()
@@ -160,22 +202,25 @@ export function readReferenceTopic(topic: Topic): ReferenceTopic {
   const vb = syntax("VB");
   const text = (id: string): string => toMarkdown($, section($, id)?.children ?? []);
   const returns = toMarkdown($, afterHeading($, /^(?:Return|Property) Value$/i));
+  const { exampleNotes, hasInlineExample } = readExampleSection($);
   return {
     kind,
     description: toMarkdown($, intro),
     signature: kind === "Method" || kind === "Property" || kind === "Delegate" || kind === "Event" ? signature : "",
-    isReadOnly: /\bReadOnly\b/i.test(vb),
-    isWriteOnly: /\bWriteOnly\b/i.test(vb),
+    isReadOnly: /\bReadOnly Property\b/i.test(vb),
+    isWriteOnly: /\bWriteOnly Property\b/i.test(vb),
     parameters: kind === "Method" || kind === "Property" || kind === "Delegate" ? readParameters($, signature) : [],
     returnType:
       /^(?:public delegate )?(.+?) \w+\s*[({]/.exec(signature)?.[1] ?? "",
     returns,
-    remarks: text("remarksSection"),
+    remarks: [text("remarksSection"), text("requirementsSection")].filter(Boolean).join("\n\n"),
     examples: $("#exampleSection a[href]")
       .toArray()
       .map((link) => ({ title: cleanText($(link).text()), href: $(link).attr("href") ?? "" }))
       .filter(({ title, href }) => title !== "" && href !== ""),
-    accessors: linkedIds($, section($, "accessorsSection")),
+    exampleNotes,
+    hasInlineExample,
+    accessors: accessorsIn($),
     seeAlso: linkedIds($, section($, "seealsoSection")),
     since: parseAvailability(cleanText(text("availabilitySection"))),
     values: kind === "Enumeration" ? readValues($) : [],

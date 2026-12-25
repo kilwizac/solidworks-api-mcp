@@ -1,0 +1,13 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "Tools > Sketch Tools > Trim",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "Tools > Sketch Tools > Trim",
+ "body": "| Setting | Get/Set Methods | Return Value; or; <OnFlag> | Comments |\n|---|---|---|---|\n| Keep trimmed entities as construction geometry | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swMakeTrimEntityConstruction); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swMakeTrimEntityConstruction, <OnFlag>) | Boolean value |  |\n| Ignore trimming of construction geometry | IModelDocExtension::GetUserPreferenceToggle(swUserPreferenceToggle_e.swIgnoreConstructionEntity); IModelDocExtension::SetUserPreferenceToggle(swUserPreferenceToggle_e.swIgnoreConstructionEntity, <OnFlag>) | Boolean value |  |",
+ "members": [],
+ "related": []
+}

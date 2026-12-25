@@ -29,11 +29,6 @@
  ],
  "returns": "",
  "remarks": "This method is called when your application uses a selection method, such as IModelDocExtension::SelectByID2, just as if the selection was made interactively.\n\nThe method is called during the process of SOLIDWORKS selection. It is neither a pre-notification nor a post-notification. The add-in should not be taking any action that may affect the model or the selection list. The add-in should only be querying information, presumably about the state of selections to set up its own information correctly.\n\nRegardless of how many items the user selects, this method is called only once per interactive box selection. In other words, if the user selects six faces using a box selection, this method is called only once.",
- "examples": [
-  {
-   "title": "IPropertyManagerPage2Handler9",
-   "href": "SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.IPropertyManagerPage2Handler9.html"
-  }
- ],
+ "examples": [],
  "related": []
 }

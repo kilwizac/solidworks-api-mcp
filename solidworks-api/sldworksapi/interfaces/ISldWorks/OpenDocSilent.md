@@ -16,7 +16,7 @@ Obsolete. Superseded by ISldWorks::OpenDoc6.
 ## Signature
 
 ```csharp
-System.Object OpenDocSilent(System.String FileName, System.Int32 Type, out System.Int32 Errors)
+System.Object OpenDocSilent(System.String FileName, System.Int32 Type, ref System.Int32 Errors)
 ```
 
 ## Parameters

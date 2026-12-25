@@ -30,4 +30,4 @@ SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- [ICoincidentMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICoincidentMateFeatureData.html)
+See the example.

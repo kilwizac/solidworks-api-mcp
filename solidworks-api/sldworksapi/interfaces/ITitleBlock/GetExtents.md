@@ -16,7 +16,7 @@ Gets the coordinates on the drawing sheet format that define the extents of the 
 ## Signature
 
 ```csharp
-void GetExtents(out System.Double XUpperLeft, out System.Double YUpperLeft, out System.Double XLowerRight, out System.Double YLowerRight)
+void GetExtents(ref System.Double XUpperLeft, ref System.Double YUpperLeft, ref System.Double XLowerRight, ref System.Double YLowerRight)
 ```
 
 ## Parameters

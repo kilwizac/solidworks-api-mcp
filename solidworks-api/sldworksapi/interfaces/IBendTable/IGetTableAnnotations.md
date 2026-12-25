@@ -28,7 +28,7 @@ BendTableAnnotation IGetTableAnnotations(System.Int32 Count)
 - In-process, unmanaged C++: Pointer to an array of IBendTableAnnotations
 - VBA, VB.NET, C#, and C++/CLI: Not supported
 
-See In-process Methods for details about this type of method.
+- See In-process Methods for details about this type of method.
 
 ## Remarks
 

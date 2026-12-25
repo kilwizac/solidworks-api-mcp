@@ -27,6 +27,7 @@ SOLIDWORKS 2022 SP0 and later
 
 - [Create Reference Plane Structure System Member (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Ref_Plane_SSMember_Example_VBNET.htm)
 - [Create Reference Plane Structure System Member (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Ref_Plane_SSMember_Example_CSharp.htm)
+- [Example on the help page of IPrimaryMemberRefPlaneFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberRefPlaneFeatureData.html)
 
 ## Accessors
 

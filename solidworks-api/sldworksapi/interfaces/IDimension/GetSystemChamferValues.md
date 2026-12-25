@@ -16,7 +16,7 @@ Gets the chamfer dimension values in system units.
 ## Signature
 
 ```csharp
-System.Boolean GetSystemChamferValues(out System.Double Length, out System.Double Angle)
+System.Boolean GetSystemChamferValues(ref System.Double Length, ref System.Double Angle)
 ```
 
 ## Parameters

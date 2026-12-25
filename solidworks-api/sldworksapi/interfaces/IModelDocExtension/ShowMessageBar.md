@@ -35,3 +35,7 @@ This method is called by an add-in to display the specified message bar in this 
 ## Availability
 
 SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+See the examples.

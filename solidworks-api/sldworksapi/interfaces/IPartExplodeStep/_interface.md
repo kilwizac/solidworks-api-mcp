@@ -60,3 +60,4 @@ SOLIDWORKS 2020 SP0 and later
 ## Accessors
 
 - `IConfiguration.AddPartExplodeStep`
+- `IConfiguration.GetPartExplodeStep`

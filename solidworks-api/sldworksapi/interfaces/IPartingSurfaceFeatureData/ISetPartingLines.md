@@ -26,9 +26,8 @@ void ISetPartingLines(System.Int32 Count, ref System.Object EntIn)
 
   - in-process, unmanaged C++: Pointer to an array of edges or parting-line features used as parting lines
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

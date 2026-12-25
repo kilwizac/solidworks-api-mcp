@@ -29,7 +29,3 @@ Type of damper as defined in swSimulationDamperType_e
 ## Availability
 
 SOLIDWORKS 2009 SP0 and later
-
-## Examples
-
-- [ISimulationDamperFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimulationDamperFeatureData.html)

@@ -74,7 +74,8 @@ export function buildExamples(pages: readonly MemberPage[]): ExampleEntry[] {
   for (const { id, page } of pages) {
     for (const entry of Array.isArray(page.examples) ? page.examples : []) {
       const { title, href } = asRecord(entry);
-      if (typeof title !== "string" || !isExamplePage(href)) {
+      // An example on the member's own page isn't one that others can share.
+      if (typeof title !== "string" || !isExamplePage(href) || href.includes("~")) {
         continue;
       }
       // The same page is linked under slightly different titles and capitalizations.
@@ -93,7 +94,8 @@ export function buildExamples(pages: readonly MemberPage[]): ExampleEntry[] {
 
 export function buildGuides(root: string): GuideIndex {
   const guides = new Map<string, string[]>();
-  for (const file of jsonFiles(path.join(root, "json", "progguide", "patterns"))) {
+  const directories = ["progguide", "swconst"].map((docset) => path.join(root, "json", docset, "patterns"));
+  for (const file of directories.flatMap(jsonFiles)) {
     const page = readJson(file);
     for (const id of asStringList(page.members)) {
       guides.set(id, [...(guides.get(id) ?? []), getString(page.title)]);

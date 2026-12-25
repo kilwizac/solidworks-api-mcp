@@ -34,7 +34,7 @@ SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- [IHoleStandardsData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHoleStandardsData.html)
+See the example.
 
 ## See Also
 

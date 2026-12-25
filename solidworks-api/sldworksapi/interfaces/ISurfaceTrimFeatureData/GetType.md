@@ -29,4 +29,4 @@ SOLIDWORKS 2001Plus SP2 and later
 
 ## Examples
 
-- [ISurfaceTrimFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceTrimFeatureData.html)
+See the examples.

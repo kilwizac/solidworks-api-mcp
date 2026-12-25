@@ -32,6 +32,10 @@ void ShowMagnifyingGlass(System.Double Ptx, System.Double Pty, System.Double Ptz
 
 SOLIDWORKS 2009 SP0 and later
 
+## Examples
+
+- [Example on the help page of IModelView.ShowMagnifyingGlass](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelView~ShowMagnifyingGlass.html)
+
 ## See Also
 
 - `IModelView.HideMagnifyingGlass`

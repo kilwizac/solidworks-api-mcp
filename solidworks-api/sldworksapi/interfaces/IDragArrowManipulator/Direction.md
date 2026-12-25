@@ -27,7 +27,3 @@ Pointer to IMathVector object
 ## Availability
 
 SOLIDWORKS 2007 SP0 and later
-
-## Examples
-
-- [IDragArrowManipulator](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDragArrowManipulator.html)

@@ -27,7 +27,3 @@ True to view the PDF file, false to not
 ## Availability
 
 SOLIDWORKS 2013 SP3 and later
-
-## Examples
-
-- [IExportPdfData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IExportPdfData.html)

@@ -18,6 +18,7 @@ SOLIDWORKS 2019 SP0 and later
 ## Examples
 
 - [Create Tab and Slot (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Tab_And_Slot_Example_CSharp.htm)
+- [Example on the help page of ITabAndSlotFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITabAndSlotFeatureData.html)
 
 ## See Also
 

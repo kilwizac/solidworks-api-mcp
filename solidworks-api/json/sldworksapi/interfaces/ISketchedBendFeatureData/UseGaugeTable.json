@@ -19,6 +19,11 @@
  "parameters": [],
  "returns": "True to use available bend radius values from a gauge table, false to not",
  "remarks": "This property:\n- is valid only if a gauge table is specified in a parent sheet metal feature (e.g., lofted bend, swept flange, base flange).\n- is valid only if ISketchedBendFeatureData::UseDefaultBendRadius is set to false.\n- is automatically set to false and cannot be changed if ISketchedBendFeatureData::UseDefaultBendRadius is set to true.\n- must be set to false in order to set ISketchedBendFeatureData::BendRadius.",
- "examples": [],
+ "examples": [
+  {
+   "title": "Example on the help page of ISketchedBendFeatureData.UseGaugeTable",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData~UseGaugeTable.html"
+  }
+ ],
  "related": []
 }

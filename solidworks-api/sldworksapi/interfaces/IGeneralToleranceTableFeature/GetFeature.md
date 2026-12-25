@@ -29,4 +29,4 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [IGeneralToleranceTableFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGeneralToleranceTableFeature.html)
+See the examples.

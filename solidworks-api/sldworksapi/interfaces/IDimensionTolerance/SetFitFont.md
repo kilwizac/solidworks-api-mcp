@@ -34,7 +34,7 @@ True if the fit tolerance font is set, false if not
 | If UseDimension is... | Then... |
 |---|---|
 | True | The other arguments are ignored. UseScale is true. Value is 1.0. |
-| False | UseScale determines how Value is interpreted. \| If UseScale is... \| Then Value is assumed to be... \|; \|---\|---\|; \| True \| Scale value to use, and the height value is not changed. \|; \| False \| Height value to use, and the scale value is not changed. \| |
+| False | UseScale determines how Value is interpreted. If UseScale is..., Then Value is assumed to be... True, Scale value to use, and the height value is not changed. False, Height value to use, and the scale value is not changed. |
 
 To get the fit tolerance font information, use IDimensionTolerance::GetFitFontUseDimension, IDimensionTolerance::GetFitFontUseScale, IDimensionTolerance::GetFitFontScale, and IDimensionTolerance::GetFitFontHeight.
 

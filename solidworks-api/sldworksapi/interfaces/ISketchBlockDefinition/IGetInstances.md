@@ -27,9 +27,8 @@ SketchBlockInstance IGetInstances(System.Int32 Count)
 
 - in-process, unmanaged C++: Pointer to an array of all of the block instances
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

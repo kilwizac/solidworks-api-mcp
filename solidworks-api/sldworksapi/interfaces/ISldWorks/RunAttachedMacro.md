@@ -37,6 +37,10 @@ An example of an attached macro is a macro that is attached to the active docume
 
 SOLIDWORKS 2009 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.RunAttachedMacro](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~RunAttachedMacro.html)
+
 ## See Also
 
 - `ISldWorks.RunMacro2`

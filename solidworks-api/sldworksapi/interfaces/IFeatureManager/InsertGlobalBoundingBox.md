@@ -41,3 +41,7 @@ After calling this method, use IModelDoc2::ClearSelection2 to clear the selectio
 ## Availability
 
 SOLIDWORKS 2018 SP0 and later
+
+## Examples
+
+- [Example on the help page of IFeatureManager.InsertGlobalBoundingBox](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~InsertGlobalBoundingBox.html)

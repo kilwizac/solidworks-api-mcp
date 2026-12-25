@@ -51,7 +51,7 @@ You cannot assign tracking IDs:
 
 | Object | Modeling Operation |  |  |  |  |  |
 |---|---|---|---|---|---|---|
-| Split | Merge | Delete | Replace | Copy | Pattern |  |
+| Object | Split | Merge | Delete | Replace | Copy | Pattern |
 | IBody2 | S | M | D | R | C | P |
 | IEdge | S | M | D | R | C | N/A |
 | IFace2 | S | M | D | R | C | P |

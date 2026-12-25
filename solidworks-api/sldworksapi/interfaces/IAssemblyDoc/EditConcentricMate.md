@@ -43,7 +43,7 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [IAssemblyDoc::AddConcentricMateWithTolerance](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAssemblyDoc~AddConcentricMateWithTolerance.html)
+See the examples.
 
 ## See Also
 

@@ -19,11 +19,6 @@
  "parameters": [],
  "returns": "True to create a derived configuration of the opposite-hand components in the original assembly, false (default) to create new part files",
  "remarks": "This property is valid only:\n- If IMirrorComponentFeatureData::OppositeHandComponents is not Nothing or null.\n- At creation time. You cannot edit this property after it is set.\n\n| If this property is... | And IMirrorComponentFeatureData::NameModifierType is... | Then use... |\n|---|---|---|\n| True | swMirrorComponentName_Prefix; or -; swMirrorComponentName_Suffix | IMirrorComponentFeatureData::NameModifier to prepend a prefix or append a suffix to the configuration name of the original component to create a derived configuration name for the new opposite-hand versions. |\n| True | swMirrorComponentName_Custom | IMirrorComponentFeatureData::MirroredComponentFilenames to specify the derived configuration name. |\n| False | swMirrorComponentName_Prefix; or -; swMirrorComponentName_Suffix | IMirrorComponentFeatureData::NameModifier to prepend a prefix or append a suffix to the orginal component file name to create a new opposite-hand version file name. |\n| False | swMirrorComponentName_Custom | IMirrorComponentFeatureData::MirroredComponentFilenames to specify the opposite-hand version file names. |\n\nIf you set this property to false, you can also specify the following import features:\n- IMirrorComponentFeatureData::BreakLinksToOriginalPart (if set to false, you can also set IMirrorComponentFeatureData::DimXpertScheme and/or IMirrorComponentFeatureData::MirrorTransferOptions)\n- IMirrorComponentFeatureData::PreserveZAxis\n- IMirrorComponentFeatureData::PropagateFromOriginalPart",
- "examples": [
-  {
-   "title": "IMirrorComponentFeatureData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorComponentFeatureData.html"
-  }
- ],
+ "examples": [],
  "related": []
 }

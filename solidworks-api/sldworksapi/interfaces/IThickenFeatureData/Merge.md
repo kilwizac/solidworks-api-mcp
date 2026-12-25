@@ -30,5 +30,6 @@ SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- [IThickenFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IThickenFeatureData.html)
+See the examples.
+
 - [Create Thicken Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Thicken_Feature_Example_VB.htm)

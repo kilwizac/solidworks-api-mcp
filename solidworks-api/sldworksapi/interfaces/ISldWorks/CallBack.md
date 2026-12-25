@@ -45,6 +45,12 @@ If the callback function is not called, then the DefaultRetVal value is passed b
 
 The CallBackArgs value contains the information to pass to the callback function. This value is untouched by the API and is passed through to the callback as a BSTR. Therefore, the format of what is inside of the string can be whatever the caller wants it to be. Handling and use of it is the sole responsibility of the callback function.
 
+## Examples
+
+To set the filename:
+
+result = swApp.CallBack("pworks@miEval", 0, "RenderToFile Filename d:\image\xyz.jpg")
+
 ## See Also
 
 - `ISldWorks.AddCallback`

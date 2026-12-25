@@ -26,9 +26,8 @@ System.Boolean ISetExcludedComponents(System.Int32 Number, ref Component LpComps
 
   - in-process, unmanaged C++: Pointer to array of IComponent2 objects of size Number
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

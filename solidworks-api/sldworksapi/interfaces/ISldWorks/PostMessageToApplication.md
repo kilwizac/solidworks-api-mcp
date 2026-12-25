@@ -40,6 +40,10 @@ See Eliminating 32-bit only API use for more information.
 
 SOLIDWORKS 2010 SP1 and later
 
+## Examples
+
+Contact SOLIDWORKS API Support to obtain either the 32-bit or 64-bit version of C++ 32-bit and 64-bit Add-ins Post Messages After Every Selection.
+
 ## See Also
 
 - `ISldWorks.AddCallback`

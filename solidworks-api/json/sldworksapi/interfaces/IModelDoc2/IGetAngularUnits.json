@@ -17,7 +17,7 @@
  "description": "Gets the current angular unit settings.",
  "signature": "System.Int16 IGetAngularUnits()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array of 5 shorts (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of 5 shorts (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The format of the returned data is an array of 5 shorts:\n\n[ AngleUnit, FractionBase, FractionValue, SignificantDigits, RoundToFraction ]\n\nwhere:\n- AngleUnit = current angular units. You can find the unit types in swAngleUnit_e.\n- FractionBase = Not currently supported. Do not use the return value in this field.\n- FractionValue = Not currently supported. Do not use the return value in this field.\n- SignificantDigits = significant digits if using decimal units.\n- RoundToFraction = Not currently supported. Do not use the return value in this field.",
  "examples": [],
  "related": [

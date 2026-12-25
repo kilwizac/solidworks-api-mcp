@@ -31,7 +31,7 @@ The first two array elements for each spline contain 4 integer values holding in
 
 | Spline Element | Packed Data |  |
 |---|---|---|
-| low part | high part |  |
+| Spline Element | low part | high part |
 | 0 | Dim | Order |
 | 1 | nCtrlPoints | Periodic |
 
@@ -51,7 +51,7 @@ The last three array elements for each spline contain 5 integer values holding s
 
 | Spline Element | Packed Data |  |
 |---|---|---|
-| low part | high part |  |
+| Spline Element | low part | high part |
 | i | Color | lineStyle |
 | i+1 | lineWidth | Layer |
 | i+2 | layerOverride | Not used |

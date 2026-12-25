@@ -32,6 +32,10 @@ This method considers only models opened through the SOLIDWORKS Design user inte
 
 SOLIDWORKS 2005 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.GetOpenedFileInfo](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~GetOpenedFileInfo.html)
+
 ## See Also
 
 - `ISldWorks.GetOpenDocument`

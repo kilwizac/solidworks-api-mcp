@@ -32,10 +32,6 @@ If you change the length of the handle using this property, then use IDragArrowM
 
 SOLIDWORKS 2007 SP0 and later
 
-## Examples
-
-- [IDragArrowManipulator](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDragArrowManipulator.html)
-
 ## See Also
 
 - `IDragArrowManipulator.Length`

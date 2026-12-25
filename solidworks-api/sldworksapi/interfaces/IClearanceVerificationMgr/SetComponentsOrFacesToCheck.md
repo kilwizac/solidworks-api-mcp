@@ -16,7 +16,7 @@ Sets the components or faces for which to check clearances.
 ## Signature
 
 ```csharp
-System.Boolean SetComponentsOrFacesToCheck(System.Object Components, System.Object Faces, out System.Int32 Errors)
+System.Boolean SetComponentsOrFacesToCheck(System.Object Components, System.Object Faces, ref System.Int32 Errors)
 ```
 
 ## Parameters
@@ -35,4 +35,4 @@ SOLIDWORKS 2024 SP1 and later
 
 ## Examples
 
-- [IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)
+See the examples.

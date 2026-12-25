@@ -30,4 +30,4 @@ SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- [ICornerManagementFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html)
+See the examples.

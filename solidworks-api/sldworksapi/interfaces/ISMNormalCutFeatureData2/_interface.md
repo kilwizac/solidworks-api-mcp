@@ -41,6 +41,7 @@ SOLIDWORKS 2019 SP0 and later
 ## Examples
 
 - [Create Normal Cut Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Normal_Cut_Feature_Example_CSharp.htm)
+- [Example on the help page of ISMNormalCutFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMNormalCutFeatureData2.html)
 
 ## Accessors
 

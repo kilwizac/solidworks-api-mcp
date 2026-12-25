@@ -29,3 +29,7 @@ If developing a C++ application, use swAssemblyLargeDesignReviewStateChangeNotif
 ## Availability
 
 SOLIDWORKS 2024 SP2 and later
+
+## Examples
+
+- [Example on the help page of DAssemblyDocEvents_LargeDesignReviewStateChangeNotifyEventHandler](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.DAssemblyDocEvents_LargeDesignReviewStateChangeNotifyEventHandler.html)

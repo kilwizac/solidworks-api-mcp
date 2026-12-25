@@ -2,7 +2,7 @@
 type: method
 interface: ISafeArrayUtility
 member: GetByte
-returns: System.byte
+returns: System.Byte
 docset: sldworksapi
 deprecated: false
 since_version: 2015 SP0
@@ -16,7 +16,7 @@ Gets the specified byte value in a Variant SafeArray of byte values.
 ## Signature
 
 ```csharp
-System.byte GetByte(System.Object VariantArray, System.Int32 Index)
+System.Byte GetByte(System.Object VariantArray, System.Int32 Index)
 ```
 
 ## Parameters

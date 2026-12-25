@@ -48,7 +48,7 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [IAdvancedHoleElementData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedHoleElementData.html)
+See the examples.
 
 ## See Also
 

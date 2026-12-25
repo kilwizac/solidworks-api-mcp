@@ -34,18 +34,16 @@ Feature IInsertMoveFace2(System.Int32 MoveType, System.Boolean ReverseDir, Syste
 
   - in-process, unmanaged C++: Pointer to an array three doubles for delta x, delta y, and delta z direction translation
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `RotationParams` (System.Double):
 
   - in-process, unmanaged C++: Pointer to an array six doubles:
     - first three doubles are the x, y, and z rotation origin
     - last three doubles are the x, y, and z rotation angle
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

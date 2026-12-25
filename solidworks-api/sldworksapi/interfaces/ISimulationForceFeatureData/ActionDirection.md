@@ -22,9 +22,8 @@ System.Object ActionDirection {get; set;}
 
 ## Return Value
 
-Along an axis defined by an edge or a plane
-
-Along the line-of-sight between two points
+- Along an axis defined by an edge or a plane
+- Along the line-of-sight between two points
 
 ## Remarks
 

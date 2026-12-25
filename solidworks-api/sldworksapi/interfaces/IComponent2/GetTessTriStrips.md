@@ -55,7 +55,7 @@ For each face:
 
 ...
 
-- sa[3 + sa[3] = number of vertices in last strip of this face
+- sa[3 + sa[3]] = number of vertices in last strip of this face
 
 For each strip, i:
 - sa[3 + sa[3] + 1] = X value of first vertex in this strip of the face

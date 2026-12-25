@@ -33,7 +33,3 @@ To stretch width and height of the appearance texture yourself, call IRenderMate
 ## Availability
 
 SOLIDWORKS 2008 SP0 and later
-
-## Examples
-
-- [IRenderMaterial::FileName](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRenderMaterial~FileName.html)

@@ -16,7 +16,7 @@ Obsolete. Superseded by IModelDocExtension::GetMassProperties2.
 ## Signature
 
 ```csharp
-System.Double IGetMassProperties(System.Int32 Accuracy, out System.Int32 Status)
+System.Double IGetMassProperties(System.Int32 Accuracy, ref System.Int32 Status)
 ```
 
 ## Parameters
@@ -32,9 +32,8 @@ System.Double IGetMassProperties(System.Int32 Accuracy, out System.Int32 Status)
 
 - in-process, unmanaged C++: Pointer to an array of size 13; the last element is the accuracy at which returned mass properties are calculated (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

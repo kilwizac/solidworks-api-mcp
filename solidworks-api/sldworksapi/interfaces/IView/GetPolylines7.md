@@ -25,9 +25,8 @@ System.Object GetPolylines7(System.Int16 CrossHatchOption, out System.Object Pol
 
   - 0 = include crosshatch lines
 
-  1 = exclude crosshatch lines
-
-  2 = include only crosshatch lines
+  - 1 = exclude crosshatch lines
+  - 2 = include only crosshatch lines
 - `Polylines` (System.Object): Array of doubles of the lines in the view
 
 ## Return Value

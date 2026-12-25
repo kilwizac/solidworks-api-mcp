@@ -17,7 +17,7 @@ SOLIDWORKS 2020 SP3.1 and later
 
 ## Examples
 
-- [IPLMObjectSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPLMObjectSpecification.html)
+See the examples.
 
 ## Accessors
 

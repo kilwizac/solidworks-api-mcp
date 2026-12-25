@@ -33,7 +33,7 @@ SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- [IImport3DInterconnectData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IImport3DInterconnectData.html)
+See the examples.
 
 ## See Also
 

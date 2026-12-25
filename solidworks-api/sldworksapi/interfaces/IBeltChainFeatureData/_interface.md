@@ -26,6 +26,7 @@ SOLIDWORKS 2022 SP0 and later
 
 - [Create Belt/Chain Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Belt_Chain_Feature_Example_VBNET.htm)
 - [Create Belt/Chain Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Belt_Chain_Feature_Example_CSharp.htm)
+- [Example on the help page of IBeltChainFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBeltChainFeatureData.html)
 
 ## Accessors
 

@@ -29,28 +29,26 @@ System.Int32 FullyDefineSketch(System.Boolean EntitiesToFullyDefine, System.Bool
 
   - 0 = Chain
 
-  1 = Baseline
-
-  2 = Ordinate
+  - 1 = Baseline
+  - 2 = Ordinate
 - `HorizontalDatumDisp` (System.Object): Horizontal datum (model edge, model vertex, sketch line, sketch point), or, if Nothing or null, use entity with selection mark = 6
 - `VerticalDimScheme` (System.Int32):
 
   - 0 = Chain
 
-  1 = Baseline
-
-  2 = Ordinate
+  - 1 = Baseline
+  - 2 = Ordinate
 - `VerticalDatumDisp` (System.Object): Vertical datum (model edge, model vertex, sketch line, sketch point), or, if Nothing or null, use entity with selection mark = 6
 - `HorizontalDimPlacement` (System.Int32):
 
   - 0 = Above sketch
 
-  1 = Below sketch
+  - 1 = Below sketch
 - `VerticalDimPlacement` (System.Int32):
 
   - 0 = Right of sketch
 
-  1 = Left of sketch
+  - 1 = Left of sketch
 
 ## Return Value
 

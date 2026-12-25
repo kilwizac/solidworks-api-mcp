@@ -108,6 +108,12 @@ export function isExamplePage(href: unknown): href is string {
   return typeof href === "string" && /^[^/:#]+\.html?$/i.test(href);
 }
 
+/** `DPartDocEvents_FileSaveNotifyEventHandler` -> the event, and the interface whose objects raise it. */
+export function eventOf(handler: string): { source: string; event: string } | undefined {
+  const [, source, event] = /^D(\w+?)Events_(\w+?)(?:EventHandler)?$/.exec(handler) ?? [];
+  return source && event ? { source: `I${source}`, event } : undefined;
+}
+
 /** Parses a user-supplied limit: numbers and numeric strings are truncated, negatives clamp to 0. */
 export function parse_limit(value: unknown, defaultValue: number | null): number | null {
   if (value === null || value === undefined) {

@@ -26,3 +26,7 @@ IScanTo3D
 ## Availability
 
 SOLIDWORKS 2015 SP0 and later
+
+## Examples
+
+See the examples.

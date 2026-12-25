@@ -26,9 +26,8 @@ Body2 IDeleteFacesMakeSheetBodies(System.Int32 FaceCount, ref Face2 FaceList, Sy
 
   - in-process, unmanaged C++: Pointer to an array of the faces
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `SheetCount` (System.Int32): Number of sheets bodies to create
 
 ## Return Value

@@ -2,7 +2,7 @@
 type: method
 interface: IModelDocExtension
 member: IGetPersistReference3
-returns: System.byte
+returns: System.Byte
 docset: sldworksapi
 deprecated: false
 since_version: 2007 SP3
@@ -16,7 +16,7 @@ Gets the persistent reference ID for the specified object in this model document
 ## Signature
 
 ```csharp
-System.byte IGetPersistReference3(System.Object DipsObj, System.Int32 Count)
+System.Byte IGetPersistReference3(System.Object DipsObj, System.Int32 Count)
 ```
 
 ## Parameters

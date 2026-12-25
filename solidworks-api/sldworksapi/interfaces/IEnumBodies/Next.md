@@ -16,7 +16,7 @@ Obsolete. Superseded by IEnumBodies2::Next.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out Body Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out Body Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

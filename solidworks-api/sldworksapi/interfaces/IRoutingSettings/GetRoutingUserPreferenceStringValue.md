@@ -34,7 +34,7 @@ SOLIDWORKS 2011 SP0 and later
 
 ## Examples
 
-- [IRoutingSettings](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRoutingSettings.html)
+See the examples.
 
 ## See Also
 

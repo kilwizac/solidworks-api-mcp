@@ -16,7 +16,7 @@ Gets the next sketch point in the sketch points enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out SketchPoint Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out SketchPoint Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

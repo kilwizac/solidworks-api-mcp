@@ -16,7 +16,7 @@ Obsolete. See IMathTransform::IGetData2.
 ## Signature
 
 ```csharp
-void IGetData(out MathVector XAxisObjOut, out MathVector YAxisObjOut, out MathVector ZAxisObjOut, out MathVector TransformObjOut, out System.Double ScaleOut)
+void IGetData(ref MathVector XAxisObjOut, ref MathVector YAxisObjOut, ref MathVector ZAxisObjOut, ref MathVector TransformObjOut, ref System.Double ScaleOut)
 ```
 
 ## Parameters

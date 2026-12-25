@@ -19,11 +19,6 @@
  "parameters": [],
  "returns": "Entities to mate (see Remarks)",
  "remarks": "You can create perpendicular mates with the following mate entity combinations:\n\n| Mate entity/Mate entity | IRefAxis; (cone, cylinder) | IFace2; (extrusion face, draft is not allowed) | IEdge, IRefAxis, ICenterLine, ISketchLine; (line) | IRefPlane | ISurface, IFace2; (non-analytic; surface) |\n|---|---|---|---|---|---|\n| IRefAxis (cone, cylinder) | ● | ● | ● |  | ● |\n| IFace2 (extrusion face, draft is not allowed) | ● | ● | ● |  |  |\n| IEdge, IRefAxis, ICenterLine, ISketchLine (line) | ● | ● | ● | ● | ● |\n| IRefPlane |  |  | ● | ● |  |\n| ISurface, IFace2; (non-analytic surface) | ● |  | ● |  | ● |\n\nInstead of specifying this property, you can use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 1. You can pre-select mate entities during mate creation, but not during mate editing.",
- "examples": [
-  {
-   "title": "IPerpendicularMateFeatureData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPerpendicularMateFeatureData.html"
-  }
- ],
+ "examples": [],
  "related": []
 }

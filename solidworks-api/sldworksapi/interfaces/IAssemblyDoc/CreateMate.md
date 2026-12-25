@@ -65,6 +65,10 @@ To create:
 
 SOLIDWORKS 2018 SP0 and later
 
+## Examples
+
+See the Example sections of the interfaces listed in Remarks.
+
 ## See Also
 
 - `IAssemblyDoc.AutoMateRepair`

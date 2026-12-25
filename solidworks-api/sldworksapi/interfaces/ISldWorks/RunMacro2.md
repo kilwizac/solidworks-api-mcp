@@ -45,6 +45,10 @@ See SOLIDWORKS Macros for details.
 
 SOLIDWORKS 2009 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.RunMacro2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~RunMacro2.html)
+
 ## See Also
 
 - `ISldWorks.GetCurrentMacroPathFolder`

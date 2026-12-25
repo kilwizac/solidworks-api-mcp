@@ -31,3 +31,7 @@ ICustomPropertyManager
 ## Availability
 
 SOLIDWORKS 2024 SP0 and later
+
+## Examples
+
+- [Example on the help page of IComponent2.CustomPropertyManager](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IComponent2~CustomPropertyManager.html)

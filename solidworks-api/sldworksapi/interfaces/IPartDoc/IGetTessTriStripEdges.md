@@ -23,9 +23,8 @@ System.Int32 IGetTessTriStripEdges()
 
 - in-process, unmanaged C++: Pointer to an array of longs containing the list of edge IDs for this part document (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

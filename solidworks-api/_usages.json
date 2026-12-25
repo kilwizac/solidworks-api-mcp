@@ -82,8 +82,6 @@
    "IView.GetFirstAnnotation3",
    "IWeldSymbol.GetAnnotation",
    "IDimXpertAnnotation.GetDisplayEntity",
-   "IRevisionCloud.GetAnnotation",
-   "IWeldBead.GetAnnotation",
    "IAnnotation.GetNext",
    "IAnnotation.GetNext2",
    "IAnnotation.IGetNext",
@@ -113,6 +111,7 @@
    "IModelDocExtension.InsertAnnotationFavorite",
    "IMultiJogLeader.IGetAnnotation",
    "INote.IGetAnnotation",
+   "IRevisionCloud.GetAnnotation",
    "IRevisionCloud.IGetAnnotation",
    "ISFSymbol.IGetAnnotation",
    "IView.GetFirstAnnotation",
@@ -120,6 +119,7 @@
    "IView.IGetAnnotations",
    "IView.IGetFirstAnnotation",
    "IView.IGetFirstAnnotation2",
+   "IWeldBead.GetAnnotation",
    "IWeldSymbol.IGetAnnotation"
   ],
   "accepts": [
@@ -297,8 +297,8 @@
  },
  "IBaseFlangeFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -307,8 +307,8 @@
  },
  "IBeltChainFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ]
  },
  "IBendTable": {
@@ -438,8 +438,8 @@
    "IPartDoc.CreateNewBody",
    "IModeler.CreateExtrudedBody",
    "IBody2.CreateBodyFromSurfaces",
-   "IComponent2.GetBodies3",
    "IPartDoc.GetBodies2",
+   "IComponent2.GetBodies3",
    "IEdge.GetBody",
    "IModeler.CreateLoftBody2",
    "IBody2.CreateBodyFromFaces",
@@ -463,25 +463,15 @@
    "IComponent2.IGetBody",
    "IEnumBodies2.Next",
    "IFace2.IGetBody",
-   "IFacet.GetBody",
-   "IGraphicsBody.GetBody",
-   "IGraphicsBody.SurfaceFromMesh",
    "ILoop2.SweepPlanarLoop",
    "IMacroFeatureData.EditBodies",
-   "IMeshBody.GetBody",
-   "IMeshBody.SurfaceFromMesh",
    "IModeler.CheckInterference",
    "IModeler.CheckInterferenceBetweenTwoBodies",
    "IModeler.CreateSheetFromFaces",
    "IModeler.CreateSheetFromSurface",
    "IModeler.ThickenSheet",
    "IPartDoc.ICreateNewBody2",
-   "IPartExplodeStep.GetBodies",
    "IScaleFeatureData.Bodies",
-   "ISweepFeatureData.Profile",
-   "IToolingSplitFeatureData.CavitySurfaces",
-   "IToolingSplitFeatureData.CoreSurfaces",
-   "IToolingSplitFeatureData.PartingSurfaces",
    "IAttribute.GetBody",
    "IBody2.Copy2",
    "IBody2.CreateTempBodyFromSurfaces",
@@ -527,9 +517,12 @@
    "IFace2.CreateSheetBodyByFaceExtension",
    "IFace2.ICreateSheetBody",
    "IFace2.ICreateSheetBodyByFaceExtension",
+   "IFacet.GetBody",
    "IFeature.GetBody",
    "IFeature.IGetBody2",
    "IFillPatternFeatureData.FeatureScopeBodies",
+   "IGraphicsBody.GetBody",
+   "IGraphicsBody.SurfaceFromMesh",
    "IIntersectFeatureData.GetIntersections",
    "IIntersectFeatureData.GetIntersectionsTools",
    "ILinearPatternFeatureData.FeatureScopeBodies",
@@ -543,6 +536,8 @@
    "IMacroFeatureData.EditBody",
    "IMacroFeatureData.IGetEditBodies",
    "IMassProperty2.SelectedItems",
+   "IMeshBody.GetBody",
+   "IMeshBody.SurfaceFromMesh",
    "IMidSurface2.GetFirstNeutralSheet",
    "IMidSurface2.GetNextNeutralSheet",
    "IMidSurface2.IGetFirstNeutralSheet",
@@ -586,6 +581,7 @@
    "IPartDoc.IGetProcessedBody2",
    "IPartDoc.IGetProcessedBodyWithSelFace2",
    "IPartDoc.IGetSectionedBody2",
+   "IPartExplodeStep.GetBodies",
    "IRevolveFeatureData2.FeatureScopeBodies",
    "IRevolveFeatureData2.IGetFeatureScopeBodies",
    "IRibFeatureData2.Body",
@@ -611,14 +607,18 @@
    "ISurfaceTrimFeatureData.PiecesToKeep",
    "ISweepFeatureData.FeatureScopeBodies",
    "ISweepFeatureData.IGetFeatureScopeBodies",
+   "ISweepFeatureData.Profile",
    "ITablePatternFeatureData.IGetPatternBodyArray",
    "ITablePatternFeatureData.PatternBodyArray",
    "IThickenFeatureData.FeatureScopeBodies",
    "IThickenFeatureData.IGetFeatureScopeBodies",
    "IThickenFeatureData.Surface",
+   "IToolingSplitFeatureData.CavitySurfaces",
+   "IToolingSplitFeatureData.CoreSurfaces",
    "IToolingSplitFeatureData.IGetCavitySurfaces",
    "IToolingSplitFeatureData.IGetCoreSurfaces",
    "IToolingSplitFeatureData.IGetPartingSurfaces",
+   "IToolingSplitFeatureData.PartingSurfaces",
    "IView.IGetBodies",
    "IWeldmentTrimExtendFeatureData.BodiesToBeTrimmed",
    "IWeldmentTrimExtendFeatureData.IGetBodiesToBeTrimmed",
@@ -633,7 +633,6 @@
    "IFeatureManager.InsertCombineFeature",
    "IModeler.MakeManifoldBodies",
    "IStructuralMemberFeatureData.GetSketchSegments",
-   "ICornerReliefFeatureData.SetBodyScope",
    "IEnumBodies2.Next",
    "IModeler.ThickenSheet",
    "IBody2.ICombineVolumes",
@@ -651,6 +650,7 @@
    "ICircularPatternFeatureData.ISetPatternBodyArray",
    "ICombineBodiesFeatureData.ISetBodiesToCombine",
    "IConfiguration.GetDisplayStateBodyProperties",
+   "ICornerReliefFeatureData.SetBodyScope",
    "ICurveDrivenPatternFeatureData.ISetPatternBodyArray",
    "IDeleteBodyFeatureData.ISetBodies",
    "IExtrudeFeatureData2.ISetFeatureScopeBodies",
@@ -775,8 +775,8 @@
  },
  "IBoundingBoxFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -845,8 +845,6 @@
    "ISketchSegment.Select3"
   ],
   "mentions": [
-   "IPropertyManagerPage2Handler9.OnSelectionboxCalloutCreated",
-   "IPropertyManagerPage2Handler9.OnSelectionboxCalloutDestroyed",
    "IPropertyManagerPage2Handler5.OnSelectionboxCalloutCreated",
    "IPropertyManagerPage2Handler5.OnSelectionboxCalloutDestroyed",
    "IPropertyManagerPage2Handler6.OnSelectionboxCalloutCreated",
@@ -855,6 +853,8 @@
    "IPropertyManagerPage2Handler7.OnSelectionboxCalloutDestroyed",
    "IPropertyManagerPage2Handler8.OnSelectionboxCalloutCreated",
    "IPropertyManagerPage2Handler8.OnSelectionboxCalloutDestroyed",
+   "IPropertyManagerPage2Handler9.OnSelectionboxCalloutCreated",
+   "IPropertyManagerPage2Handler9.OnSelectionboxCalloutDestroyed",
    "IPropertyManagerPageSelectionbox.SetCalloutLabel"
   ]
  },
@@ -942,8 +942,8 @@
  },
  "IChainPatternFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -968,8 +968,8 @@
  },
  "ICircularPatternFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -1001,14 +1001,14 @@
    "IDiagnoseResult.GetCoEdgesAtGap",
    "IEnumCoEdges.Next",
    "ILoop2.GetCoEdges",
-   "ISMGussetFeatureData.ReferenceLine",
    "ICoEdge.IGetNext",
    "ICoEdge.IGetPartner",
    "IDiagnoseResult.IGetCoEdgesAtGap",
    "ILoop.GetFirstCoEdge",
    "ILoop.IGetFirstCoEdge",
    "ILoop2.IGetCoEdges",
-   "ILoop2.IGetFirstCoEdge"
+   "ILoop2.IGetFirstCoEdge",
+   "ISMGussetFeatureData.ReferenceLine"
   ],
   "accepts": [
    "IEnumCoEdges.Next"
@@ -1143,7 +1143,6 @@
    "ISelectionMgr.IGetSelectedObjectsComponent"
   ],
   "accepts": [
-   "IThreadFeatureData.AccessSelections",
    "IAssemblyDoc.IComponentReload2",
    "IAssemblyDoc.IToolsCheckInterference2",
    "IAttributeDef.ICreateInstance3",
@@ -1178,6 +1177,7 @@
    "ISketchPatternFeatureData.IAccessSelections",
    "ISketchedBendFeatureData.IAccessSelections",
    "ITablePatternFeatureData.IAccessSelections",
+   "IThreadFeatureData.AccessSelections",
    "IVariableFilletFeatureData.IAccessSelections",
    "IWizardHoleFeatureData.IAccessSelections"
   ]
@@ -1211,15 +1211,7 @@
    "IAssemblyDoc.IAddComponents2",
    "IAssemblyDoc.ToolsCheckInterference2",
    "IAttribute.GetComponent",
-   "IClearanceResult.ComponentsOrFaces",
-   "IClearanceVerificationMgr.GetComponentsOrFacesToCheck",
-   "ICollisionDetectionGroup.GetComponents",
-   "IExplodeStep.GetComponents",
-   "IHoleSeriesFeatureData2.GetComponents",
    "IMateInPlace.Component",
-   "IMirrorComponentFeatureData.ComponentsToInstanceAlignToComponentOrigin",
-   "IMirrorComponentFeatureData.ComponentsToInstanceAlignToSelection",
-   "IMirrorComponentFeatureData.OppositeHandComponents",
    "ISimulationForceFeatureData.ReferenceComponent",
    "ISimulationMotorFeatureData.RelativeComponent",
    "IAssemblyDoc.AddPLMComponent",
@@ -1245,16 +1237,21 @@
    "ICavityFeatureData.IGetComponents",
    "IChainPatternFeatureData.Group1PatternComponent",
    "IChainPatternFeatureData.Group2PatternComponent",
+   "IClearanceResult.ComponentsOrFaces",
+   "IClearanceVerificationMgr.GetComponentsOrFacesToCheck",
    "ICollision.GetComponents",
+   "ICollisionDetectionGroup.GetComponents",
    "IComponent2.IGetChildren",
    "IConfiguration.GetDisplayStateComponentProperties",
    "IConfiguration.IGetRootComponent2",
    "IEntity.IGetComponent2",
    "IEnumComponents2.Next",
    "IExplodeStep.GetComponent",
+   "IExplodeStep.GetComponents",
    "IExplodeStep.IGetComponent",
    "IHoleSeriesFeatureData.GetComponents",
    "IHoleSeriesFeatureData.IGetComponents",
+   "IHoleSeriesFeatureData2.GetComponents",
    "IHoleSeriesFeatureData2.IGetComponents",
    "IInterference.IGetComponents",
    "IInterferenceDetectionMgr.GetInterferenceComponents",
@@ -1268,6 +1265,9 @@
    "IMassProperty2.SelectedItems",
    "IMateEntity.GetComponent",
    "IMateEntity.IGetComponent2",
+   "IMirrorComponentFeatureData.ComponentsToInstanceAlignToComponentOrigin",
+   "IMirrorComponentFeatureData.ComponentsToInstanceAlignToSelection",
+   "IMirrorComponentFeatureData.OppositeHandComponents",
    "IMotionPlotAxisFeatureData.ReferencePart",
    "ISelectionMgr.GetSelectedObjectsComponent",
    "ISelectionMgr.GetSelectedObjectsComponent2",
@@ -1298,18 +1298,8 @@
    "IView.GetVisibleEntityCount2",
    "IWrapSketchFeatureData.AccessSelections",
    "IAssemblyDoc.CreateSmartComponent",
-   "ICollisionDetectionGroup.SetComponents",
-   "ICosmeticWeldBeadFeatureData.AccessSelections",
    "IEndCapFeatureData.AccessSelections",
-   "IMirrorPartFeatureData.AccessSelections",
-   "IReferencePointCurveFeatureData.AccessSelections",
-   "ISMGussetFeatureData.AccessSelections",
    "ISaveBodyFeatureData.AccessSelections",
-   "IShutOffSurfaceFeatureData.AccessSelections",
-   "ISplitLineFeatureData.AccessSelections",
-   "ISurfaceFlattenFeatureData.AccessSelections",
-   "IToolingSplitFeatureData.AccessSelections",
-   "IWeldmentBeadFeatureData.AccessSelections",
    "IAssemblyDoc.ComponentReload2",
    "IAssemblyDoc.GetPhysicalSimulationComponents",
    "IAssemblyDoc.IComponentReload3",
@@ -1329,10 +1319,12 @@
    "IChamferFeatureData2.IAccessSelections",
    "ICircularPatternFeatureData.IAccessSelections2",
    "IClosedCornerFeatureData.IAccessSelections2",
+   "ICollisionDetectionGroup.SetComponents",
    "ICompositeCurveFeatureData.AccessSelections",
    "IConnectionPointFeatureData.IAccessSelections",
    "ICoordinateSystemFeatureData.IAccessSelections",
    "ICosmeticThreadFeatureData.IAccessSelections",
+   "ICosmeticWeldBeadFeatureData.AccessSelections",
    "ICurveDrivenPatternFeatureData.IAccessSelections",
    "IDeleteBodyFeatureData.AccessSelections",
    "IDeleteFaceFeatureData.IAccessSelections",
@@ -1362,6 +1354,7 @@
    "ILoftFeatureData.IAccessSelections",
    "ILoftedBendsFeatureData.IAccessSelections",
    "IMacroFeatureData.IAccessSelections",
+   "IMirrorPartFeatureData.AccessSelections",
    "IMirrorPatternFeatureData.IAccessSelections2",
    "IMirrorSolidFeatureData.IAccessSelections2",
    "IMiterFlangeFeatureData.IAccessSelections2",
@@ -1370,23 +1363,28 @@
    "IRefAxisFeatureData.IAccessSelections",
    "IRefPlaneFeatureData.IAccessSelections",
    "IRefPointFeatureData.IAccessSelections",
+   "IReferencePointCurveFeatureData.AccessSelections",
    "IReplaceFaceFeatureData.IAccessSelections",
    "IRevolveFeatureData2.IAccessSelections",
    "IRibFeatureData2.IAccessSelections",
    "IRipFeatureData.IAccessSelections",
    "IRuledSurfaceFeatureData.AccessSelections",
+   "ISMGussetFeatureData.AccessSelections",
    "IScaleFeatureData.IAccessSelections",
    "ISheetMetalFeatureData.IAccessSelections2",
    "IShellFeatureData.IAccessSelections",
+   "IShutOffSurfaceFeatureData.AccessSelections",
    "ISimpleFilletFeatureData2.IAccessSelections",
    "ISimpleHoleFeatureData2.IAccessSelections",
    "ISketchPatternFeatureData.IAccessSelections2",
    "ISketchedBendFeatureData.IAccessSelections2",
    "ISplitBodyFeatureData.AccessSelections",
+   "ISplitLineFeatureData.AccessSelections",
    "ISurfExtrudeFeatureData.IAccessSelections",
    "ISurfRevolveFeatureData.IAccessSelections",
    "ISurfaceCutFeatureData.IAccessSelections",
    "ISurfaceExtendFeatureData.IAccessSelections",
+   "ISurfaceFlattenFeatureData.AccessSelections",
    "ISurfaceKnitFeatureData.IAccessSelections",
    "ISurfaceOffsetFeatureData.IAccessSelections",
    "ISurfacePlanarFeatureData.IAccessSelections",
@@ -1395,11 +1393,13 @@
    "ISweepFeatureData.IAccessSelections",
    "ITablePatternFeatureData.IAccessSelections2",
    "IThickenFeatureData.IAccessSelections",
+   "IToolingSplitFeatureData.AccessSelections",
    "IVariableFilletFeatureData2.IAccessSelections",
    "IView.GetVisibleEntities",
    "IView.GetVisibleEntityCount",
    "IView.IGetVisibleEntities",
    "IView.IGetVisibleEntities2",
+   "IWeldmentBeadFeatureData.AccessSelections",
    "IWeldmentTrimExtendFeatureData.AccessSelections",
    "IWizardHoleFeatureData2.IAccessSelections"
   ],
@@ -1437,54 +1437,37 @@
    "ISurfaceOffsetFeatureData.AccessSelections",
    "ISheetMetalFeatureData.AccessSelections",
    "IView.GetVisibleDrawingComponents",
-   "IBeltChainFeatureData.AccessSelections",
-   "IConvertSolidFeatureData.AccessSelections",
-   "ICornerReliefFeatureData.AccessSelections",
-   "ICornerTreatmentFeatureData.AccessSelections",
    "ICosmeticThreadFeatureData.AccessSelections",
    "IFlatPatternFeatureData.AccessSelections",
-   "IGroundPlaneFeatureData.AccessSelections",
-   "IHoleSeriesFeatureData2.AccessSelections",
-   "ILibraryFormToolFeatureData.AccessSelections",
    "IMacroFeatureData.AccessSelections",
    "IRefPlaneFeatureData.AccessSelections",
-   "IRefPointFeatureData.AccessSelections",
-   "IReplaceFaceFeatureData.AccessSelections",
-   "IRipFeatureData.AccessSelections",
-   "ISMNormalCutFeatureData.AccessSelections",
-   "ISMNormalCutFeatureData2.AccessSelections",
    "IScaleFeatureData.AccessSelections",
-   "IShellFeatureData.AccessSelections",
-   "ISimpleHoleFeatureData2.AccessSelections",
-   "ISketchPatternFeatureData.AccessSelections",
    "ISketchedBendFeatureData.AccessSelections",
-   "ISurfExtrudeFeatureData.AccessSelections",
    "ISurfaceKnitFeatureData.AccessSelections",
-   "ISurfacePlanarFeatureData.AccessSelections",
-   "ISurfaceRadiateFeatureData.AccessSelections",
-   "ISurfaceTrimFeatureData.AccessSelections",
-   "ISweepFeatureData.AccessSelections",
-   "ISweptFlangeFeatureData.AccessSelections",
-   "ITabAndSlotFeatureData.AccessSelections",
    "IThickenFeatureData.AccessSelections",
-   "IThreadFeatureData.AccessSelections",
-   "IVariableFilletFeatureData2.AccessSelections",
    "IAssemblyDoc.IsComponentTreeValid",
    "IBaseFlangeFeatureData.AccessSelections",
+   "IBeltChainFeatureData.AccessSelections",
    "IBendsFeatureData.AccessSelections",
    "ICircularPatternFeatureData.AccessSelections",
    "IConnectionPointFeatureData.AccessSelections",
+   "IConvertSolidFeatureData.AccessSelections",
+   "ICornerReliefFeatureData.AccessSelections",
+   "ICornerTreatmentFeatureData.AccessSelections",
    "IDerivedPartFeatureData.AccessSelections",
    "IDerivedPatternFeatureData.IGetSeedComponentArray",
    "IDerivedPatternFeatureData.ISetSeedComponentArray",
    "IDraftFeatureData2.AccessSelections",
    "IEdgeFlangeFeatureData.AccessSelections",
    "IFillPatternFeatureData.AccessSelections",
+   "IGroundPlaneFeatureData.AccessSelections",
    "IHemFeatureData.AccessSelections",
    "IHoleSeriesFeatureData.AccessSelections",
    "IHoleSeriesFeatureData.IAccessSelections",
+   "IHoleSeriesFeatureData2.AccessSelections",
    "IHoleSeriesFeatureData2.IAccessSelections",
    "IJogFeatureData.AccessSelections",
+   "ILibraryFormToolFeatureData.AccessSelections",
    "ILocalCircularPatternFeatureData.IGetSeedComponentArray",
    "ILocalCircularPatternFeatureData.ISetSeedComponentArray",
    "ILocalCurvePatternFeatureData.AccessSelections",
@@ -1497,12 +1480,29 @@
    "IMiterFlangeFeatureData.AccessSelections",
    "IOneBendFeatureData.AccessSelections",
    "IProjectionCurveFeatureData.AccessSelections",
+   "IRefPointFeatureData.AccessSelections",
+   "IReplaceFaceFeatureData.AccessSelections",
    "IRevolveFeatureData2.AccessSelections",
    "IRibFeatureData2.AccessSelections",
+   "IRipFeatureData.AccessSelections",
+   "ISMNormalCutFeatureData.AccessSelections",
+   "ISMNormalCutFeatureData2.AccessSelections",
+   "IShellFeatureData.AccessSelections",
    "ISimpleFilletFeatureData2.AccessSelections",
+   "ISimpleHoleFeatureData2.AccessSelections",
+   "ISketchPatternFeatureData.AccessSelections",
    "IStructureSystemMemberFeatureData.AccessSelections",
+   "ISurfExtrudeFeatureData.AccessSelections",
    "ISurfRevolveFeatureData.AccessSelections",
    "ISurfaceExtendFeatureData.AccessSelections",
+   "ISurfacePlanarFeatureData.AccessSelections",
+   "ISurfaceRadiateFeatureData.AccessSelections",
+   "ISurfaceTrimFeatureData.AccessSelections",
+   "ISweepFeatureData.AccessSelections",
+   "ISweptFlangeFeatureData.AccessSelections",
+   "ITabAndSlotFeatureData.AccessSelections",
+   "IThreadFeatureData.AccessSelections",
+   "IVariableFilletFeatureData2.AccessSelections",
    "IWizardHoleFeatureData2.AccessSelections"
   ]
  },
@@ -1570,7 +1570,8 @@
  },
  "IConvertSolidFeatureData": {
   "returns": [
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -1630,8 +1631,8 @@
  },
  "ICornerReliefFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ]
  },
  "ICornerTreatmentFeatureData": {
@@ -1724,14 +1725,10 @@
    "ISurface.MakeIsoCurve2",
    "IBody2.IAddProfileArc",
    "IBody2.IAddProfileLine",
-   "ICoincidentMateFeatureData.EntitiesToMate",
    "IEdge.IGetCurve",
    "IModeler.CreatePCurve",
-   "ISMNormalCutFeatureData2.CutDirection",
    "ISketchSegment.IGetCurve",
    "ISurface.IntersectSurface",
-   "ISweepFeatureData.Path",
-   "ISweepFeatureData.Profile",
    "ITablePatternFeatureData.ReferencePoint",
    "IBody.AddProfileArc",
    "IBody.AddProfileBspline",
@@ -1752,7 +1749,7 @@
    "IBody2.IAddProfileLineDLL",
    "ICoEdge.GetCurve",
    "ICoEdge.IGetCurve",
-   "ICoEdge.IGetEdge",
+   "ICoincidentMateFeatureData.EntitiesToMate",
    "ICurve.Copy",
    "ICurve.CreateTrimmedCurve",
    "ICurve.ExtentCurve",
@@ -1778,6 +1775,7 @@
    "IModeler.IMergeCurves",
    "IModeler.MergeCurves",
    "IModeler.ProjectCurveOnSurface",
+   "ISMNormalCutFeatureData2.CutDirection",
    "ISilhouetteEdge.GetCurve",
    "ISketchPatternFeatureData.ReferencePoint",
    "ISurface.CreateNewCurve",
@@ -1789,7 +1787,9 @@
    "ISurface.IMakeIsoCurves",
    "ISurface.MakeIsoCurve",
    "ISurface.MakeIsoCurves",
-   "ISweepFeatureData.GuideCurves"
+   "ISweepFeatureData.GuideCurves",
+   "ISweepFeatureData.Path",
+   "ISweepFeatureData.Profile"
   ],
   "accepts": [
    "IBody2.ICreateExtrusionSurface",
@@ -1836,7 +1836,8 @@
  },
  "ICurveDrivenPatternFeatureData": {
   "returns": [
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -1855,23 +1856,23 @@
    "IHemFeatureData.GetCustomBendAllowance",
    "IOneBendFeatureData.GetCustomBendAllowance",
    "ISketchedBendFeatureData.GetCustomBendAllowance",
-   "ISheetMetalFeatureData.GetCustomBendAllowance",
    "IBaseFlangeFeatureData.GetCustomBendAllowance",
+   "IBendsFeatureData.GetCustomBendAllowance",
    "IEdgeFlangeFeatureData.GetCustomBendAllowance",
    "IJogFeatureData.GetCustomBendAllowance",
-   "IBendsFeatureData.GetCustomBendAllowance",
    "IMiterFlangeFeatureData.GetCustomBendAllowance",
+   "ISheetMetalFeatureData.GetCustomBendAllowance",
    "ISweptFlangeFeatureData.GetCustomBendAllowance"
   ],
   "accepts": [
    "IFeatureManager.InsertSheetMetalEdgeFlange2",
    "IFeatureManager.InsertSheetMetalBaseFlange2",
    "IFeatureManager.InsertSheetMetalHem2",
+   "ISketchedBendFeatureData.SetCustomBendAllowance",
    "IBaseFlangeFeatureData.Initialize",
+   "IBendsFeatureData.SetCustomBendAllowance",
    "IConvertSolidFeatureData.Initialize",
    "IEdgeFlangeFeatureData.SetCustomBendAllowance",
-   "ISketchedBendFeatureData.SetCustomBendAllowance",
-   "IBendsFeatureData.SetCustomBendAllowance",
    "IFeatureManager.IInsertSheetMetalEdgeFlange2",
    "IFeatureManager.InsertSheetMetal3dBend",
    "IFeatureManager.InsertSheetMetalBaseFlange",
@@ -2017,8 +2018,8 @@
  },
  "IDerivedPatternFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -2058,8 +2059,8 @@
  },
  "IDimPatternFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -2882,7 +2883,6 @@
   "returns": [
    "IDrawingDoc.InsertDowelSymbol",
    "IView.GetDowelSymbols",
-   "IDowelSymbol.GetArcPoints",
    "IDowelSymbol.GetNext",
    "IDowelSymbol.IGetNext",
    "IDrawingDoc.IInsertDowelSymbol",
@@ -2991,35 +2991,12 @@
    "IView.GetRelatedTangentEdges",
    "IReferenceCurve.GetFirstSegment",
    "IReferenceCurve.GetNextSegment",
-   "ISweptFlangeFeatureData.Path",
-   "ISweptFlangeFeatureData.Profile",
-   "IAngleMateFeatureData.EntitiesToMate",
-   "ICoincidentMateFeatureData.EntitiesToMate",
-   "IConcentricMateFeatureData.EntitiesToMate",
-   "IConvertSolidFeatureData.BendEdges",
    "ICosmeticThreadFeatureData.Edge",
-   "ICosmeticWeldBeadFeatureData.GetReferenceEdges",
-   "IDistanceMateFeatureData.EntitiesToMate",
    "IEdge.GetTangentEdges",
-   "IExplodeStep.DivergeDirection",
-   "IFacet.GetFacetEdges",
-   "IGearMateFeatureData.EntitiesToMate",
-   "IHingeMateFeatureData.EntitiesToMate",
-   "ILinearCouplerMateFeatureData.MateEntity1",
-   "ILinearCouplerMateFeatureData.MateEntity2",
    "IMacroFeatureData.GetEntitiesNeedUserId",
-   "IMirrorComponentFeatureData.AlignmentReferences",
-   "ISMGussetFeatureData.ReferenceLine",
-   "ISMNormalCutFeatureData2.CutDirection",
-   "IShutOffSurfaceFeatureData.Edges",
    "ISketchContour.GetEdges",
-   "ISweepFeatureData.Path",
-   "ISweepFeatureData.Profile",
-   "ISymmetricMateFeatureData.EntitiesToMate",
-   "IThreadFeatureData.Edge",
-   "IVariableFilletFeatureData2.GetFilletEdgeAtIndex",
-   "IWeldmentBeadFeatureData.GetVirtualEdges",
    "IAdvancedHoleElementData.SelectionEntity",
+   "IAngleMateFeatureData.EntitiesToMate",
    "IAngleMateFeatureData.ReferenceEntity",
    "IBody2.GetIntersectionEdges",
    "IBody2.IGetEdges",
@@ -3032,19 +3009,30 @@
    "IChainPatternFeatureData.Path",
    "IChamferFeatureData2.IGetEdges",
    "ICoEdge.IGetEdge",
+   "ICoincidentMateFeatureData.EntitiesToMate",
+   "IConcentricMateFeatureData.EntitiesToMate",
+   "IConvertSolidFeatureData.BendEdges",
    "ICosmeticWeldBeadFeatureData.GetEntities",
    "ICosmeticWeldBeadFeatureData.GetEntitiesWeldPath",
+   "ICosmeticWeldBeadFeatureData.GetReferenceEdges",
    "ICurveDrivenPatternFeatureData.D2Direction",
+   "IDistanceMateFeatureData.EntitiesToMate",
    "IDraftFeatureData2.IGetPartingLines",
    "IDraftFeatureData2.PartingLines",
    "IEdge.IGetTangentEdges",
    "IEnumEdges.Next",
+   "IExplodeStep.DivergeDirection",
    "IFace2.GetSilhoutteEdges",
    "IFace2.GetSilhoutteEdgesVB",
    "IFace2.IGetEdges",
    "IFace2.IGetSilhoutteEdges",
    "IFace2.IImprintCurve",
    "IFace2.ImprintCurve",
+   "IFacet.GetFacetEdges",
+   "IGearMateFeatureData.EntitiesToMate",
+   "IHingeMateFeatureData.EntitiesToMate",
+   "ILinearCouplerMateFeatureData.MateEntity1",
+   "ILinearCouplerMateFeatureData.MateEntity2",
    "ILinearPatternFeatureData.D1Axis",
    "ILinearPatternFeatureData.D1EndReference",
    "ILinearPatternFeatureData.D1EndSeedReference",
@@ -3062,6 +3050,7 @@
    "ILocalLinearPatternFeatureData.RotationAxis",
    "ILoop2.IGetEdges",
    "IMacroFeatureData.IGetEntitiesNeedUserId",
+   "IMirrorComponentFeatureData.AlignmentReferences",
    "IModeler.IImprintingFaces",
    "IModeler.ImprintingFaces",
    "IPartExplodeStep.GetExplodeDirection",
@@ -3074,6 +3063,9 @@
    "IReferenceCurve.IGetFirstSegment",
    "IReferenceCurve.IGetNextSegment",
    "IReferenceCurve.IGetSegments",
+   "ISMGussetFeatureData.ReferenceLine",
+   "ISMNormalCutFeatureData2.CutDirection",
+   "IShutOffSurfaceFeatureData.Edges",
    "IShutOffSurfaceFeatureData.IGetEdges",
    "IShutOffSurfaceFeatureData.IGetLoopEdges",
    "ISimpleFilletFeatureData2.Edges",
@@ -3095,17 +3087,24 @@
    "ISweepFeatureData.EndDirectionVector",
    "ISweepFeatureData.GetPathAlignmentDirectionVector",
    "ISweepFeatureData.GuideCurves",
+   "ISweepFeatureData.Path",
+   "ISweepFeatureData.Profile",
    "ISweepFeatureData.StartDirectionVector",
+   "ISweptFlangeFeatureData.Path",
+   "ISweptFlangeFeatureData.Profile",
+   "ISymmetricMateFeatureData.EntitiesToMate",
    "ITabAndSlotGroupData.SelectionTabEdge",
    "ITessellation.GetEdgeFins",
    "ITessellation.GetFinEdge",
    "ITessellation.IGetEdgeFins",
    "ITessellation.IGetFinEdge",
+   "IThreadFeatureData.Edge",
    "IThreadFeatureData.GetEndConditionReference",
    "IThreadFeatureData.StartEntity",
    "IVariableFilletFeatureData.GetFilletEdgeAtIndex",
    "IVariableFilletFeatureData.IGetFilletEdgeAtIndex",
    "IVariableFilletFeatureData2.GetControlPointRadiusAtIndex",
+   "IVariableFilletFeatureData2.GetFilletEdgeAtIndex",
    "IVariableFilletFeatureData2.GetSetbackVertexDistance",
    "IVariableFilletFeatureData2.IGetFilletEdgeAtIndex",
    "IVariableFilletFeatureData2.IGetSetbackVertexDistance",
@@ -3113,12 +3112,12 @@
    "IView.GetPolylines6",
    "IView.IGetPolylines6",
    "IView.IGetRelatedTangentEdges",
+   "IWeldmentBeadFeatureData.GetVirtualEdges",
    "IWeldmentBeadFeatureData.IGetVirtualEdges"
   ],
   "accepts": [
    "IMacroFeatureData.SetEdgeUserId",
    "IMacroFeatureData.GetEdgeUserId",
-   "ISimpleFilletFeatureData2.GetPartialEdgeFilletData",
    "IBody.IDraftBody",
    "IBody2.IDraftBody",
    "IBody2.IDraftBody2",
@@ -3144,6 +3143,7 @@
    "IPartExplodeStep.SetExplodeDirection",
    "IPartingLineFeatureData.ISetPartingLines",
    "IShutOffSurfaceFeatureData.ISetEdges",
+   "ISimpleFilletFeatureData2.GetPartialEdgeFilletData",
    "ISimpleFilletFeatureData2.IGetSetbackVertexDistance",
    "ISimpleFilletFeatureData2.ISetEdges",
    "ISimpleFilletFeatureData2.ISetSetbackVertexDistance",
@@ -3165,16 +3165,16 @@
    "ISelectionMgr.GetSelectionPoint2",
    "IParallelMateFeatureData.EntitiesToMate",
    "IPerpendicularMateFeatureData.EntitiesToMate",
-   "ITangentMateFeatureData.EntitiesToMate",
    "ISelectionMgr.IGetSelectionPoint2",
    "ISketchBlockInstance.GetAttachedEntities",
-   "ISlicingData.PlaneReferences"
+   "ISlicingData.PlaneReferences",
+   "ITangentMateFeatureData.EntitiesToMate"
   ]
  },
  "IEdgeFlangeFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -3207,17 +3207,16 @@
    "IView.GetVisibleEntities2",
    "IEntity.GetSafeEntity",
    "IModelDocExtension.GetCorrespondingEntity",
-   "ICoincidentMateFeatureData.EntitiesToMate",
    "IDraftFeatureData2.GetDraftedEntities",
    "IMateReference.ReferenceEntity",
    "IPartDoc.GetEntityByName",
    "IPartDoc.GetNamedEntities",
    "IPartDoc.IGetEntityByName",
-   "IPartDoc.IGetEntityName",
    "IPartDoc.IGetNamedEntities",
    "IAttribute.GetEntity",
    "IAttribute.IGetEntity",
    "IAttribute.IGetEntity2",
+   "ICoincidentMateFeatureData.EntitiesToMate",
    "IComponent2.GetCorrespondingEntity",
    "IComponent2.IGetCorrespondingEntity",
    "IDraftFeatureData2.IGetDraftedEntities",
@@ -3507,8 +3506,8 @@
  "IExplodeStep": {
   "returns": [
    "IConfiguration.GetExplodeStep",
-   "IConfiguration.AddExplodeStep2",
    "IConfiguration.AddExplodeStep",
+   "IConfiguration.AddExplodeStep2",
    "IConfiguration.AddRadialExplodeStep",
    "IConfiguration.IAddExplodeStep",
    "IConfiguration.IGetExplodeStep"
@@ -3520,8 +3519,8 @@
   ],
   "accepts": [
    "IModelDocExtension.SaveAs",
-   "IModelDocExtension.SaveAs3",
-   "IModelDocExtension.SaveAs2"
+   "IModelDocExtension.SaveAs2",
+   "IModelDocExtension.SaveAs3"
   ]
  },
  "IExtrudeFeatureData": {
@@ -3632,59 +3631,29 @@
    "IDomeFeatureData2.Faces",
    "IFlatPatternFeatureData.ExcludedFaces",
    "IFlatPatternFeatureData.FixedFace2",
+   "IFoldsFeatureData.FixedFace",
    "IGussetFeatureData.GetSupportingFaces",
    "IIndentFeatureData.ToolBodyRegion",
    "IMidSurface3.GetFaces",
    "IWrapSketchFeatureData.Face",
-   "IAngleMateFeatureData.EntitiesToMate",
    "IAssemblyDoc.ToolsCheckInterference2",
    "IBody2.IGetFirstFace",
-   "IBoundingBoxFeatureData.PlanarEntity",
-   "ICamFollowerMateFeatureData.EntitiesToMate",
-   "IClearanceResult.ComponentsOrFaces",
-   "IClearanceVerificationMgr.GetComponentsOrFacesToCheck",
-   "ICoincidentMateFeatureData.EntitiesToMate",
-   "IComplexCornerTreatmentFeatureData.UserDefinedTrimFaces",
-   "IConcentricMateFeatureData.EntitiesToMate",
-   "IConvertSolidFeatureData.GetFixedFace",
-   "IDistanceMateFeatureData.EntitiesToMate",
    "IEdge.GetTwoAdjacentFaces2",
    "IEndCapFeatureData.Face",
-   "IExplodeStep.DivergeDirection",
    "IFace2.IGetNextFace",
    "IFaceHatch.Face",
    "IFeature.GetAffectedFaces",
-   "IGearMateFeatureData.EntitiesToMate",
-   "IGroundPlaneFeatureData.PlanarEntity",
-   "IHingeMateFeatureData.EntitiesToMate",
-   "IHoleSeriesFeatureData2.EndFace",
-   "ILibraryFormToolFeatureData.PlacementFace",
-   "ILinearCouplerMateFeatureData.MateEntity1",
-   "ILinearCouplerMateFeatureData.MateEntity2",
    "ILoop2.SweepPlanarLoop",
    "IMacroFeatureData.GetEntitiesNeedUserId",
-   "IMirrorComponentFeatureData.AlignmentReferences",
-   "IMirrorComponentFeatureData.MirrorPlane",
-   "IMirrorPartFeatureData.GetMirrorPlane",
    "IModeler.CheckInterference",
    "IModeler.CheckInterferenceBetweenTwoBodies",
    "IMoveFaceFeatureData.Faces",
    "IMoveFaceFeatureData.GetDirectionReference",
-   "IReplaceFaceFeatureData.FacesForReplacement",
-   "ISMCornerReliefData.GetFaces",
-   "ISMGussetFeatureData.SupportingFaces",
-   "ISMNormalCutFeatureData2.CutDirection",
-   "ISMNormalCutGroupData.Faces",
-   "ISketchHatch.GetFace",
    "ISketchedBendFeatureData.GetFixedFace",
-   "ISlotMateFeatureData.EntitiesToMate",
-   "ISweepFeatureData.Profile",
-   "ISymmetricMateFeatureData.EntitiesToMate",
-   "IUniversalJointMateFeatureData.EntitiesToMate",
    "IVertex.GetAdjacentFaces",
-   "IWeldmentBeadFeatureData.GetFaces",
    "IWizardHoleFeatureData2.Face",
    "IAdvancedHoleElementData.SelectionEntity",
+   "IAngleMateFeatureData.EntitiesToMate",
    "IAngleMateFeatureData.ReferenceEntity",
    "IAssemblyDoc.IToolsCheckInterference3",
    "IBeltChainFeatureData.BeltLocationPlane",
@@ -3696,6 +3665,8 @@
    "IBody2.IGetNextSelectedFace",
    "IBody2.IGetSelectedFaces",
    "IBoundaryBossFeatureData.D2Curves",
+   "IBoundingBoxFeatureData.PlanarEntity",
+   "ICamFollowerMateFeatureData.EntitiesToMate",
    "IChainPatternFeatureData.Group1PathLink1",
    "IChainPatternFeatureData.Group1PathLink2",
    "IChainPatternFeatureData.Group1PathPlane",
@@ -3703,7 +3674,13 @@
    "IChainPatternFeatureData.Group2PathLink2",
    "IChainPatternFeatureData.Group2PathPlane",
    "IChamferFeatureData2.IGetFaces",
+   "IClearanceResult.ComponentsOrFaces",
+   "IClearanceVerificationMgr.GetComponentsOrFacesToCheck",
+   "ICoincidentMateFeatureData.EntitiesToMate",
+   "IComplexCornerTreatmentFeatureData.UserDefinedTrimFaces",
+   "IConcentricMateFeatureData.EntitiesToMate",
    "IConfiguration.GetDisplayStateFaceProperties",
+   "IConvertSolidFeatureData.GetFixedFace",
    "ICosmeticThreadFeatureData.StartFromFacePlane",
    "ICosmeticWeldBeadFeatureData.GetEntities",
    "ICurveDrivenPatternFeatureData.D1FaceNormal",
@@ -3711,6 +3688,7 @@
    "ICutListSortOptions.GetFacesOrFeaturesToExclude",
    "IDeleteFaceFeatureData.GetDeletedFaces",
    "IDeleteFaceFeatureData.IGetDeletedFaces",
+   "IDistanceMateFeatureData.EntitiesToMate",
    "IDomeFeatureData2.Face",
    "IDomeFeatureData2.IFace",
    "IDomeFeatureData2.IGetFaces",
@@ -3719,6 +3697,7 @@
    "IEdge.IGetTwoAdjacentFaces2",
    "IEdgeFlangeFeatureData.AngleReference",
    "IEnumFaces2.Next",
+   "IExplodeStep.DivergeDirection",
    "IExtrudeFeatureData2.GetFace",
    "IExtrudeFeatureData2.IGetFace",
    "IFace2.IImprintCurve",
@@ -3731,9 +3710,16 @@
    "IFillSurfaceFeatureData.GetAlternateFace",
    "IFillSurfaceFeatureData.ToggleAlternateFace",
    "IFlatPatternFeatureData.IGetExcludedFaces",
+   "IGearMateFeatureData.EntitiesToMate",
+   "IGroundPlaneFeatureData.PlanarEntity",
    "IHealEdgesFeatureData.Faces",
    "IHealEdgesFeatureData.IGetFaces",
+   "IHingeMateFeatureData.EntitiesToMate",
+   "IHoleSeriesFeatureData2.EndFace",
    "IHoleSeriesFeatureData2.StartFace",
+   "ILibraryFormToolFeatureData.PlacementFace",
+   "ILinearCouplerMateFeatureData.MateEntity1",
+   "ILinearCouplerMateFeatureData.MateEntity2",
    "ILinearPatternFeatureData.D1Axis",
    "ILinearPatternFeatureData.D1EndReference",
    "ILinearPatternFeatureData.D1EndSeedReference",
@@ -3786,6 +3772,9 @@
    "IMidSurface3.IGetNextFace",
    "IMidSurface3.IGetNextFaceArray",
    "IMidSurface3.IGetNextFacePair",
+   "IMirrorComponentFeatureData.AlignmentReferences",
+   "IMirrorComponentFeatureData.MirrorPlane",
+   "IMirrorPartFeatureData.GetMirrorPlane",
    "IModeler.ICheckInterference2",
    "IModeler.ISplitFaceOnParam2",
    "IModeler.SplitFaceOnParam",
@@ -3805,8 +3794,13 @@
    "IPrimaryMemberRefPlaneFeatureData.GetReferenceLocations",
    "IPrimaryMemberRefPlaneFeatureData.GetStartAndEndReferences",
    "IRackPinionMateFeatureData.EntitiesToMate",
+   "IReplaceFaceFeatureData.FacesForReplacement",
    "IReplaceFaceFeatureData.IGetFacesForReplacement",
+   "ISMCornerReliefData.GetFaces",
+   "ISMGussetFeatureData.SupportingFaces",
+   "ISMNormalCutFeatureData2.CutDirection",
    "ISMNormalCutFeatureData2.OffsetPlaneReference",
+   "ISMNormalCutGroupData.Faces",
    "ISelectionMgr.GetSelectedObjectsFace",
    "IShutOffSurfaceFeatureData.GetFaceTangentTo",
    "ISilhouetteEdge.GetFace",
@@ -3815,8 +3809,12 @@
    "ISimpleFilletFeatureData2.IGetFaces",
    "ISimpleHoleFeatureData2.Face",
    "ISimpleHoleFeatureData2.IFace",
+   "ISimulationMotorFeatureData.LoadReferences",
+   "ISimulationSpringFeatureData.LoadReferences",
+   "ISketchHatch.GetFace",
    "ISketchHatch.IGetFace2",
    "ISketchPatternFeatureData.PatternFaceArray",
+   "ISlotMateFeatureData.EntitiesToMate",
    "ISplitLineFeatureData.Faces",
    "ISplitLineFeatureData.IGetFaces",
    "ISplitLineFeatureData.IGetSplitTargets",
@@ -3835,13 +3833,17 @@
    "ISurfaceOffsetFeatureData.IGetFaces",
    "ISweepFeatureData.EndDirectionVector",
    "ISweepFeatureData.GetPathAlignmentDirectionVector",
+   "ISweepFeatureData.Profile",
    "ISweepFeatureData.StartDirectionVector",
+   "ISymmetricMateFeatureData.EntitiesToMate",
    "ITabAndSlotGroupData.SelectionSlotFace",
    "ITabAndSlotGroupData.TabFace",
    "ITablePatternFeatureData.PatternFaceArray",
    "ITessellation.GetFacetFace",
    "ITessellation.IGetFacetFace2",
+   "IUniversalJointMateFeatureData.EntitiesToMate",
    "IVertex.IGetAdjacentFaces",
+   "IWeldmentBeadFeatureData.GetFaces",
    "IWeldmentBeadFeatureData.IGetFaces",
    "IWidthMateFeatureData.TabSelection",
    "IWidthMateFeatureData.WidthSelection",
@@ -3852,9 +3854,6 @@
    "IGussetFeatureData.GetSupportingFaces",
    "IMacroFeatureData.SetFaceUserId",
    "IBody2.IGetTessellation",
-   "IConvertSolidFeatureData.SetFixedFace",
-   "ILibraryFormToolFeatureData.SetPlacementFace",
-   "ISMCornerReliefData.GetFaces",
    "IBody2.IDeleteBlends",
    "IBody2.IDeleteBlends2",
    "IBody2.IDeleteBlends3",
@@ -3871,6 +3870,7 @@
    "IBody2.IRemoveFacesFromSheet",
    "IChamferFeatureData2.ISetFaces",
    "IConfiguration.GetDisplayStateFaceProperties",
+   "IConvertSolidFeatureData.SetFixedFace",
    "ICornerReliefFeatureData.AddNewCorner",
    "ICutListSortOptions.SetFacesOrFeaturesToExclude",
    "IDeleteFaceFeatureData.ISetDeletedFaces",
@@ -3885,6 +3885,7 @@
    "IFace2.IIsSame",
    "IGussetFeatureData.SetSupportingFaces",
    "IHealEdgesFeatureData.ISetFaces",
+   "ILibraryFormToolFeatureData.SetPlacementFace",
    "ILoop2.IRevolvePlanarLoop",
    "ILoop2.ISweepPlanarLoop",
    "IMacroFeatureData.GetFaceIdType",
@@ -3914,6 +3915,7 @@
    "IMoveFaceFeatureData.ISetFaces",
    "IPartExplodeStep.SetExplodeDirection",
    "IReplaceFaceFeatureData.ISetFacesForReplacement",
+   "ISMCornerReliefData.GetFaces",
    "ISimpleFilletFeatureData2.ISetFaces",
    "ISplitLineFeatureData.ISetFaces",
    "ISurfExtrudeFeatureData.ISetFace",
@@ -3931,10 +3933,10 @@
    "ISelectionMgr.GetSelectionPoint2",
    "IParallelMateFeatureData.EntitiesToMate",
    "IPerpendicularMateFeatureData.EntitiesToMate",
-   "ITangentMateFeatureData.EntitiesToMate",
    "ISelectionMgr.IGetSelectionPoint2",
    "ISketchBlockInstance.GetAttachedEntities",
-   "ISlicingData.PlaneReferences"
+   "ISlicingData.PlaneReferences",
+   "ITangentMateFeatureData.EntitiesToMate"
   ]
  },
  "IFaceDecalProperties": {
@@ -4008,7 +4010,6 @@
  },
  "IFeature": {
   "returns": [
-   "IFeatureManager.CreateFeature",
    "ISelectionMgr.GetSelectedObject6",
    "IModelDoc2.FeatureByPositionReverse",
    "IModelDoc2.FirstFeature",
@@ -4032,19 +4033,16 @@
    "IFeatureManager.InsertProtrusionSwept4",
    "IFeatureManager.InsertStructuralWeldment3",
    "IFeatureManager.PostTrimSurface",
-   "IModelDocExtension.CreateStructureSystem",
    "IPartDoc.MirrorPart2",
    "IPartDoc.FirstFeature",
    "IDrawingDoc.FeatureByName",
    "IFace2.GetFeature",
    "IFeatureManager.FeatureExtrusionThin2",
    "IFeatureManager.InsertMacroFeature3",
-   "IFeatureManager.InsertMirrorFeature2",
    "IFeatureManager.InsertNetBlend",
    "IFeatureManager.InsertSheetMetalEdgeFlange2",
    "IFeatureManager.SetNetBlendCurveData",
    "IFeatureManager.SetNetBlendDirectionData",
-   "IStructureSystemMemberFeatureData.GetFeature",
    "IBendTable.GetFeature",
    "IBody2.GetFeatures",
    "ICoreFeatureData.BoundingSketch",
@@ -4054,6 +4052,7 @@
    "IFeature.GetParents",
    "IFeatureFolder.GetFeatures",
    "IFeatureManager.AdvancedHole2",
+   "IFeatureManager.CreateFeature",
    "IFeatureManager.CreateFormTool2",
    "IFeatureManager.FeatureCircularPattern4",
    "IFeatureManager.FeatureCut3",
@@ -4086,6 +4085,7 @@
    "IFeatureManager.InsertGussetFeature3",
    "IFeatureManager.InsertIndent",
    "IFeatureManager.InsertMateReference2",
+   "IFeatureManager.InsertMirrorFeature2",
    "IFeatureManager.InsertMoveCopyBody2",
    "IFeatureManager.InsertMoveFace3",
    "IFeatureManager.InsertNetBlend2",
@@ -4122,17 +4122,7 @@
    "IDimXpertFeature.GetModelFeature",
    "IFeature.IGetNextFeature",
    "IModelDoc2.IFirstFeature",
-   "IProfileGroupFolder.GetStructureSystemMembers",
    "IAssemblyDoc.GetActiveGroundPlane",
-   "ICoincidentMateFeatureData.EntitiesToMate",
-   "IComplexCornerTreatmentFeatureData.GetTrimToolMember",
-   "ICoordinateSystemElement.GetCoordinateSystem",
-   "ICornerManagementFolder.GetFeature",
-   "ICornerManagementFolder.GetStructureSystemFolder",
-   "ICornerMember.GetUnderlyingMemberFeature",
-   "ICornerTreatmentFeatureData.GetFeature",
-   "ICornerTreatmentGroupFolder.GetCornerTreatments",
-   "ICornerTreatmentGroupFolder.GetFeature",
    "IDimension.GetFeatureOwner",
    "IFeature.GetChildren",
    "IFeature.IGetFirstSubFeature",
@@ -4141,34 +4131,32 @@
    "IFeatureManager.CreateCoordinateSystem",
    "IFeatureManager.CreateSaveBodyFeature",
    "IFeatureManager.FeatureRevolveCut",
-   "IFeatureManager.GetCornerManagementFolders",
    "IFeatureManager.InsertCoordinateSystem",
-   "IFeatureManager.InsertFeatureChamfer",
    "IFeatureManager.InsertGroundPlane",
    "IFeatureManager.InsertMoveFace",
    "IFeatureManager.InsertReferencePoint",
    "IFeatureManager.InsertScale",
-   "IFlatPatternFolder.GetFeature",
-   "IFlatPatternFolder.GetFlatPatterns",
-   "IGeneralToleranceTableFeature.GetFeature",
-   "IModelDoc2.InsertSketchForEdgeFlange",
    "IPartDoc.CreateSurfaceFeatureFromBody",
    "IPartDoc.IFirstFeature",
-   "IRevisionTableFeature.GetFeature",
-   "ISheetMetalFolder.GetFeature",
-   "ISheetMetalFolder.GetSheetMetals",
-   "ISweepFeatureData.Path",
-   "ISweepFeatureData.Profile",
    "ITablePatternFeatureData.PatternFeatureArray",
    "IAssemblyDoc.CreateMate",
    "IAssemblyDoc.IFeatureByName",
    "IBody2.IGetFeatures",
    "IBodyFolder.GetFeature",
    "IBodyFolder.GetTopLevelFeatures",
+   "ICoincidentMateFeatureData.EntitiesToMate",
    "IComment.FeatureOwner",
    "ICommentFolder.GetFeature",
+   "IComplexCornerTreatmentFeatureData.GetTrimToolMember",
    "IComponent2.FeatureByName",
    "IConfiguration.GetDisplayStateFeatureProperties",
+   "ICoordinateSystemElement.GetCoordinateSystem",
+   "ICornerManagementFolder.GetFeature",
+   "ICornerManagementFolder.GetStructureSystemFolder",
+   "ICornerMember.GetUnderlyingMemberFeature",
+   "ICornerTreatmentFeatureData.GetFeature",
+   "ICornerTreatmentGroupFolder.GetCornerTreatments",
+   "ICornerTreatmentGroupFolder.GetFeature",
    "ICosmosMotionStudyResults.GetPlotFeatures",
    "ICosmosMotionStudyResults.IGetPlotFeatures",
    "ICurveDrivenPatternFeatureData.PatternFeatureArray",
@@ -4224,6 +4212,7 @@
    "IFeatureManager.FilletXpertMakeCorner",
    "IFeatureManager.FilletXpertRemove",
    "IFeatureManager.FinishSMNormalCut",
+   "IFeatureManager.GetCornerManagementFolders",
    "IFeatureManager.GetStructureSystemFolders",
    "IFeatureManager.HoleWizard",
    "IFeatureManager.HoleWizard2",
@@ -4252,6 +4241,7 @@
    "IFeatureManager.InsertDwgOrDxfFile",
    "IFeatureManager.InsertEdgeMerge",
    "IFeatureManager.InsertEndCapFeature",
+   "IFeatureManager.InsertFeatureChamfer",
    "IFeatureManager.InsertFeatureLock",
    "IFeatureManager.InsertFillSurface",
    "IFeatureManager.InsertFilletBeadFeature",
@@ -4310,7 +4300,10 @@
    "IFillPatternFeatureData.PatternFeatureArray",
    "IFlatPatternFeatureData.GetAddCornerTrim",
    "IFlatPatternFeatureData.GetBreakCorners",
+   "IFlatPatternFolder.GetFeature",
+   "IFlatPatternFolder.GetFlatPatterns",
    "IFoldsFeatureData.IGetBends",
+   "IGeneralToleranceTableFeature.GetFeature",
    "IHoleTable.GetFeature",
    "ILocalCircularPatternFeatureData.IGetSeedComponentArray",
    "ILocalLinearPatternFeatureData.IGetSeedComponentArray",
@@ -4330,6 +4323,8 @@
    "IModelDoc2.IInsertSketchForEdgeFlange",
    "IModelDoc2.InsertMacroFeature",
    "IModelDoc2.InsertSheetMetalEdgeFlange",
+   "IModelDoc2.InsertSketchForEdgeFlange",
+   "IModelDocExtension.CreateStructureSystem",
    "IModelDocExtension.GetLastFeatureAdded",
    "IMotionPlotFeatureData.GetXAxis",
    "IMotionPlotFeatureData.GetYAxis",
@@ -4348,8 +4343,12 @@
    "IPartDoc.InsertPart",
    "IPartDoc.InsertPart2",
    "IProfileGroupFolder.GetFeature",
+   "IProfileGroupFolder.GetStructureSystemMembers",
    "IReplaceFaceFeatureData.IGetReplacementSurfaces",
    "IReplaceFaceFeatureData.ReplacementSurfaces",
+   "IRevisionTableFeature.GetFeature",
+   "ISheetMetalFolder.GetFeature",
+   "ISheetMetalFolder.GetSheetMetals",
    "ISimpleFilletFeatureData2.Features",
    "ISimpleFilletFeatureData2.IGetFeatures",
    "ISimulation.GetFeature",
@@ -4358,9 +4357,12 @@
    "ISketchPicture.GetFeature",
    "IStructureSystemFolder.GetCornerManagementFolder",
    "IStructureSystemFolder.GetFeature",
+   "IStructureSystemMemberFeatureData.GetFeature",
    "IStructureSystemSplitMember.GetSplitReferences",
    "ISweepFeatureData.GuideCurves",
    "ISweepFeatureData.IGetGuideCurves",
+   "ISweepFeatureData.Path",
+   "ISweepFeatureData.Profile",
    "ITableAnchor.GetFeature",
    "ITitleBlock.GetFeature",
    "IVersionCompatibilityItem.IncompatibleObject",
@@ -4369,11 +4371,11 @@
   ],
   "accepts": [
    "IFeatureManager.FeatureFolderLocation",
-   "IComplexCornerTreatmentFeatureData.SetTrimToolMember",
    "IFeature.MakeSubFeature",
    "IAssemblyDoc.GetFeatureScope",
    "IAssemblyDoc.GetFeatureScopeCount",
    "IAssemblyDoc.IGetFeatureScope",
+   "IComplexCornerTreatmentFeatureData.SetTrimToolMember",
    "IConfiguration.GetDisplayStateFeatureProperties",
    "ICutListSortOptions.SetFacesOrFeaturesToExclude",
    "IFeatureManager.IInsertSheetMetalEdgeFlange2",
@@ -4432,8 +4434,8 @@
  },
  "IFillPatternFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -4530,7 +4532,7 @@
  "IGeneralToleranceTableAnnotation": {
   "returns": [
    "IModelDocExtension.InsertGeneralToleranceTableAnnotation",
-   "IGeneralToleranceTableFeature.GetFeature"
+   "IGeneralToleranceTableFeature.GetTableAnnotations"
   ]
  },
  "IGeneralToleranceTableFeature": {
@@ -4545,8 +4547,8 @@
  },
  "IGroundPlaneFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -4735,18 +4737,18 @@
  },
  "IInstanceToVaryOptions": {
   "returns": [
-   "ILinearPatternFeatureData.GetInstanceToVaryOptions",
-   "ICircularPatternFeatureData.GetInstanceToVaryOptions"
+   "ICircularPatternFeatureData.GetInstanceToVaryOptions",
+   "ILinearPatternFeatureData.GetInstanceToVaryOptions"
   ],
   "accepts": [
-   "ILinearPatternFeatureData.SetInstanceToVaryOptions",
-   "ICircularPatternFeatureData.SetInstanceToVaryOptions"
+   "ICircularPatternFeatureData.SetInstanceToVaryOptions",
+   "ILinearPatternFeatureData.SetInstanceToVaryOptions"
   ],
   "mentions": [
-   "ILinearPatternFeatureData.InstancesToVary",
    "ICircularPatternFeatureData.InstancesToVary",
    "IFeatureManager.InsertVaryInstanceIncrement",
-   "IFeatureManager.InsertVaryInstanceOverride"
+   "IFeatureManager.InsertVaryInstanceOverride",
+   "ILinearPatternFeatureData.InstancesToVary"
   ]
  },
  "IInterference": {
@@ -4863,8 +4865,8 @@
  },
  "ILibraryFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
    "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition",
    "IFeature.IGetDefinition"
   ],
   "mentions": [
@@ -4874,7 +4876,8 @@
  },
  "ILibraryFormToolFeatureData": {
   "returns": [
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ]
  },
  "ILight": {
@@ -4899,7 +4902,8 @@
  },
  "ILinearPatternFeatureData": {
   "returns": [
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -4909,8 +4913,8 @@
  },
  "ILocalCircularPatternFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -4920,7 +4924,8 @@
  },
  "ILocalCurvePatternFeatureData": {
   "returns": [
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -4930,7 +4935,8 @@
  },
  "ILocalLinearPatternFeatureData": {
   "returns": [
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -4940,8 +4946,8 @@
  },
  "ILocalSketchPatternFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -5046,8 +5052,8 @@
  "IMagneticLine": {
   "returns": [
    "ISheet.InsertMagneticLine",
-   "ISheet.IGetMagneticLines",
-   "ISheet.GetMagneticLines"
+   "ISheet.GetMagneticLines",
+   "ISheet.IGetMagneticLines"
   ]
  },
  "IManipulator": {
@@ -5096,13 +5102,13 @@
    "IAssemblyDoc.AddConcentricMateWithTolerance",
    "IAssemblyDoc.AddDistanceMate",
    "IComponent2.GetMates",
-   "IAssemblyDoc.CollectAllSupportiveMates",
-   "IMateControllerFeatureData.Mates",
    "IAssemblyDoc.AddMate2",
    "IAssemblyDoc.AddMate3",
    "IAssemblyDoc.AddMate4",
    "IAssemblyDoc.AutoMateRepair",
+   "IAssemblyDoc.CollectAllSupportiveMates",
    "IMate2.GetLinkedMate",
+   "IMateControllerFeatureData.Mates",
    "IMateLoadReference.Mate",
    "IMoveCopyBodyFeatureData.AddMate",
    "IMoveCopyBodyFeatureData.IAddMate"
@@ -5118,7 +5124,8 @@
  },
  "IMateControllerFeatureData": {
   "returns": [
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IAssemblyDoc.CollectAllSupportiveMates",
@@ -5182,7 +5189,6 @@
    "IRefPlane.BoundingBox",
    "IRefPlane.CornerPoints",
    "IRefPoint.GetRefPoint",
-   "IDragArrowManipulator.Origin",
    "IFace2.GetProjectedPointOn",
    "IMathPoint.AddVector",
    "INote.GetBendLineValues",
@@ -5190,13 +5196,12 @@
    "ISketchBlockInstance.InstancePosition",
    "ISketchSlot.GetCenterPoint",
    "ISurface.GetProjectedPointOn",
-   "ISwScene.GetFloorNormal",
-   "ITriadManipulator.Origin",
    "ICamera.GetPosition",
    "ICamera.GetPositionEntity",
    "ICamera.GetTargetPointEntity",
    "ICamera.TargetPointPosition",
    "IDimension.IGetReferencePoints",
+   "IDragArrowManipulator.Origin",
    "ILibraryFormToolFeatureData.PickPoint",
    "IMagneticLine.EndPoint",
    "IMagneticLine.StartPoint",
@@ -5220,6 +5225,8 @@
    "ISilhouetteEdge.GetStartPoint",
    "ISketchPicture.GetPointOnSketchFromPixel",
    "ISpring.SectionProfileCenter",
+   "ISwScene.GetFloorNormal",
+   "ITriadManipulator.Origin",
    "ITriadManipulator.PreviousDragPoint"
   ],
   "accepts": [
@@ -5231,10 +5238,8 @@
    "IView.InsertViewAsBlock",
    "IView.ReplaceViewWithBlock",
    "IFace2.GetProjectedPointOn",
-   "ILibraryFormToolFeatureData.SetPlacementFace",
    "INote.GetBendLineValues",
    "ISurface.GetProjectedPointOn",
-   "ISwScene.GetFloorNormal",
    "IBody2.IDraftBody2",
    "ICamera.GetPositionEntity",
    "ICamera.GetTargetPointEntity",
@@ -5243,6 +5248,7 @@
    "IDimension.ISetReferencePoints",
    "IDrawingDoc.IInsertMultiJogLeader2",
    "IDrawingDoc.IInsertMultiJogLeader3",
+   "ILibraryFormToolFeatureData.SetPlacementFace",
    "IMathPoint.ISubtract",
    "IMathUtility.ICreateTransformRotateAxis",
    "IModelDocExtension.GetVisibleBox",
@@ -5251,7 +5257,8 @@
    "ISectionViewData.GetSecondPlaneParameters",
    "ISectionViewData.GetThirdPlaneParameters",
    "ISketchManager.MakeSketchBlockFromFile",
-   "ISketchManager.MakeSketchBlockFromSketch"
+   "ISketchManager.MakeSketchBlockFromSketch",
+   "ISwScene.GetFloorNormal"
   ],
   "mentions": [
    "ICurve.FindMinimumRadius",
@@ -5281,7 +5288,6 @@
    "IComponent2.PresentationTransform",
    "ICosmeticThreadFeatureData.PatternedTransforms",
    "IMacroFeatureData.GetSelections3",
-   "ISketchPatternFeatureData.GetTransform",
    "IView.ModelToViewTransform",
    "IBody2.GetCoincidenceTransform",
    "ICThread.IGetPatternedTransforms",
@@ -5313,6 +5319,7 @@
    "IModelView.Transform",
    "ISketch.ModelToSketchTransform",
    "ISketchBlockInstance.BlockToSketchTransform",
+   "ISketchPatternFeatureData.GetTransform",
    "ITablePatternFeatureData.GetTransform",
    "IView3D.Rotation"
   ],
@@ -5322,9 +5329,9 @@
    "IBody2.GetOriginalPatternedBody",
    "IDragOperator.DragAsUI",
    "IInterferenceDetectionMgr.GetComponentsTransformInterference",
-   "ICollisionDetectionGroup.ApplyTransforms",
    "IAssemblyDoc.GetPhysicalSimulationComponents",
    "IBody2.GetCoincidenceTransform",
+   "ICollisionDetectionGroup.ApplyTransforms",
    "IComponent2.SetTransformAndSolve",
    "IComponent2.SetTransformAndSolve2",
    "IComponent2.SetTransformAndSolve3",
@@ -5353,13 +5360,12 @@
   "returns": [
    "IMathUtility.CreateVector",
    "IDimension.ExtensionLineDirection",
-   "IDragArrowManipulator.Direction",
    "IMathVector.Cross",
    "IMathVector.MultiplyTransform",
-   "ISwScene.GetFloorNormal",
    "ICamera.GetUpVector",
    "ICamera.GetViewVector",
    "IDimension.DimensionLineDirection",
+   "IDragArrowManipulator.Direction",
    "IMate2.GetForce",
    "IMate2.GetTorque",
    "IMathPoint.ConvertToVector",
@@ -5384,6 +5390,7 @@
    "ISectionViewData.GetFirstPlaneParameters",
    "ISectionViewData.GetSecondPlaneParameters",
    "ISectionViewData.GetThirdPlaneParameters",
+   "ISwScene.GetFloorNormal",
    "ITriadManipulator.XAxis",
    "ITriadManipulator.YAxis",
    "ITriadManipulator.ZAxis",
@@ -5397,7 +5404,6 @@
    "ISketchManager.CreateSpline3",
    "IFace2.GetProjectedPointOn",
    "ISurface.GetProjectedPointOn",
-   "ISwScene.GetFloorNormal",
    "IBody2.OffsetPlanarWireBody",
    "IMate2.SetForce",
    "IMate2.SetTorque",
@@ -5417,7 +5423,8 @@
    "IModeler.ProjectCurveOnSurface",
    "ISectionViewData.GetFirstPlaneParameters",
    "ISectionViewData.GetSecondPlaneParameters",
-   "ISectionViewData.GetThirdPlaneParameters"
+   "ISectionViewData.GetThirdPlaneParameters",
+   "ISwScene.GetFloorNormal"
   ]
  },
  "IMeasure": {
@@ -5469,7 +5476,8 @@
  },
  "IMirrorComponentFeatureData": {
   "returns": [
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -5542,7 +5550,6 @@
    "ISldWorks.OpenDocSilent"
   ],
   "accepts": [
-   "IThreadFeatureData.AccessSelections",
    "IAttributeDef.ICreateInstance",
    "IAttributeDef.ICreateInstance2",
    "IAttributeDef.ICreateInstance3",
@@ -5577,6 +5584,7 @@
    "ISketchPatternFeatureData.IAccessSelections",
    "ISketchedBendFeatureData.IAccessSelections",
    "ITablePatternFeatureData.IAccessSelections",
+   "IThreadFeatureData.AccessSelections",
    "IVariableFilletFeatureData.IAccessSelections",
    "IWizardHoleFeatureData.IAccessSelections"
   ]
@@ -5644,20 +5652,11 @@
    "IPartingSurfaceFeatureData.AccessSelections",
    "IWrapSketchFeatureData.AccessSelections",
    "IEnumDocuments2.Next",
-   "IAdvancedHoleFeatureData.AccessSelections",
-   "ICosmeticWeldBeadFeatureData.AccessSelections",
    "IEndCapFeatureData.AccessSelections",
-   "IMirrorPartFeatureData.AccessSelections",
    "IModeler.CreateRuledSurfaceFromEdge",
-   "IReferencePointCurveFeatureData.AccessSelections",
-   "ISMGussetFeatureData.AccessSelections",
    "ISaveBodyFeatureData.AccessSelections",
-   "IShutOffSurfaceFeatureData.AccessSelections",
-   "ISplitLineFeatureData.AccessSelections",
-   "ISurfaceFlattenFeatureData.AccessSelections",
-   "IToolingSplitFeatureData.AccessSelections",
    "IVertex.Display",
-   "IWeldmentBeadFeatureData.AccessSelections",
+   "IAdvancedHoleFeatureData.AccessSelections",
    "IAttributeDef.CreateInstance4",
    "IAttributeDef.ICreateInstance4",
    "IBaseFlangeFeatureData.IAccessSelections2",
@@ -5671,6 +5670,7 @@
    "IConnectionPointFeatureData.IAccessSelections",
    "ICoordinateSystemFeatureData.IAccessSelections",
    "ICosmeticThreadFeatureData.IAccessSelections",
+   "ICosmeticWeldBeadFeatureData.AccessSelections",
    "ICurveDrivenPatternFeatureData.IAccessSelections",
    "IDeleteBodyFeatureData.AccessSelections",
    "IDeleteFaceFeatureData.IAccessSelections",
@@ -5695,6 +5695,7 @@
    "ILoftFeatureData.IAccessSelections",
    "ILoftedBendsFeatureData.IAccessSelections",
    "IMacroFeatureData.IAccessSelections",
+   "IMirrorPartFeatureData.AccessSelections",
    "IMirrorPatternFeatureData.IAccessSelections2",
    "IMirrorSolidFeatureData.IAccessSelections2",
    "IMiterFlangeFeatureData.IAccessSelections2",
@@ -5706,14 +5707,17 @@
    "IRefAxisFeatureData.IAccessSelections",
    "IRefPlaneFeatureData.IAccessSelections",
    "IRefPointFeatureData.IAccessSelections",
+   "IReferencePointCurveFeatureData.AccessSelections",
    "IReplaceFaceFeatureData.IAccessSelections",
    "IRevolveFeatureData2.IAccessSelections",
    "IRibFeatureData2.IAccessSelections",
    "IRipFeatureData.IAccessSelections",
    "IRuledSurfaceFeatureData.AccessSelections",
+   "ISMGussetFeatureData.AccessSelections",
    "IScaleFeatureData.IAccessSelections",
    "ISheetMetalFeatureData.IAccessSelections2",
    "IShellFeatureData.IAccessSelections",
+   "IShutOffSurfaceFeatureData.AccessSelections",
    "ISimpleFilletFeatureData2.IAccessSelections",
    "ISimpleHoleFeatureData2.IAccessSelections",
    "ISketchPatternFeatureData.IAccessSelections2",
@@ -5721,10 +5725,12 @@
    "ISldWorks.CloseAndReopen",
    "ISldWorks.CloseAndReopen2",
    "ISplitBodyFeatureData.AccessSelections",
+   "ISplitLineFeatureData.AccessSelections",
    "ISurfExtrudeFeatureData.IAccessSelections",
    "ISurfRevolveFeatureData.IAccessSelections",
    "ISurfaceCutFeatureData.IAccessSelections",
    "ISurfaceExtendFeatureData.IAccessSelections",
+   "ISurfaceFlattenFeatureData.AccessSelections",
    "ISurfaceKnitFeatureData.IAccessSelections",
    "ISurfaceOffsetFeatureData.IAccessSelections",
    "ISurfacePlanarFeatureData.IAccessSelections",
@@ -5733,7 +5739,9 @@
    "ISweepFeatureData.IAccessSelections",
    "ITablePatternFeatureData.IAccessSelections2",
    "IThickenFeatureData.IAccessSelections",
+   "IToolingSplitFeatureData.AccessSelections",
    "IVariableFilletFeatureData2.IAccessSelections",
+   "IWeldmentBeadFeatureData.AccessSelections",
    "IWeldmentTrimExtendFeatureData.AccessSelections",
    "IWizardHoleFeatureData2.IAccessSelections"
   ],
@@ -5766,54 +5774,37 @@
    "ISurfaceOffsetFeatureData.AccessSelections",
    "IComponent2.MaterialPropertyValues",
    "ISheetMetalFeatureData.AccessSelections",
-   "IBeltChainFeatureData.AccessSelections",
-   "IConvertSolidFeatureData.AccessSelections",
-   "ICornerReliefFeatureData.AccessSelections",
-   "ICornerTreatmentFeatureData.AccessSelections",
    "ICosmeticThreadFeatureData.AccessSelections",
    "IFlatPatternFeatureData.AccessSelections",
-   "IGroundPlaneFeatureData.AccessSelections",
-   "IHoleSeriesFeatureData2.AccessSelections",
-   "ILibraryFormToolFeatureData.AccessSelections",
    "IMacroFeatureData.AccessSelections",
    "IRefPlaneFeatureData.AccessSelections",
-   "IRefPointFeatureData.AccessSelections",
-   "IReplaceFaceFeatureData.AccessSelections",
-   "IRipFeatureData.AccessSelections",
-   "ISMNormalCutFeatureData.AccessSelections",
-   "ISMNormalCutFeatureData2.AccessSelections",
    "IScaleFeatureData.AccessSelections",
-   "IShellFeatureData.AccessSelections",
-   "ISimpleHoleFeatureData2.AccessSelections",
-   "ISketchPatternFeatureData.AccessSelections",
    "ISketchedBendFeatureData.AccessSelections",
    "ISldWorks.EnumDocuments2",
    "ISldWorks.GetMassProperties2",
-   "ISurfExtrudeFeatureData.AccessSelections",
    "ISurfaceKnitFeatureData.AccessSelections",
-   "ISurfacePlanarFeatureData.AccessSelections",
-   "ISurfaceRadiateFeatureData.AccessSelections",
-   "ISurfaceTrimFeatureData.AccessSelections",
-   "ISweepFeatureData.AccessSelections",
-   "ISweptFlangeFeatureData.AccessSelections",
-   "ITabAndSlotFeatureData.AccessSelections",
    "IThickenFeatureData.AccessSelections",
-   "IThreadFeatureData.AccessSelections",
-   "IVariableFilletFeatureData2.AccessSelections",
    "IBaseFlangeFeatureData.AccessSelections",
+   "IBeltChainFeatureData.AccessSelections",
    "IBendsFeatureData.AccessSelections",
    "ICircularPatternFeatureData.AccessSelections",
    "IComponent2.IMaterialPropertyValues",
    "IConnectionPointFeatureData.AccessSelections",
+   "IConvertSolidFeatureData.AccessSelections",
+   "ICornerReliefFeatureData.AccessSelections",
+   "ICornerTreatmentFeatureData.AccessSelections",
    "IDerivedPartFeatureData.AccessSelections",
    "IDraftFeatureData2.AccessSelections",
    "IEdgeFlangeFeatureData.AccessSelections",
    "IFillPatternFeatureData.AccessSelections",
+   "IGroundPlaneFeatureData.AccessSelections",
    "IHemFeatureData.AccessSelections",
    "IHoleSeriesFeatureData.AccessSelections",
    "IHoleSeriesFeatureData.IAccessSelections",
+   "IHoleSeriesFeatureData2.AccessSelections",
    "IHoleSeriesFeatureData2.IAccessSelections",
    "IJogFeatureData.AccessSelections",
+   "ILibraryFormToolFeatureData.AccessSelections",
    "ILocalCurvePatternFeatureData.AccessSelections",
    "ILocalSketchPatternFeatureData.AccessSelections",
    "ILoftedBendsFeatureData.AccessSelections",
@@ -5822,13 +5813,30 @@
    "IMiterFlangeFeatureData.AccessSelections",
    "IOneBendFeatureData.AccessSelections",
    "IProjectionCurveFeatureData.AccessSelections",
+   "IRefPointFeatureData.AccessSelections",
+   "IReplaceFaceFeatureData.AccessSelections",
    "IRevolveFeatureData2.AccessSelections",
    "IRibFeatureData2.AccessSelections",
+   "IRipFeatureData.AccessSelections",
+   "ISMNormalCutFeatureData.AccessSelections",
+   "ISMNormalCutFeatureData2.AccessSelections",
+   "IShellFeatureData.AccessSelections",
    "ISimpleFilletFeatureData2.AccessSelections",
+   "ISimpleHoleFeatureData2.AccessSelections",
+   "ISketchPatternFeatureData.AccessSelections",
    "ISldWorks.IGetMassProperties2",
    "IStructureSystemMemberFeatureData.AccessSelections",
+   "ISurfExtrudeFeatureData.AccessSelections",
    "ISurfRevolveFeatureData.AccessSelections",
    "ISurfaceExtendFeatureData.AccessSelections",
+   "ISurfacePlanarFeatureData.AccessSelections",
+   "ISurfaceRadiateFeatureData.AccessSelections",
+   "ISurfaceTrimFeatureData.AccessSelections",
+   "ISweepFeatureData.AccessSelections",
+   "ISweptFlangeFeatureData.AccessSelections",
+   "ITabAndSlotFeatureData.AccessSelections",
+   "IThreadFeatureData.AccessSelections",
+   "IVariableFilletFeatureData2.AccessSelections",
    "IWizardHoleFeatureData2.AccessSelections"
   ]
  },
@@ -6338,8 +6346,8 @@
  },
  "IProjectionCurveFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
    "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition",
    "IFeature.IGetDefinition"
   ],
   "mentions": [
@@ -6423,9 +6431,9 @@
  "IPropertyManagerPageGroup": {
   "returns": [
    "IPropertyManagerPage2.AddGroupBox",
-   "IPropertyManagerPageTab.AddGroupBox",
    "IPropertyManagerPage2.IAddGroupBox",
    "IPropertyManagerPageControl.GetGroupBox",
+   "IPropertyManagerPageTab.AddGroupBox",
    "IPropertyManagerPageTab.IAddGroupBox"
   ]
  },
@@ -6520,24 +6528,21 @@
   "returns": [
    "IFeature.GetSpecificFeature2",
    "IBoundaryBossFeatureData.GetDirectionVector",
-   "IAngleMateFeatureData.EntitiesToMate",
-   "ICoincidentMateFeatureData.EntitiesToMate",
-   "IConcentricMateFeatureData.EntitiesToMate",
-   "IDistanceMateFeatureData.EntitiesToMate",
-   "IExplodeStep.DivergeDirection",
-   "IGearMateFeatureData.EntitiesToMate",
-   "IHingeMateFeatureData.EntitiesToMate",
    "IMoveFaceFeatureData.GetDirectionReference",
    "IRevolveFeatureData2.Axis",
-   "IScrewMateFeatureData.EntitiesToMate",
-   "ISlotMateFeatureData.EntitiesToMate",
-   "ISymmetricMateFeatureData.EntitiesToMate",
+   "IAngleMateFeatureData.EntitiesToMate",
    "IAngleMateFeatureData.ReferenceEntity",
    "IChainPatternFeatureData.Group1PathLink1",
    "IChainPatternFeatureData.Group1PathLink2",
    "IChainPatternFeatureData.Group2PathLink1",
    "IChainPatternFeatureData.Group2PathLink2",
    "ICircularPatternFeatureData.Axis",
+   "ICoincidentMateFeatureData.EntitiesToMate",
+   "IConcentricMateFeatureData.EntitiesToMate",
+   "IDistanceMateFeatureData.EntitiesToMate",
+   "IExplodeStep.DivergeDirection",
+   "IGearMateFeatureData.EntitiesToMate",
+   "IHingeMateFeatureData.EntitiesToMate",
    "ILinearPatternFeatureData.D1Axis",
    "ILinearPatternFeatureData.D2Axis",
    "ILocalCircularPatternFeatureData.Axis",
@@ -6548,11 +6553,14 @@
    "IPartingLineFeatureData.PullDirectionBase",
    "IPartingSurfaceFeatureData.PullDirectionBase",
    "IRackPinionMateFeatureData.EntitiesToMate",
+   "IScrewMateFeatureData.EntitiesToMate",
+   "ISlotMateFeatureData.EntitiesToMate",
    "ISplitLineFeatureData.PullDirectionBase",
    "IStructureSystemMemberProfile.ProfileAlignmentObject",
    "ISweepFeatureData.EndDirectionVector",
    "ISweepFeatureData.GetPathAlignmentDirectionVector",
    "ISweepFeatureData.StartDirectionVector",
+   "ISymmetricMateFeatureData.EntitiesToMate",
    "IWidthMateFeatureData.TabSelection",
    "IWrapSketchFeatureData.PullDirection"
   ],
@@ -6563,11 +6571,11 @@
    "IFeature.GetTypeName",
    "IFeature.GetTypeName2",
    "IModelDocExtension.GetObjectByPersistReference3",
+   "IModelDocExtension.IGetObjectByPersistReference3",
    "IParallelMateFeatureData.EntitiesToMate",
    "IPerpendicularMateFeatureData.EntitiesToMate",
-   "ITangentMateFeatureData.EntitiesToMate",
-   "IModelDocExtension.IGetObjectByPersistReference3",
-   "ISlicingData.PlaneReferences"
+   "ISlicingData.PlaneReferences",
+   "ITangentMateFeatureData.EntitiesToMate"
   ]
  },
  "IRefAxisFeatureData": {
@@ -6585,27 +6593,22 @@
    "IFeature.GetSpecificFeature2",
    "IFeatureManager.InsertRefPlane",
    "IBoundaryBossFeatureData.GetDirectionVector",
-   "IAngleMateFeatureData.EntitiesToMate",
-   "IBoundingBoxFeatureData.PlanarEntity",
-   "ICoincidentMateFeatureData.EntitiesToMate",
-   "IDistanceMateFeatureData.EntitiesToMate",
-   "IGroundPlaneFeatureData.PlanarEntity",
-   "IHingeMateFeatureData.EntitiesToMate",
-   "IMirrorComponentFeatureData.AlignmentReferences",
-   "IMirrorComponentFeatureData.MirrorPlane",
-   "IMirrorPartFeatureData.GetMirrorPlane",
    "IModelDoc2.CreatePlanePerCurveAndPassPoint3",
    "IModelDoc2.CreatePlaneThru3Points3",
    "IMoveFaceFeatureData.GetDirectionReference",
-   "ISymmetricMateFeatureData.EntitiesToMate",
-   "ISymmetricMateFeatureData.SymmetryPlane",
    "IAdvancedHoleElementData.SelectionEntity",
+   "IAngleMateFeatureData.EntitiesToMate",
    "IAngleMateFeatureData.ReferenceEntity",
    "IBeltChainFeatureData.BeltLocationPlane",
+   "IBoundingBoxFeatureData.PlanarEntity",
    "IChainPatternFeatureData.Group1PathPlane",
    "IChainPatternFeatureData.Group2PathPlane",
    "IChainPatternFeatureData.PathPlaneReference",
+   "ICoincidentMateFeatureData.EntitiesToMate",
    "ICosmeticThreadFeatureData.StartFromFacePlane",
+   "IDistanceMateFeatureData.EntitiesToMate",
+   "IGroundPlaneFeatureData.PlanarEntity",
+   "IHingeMateFeatureData.EntitiesToMate",
    "IIntersectFeatureData.GetIntersectionsTools",
    "ILinearPatternFeatureData.D1Axis",
    "ILinearPatternFeatureData.D1EndReference",
@@ -6619,6 +6622,9 @@
    "ILocalLinearPatternFeatureData.D2Axis",
    "ILocalLinearPatternFeatureData.D2EndReference",
    "ILocalLinearPatternFeatureData.D2EndSeedReference",
+   "IMirrorComponentFeatureData.AlignmentReferences",
+   "IMirrorComponentFeatureData.MirrorPlane",
+   "IMirrorPartFeatureData.GetMirrorPlane",
    "IModelDoc.CreatePlaneAtAngle2",
    "IModelDoc.CreatePlaneAtOffset2",
    "IModelDoc.CreatePlaneAtSurface2",
@@ -6672,6 +6678,8 @@
    "ISweepFeatureData.EndDirectionVector",
    "ISweepFeatureData.GetPathAlignmentDirectionVector",
    "ISweepFeatureData.StartDirectionVector",
+   "ISymmetricMateFeatureData.EntitiesToMate",
+   "ISymmetricMateFeatureData.SymmetryPlane",
    "IThreadFeatureData.GetEndConditionReference",
    "IThreadFeatureData.StartEntity",
    "IWrapSketchFeatureData.PullDirection"
@@ -6683,11 +6691,11 @@
    "IFeature.GetTypeName",
    "IFeature.GetTypeName2",
    "IModelDocExtension.GetObjectByPersistReference3",
+   "IModelDocExtension.IGetObjectByPersistReference3",
    "IParallelMateFeatureData.EntitiesToMate",
    "IPerpendicularMateFeatureData.EntitiesToMate",
-   "ITangentMateFeatureData.EntitiesToMate",
-   "IModelDocExtension.IGetObjectByPersistReference3",
-   "ISlicingData.PlaneReferences"
+   "ISlicingData.PlaneReferences",
+   "ITangentMateFeatureData.EntitiesToMate"
   ]
  },
  "IRefPlaneFeatureData": {
@@ -6706,10 +6714,10 @@
    "ICoincidentMateFeatureData.EntitiesToMate",
    "IConcentricMateFeatureData.EntitiesToMate",
    "IHingeMateFeatureData.EntitiesToMate",
-   "ISMGussetFeatureData.ReferencePoint",
    "IPartialEdgeFilletData.ReferenceOffsetEnd",
    "IPartialEdgeFilletData.ReferenceOffsetStart",
    "IPrimaryMemberPointLengthFeatureData.GetPoints",
+   "ISMGussetFeatureData.ReferencePoint",
    "IThreadFeatureData.ProfileLocation",
    "ITwoMemberCornerTreatmentFeatureData.MiterTrimPlanePoint",
    "IUniversalJointMateFeatureData.JointPoint"
@@ -6887,14 +6895,14 @@
  },
  "ISMCornerReliefData": {
   "returns": [
+   "ICornerReliefFeatureData.AddNewCorner",
    "ICornerReliefFeatureData.CollectAllCorners",
    "ICornerReliefFeatureData.GetCornerAtIndex",
-   "ICornerReliefFeatureData.GetCorners",
-   "ICornerReliefFeatureData.AddNewCorner"
+   "ICornerReliefFeatureData.GetCorners"
   ],
   "accepts": [
-   "ICornerReliefFeatureData.GetCornerAtIndex",
-   "ICornerReliefFeatureData.AddNewCorner"
+   "ICornerReliefFeatureData.AddNewCorner",
+   "ICornerReliefFeatureData.GetCornerAtIndex"
   ],
   "mentions": [
    "ICornerReliefFeatureData.CornerCount"
@@ -6902,8 +6910,8 @@
  },
  "ISMGussetFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -6917,19 +6925,19 @@
  },
  "ISMNormalCutFeatureData2": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
    "IFeature.GetTypeName2",
+   "IFeatureManager.AddSMNormalCut",
+   "IFeatureManager.AddSMNormalCutType",
+   "IFeatureManager.FinishSMNormalCut",
    "ISMNormalCutFeatureData.AccessSelections",
    "ISMNormalCutFeatureData.AddAGroupOfFaces",
    "ISMNormalCutFeatureData.GetNumberOfFaceGroups",
    "ISMNormalCutFeatureData.Offset",
-   "IFeatureManager.AddSMNormalCut",
-   "IFeatureManager.AddSMNormalCutType",
-   "IFeatureManager.FinishSMNormalCut",
    "ISMNormalCutFeatureData.ReleaseSelectionAccess",
    "ISMNormalCutFeatureData.RemoveAGroupOfFaces"
   ]
@@ -7053,16 +7061,16 @@
    "ISilhouetteEdge.Select2",
    "ISketchRegion.Select2",
    "ISketchSegment.SelectChain",
-   "IFacet.Select",
    "ISketchBlockInstance.Select",
-   "ISketchPath.Select",
    "IComponent2.Select3",
+   "IFacet.Select",
    "ILoop2.Select",
    "IManipulator.Select",
    "IModelDocExtension.IMultiSelect",
    "IModelDocExtension.MultiSelect",
    "ISilhouetteEdge.Select",
-   "ISketchHatch.Select4"
+   "ISketchHatch.Select4",
+   "ISketchPath.Select"
   ],
   "mentions": [
    "IAssemblyDoc.EditMate3",
@@ -7198,7 +7206,8 @@
  },
  "ISimpleFilletFeatureData2": {
   "returns": [
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -7310,12 +7319,9 @@
    "IBoundaryBossFeatureData.D1Curves",
    "ICurveDrivenPatternFeatureData.D1Direction",
    "ISketchPoint.GetSketch",
-   "ISweptFlangeFeatureData.Path",
-   "ISweptFlangeFeatureData.Profile",
    "IDomeFeatureData2.ConstraintPointOrSketch",
    "IModelDoc2.IGetActiveSketch2",
    "ISketchBlockInstance.GetSketch",
-   "ISketchPatternFeatureData.Sketch",
    "IBlockDefinition.GetSketch",
    "IBoundaryBossFeatureData.D2Curves",
    "IChainPatternFeatureData.Path",
@@ -7341,9 +7347,12 @@
    "ISketchContour.Sketch",
    "ISketchHatch.GetSketch",
    "ISketchPath.GetSketch",
+   "ISketchPatternFeatureData.Sketch",
    "ISketchRegion.Sketch",
    "ISplitLineFeatureData.Sketch",
    "IStructureSystemMemberProfile.GetSketch",
+   "ISweptFlangeFeatureData.Path",
+   "ISweptFlangeFeatureData.Profile",
    "IView.GetCenterLineSketch",
    "IView.IGetSketch",
    "IWrapSketchFeatureData.SourceSketch"
@@ -7469,7 +7478,6 @@
    "ICurveDrivenPatternFeatureData.D1Direction",
    "IAngleMateFeatureData.EntitiesToMate",
    "ICoincidentMateFeatureData.EntitiesToMate",
-   "ISymmetricMateFeatureData.EntitiesToMate",
    "ICurveDrivenPatternFeatureData.D2Direction",
    "ILinearPatternFeatureData.D1Axis",
    "ILinearPatternFeatureData.D2Axis",
@@ -7482,19 +7490,20 @@
    "IStructureSystemMemberProfile.ProfileAlignmentObject",
    "ISweepFeatureData.EndDirectionVector",
    "ISweepFeatureData.GuideCurves",
-   "ISweepFeatureData.StartDirectionVector"
+   "ISweepFeatureData.StartDirectionVector",
+   "ISymmetricMateFeatureData.EntitiesToMate"
   ],
   "mentions": [
    "IModelDoc2.CreateLine2",
+   "ISketch.GetLines2",
    "IConcentricMateFeatureData.EntitiesToMate",
    "IDistanceMateFeatureData.EntitiesToMate",
+   "IModelDoc2.ICreateLine2",
    "IParallelMateFeatureData.EntitiesToMate",
    "IPerpendicularMateFeatureData.EntitiesToMate",
-   "ISketch.GetLines2",
-   "ITangentMateFeatureData.EntitiesToMate",
-   "IModelDoc2.ICreateLine2",
    "ISketch.IGetLines2",
-   "ISlicingData.PlaneReferences"
+   "ISlicingData.PlaneReferences",
+   "ITangentMateFeatureData.EntitiesToMate"
   ]
  },
  "ISketchManager": {
@@ -7521,8 +7530,8 @@
  },
  "ISketchPatternFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -7554,37 +7563,26 @@
    "IMoveCopyBodyFeatureData.TransformReferenceEntity",
    "IMateReference.ReferenceEntity2",
    "IMoveCopyBodyFeatureData.TranslateToVertex",
+   "ISketchManager.CreatePoint",
+   "IWizardHoleFeatureData2.GetSketchPoints",
    "ISketchArc.GetCenterPoint2",
    "ISketchArc.GetEndPoint2",
    "ISketchArc.GetStartPoint2",
-   "ISketchManager.CreatePoint",
-   "IWizardHoleFeatureData2.GetSketchPoints",
-   "ICoincidentMateFeatureData.EntitiesToMate",
-   "IConcentricMateFeatureData.EntitiesToMate",
    "IDomeFeatureData2.ConstraintPointOrSketch",
-   "IHingeMateFeatureData.EntitiesToMate",
-   "IHoleSeriesFeatureData2.GetSketchPoints",
-   "ISMGussetFeatureData.ReferencePoint",
-   "ISketchEllipse.GetCenterPoint2",
-   "ISketchEllipse.GetEndPoint2",
-   "ISketchEllipse.GetMajorPoint2",
-   "ISketchEllipse.GetMinorPoint2",
-   "ISketchEllipse.GetStartPoint2",
-   "ISketchParabola.GetApexPoint2",
-   "ISketchParabola.GetEndPoint2",
-   "ISketchParabola.GetFocalPoint2",
-   "ISketchParabola.GetStartPoint2",
    "ISketchSlot.GetCenterPointHandle",
-   "ISymmetricMateFeatureData.EntitiesToMate",
    "ITablePatternFeatureData.ReferencePoint",
    "IChainPatternFeatureData.Group1PathLink1",
    "IChainPatternFeatureData.Group1PathLink2",
    "IChainPatternFeatureData.Group2PathLink1",
    "IChainPatternFeatureData.Group2PathLink2",
+   "ICoincidentMateFeatureData.EntitiesToMate",
+   "IConcentricMateFeatureData.EntitiesToMate",
    "IEnumSketchPoints.Next",
    "IFillPatternFeatureData.SeedFeatureCenter",
+   "IHingeMateFeatureData.EntitiesToMate",
    "IHoleSeriesFeatureData.GetSketchPoints",
    "IHoleSeriesFeatureData.IGetSketchPoints",
+   "IHoleSeriesFeatureData2.GetSketchPoints",
    "IHoleSeriesFeatureData2.IGetSketchPoints",
    "ILayer.GetItems",
    "ILocalSketchPatternFeatureData.SelectedPoint",
@@ -7595,6 +7593,7 @@
    "IPartialEdgeFilletData.ReferenceOffsetStart",
    "IPrimaryMemberPointLengthFeatureData.EndPoint",
    "IPrimaryMemberPointLengthFeatureData.GetPoints",
+   "ISMGussetFeatureData.ReferencePoint",
    "ISecondaryMemberUpToMembersFeatureData.GetFromPoint",
    "ISecondaryMemberUpToMembersFeatureData.GetPointMemberPairs",
    "ISketch.GetSketchPoints",
@@ -7606,10 +7605,15 @@
    "ISketchArc.IGetEndPoint2",
    "ISketchArc.IGetStartPoint2",
    "ISketchEllipse.GetCenterPoint",
+   "ISketchEllipse.GetCenterPoint2",
    "ISketchEllipse.GetEndPoint",
+   "ISketchEllipse.GetEndPoint2",
    "ISketchEllipse.GetMajorPoint",
+   "ISketchEllipse.GetMajorPoint2",
    "ISketchEllipse.GetMinorPoint",
+   "ISketchEllipse.GetMinorPoint2",
    "ISketchEllipse.GetStartPoint",
+   "ISketchEllipse.GetStartPoint2",
    "ISketchEllipse.IGetCenterPoint2",
    "ISketchEllipse.IGetEndPoint2",
    "ISketchEllipse.IGetMajorPoint2",
@@ -7620,9 +7624,13 @@
    "ISketchLine.IGetEndPoint2",
    "ISketchLine.IGetStartPoint2",
    "ISketchParabola.GetApexPoint",
+   "ISketchParabola.GetApexPoint2",
    "ISketchParabola.GetEndPoint",
+   "ISketchParabola.GetEndPoint2",
    "ISketchParabola.GetFocalPoint",
+   "ISketchParabola.GetFocalPoint2",
    "ISketchParabola.GetStartPoint",
+   "ISketchParabola.GetStartPoint2",
    "ISketchParabola.IGetApexPoint2",
    "ISketchParabola.IGetEndPoint2",
    "ISketchParabola.IGetFocalPoint2",
@@ -7635,6 +7643,7 @@
    "IStructuralMemberGroup.LocateProfilePoint",
    "IStructureSystemMemberProfile.PiercePointSelectionObject",
    "ISurfaceFlattenFeatureData.FixPointVertex",
+   "ISymmetricMateFeatureData.EntitiesToMate",
    "ITabAndSlotGroupData.SelectionEndReferencePoint",
    "ITabAndSlotGroupData.SelectionStartReferencePoint",
    "IUniversalJointMateFeatureData.JointPoint",
@@ -7642,12 +7651,12 @@
    "IWrapSketchFeatureData.PullDirection"
   ],
   "accepts": [
-   "ISecondaryMemberUpToMembersFeatureData.SetFromPoint",
    "IDrawingDoc.ICreateBlockDefinition",
    "IDrawingDoc.ICreateCustomSymbol",
    "IEnumSketchPoints.Next",
    "IFeatureManager.InsertSheetMetalGussetFeature2",
    "ISecondaryMemberUpToMembersFeatureData.GetFromPoint",
+   "ISecondaryMemberUpToMembersFeatureData.SetFromPoint",
    "ISketchSpline.DeletePoint",
    "IStructuralMemberFeatureData.ConnectionType"
   ],
@@ -7655,8 +7664,8 @@
    "IModelDocExtension.SelectByID2",
    "IAnnotation.GetAttachedEntities3",
    "IAnnotation.GetAttachedEntities2",
-   "IDistanceMateFeatureData.EntitiesToMate",
    "ISketch.GetUserPoints2",
+   "IDistanceMateFeatureData.EntitiesToMate",
    "ISketch.IGetUserPoints2",
    "ISketchBlockInstance.GetAttachedEntities"
   ]
@@ -7723,17 +7732,15 @@
    "IModelDoc2.CreateCircle2",
    "ISketch.GetSketchTextSegments",
    "IEnumSketchSegments.Next",
-   "IMirrorComponentFeatureData.AlignmentReferences",
    "IModelDoc2.CreateSpline",
    "IModelDoc2.ICreateCircle2",
    "IOneBendFeatureData.FlatPatternSketchSegments2",
    "IRevolveFeatureData2.Axis",
-   "ISMGussetFeatureData.ReferenceLine",
-   "ISketchPath.GetSketchSegments",
    "IBrokenOutSectionFeatureData.IGetSketchSegment",
    "IDetailCircle.GetProfileItems",
    "IDetailCircle.IGetProfileItems",
    "ILayer.GetItems",
+   "IMirrorComponentFeatureData.AlignmentReferences",
    "IModelDoc.CreateArc2",
    "IModelDoc.CreateCircle2",
    "IModelDoc.CreateCircleByRadius2",
@@ -7763,12 +7770,12 @@
    "IModelDoc2.ICreateLine2",
    "IModelDoc2.ICreateSpline",
    "IModelDoc2.ICreateSplineByEqnParams",
-   "IModelDoc2.ICreateSplinesByEqnParams",
    "IOneBendFeatureData.FlatPatternSketchSegment",
    "IOneBendFeatureData.IFlatPatternSketchSegments",
    "IOneBendFeatureData.IFlatPatternSketchSegments2",
    "IPrimaryMemberPathSegmentFeatureData.GetPathSegments",
    "IPrimaryMemberPointLengthFeatureData.DirectionReference",
+   "ISMGussetFeatureData.ReferenceLine",
    "ISketchContour.IGetSketchSegments",
    "ISketchManager.CreateChamfer",
    "ISketchManager.CreateCircleByRadius",
@@ -7778,6 +7785,7 @@
    "ISketchManager.ICreateSpline",
    "ISketchManager.ICreateSpline2",
    "ISketchManager.ICreateSplineByEqnParams",
+   "ISketchPath.GetSketchSegments",
    "ISketchPath.IGetSketchSegments",
    "IStructuralMemberFeatureData.GetPathSegmentAt",
    "IStructuralMemberFeatureData.IGetPathSegments",
@@ -7805,6 +7813,7 @@
    "IComponent2.GetCorresponding",
    "ISketch.GetLines2",
    "ISketch.GetParabolas2",
+   "IModelDoc2.ICreateSplinesByEqnParams",
    "ISketch.GetEllipses3",
    "ISketch.GetSplineParams2",
    "ISketch.GetSplines",
@@ -7855,8 +7864,8 @@
  },
  "ISketchedBendFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -8016,8 +8025,8 @@
  "IStructureSystemFolder": {
   "returns": [
    "IFeature.GetSpecificFeature2",
-   "ICornerManagementFolder.GetStructureSystemFolder",
    "ICircularPatternFeatureData.StructureSystemToPatternArray",
+   "ICornerManagementFolder.GetStructureSystemFolder",
    "IFeatureManager.GetStructureSystemFolders",
    "ILinearPatternFeatureData.StructureSystemToPatternArray",
    "IMirrorSolidFeatureData.StructureSystemToPatternArray"
@@ -8033,16 +8042,16 @@
   "returns": [
    "IFeature.GetSpecificFeature2",
    "IFeature.GetDefinition",
-   "IModelDocExtension.CreateStructureSystemMemberData",
-   "IProfileGroupFolder.GetStructureSystemMembers",
    "IComplexCornerTreatmentFeatureData.GetBodyTrimMembers",
    "IComplexCornerTreatmentFeatureData.GetPlanarTrimMembers",
    "ICornerMember.GetUnderlyingMemberFeature",
-   "ITwoMemberCornerTreatmentFeatureData.GetCornerGroupMembers",
+   "IModelDocExtension.CreateStructureSystemMemberData",
+   "IProfileGroupFolder.GetStructureSystemMembers",
    "ISecondaryMemberBetweenPointsFeatureData.GetMemberPairs",
    "ISecondaryMemberSupportPlaneFeatureData.GetMemberPairs",
    "ISecondaryMemberUpToMembersFeatureData.GetFromPointMembers",
-   "ISecondaryMemberUpToMembersFeatureData.GetPointMemberPairs"
+   "ISecondaryMemberUpToMembersFeatureData.GetPointMemberPairs",
+   "ITwoMemberCornerTreatmentFeatureData.GetCornerGroupMembers"
   ],
   "accepts": [
    "IModelDocExtension.CreateStructureSystem"
@@ -8088,9 +8097,6 @@
    "IModeler.CreatePlanarSurface2",
    "IBody2.CreatePlanarSurface",
    "IBody2.ICreateExtrusionSurface",
-   "ICoincidentMateFeatureData.EntitiesToMate",
-   "IConcentricMateFeatureData.EntitiesToMate",
-   "IHingeMateFeatureData.EntitiesToMate",
    "IModeler.CreateCylindricalSurface2",
    "IModeler.CreateRuledSurface",
    "ISurface.Copy",
@@ -8133,9 +8139,12 @@
    "IBody2.ICreateRevolutionSurface",
    "IBody2.ICreateRevolutionSurfaceDLL",
    "IBody2.ICreateRuledSurface",
+   "ICoincidentMateFeatureData.EntitiesToMate",
+   "IConcentricMateFeatureData.EntitiesToMate",
    "IFace.GetSurface",
    "IFace.IGetSurface",
    "IFace2.IGetSurface",
+   "IHingeMateFeatureData.EntitiesToMate",
    "IIntersectFeatureData.GetIntersectionsTools",
    "ILinearPatternFeatureData.D1Axis",
    "ILinearPatternFeatureData.D2Axis",
@@ -8207,11 +8216,11 @@
    "ISurface.IIntersectSurface"
   ],
   "mentions": [
+   "IBody2.SetCurrentSurface",
    "IDistanceMateFeatureData.EntitiesToMate",
    "IParallelMateFeatureData.EntitiesToMate",
    "IPerpendicularMateFeatureData.EntitiesToMate",
-   "ITangentMateFeatureData.EntitiesToMate",
-   "IBody2.SetCurrentSurface"
+   "ITangentMateFeatureData.EntitiesToMate"
   ]
  },
  "ISurfaceCutFeatureData": {
@@ -8349,6 +8358,9 @@
   ]
  },
  "ISwPEClassFactory": {
+  "returns": [
+   "ISwPEManager.IdentifyToSW"
+  ],
   "accepts": [
    "ISwPEManager.IdentifyToSW"
   ]
@@ -8373,8 +8385,8 @@
  },
  "ISweepFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
    "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition",
    "IFeature.IGetDefinition"
   ],
   "mentions": [
@@ -8384,8 +8396,8 @@
  },
  "ISweptFlangeFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ]
  },
  "ISymmetricMateFeatureData": {
@@ -8401,8 +8413,8 @@
  },
  "ITabAndSlotFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
    "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition",
    "IFeature.IGetDefinition"
   ]
  },
@@ -8450,8 +8462,8 @@
  },
  "ITablePatternFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
-   "IFeature.GetDefinition"
+   "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition"
   ],
   "mentions": [
    "IFeature.GetTypeName",
@@ -8515,7 +8527,6 @@
    "IModelDocExtension.GetUserPreferenceTextFormat",
    "IProjectionArrow.GetTextFormat",
    "IModelDoc2.GetUserPreferenceTextFormat",
-   "IParagraphs.GetTextSegmentFormat",
    "ISketchText.GetTextFormat",
    "IAnnotation.IGetTextFormat",
    "IDetailCircle.GetTextFormat",
@@ -8534,6 +8545,7 @@
    "INote.IGetTextFormatAtIndex",
    "IPageSetup.FooterTextFormat",
    "IPageSetup.HeaderTextFormat",
+   "IParagraphs.GetTextSegmentFormat",
    "IProjectionArrow.IGetTextFormat",
    "ISketchText.IGetTextFormat",
    "ITableAnnotation.GetCellTextFormat",
@@ -8541,7 +8553,6 @@
   ],
   "accepts": [
    "IModelDocExtension.SetUserPreferenceTextFormat",
-   "IParagraphs.SetTextSegmentFormat",
    "IAnnotation.ISetTextFormat",
    "IDetailCircle.SetTextFormat",
    "IDisplayDimension.IAddDisplayText",
@@ -8552,6 +8563,7 @@
    "IModelDoc2.ISetUserPreferenceTextFormat",
    "INote.ISetTextFormat",
    "INote.ISetTextFormatAtIndex",
+   "IParagraphs.SetTextSegmentFormat",
    "ISketchText.ISetTextFormat",
    "ITableAnnotation.SetCellTextFormat",
    "ITableAnnotation.SetTextFormat"
@@ -8578,12 +8590,12 @@
    "IFeature.GetTexture"
   ],
   "accepts": [
-   "IBody2.SetTexture",
    "IBody2.SetTextureByDisplayState",
    "IComponent2.SetTextureByDisplayState",
    "IFace2.SetTexture",
    "IFace2.SetTextureByDisplayState",
    "IModelDocExtension.SetTextureByDisplayState",
+   "IBody2.SetTexture",
    "IComponent2.SetTexture",
    "IFeature.SetTexture",
    "IFeature.SetTextureByDisplayState",
@@ -8602,8 +8614,8 @@
  },
  "IThreadFeatureData": {
   "returns": [
-   "IFeatureManager.CreateDefinition",
    "IFeature.GetDefinition",
+   "IFeatureManager.CreateDefinition",
    "IFeature.IGetDefinition"
   ],
   "mentions": [
@@ -8744,14 +8756,6 @@
    "IMoveCopyBodyFeatureData.TransformReferenceEntity",
    "IIndentFeatureData.ToolBodyRegion",
    "IMoveCopyBodyFeatureData.TranslateToVertex",
-   "ICamFollowerMateFeatureData.EntitiesToMate",
-   "ICoincidentMateFeatureData.EntitiesToMate",
-   "IConcentricMateFeatureData.EntitiesToMate",
-   "IFacet.GetFacetVertices",
-   "IHingeMateFeatureData.EntitiesToMate",
-   "ILoop2.GetVertices",
-   "ISMGussetFeatureData.ReferencePoint",
-   "ISymmetricMateFeatureData.EntitiesToMate",
    "ITablePatternFeatureData.ReferencePoint",
    "IAdvancedHoleElementData.SelectionEntity",
    "IBeltChainFeatureData.BeltLocationPlane",
@@ -8761,19 +8765,24 @@
    "IBody2.GetVertices",
    "IBody2.IAddVertexPoint",
    "IBody2.IGetVertices",
+   "ICamFollowerMateFeatureData.EntitiesToMate",
    "IChainPatternFeatureData.Group1PathLink1",
    "IChainPatternFeatureData.Group1PathLink2",
    "IChainPatternFeatureData.Group2PathLink1",
    "IChainPatternFeatureData.Group2PathLink2",
    "IChamferFeatureData2.IVertex",
    "IChamferFeatureData2.Vertex",
+   "ICoincidentMateFeatureData.EntitiesToMate",
+   "IConcentricMateFeatureData.EntitiesToMate",
    "IEdge.IGetEndVertex",
    "IEdge.IGetStartVertex",
    "IExtrudeFeatureData.GetVertex",
    "IExtrudeFeatureData.IGetVertex",
    "IExtrudeFeatureData2.GetVertex",
    "IExtrudeFeatureData2.IGetVertex",
+   "IFacet.GetFacetVertices",
    "IFillPatternFeatureData.SeedFeatureCenter",
+   "IHingeMateFeatureData.EntitiesToMate",
    "ILinearPatternFeatureData.D1EndReference",
    "ILinearPatternFeatureData.D1EndSeedReference",
    "ILinearPatternFeatureData.D2EndReference",
@@ -8783,11 +8792,13 @@
    "ILocalLinearPatternFeatureData.D1EndSeedReference",
    "ILocalLinearPatternFeatureData.D2EndReference",
    "ILocalLinearPatternFeatureData.D2EndSeedReference",
+   "ILoop2.GetVertices",
    "ILoop2.IGetVertices",
    "IModeler.IImprintingFaces",
    "IModeler.ImprintingFaces",
    "IMoveFaceFeatureData.GetEndConditionEntity",
    "IPrimaryMemberPointLengthFeatureData.GetPoints",
+   "ISMGussetFeatureData.ReferencePoint",
    "ISecondaryMemberUpToMembersFeatureData.GetFromPoint",
    "ISecondaryMemberUpToMembersFeatureData.GetPointMemberPairs",
    "ISimpleFilletFeatureData2.GetSetbackVertices",
@@ -8805,6 +8816,7 @@
    "ISurfaceFlattenFeatureData.FixPointVertex",
    "ISweepFeatureData.EndDirectionVector",
    "ISweepFeatureData.StartDirectionVector",
+   "ISymmetricMateFeatureData.EntitiesToMate",
    "ITabAndSlotGroupData.SelectionEndReferencePoint",
    "ITabAndSlotGroupData.SelectionStartReferencePoint",
    "IThreadFeatureData.GetEndConditionReference",
@@ -8820,8 +8832,6 @@
   ],
   "accepts": [
    "IBody2.ExtendSurface",
-   "ISecondaryMemberUpToMembersFeatureData.SetFromPoint",
-   "IVariableFilletFeatureData2.GetRadius2",
    "IBody2.IExtendSurface",
    "IExtrudeFeatureData.ISetVertex",
    "IExtrudeFeatureData2.ISetVertex",
@@ -8829,6 +8839,7 @@
    "ILoop2.IGetVertices",
    "IModeler.IImprintingFaces",
    "ISecondaryMemberUpToMembersFeatureData.GetFromPoint",
+   "ISecondaryMemberUpToMembersFeatureData.SetFromPoint",
    "ISimpleFilletFeatureData2.GetSetbackDistanceCount",
    "ISimpleFilletFeatureData2.IGetSetbackVertexDistance",
    "ISimpleFilletFeatureData2.ISetSetbackVertexDistance",
@@ -8837,6 +8848,7 @@
    "IVariableFilletFeatureData.IGetRadius",
    "IVariableFilletFeatureData.ISetRadius",
    "IVariableFilletFeatureData2.GetConicRhoOrRadius2",
+   "IVariableFilletFeatureData2.GetRadius2",
    "IVariableFilletFeatureData2.GetSetbackDistanceCount",
    "IVariableFilletFeatureData2.IGetConicRhoOrRadius",
    "IVariableFilletFeatureData2.IGetRadius",
@@ -8930,8 +8942,8 @@
   "returns": [
    "IView.GetFirstWeldBead",
    "IView.GetWeldBeads",
-   "IWeldBead.GetNext",
-   "IView.IGetWeldBeads"
+   "IView.IGetWeldBeads",
+   "IWeldBead.GetNext"
   ]
  },
  "IWeldSymbol": {
@@ -9044,10 +9056,10 @@
  },
  "sw3DInterconnectImportErrors_e": {
   "returns": [
+   "IAssemblyDoc.InsertImportedComponent",
    "IFeature.BreakLink",
    "IFeature.GetImportedFeatureParameters",
-   "IFeature.SetImportedFeatureParameters",
-   "IAssemblyDoc.InsertImportedComponent"
+   "IFeature.SetImportedFeatureParameters"
   ]
  },
  "sw3DPDFAccuracy_e": {
@@ -9079,10 +9091,10 @@
  },
  "swAddControlOptions_e": {
   "accepts": [
-   "IPropertyManagerPageGroup.AddControl2",
-   "IPropertyManagerPage2.AddControl2",
    "IPropertyManagerPage2.IAddControl",
+   "IPropertyManagerPageGroup.AddControl2",
    "IPropertyManagerPage2.AddControl",
+   "IPropertyManagerPage2.AddControl2",
    "IPropertyManagerPageGroup.AddControl",
    "IPropertyManagerPageGroup.IAddControl",
    "IPropertyManagerPageTab.AddControl",
@@ -9093,8 +9105,8 @@
  "swAddGroupBoxOptions_e": {
   "accepts": [
    "IPropertyManagerPage2.AddGroupBox",
-   "IPropertyManagerPageTab.AddGroupBox",
    "IPropertyManagerPage2.IAddGroupBox",
+   "IPropertyManagerPageTab.AddGroupBox",
    "IPropertyManagerPageTab.IAddGroupBox"
   ]
  },
@@ -9109,9 +9121,9 @@
    "IAssemblyDoc.EditDistanceMate",
    "IAssemblyDoc.EditMate3",
    "IAssemblyDoc.EditMate4",
-   "IAssemblyDoc.EditConcentricMate",
    "IAssemblyDoc.AddMate3",
    "IAssemblyDoc.AddMate4",
+   "IAssemblyDoc.EditConcentricMate",
    "IAssemblyDoc.EditMate2",
    "IMoveCopyBodyFeatureData.AddMate",
    "IMoveCopyBodyFeatureData.IAddMate"
@@ -9146,8 +9158,8 @@
   "accepts": [
    "IAdvancedSelectionCriteria.AddItem",
    "IAdvancedSelectionCriteria.GetItem",
-   "IAdvancedSelectionCriteria.GetItem2",
-   "IAdvancedSelectionCriteria.AddItem2"
+   "IAdvancedSelectionCriteria.AddItem2",
+   "IAdvancedSelectionCriteria.GetItem2"
   ]
  },
  "swAdvWzdGeneralHoleTypes_e": {
@@ -9185,8 +9197,8 @@
  },
  "swAngleUnit_e": {
   "returns": [
-   "IUserUnit.SpecificUnitType",
-   "IDisplayDimension.GetUnits"
+   "IDisplayDimension.GetUnits",
+   "IUserUnit.SpecificUnitType"
   ],
   "accepts": [
    "IDisplayDimension.GetChamferUnits",
@@ -9496,12 +9508,12 @@
  "swBalloonFit_e": {
   "returns": [
    "INote.GetBalloonSize",
+   "IAutoBalloonOptions.CustomSize",
    "IAutoBalloonOptions.Size",
+   "IBalloonOptions.CustomSize",
    "IBalloonOptions.Size",
    "IStackedBalloonOptions.CustomSize",
-   "IStackedBalloonOptions.Size",
-   "IAutoBalloonOptions.CustomSize",
-   "IBalloonOptions.CustomSize"
+   "IStackedBalloonOptions.Size"
   ],
   "accepts": [
    "INote.SetBalloon",
@@ -9551,9 +9563,9 @@
  },
  "swBalloonStyle_e": {
   "returns": [
+   "INote.GetBalloonStyle",
    "IAutoBalloonOptions.Style",
    "IBalloonOptions.Style",
-   "INote.GetBalloonStyle",
    "IStackedBalloonOptions.Style"
   ],
   "accepts": [
@@ -9571,22 +9583,22 @@
    "IModelDocExtension.InsertStackedBalloon"
   ],
   "mentions": [
-   "IStackedBalloonOptions.LowerText",
-   "IStackedBalloonOptions.LowerTextContent",
    "IAutoBalloonOptions.LowerText",
    "IAutoBalloonOptions.LowerTextContent",
    "IBalloonOptions.LowerText",
-   "IBalloonOptions.LowerTextContent"
+   "IBalloonOptions.LowerTextContent",
+   "IStackedBalloonOptions.LowerText",
+   "IStackedBalloonOptions.LowerTextContent"
   ]
  },
  "swBalloonTextContent_e": {
   "returns": [
+   "IAutoBalloonOptions.LowerTextContent",
    "IAutoBalloonOptions.UpperTextContent",
+   "IBalloonOptions.LowerTextContent",
    "IBalloonOptions.UpperTextContent",
    "IStackedBalloonOptions.LowerTextContent",
-   "IStackedBalloonOptions.UpperTextContent",
-   "IAutoBalloonOptions.LowerTextContent",
-   "IBalloonOptions.LowerTextContent"
+   "IStackedBalloonOptions.UpperTextContent"
   ],
   "accepts": [
    "IBalloonStack.AddTo",
@@ -9703,8 +9715,8 @@
    "IBody2.GetType"
   ],
   "accepts": [
-   "IComponent2.GetBodies3",
    "IPartDoc.GetBodies2",
+   "IComponent2.GetBodies3",
    "IComponent2.EnumBodies2",
    "IComponent2.EnumBodies3",
    "IComponent2.GetBodies2",
@@ -10296,9 +10308,9 @@
    "ICornerReliefFeatureData.CornerType"
   ],
   "accepts": [
+   "ICornerReliefFeatureData.AddNewCorner",
    "ICornerReliefFeatureData.Initialize",
-   "ISMCornerReliefData.GetFaces",
-   "ICornerReliefFeatureData.AddNewCorner"
+   "ISMCornerReliefData.GetFaces"
   ],
   "mentions": [
    "ISMCornerReliefData.CenterOnBendLines",
@@ -10307,10 +10319,10 @@
  },
  "swCornerReliefError_e": {
   "returns": [
+   "ICornerReliefFeatureData.AddNewCorner",
    "ICornerReliefFeatureData.CollectAllCorners",
    "ICornerReliefFeatureData.GetCornerAtIndex",
-   "ICornerReliefFeatureData.SetBodyScope",
-   "ICornerReliefFeatureData.AddNewCorner"
+   "ICornerReliefFeatureData.SetBodyScope"
   ]
  },
  "swCornerReliefSuitCaseType_e": {
@@ -10320,14 +10332,14 @@
  },
  "swCornerReliefType_e": {
   "returns": [
-   "ISMCornerReliefData.ReliefType",
-   "IFlatPatternFeatureData.CornerTrimReliefType"
+   "IFlatPatternFeatureData.CornerTrimReliefType",
+   "ISMCornerReliefData.ReliefType"
   ],
   "accepts": [
    "IFeatureManager.AddCornerReliefType",
+   "ICornerReliefFeatureData.AddNewCorner",
    "ICornerReliefFeatureData.CollectAllCorners",
-   "ICornerReliefFeatureData.GetCorners",
-   "ICornerReliefFeatureData.AddNewCorner"
+   "ICornerReliefFeatureData.GetCorners"
   ],
   "mentions": [
    "ISMCornerReliefData.AddFilletedCorners",
@@ -10364,9 +10376,9 @@
   ],
   "mentions": [
    "ISimpleCornerTreatmentFeatureData.PlanarTrimOption",
+   "ITwoMemberCornerTreatmentFeatureData.MiterTrimPlanePoint",
    "ITwoMemberCornerTreatmentFeatureData.PlanarTrimOption",
-   "ITwoMemberCornerTreatmentFeatureData.SwapMembers",
-   "ITwoMemberCornerTreatmentFeatureData.MiterTrimPlanePoint"
+   "ITwoMemberCornerTreatmentFeatureData.SwapMembers"
   ]
  },
  "swCornerType_e": {
@@ -10565,12 +10577,12 @@
  },
  "swCustomInfoGetResult_e": {
   "returns": [
-   "ICustomPropertyManager.Get6",
-   "ICustomPropertyManager.Get5"
+   "ICustomPropertyManager.Get5",
+   "ICustomPropertyManager.Get6"
   ],
   "accepts": [
-   "ICustomPropertyManager.GetAll3",
-   "ICustomPropertyManager.GetAll2"
+   "ICustomPropertyManager.GetAll2",
+   "ICustomPropertyManager.GetAll3"
   ]
  },
  "swCustomInfoSetResult_e": {
@@ -10584,10 +10596,10 @@
   ],
   "accepts": [
    "ICustomPropertyManager.Add3",
-   "ICustomPropertyManager.GetAll3",
    "ICustomPropertyManager.Add2",
    "ICustomPropertyManager.GetAll",
    "ICustomPropertyManager.GetAll2",
+   "ICustomPropertyManager.GetAll3",
    "ICustomPropertyManager.IGetAll"
   ]
  },
@@ -10946,14 +10958,14 @@
    "IModelDocExtension.AddDisplayStateSpecificRenderMaterial",
    "IModelDocExtension.GetRenderMaterials2",
    "IModelDocExtension.GetRenderMaterialsCount2",
-   "IRenderMaterial.SetLinkedDisplayStates",
    "IComponent2.GetReferencedDisplayStates",
    "IComponent2.GetRenderMaterials2",
    "IComponent2.GetRenderMaterialsCount2",
    "IComponent2.GetVisibilityInAsmDisplayStates",
    "IComponent2.SetReferencedDisplayStates",
    "IComponent2.SetVisibilityInAsmDisplayStates",
-   "IModelDocExtension.IAddDisplayStateSpecificRenderMaterial"
+   "IModelDocExtension.IAddDisplayStateSpecificRenderMaterial",
+   "IRenderMaterial.SetLinkedDisplayStates"
   ]
  },
  "swDisplayTangentEdges_e": {
@@ -11197,10 +11209,10 @@
   "returns": [
    "ICoreFeatureData.EndCondition",
    "IMoveFaceFeatureData.EndCondition",
+   "IExtrudeFeatureData2.GetEndCondition",
    "ISimpleHoleFeatureData2.Type",
    "ISurfExtrudeFeatureData.GetEndCondition",
-   "IWizardHoleFeatureData2.EndCondition",
-   "IExtrudeFeatureData2.GetEndCondition"
+   "IWizardHoleFeatureData2.EndCondition"
   ],
   "accepts": [
    "IFeatureManager.FeatureRevolve2",
@@ -11234,12 +11246,12 @@
   "mentions": [
    "IAdvancedHoleElementData.BlindDepth",
    "IAdvancedHoleElementData.EndCondition",
-   "IThreadFeatureData.SetEndConditionReference",
    "IAdvancedHoleElementData.OffsetDistance",
    "IAdvancedHoleElementData.OffsetReverseDirection",
    "IAdvancedHoleElementData.SelectionEntity",
    "IStraightTapElementData.Equation",
-   "IThreadFeatureData.GetEndConditionReference"
+   "IThreadFeatureData.GetEndConditionReference",
+   "IThreadFeatureData.SetEndConditionReference"
   ]
  },
  "swEndShape_e": {
@@ -11263,8 +11275,8 @@
   "accepts": [
    "IConfiguration.AddExplodeStep2",
    "IConfiguration.AddPartExplodeStep",
-   "IExplodeStep.SetExplodeDirection",
    "IExplodeStep.GetExplodeDirection",
+   "IExplodeStep.SetExplodeDirection",
    "IPartExplodeStep.GetExplodeDirection",
    "IPartExplodeStep.SetExplodeDirection"
   ]
@@ -11409,8 +11421,8 @@
  "swFeatureError_e": {
   "returns": [
    "IFeature.GetErrorCode2",
-   "IPartialEdgeFilletData.SetPartialFilletParameters",
-   "IFeature.GetErrorCode"
+   "IFeature.GetErrorCode",
+   "IPartialEdgeFilletData.SetPartialFilletParameters"
   ],
   "accepts": [
    "IModelDoc2.FeatureReferenceCurve",
@@ -11563,8 +11575,8 @@
    "IModelDoc2.Save3",
    "IModelDocExtension.SaveAs",
    "IPartDoc.SaveToFile3",
-   "IModelDocExtension.SaveAs3",
    "IModelDocExtension.SaveAs2",
+   "IModelDocExtension.SaveAs3",
    "IPartDoc.SaveToFile2"
   ]
  },
@@ -11581,8 +11593,8 @@
    "IModelDoc2.Save3",
    "IModelDocExtension.SaveAs",
    "IPartDoc.SaveToFile3",
-   "IModelDocExtension.SaveAs3",
    "IModelDocExtension.SaveAs2",
+   "IModelDocExtension.SaveAs3",
    "IPartDoc.SaveToFile2"
   ]
  },
@@ -11623,21 +11635,21 @@
  },
  "swFlangeOffsetTypes_e": {
   "returns": [
-   "IBaseFlangeFeatureData.D2EndConditionType",
-   "IEdgeFlangeFeatureData.OffsetType",
-   "IEdgeFlangeFeatureData.PositionOffsetType",
    "IBaseFlangeFeatureData.D1EndConditionType",
    "IBaseFlangeFeatureData.D1OffsetType",
-   "IBaseFlangeFeatureData.D2OffsetType"
+   "IBaseFlangeFeatureData.D2EndConditionType",
+   "IBaseFlangeFeatureData.D2OffsetType",
+   "IEdgeFlangeFeatureData.OffsetType",
+   "IEdgeFlangeFeatureData.PositionOffsetType"
   ],
   "mentions": [
    "IEdgeFlangeFeatureData.BendAngle",
    "IEdgeFlangeFeatureData.LockAngle",
+   "IEdgeFlangeFeatureData.NormalToFlangePlane",
    "IEdgeFlangeFeatureData.OffsetDimType",
    "IEdgeFlangeFeatureData.OffsetDistance",
-   "IEdgeFlangeFeatureData.PositionOffsetDistance",
-   "IEdgeFlangeFeatureData.NormalToFlangePlane",
    "IEdgeFlangeFeatureData.OffsetReference",
+   "IEdgeFlangeFeatureData.PositionOffsetDistance",
    "IEdgeFlangeFeatureData.PositionOffsetReference"
   ]
  },
@@ -11654,9 +11666,9 @@
  },
  "swFractionDisplay_e": {
   "returns": [
+   "IDisplayDimension.GetFractionBase",
    "IUserUnit.FractionBase",
-   "IUserUnit.FractionValue",
-   "IDisplayDimension.GetFractionBase"
+   "IUserUnit.FractionValue"
   ],
   "accepts": [
    "IDisplayDimension.SetUnits2",
@@ -11711,8 +11723,8 @@
    "IFeatureManager.InsertGlobalBoundingBox2"
   ],
   "mentions": [
-   "IBoundingBoxFeatureData.PlanarEntity",
    "IBoundingBoxFeatureData.CoordinateSystem",
+   "IBoundingBoxFeatureData.PlanarEntity",
    "IBoundingBoxFeatureData.lwtaDirectionType"
   ]
  },
@@ -11792,8 +11804,8 @@
  },
  "swHandleWindowFromHandleCreationFailure_e": {
   "returns": [
-   "IPropertyManagerPage2Handler9.OnWindowFromHandleControlCreated",
-   "IPropertyManagerPage2Handler8.OnWindowFromHandleControlCreated"
+   "IPropertyManagerPage2Handler8.OnWindowFromHandleControlCreated",
+   "IPropertyManagerPage2Handler9.OnWindowFromHandleControlCreated"
   ]
  },
  "swHealActionType_e": {
@@ -11851,10 +11863,10 @@
  },
  "swHoleSeriesWhichParts_e": {
   "accepts": [
-   "IHoleSeriesFeatureData2.Size",
-   "IHoleSeriesFeatureData2.Type",
    "IHoleSeriesFeatureData.Size",
-   "IHoleSeriesFeatureData.Type"
+   "IHoleSeriesFeatureData.Type",
+   "IHoleSeriesFeatureData2.Size",
+   "IHoleSeriesFeatureData2.Type"
   ]
  },
  "swHoleTableTagOrder_e": {
@@ -11960,7 +11972,6 @@
    "IConfigurationManager.AddRebuildSaveMark",
    "IDimension.GetValue3",
    "IFeature.GetMaterialPropertyValues2",
-   "IMassProperty2.SetOverrideOptions",
    "DAssemblyDocEvents_SuppressionStateChangeNotifyEventHandler",
    "DPartDocEvents_SuppressionStateChangeNotifyEventHandler",
    "IAssemblyDoc.ISetComponentState",
@@ -12007,6 +12018,7 @@
    "IMassProperty.ISetOverridePrincipleMomentsOfInertia",
    "IMassProperty.SetAssignedMassProp",
    "IMassProperty.SetOverridePrincipleAxesOrientation",
+   "IMassProperty2.SetOverrideOptions",
    "IModelDoc2.EditDimensionProperties3",
    "IModelDoc2.IEditDimensionProperties3",
    "IModelDocExtension.GetMaterialPropertyValues",
@@ -12138,8 +12150,8 @@
  "swLayerOverride_e": {
   "returns": [
    "ISplineParamData.LayerOverride",
-   "ISketchHatch.LayerOverride",
    "IDrawingComponent.LayerOverride",
+   "ISketchHatch.LayerOverride",
    "IAnnotation.LayerOverride",
    "ISketchPoint.LayerOverride",
    "ISketchSegment.LayerOverride"
@@ -12186,9 +12198,9 @@
  "swLengthUnit_e": {
   "returns": [
    "IImportDxfDwgData.LengthUnit",
-   "IUserUnit.SpecificUnitType",
    "IDisplayDimension.GetUnits",
-   "IModelDoc2.LengthUnit"
+   "IModelDoc2.LengthUnit",
+   "IUserUnit.SpecificUnitType"
   ],
   "accepts": [
    "IDisplayDimension.GetChamferUnits",
@@ -12197,9 +12209,9 @@
   ],
   "mentions": [
    "IModelDoc2.IGetUnits",
-   "IScrewMateFeatureData.RevolutionVal",
    "IModelDoc2.GetUnits",
-   "IPropertyManagerPageNumberbox.DisplayedUnit"
+   "IPropertyManagerPageNumberbox.DisplayedUnit",
+   "IScrewMateFeatureData.RevolutionVal"
   ]
  },
  "swLibFeatDimensionType_e": {
@@ -12554,8 +12566,8 @@
  },
  "swMBDSTEP242PublishEdition_e": {
   "returns": [
-   "IMBDSTEP242Data.STEP242Edition",
-   "IMBD3DPdfData.STEP242Edition"
+   "IMBD3DPdfData.STEP242Edition",
+   "IMBDSTEP242Data.STEP242Edition"
   ]
  },
  "swMacroFeatureEntityIdType_e": {
@@ -12620,8 +12632,8 @@
  "swMassPropertyMoment_e": {
   "accepts": [
    "IMassProperty.GetMomentOfInertia",
-   "IMassProperty2.GetMomentOfInertia",
-   "IMassProperty.IGetMomentOfInertia"
+   "IMassProperty.IGetMomentOfInertia",
+   "IMassProperty2.GetMomentOfInertia"
   ]
  },
  "swMateAlign_e": {
@@ -12635,10 +12647,10 @@
    "IHingeMateFeatureData.MateAlignment",
    "IParallelMateFeatureData.MateAlignment",
    "IProfileCenterMateFeatureData.MateAlignment",
+   "IScrewMateFeatureData.MateAlignment",
    "ISlotMateFeatureData.MateAlignment",
    "ISymmetricMateFeatureData.MateAlignment",
-   "ITangentMateFeatureData.MateAlignment",
-   "IScrewMateFeatureData.MateAlignment"
+   "ITangentMateFeatureData.MateAlignment"
   ],
   "accepts": [
    "IAssemblyDoc.AddMate5",
@@ -12647,9 +12659,9 @@
    "IAssemblyDoc.EditDistanceMate",
    "IAssemblyDoc.EditMate3",
    "IAssemblyDoc.EditMate4",
-   "IAssemblyDoc.EditConcentricMate",
    "IAssemblyDoc.AddMate3",
    "IAssemblyDoc.AddMate4",
+   "IAssemblyDoc.EditConcentricMate",
    "IAssemblyDoc.EditMate2",
    "IMoveCopyBodyFeatureData.AddMate",
    "IMoveCopyBodyFeatureData.IAddMate"
@@ -12693,9 +12705,9 @@
    "IAssemblyDoc.AddMate5",
    "IAssemblyDoc.EditMate3",
    "IAssemblyDoc.EditMate4",
-   "IAssemblyDoc.CreateMateData",
    "IAssemblyDoc.AddMate3",
    "IAssemblyDoc.AddMate4",
+   "IAssemblyDoc.CreateMateData",
    "IAssemblyDoc.EditMate2",
    "IMoveCopyBodyFeatureData.AddMate",
    "IMoveCopyBodyFeatureData.IAddMate"
@@ -12845,8 +12857,8 @@
  "swMomentsOfInertiaReferenceFrame_e": {
   "accepts": [
    "IMassProperty.SetOverrideMomentsOfInertiaValue",
-   "IMassPropertyOverrideOptions.SetOverrideMomentsOfInertiaValue",
-   "IMassProperty.ISetOverrideMomentsOfInertiaValue"
+   "IMassProperty.ISetOverrideMomentsOfInertiaValue",
+   "IMassPropertyOverrideOptions.SetOverrideMomentsOfInertiaValue"
   ]
  },
  "swMotionContactFrictionType_e": {
@@ -13161,9 +13173,9 @@
  },
  "swPMIUnit_e": {
   "returns": [
+   "IPMIDatumTarget.Unit",
    "IPMIDimensionItem.Unit",
-   "IPMIGtolBoxData.Unit",
-   "IPMIDatumTarget.Unit"
+   "IPMIGtolBoxData.Unit"
   ]
  },
  "swPackAndGoDocumentStatus_e": {
@@ -13271,35 +13283,35 @@
    "ILinearPatternFeatureData.D1TotalInstances",
    "ILinearPatternFeatureData.D2Spacing",
    "ILinearPatternFeatureData.D2TotalInstances",
-   "ILinearPatternFeatureData.D1ReverseDirection",
-   "ILinearPatternFeatureData.D1Spacing",
-   "ILinearPatternFeatureData.D2ReverseDirection",
-   "ILocalLinearPatternFeatureData.D1ReverseDirection",
-   "ILocalLinearPatternFeatureData.D2ReverseDirection",
    "ILinearPatternFeatureData.D1EndRefOffset",
    "ILinearPatternFeatureData.D1EndRefReverseOffset",
    "ILinearPatternFeatureData.D1EndReference",
    "ILinearPatternFeatureData.D1EndSeedReference",
    "ILinearPatternFeatureData.D1EndUseSeedReference",
    "ILinearPatternFeatureData.D1EndUseSpacing",
+   "ILinearPatternFeatureData.D1ReverseDirection",
+   "ILinearPatternFeatureData.D1Spacing",
    "ILinearPatternFeatureData.D2EndRefOffset",
    "ILinearPatternFeatureData.D2EndRefReverseOffset",
    "ILinearPatternFeatureData.D2EndReference",
    "ILinearPatternFeatureData.D2EndSeedReference",
    "ILinearPatternFeatureData.D2EndUseSeedReference",
    "ILinearPatternFeatureData.D2EndUseSpacing",
+   "ILinearPatternFeatureData.D2ReverseDirection",
    "ILocalLinearPatternFeatureData.D1EndRefOffset",
    "ILocalLinearPatternFeatureData.D1EndRefReverseOffset",
    "ILocalLinearPatternFeatureData.D1EndReference",
    "ILocalLinearPatternFeatureData.D1EndSeedReference",
    "ILocalLinearPatternFeatureData.D1EndUseSeedReference",
    "ILocalLinearPatternFeatureData.D1EndUseSpacing",
+   "ILocalLinearPatternFeatureData.D1ReverseDirection",
    "ILocalLinearPatternFeatureData.D2EndRefOffset",
    "ILocalLinearPatternFeatureData.D2EndRefReverseOffset",
    "ILocalLinearPatternFeatureData.D2EndReference",
    "ILocalLinearPatternFeatureData.D2EndSeedReference",
    "ILocalLinearPatternFeatureData.D2EndUseSeedReference",
    "ILocalLinearPatternFeatureData.D2EndUseSpacing",
+   "ILocalLinearPatternFeatureData.D2ReverseDirection",
    "ILocalLinearPatternFeatureData.RotateInstances"
   ]
  },
@@ -13371,11 +13383,11 @@
    "IPrimaryMemberPointLengthFeatureData.EndCondition"
   ],
   "mentions": [
-   "IPrimaryMemberPointLengthFeatureData.Length",
-   "IPrimaryMemberPointLengthFeatureData.ReverseDirection",
    "IPrimaryMemberPointLengthFeatureData.DirectionReference",
    "IPrimaryMemberPointLengthFeatureData.EndPlane",
    "IPrimaryMemberPointLengthFeatureData.EndPoint",
+   "IPrimaryMemberPointLengthFeatureData.Length",
+   "IPrimaryMemberPointLengthFeatureData.ReverseDirection",
    "IPrimaryMemberPointLengthFeatureData.UnChainPointsAndLength"
   ]
  },
@@ -13464,19 +13476,19 @@
  },
  "swPropertyManagerPageCloseReasons_e": {
   "accepts": [
-   "IPropertyManagerPage2Handler9.OnClose",
    "IPropertyManagerPage2Handler5.OnClose",
    "IPropertyManagerPage2Handler6.OnClose",
    "IPropertyManagerPage2Handler7.OnClose",
-   "IPropertyManagerPage2Handler8.OnClose"
+   "IPropertyManagerPage2Handler8.OnClose",
+   "IPropertyManagerPage2Handler9.OnClose"
   ]
  },
  "swPropertyManagerPageControlLeftAlign_e": {
   "accepts": [
-   "IPropertyManagerPageGroup.AddControl2",
-   "IPropertyManagerPage2.AddControl2",
    "IPropertyManagerPage2.IAddControl",
+   "IPropertyManagerPageGroup.AddControl2",
    "IPropertyManagerPage2.AddControl",
+   "IPropertyManagerPage2.AddControl2",
    "IPropertyManagerPageGroup.AddControl",
    "IPropertyManagerPageGroup.IAddControl",
    "IPropertyManagerPageTab.AddControl",
@@ -13486,10 +13498,10 @@
  },
  "swPropertyManagerPageControlType_e": {
   "accepts": [
-   "IPropertyManagerPageGroup.AddControl2",
-   "IPropertyManagerPage2.AddControl2",
    "IPropertyManagerPage2.IAddControl",
+   "IPropertyManagerPageGroup.AddControl2",
    "IPropertyManagerPage2.AddControl",
+   "IPropertyManagerPage2.AddControl2",
    "IPropertyManagerPageGroup.AddControl",
    "IPropertyManagerPageGroup.IAddControl",
    "IPropertyManagerPageTab.AddControl",
@@ -13896,16 +13908,16 @@
    "IModelDoc2.Save3",
    "IModelDocExtension.SaveAs",
    "IPartDoc.SaveToFile3",
-   "IModelDocExtension.SaveAs3",
    "IModelDocExtension.SaveAs2",
+   "IModelDocExtension.SaveAs3",
    "IPartDoc.SaveToFile2"
   ]
  },
  "swSaveAsVersion_e": {
   "accepts": [
    "IModelDocExtension.SaveAs",
-   "IModelDocExtension.SaveAs3",
-   "IModelDocExtension.SaveAs2"
+   "IModelDocExtension.SaveAs2",
+   "IModelDocExtension.SaveAs3"
   ]
  },
  "swSaveItemsPathError_e": {
@@ -13938,13 +13950,13 @@
   ],
   "mentions": [
    "ISwScene.BackgroundBottomGradientColor",
+   "ISwScene.BackgroundBrightness",
    "ISwScene.BackgroundEnvImage",
    "ISwScene.BackgroundImage",
    "ISwScene.BackgroundTopGradientColor",
    "ISwScene.FitToSWWindow",
    "ISwScene.FlattenFloor",
-   "ISwScene.KeepBackground",
-   "ISwScene.BackgroundBrightness"
+   "ISwScene.KeepBackground"
   ]
  },
  "swSceneFloorAlign_e": {
@@ -13987,8 +13999,8 @@
   ],
   "mentions": [
    "ISecondaryMemberUpToMembersFeatureData.DistanceMember",
-   "ISecondaryMemberUpToMembersFeatureData.RevDirectionDistanceMember",
    "ISecondaryMemberUpToMembersFeatureData.LengthRatioMember",
+   "ISecondaryMemberUpToMembersFeatureData.RevDirectionDistanceMember",
    "ISecondaryMemberUpToMembersFeatureData.RevDirectionLengthRatioMember"
   ]
  },
@@ -13997,11 +14009,11 @@
    "ISecondaryMemberUpToMembersFeatureData.MemberPointParametersType"
   ],
   "mentions": [
-   "ISecondaryMemberUpToMembersFeatureData.SetFromPoint",
-   "ISecondaryMemberUpToMembersFeatureData.SetFromPointMembers",
    "ISecondaryMemberUpToMembersFeatureData.GetFromPoint",
    "ISecondaryMemberUpToMembersFeatureData.GetFromPointMembers",
    "ISecondaryMemberUpToMembersFeatureData.GetPointMemberPairs",
+   "ISecondaryMemberUpToMembersFeatureData.SetFromPoint",
+   "ISecondaryMemberUpToMembersFeatureData.SetFromPointMembers",
    "ISecondaryMemberUpToMembersFeatureData.SetPointMemberPairs"
   ]
  },
@@ -14030,9 +14042,6 @@
    "IPartingLineFeatureData.PullDirectionType",
    "IRevolveFeatureData2.GetAxisType",
    "ISldWorks.GetSelectionFilters",
-   "ISweepFeatureData.GetGuideCurvesType",
-   "ISweepFeatureData.GetPathType",
-   "ISweepFeatureData.GetProfileType",
    "IAnnotation.IGetAttachedEntityTypes",
    "ICommandGroup.SelectType",
    "ICoordinateSystemFeatureData.GetOriginEntityType",
@@ -14067,6 +14076,9 @@
    "ISplitLineFeatureData.PullDirectionType",
    "IStructureSystemMemberProfile.ProfileAlignmentObjectType",
    "IStructureSystemSplitMember.GetSplitReferenceObjectTypes",
+   "ISweepFeatureData.GetGuideCurvesType",
+   "ISweepFeatureData.GetPathType",
+   "ISweepFeatureData.GetProfileType",
    "ISweepFeatureData.IGetGuideCurvesType",
    "ISweptFlangeFeatureData.GetPathType",
    "IWrapSketchFeatureData.PullDirection"
@@ -14085,7 +14097,6 @@
    "ISelectionMgr.GetSelectByIdSpecification",
    "ISelectionMgr.GetSelectionSpecification",
    "IFlyoutGroup.AddContextMenuFlyout",
-   "IPropertyManagerPageSelectionbox.SetSelectionFilters",
    "ISketch.GetReferenceEntity",
    "ILibraryFeatureData.GetPlacementPlane",
    "IMacroFeatureData.GetSelections3",
@@ -14093,7 +14104,7 @@
    "IMoveFaceFeatureData.GetDirectionReference",
    "IPartDoc.GetEntityByName",
    "IPartDoc.IGetEntityByName",
-   "IPropertyManagerPage2Handler9.OnSubmitSelection",
+   "IPropertyManagerPageSelectionbox.SetSelectionFilters",
    "ISldWorks.RemoveFromPopupMenu",
    "ISldWorks.SetSelectionFilters",
    "DAssemblyDocEvents_ConfigurationChangeNotifyEventHandler",
@@ -14126,6 +14137,7 @@
    "IPropertyManagerPage2Handler6.OnSubmitSelection",
    "IPropertyManagerPage2Handler7.OnSubmitSelection",
    "IPropertyManagerPage2Handler8.OnSubmitSelection",
+   "IPropertyManagerPage2Handler9.OnSubmitSelection",
    "IPropertyManagerPageSelectionbox.ISetSelectionFilters",
    "IRefAxisFeatureData.IGetSelections",
    "IReferencePointCurveFeatureData.GetThroughPoints",
@@ -14149,9 +14161,9 @@
    "IModelDocExtension.Create3DBoundingBox",
    "IModelDoc2.ClosestDistance",
    "IBoundingBoxFeatureData.ReferenceFaceOrPlane",
-   "IPrimaryMemberFacePlaneIntersectionFeatureData.SetParameterFaces",
    "IFeatureManager.InsertGlobalBoundingBox",
-   "IFeatureManager.InsertGlobalBoundingBox2"
+   "IFeatureManager.InsertGlobalBoundingBox2",
+   "IPrimaryMemberFacePlaneIntersectionFeatureData.SetParameterFaces"
   ]
  },
  "swSelectionMarkAction_e": {
@@ -14166,9 +14178,9 @@
    "IEdgeFlangeFeatureData.GetPositionReferenceType"
   ],
   "accepts": [
-   "ISimpleHoleFeatureData2.GetEndConditionReference",
    "IWizardHoleFeatureData2.GetEndConditionReference",
-   "IExtrudeFeatureData2.GetEndConditionReference"
+   "IExtrudeFeatureData2.GetEndConditionReference",
+   "ISimpleHoleFeatureData2.GetEndConditionReference"
   ],
   "mentions": [
    "ISimpleHoleFeatureData2.SetEndConditionReference"
@@ -14250,10 +14262,10 @@
  },
  "swSheetMetalModifierError_e": {
   "returns": [
-   "ISheetMetalFeatureData.SetOverrideDefaultParameter2",
    "ISheetMetalFeatureData.GetOverrideDefaultParameter2",
-   "ISheetMetalFeatureData.GetUseGaugeTable",
+   "ISheetMetalFeatureData.SetOverrideDefaultParameter2",
    "ISheetMetalFeatureData.GetOverrideDefaultParameter",
+   "ISheetMetalFeatureData.GetUseGaugeTable",
    "ISheetMetalFeatureData.SetOverrideDefaultParameter",
    "ISheetMetalFeatureData.SetUseGaugeTable"
   ]
@@ -14265,8 +14277,8 @@
  },
  "swSheetMetalOverrideDefaultParameters_e": {
   "accepts": [
-   "ISheetMetalFeatureData.SetOverrideDefaultParameter2",
-   "ISheetMetalFeatureData.GetOverrideDefaultParameter2"
+   "ISheetMetalFeatureData.GetOverrideDefaultParameter2",
+   "ISheetMetalFeatureData.SetOverrideDefaultParameter2"
   ]
  },
  "swSheetMetalReliefTypes_e": {
@@ -14294,11 +14306,11 @@
    "IBaseFlangeFeatureData.ReliefRatio",
    "IBaseFlangeFeatureData.ReliefWidth",
    "IBaseFlangeFeatureData.UseReliefRatio",
+   "IEdgeFlangeFeatureData.ReliefDepth",
    "IEdgeFlangeFeatureData.ReliefRatio",
    "IEdgeFlangeFeatureData.ReliefTearType",
-   "IEdgeFlangeFeatureData.UseReliefRatio",
-   "IEdgeFlangeFeatureData.ReliefDepth",
    "IEdgeFlangeFeatureData.ReliefWidth",
+   "IEdgeFlangeFeatureData.UseReliefRatio",
    "ISweptFlangeFeatureData.ReliefDepth",
    "ISweptFlangeFeatureData.ReliefRatio",
    "ISweptFlangeFeatureData.ReliefWidth",
@@ -14379,10 +14391,10 @@
  "swSimpleFilletWhichFaces_e": {
   "accepts": [
    "ISimpleFilletFeatureData2.GetFaceCount",
-   "ISimpleFilletFeatureData2.ReverseFaceNormal",
    "ISimpleFilletFeatureData2.GetFaces",
    "ISimpleFilletFeatureData2.IGetFaces",
    "ISimpleFilletFeatureData2.ISetFaces",
+   "ISimpleFilletFeatureData2.ReverseFaceNormal",
    "ISimpleFilletFeatureData2.SetFaces"
   ]
  },
@@ -14541,9 +14553,9 @@
  "swSolidworksWeldmentEndCondOptions_e": {
   "returns": [
    "IStructuralMemberGroup.CornerTreatmentType",
-   "IWeldmentTrimExtendFeatureData.CornerType",
    "IStructuralMemberFeatureData.ConnectionType",
-   "IStructuralMemberFeatureData.CornerTreatmentType"
+   "IStructuralMemberFeatureData.CornerTreatmentType",
+   "IWeldmentTrimExtendFeatureData.CornerType"
   ],
   "accepts": [
    "IFeatureManager.InsertStructuralWeldment3",
@@ -14571,9 +14583,9 @@
    "ISplitLineFeatureData.SplitType"
   ],
   "mentions": [
-   "ISplitLineFeatureData.SingleDirection",
    "ISplitLineFeatureData.Angle",
-   "ISplitLineFeatureData.PullDirectionBase"
+   "ISplitLineFeatureData.PullDirectionBase",
+   "ISplitLineFeatureData.SingleDirection"
   ]
  },
  "swSplitMemberDimensionType_e": {
@@ -14616,8 +14628,8 @@
  },
  "swStackedBalloonDirection_e": {
   "returns": [
-   "IStackedBalloonOptions.StackDirection",
-   "IBalloonStack.Direction"
+   "IBalloonStack.Direction",
+   "IStackedBalloonOptions.StackDirection"
   ]
  },
  "swStandardHeaderFooterPageSetupTexts_e": {
@@ -14708,9 +14720,9 @@
    "IStructureSystemSplitMember.MemberType"
   ],
   "mentions": [
-   "IStructureSystemSplitMember.SetSplitReferences",
    "IStructureSystemSplitMember.GetSplitReferenceObjectTypes",
-   "IStructureSystemSplitMember.GetSplitReferences"
+   "IStructureSystemSplitMember.GetSplitReferences",
+   "IStructureSystemSplitMember.SetSplitReferences"
   ]
  },
  "swStructureSystemMemberCreationType_e": {
@@ -14797,12 +14809,12 @@
   "mentions": [
    "ISweepFeatureData.D2ReverseTwistDir",
    "ISweepFeatureData.EndTangencyType",
-   "ISweepFeatureData.GetGuideCurvesType",
-   "ISweepFeatureData.SetD2TwistAngle",
-   "ISweepFeatureData.StartTangencyType",
    "ISweepFeatureData.GetD2TwistAngle",
    "ISweepFeatureData.GetGuideCurvesCount",
-   "ISweepFeatureData.GuideCurves"
+   "ISweepFeatureData.GetGuideCurvesType",
+   "ISweepFeatureData.GuideCurves",
+   "ISweepFeatureData.SetD2TwistAngle",
+   "ISweepFeatureData.StartTangencyType"
   ]
  },
  "swSweptFlangeError_e": {
@@ -14834,8 +14846,8 @@
    "ITabAndSlotGroupData.SpacingType"
   ],
   "mentions": [
-   "ITabAndSlotGroupData.SpacingNumberOfInstances",
-   "ITabAndSlotGroupData.Spacing"
+   "ITabAndSlotGroupData.Spacing",
+   "ITabAndSlotGroupData.SpacingNumberOfInstances"
   ]
  },
  "swTableAnnotationType_e": {
@@ -14920,12 +14932,12 @@
  },
  "swTangencyType_e": {
   "returns": [
-   "ISweepFeatureData.EndTangencyType",
-   "ISweepFeatureData.PathAlignmentType",
-   "ISweepFeatureData.StartTangencyType",
    "ILoftFeatureData.EndTangencyType",
    "ILoftFeatureData.GetGuideTangencyType",
-   "ILoftFeatureData.StartTangencyType"
+   "ILoftFeatureData.StartTangencyType",
+   "ISweepFeatureData.EndTangencyType",
+   "ISweepFeatureData.PathAlignmentType",
+   "ISweepFeatureData.StartTangencyType"
   ],
   "accepts": [
    "IFeatureManager.InsertCutSwept5",
@@ -14940,9 +14952,9 @@
    "IModeler.CreateSweptBody"
   ],
   "mentions": [
-   "ISweepFeatureData.TwistControlType",
    "ISweepFeatureData.GetPathAlignmentDirectionVector",
-   "ISweepFeatureData.SetPathAlignmentDirectionVector"
+   "ISweepFeatureData.SetPathAlignmentDirectionVector",
+   "ISweepFeatureData.TwistControlType"
   ]
  },
  "swTangentArcTypes_e": {
@@ -15064,11 +15076,11 @@
    "IThreadFeatureData.EndCondition"
   ],
   "mentions": [
+   "IThreadFeatureData.BlindDepth",
    "IThreadFeatureData.EndConditionOffset",
    "IThreadFeatureData.EndConditionOffsetDistance",
    "IThreadFeatureData.EndConditionOffsetReverse",
    "IThreadFeatureData.MaintainThreadLength",
-   "IThreadFeatureData.BlindDepth",
    "IThreadFeatureData.ReverseDirection",
    "IThreadFeatureData.Revolutions"
   ]
@@ -15098,13 +15110,13 @@
   "mentions": [
    "IDimensionTolerance.FitType",
    "IDimensionTolerance.SetValues2",
-   "IPMIDimensionItem.MaxVariation",
-   "IPMIDimensionItem.MinVariation",
-   "IPMIDimensionItem.TolerancePrecision",
    "ICalloutVariable.FitType",
    "ICalloutVariable.HoleFit",
    "ICalloutVariable.ShaftFit",
    "IDimensionTolerance.SetValues",
+   "IPMIDimensionItem.MaxVariation",
+   "IPMIDimensionItem.MinVariation",
+   "IPMIDimensionItem.TolerancePrecision",
    "IView.GetDimensionDisplayInfo5",
    "IView.IGetDimensionDisplayInfo5"
   ]
@@ -15257,17 +15269,17 @@
    "ISweepFeatureData.D1ReverseTwistDir",
    "ISweepFeatureData.D2ReverseTwistDir",
    "ISweepFeatureData.EndTangencyType",
-   "ISweepFeatureData.GetGuideCurvesType",
-   "ISweepFeatureData.PathAlignmentType",
-   "ISweepFeatureData.SetD2TwistAngle",
-   "ISweepFeatureData.SetTwistAngle",
-   "ISweepFeatureData.StartTangencyType",
    "ISweepFeatureData.GetD2TwistAngle",
    "ISweepFeatureData.GetGuideCurvesCount",
+   "ISweepFeatureData.GetGuideCurvesType",
    "ISweepFeatureData.GetPathAlignmentDirectionVector",
    "ISweepFeatureData.GetTwistAngle",
    "ISweepFeatureData.GuideCurves",
-   "ISweepFeatureData.SetPathAlignmentDirectionVector"
+   "ISweepFeatureData.PathAlignmentType",
+   "ISweepFeatureData.SetD2TwistAngle",
+   "ISweepFeatureData.SetPathAlignmentDirectionVector",
+   "ISweepFeatureData.SetTwistAngle",
+   "ISweepFeatureData.StartTangencyType"
   ]
  },
  "swUIStates_e": {
@@ -15355,24 +15367,24 @@
    "IPropertyManagerPageSelectionbox.SetSelectionColor"
   ],
   "mentions": [
+   "IDrawingDoc.AutoBalloon3",
+   "IModelView.StartDynamics",
    "IAutoBalloonOptions.Layout",
+   "IAutoBalloonOptions.LowerTextContent",
    "IAutoBalloonOptions.Size",
    "IAutoBalloonOptions.Style",
    "IAutoBalloonOptions.UpperTextContent",
+   "IBalloonOptions.LowerTextContent",
    "IBalloonOptions.Size",
    "IBalloonOptions.Style",
    "IBalloonOptions.UpperTextContent",
-   "IDrawingDoc.AutoBalloon3",
-   "IModelView.StartDynamics",
+   "IDocumentSpecification.LoadExternalReferencesInMemory",
+   "IDrawingDoc.AutoBalloon4",
+   "IModelDoc2.SetTessellationQuality",
    "IStackedBalloonOptions.LowerTextContent",
    "IStackedBalloonOptions.Size",
    "IStackedBalloonOptions.Style",
-   "IStackedBalloonOptions.UpperTextContent",
-   "IAutoBalloonOptions.LowerTextContent",
-   "IBalloonOptions.LowerTextContent",
-   "IDocumentSpecification.LoadExternalReferencesInMemory",
-   "IDrawingDoc.AutoBalloon4",
-   "IModelDoc2.SetTessellationQuality"
+   "IStackedBalloonOptions.UpperTextContent"
   ]
  },
  "swUserPreferenceOption_e": {
@@ -15390,21 +15402,21 @@
   ],
   "mentions": [
    "IView.AutoInsertCenterMarks2",
+   "IDrawingDoc.AutoBalloon3",
    "IAutoBalloonOptions.Layout",
+   "IAutoBalloonOptions.LowerTextContent",
    "IAutoBalloonOptions.Size",
    "IAutoBalloonOptions.Style",
    "IAutoBalloonOptions.UpperTextContent",
+   "IBalloonOptions.LowerTextContent",
    "IBalloonOptions.Size",
    "IBalloonOptions.Style",
    "IBalloonOptions.UpperTextContent",
-   "IDrawingDoc.AutoBalloon3",
+   "IDrawingDoc.AutoBalloon4",
    "IStackedBalloonOptions.LowerTextContent",
    "IStackedBalloonOptions.Size",
    "IStackedBalloonOptions.Style",
-   "IStackedBalloonOptions.UpperTextContent",
-   "IAutoBalloonOptions.LowerTextContent",
-   "IBalloonOptions.LowerTextContent",
-   "IDrawingDoc.AutoBalloon4"
+   "IStackedBalloonOptions.UpperTextContent"
   ]
  },
  "swUserPreferenceStringValue_e": {
@@ -15547,14 +15559,14 @@
  },
  "swWeldBeadSide_e": {
   "accepts": [
+   "IWeldmentBeadFeatureData.SetFaces",
    "IWeldmentBeadFeatureData.BeadLength",
    "IWeldmentBeadFeatureData.BeadPitch",
    "IWeldmentBeadFeatureData.BeadSize",
    "IWeldmentBeadFeatureData.BeadType",
    "IWeldmentBeadFeatureData.GetFaces",
-   "IWeldmentBeadFeatureData.GetVirtualEdges",
-   "IWeldmentBeadFeatureData.SetFaces",
    "IWeldmentBeadFeatureData.GetFacesCount",
+   "IWeldmentBeadFeatureData.GetVirtualEdges",
    "IWeldmentBeadFeatureData.GetVirtualEdgesCount",
    "IWeldmentBeadFeatureData.IGetFaces",
    "IWeldmentBeadFeatureData.IGetVirtualEdges",
@@ -15690,13 +15702,13 @@
  "swWzdHoleStandardFastenerTypes_e": {
   "returns": [
    "IAdvancedHoleElementData.FastenerType",
+   "IHoleSeriesFeatureData.FastenerBottomHoleType",
+   "IHoleSeriesFeatureData.FastenerTopHoleType",
+   "IHoleSeriesFeatureData.Type",
    "IHoleSeriesFeatureData2.FastenerBottomHoleType",
    "IHoleSeriesFeatureData2.FastenerTopHoleType",
    "IHoleSeriesFeatureData2.Type",
-   "IWizardHoleFeatureData2.FastenerType2",
-   "IHoleSeriesFeatureData.FastenerBottomHoleType",
-   "IHoleSeriesFeatureData.FastenerTopHoleType",
-   "IHoleSeriesFeatureData.Type"
+   "IWizardHoleFeatureData2.FastenerType2"
   ],
   "accepts": [
    "IFeatureManager.HoleWizard5",
@@ -15716,16 +15728,16 @@
  "swWzdHoleStandards_e": {
   "returns": [
    "IAdvancedHoleElementData.Standard",
+   "IHoleSeriesFeatureData.Standard",
    "IHoleSeriesFeatureData2.Standard",
-   "IWizardHoleFeatureData2.Standard2",
-   "IHoleSeriesFeatureData.Standard"
+   "IWizardHoleFeatureData2.Standard2"
   ],
   "accepts": [
    "IFeatureManager.HoleWizard5",
-   "IHoleStandardsData.GetHoleStandards",
    "IFeatureManager.HoleWizard2",
    "IFeatureManager.HoleWizard3",
    "IFeatureManager.HoleWizard4",
+   "IHoleStandardsData.GetHoleStandards",
    "IWizardHoleFeatureData2.ChangeStandard",
    "IWizardHoleFeatureData2.InitializeHole"
   ],

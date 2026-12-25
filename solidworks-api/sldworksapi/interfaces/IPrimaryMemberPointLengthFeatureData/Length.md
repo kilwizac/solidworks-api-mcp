@@ -34,4 +34,4 @@ SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- [IPrimaryMemberPointLengthFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData.html)
+See the examples.

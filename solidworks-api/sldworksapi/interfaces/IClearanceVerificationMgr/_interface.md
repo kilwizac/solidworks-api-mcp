@@ -19,6 +19,10 @@ For more information see SOLIDWORKS online Help > Assemblies > Detecting Problem
 
 SOLIDWORKS 2024 SP1 and later
 
+## Examples
+
+- [Example on the help page of IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)
+
 ## See Also
 
 - `IClearanceResult`

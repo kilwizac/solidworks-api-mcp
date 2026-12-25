@@ -29,7 +29,7 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [IRenderMaterial](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRenderMaterial.html)
+See the examples.
 
 ## See Also
 

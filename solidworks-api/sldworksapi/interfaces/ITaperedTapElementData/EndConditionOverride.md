@@ -36,4 +36,4 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [ITaperedTapElementData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITaperedTapElementData.html)
+See the examples.

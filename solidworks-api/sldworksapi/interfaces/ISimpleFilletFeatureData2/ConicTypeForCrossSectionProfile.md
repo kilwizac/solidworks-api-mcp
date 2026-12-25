@@ -36,7 +36,7 @@ SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimpleFilletFeatureData2.html)
+See the introductory example.
 
 ## See Also
 

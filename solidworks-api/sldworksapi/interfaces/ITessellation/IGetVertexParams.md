@@ -27,9 +27,8 @@ System.Double IGetVertexParams(System.Int32 VertexId)
 
 - in-process, unmanaged C++: Pointer to an array of contains 17 doubles (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

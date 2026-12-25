@@ -29,12 +29,7 @@
  ],
  "returns": "Array of the edges",
  "remarks": "Do not perform any operations on the returned edges as they are only temporary to help you decide which edges to keep for this weld bead.\n\nAfter using IWeldmentBeadFeatureData::SetFaces, use IWeldmentBeadFeatureData::GetVirtualEdges to get the new intersections. Then use IWeldmentBeadFeatureData::SetVirtualEdges to specify the edges to which you want the weld bead applied. By default, IWeldmentBeadFeatureData::SetFaces creates the bead on all virtual edges; IWeldmentBeadFeatureData::SetVirtualEdges lets you exclude any of these edges.",
- "examples": [
-  {
-   "title": "IWeldmentBeadFeatureData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldmentBeadFeatureData.html"
-  }
- ],
+ "examples": [],
  "related": [
   "IWeldmentBeadFeatureData.GetVirtualEdgesCount",
   "IWeldmentBeadFeatureData.IGetVirtualEdges",

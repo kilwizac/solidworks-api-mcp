@@ -22,7 +22,7 @@ System.Object GetLastSaveError(out System.Object FilePath, out System.Object Err
 ## Parameters
 
 - `FilePath` (System.Object): Path name of the document causing the save error
-- `ErrorCode` (System.Object)
+- `ErrorCode` (System.Object): Error code of the save
 
 ## Return Value
 

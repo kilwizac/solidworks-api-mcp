@@ -27,9 +27,8 @@ Face2 IGetSelectedFaces(System.Int32 SelectedFaceCount)
 
 - in-process, unmanaged C++: Pointer to an array of selected faces
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

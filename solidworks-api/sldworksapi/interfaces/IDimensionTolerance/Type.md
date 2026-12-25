@@ -33,7 +33,3 @@ To see the effects of changing the tolerance type, use IModelDoc2::GraphicsRedra
 ## Availability
 
 SOLIDWORKS 2006 SP0 and later
-
-## Examples
-
-- [IDimensionTolerance](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDimensionTolerance.html)

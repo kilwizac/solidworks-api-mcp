@@ -30,4 +30,4 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [ICosmeticThreadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticThreadFeatureData.html)
+See the examples.

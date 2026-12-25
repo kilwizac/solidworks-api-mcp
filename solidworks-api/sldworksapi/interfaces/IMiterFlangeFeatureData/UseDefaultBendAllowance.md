@@ -28,10 +28,6 @@ True to use the default bend allowance, false to not
 
 SOLIDWORKS 2003 SP0 and later
 
-## Examples
-
-- [IMiterFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IMiterFlangeFeatureData.html)
-
 ## See Also
 
 - `IMiterFlangeFeatureData.GetCustomBendAllowance`

@@ -71,7 +71,7 @@ The last ICustomBendAllowance property that is set automatically re-sets the typ
 - `IFeatureManager.CreateCustomBendAllowance`
 - `IHemFeatureData.GetCustomBendAllowance`
 - `IJogFeatureData.GetCustomBendAllowance`
-- `IMiterFlangeFeatureData`
+- `IMiterFlangeFeatureData.GetCustomBendAllowance`
 - `IOneBendFeatureData.GetCustomBendAllowance`
 - `ISheetMetalFeatureData.GetCustomBendAllowance`
 - `ISketchedBendFeatureData.GetCustomBendAllowance`

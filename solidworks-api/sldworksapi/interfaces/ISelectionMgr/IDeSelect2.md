@@ -27,9 +27,8 @@ System.Int32 IDeSelect2(System.Int32 Count, ref System.Int32 AtIndex, System.Int
 
   - -1 = All selections regardless of marks
 
-  0 = only the selections without marks
-
-  Any other value = Value that was used to mark and select an object
+  - 0 = only the selections without marks
+  - Any other value = Value that was used to mark and select an object
 
 ## Return Value
 

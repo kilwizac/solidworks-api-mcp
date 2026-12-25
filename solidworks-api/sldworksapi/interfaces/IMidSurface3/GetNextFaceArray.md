@@ -21,7 +21,7 @@ System.Object GetNextFaceArray(out System.Double Thickness)
 
 ## Parameters
 
-- `Thickness` (System.Double)
+- `Thickness` (System.Double): Thickness between the faces
 
 ## Return Value
 

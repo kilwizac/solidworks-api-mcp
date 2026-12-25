@@ -35,3 +35,7 @@ Use IMBD3DPdfData::GetImportedNotes to get the names of available imported note 
 ## Availability
 
 SOLIDWORKS 2018 SP0 and later
+
+## Examples
+
+- [Example on the help page of IMBD3DPdfData.SetImportedNote](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBD3DPdfData~SetImportedNote.html)

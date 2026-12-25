@@ -30,3 +30,7 @@ The list is returned in pairs of files. For each pair, the first item is the ful
 ## Availability
 
 SOLIDWORKS 2004 SP0 and later
+
+## Examples
+
+- [Example on the help page of ISldWorks.GetRecentFiles](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~GetRecentFiles.html)

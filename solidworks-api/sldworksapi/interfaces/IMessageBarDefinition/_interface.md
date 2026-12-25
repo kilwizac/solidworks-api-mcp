@@ -24,6 +24,10 @@ A message bar:
 
 SOLIDWORKS 2022 SP0 and later
 
+## Examples
+
+See the examples.
+
 ## See Also
 
 - `IUserNotificationDefinition`

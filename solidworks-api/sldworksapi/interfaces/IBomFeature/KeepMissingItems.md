@@ -32,10 +32,6 @@ Missing items are suppressed components.
 
 SOLIDWORKS 2004 SP0 and later
 
-## Examples
-
-- [IBomFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBomFeature.html)
-
 ## See Also
 
 - `IBomFeature.StrikeoutMissingItems`

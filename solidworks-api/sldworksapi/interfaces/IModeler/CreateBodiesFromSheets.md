@@ -16,7 +16,7 @@ Obsolete. Superseded by IModeler::CreateBodiesFromSheets2.
 ## Signature
 
 ```csharp
-System.Object CreateBodiesFromSheets(System.Object Sheets, System.Int32 Options, out System.Int32 Error)
+System.Object CreateBodiesFromSheets(System.Object Sheets, System.Int32 Options, ref System.Int32 Error)
 ```
 
 ## Parameters

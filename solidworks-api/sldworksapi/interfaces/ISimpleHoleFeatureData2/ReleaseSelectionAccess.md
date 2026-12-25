@@ -28,7 +28,3 @@ Use this method to restore the rollback state if you did not modify the feature,
 ## Availability
 
 SOLIDWORKS 2001Plus SP0 and later
-
-## Examples
-
-- [ISimpleHoleFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)

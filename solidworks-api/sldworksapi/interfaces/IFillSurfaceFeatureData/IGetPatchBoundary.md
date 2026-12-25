@@ -35,7 +35,7 @@ System.Object IGetPatchBoundary(System.Int32 Count, out System.Int32 EntType)
 
 - in-process, unmanaged C++: Pointer to an array of entities used to define the patch boundary of size Count
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
+- VBA, VB.NET, C#, and C++/CLI: Not supported
 
 ## Remarks
 

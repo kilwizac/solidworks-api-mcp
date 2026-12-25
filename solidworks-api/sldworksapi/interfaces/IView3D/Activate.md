@@ -37,7 +37,7 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [IView3D](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IView3D.html)
+See the examples.
 
 ## See Also
 

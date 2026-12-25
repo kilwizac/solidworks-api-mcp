@@ -25,15 +25,15 @@
   {
    "name": "Names",
    "type": "System.String",
-   "description": "- in-process, unmanaged C++: Pointer to an array of strings of component file names\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method."
+   "description": "- in-process, unmanaged C++: Pointer to an array of strings of component file names\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method."
   },
   {
    "name": "Transforms",
    "type": "System.Double",
-   "description": "- in-process, unmanaged C++: Pointer to an array of doubles of component transforms\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method."
+   "description": "- in-process, unmanaged C++: Pointer to an array of doubles of component transforms\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method."
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of IComponent2\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of IComponent2\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The array of file names represents all of the components that you want to add to the assembly. If there is more than one instance of a given component, make sure to specify the file name for each instance of the component that you want to add.\n\nThe array of transforms consists of [count x 16] doubles. There should be one transform for each component to be added.\n\nThe application must allocate the array of components, and it is also responsible for releasing the returned array of components.",
  "examples": [
   {

@@ -28,7 +28,3 @@ Use this method to restore the rollback state if you did not modify the feature,
 ## Availability
 
 SOLIDWORKS 2004 SP0 and later
-
-## Examples
-
-- [IRefPointFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRefPointFeatureData.html)

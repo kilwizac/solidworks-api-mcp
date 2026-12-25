@@ -32,9 +32,8 @@ SketchSegment CreateArc(System.Double XC, System.Double YC, System.Double Zc, Sy
 - `Z2` (System.Double): coordinate of the end point of the arc in meters
 - `Direction` (System.Int16):
 
-  +1: Go from the start point to the end point in a counter-clockwise direction
-
-  -1: Go from the start point to the end point in a clockwise direction
+  - +1: Go from the start point to the end point in a counter-clockwise direction
+  - -1: Go from the start point to the end point in a clockwise direction
 
 ## Return Value
 

@@ -30,7 +30,7 @@ SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- [ISimulation3DContactFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulation3DContactFeatureData.html)
+See the examples.
 
 ## See Also
 

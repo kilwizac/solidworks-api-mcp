@@ -50,6 +50,7 @@ SOLIDWORKS 2007 SP3 and later
 - [Use Persistent Reference (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Use_Persistent_Reference_Example_VB.htm)
 - [Use Persistent Reference (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Use_Persistent_Reference_Example_VBNET.htm)
 - [Use Persistent Reference (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Use_Persistent_Reference_Example_CSharp.htm)
+- [Example on the help page of IModelDocExtension.GetObjectByPersistReference3](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~GetObjectByPersistReference3.html)
 
 ## See Also
 

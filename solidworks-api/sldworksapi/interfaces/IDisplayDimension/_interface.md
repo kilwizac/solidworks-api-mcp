@@ -50,7 +50,7 @@ SOLIDWORKS stores many of the properties associated with a dimension with the un
 - `IDrawingDoc.ICreateAngDim4`
 - `IDrawingDoc.CreateDiamDim4`
 - `IDrawingDoc.ICreateDiamDim4`
-- `IDrawingDoc.ICreateLinearDim4`
+- `IDrawingDoc.CreateLinearDim4`
 - `IDrawingDoc.CreateOrdinateDim4`
 - `IDrawingDoc.ICreateOrdinateDim4`
 - `IEnumDisplayDimensions.Next`

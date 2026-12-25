@@ -27,16 +27,14 @@ System.Boolean ISetConfigurationParams(System.String ConfigName, System.Int32 Pa
 
   - in-process, unmanaged C++: Pointer to an array of the names of the parameters for this configuration of size ParamCount
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `ParamValues` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of values for the parameters for this configuration of size ParamCount
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

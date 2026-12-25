@@ -16,7 +16,7 @@ Gets the next document in the documents enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out ModelDoc2 Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out ModelDoc2 Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

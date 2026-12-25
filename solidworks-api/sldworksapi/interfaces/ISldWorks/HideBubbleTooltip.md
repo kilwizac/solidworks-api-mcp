@@ -22,3 +22,7 @@ void HideBubbleTooltip()
 ## Availability
 
 SOLIDWORKS 2010 SP0 and later
+
+## Examples
+
+- [Example on the help page of ISldWorks.HideBubbleTooltip](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~HideBubbleTooltip.html)

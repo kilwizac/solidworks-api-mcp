@@ -15,7 +15,7 @@
  "description": "Gets the visual properties of this annotation.",
  "signature": "System.Int32 IGetVisualProperties()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array of 5 longs (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of 5 longs (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The return value is the following array of longs:\n\n[color, style, width, layerID, layerOverride ]\n\nwhere:\n\n| color | COLORREF returned as an integer. Return value can be 0 or -1 for default color. |\n|---|---|\n| style | Line style as defined in swLineStyles_e. |\n| width | Line width as defined in swLineWeights_e. |\n| layerID | Integer value indicating which layer holds this entity. The Layer object can be obtained; by passing this integer value to ILayerMgr::GetLayerById or ILayerMgr::IGetLayerById. |\n| layerOverride | Integer with bit flags set to determine which properties, if any, have been overridden; with respect to the layer default properties. If the bit value is set, then the specific; property or properties have been overridden. The bit indicators are: color = 0x1, style = 0x2, and width = 0x4. Therefore, if layerOverride was returned as 3, we know; the color and style have been specifically set for this annotation and might not; match the default values associated with this annotations layer. |",
  "examples": [],
  "related": []

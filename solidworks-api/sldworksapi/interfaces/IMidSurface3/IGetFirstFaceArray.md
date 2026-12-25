@@ -23,17 +23,17 @@ Face2 IGetFirstFaceArray(out Face2 FromFrontFaceListDisp, out System.Int32 SizeO
 
 - `FromFrontFaceListDisp` (Face2):
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - in-process, unmanaged C++: Pointer to an array of front faces
 
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `SizeOfFrontFaceList` (System.Int32): Number of front faces
 - `FromFaceBackListDisp` (Face2):
 
   - in-process, unmanaged C++: Pointer to an array of back faces
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `SizeOfBackFaceList` (System.Int32): Number of back faces
 - `Thickness` (System.Double): Thickness between the faces
 

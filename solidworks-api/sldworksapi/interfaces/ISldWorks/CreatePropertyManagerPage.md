@@ -16,7 +16,7 @@ Creates a PropertyManager page.
 ## Signature
 
 ```csharp
-System.Object CreatePropertyManagerPage(System.String Title, System.Int32 Options, System.Object Handler, out System.Int32 Errors)
+System.Object CreatePropertyManagerPage(System.String Title, System.Int32 Options, System.Object Handler, ref System.Int32 Errors)
 ```
 
 ## Parameters
@@ -40,7 +40,8 @@ SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- [IPropertyManagerPage2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPage2.html)
+See the examples.
+
 - [Cut Body In Half Using Macro Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
 - [Create PropertyManager Page (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_PropertyManager_Page_Example_VB.htm)
 

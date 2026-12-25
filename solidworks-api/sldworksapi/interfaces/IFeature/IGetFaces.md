@@ -16,7 +16,7 @@ Obsolete. Superseded by IFeature::IGetFaces2.
 ## Signature
 
 ```csharp
-Face IGetFaces(out System.Int32 FaceCount)
+Face IGetFaces(ref System.Int32 FaceCount)
 ```
 
 ## Parameters

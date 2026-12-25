@@ -16,7 +16,7 @@ Gets the math vectors and data that describe the transformation matrix.
 ## Signature
 
 ```csharp
-void IGetData2(out MathVector XAxisObjOut, out MathVector YAxisObjOut, out MathVector ZAxisObjOut, out MathVector TransformObjOut, out System.Double ScaleOut)
+void IGetData2(ref MathVector XAxisObjOut, ref MathVector YAxisObjOut, ref MathVector ZAxisObjOut, ref MathVector TransformObjOut, ref System.Double ScaleOut)
 ```
 
 ## Parameters

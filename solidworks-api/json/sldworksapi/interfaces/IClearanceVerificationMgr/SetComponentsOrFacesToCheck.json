@@ -13,7 +13,7 @@
  },
  "title": "IClearanceVerificationMgr.SetComponentsOrFacesToCheck",
  "description": "Sets the components or faces for which to check clearances.",
- "signature": "System.Boolean SetComponentsOrFacesToCheck(System.Object Components, System.Object Faces, out System.Int32 Errors)",
+ "signature": "System.Boolean SetComponentsOrFacesToCheck(System.Object Components, System.Object Faces, ref System.Int32 Errors)",
  "parameters": [
   {
    "name": "Components",
@@ -33,11 +33,6 @@
  ],
  "returns": "True if components and/or faces successfully set, false if not",
  "remarks": "",
- "examples": [
-  {
-   "title": "IClearanceVerificationMgr",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html"
-  }
- ],
+ "examples": [],
  "related": []
 }

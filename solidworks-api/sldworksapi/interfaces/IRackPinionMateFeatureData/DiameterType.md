@@ -38,4 +38,4 @@ SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- [IRackPinionMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRackPinionMateFeatureData.html)
+See the example.

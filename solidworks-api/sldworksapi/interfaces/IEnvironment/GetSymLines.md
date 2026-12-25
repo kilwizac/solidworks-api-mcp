@@ -55,7 +55,7 @@ retval[6 * i + 5] = z coordinate of second point
 
 ## Examples
 
-- [IEnvironment](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEnvironment.html)
+See the examples.
 
 ## See Also
 

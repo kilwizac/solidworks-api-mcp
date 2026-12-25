@@ -32,12 +32,6 @@ True if texture is applied, false if not
 
 SOLIDWORKS 2005 SP0 and later
 
-## Examples
-
-- [RemoveTexture Method](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBody2~RemoveTexture.html)
-- [RemoveTextureByDisplayState Method](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBody2~RemoveTextureByDisplayState.html)
-- [IBody2::SetTextureByDisplayState Method](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBody2~SetTextureByDisplayState.html)
-
 ## See Also
 
 - `IBody2.GetTexture`

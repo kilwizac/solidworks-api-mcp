@@ -15,7 +15,7 @@
  "description": "Gets the lower-left and upper-right extents of the BOM on the drawing sheet.",
  "signature": "System.Double IGetExtent()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "SOLIDWORKS returns the values in meters with respect to drawing sheet space.\n\nThe return value is the following array of doubles:\n\n[ lowerLeftPt[3], upperRightPt[3] ]\n\nwhere:\n- lowerLeftPt[3] is an array of 3 doubles describing the X,Y,Z location for the lower-left corner of the BOM\n- upperRightPt[3] is an array of 3 doubles describing the X,Y,Z location for the upper-right corner of the BOM\n\nBefore you use any of the IBomTable methods, activate the BOM table using IBomTable::Attach3. After you finish getting BOM data, use IBomTable::Detach to deactivate the table.",
  "examples": [],
  "related": [

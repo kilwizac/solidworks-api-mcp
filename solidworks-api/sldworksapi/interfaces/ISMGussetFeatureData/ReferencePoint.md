@@ -36,7 +36,7 @@ SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- [IFeatureManager::InsertSheetMetalGussetFeature3](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~InsertSheetMetalGussetFeature3.html)
+See the examples.
 
 ## See Also
 

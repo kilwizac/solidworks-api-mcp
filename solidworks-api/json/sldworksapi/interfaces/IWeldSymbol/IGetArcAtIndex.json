@@ -21,7 +21,7 @@
    "description": "Index of the arc where the index begins at 0"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The return value is the following array of doubles:\n\n[ lineType, startPt[3], endPt[3], centerPt[3], rotationDir ]\n\nwhere:\n\n| lineType | = line type as defined in swLineTypes_e. |\n|---|---|\n| startPt[3] | = XYZ arc start point. |\n| endPt[3] | = XYZ arc end point. |\n| centerPt[3] | = XYZ arc center point. |\n| rotationDir | = value is a boolean returned as a double and represents the rotation direction, where CCW = 1.0 and CW = 0.0. |",
  "examples": [],
  "related": [

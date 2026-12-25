@@ -30,15 +30,15 @@ Twist control as defined in swTwistControlType_e (see Remarks)
 |---|---|---|---|
 | Profile Orientation set to... | And Profile Twist set to... | ISweepFeatureData::TwistControlType as defined in swTwistControlType_e to... | And ISweepFeatureData::PathAlignmentType as defined in swTangencyType_e to... |
 | Follow Path | None | swTwistControlFollowPath | swTangencyNone |
-| Specify Twist Value | swTwistControlConstantTwistAlongPath | swTangencyNone |  |
-| Specify Direction Vector | swTwistControlFollowPath | swTangencyDirectionVector |  |
-| Follow Path and First Guide Curve (option appears with at least one guide curve) | swTwistControlFollowPathFirstGuideCurve | swTangencyNone |  |
-| Follow Path and First and Second Guide Curves (option appears with at least two guide curves) | swTwistControlFollowFirstSecondGuideCurves | swTangencyNone |  |
-| Tangent to Adjacent Faces | swTwistControlFollowPath | swTangencyAllFaces |  |
-| Minimum Twist (available only with a 3D path) | swTwistControlFollowPath | swMinimumTwist |  |
-| Natural | swTwistControlFollowPath | swTangencyNone |  |
+| Follow Path | Specify Twist Value | swTwistControlConstantTwistAlongPath | swTangencyNone |
+| Follow Path | Specify Direction Vector | swTwistControlFollowPath | swTangencyDirectionVector |
+| Follow Path | Follow Path and First Guide Curve (option appears with at least one guide curve) | swTwistControlFollowPathFirstGuideCurve | swTangencyNone |
+| Follow Path | Follow Path and First and Second Guide Curves (option appears with at least two guide curves) | swTwistControlFollowFirstSecondGuideCurves | swTangencyNone |
+| Follow Path | Tangent to Adjacent Faces | swTwistControlFollowPath | swTangencyAllFaces |
+| Follow Path | Minimum Twist (available only with a 3D path) | swTwistControlFollowPath | swMinimumTwist |
+| Follow Path | Natural | swTwistControlFollowPath | swTangencyNone |
 | Keep Normal Constant | None | swTwistControlKeepNormalConstant | swTangencyNone |
-| Specify Twist Value | swTwistControlConstantTwistAlongPath + swTwistControlKeepNormalConstant | swTangencyNone |  |
+| Keep Normal Constant | Specify Twist Value | swTwistControlConstantTwistAlongPath + swTwistControlKeepNormalConstant | swTangencyNone |
 
 If you specify this property with swTwistControlType_e.swTwistControlConstantTwistAlongPath to specify profile twist values, you must set ISweepFeatureData::AlignWithEndFaces to false.
 
@@ -50,7 +50,7 @@ SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)
+See the examples.
 
 ## See Also
 

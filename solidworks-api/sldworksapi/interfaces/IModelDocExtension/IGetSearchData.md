@@ -16,7 +16,7 @@ Gets the SOLIDWORKS Search, third-party, application keywords from the model doc
 ## Signature
 
 ```csharp
-void IGetSearchData(System.String AppName, System.Int32 Count, out System.String AppNames, out System.String NodeNames, out System.String NodeValues)
+void IGetSearchData(System.String AppName, System.Int32 Count, ref System.String AppNames, ref System.String NodeNames, ref System.String NodeValues)
 ```
 
 ## Parameters
@@ -27,19 +27,18 @@ void IGetSearchData(System.String AppName, System.Int32 Count, out System.String
 
   - in-process, unmanaged C++: Pointer to an array of the third-party application names
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `NodeNames` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of the third-party application name's keywords
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
 - `NodeValues` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of the third-party application name's keyword values
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
 
 ## Return Value
 

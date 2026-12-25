@@ -27,7 +27,7 @@
    "description": "Number of edges"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of edges\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of edges\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "This method supports sketches with one contour only. For sketches with multiple contours, use ISketch::GetSketchContours or ISketch::IGetSketchContours and then ISketchContour::GetEdges or ISketchContour::IGetEdges.\n\nTo get the number of edges, call ISketch::GetContourEdgesCount before calling this method.\n\nSpecifying the unit transform returns the edges in the space of the sketch.\n\nIf your application is expecting the returned edges to be in the context of the model's coordinate system, then xform should be the inverse of the transform returned by ISketch::ModelToSketchTransform.",
  "examples": [],
  "related": [

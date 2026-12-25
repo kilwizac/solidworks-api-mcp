@@ -13,7 +13,7 @@
  },
  "title": "ICurve.IFindMinimumRadius",
  "description": "Finds the minimum radius of curvature of the selected curve and its position and u-v parameters.",
- "signature": "System.Boolean IFindMinimumRadius(ref System.Double Bound, out System.Int32 NumOfRadius, out System.Object Radius, out System.Object Location, out System.Object Parameter)",
+ "signature": "System.Boolean IFindMinimumRadius(ref System.Double Bound, ref System.Int32 NumOfRadius, ref System.Object Radius, ref System.Object Location, ref System.Object Parameter)",
  "parameters": [
   {
    "name": "Bound",
@@ -43,7 +43,12 @@
  ],
  "returns": "True if operation succeeds, false if it fails",
  "remarks": "The search is confined to the portion of the selected curve lying inside of Bound.\n\nCOM returns these data types for these parameters:\n- Radius: VARIANT of SafeDoubleArray\n- Location: VARIANT of SafeDispatchArray of IMathpoint\n- Parameter: VARIANT of SafeDoubleArray",
- "examples": [],
+ "examples": [
+  {
+   "title": "Example on the help page of ICurve.IFindMinimumRadius",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICurve~IFindMinimumRadius.html"
+  }
+ ],
  "related": [
   "ICurve.FindMinimumRadius",
   "ISurface.FindMinimumRadius",

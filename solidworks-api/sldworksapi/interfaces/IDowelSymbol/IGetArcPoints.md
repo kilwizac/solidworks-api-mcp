@@ -23,9 +23,8 @@ System.Double IGetArcPoints()
 
 - in-process, unmanaged C++: Pointer to an array of size 6 containing start, mid, and end point x and y coordinates
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

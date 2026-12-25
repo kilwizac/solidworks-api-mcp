@@ -27,9 +27,8 @@ System.Double IGetSplineParams3(System.Boolean ForceNonPeriodic)
 
 - in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 
@@ -45,7 +44,7 @@ The first two array elements for each spline contain four integer values holding
 
 | Spline Element | Packed Data |  |
 |---|---|---|
-| low part | high part |  |
+| Spline Element | low part | high part |
 | 0 | Dim | Order |
 | 1 | nCtrlPoints | Periodic |
 
@@ -73,7 +72,7 @@ The last three array elements for each spline contain five integer values holdin
 
 | Spline Element | Packed Data |  |
 |---|---|---|
-| low part | high part |  |
+| Spline Element | low part | high part |
 | i | Color | lineStyle |
 | i+1 | lineWidth | Layer |
 | i+2 | layerOverride | Not used |

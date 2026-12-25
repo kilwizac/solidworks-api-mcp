@@ -36,7 +36,7 @@ SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- [IAnnotation::GetPMIData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~GetPMIData.html)
+See the example.
 
 ## See Also
 

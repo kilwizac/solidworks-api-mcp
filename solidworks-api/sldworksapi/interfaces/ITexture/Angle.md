@@ -30,4 +30,4 @@ SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- [ITexture](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITexture.html)
+See the examples.

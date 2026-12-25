@@ -25,7 +25,8 @@ swDimXpertMaterialConditionModifier_e IGetPrimaryDatumModifiers(System.Int32 Cou
 
 ## Return Value
 
-in-process, unmanaged C++: Pointer to an array of integers VBA, VB.NET, C#, and C++/CLI: Not supported
+- in-process, unmanaged C++: Pointer to an array of integers
+- VBA, VB.NET, C#, and C++/CLI: Not supported
 
 ## Remarks
 

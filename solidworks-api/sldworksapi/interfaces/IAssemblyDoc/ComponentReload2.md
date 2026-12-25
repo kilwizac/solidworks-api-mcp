@@ -37,6 +37,10 @@ This method is analogous to the Reload dialog that appears when you right-click 
 
 SOLIDWORKS 2001Plus and later
 
+## Examples
+
+- [Example on the help page of IAssemblyDoc.ComponentReload2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAssemblyDoc~ComponentReload2.html)
+
 ## See Also
 
 - `IAssemblyDoc.ReplaceComponents2`

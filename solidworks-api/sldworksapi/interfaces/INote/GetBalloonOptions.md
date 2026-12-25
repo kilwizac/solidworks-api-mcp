@@ -29,7 +29,7 @@ SOLIDWORKS 2023 SP2 and later
 
 ## Examples
 
-- [IBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBalloonOptions.html)
+See the examples.
 
 ## See Also
 

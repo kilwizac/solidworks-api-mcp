@@ -34,7 +34,7 @@ Allows access to a curve and its parameters in their native form or in terms of 
 - `IBody2.IAddProfileBsplineDLL`
 - `IBody2.IAddProfileLineDLL`
 - `ICoEdge.GetCurve`
-- `ICoEdge.IGetEdge`
+- `ICoEdge.IGetCurve`
 - `ICoincidentMateFeatureData.EntitiesToMate`
 - `ICurve.Copy`
 - `ICurve.ICopy`

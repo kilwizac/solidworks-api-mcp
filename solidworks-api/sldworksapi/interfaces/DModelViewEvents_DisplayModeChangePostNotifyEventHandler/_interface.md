@@ -26,3 +26,7 @@ If developing a C++ application, use swViewDisplayModeChangePostNotify to regist
 ## Availability
 
 SOLIDWORKS 2012 SP0 and later
+
+## Examples
+
+Contact SOLIDWORKS API Support to obtain Event Monitor for SOLIDWORKS 2012 (VBA).

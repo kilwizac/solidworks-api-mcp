@@ -41,3 +41,9 @@ SOLIDWORKS 2023 SP0 and later
 
 - [Create Mate Controller (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Mate_Controller_Example_VBNET.htm)
 - [Create Mate Controller (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Mate_Controller_Example_CSharp.htm)
+- [Example on the help page of IMateControllerFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMateControllerFeatureData.html)
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

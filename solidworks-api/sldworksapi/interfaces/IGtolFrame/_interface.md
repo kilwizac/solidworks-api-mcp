@@ -31,6 +31,7 @@ SOLIDWORKS 2023 SP0 and later
 
 - [Get Gtol Frame Information (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Gtol_Frame_Information_Example_VBNET.htm)
 - [Get Gtol Frame Information (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Gtol_Frame_Information_Example_CSharp.htm)
+- [Example on the help page of IGtolFrame](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html)
 
 ## Accessors
 

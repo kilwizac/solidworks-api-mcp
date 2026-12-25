@@ -16,7 +16,7 @@ Obsolete. Superseded by IConfiguration::CustomPropertyManager.
 ## Signature
 
 ```csharp
-System.Int32 GetCustomProperties(out System.Object PropNames, out System.Object PropValues, out System.Object PropTypes)
+System.Int32 GetCustomProperties(ref System.Object PropNames, ref System.Object PropValues, ref System.Object PropTypes)
 ```
 
 ## Parameters

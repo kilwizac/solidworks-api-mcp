@@ -27,17 +27,15 @@ System.Double IGetDimensions(System.Int32 Type, System.Int32 Count, out System.S
 
   - in-process, unmanaged C++: Pointer to an array of dimension names
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 
 - in-process, unmanaged C++: Pointer to an array of dimension values
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

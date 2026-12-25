@@ -33,6 +33,10 @@ True if the add-in callback commands are set, false if if not
 
 SOLIDWORKS 2001Plus SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.SetAddinCallbackInfo](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~SetAddinCallbackInfo.html)
+
 ## See Also
 
 - `ISldWorks.AddCallback`

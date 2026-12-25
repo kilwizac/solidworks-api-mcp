@@ -16,7 +16,7 @@ Finds the minimum radius of curvature of the selected curve and its position and
 ## Signature
 
 ```csharp
-System.Boolean IFindMinimumRadius(ref System.Double Bound, out System.Int32 NumOfRadius, out System.Object Radius, out System.Object Location, out System.Object Parameter)
+System.Boolean IFindMinimumRadius(ref System.Double Bound, ref System.Int32 NumOfRadius, ref System.Object Radius, ref System.Object Location, ref System.Object Parameter)
 ```
 
 ## Parameters
@@ -43,6 +43,10 @@ COM returns these data types for these parameters:
 ## Availability
 
 SOLIDWORKS 2009 SP0 and later
+
+## Examples
+
+- [Example on the help page of ICurve.IFindMinimumRadius](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICurve~IFindMinimumRadius.html)
 
 ## See Also
 

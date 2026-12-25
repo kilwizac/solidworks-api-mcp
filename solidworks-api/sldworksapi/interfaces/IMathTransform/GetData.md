@@ -16,7 +16,7 @@ Obsolete. See IMathTransform::GetData2.
 ## Signature
 
 ```csharp
-void GetData(out System.Object XAxisObjOut, out System.Object YAxisObjOut, out System.Object ZAxisObjOut, out System.Object TransformObjOut, out System.Double ScaleOut)
+void GetData(ref System.Object XAxisObjOut, ref System.Object YAxisObjOut, ref System.Object ZAxisObjOut, ref System.Object TransformObjOut, ref System.Double ScaleOut)
 ```
 
 ## Parameters

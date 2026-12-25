@@ -25,9 +25,8 @@ System.Boolean ISetAxisPoints(ref System.Double PointData)
 
   - in-process, unmanaged C++: Pointer to an array of 4 doubles (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

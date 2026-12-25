@@ -30,4 +30,4 @@ SOLIDWORKS 2025 SP2 and later
 
 ## Examples
 
-- [IConvertSolidFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData.html)
+See the examples.

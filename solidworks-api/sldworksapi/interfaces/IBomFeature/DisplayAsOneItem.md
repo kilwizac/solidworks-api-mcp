@@ -34,10 +34,6 @@ This property applies to top-level only BOM tables. Use IBomFeature::TableType t
 
 SOLIDWORKS 2004 SP2 and later
 
-## Examples
-
-- [IBomFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBomFeature.html)
-
 ## See Also
 
 - `IBomFeature.PartConfigurationGrouping`

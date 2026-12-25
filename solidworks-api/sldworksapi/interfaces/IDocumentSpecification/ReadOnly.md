@@ -7,7 +7,7 @@ docset: sldworksapi
 deprecated: false
 since_version: 2008 SP0
 categories: [documents]
-readonly: true
+readonly: false
 ---
 
 # IDocumentSpecification.ReadOnly

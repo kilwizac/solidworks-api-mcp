@@ -22,6 +22,7 @@ For general information about sheet metal base flanges, see the SOLIDWORKS Desig
 - [Get All Sheet Metal Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Sheet_Metal_Feature_Data_Example_CSharp.htm)
 - [Create Base Flange Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Base_Flange_Feature_Example_VBNET.htm)
 - [Create Base Flange Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Base_Flange_Feature_Example_CSharp.htm)
+- [Example on the help page of IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)
 
 ## See Also
 

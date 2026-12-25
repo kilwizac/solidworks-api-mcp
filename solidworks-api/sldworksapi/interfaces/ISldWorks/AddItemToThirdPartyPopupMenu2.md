@@ -81,6 +81,7 @@ SOLIDWORKS 2011 SP0 and later
 
 - [Add Shortcut Menus to Add-ins (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Shortcut_Menus_to_Add-ins_VBNET.htm)
 - [Add Shortcut Menus to Add-ins (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Add_Shortcut_Menus_to_Add-ins_CSharp.htm)
+- [Example on the help page of ISldWorks.AddItemToThirdPartyPopupMenu2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~AddItemToThirdPartyPopupMenu2.html)
 
 ## See Also
 

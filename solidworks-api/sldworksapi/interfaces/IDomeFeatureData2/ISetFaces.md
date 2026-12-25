@@ -26,9 +26,8 @@ void ISetFaces(System.Int32 FaceCount, ref Face2 FaceList)
 
   - in-process, unmanaged C++: Pointer to an array of planar and non-planar faces of this dome feature
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

@@ -16,7 +16,7 @@ Adds the specified double value to a Variant SafeArray of double values.
 ## Signature
 
 ```csharp
-void PutDouble(out System.Object VariantArray, System.Int32 Index, System.Double Value)
+void PutDouble(ref System.Object VariantArray, System.Int32 Index, System.Double Value)
 ```
 
 ## Parameters

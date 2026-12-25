@@ -36,6 +36,10 @@ Call this method before calling IModelDocExtension::SaveAs.
 
 SOLIDWORKS 2008 SP0 and later
 
+## Examples
+
+- [Example on the help page of IPartDoc.ExportFlatPatternView](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartDoc~ExportFlatPatternView.html)
+
 ## See Also
 
 - `IPartDoc.ExportToDWG2`

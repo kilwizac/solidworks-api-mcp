@@ -16,7 +16,7 @@ Gets the selected table cells' row and column index ranges.
 ## Signature
 
 ```csharp
-void GetCellRange(out System.Int32 FirstRow, out System.Int32 LastRow, out System.Int32 FirstColumn, out System.Int32 LastColumn)
+void GetCellRange(ref System.Int32 FirstRow, ref System.Int32 LastRow, ref System.Int32 FirstColumn, ref System.Int32 LastColumn)
 ```
 
 ## Parameters

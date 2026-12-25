@@ -52,4 +52,4 @@ SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- [IBody2::ConvertToMeshBody](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBody2~ConvertToMeshBody.html)
+See the examples.

@@ -48,6 +48,7 @@ See Accessing Selections that Define Features for additional details.
 - [Get Data for Fillet Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Simple_Fillet_Example_VB.htm)
 - [Get Data for Fillet Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Simple_Fillet_Example_VBNET.htm)
 - [Get Data for Fillet Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Data_for_Simple_Fillet_Example_CSharp.htm)
+- [Example on the help page of ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimpleFilletFeatureData2.html)
 
 ## See Also
 
@@ -61,3 +62,4 @@ See Accessing Selections that Define Features for additional details.
 ## Accessors
 
 - `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

@@ -38,12 +38,7 @@
  ],
  "returns": "True if successful, false if not",
  "remarks": "To get the range of values for Index, call IRevisionCloud::GetPathPointCount to get the total number of points on the path of this revision cloud annotation.\n\nYou can create a new path point by calling this method, setting Index to -1. You can create new path points any time after IDrawingDoc::InsertRevisionCloud or IDrawingDoc::IInsertRevisionCloud is called. You cannot create new path points after IRevisionCloud::Finalize is called.\n\nYou can call this method at any time to change the position of existing path points.",
- "examples": [
-  {
-   "title": "IRevisionCloud",
-   "href": "SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRevisionCloud.html"
-  }
- ],
+ "examples": [],
  "related": [
   "IRevisionCloud.GetPathPointAtIndex",
   "IRevisionCloud.IGetPathPointAtIndex"

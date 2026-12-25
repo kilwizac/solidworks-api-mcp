@@ -38,15 +38,11 @@ Feature InsertFlexFeature(System.Double RotX, System.Double RotY, System.Double 
 
   - -1 =None
 
-  0 = Bending
-
-  1 = Twisting
-
-  2 = Tapering
-
-  3 = Stretching
-
-  4 = Experimental
+  - 0 = Bending
+  - 1 = Twisting
+  - 2 = Tapering
+  - 3 = Stretching
+  - 4 = Experimental
 - `LeftTrim` (System.Double): Left trimming distance
 - `RightTrim` (System.Double): Right trimming distance
 - `HardEdges` (System.Boolean): True to embed edges where the trim planes intersect the body, false to create smoother continuous faces

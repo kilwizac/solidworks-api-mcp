@@ -25,18 +25,16 @@ Curve ICreateEllipse(ref System.Double Center, System.Double MajorRadius, System
 
   - in-process, unmanaged C++: Pointer to an array of 3 doubles describing the location of the center of the ellipse
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `MajorRadius` (System.Double): Major radius of ellipse
 - `MinorRadius` (System.Double): Minor radius of ellipse
 - `MajorAxis` (System.Double):
 
   - in-process, unmanaged C++: Pointer to an array of 3 doubles describing the major axis of the ellipse
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `MinorAxis` (System.Double):
 
   - in-process, unmanaged C++: Pointer to an array of 3 doubles describing the minor axis of the ellipse

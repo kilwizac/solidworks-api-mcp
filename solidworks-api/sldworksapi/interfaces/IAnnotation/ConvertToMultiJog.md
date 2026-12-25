@@ -32,3 +32,7 @@ True if the leader is converted to a multi-jog leader, false if not
 ## Availability
 
 SOLIDWORKS 2007 SP0 and later
+
+## Examples
+
+- [Example on the help page of IAnnotation.ConvertToMultiJog](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~ConvertToMultiJog.html)

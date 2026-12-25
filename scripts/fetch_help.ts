@@ -32,6 +32,8 @@ export const REFERENCE_DOCSETS = {
   swmotionstudyapi: "swmotionstudy",
 } as const;
 const GUIDE = "sldworksapiprogguide";
+/** Pages on which enum member and method belong to each system option and document property. */
+export const SETTINGS_PAGE = /^swconst\/(?!SolidWorks\.Interop\.)[^/]+\.html?$/i;
 
 export interface Topic {
   title: string;
@@ -168,7 +170,8 @@ async function main(release: string, directory: string, known: string | undefine
   // The site serves no contents page for the guide: also follow links to topics the list doesn't have.
   const seen = new Set<string>(guide.keys());
   let frontier = [...guide].flatMap(([page, topic]) => links(topic, path.posix.dirname(page)));
-  const isGuide = (page: string): boolean => page.startsWith(`${GUIDE}/`) && !seen.has(page);
+  const isGuide = (page: string): boolean =>
+    (page.startsWith(`${GUIDE}/`) || SETTINGS_PAGE.test(page)) && !seen.has(page);
 
   for (const [folder, assembly] of Object.entries(REFERENCE_DOCSETS)) {
     const prefix = `${folder}/SolidWorks.Interop.${assembly}~SolidWorks.Interop.${assembly}`;

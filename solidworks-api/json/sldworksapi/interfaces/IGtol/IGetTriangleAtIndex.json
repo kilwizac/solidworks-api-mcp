@@ -21,7 +21,7 @@
    "description": "0-based index of the piece of text"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The return value is the following array of doubles:\n\n[ vertexPt1[3], vertexPt2[3], vertexPt3[3], isFilled, lineType ]\n\nwhere:\n\nvertexPt1[3] = First XYZ vertex point\n\nvertexPt2[3] = Second XYZ vertex point\n\nvertexPt3[3] = Third XYZ vertex point\n\nisFilled = Boolean returned as a double and is True if the triangle is filled, false if not\n\nlineType = Line type (see swLineTypes_e)",
  "examples": [],
  "related": [

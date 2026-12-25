@@ -31,6 +31,10 @@ After calling this method, one of the concentric mates may be unsolvable.
 
 SOLIDWORKS 2018 SP0 and later
 
+## Examples
+
+- [Example on the help page of IMate2.RemoveMisalignment](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMate2~RemoveMisalignment.html)
+
 ## See Also
 
 - `IMate2.ForceMisalignment`

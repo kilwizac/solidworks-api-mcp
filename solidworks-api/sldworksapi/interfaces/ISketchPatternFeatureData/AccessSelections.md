@@ -45,7 +45,7 @@ SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- [ISketchPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPatternFeatureData.html)
+See the examples.
 
 ## See Also
 

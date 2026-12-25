@@ -61,6 +61,10 @@ When calling this method with Searchflag set to true, you can explicitly set the
 
 SOLIDWORKS 2018 SP0 and later
 
+## Examples
+
+- [Example on the help page of IModelDocExtension.GetDependencies](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~GetDependencies.html)
+
 ## See Also
 
 - `IModelDoc2.GetNumDependencies`

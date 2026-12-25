@@ -39,4 +39,4 @@ SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- [IPrimaryMemberFacePlaneIntersectionFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData.html)
+See the examples.

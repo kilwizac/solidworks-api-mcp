@@ -55,6 +55,10 @@ where:
 
 SOLIDWORKS 2010 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.AddItemToThirdPartyPopupMenu](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~AddItemToThirdPartyPopupMenu.html)
+
 ## See Also
 
 - `ISldWorks.AddItemToThirdPartyPopupMenu2`

@@ -25,6 +25,7 @@ SOLIDWORKS 2021 SP0 and later
 
 - [Vary Linear Pattern Instances (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Vary_Linear_Pattern_Instances_Example_VBNET.htm)
 - [Vary Linear Pattern Instances (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Vary_Linear_Pattern_Instances_Example_CSharp.htm)
+- [Example on the help page of IInstanceToVaryOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IInstanceToVaryOptions.html)
 
 ## Accessors
 

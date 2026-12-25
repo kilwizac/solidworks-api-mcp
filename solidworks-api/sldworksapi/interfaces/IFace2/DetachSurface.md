@@ -29,7 +29,7 @@ SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- [IFace2::AttachSurface](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IFace2~AttachSurface.html)
+Use to attach surfaces to faces. Neither IFace2::DetachFace nor IFace2::AttachFace affect body topology.
 
 ## See Also
 

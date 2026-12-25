@@ -35,3 +35,7 @@ This method is valid only after attempting to create Mate Controller features us
 ## Availability
 
 SOLIDWORKS 2024 SP0 and later
+
+## Examples
+
+- [Example on the help page of IFeatureManager.GetCreateFeatureErrors](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~GetCreateFeatureErrors.html)

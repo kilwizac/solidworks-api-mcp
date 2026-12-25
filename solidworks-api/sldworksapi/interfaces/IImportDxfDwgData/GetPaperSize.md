@@ -16,7 +16,7 @@ Gets the size of the paper for the drawing.
 ## Signature
 
 ```csharp
-void GetPaperSize(System.String Sheet, out System.Int32 Size, out System.Double Height, out System.Double Width)
+void GetPaperSize(System.String Sheet, ref System.Int32 Size, ref System.Double Height, ref System.Double Width)
 ```
 
 ## Parameters

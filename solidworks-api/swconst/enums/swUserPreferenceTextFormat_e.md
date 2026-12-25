@@ -14,55 +14,55 @@ User-preference enumerators for system options and document properties.
 
 | Member | Value | Description |
 |---|---|---|
-| `swDetailingAnnotationTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingAuxView_DelimiterTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingAuxView_LabelTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingAuxView_NameTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingAuxView_RotationTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingAuxView_ScaleTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingBalloonTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingBendTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingBillOfMaterialTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingDatumTextFormat` |  | See System Options and Document Properties. |
+| `swDetailingAnnotationTextFormat` |  | See "Document Properties > Annotations". |
+| `swDetailingAuxView_DelimiterTextFormat` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxView_LabelTextFormat` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxView_NameTextFormat` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxView_RotationTextFormat` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxView_ScaleTextFormat` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingBalloonTextFormat` |  | See "Document Properties > Annotations > Balloons". |
+| `swDetailingBendTextFormat` |  | See "Document Properties > Tables > Bend". |
+| `swDetailingBillOfMaterialTextFormat` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swDetailingDatumTextFormat` |  | See "Document Properties > Annotations > Datums". |
 | `swDetailingDetailLabelTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingDetailTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingDetailView_DelimiterTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingDetailView_LabelTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingDetailView_NameTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingDetailView_ScaleTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingDimensionTextFormat` |  | See System Options and Document Properties. |
+| `swDetailingDetailTextFormat` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDetailView_DelimiterTextFormat` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDetailView_LabelTextFormat` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDetailView_NameTextFormat` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDetailView_ScaleTextFormat` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDimensionTextFormat` |  | See "Document Properties > Dimensions > Angle", "Document Properties > Dimensions > Angular Running", "Document Properties > Dimensions > Arc Length" and 7 more. |
 | `swDetailingFamilyTableTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingGeneralTableTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingGeometricToleranceTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingHoleTableTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingLocationLabelTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingMiscView_DelimiterTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingMiscView_NameTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingMiscView_ScaleTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingNoteTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingOrthoView_DelimiterTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingOrthoView_NameTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingOrthoView_ScaleTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingPunchTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingRevisionTableTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingSectionLabelDelimiterTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingSectionLabelLabelTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingSectionLabelNameTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingSectionLabelScaleTextFormat` |  | See System Options and Document Properties. |
+| `swDetailingGeneralTableTextFormat` |  | See "Document Properties > Tables > General". |
+| `swDetailingGeometricToleranceTextFormat` |  | See "Document Properties > Annotations > Geometric Tolerances". |
+| `swDetailingHoleTableTextFormat` |  | See "Document Properties > Tables > Hole". |
+| `swDetailingLocationLabelTextFormat` |  | See "Document Properties > Annotations > Location Label". |
+| `swDetailingMiscView_DelimiterTextFormat` |  | See "Document Properties > Views > Other". |
+| `swDetailingMiscView_NameTextFormat` |  | See "Document Properties > Views > Other". |
+| `swDetailingMiscView_ScaleTextFormat` |  | See "Document Properties > Views > Other". |
+| `swDetailingNoteTextFormat` |  | See "Document Properties > Annotations > Notes". |
+| `swDetailingOrthoView_DelimiterTextFormat` |  | See "Document Properties > Views > Orthographic". |
+| `swDetailingOrthoView_NameTextFormat` |  | See "Document Properties > Views > Orthographic". |
+| `swDetailingOrthoView_ScaleTextFormat` |  | See "Document Properties > Views > Orthographic". |
+| `swDetailingPunchTextFormat` |  | See "Document Properties > Tables > Punch". |
+| `swDetailingRevisionTableTextFormat` |  | See "Document Properties > Tables > Revision". |
+| `swDetailingSectionLabelDelimiterTextFormat` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionLabelLabelTextFormat` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionLabelNameTextFormat` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionLabelScaleTextFormat` |  | See "Document Properties > Views > Section". |
 | `swDetailingSectionLabelTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingSectionTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingSectionView_RotationTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingSurfaceFinishTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingTableTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingTitleBlockTableTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingViewArrowTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingViewTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingWeldSymbolTextFormat` |  | See System Options and Document Properties. |
-| `swDetailingWeldSymbolTextRootInsideFont` |  | See System Options and Document Properties. |
-| `swPointAxisCoordSystemLabelFontTextFormat` |  | See System Options and Document Properties. |
-| `swPointAxisCoordSystemNameFontTextFormat` |  | See System Options and Document Properties. |
-| `swSheetMetalBendNotesTextFormat` |  | See System Options and Document Properties. |
-| `swSheetMetalMBDTextFormat` |  | See System Options and Document Properties. |
+| `swDetailingSectionTextFormat` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionView_RotationTextFormat` |  | See "Document Properties > Views > Section". |
+| `swDetailingSurfaceFinishTextFormat` |  | See "Document Properties > Annotations > Surface Finishes". |
+| `swDetailingTableTextFormat` |  | See "Document Properties > Tables". |
+| `swDetailingTitleBlockTableTextFormat` |  | See "Document Properties > Tables > Title Block". |
+| `swDetailingViewArrowTextFormat` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingViewTextFormat` |  | See "Document Properties > Views". |
+| `swDetailingWeldSymbolTextFormat` |  | See "Document Properties > Annotations > Weld Symbols", "Document Properties > Tables > Weld". |
+| `swDetailingWeldSymbolTextRootInsideFont` |  | See "Document Properties > Annotations > Weld Symbols". |
+| `swPointAxisCoordSystemLabelFontTextFormat` |  | See "Document Properties > Detailing". |
+| `swPointAxisCoordSystemNameFontTextFormat` |  | See "Document Properties > Detailing". |
+| `swSheetMetalBendNotesTextFormat` |  | See "Document Properties > Sheet Metal". |
+| `swSheetMetalMBDTextFormat` |  | See "Document Properties > Sheet Metal MBD". |
 
 ## Remarks
 

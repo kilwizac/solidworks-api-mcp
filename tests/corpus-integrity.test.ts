@@ -4,6 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 import corrections from "../scripts/convert/enum_corrections.json" with { type: "json" };
+import refParameters from "../scripts/convert/ref_parameters.json" with { type: "json" };
 import { DataStore, SolidWorksTools, resolve_data_root } from "../server/solidworks_mcp_server";
 
 const root = resolve_data_root(undefined);
@@ -25,6 +26,14 @@ describe.skipIf(!fs.existsSync(root))("the corpus", () => {
       ([name, members]) =>
         Object.entries(members).filter(([member, [, correct]]) => stated.get(`${name}.${member}`) !== correct),
     );
+    expect(wrong).toEqual([]);
+  });
+
+  it("passes by reference what the type library does", () => {
+    const wrong = Object.entries(refParameters).flatMap(([id, names]) => {
+      const content = String(tools.get_page({ id }).content);
+      return names.filter((name) => !new RegExp(`\\bref \\S+ ${name}[,)]`).test(content)).map((name) => `${id} ${name}`);
+    });
     expect(wrong).toEqual([]);
   });
 

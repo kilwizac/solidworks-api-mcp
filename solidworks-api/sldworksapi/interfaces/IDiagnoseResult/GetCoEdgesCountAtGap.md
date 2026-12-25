@@ -33,4 +33,4 @@ SOLIDWORKS 2004 SP4 and later
 
 ## Examples
 
-- [IDiagnoseResult::IGetCoEdgesAtGap](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDiagnoseResult~IGetCoEdgesAtGap.html)
+Call this method before calling.

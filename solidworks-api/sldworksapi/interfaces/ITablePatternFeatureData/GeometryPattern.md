@@ -34,4 +34,4 @@ SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- [ITablePatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITablePatternFeatureData.html)
+See the example.

@@ -25,9 +25,8 @@ SketchSegment ICreateSplineByEqnParams(ref System.Int32 Properties, System.Int32
 
   - in-process, unmanaged C++: Pointer to an array of properties including dimension, order, number of control points, periodicity (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `KnotArrayCount` (System.Int32): Number of knots
 - `Knots` (System.Double):
 
@@ -38,7 +37,7 @@ SketchSegment ICreateSplineByEqnParams(ref System.Int32 Properties, System.Int32
 
   - in-process, unmanaged C++: Pointer to an array of control points (e.g., controlpoint1[dimension], controlpoint2[dimension], and so on)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
 
 ## Return Value
 

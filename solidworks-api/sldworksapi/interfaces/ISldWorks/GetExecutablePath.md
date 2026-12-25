@@ -27,6 +27,10 @@ Path for sldworks.exe
 
 SOLIDWORKS 2003 SP3 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.GetExecutablePath](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~GetExecutablePath.html)
+
 ## See Also
 
 - `ISldWorks.GetCurrentMacroPathFolder`

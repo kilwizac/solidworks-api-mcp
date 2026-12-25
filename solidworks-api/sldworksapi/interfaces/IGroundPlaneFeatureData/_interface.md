@@ -28,6 +28,7 @@ SOLIDWORKS 2019 SP0 and later
 ## Examples
 
 - [Create Ground Plane (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Ground_Plane_Example_CSharp.htm)
+- [Example on the help page of IGroundPlaneFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGroundPlaneFeatureData.html)
 
 ## Accessors
 

@@ -44,5 +44,6 @@ SOLIDWORKS 2014 SP1 and later
 
 ## Examples
 
-- [IPropertyManagerPageGroup](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPageGroup.html)
+See the examples.
+
 - [Cut Body in Half Using Macro Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)

@@ -21,7 +21,7 @@
    "description": "Index of the triangle where the index begins at 0"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The return value is the following array of doubles:\n\n[ vertexPt1[3], vertexPt2[3], vertexPt3[3], isFilled, lineType ]\n\nwhere:\n\n| vertexPt1[3] | = first XYZ vertex point |\n|---|---|\n| vertexPt2[3] | = second XYZ vertex point |\n| vertexPt3[3] | = third XYZ vertex point |\n| isFilled | = Boolean returned as a double; 1.0 if the triangle is filled, 0.0 if not |\n| lineType | = line type as defined in swLineTypes_e |",
  "examples": [],
  "related": [

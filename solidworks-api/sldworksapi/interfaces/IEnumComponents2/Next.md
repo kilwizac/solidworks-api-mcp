@@ -16,7 +16,7 @@ Gets the next component in the components enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out Component2 Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out Component2 Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

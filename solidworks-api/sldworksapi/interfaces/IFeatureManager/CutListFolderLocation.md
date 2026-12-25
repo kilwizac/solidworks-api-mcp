@@ -42,7 +42,7 @@ SOLIDWORKS 2025 SP2 and later
 
 ## Examples
 
-- [IModelDocExtension::ReorderFeature2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~ReorderFeature2.html)
+See the examples.
 
 ## See Also
 

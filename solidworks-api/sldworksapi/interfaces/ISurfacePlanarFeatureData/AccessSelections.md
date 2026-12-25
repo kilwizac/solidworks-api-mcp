@@ -45,7 +45,7 @@ SOLIDWORKS 2001Plus SP1 and later
 
 ## Examples
 
-- [ISurfacePlanarFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfacePlanarFeatureData.html)
+See the examples.
 
 ## See Also
 

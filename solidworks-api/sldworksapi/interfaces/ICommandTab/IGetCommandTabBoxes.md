@@ -27,9 +27,8 @@ CommandTabBox IGetCommandTabBoxes(System.Int32 TabBoxCount)
 
 - in-process, unmanaged C++: Pointer to an array of CommandManager tab boxes on this CommandManager tab
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

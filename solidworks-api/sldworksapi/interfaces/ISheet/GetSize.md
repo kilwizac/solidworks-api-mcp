@@ -16,7 +16,7 @@ Gets the size of the sheet and the corresponding standard sheet size.
 ## Signature
 
 ```csharp
-System.Int32 GetSize(out System.Double Width, out System.Double Height)
+System.Int32 GetSize(ref System.Double Width, ref System.Double Height)
 ```
 
 ## Parameters

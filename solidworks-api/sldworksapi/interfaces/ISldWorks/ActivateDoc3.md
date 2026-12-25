@@ -16,7 +16,7 @@ Activates a loaded document and rebuilds it as specified.
 ## Signature
 
 ```csharp
-System.Object ActivateDoc3(System.String Name, System.Boolean UseUserPreferences, System.Int32 Option, out System.Int32 Errors)
+System.Object ActivateDoc3(System.String Name, System.Boolean UseUserPreferences, System.Int32 Option, ref System.Int32 Errors)
 ```
 
 ## Parameters

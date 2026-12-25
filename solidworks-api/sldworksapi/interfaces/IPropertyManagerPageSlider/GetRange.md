@@ -16,7 +16,7 @@ Gets the range of the slider.
 ## Signature
 
 ```csharp
-void GetRange(out System.Int32 Min, out System.Int32 Max)
+void GetRange(ref System.Int32 Min, ref System.Int32 Max)
 ```
 
 ## Parameters

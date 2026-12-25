@@ -37,6 +37,10 @@ See the SOLIDWORKS Help for details about MBD.
 
 SOLIDWORKS 2025 SP3 and later
 
+## Examples
+
+See the IMBDSTEP242Data example.
+
 ## See Also
 
 - `IModelDocExtension.PublishTo3DPDF`

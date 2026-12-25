@@ -19,7 +19,12 @@
  "parameters": [],
  "returns": "",
  "remarks": "This method only deletes cosmetic threads in a drawing of an assembly; this method does not delete cosmetic threads in a drawing of a part.\n\nBy default, cosmetic threads are not imported into an drawing of an assembly for performance reasons, but are imported into a drawing of part and belong to the features in the part; thus, they cannot be deleted using this method.\n\nThis method also does not delete any cosmetic threads with callouts in a drawing of an assembly.",
- "examples": [],
+ "examples": [
+  {
+   "title": "Example on the help page of IDrawingDoc.DeleteAllCosmeticThreads",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDrawingDoc~DeleteAllCosmeticThreads.html"
+  }
+ ],
  "related": [
   "ICThread"
  ]

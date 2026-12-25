@@ -26,3 +26,7 @@ Large Design Review state as defined by swLargeDesignReviewState_e
 ## Availability
 
 SOLIDWORKS 2024 SP2 and later
+
+## Examples
+
+- [Example on the help page of IAssemblyDoc.GetLargeDesignReviewState](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAssemblyDoc~GetLargeDesignReviewState.html)

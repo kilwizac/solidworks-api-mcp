@@ -27,3 +27,7 @@ Text displayed on first user response control; default is an empty string
 ## Availability
 
 SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+See the examples.

@@ -30,4 +30,4 @@ SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- [ISketchHatch](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchHatch.html)
+See the examples.

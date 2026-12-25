@@ -19,7 +19,7 @@ NOTES:
 
 2. In the dialog, select SW VBA Macros (*.swp) in Files of type (selected by default).
 3. Click Open.
-4. NOTE: You can also edit .swb files, which are older-style SOLIDWORKS macro files. When you run or edit a .swb file, it is automatically converted to a .swp file.
+  NOTE: You can also edit .swb files, which are older-style SOLIDWORKS macro files. When you run or edit a .swb file, it is automatically converted to a .swp file.
 
 ## To edit a .NET macro
 

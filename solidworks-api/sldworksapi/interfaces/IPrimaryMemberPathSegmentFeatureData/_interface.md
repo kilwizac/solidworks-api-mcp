@@ -25,6 +25,7 @@ SOLIDWORKS 2022 SP0 and later
 
 - [Create Path Segment Structure System Member (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Path_Segment_SSMember_Example_VBNET.htm)
 - [Create Path Segment Structure System Member (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Path_Segment_SSMember_Example_CSharp.htm)
+- [Example on the help page of IPrimaryMemberPathSegmentFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData.html)
 
 ## Accessors
 

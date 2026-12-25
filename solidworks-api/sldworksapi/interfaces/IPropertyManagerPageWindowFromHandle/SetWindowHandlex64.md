@@ -39,4 +39,4 @@ SOLIDWORKS 2010 SP0 and later
 
 ## Examples
 
-- [IPropertyManagerPageWindowFromHandle](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPageWindowFromHandle.html)
+See the examples.

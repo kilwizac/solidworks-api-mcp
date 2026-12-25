@@ -29,7 +29,7 @@ Register the add-in's CLSID in HKEY_LOCAL_MACHINE\SOFTWARE\SOLIDWORKS\AddIns and
 
 - RegAsm.exe for C# and VB.NET add-ins. See Registering Assemblies with COM for details.
 
-1. Define event handlers as needed.
+3. Define event handlers as needed.
 
 In its implementation of ISwAddin::ConnectToSW, the add-in can:
 1. Call ISldWorks::SetAddinCallbackInfo and pass the instance handle of the add-in and the object that supports the callback methods. SOLIDWORKS Design holds onto this object and makes callbacks.

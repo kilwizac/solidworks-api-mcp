@@ -24,6 +24,7 @@ SOLIDWORKS 2020 SP0 and later
 ## Examples
 
 - [Create Partial Chamfer (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Partial_Chamfer_Example_CSharp.htm)
+- [Example on the help page of IPartialEdgeFilletData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartialEdgeFilletData.html)
 
 ## Accessors
 

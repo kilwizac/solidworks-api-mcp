@@ -31,10 +31,6 @@ This method is only available when the type of patch is set to swPatchTypeTangen
 
 SOLIDWORKS 2005 SP0 and later
 
-## Examples
-
-- [IShutOffSurfaceFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IShutOffSurfaceFeatureData.html)
-
 ## See Also
 
 - `IShutOffSurfaceFeatureData.GetFaceTangentTo`

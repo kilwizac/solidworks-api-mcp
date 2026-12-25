@@ -37,7 +37,8 @@ SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- [IExplodeStep](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IExplodeStep.html)
+See the examples.
+
 - [Get Explode Step (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Explode_Step_Example_CSharp.htm)
 - [Get Explode Step (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Explode_Step_Example_VBNET.htm)
 - [Get Explode Step (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Explode_Step_Example_VB.htm)

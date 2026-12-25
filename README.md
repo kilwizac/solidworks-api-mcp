@@ -1,6 +1,6 @@
 # SolidWorks API MCP Server
 
-TypeScript [MCP](https://modelcontextprotocol.io) server that gives an AI assistant search and lookup access to the SOLIDWORKS 2026 API documentation in this repository: about 15,000 pages on interfaces, methods, properties, events and enums, the programming guide, and the release notes since 2013. It can also check code against that documentation.
+TypeScript [MCP](https://modelcontextprotocol.io) server that gives an AI assistant search and lookup access to the SOLIDWORKS 2026 API documentation in this repository: about 15,000 pages on interfaces, methods, properties, events, enums and settings, the programming guide, and the release notes since 2013. It can also check code against that documentation.
 
 ## Features
 
@@ -75,12 +75,12 @@ All tools are read-only. Names are case-insensitive. Bad arguments are reported 
 | `solidworks_get_enum_values` | Members, values and descriptions of an enum such as `swSelectType_e`, with an optional `filter` (`limit` default 200, max 1000). |
 | `solidworks_find_related` | "See also" members for an interface member (`limit` default 20, max 100). |
 | `solidworks_find_usages` | The members that return an interface (how to get one), take it, or only mention it; the same for enums. Leaves out obsolete members unless `include_obsolete` (`limit` default 25, max 200). |
-| `solidworks_check_code` | Checks VBA, VB.NET, C#, C++ or Python `code` against the documentation, without running it. With `version` (`2022 SP3`), also reports members that release doesn't have. |
+| `solidworks_check_code` | Checks VBA, VB.NET, C#, C++ or Python `code` against the documentation, without running it. Finds unknown, obsolete and misspelled names, and calls with the wrong arguments. With `version` (`2022 SP3`), also reports members that release doesn't have. |
 | `solidworks_get_examples` | Published examples that use a member and the guides that refer to it, or examples and programming guides matching a `query` (`limit` default 10, max 50). |
 | `solidworks_list_docsets` | The documented release and the available docsets with interface and enum counts. |
-| `solidworks_list_names` | Interface or enum names in a docset, with an optional substring filter and, with `details`, descriptions (`limit` default 100, max 1000). |
+| `solidworks_list_names` | Interface, enum or guide names in a docset, with an optional substring filter and, with `details`, descriptions (`limit` default 100, max 1000). |
 
-The docsets are `sldworksapi` (API reference, events, release notes), `swconst` (enums), `swpublished` (interfaces an add-in implements, such as `ISwAddin`), `swcommands` (command ids for `RunCommand`), `swdimxpert` (DimXpert), `swmotionstudy` (motion studies) and `progguide` (programming guide). Lookups find a name in whichever docset has it.
+The docsets are `sldworksapi` (API reference, events, release notes), `swconst` (enums, and which of them get and set each system option and document property), `swpublished` (interfaces an add-in implements, such as `ISwAddin`), `swcommands` (command ids for `RunCommand`), `swdimxpert` (DimXpert), `swmotionstudy` (motion studies) and `progguide` (programming guide). Lookups find a name in whichever docset has it.
 
 Tools that return lists report the `total` and, when there is more, a `next_offset` to pass as `offset`.
 
@@ -91,7 +91,7 @@ Two gaps in the source documentation are reported rather than hidden:
 - **Example code** is not in the corpus. Examples are listed with the `url` of their page on help.solidworks.com.
 - **About 2,100 enum values** (mainly the `swUserPreference*` enums) have no documented number. Their `value` is `null`, with a `note` to use the member by name.
 
-99 enum values that the help pages state wrongly are corrected from the type library, and say so in their description (`scripts/convert/enum_corrections.json`).
+Two kinds of errors in the help pages are corrected from the SOLIDWORKS type library: 70 enum values, which say so in their description (`scripts/convert/enum_corrections.json`), and 281 parameters on 149 members that are published as `out` but have to be passed as `ref` (`scripts/convert/ref_parameters.json`).
 
 ## Resources
 
@@ -104,7 +104,7 @@ Ranking is a field-weighted BM25 over identifier-aware terms (`server/search.ts`
 - Identifiers are split on case and digit boundaries (`SelectByID2` becomes `select`, `id`, `2`) and also kept whole, so exact API names outrank their fragments.
 - Filler words are ignored, words are lightly stemmed, and longer words and a few domain synonyms (`extrusion`/`extrude`, `document`/`doc`, `save`/`export`, ...) match at reduced weight.
 - An identifier also matches its numbered versions (`FeatureExtrusion` finds `FeatureExtrusion3`), and stopwords next to a word are tried as part of an identifier, so `save as` finds `SaveAs3`.
-- The titles of about 3,100 published examples ("Save File as PDF") are indexed on the members they use, and members used by more examples rank slightly higher.
+- The titles of about 2,900 published examples ("Save File as PDF") are indexed on the members they use, and members used by more examples rank slightly higher.
 - Naming an enum member (`swDocPART`) finds the enum that defines it, with the value in `matched_members`.
 - Members whose documentation marks them obsolete (about a fifth of the corpus) rank below current ones.
 - A one-word query that is a member name ranks exact matches first (current before obsolete); one that names a concept (`sketch`) ranks its interface (`ISketch`) first.

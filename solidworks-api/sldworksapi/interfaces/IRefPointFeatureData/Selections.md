@@ -32,10 +32,6 @@ See Accessing Selections that Define Features for additional details on using th
 
 SOLIDWORKS 2004 SP0 and later
 
-## Examples
-
-- [IRefPointFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRefPointFeatureData.html)
-
 ## See Also
 
 - `IRefPointFeatureData.GetSelectionsCount`

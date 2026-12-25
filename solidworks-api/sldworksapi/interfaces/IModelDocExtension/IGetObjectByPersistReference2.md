@@ -16,13 +16,13 @@ Obsolete. Superseded by IModelDocExtension::IGetObjectByPersistReference3.
 ## Signature
 
 ```csharp
-System.Object IGetObjectByPersistReference2(System.Int32 Count, ref System.byte PersistId, out System.Int32 ErrorCode)
+System.Object IGetObjectByPersistReference2(System.Int32 Count, ref System.Byte PersistId, out System.Int32 ErrorCode)
 ```
 
 ## Parameters
 
 - `Count` (System.Int32)
-- `PersistId` (System.byte)
+- `PersistId` (System.Byte)
 - `ErrorCode` (System.Int32)
 
 ## Availability

@@ -16,7 +16,7 @@ Obsolete. Superseded by ISldWorks::ActivateDoc3.
 ## Signature
 
 ```csharp
-System.Object ActivateDoc2(System.String Name, System.Boolean Silent, out System.Int32 Errors)
+System.Object ActivateDoc2(System.String Name, System.Boolean Silent, ref System.Int32 Errors)
 ```
 
 ## Parameters

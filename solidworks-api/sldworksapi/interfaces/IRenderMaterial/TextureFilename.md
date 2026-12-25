@@ -27,7 +27,3 @@ Path and filename of the texture
 ## Availability
 
 SOLIDWORKS 2008 SP0 and later
-
-## Examples
-
-- [IRenderMaterial::FileName](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRenderMaterial~FileName.html)

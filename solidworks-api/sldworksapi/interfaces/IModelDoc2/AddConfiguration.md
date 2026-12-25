@@ -16,7 +16,7 @@ Obsolete. Superseded by IModelDoc2::AddConfiguration3.
 ## Signature
 
 ```csharp
-void AddConfiguration(System.String Name, System.String Comment, System.String AlternateName, System.Boolean SuppressByDefault, System.Boolean HideByDefault, System.Boolean MinFeatureManager, System.Boolean InheritProperties, System.uint Flags)
+void AddConfiguration(System.String Name, System.String Comment, System.String AlternateName, System.Boolean SuppressByDefault, System.Boolean HideByDefault, System.Boolean MinFeatureManager, System.Boolean InheritProperties, System.UInt32 Flags)
 ```
 
 ## Parameters
@@ -28,4 +28,4 @@ void AddConfiguration(System.String Name, System.String Comment, System.String A
 - `HideByDefault` (System.Boolean)
 - `MinFeatureManager` (System.Boolean)
 - `InheritProperties` (System.Boolean)
-- `Flags` (System.uint)
+- `Flags` (System.UInt32)

@@ -16,7 +16,7 @@ Creates an OLE object on the active document.
 ## Signature
 
 ```csharp
-SwOLEObject ICreateOLEObject(System.Int32 Aspect, ref System.Double Position, System.Int32 ByteCount, ref System.byte Buffer, out System.Int32 ErrorCode)
+SwOLEObject ICreateOLEObject(System.Int32 Aspect, ref System.Double Position, System.Int32 ByteCount, ref System.Byte Buffer, out System.Int32 ErrorCode)
 ```
 
 ## Parameters
@@ -24,7 +24,7 @@ SwOLEObject ICreateOLEObject(System.Int32 Aspect, ref System.Double Position, Sy
 - `Aspect` (System.Int32): Viewing aspect of the OLE object as defined in the DVASPECT enumeration (see Remarks)
 - `Position` (System.Double): Top-left and bottom-right positions (see Remarks)
 - `ByteCount` (System.Int32): Number of bytes
-- `Buffer` (System.byte): Data for the OLE object (see Remarks)
+- `Buffer` (System.Byte): Data for the OLE object (see Remarks)
 - `ErrorCode` (System.Int32): 0 if True or 1 if false
 
 ## Return Value

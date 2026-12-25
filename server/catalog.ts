@@ -11,6 +11,8 @@ export class Catalog {
   private readonly interfaceLookups = new Map<string, NameLookup>();
   private readonly memberLookups = new Map<string, NameLookup>();
   private readonly enumLookups = new Map<string, NameLookup>();
+  /** By docset: a member's name in lowercase -> the interfaces that declare it. */
+  private readonly memberOwners = new Map<string, Map<string, string[]>>();
 
   constructor(private readonly index: RootIndex) {}
 
@@ -103,20 +105,22 @@ export class Catalog {
 
   /** Interfaces in `docset` that declare a member named `memberName` (any capitalization). */
   interfacesWithMember(docset: string, memberName: string): string[] {
-    const lowered = memberName.toLowerCase();
-    const matches: string[] = [];
-    for (const [name, entry] of Object.entries(this.interfaceMap(docset))) {
-      const members = asRecord(entry.members);
-      const lookup = this.lookup(
-        this.memberLookups,
-        cacheKey(docset, name),
-        () => Object.keys(members),
-      );
-      if (lookup.has(lowered)) {
-        matches.push(name);
+    let owners = this.memberOwners.get(docset);
+    if (!owners) {
+      owners = new Map();
+      for (const [name, entry] of Object.entries(this.interfaceMap(docset))) {
+        for (const member of new Set(Object.keys(asRecord(entry.members)).map((key) => key.toLowerCase()))) {
+          const known = owners.get(member);
+          if (known) {
+            known.push(name);
+          } else {
+            owners.set(member, [name]);
+          }
+        }
       }
+      this.memberOwners.set(docset, owners);
     }
-    return matches;
+    return [...(owners.get(memberName.toLowerCase()) ?? [])];
   }
 
   findEnum(docset: string, name: string | undefined): { name: string; file: string } | null {

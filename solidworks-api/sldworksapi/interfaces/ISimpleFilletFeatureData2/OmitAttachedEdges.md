@@ -27,7 +27,3 @@ True if fillet is not applied to the attachment edges, false if it is
 ## Availability
 
 SOLIDWORKS 2004 SP0 and later
-
-## Examples
-
-- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)

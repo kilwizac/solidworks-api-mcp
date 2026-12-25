@@ -16,13 +16,13 @@ Gets the object assigned to the specified persistent reference ID.
 ## Signature
 
 ```csharp
-System.Object IGetObjectByPersistReference3(System.Int32 Count, ref System.byte PersistId, out System.Int32 ErrorCode)
+System.Object IGetObjectByPersistReference3(System.Int32 Count, ref System.Byte PersistId, out System.Int32 ErrorCode)
 ```
 
 ## Parameters
 
 - `Count` (System.Int32): Size of persistent reference ID (see Remarks)
-- `PersistId` (System.byte): Object's persistent reference ID (see Remarks)
+- `PersistId` (System.Byte): Object's persistent reference ID (see Remarks)
 - `ErrorCode` (System.Int32): Success or error code as defined by swPersistReferencedObjectStates_e (see Remarks)
 
 ## Return Value

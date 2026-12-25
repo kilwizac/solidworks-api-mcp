@@ -29,7 +29,7 @@ SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- [IView::SetDisplayMode4](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IView~SetDisplayMode4.html)
+See the examples.
 
 ## See Also
 

@@ -21,7 +21,7 @@
    "description": "Name of the geometric tolerance symbol formatted as:\n\n<LibraryName-SymbolName>\n\nwhere LibraryName and SymbolName are in the SOLIDWORKS text file C:\\ProgramData\\SolidWorks\\SolidWorks 20nn\\lang\\english\\gtol.sym.\n\nNOTE: You must include the right- and left-angle brackets and separate LibraryName and SymbolName with a hyphen; for example, <MOD-DEG>."
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Each circle in the symbol is defined by its radius and center point. The size of the array returned is based on the number of circles within this geometric tolerance symbol. You can determine this number using the return value circle count from IEnvironment::IGetSymEdgeCounts.\n\nThe format of return value is the following array of doubles (in this example, for the ith circle):\n\nretval[4 * i] = radius\n\nretval[4 * i + 1] = x coordinate of center point\n\nretval[4 * i + 2] = y coordinate of center point\n\nretval[4 * i + 3] = z coordinate of center point",
  "examples": [],
  "related": [

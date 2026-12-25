@@ -36,3 +36,7 @@ It is the add-in's responsibility to ensure that the ID is unique by using, for 
 ## Availability
 
 SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+See the examples.

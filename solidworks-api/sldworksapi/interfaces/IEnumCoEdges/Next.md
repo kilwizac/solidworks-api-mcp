@@ -16,7 +16,7 @@ Gets the next coedge in the coedges enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out CoEdge Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out CoEdge Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

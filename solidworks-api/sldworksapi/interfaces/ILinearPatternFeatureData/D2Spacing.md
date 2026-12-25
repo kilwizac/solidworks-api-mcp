@@ -41,7 +41,8 @@ SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- [ILinearPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearPatternFeatureData.html)
+See the example.
+
 - [Get Linear Pattern Feature Data (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Linear_Pattern_Feature_Data_Example_CSharp.htm)
 - [Get Linear Pattern Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Linear_Pattern_Feature_Data_Example_VBNET.htm)
 - [Get Linear Pattern Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Linear_Pattern_Feature_Data_Example_VB.htm)

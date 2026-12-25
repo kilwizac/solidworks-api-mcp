@@ -16,7 +16,7 @@ Checks the interference among the specified bodies.
 ## Signature
 
 ```csharp
-System.Boolean ICheckInterference3(out Face2 Body1InterferedFaceArray, out Face2 Body2InterferedFaceArray, out Body2 IntersectedBodyArray)
+System.Boolean ICheckInterference3(ref Face2 Body1InterferedFaceArray, ref Face2 Body2InterferedFaceArray, ref Body2 IntersectedBodyArray)
 ```
 
 ## Parameters

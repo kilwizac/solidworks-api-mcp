@@ -16,7 +16,7 @@ Gets the SOLIDWORKS Search, third-party, application keywords from the model doc
 ## Signature
 
 ```csharp
-System.Int32 GetSearchData(System.String AppName, out System.Object AppNames, out System.Object NodeNames, out System.Object NodeValues)
+System.Int32 GetSearchData(System.String AppName, ref System.Object AppNames, ref System.Object NodeNames, ref System.Object NodeValues)
 ```
 
 ## Parameters

@@ -47,7 +47,8 @@ SOLIDWORKS 2009 SP4 and later
 
 ## Examples
 
-- [IView::GetVisibleDrawingComponents](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IView~GetVisibleDrawingComponents.html)
+Also see the examples.
+
 - [Get Bodies in Components (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Bodies_in_Components_Example_CSharp.htm)
 - [Get Bodies in Components (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Bodies_in_Components_Example_VBNET.htm)
 - [Get Bodies in Components (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Bodies_in_Components_Example_VB.htm)

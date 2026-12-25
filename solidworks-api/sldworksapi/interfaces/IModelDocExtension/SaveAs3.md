@@ -16,7 +16,7 @@ Saves the active document to the specified name with advanced options.
 ## Signature
 
 ```csharp
-System.Boolean SaveAs3(System.String Name, System.Int32 Version, System.Int32 Options, System.Object ExportData, System.Object AdvancedSaveAsOptions, out System.Int32 Errors, out System.Int32 Warnings)
+System.Boolean SaveAs3(System.String Name, System.Int32 Version, System.Int32 Options, System.Object ExportData, System.Object AdvancedSaveAsOptions, ref System.Int32 Errors, ref System.Int32 Warnings)
 ```
 
 ## Parameters
@@ -93,7 +93,7 @@ SOLIDWORKS 2020 SP2 and later
 
 ## Examples
 
-- [IAdvancedSaveAsOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedSaveAsOptions.html)
+See the example.
 
 ## See Also
 

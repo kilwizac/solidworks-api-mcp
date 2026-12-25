@@ -44,7 +44,7 @@ SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- [IWizardHoleFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IWizardHoleFeatureData2.html)
+See Create Holes Using Hole Wizard and Sketch Points examples in.
 
 ## See Also
 

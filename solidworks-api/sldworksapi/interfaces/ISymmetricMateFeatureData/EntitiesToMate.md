@@ -30,4 +30,4 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [ISymmetricMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISymmetricMateFeatureData.html)
+See the examples.

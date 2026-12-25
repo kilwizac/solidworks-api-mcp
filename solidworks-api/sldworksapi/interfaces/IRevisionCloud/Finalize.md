@@ -30,7 +30,3 @@ You must call this method after all revision cloud path points have been added t
 ## Availability
 
 SOLIDWORKS 2013 SP0 and later
-
-## Examples
-
-- [IRevisionCloud](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRevisionCloud.html)

@@ -24,10 +24,6 @@ System.Double BendRadius {get; set;}
 
 SOLIDWORKS 2001Plus SP1 and later
 
-## Examples
-
-- [IJogFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IJogFeatureData.html)
-
 ## See Also
 
 - `IJogFeatureData.UseDefaultBendRadius`

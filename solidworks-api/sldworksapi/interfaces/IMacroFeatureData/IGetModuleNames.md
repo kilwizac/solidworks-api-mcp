@@ -26,9 +26,8 @@ void IGetModuleNames(System.Int32 ModuleCount, out System.String ModuleNames)
 
   - in-process, unmanaged C++: Pointer to an array of the names of the modules of size ModuleCount
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

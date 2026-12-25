@@ -23,13 +23,12 @@ System.Double IGetInsertionPoint()
 
 - in-process, unmanaged C++: Pointer to an array of 3 doubles (x,y,z)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Examples
 
-- [ISelectionMgr::IGetSelectionPointInSketchSpace2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISelectionMgr~IGetSelectionPointInSketchSpace2.html)
+You might want to use to handle multiple selections.
 
 ## See Also
 

@@ -29,9 +29,8 @@ void ISetTrimmingBoundary(System.Int32 Count, ref System.Object TrimBoundArr)
       - or -
     - Planar faces on non-weldment members, or planar faces on weldment members, or both
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

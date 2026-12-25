@@ -31,7 +31,3 @@ Rows in a BOM table can be reordered in several different ways. For example, you
 ## Availability
 
 SOLIDWORKS 2004 SP2 and later
-
-## Examples
-
-- [IBomFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBomFeature.html)

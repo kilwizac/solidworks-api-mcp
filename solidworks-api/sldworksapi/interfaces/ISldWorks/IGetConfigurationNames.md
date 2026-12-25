@@ -28,9 +28,8 @@ System.String IGetConfigurationNames(System.String FilePathName, System.Int32 Co
 
 - in-process, unmanaged C++: Pointer to an array of strings containing the names of the configurations in this SOLIDWORKS document
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

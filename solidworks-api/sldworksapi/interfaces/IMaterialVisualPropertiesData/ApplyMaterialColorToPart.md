@@ -27,7 +27,3 @@ True if the part color matches the material color, false if not
 ## Availability
 
 SOLIDWORKS 2007 SP0 and later
-
-## Examples
-
-- [IMaterialVisualPropertiesData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IMaterialVisualPropertiesData.html)

@@ -26,9 +26,8 @@ void IGetEditBodies(System.Int32 BodiesCount, out Body2 PBodies)
 
   - in-process, unmanaged C++: Pointer to an array of bodies to be modified by this macro feature
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

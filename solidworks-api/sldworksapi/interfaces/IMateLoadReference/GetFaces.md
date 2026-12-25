@@ -25,7 +25,7 @@ System.Object GetFaces(System.Int32 WhichOne)
 
   - 0 = Component1
 
-  1 = Component2
+  - 1 = Component2
 
 ## Return Value
 

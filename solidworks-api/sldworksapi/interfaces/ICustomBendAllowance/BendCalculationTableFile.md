@@ -36,4 +36,4 @@ SOLIDWORKS 2025 SP3 and later
 
 ## Examples
 
-- [ICustomBendAllowance](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICustomBendAllowance.html)
+See the example.

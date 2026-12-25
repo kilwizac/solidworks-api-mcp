@@ -50,9 +50,8 @@ System.Int32 IGetDistance(Entity BaseEntity, System.Boolean MinDistance, ref Sys
 
   - For in-process, unmanaged C++: pointer to an array of doubles (coordinates of BaseEntity that were used to measure the distance)
 
-  For VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - For VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `Distance` (System.Double): Minimum or maximum distance between entities; if Parameter is not specified, the minimum distance
 
 ## Return Value

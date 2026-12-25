@@ -16,7 +16,7 @@ Adds the specified Dispatch object to a Variant SafeArray of Dispatch objects.
 ## Signature
 
 ```csharp
-void PutDispatch(out System.Object VariantArray, System.Int32 Index, System.Object Value)
+void PutDispatch(ref System.Object VariantArray, System.Int32 Index, System.Object Value)
 ```
 
 ## Parameters

@@ -42,6 +42,10 @@ This method is valid only for parts and assemblies.
 
 SOLIDWORKS 2022 SP0 and later
 
+## Examples
+
+- [Example on the help page of IFeatureManager.CreateCoordinateSystemUsingNumericalValues](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~CreateCoordinateSystemUsingNumericalValues.html)
+
 ## See Also
 
 - `IFeatureManager.CreateCoordinateSystem`

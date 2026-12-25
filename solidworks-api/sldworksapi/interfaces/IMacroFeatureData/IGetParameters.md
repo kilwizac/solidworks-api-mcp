@@ -26,23 +26,20 @@ void IGetParameters(System.Int32 ParamCount, out System.String ParamNames, out S
 
   - in-process, unmanaged C++: Pointer to an array of parameter names of size ParamCount
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `ParamTypes` (System.Int32):
 
   - in-process, unmanaged C++: Pointer to an array of parameter data types of size paramCount as defined in swMacroFeatureParamType_e
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `ParamValues` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of parameter values of size ParamCount
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

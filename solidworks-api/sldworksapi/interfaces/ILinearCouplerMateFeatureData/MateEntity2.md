@@ -30,4 +30,4 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [ILinearCouplerMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearCouplerMateFeatureData.html)
+See the examples.

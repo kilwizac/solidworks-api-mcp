@@ -24,7 +24,7 @@ System.Double IArrayData {get; set;}
 
 - in-process, unmanaged C++: Pointer to an array of 3 doubles representing the x,y,z coordinates of the math point
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
+- VBA, VB.NET, C#, and C++/CLI: Not supported
 
 ## Availability
 

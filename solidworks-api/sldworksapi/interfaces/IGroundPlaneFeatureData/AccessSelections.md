@@ -41,4 +41,4 @@ SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- [IGroundPlaneFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGroundPlaneFeatureData.html)
+See the example.

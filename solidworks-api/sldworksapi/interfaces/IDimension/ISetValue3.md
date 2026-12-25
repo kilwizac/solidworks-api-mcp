@@ -26,17 +26,15 @@ System.Int32 ISetValue3(System.Double NewValue, System.Int32 WhichConfigurations
 
   - in-process, unmanaged C++: Pointer to an array of configurations in which to set this value as defined in swSetValueInConfiguration_e (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `Config_count` (System.Int32): Number of configurations for which to set dimension values (see Remarks)
 - `Config_names` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of strings of the names of the configurations for which to set dimension values (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

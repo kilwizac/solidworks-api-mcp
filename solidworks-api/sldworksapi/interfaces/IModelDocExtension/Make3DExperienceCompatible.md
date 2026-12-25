@@ -16,7 +16,7 @@ Makes the current model compatible with SOLIDWORKS Design connected to the 3DEXP
 ## Signature
 
 ```csharp
-void Make3DExperienceCompatible(System.Boolean IncludeComponents, out System.Boolean Result)
+void Make3DExperienceCompatible(System.Boolean IncludeComponents, ref System.Boolean Result)
 ```
 
 ## Parameters

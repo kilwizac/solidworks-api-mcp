@@ -35,7 +35,8 @@ SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- [IGtolFrame](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtolFrame.html)
+See the examples.
+
 - [Get Text Items in GTol Frame (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Text_Items_in_GTol_Frame_VB.htm)
 - [Get Text Items in GTol Frame (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Text_Items_in_GTol_Frame_Example_VBNET.htm)
 - [Get Text Items in GTol Frame (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Text_Items_in_GTol_Frame_Example_CSharp.htm)

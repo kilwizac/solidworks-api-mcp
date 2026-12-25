@@ -30,4 +30,4 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [IDrSection](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDrSection.html)
+See the examples.

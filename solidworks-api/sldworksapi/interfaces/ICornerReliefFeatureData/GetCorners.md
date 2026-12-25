@@ -37,4 +37,4 @@ SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- [ICornerReliefFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerReliefFeatureData.html)
+See the examples.

@@ -16,7 +16,7 @@ Obsolete. Superseded by IEnumDocuments2::Next.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out ModelDoc Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out ModelDoc Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

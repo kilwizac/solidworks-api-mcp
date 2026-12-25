@@ -51,7 +51,7 @@ retval[4] = triangle count
 
 ## Examples
 
-- [IEnvironment](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEnvironment.html)
+See the examples.
 
 ## See Also
 

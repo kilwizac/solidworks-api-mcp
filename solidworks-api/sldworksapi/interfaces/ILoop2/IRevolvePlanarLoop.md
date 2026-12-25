@@ -16,7 +16,7 @@ Creates a body by revolving a planar loop around an axis.
 ## Signature
 
 ```csharp
-Body2 IRevolvePlanarLoop(System.Double X, System.Double Y, System.Double Z, System.Double Axisx, System.Double Axisy, System.Double Axisz, System.Double RevAngle, out Face2 StopFacesOut)
+Body2 IRevolvePlanarLoop(System.Double X, System.Double Y, System.Double Z, System.Double Axisx, System.Double Axisy, System.Double Axisz, System.Double RevAngle, ref Face2 StopFacesOut)
 ```
 
 ## Parameters

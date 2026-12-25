@@ -26,9 +26,8 @@ void ISetXAxisEntities(System.Int32 Count, ref System.Object EntArray)
 
   - in-process, unmanaged C++: Pointer to an an array of entities for the x axis
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

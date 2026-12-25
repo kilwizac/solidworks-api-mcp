@@ -32,10 +32,6 @@ This property is valid only for symmetric constant radius fillets and symmetric 
 
 SOLIDWORKS 2001Plus SP0 and later
 
-## Examples
-
-- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)
-
 ## See Also
 
 - `ISimpleFilletFeatureData2.GetRadius`

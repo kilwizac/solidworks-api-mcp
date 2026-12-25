@@ -25,9 +25,8 @@ System.Object GetPolyLinesAndCurves(System.Int16 CrossHatchOption)
 
   - 0 = include crosshatch lines
 
-  1 = exclude crosshatch lines
-
-  2 = include only crosshatch lines
+  - 1 = exclude crosshatch lines
+  - 2 = include only crosshatch lines
 
 ## Return Value
 

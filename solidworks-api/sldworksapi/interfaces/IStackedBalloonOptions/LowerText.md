@@ -31,7 +31,3 @@ This property is valid only when IStackedBalloonOptions::Style is set to swBallo
 ## Availability
 
 SOLIDWORKS 2012 SP0 and later
-
-## Examples
-
-- [IStackedBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IStackedBalloonOptions.html)

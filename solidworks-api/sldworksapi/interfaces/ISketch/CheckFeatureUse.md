@@ -16,7 +16,7 @@ Checks to see if this sketch is valid for use in creating a specified feature.
 ## Signature
 
 ```csharp
-System.Int32 CheckFeatureUse(System.Int32 FeatureType, out System.Int32 OpenCount, out System.Int32 ClosedCount)
+System.Int32 CheckFeatureUse(System.Int32 FeatureType, ref System.Int32 OpenCount, ref System.Int32 ClosedCount)
 ```
 
 ## Parameters

@@ -5,10 +5,11 @@ import { fileURLToPath } from "node:url";
 import { isObsolete } from "../server/obsolete";
 import { getString } from "../server/util";
 import guideTopics from "./convert/guide_topics.json" with { type: "json" };
+import refParameters from "./convert/ref_parameters.json" with { type: "json" };
 import { describeFromTable, readEnumEntry } from "./convert/enums";
 import { cleanText, parse, toMarkdown } from "./convert/prose";
 import { idFromHref, readReferenceTopic, type ReferenceTopic } from "./convert/topic";
-import { normalizeLink, REFERENCE_DOCSETS, type Topic } from "./fetch_help";
+import { normalizeLink, REFERENCE_DOCSETS, SETTINGS_PAGE, type Topic } from "./fetch_help";
 
 /**
  * Turns the pages fetch_help.ts downloaded into the corpus the server reads:
@@ -22,6 +23,8 @@ import { normalizeLink, REFERENCE_DOCSETS, type Topic } from "./fetch_help";
 const HELP_SITE = "https://help.solidworks.com";
 const GUIDE_FOLDER = "sldworksapiprogguide";
 const RELEASE_NOTES = "sldworksapi/ReleaseNotes-sldworksapi.html";
+/** How many settings pages the description of an enum member names. */
+const MAX_SETTING_PAGES = 3;
 const FUNCTIONAL_CATEGORIES = "sldworksapi/FunctionalCategories-sldworksapi.html";
 
 /** Folder on the site -> docset in the corpus. */
@@ -104,6 +107,13 @@ const CATEGORY_BY_HEADING: ReadonlyArray<readonly [RegExp, string[]]> = [
   [/user-?\s?interface/i, ["ui"]],
 ];
 
+/** The options a settings page is about, by their label in the dialog and by enum member. */
+function settingNames(body: string): string {
+  const labels = Array.from(body.matchAll(/^\| ([^|]+) \|/gm), ([, label = ""]) => label.replace(/-{3,}/g, ""));
+  const members = Array.from(body.matchAll(/_e\s*\.\s*sw(\w+)/g), ([, member = ""]) => member);
+  return cleanText([...new Set([...labels, ...members])].join(" "));
+}
+
 function fence(code: string, language: string): string {
   return `\`\`\`${language}\n${code}\n\`\`\``;
 }
@@ -126,6 +136,8 @@ export class CorpusWriter {
   private readonly categories = new Map<string, string[]>();
   private readonly introduced = new Map<string, string>();
   private readonly guideTitles = new Map<string, string>();
+  /** `swuserpreferencetoggle_e.swfoo` -> titles of the settings pages that use it. */
+  private readonly settings = new Map<string, Set<string>>();
 
   constructor(
     private readonly release: string,
@@ -154,6 +166,7 @@ export class CorpusWriter {
     this.readReleaseNotes();
     const guides = this.guidePages();
     guides.forEach(({ page, title }) => this.guideTitles.set(page.toLowerCase(), title));
+    this.readSettings(guides);
 
     for (const [folder, found] of pages) {
       found.forEach((page) => this.reference(folder, page));
@@ -190,12 +203,22 @@ export class CorpusWriter {
     const others = this.pagesIn(GUIDE_FOLDER)
       .filter((page) => !listed.has(page.toLowerCase()))
       .map((page) => ({ page, title: cleanText(this.topic(page)?.title ?? "") }));
+    const taken = new Set<string>();
+    const settings = this.pagesIn("swconst")
+      .filter((page) => SETTINGS_PAGE.test(page))
+      .map((page) => {
+        // "ools > Evaluate": one title lost its first letter.
+        const title = cleanText(this.topic(page)?.title ?? "").replace(/<\/?\w+>/g, "").replace(/^ools\b/, "Tools");
+        const isTaken = taken.has(title);
+        taken.add(title);
+        return { page, title: isTaken ? `${title} (${path.posix.basename(page).replace(/\.html?$/, "")})` : title };
+      });
     const notes = [RELEASE_NOTES, ...this.pagesIn("releases")].map((page) => ({
       page,
       title: `Release Notes ${/\d{4}$/.exec(page)?.[0] ?? this.release}`,
     }));
     const titles = new Set<string>();
-    return [...known, ...others, { page: FUNCTIONAL_CATEGORIES, title: "Functional Categories" }, ...notes].filter(
+    return [...known, ...others, ...settings, { page: FUNCTIONAL_CATEGORIES, title: "Functional Categories" }, ...notes].filter(
       ({ page, title }) => {
         const isNew = title !== "" && !titles.has(title.toLowerCase()) && this.topic(page) !== undefined;
         titles.add(title.toLowerCase());
@@ -300,6 +323,9 @@ export class CorpusWriter {
       return; // Published twice, in other capitals: one name to COM, and one file on Windows.
     }
     const read = readReferenceTopic(topic);
+    for (const name of (refParameters as Record<string, string[]>)[id] ?? []) {
+      read.signature = read.signature.replace(new RegExp(`\\bout (?=\\S+ ${name}[,)])`), "ref ");
+    }
     if (!read.description && !id.includes(".") && this.known(`I${id}`)) {
       return; // The class behind an interface, with nothing to say.
     }
@@ -312,10 +338,38 @@ export class CorpusWriter {
     }
   }
 
-  private examples(read: ReferenceTopic): { list: string; entries: Array<{ title: string; href: string }> } {
-    const entries = read.examples.filter(({ href }) => /^[^/:#]+\.html?$/i.test(href));
+  /** Example code stays on the help site: the pages link to it, also where it is on the member's own page. */
+  private examples(docset: string, id: string, read: ReferenceTopic): { list: string; entries: Array<{ title: string; href: string }> } {
+    // Some links lead to a reference page instead of an example.
+    const entries = read.examples.filter(({ href }) => /^[^/:#~]+\.html?$/i.test(href));
     const base = `${HELP_SITE}/${this.release}/english/api/sldworksapi/`;
-    return { entries, list: entries.map(({ title, href }) => `- [${title}](${base}${encodeURI(href)})`).join("\n") };
+    if (read.hasInlineExample && docset === "sldworksapi") {
+      const page = `SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.${id.replace(".", "~")}.html`;
+      entries.push({ title: `Example on the help page of ${id}`, href: page });
+    }
+    const list = entries.map(({ title, href }) => `- [${title}](${base}${encodeURI(href)})`).join("\n");
+    return { entries, list: [read.exampleNotes, list].filter(Boolean).join("\n\n") };
+  }
+
+  /** The settings pages tell which enum member stands for which option; the enum pages only refer to them. */
+  private readSettings(guides: ReadonlyArray<{ page: string; title: string }>): void {
+    for (const { page, title } of guides.filter((guide) => SETTINGS_PAGE.test(guide.page))) {
+      const text = parse(this.topic(page)?.html ?? "")("body").text();
+      for (const [, name = "", member = ""] of text.matchAll(/\b(sw\w+_e)\s*\.\s*(sw\w+)/g)) {
+        const key = `${name}.${member}`.toLowerCase();
+        this.settings.set(key, new Set([...(this.settings.get(key) ?? []), title]));
+      }
+    }
+  }
+
+  /** "See System Options and Document Properties." -> the page of that member's setting. */
+  private settingOf(id: string, member: string, description: string): string {
+    const pages = [...(this.settings.get(`${id}.${member}`.toLowerCase()) ?? [])];
+    if (pages.length === 0 || !/^See System Options and Document Properties\.*$/.test(description)) {
+      return description;
+    }
+    const more = pages.length > MAX_SETTING_PAGES ? ` and ${pages.length - MAX_SETTING_PAGES} more` : "";
+    return `See ${pages.slice(0, MAX_SETTING_PAGES).map((title) => `"${title}"`).join(", ")}${more}.`;
   }
 
   private related(read: ReferenceTopic, self: string): string[] {
@@ -329,7 +383,7 @@ export class CorpusWriter {
     const since = read.since || this.introduced.get(id) || "";
     const categories = this.categoriesOf(owner, name);
     const related = this.related(read, id);
-    const examples = this.examples(read);
+    const examples = this.examples(docset, id, read);
     const summary = cleanText(read.description);
     const frontmatter = {
       type,
@@ -397,8 +451,8 @@ export class CorpusWriter {
     const since = read.since || this.introduced.get(id) || "";
     const categories = this.categoriesOf(id);
     const related = this.related(read, id);
-    const examples = this.examples(read);
-    const accessors = [...new Set(read.accessors.flatMap((entry) => this.known(entry) ?? []))].filter((entry) => entry !== id);
+    const examples = this.examples(docset, id, read);
+    const accessors = [...new Set(read.accessors.flatMap((names) => names.map((name) => this.known(name)).find(Boolean) ?? []))].filter((entry) => entry !== id);
     const summary = cleanText(read.description);
     const frontmatter = {
       type,
@@ -449,7 +503,7 @@ export class CorpusWriter {
     const values = describeFromTable(
       read.values.map(({ member, description }) => readEnumEntry(id, member, description)),
       read.remarks,
-    );
+    ).map((entry) => ({ ...entry, description: this.settingOf(id, entry.member, entry.description) }));
     const summary = cleanText(read.description);
     const related = this.related(read, id);
     const frontmatter = { type: "enum", name: id, docset, member_count: values.length, categories: ["constants"] };
@@ -488,6 +542,7 @@ export class CorpusWriter {
     const $ = parse(topic.html);
     const isNotes = page === RELEASE_NOTES || page.startsWith("releases/");
     const isGuide = page.startsWith(`${GUIDE_FOLDER}/`);
+    const isSetting = SETTINGS_PAGE.test(page);
     const folder = isNotes ? "sldworksapi" : path.posix.dirname(page);
     $("#pagetop, #hsglossaryitembox").remove();
     // Pages repeat the name of the help and their own title on top.
@@ -498,7 +553,7 @@ export class CorpusWriter {
     }
     const body = blocks
       .join("\n\n")
-      .replace(/^(?:Back to top|Glossary Item Box)\.?$/gim, "")
+      .replace(/^ *(?:Back to top|Glossary Item Box)\.?$/gim, "")
       .replace(/^[.,;:]$/gm, "")
       .replace(/^### (Service Pack|New|Obsolete|Changed|End of)?/gm, (_heading, word?: string) =>
         isNotes ? `${word === "Service Pack" ? "##" : word ? "###" : "####"} ${word ?? ""}` : `## ${word ?? ""}`,
@@ -513,13 +568,15 @@ export class CorpusWriter {
     const related = [
       ...new Set(links.flatMap((href) => this.guideTitles.get((normalizeLink(folder, href) ?? "").toLowerCase()) ?? [])),
     ].filter((other) => other !== title);
-    const docset = isGuide ? "progguide" : "sldworksapi";
-    const slug = (isGuide ? path.posix.basename(page).replace(/\.html?$/, "") : title)
+    const docset = isGuide ? "progguide" : isSetting ? "swconst" : "sldworksapi";
+    const slug = (isGuide || isSetting ? path.posix.basename(page).replace(/\.html?$/, "") : title)
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-|-$/g, "");
     const headings = Array.from(body.matchAll(/^## (.+)$/gm), ([, heading = ""]) => heading);
-    const summary = isNotes
+    const summary = isSetting
+      ? `Which enum members and methods get and set the options under ${title}.`
+      : isNotes
       ? `What each service pack of SOLIDWORKS ${/\d{4}/.exec(title)?.[0] ?? ""} added to the API and made obsolete.`
       : (body.split("\n\n").find((block) => /^[A-Z]/.test(block) && !block.startsWith("NOTE")) ?? "").replace(/\s+/g, " ").slice(0, 300);
     const year = isNotes ? (/\d{4}/.exec(title)?.[0] ?? this.release) : this.release;
@@ -539,6 +596,7 @@ export class CorpusWriter {
       summary,
       docset,
       keywords: keywordsFrom(title, ...headings, ...(isNotes ? ["what's new", "changes", "version"] : [])),
+      ...(isSetting ? { details: settingNames(body) } : {}),
       categories: ["documents"],
       parameters: [],
       returns: "",

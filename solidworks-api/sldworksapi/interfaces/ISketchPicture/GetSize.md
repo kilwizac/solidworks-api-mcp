@@ -16,7 +16,7 @@ Gets the size of the picture on the sketch.
 ## Signature
 
 ```csharp
-void GetSize(out System.Double Width, out System.Double Height)
+void GetSize(ref System.Double Width, ref System.Double Height)
 ```
 
 ## Parameters
@@ -30,7 +30,7 @@ SOLIDWORKS 2008 SP0 and later
 
 ## Examples
 
-- [ISketchPicture](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPicture.html)
+See the examples.
 
 ## See Also
 

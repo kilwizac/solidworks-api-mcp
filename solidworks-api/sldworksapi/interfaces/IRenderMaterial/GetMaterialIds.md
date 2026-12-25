@@ -28,10 +28,6 @@ void GetMaterialIds(out System.Int32 PWMaterialId1, out System.Int32 PWMaterialI
 
 SOLIDWORKS 2011 SP0 and later
 
-## Examples
-
-- [IRenderMaterial](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRenderMaterial.html)
-
 ## See Also
 
 - `IModelDocExtension.DeleteDisplayStateSpecificRenderMaterial`

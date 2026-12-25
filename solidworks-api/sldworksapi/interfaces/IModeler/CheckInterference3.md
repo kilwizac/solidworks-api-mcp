@@ -16,7 +16,7 @@ Checks for interferences among the specified bodies in a part.
 ## Signature
 
 ```csharp
-System.Boolean CheckInterference3(System.Object TargetBodies, System.Object ToolBodies, System.Int32 Options, out System.Object Body1InterferedFaceArray, out System.Object Body2InterferedFaceArray, out System.Object IntersectedBodyArray)
+System.Boolean CheckInterference3(System.Object TargetBodies, System.Object ToolBodies, System.Int32 Options, ref System.Object Body1InterferedFaceArray, ref System.Object Body2InterferedFaceArray, ref System.Object IntersectedBodyArray)
 ```
 
 ## Parameters

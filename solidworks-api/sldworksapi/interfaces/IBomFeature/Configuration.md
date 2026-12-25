@@ -36,6 +36,5 @@ SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- [IBomFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBomFeature.html)
 - [Insert BOM Table and BOM Balloon (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_BOM_Table_and_BOM_Balloon_Example_VBNET.htm)
 - [Insert BOM Table and BOM Balloon (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_BOM_Table_and_BOM_Balloon_Example_VB.htm)

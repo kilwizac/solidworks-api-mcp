@@ -39,7 +39,3 @@ NOTE: If uniform scaling is disabled, then use these properties to get or set th
 ## Availability
 
 SOLIDWORKS 2003 SP2 and later
-
-## Examples
-
-- [IScaleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IScaleFeatureData.html)

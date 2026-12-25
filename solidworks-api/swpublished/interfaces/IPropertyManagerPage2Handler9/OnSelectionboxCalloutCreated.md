@@ -37,7 +37,7 @@ SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- [IPropertyManagerPage2Handler9](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.IPropertyManagerPage2Handler9.html)
+See the examples.
 
 ## See Also
 

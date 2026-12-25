@@ -22,7 +22,7 @@
    "description": "Size of the array"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array containing groups of 3 or 4 values (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array containing groups of 3 or 4 values (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The array contains groups of three, the Red, Green, Blue (RGB) components of pixel color, and optionally, a fourth value that indicates the transparency of the pixel, which can be a value from 0 (transparent) to 255 (opaque).\n\nBefore calling this method, call ISketchPicture::GetPixelmapSize to get the value of Count.\n\nTo determine the format of the data, you need the information returned by ISketchPicture::GetPixelmapSize:\n\nNumber of items per pixel = size / (rows * columns)\n\nEach group of three or four goes across each pixel in a row of the bitmap. The next row follows in the array.\n\nThis raw data does not include translation, scaling, rotation, and flipping. SOLIDWORKS Design applies these properties to the raw bitmap data to draw it in the sketch.",
  "examples": [],
  "related": [

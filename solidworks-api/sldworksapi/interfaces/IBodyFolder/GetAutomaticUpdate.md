@@ -36,4 +36,4 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [IBodyFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBodyFolder.html)
+See the examples.

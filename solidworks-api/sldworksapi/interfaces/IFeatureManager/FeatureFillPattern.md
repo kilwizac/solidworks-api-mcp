@@ -42,27 +42,31 @@ Feature FeatureFillPattern(System.Int32 PatternLayoutType, System.Int32 LayoutSp
 
   Diameter of the circle-cut seed instance; valid only if both are true:
 
-  FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut CreateSeedCutType = swCreateSeedCutType_e.swCreateSeedCutCircle
+  - FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut
+  - CreateSeedCutType = swCreateSeedCutType_e.swCreateSeedCutCircle
 - `Dimension` (System.Double):
 
   Length of the side of a diamond-cut or square-cut seed instance; valid only if both are true:
 
-  FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut CreateSeedCutType is set to one of the following:
-    - swCreateSeedCutType_e.swCreateSeedCutDiamond
-    - swCreateSeedCutType_e.swCreateSeedCutSquare
+  - FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut
+  - CreateSeedCutType is set to one of the following:
+      - swCreateSeedCutType_e.swCreateSeedCutDiamond
+      - swCreateSeedCutType_e.swCreateSeedCutSquare
 - `Rotation` (System.Double):
 
   Counterclockwise rotation of the seed instance; valid only if both are true:
 
-  FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut CreateSeedCutType is set to one of the following:
-    - swCreateSeedCutType_e.swCreateSeedCutDiamond
-    - swCreateSeedCutType_e.swCreateSeedCutPolygon
-    - swCreateSeedCutType_e.swCreateSeedCutSquare
+  - FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut
+  - CreateSeedCutType is set to one of the following:
+      - swCreateSeedCutType_e.swCreateSeedCutDiamond
+      - swCreateSeedCutType_e.swCreateSeedCutPolygon
+      - swCreateSeedCutType_e.swCreateSeedCutSquare
 - `Diagonal` (System.Double):
 
   Length of the diagonal in the diamond-cut seed instance; valid only if both are true:
 
-  FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut CreateSeedCutType = swCreateSeedCutType_e.swCreateSeedCutDiamond
+  - FeaturesToPatternType = swFeaturesToPatternType_e.swFeaturesToPatternCreateSeedCut
+  - CreateSeedCutType = swCreateSeedCutType_e.swCreateSeedCutDiamond
 - `CreateSeedCutPolygonSides` (System.Int32):
 
   Number of sides in the polygon-cut seed instance; valid only if both are true:

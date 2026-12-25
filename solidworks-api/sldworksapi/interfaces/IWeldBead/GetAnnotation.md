@@ -29,7 +29,7 @@ SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- [IWeldBead](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldBead.html)
+See the examples.
 
 ## See Also
 

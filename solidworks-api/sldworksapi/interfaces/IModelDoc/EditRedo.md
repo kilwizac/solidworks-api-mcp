@@ -16,9 +16,9 @@ Obsolete. Superseded by IModelDoc2::EditRedo.
 ## Signature
 
 ```csharp
-void EditRedo(System.uint NSteps)
+void EditRedo(System.UInt32 NSteps)
 ```
 
 ## Parameters
 
-- `NSteps` (System.uint)
+- `NSteps` (System.UInt32)

@@ -36,4 +36,4 @@ SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- [IProjectionCurveFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IProjectionCurveFeatureData.html)
+See the example.

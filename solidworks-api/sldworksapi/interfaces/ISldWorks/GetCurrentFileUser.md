@@ -26,3 +26,7 @@ System.String GetCurrentFileUser(System.String FilePathName)
 ## Availability
 
 SOLIDWORKS 2009 SP0 and later
+
+## Examples
+
+- [Example on the help page of ISldWorks.GetCurrentFileUser](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~GetCurrentFileUser.html)

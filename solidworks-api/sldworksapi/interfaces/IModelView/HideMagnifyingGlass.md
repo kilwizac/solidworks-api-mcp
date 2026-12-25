@@ -23,6 +23,10 @@ void HideMagnifyingGlass()
 
 SOLIDWORKS 2009 SP0 and later
 
+## Examples
+
+- [Example on the help page of IModelView.HideMagnifyingGlass](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelView~HideMagnifyingGlass.html)
+
 ## See Also
 
 - `IModelView.MoveMagnifyingGlass`

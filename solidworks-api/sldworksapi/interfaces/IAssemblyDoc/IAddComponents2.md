@@ -26,24 +26,21 @@ Component2 IAddComponents2(ref System.Int32 Count, ref System.String Names, ref 
 
   - in-process, unmanaged C++: Pointer to an array of strings of component file names
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `Transforms` (System.Double):
 
   - in-process, unmanaged C++: Pointer to an array of doubles of component transforms
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 
 - in-process, unmanaged C++: Pointer to an array of IComponent2
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

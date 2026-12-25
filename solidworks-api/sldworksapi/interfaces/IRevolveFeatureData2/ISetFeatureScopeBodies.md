@@ -26,9 +26,8 @@ void ISetFeatureScopeBodies(System.Int32 Count, ref Body2 BodyArr)
 
   - in-process, unmanaged C++: Pointer to an array of solid bodies of size count
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

@@ -43,6 +43,10 @@ Z-axis: coord(2), coord(5), coord(8)
 
 SOLIDWORKS 2019 SP1 and later
 
+## Examples
+
+- [Example on the help page of IDisplayData.GetTextPlaneAtIndex](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDisplayData~GetTextPlaneAtIndex.html)
+
 ## See Also
 
 - `IAnnotation.GetPlane`

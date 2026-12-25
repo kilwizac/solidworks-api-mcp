@@ -27,16 +27,14 @@ System.Boolean ISetSetbackVertexDistance(System.Int32 Count, Vertex Vtx, ref Edg
 
   - in-process, unmanaged C++: Pointer to an array of edges for this vertex
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `DistArr` (System.Double):
 
   - in-process, unmanaged C++: Pointer to an array of distances
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

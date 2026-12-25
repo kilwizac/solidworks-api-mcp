@@ -37,6 +37,7 @@ SOLIDWORKS 2011 SP0 and later
 - [Pack and Go Part and Linked Equation (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Pack_and_Go_Part_and_Linked_Equation_Example_CSharp.htm)
 - [Pack and Go Part and Linked Equation (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Pack_and_Go_Part_and_Linked_Equation_Example_vbnet.htm)
 - [Pack and Go Part and Linked Equation (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Pack_and_Go_Part_and_Linked_Equation_Example_vb.htm)
+- [Example on the help page of IEquationMgr.LinkToFile](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEquationMgr~LinkToFile.html)
 
 ## See Also
 

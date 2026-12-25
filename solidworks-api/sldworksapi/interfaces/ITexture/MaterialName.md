@@ -46,5 +46,6 @@ SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- [ITexture](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITexture.html)
+See the examples.
+
 - [Remove Textures From Assembly Components (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Remove_Textures_from_Assembly_Components_Example_VB.htm)

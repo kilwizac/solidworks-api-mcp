@@ -40,4 +40,4 @@ SOLIDWORKS 2006 SP0 and later
 
 ## Examples
 
-- [ISwOLEObject](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwOLEObject.html)
+See the examples.

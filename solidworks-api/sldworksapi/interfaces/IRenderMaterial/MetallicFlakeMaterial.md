@@ -24,11 +24,9 @@ System.Int32 MetallicFlakeMaterial {get; set;}
 
 - 0 = Aluminum
 
-1 = Copper
-
-2 = Gold
-
-3 = Silver
+- 1 = Copper
+- 2 = Gold
+- 3 = Silver
 
 ## Availability
 

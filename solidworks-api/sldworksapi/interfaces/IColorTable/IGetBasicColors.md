@@ -27,9 +27,8 @@ System.Int32 IGetBasicColors(System.Int32 ColorCount)
 
 - in-process, unmanaged C++: Pointer to an array of basic colors of size ColorCount
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

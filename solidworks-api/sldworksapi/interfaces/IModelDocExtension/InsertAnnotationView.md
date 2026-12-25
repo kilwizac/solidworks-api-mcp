@@ -34,3 +34,7 @@ Newly inserted annotation view
 ## Availability
 
 SOLIDWORKS 2008 SP0 and later
+
+## Examples
+
+- [Example on the help page of IModelDocExtension.InsertAnnotationView](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~InsertAnnotationView.html)

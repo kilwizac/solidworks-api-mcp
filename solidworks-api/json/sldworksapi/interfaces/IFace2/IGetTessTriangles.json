@@ -22,7 +22,7 @@
    "description": "True prohibits conversion to user units from system units, false does not"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to array of floats (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to array of floats (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "These triangles are intended for graphics display purposes and do not represent a tessellation that can be used, for example, by a machining application. If you need the kind of accuracy associated with a machining product, traverse the body faces and extract the topology and geometry data to create your own faceting.\n\nThe format of the returned data is:\n\nfloat x, y, z - First point in meters\n\nfloat x, y, z - Second point in meters\n\nfloat x, y, z - Third point in meters\n\nwhere this data repeats itself for each of the triangles on this face.\n\nThe total size of the data is [ 9 x sizeof(float) x (number of triangles) ].",
  "examples": [],
  "related": [

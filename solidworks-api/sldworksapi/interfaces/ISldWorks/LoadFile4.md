@@ -16,7 +16,7 @@ Loads a third-party native CAD file into a new SOLIDWORKS document using 3D Inte
 ## Signature
 
 ```csharp
-ModelDoc2 LoadFile4(System.String FileName, System.String ArgString, System.Object ImportData, out System.Int32 Errors)
+ModelDoc2 LoadFile4(System.String FileName, System.String ArgString, System.Object ImportData, ref System.Int32 Errors)
 ```
 
 ## Parameters

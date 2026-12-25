@@ -45,4 +45,4 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [ISurfaceFlattenFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceFlattenFeatureData.html)
+See the examples.

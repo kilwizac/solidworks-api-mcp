@@ -16,7 +16,7 @@ Gets the origin of the picture on the sketch.
 ## Signature
 
 ```csharp
-void GetOrigin(out System.Double X, out System.Double Y)
+void GetOrigin(ref System.Double X, ref System.Double Y)
 ```
 
 ## Parameters

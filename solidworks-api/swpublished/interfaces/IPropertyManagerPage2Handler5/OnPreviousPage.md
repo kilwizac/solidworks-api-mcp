@@ -4,7 +4,7 @@ interface: IPropertyManagerPage2Handler5
 member: OnPreviousPage
 returns: System.Boolean
 docset: swpublished
-deprecated: false
+deprecated: true
 since_version: 2008 SP0
 categories: [documents]
 ---

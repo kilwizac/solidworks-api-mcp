@@ -26,9 +26,8 @@ System.Int32 DeSelect2(System.Object AtIndex, System.Int32 Mark)
 
   - -1 = All selections regardless of marks
 
-  0 = only the selections without marks
-
-  Any other value = Value that was used to mark and select an object
+  - 0 = only the selections without marks
+  - Any other value = Value that was used to mark and select an object
 
 ## Return Value
 

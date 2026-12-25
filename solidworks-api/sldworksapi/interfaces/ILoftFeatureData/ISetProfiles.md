@@ -26,9 +26,8 @@ void ISetProfiles(System.Int16 Count, ref System.Object PDisp)
 
   - in-process, unmanaged C++: Pointer to an array of profiles of size Count
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

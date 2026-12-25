@@ -34,10 +34,6 @@ The length of the weld is the distance from ICosmeticWeldBeadFeatureData::FromTo
 
 SOLIDWORKS 2013 SP0 and later
 
-## Examples
-
-- [ICosmeticWeldBeadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFeatureData.html)
-
 ## See Also
 
 - `ICosmeticWeldBeadFeatureData.FromToReverse`

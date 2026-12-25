@@ -26,7 +26,3 @@ Array of reference edges
 ## Availability
 
 SOLIDWORKS 2016 SP2 and later
-
-## Examples
-
-- [ICosmeticWeldBeadFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFeatureData.html)

@@ -1,6 +1,6 @@
 import { currentReplacements, isObsolete } from "./obsolete";
 import type { EnumMemberIndex, ExampleEntry, SearchDocument, SearchResult } from "./types";
-import { LruCache, asStringList, cacheKey, getString } from "./util";
+import { LruCache, asStringList, cacheKey, eventOf, getString } from "./util";
 
 /**
  * Relevance engine for the API corpus: a field-weighted BM25 ranking over
@@ -61,6 +61,9 @@ const EXACT_QUALIFIED_BONUS = 25;
 const OBSOLETE_FACTOR = 0.5;
 /** Score multiplier for `IGetFaces` next to `GetFaces`: the same thing for unmanaged C++. */
 const TWIN_FACTOR = 0.7;
+/** Score multiplier for the pages on system options and document properties, which mention nearly everything. */
+const SETTINGS_FACTOR = 0.6;
+const SETTINGS_QUERY_RE = /\b(?:options?|settings?|preferences?|document propert(?:y|ies))\b/i;
 /** Share of an obsolete member's score that its current replacement gets at least. */
 const REPLACEMENT_FACTOR = 0.85;
 const RESULT_CACHE_SIZE = 256;
@@ -114,7 +117,10 @@ const EVERYDAY_WORDS: ReadonlyMap<string, readonly string[]> = new Map([
   ["screenshot", ["bitmap", "bmp"]],
   ["traverse", ["next", "first"]],
   ["iterate", ["next", "first"]],
+  ["loop", ["next", "first"]],
   ["switch", ["activate", "show"]],
+  ["apply", ["set"]],
+  ["quit", ["exit"]],
   ["bom", ["bill", "materials"]],
   ["stp", ["step"]],
   ["igs", ["iges"]],
@@ -356,6 +362,8 @@ export class SearchEngine {
   private readonly docsets: string[];
   private readonly types: string[];
   private readonly interfacesLower: string[];
+  /** For event handlers, the interface whose objects raise the event. */
+  private readonly sourcesLower = new Map<number, string>();
   private readonly categorySets: Array<ReadonlySet<string>>;
   private readonly obsolete: Uint8Array;
   private readonly byName = new Map<string, number[]>();
@@ -441,6 +449,12 @@ export class SearchEngine {
       contentLengths[index] = length;
       totalLength += length;
 
+      const raised = this.types[index] === "event" ? eventOf(title) : undefined;
+      if (raised) {
+        this.sourcesLower.set(index, raised.source.toLowerCase());
+        pushIndexed(this.byName, normalizeName(raised.event), index);
+        pushIndexed(this.byQualifiedName, normalizeName(raised.source + raised.event), index);
+      }
       const nameKey = normalizeName(title);
       if (nameKey) {
         pushIndexed(this.byName, nameKey, index);
@@ -585,11 +599,13 @@ export class SearchEngine {
 
     // Reward documents that cover more of the query; demote superseded members.
     const groupCount = groups.length;
+    const settingsFactor = SETTINGS_QUERY_RE.test(query) ? 1 : SETTINGS_FACTOR;
     const finalScores = new Map<number, number>();
     for (const doc of touched) {
       const coverage = (matched[doc] as number) / groupCount;
       const currency = this.obsolete[doc] === 1 ? OBSOLETE_FACTOR : 1;
-      const usage = this.usage[doc] as number;
+      const isSettings = this.types[doc] === "pattern" && this.docsets[doc] === "swconst";
+      const usage = isSettings ? settingsFactor : (this.usage[doc] as number);
       finalScores.set(doc, (scores[doc] as number) * (0.5 + 0.5 * coverage) * currency * usage);
     }
 
@@ -735,7 +751,10 @@ export class SearchEngine {
       }
     }
     if (words.length === 2) {
-      boost(this.byQualifiedName.get(normalizeName(words.join(""))), EXACT_QUALIFIED_BONUS);
+      const key = normalizeName(words.join(""));
+      // "PartDoc FileSaveNotify" leaves out the I; in "sketch name" the words are just words.
+      const areNames = words.every((word) => (word.match(PART_RE)?.length ?? 0) > 1);
+      boost(this.byQualifiedName.get(areNames && !this.byQualifiedName.has(key) ? `i${key}` : key), EXACT_QUALIFIED_BONUS);
     }
     // Interface-qualified member names such as `IModelDocExtension.SelectByID2`.
     const dotted = query.trim().match(/^([A-Za-z0-9_]+)\s*(?:\.|::)\s*([A-Za-z0-9_]+)$/);
@@ -832,7 +851,7 @@ export class SearchEngine {
       if (docType && this.types[index] !== docType) {
         continue;
       }
-      if (interfaceName && this.interfacesLower[index] !== interfaceName) {
+      if (interfaceName && this.interfacesLower[index] !== interfaceName && this.sourcesLower.get(index) !== interfaceName) {
         continue;
       }
       const docCategories = this.categorySets[index] as ReadonlySet<string>;

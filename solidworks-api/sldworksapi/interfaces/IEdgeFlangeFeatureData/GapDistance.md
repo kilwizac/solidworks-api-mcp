@@ -30,4 +30,4 @@ SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- [IEdgeFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdgeFlangeFeatureData.html)
+See the examples.

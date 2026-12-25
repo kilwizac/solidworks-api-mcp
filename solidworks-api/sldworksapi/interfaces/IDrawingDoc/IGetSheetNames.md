@@ -16,7 +16,7 @@ Gets a list of the names of the drawing sheets in this drawing.
 ## Signature
 
 ```csharp
-System.String IGetSheetNames(out System.Int32 Count)
+System.String IGetSheetNames(ref System.Int32 Count)
 ```
 
 ## Parameters
@@ -27,9 +27,8 @@ System.String IGetSheetNames(out System.Int32 Count)
 
 - in-process, unmanaged C++: Pointer to an array containing the names of the drawing sheets in this drawing of size Count
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

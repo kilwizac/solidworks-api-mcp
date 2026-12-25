@@ -45,4 +45,4 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [IFeatureManager::AddSMNormalCutType](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~AddSMNormalCutType.html)
+See the example.

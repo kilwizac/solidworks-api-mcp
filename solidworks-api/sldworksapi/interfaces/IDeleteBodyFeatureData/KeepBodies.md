@@ -34,4 +34,4 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [IDeleteBodyFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDeleteBodyFeatureData.html)
+See the examples.

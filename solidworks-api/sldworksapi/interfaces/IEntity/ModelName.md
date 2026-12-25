@@ -23,3 +23,7 @@ System.String ModelName {get; set;}
 ## Return Value
 
 Standard Parasolid name attribute
+
+## Examples
+
+- [Example on the help page of IEntity.ModelName](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEntity~ModelName.html)

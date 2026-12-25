@@ -27,3 +27,7 @@ First response user control as defined by swUserNotificationResponseType_e
 ## Availability
 
 SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+See the examples.

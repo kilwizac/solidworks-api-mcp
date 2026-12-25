@@ -16,7 +16,7 @@ Adds the specified long value to a Variant SafeArray of long values.
 ## Signature
 
 ```csharp
-void PutLong(out System.Object VariantArray, System.Int32 Index, System.Int32 Value)
+void PutLong(ref System.Object VariantArray, System.Int32 Index, System.Int32 Value)
 ```
 
 ## Parameters

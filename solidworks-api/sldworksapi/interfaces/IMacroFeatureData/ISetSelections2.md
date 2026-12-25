@@ -26,23 +26,20 @@ void ISetSelections2(System.Int32 SelCount, ref System.Object Objects, ref Syste
 
   - in-process, unmanaged C++: Pointer to an array of objects as defined in swSelectType_e of size SelCount
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `SelMarks` (System.Int32):
 
   - in-process, unmanaged C++: Pointer to an array of marks (integers or longs) of size SelCount
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `DrViews` (View):
 
   - in-process, unmanaged C++: Pointer to an array of drawing views of size selCount
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

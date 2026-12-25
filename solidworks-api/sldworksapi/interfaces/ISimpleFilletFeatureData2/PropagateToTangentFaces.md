@@ -27,7 +27,3 @@ True if simple fillet feature should extend fillet to all faces tangent to the s
 ## Availability
 
 SOLIDWORKS 2001Plus SP0 and later
-
-## Examples
-
-- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)

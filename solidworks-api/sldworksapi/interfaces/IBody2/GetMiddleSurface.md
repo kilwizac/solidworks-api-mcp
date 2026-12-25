@@ -16,7 +16,7 @@ Inserts a midsurface in a body.
 ## Signature
 
 ```csharp
-System.Int32 GetMiddleSurface(System.Double PlacementPercentage, out System.Object Face1List, out System.Object Face2List, out System.Object Thickness, out System.Object MiddleSurfaceBody)
+System.Int32 GetMiddleSurface(System.Double PlacementPercentage, ref System.Object Face1List, ref System.Object Face2List, ref System.Object Thickness, ref System.Object MiddleSurfaceBody)
 ```
 
 ## Parameters

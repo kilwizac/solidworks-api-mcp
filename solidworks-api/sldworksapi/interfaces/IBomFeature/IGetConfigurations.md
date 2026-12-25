@@ -16,7 +16,7 @@ Gets the configurations available to this BOM table or used in this BOM table.
 ## Signature
 
 ```csharp
-System.String IGetConfigurations(System.Boolean OnlyVisible, System.Int32 Count, out System.Boolean Visible)
+System.String IGetConfigurations(System.Boolean OnlyVisible, System.Int32 Count, ref System.Boolean Visible)
 ```
 
 ## Parameters
@@ -32,9 +32,8 @@ System.String IGetConfigurations(System.Boolean OnlyVisible, System.Int32 Count,
 
 - in-process, unmanaged C++: Pointer to an array of strings of the names of the configurations
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

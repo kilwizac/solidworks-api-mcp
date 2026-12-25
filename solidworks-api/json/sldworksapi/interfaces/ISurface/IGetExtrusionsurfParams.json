@@ -15,7 +15,7 @@
  "description": "Gets the parameters for the extrusion surface.",
  "signature": "System.Double IGetExtrusionsurfParams()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles giving extrusion surface parameters\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles giving extrusion surface parameters\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "An extrusion surface is constructed by extruding a profile curve (line or arc or b-spline) along a direction vector. You can retrieve the profile curve for the extrusion using ISurface::GetProfileCurve or ISurface::IGetProfileCurve.\n\nThree doubles of parameters returned, DirectionVector[3], which is the direction vector along which the profile curve is extruded.",
  "examples": [],
  "related": [

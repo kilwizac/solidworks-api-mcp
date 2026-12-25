@@ -16,7 +16,7 @@ Gets the number of splines in the sketch block definition and the size of array 
 ## Signature
 
 ```csharp
-System.Int32 GetSplineParamsCount(out System.Int32 ArraySize)
+System.Int32 GetSplineParamsCount(ref System.Int32 ArraySize)
 ```
 
 ## Parameters

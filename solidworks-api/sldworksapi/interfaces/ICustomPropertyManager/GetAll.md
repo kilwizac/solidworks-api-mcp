@@ -16,7 +16,7 @@ Obsolete. Superseded by ICustomPropertyManager::GetAll2.
 ## Signature
 
 ```csharp
-System.Int32 GetAll(out System.Object PropNames, out System.Object PropTypes, out System.Object PropValues)
+System.Int32 GetAll(ref System.Object PropNames, ref System.Object PropTypes, ref System.Object PropValues)
 ```
 
 ## Parameters

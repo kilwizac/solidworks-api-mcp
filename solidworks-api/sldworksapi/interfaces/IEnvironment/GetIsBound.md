@@ -42,4 +42,4 @@ SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- [IEnvironment](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEnvironment.html)
+See the examples.

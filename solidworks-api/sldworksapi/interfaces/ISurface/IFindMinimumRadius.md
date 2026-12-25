@@ -16,7 +16,7 @@ Gets the minimum radius of curvature for the selected surface.
 ## Signature
 
 ```csharp
-System.Boolean IFindMinimumRadius(ref System.Double UBound, ref System.Double VBound, out System.Int32 NumOfRadius, out System.Object Radius, out System.Object Location, out System.Object UVParameter)
+System.Boolean IFindMinimumRadius(ref System.Double UBound, ref System.Double VBound, ref System.Int32 NumOfRadius, ref System.Object Radius, ref System.Object Location, ref System.Object UVParameter)
 ```
 
 ## Parameters
@@ -44,6 +44,10 @@ COM returns these data types for these parameters:
 ## Availability
 
 SOLIDWORKS 2009 SP0 and later
+
+## Examples
+
+- [Example on the help page of ISurface.IFindMinimumRadius](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurface~IFindMinimumRadius.html)
 
 ## See Also
 

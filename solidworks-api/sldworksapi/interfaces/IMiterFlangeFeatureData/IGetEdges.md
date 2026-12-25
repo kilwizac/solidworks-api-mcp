@@ -23,9 +23,8 @@ System.Object IGetEdges()
 
 - in-process, unmanaged C++: Pointer to an array of edges used to define the miter flange feature
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

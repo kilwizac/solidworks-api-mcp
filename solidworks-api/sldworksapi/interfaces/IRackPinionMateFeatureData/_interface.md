@@ -39,3 +39,4 @@ SOLIDWORKS 2019 SP0 and later
 ## Examples
 
 - [Create Rack and Pinion Mate (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Rack_and_Pinion_Mate_Example_CSharp.htm)
+- [Example on the help page of IRackPinionMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRackPinionMateFeatureData.html)

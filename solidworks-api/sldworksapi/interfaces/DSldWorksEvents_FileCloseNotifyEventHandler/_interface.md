@@ -31,3 +31,7 @@ If developing a C++ application, use swAppFileCloseNotify to register for this n
 ## Availability
 
 SOLIDWORKS 2012 SP0 and later
+
+## Examples
+
+Contact SOLIDWORKS API Support to obtain Close and Reopen a Drawing Document (VBA, VB.NET, C#).

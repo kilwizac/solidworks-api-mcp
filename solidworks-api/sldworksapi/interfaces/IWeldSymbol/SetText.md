@@ -62,4 +62,4 @@ SOLIDWORKS 1999 and later
 
 ## Examples
 
-- [IWeldSymbol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol.html)
+See the examples.

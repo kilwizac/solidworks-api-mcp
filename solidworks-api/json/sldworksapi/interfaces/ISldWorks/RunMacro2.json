@@ -45,7 +45,12 @@
  ],
  "returns": "True if macro runs, false if not",
  "remarks": "If you specify swRunMacroUnloadAfterRun for Options, then the macro is unloaded from the VBA IDE after running.\n\nUse the path and filename of the compiled DLL for the FilePathName argument for a .NET macro. By default, the procedure is called Main in a C# macro. Because C# is case sensitive, you must specify Main for ProcedureName in this method.. See Running a C# DLL from VBA in the Example section.\n\nRunning a macro from an add-in application, standalone .exe, or VBA macro is supported. Running a .NET macro from a .NET macro is also supported, but only if both .NET macros were created using the same VSTA version.\n\nSee SOLIDWORKS Macros for details.",
- "examples": [],
+ "examples": [
+  {
+   "title": "Example on the help page of ISldWorks.RunMacro2",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~RunMacro2.html"
+  }
+ ],
  "related": [
   "ISldWorks.GetCurrentMacroPathFolder",
   "ISldWorks.GetCurrentMacroPathName",

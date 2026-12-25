@@ -27,9 +27,8 @@ void IGetEdges(System.Int32 Count, out System.Object Entities, out System.Int32 
 
   - in-process, unmanaged C++: Pointer to an array of flags indicating which side of each edge to create the ruled-surface feature
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

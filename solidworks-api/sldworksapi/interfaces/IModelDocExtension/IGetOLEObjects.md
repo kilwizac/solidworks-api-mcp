@@ -27,9 +27,8 @@ void IGetOLEObjects(System.Int32 Options, System.Int32 OleObjectCount, out SwOLE
 
   - in-process, unmanaged C++: Pointer to an array of the OLE objects
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

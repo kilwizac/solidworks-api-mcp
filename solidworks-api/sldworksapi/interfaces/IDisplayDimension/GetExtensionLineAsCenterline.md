@@ -16,7 +16,7 @@ Gets whether the specified extension line is a centerline.
 ## Signature
 
 ```csharp
-System.Boolean GetExtensionLineAsCenterline(System.Int16 ExtIndex, out System.Boolean Centerline)
+System.Boolean GetExtensionLineAsCenterline(System.Int16 ExtIndex, ref System.Boolean Centerline)
 ```
 
 ## Parameters

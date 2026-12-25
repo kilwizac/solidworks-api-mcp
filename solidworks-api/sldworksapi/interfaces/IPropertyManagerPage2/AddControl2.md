@@ -46,4 +46,4 @@ SOLIDWORKS 2014 SP1 and later
 
 ## Examples
 
-- [IPropertyManagerPage2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPage2.html)
+See the examples.

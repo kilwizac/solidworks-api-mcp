@@ -29,4 +29,4 @@ SOLIDWORKS 2025 SP1 and later
 
 ## Examples
 
-- [ICoordinateSystemElement](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICoordinateSystemElement.html)
+See the examples.

@@ -12,32 +12,7 @@
  "title": "IStructureSystemFolder",
  "description": "Allows access to a structure system folder.",
  "remarks": "This interface accesses the top-level folder of a structure system in the FeatureManager design tree. The structure system folder contains one or more profile group folders. Each profile group folder contains profile references and structure system members.\n\nWhen a structure system is created in the user interface, the Corner Management PropertyManager opens automatically. When structure systems are created using the API, a Corner ManagementX folder is automatically created for each structure system in the FeatureManager design tree.\n\nA structure system and its corner management folder appears similar to the following in the FeatureManager design tree. In parentheses are the APIs that you use to access the corresponding item:\n\n- Structure System1 (IStructureSystemFolder accessors)\n\n- Structure System Grid1\n\n- <ansi inch> <c channel><3 x 5> (1) (IProfileGroupFolder accessors)\n\n- Plane2 (profile reference plane - IProfileGroupFolder::GetPlane)\n\n- Sketch11 (profile sketch - IProfileGroupFolder::GetSketch)\n\n- Member1 (structure system member - IProfileGroupFolder::GetStructureSystemMembers)\n\n- Corner Management1 (ICornerManagementFolder accessors)\n\n- Complex Corner Group1 (ICornerTreatmentGroupFolder accessors)\n\n- Corner5 (ICornerTreatmentFeatureData accessors and then cast to IComplexCornerTreatmentFeatureData)\n\n- more corners...\n\n(Each corner in a complex corner group contains multiple corner members. If you edit a corner to open a Corner Management PropertyManager in the user interface, on the Complex tab are three boxes that list corner members for Trim Tool, Body Trim, and Planar Trim. Use ICornerMember to access these corner members.)\n\n- Two member Corner Group1 (ICornerTreatmentGroupFolder accessors)\n\n- Corner1 (ICornerTreatmentFeatureData accessors and then cast to ITwoMemberCornerTreatmentFeatureData)\n\n- more corners...\n\n(Each corner in a two member corner group contains two corner members, one for Trim Tool, and one for Body Trim. Use ICornerMember to access these corner members.)\n\n- Simple Corner Group1 (ICornerTreatmentGroupFolder accessors)\n\n- Corner9 (ICornerTreatmentFeatureData accessors and then cast to ISimpleCornerTreatmentFeatureData)\n\n- more corners...\n\nTo create a structure system:\n1. Create an IStructureSystemMemberFeatureData object for every primary and secondary structure system member you intend to create.\n2. Create IStructureSystemSplitMember objects as needed. Use IStructureSystemMemberFeatureData::IsSplit to indicate that split members exist.\n3. Create one or more IStructureSystemMemberProfile objects as the number of different profiles is needed.\n4. Cast the IStructureSystemMemberFeatureData objects to IPrimaryStructuralMemberFeatureData objects and ISecondaryStructuralMemberFeatureData objects as needed.\n5. Create specific primary member feature data objects by casting IPrimaryStructuralMemberFeatureData objects to:\n   - IPrimaryMemberFacePlaneIntersectionFeatureData\n   - IPrimaryMemberPathSegmentFeatureData\n   - IPrimaryMemberPointLengthFeatureData\n   - IPrimaryMemberRefPlaneFeatureData\n6. Create specific secondary member feature data objects by casting ISecondaryStructuralMemberFeatureData objects to:\n   - ISecondaryMemberBetweenPointsFeatureData\n   - ISecondaryMemberSupportPlaneFeatureData\n7. Use the methods and properties on the specific primary and secondary member feature data objects to detail the structure system members.\n8. Call IModelDocExtension::CreateStructureSystem(primaryFDArray, secondaryFDArray), where primaryFDArray is an array of primary IStructureSystemMemberFeatureData objects and secondaryFDArray is an array of secondary IStructureSystemMemberFeatureData objects created in step 1.\n\nTo edit a structure system:\n1. Get the structure system folder feature, which is returned by IModelDocExtension::CreateStructureSystem in step 8 above. Then call the accessor of this interface, IFeature::GetSpecificFeature2.\n   (Or call both accessors of this interface.)\n2. Use IStructureSystemFolder::GetProfileGroupFolders to access the profile group folders in a structure system folder.\n3. Use IProfileGroupFolder methods and properties to get the sketch, reference plane, and structure system members in each profile group folder.\n4. Use IStructureSystemMemberFeatureData::StructureSystemMemberType to determine whether a structure system member retrieved in step 3 is a primary or a secondary member.\n5. Call IStructureSystemMemberFeatureData::AccessSelections before editing the selections used to create the structure system. Call IStructureSystemMemberFeatureData::ReleaseSelectionAccess after editing.\n6. Cast IStructureSystemMemberFeatureData objects to their subclass feature data objects (see create steps 5 and 6).\n7. If you need to change a structure member's profile, use IStructureSystemMemberFeatureData::MemberProfile to get the IStructureSystemMemberProfile object for each structure member.\n8. Complete the structure system edit by calling IStructureSystemMemberFeatureData::GetFeature, calling methods and properties on objects retrieved in previous steps as required, and finally calling IFeature::ModifyDefinition.\n\nUse the examples as models to create and edit structure sytems in your own applications.\n\nFor more information, read the SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System topics.",
- "examples": [
-  {
-   "title": "ICornerManagementFolder",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html"
-  },
-  {
-   "title": "IPrimaryMemberFacePlaneIntersectionFeatureData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData.html"
-  },
-  {
-   "title": "IPrimaryMemberPointLengthFeatureData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData.html"
-  },
-  {
-   "title": "IPrimaryMemberPathSegmentFeatureData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPathSegmentFeatureData.html"
-  },
-  {
-   "title": "IPrimaryMemberRefPlaneFeatureData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberRefPlaneFeatureData.html"
-  },
-  {
-   "title": "ISecondaryMemberBetweenPointsFeatureData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html"
-  }
- ],
+ "examples": [],
  "related": [],
  "accessors": [
   "ICircularPatternFeatureData.StructureSystemToPatternArray",

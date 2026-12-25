@@ -17,7 +17,7 @@
  "description": "Gets the normal vector for each of the triangles, which make up the shaded picture tessellation.",
  "signature": "System.Single IGetTessNorms()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array of floats (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of floats (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The total size of the data is:\n\n[ 9 x sizeof(float) x (number of triangles) ].\n\nThe format of the returned data is:\n- float x, y, z first point's unit normal\n- float x, y, z second point's unit normal\n- float x, y, z third point's unit normal\n\nfor the set of triangles for the part.",
  "examples": [],
  "related": [

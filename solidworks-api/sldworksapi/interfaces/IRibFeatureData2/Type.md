@@ -30,4 +30,4 @@ SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- [IRibFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRibFeatureData2.html)
+See the examples.

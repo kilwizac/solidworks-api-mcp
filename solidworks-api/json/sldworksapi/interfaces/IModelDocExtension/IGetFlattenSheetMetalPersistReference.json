@@ -3,7 +3,7 @@
   "type": "method",
   "interface": "IModelDocExtension",
   "member": "IGetFlattenSheetMetalPersistReference",
-  "returns": "System.byte",
+  "returns": "System.Byte",
   "docset": "sldworksapi",
   "deprecated": false,
   "since_version": "2010 SP0",
@@ -14,7 +14,7 @@
  },
  "title": "IModelDocExtension.IGetFlattenSheetMetalPersistReference",
  "description": "Gets a byte array of persistent reference IDs for the specified entity (a face, edge, or vertex) in a flattened sheet metal part.",
- "signature": "System.byte IGetFlattenSheetMetalPersistReference(System.Object DispObj, System.Int32 Count)",
+ "signature": "System.Byte IGetFlattenSheetMetalPersistReference(System.Object DispObj, System.Int32 Count)",
  "parameters": [
   {
    "name": "DispObj",
@@ -27,7 +27,7 @@
    "description": "Number of persistent reference IDs"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to a byte array of persistent reference IDs\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to a byte array of persistent reference IDs\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The sheet metal part must be in the flattened state when this method is called. You can pass the byte array of persistent reference IDs to IModelDocExtension::GetSheetMetalObjectsByPersistReference or IModelDocExtension::IGetSheetMetalObjectsByPersistReference, which gets the objects that correspond to the persistent reference IDs in the folded configuration of the sheet metal part.\n\nSee Persistent Reference IDs for more information.",
  "examples": [],
  "related": [

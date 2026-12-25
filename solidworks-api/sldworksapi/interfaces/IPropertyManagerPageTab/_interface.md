@@ -17,7 +17,7 @@ See Using PropertyManagerPage2 and the Related Objects for more information.
 
 ## Examples
 
-- [IPropertyManagerPage2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPage2.html)
+See the examples.
 
 ## Accessors
 

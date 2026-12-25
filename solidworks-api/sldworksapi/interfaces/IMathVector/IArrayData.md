@@ -24,7 +24,7 @@ System.Double IArrayData {get; set;}
 
 - in-process, unmanaged C++: Pointerto an array of three doubles
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
+- VBA, VB.NET, C#, and C++/CLI: Not supported
 
 ## Availability
 

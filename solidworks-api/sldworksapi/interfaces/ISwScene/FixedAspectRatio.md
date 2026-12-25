@@ -40,4 +40,4 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [ISwScene](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwScene.html)
+See the examples.

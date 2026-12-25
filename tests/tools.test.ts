@@ -52,6 +52,16 @@ describe.skipIf(!fs.existsSync(dataRoot))("tools on the real corpus", () => {
       expect(result.declared_on).toContain("IModelDocExtension");
     });
 
+    it("names the docset an interface is in", () => {
+      expect(tools.lookup_method({ interface: "ISwAddin", member: "ConnectSW" })).toMatchObject({
+        message: "Member 'ConnectSW' not found on ISwAddin.",
+        suggestions: ["ConnectToSW"],
+      });
+      expect(tools.search_api({ query: "name", interface: "IFeature", docset: "swpublished" }).note).toContain(
+        "is in docset 'sldworksapi'",
+      );
+    });
+
     it("rejects unknown docsets and lists the valid ones", () => {
       const result = tools.lookup_method({
         interface: "IModelDocExtension",

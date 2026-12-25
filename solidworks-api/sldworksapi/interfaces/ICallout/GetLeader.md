@@ -16,7 +16,7 @@ Gets the leader properties of the callout.
 ## Signature
 
 ```csharp
-System.Boolean GetLeader(out System.Boolean Visible, out System.Boolean Multiple)
+System.Boolean GetLeader(ref System.Boolean Visible, ref System.Boolean Multiple)
 ```
 
 ## Parameters

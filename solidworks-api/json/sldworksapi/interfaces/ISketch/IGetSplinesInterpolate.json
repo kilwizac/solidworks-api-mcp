@@ -15,7 +15,7 @@
  "description": "Gets the spline points by interpolation instead of by tessellation as is done by ISketch::GetSplines and ISketch::IGetSplines.",
  "signature": "System.Double IGetSplinesInterpolate()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "To determine the size of the array returned, call ISketch:GetSplineInterpolateCount.\n\nThe return value is an array of doubles formatted as:\n\n[ [NumSplinePoints, [x, y, z] ], ]\n\nThis complete set of data repeats itself for each spline found in the sketch. For each spline, the array returned contains the number of spline points in the spline, and the X,Y,Z value for each of those points.\n\nThe [x,y,z] parameter is an array of NumSplinePoints. For example, if your sketch has two splines and each spline has three points, then the data would be in the following format:\n\n[ 3, x1_1, y1_1, z1_1, x2_1, y2_1, z2_1, x3_1, y3_1, z3_1, 3, x1_2, y1_2, z1_2, x2_2, y2_2, z2_2, x3_2, y3_2, z3_2 ]\n\nThe [x,y,z] points for each spline are the same points used to generate the spline.",
  "examples": [],
  "related": [

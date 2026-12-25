@@ -23,6 +23,7 @@ For more information, see the Assemblies > Basic Component Operations > Selectin
 
 - [Select Assembly Components Using Advanced Selection Criteria (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Select_Assembly_Components_Using_Advanced_Selection_Criteria_Example_VBNET.htm)
 - [Select Assembly Components Using Advanced Selection Criteria (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Select_Assembly_Components_Using_Advanced_Selection_Criteria_Example_CSharp.htm)
+- [Example on the help page of IAdvancedSelectionCriteria](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedSelectionCriteria.html)
 
 ## Accessors
 

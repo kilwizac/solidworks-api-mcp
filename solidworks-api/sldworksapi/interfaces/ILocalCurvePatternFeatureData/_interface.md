@@ -48,3 +48,4 @@ SOLIDWORKS 2015 SP0 and later
 ## Accessors
 
 - `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

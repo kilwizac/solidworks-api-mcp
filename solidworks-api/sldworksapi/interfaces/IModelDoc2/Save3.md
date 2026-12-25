@@ -16,7 +16,7 @@ Saves the current document.
 ## Signature
 
 ```csharp
-System.Boolean Save3(System.Int32 Options, out System.Int32 Errors, out System.Int32 Warnings)
+System.Boolean Save3(System.Int32 Options, ref System.Int32 Errors, ref System.Int32 Warnings)
 ```
 
 ## Parameters

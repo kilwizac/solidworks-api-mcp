@@ -31,10 +31,6 @@ Call this method before calling IScaleFeatureDta::IGetBodies to get the size of 
 
 SOLIDWORKS 2003 SP0 and later
 
-## Examples
-
-- [IScaleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IScaleFeatureData.html)
-
 ## See Also
 
 - `IScaleFeatureData.IGetBodies`

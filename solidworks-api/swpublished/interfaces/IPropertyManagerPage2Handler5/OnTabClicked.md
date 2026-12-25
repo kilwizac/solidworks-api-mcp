@@ -4,7 +4,7 @@ interface: IPropertyManagerPage2Handler5
 member: OnTabClicked
 returns: System.Boolean
 docset: swpublished
-deprecated: false
+deprecated: true
 since_version: 2007 SP0
 categories: [documents]
 ---

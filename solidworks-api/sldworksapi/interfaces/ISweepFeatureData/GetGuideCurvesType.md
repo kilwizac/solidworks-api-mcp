@@ -40,7 +40,7 @@ SOLIDWORKS 2001Plus SP3 and later
 
 ## Examples
 
-- [ISweepFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html)
+See the examples.
 
 ## See Also
 

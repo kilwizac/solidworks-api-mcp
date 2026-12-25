@@ -34,6 +34,10 @@ This property:
 
 SOLIDWORKS 2023 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISketchedBendFeatureData.OverrideValue](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData~OverrideValue.html)
+
 ## See Also
 
 - `ISketchedBendFeatureData.BendAngle`

@@ -25,9 +25,8 @@ EnumSketchSegments ICreateSplinesByEqnParams(ref System.Int32 Properties, System
 
   - in-process, unmanaged C++: Pointer to an array of dimension, order, number of control points, periodicity (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `KnotArrayCount` (System.Int32): Number of knots
 - `Knots` (System.Double):
 

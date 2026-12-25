@@ -27,9 +27,8 @@ System.String IGetSymText(System.Int16 SymIdx)
 
 - in-process, unmanaged C++: Pointer to an array of strings. The size of the array is based on the number of text pieces in this GTol. This number can be determined using TextCount returned by IGtol::IGetSymEdgeCounts.
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## See Also
 

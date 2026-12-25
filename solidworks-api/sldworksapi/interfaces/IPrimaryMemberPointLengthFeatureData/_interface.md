@@ -25,6 +25,7 @@ SOLIDWORKS 2022 SP0 and later
 
 - [Create Point Length Structure System Member (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Point_Length_SSMember_Example_VBNET.htm)
 - [Create Point Length Structure System Member (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Point_Length_SSMember_Example_CSharp.htm)
+- [Example on the help page of IPrimaryMemberPointLengthFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberPointLengthFeatureData.html)
 
 ## Accessors
 

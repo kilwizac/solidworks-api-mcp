@@ -34,9 +34,8 @@ void ISetMaterialPropertyValues2(ref System.Double Material_values, System.Int32
 
   - in-process, unmanaged C++: Pointer to an array of configuration names of size Config_count
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

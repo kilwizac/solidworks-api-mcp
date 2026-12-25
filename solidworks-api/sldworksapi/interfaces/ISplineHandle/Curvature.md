@@ -34,7 +34,7 @@ SOLIDWORKS 2007 SP0 and later
 
 ## Examples
 
-- [ISplineHandle](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplineHandle.html)
+See the examples.
 
 ## See Also
 

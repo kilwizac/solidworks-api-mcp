@@ -31,9 +31,8 @@ System.Int32 IGetCommands(out System.Int32 CommandIDs, out System.Int32 TextDisp
 
   - in-process, unmanaged C++: Pointer to an array the text display styles for the buttons as defined in swCommandTabButtonTextDisplay_e
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method
 
 ## Return Value
 

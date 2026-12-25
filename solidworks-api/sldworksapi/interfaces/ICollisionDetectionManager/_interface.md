@@ -46,6 +46,7 @@ SOLIDWORKS 2019 SP0 and later
 ## Examples
 
 - [Manage Collision Detection (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Manage_Collision_Detection_Example_CSharp.htm)
+- [Example on the help page of ICollisionDetectionManager](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICollisionDetectionManager.html)
 
 ## Accessors
 

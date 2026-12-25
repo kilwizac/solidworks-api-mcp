@@ -37,3 +37,9 @@ SOLIDWORKS 2025 SP2 and later
 
 - [Create ConvertSolid Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_ConvertSolid_Feature_Example_VBNET.htm)
 - [Create ConvertSolid Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_ConvertSolid_Feature_Example_CSharp.htm)
+- [Example on the help page of IConvertSolidFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConvertSolidFeatureData.html)
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

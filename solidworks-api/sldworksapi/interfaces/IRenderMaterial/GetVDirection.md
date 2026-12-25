@@ -29,8 +29,9 @@ SOLIDWORKS 2008 SP0 and later
 
 ## Examples
 
-- [mapping type](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRenderMaterial~MappingType.html)
-- [IRenderMaterial::GetUDirection](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRenderMaterial~GetUDirection.html)
+The (surface, projection, automatic, etc.) indirectly determines the V direction. This vector is perpendicular to the U direction.
+
+Call to get the U direction of the appearance.
 
 ## See Also
 

@@ -30,7 +30,7 @@ SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- [ILocalCircularPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILocalCircularPatternFeatureData.html)
+See the example.
 
 ## See Also
 

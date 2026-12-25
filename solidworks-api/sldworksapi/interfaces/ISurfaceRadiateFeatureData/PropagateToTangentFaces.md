@@ -34,4 +34,4 @@ SOLIDWORKS 2001Plus SP2 and later
 
 ## Examples
 
-- [ISurfaceRadiateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISurfaceRadiateFeatureData.html)
+See the examples.

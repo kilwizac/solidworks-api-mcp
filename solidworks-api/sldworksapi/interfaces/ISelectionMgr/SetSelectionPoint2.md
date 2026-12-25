@@ -26,9 +26,8 @@ System.Boolean SetSelectionPoint2(System.Int32 Index, System.Int32 Mark, System.
 
   - -1 = All selections regardless of marks
 
-  0 = only the selections without marks
-
-  Any other value = Value that was used to mark and select an object
+  - 0 = only the selections without marks
+  - Any other value = Value that was used to mark and select an object
 - `X` (System.Double): x coordinate of the selection point
 - `Y` (System.Double): y coordinate of the selection point
 - `Z` (System.Double): z coordinate of the selection point

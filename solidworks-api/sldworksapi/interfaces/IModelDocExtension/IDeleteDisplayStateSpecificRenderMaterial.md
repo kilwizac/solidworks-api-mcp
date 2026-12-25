@@ -24,14 +24,16 @@ System.Boolean IDeleteDisplayStateSpecificRenderMaterial(System.Int32 IdCount, r
 - `IdCount` (System.Int32): Number of material IDs
 - `PWMaterialId1` (System.Int32):
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - in-process, unmanaged C++: Pointer to an array of the first IDs of the material to delete
 
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `PWMaterialId2` (System.Int32):
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - in-process, unmanaged C++: Pointer to an array of the second IDs of the material to delete
 
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

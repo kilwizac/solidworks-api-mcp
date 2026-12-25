@@ -48,17 +48,17 @@ swLayerOverride_e option,
 
 number (m) of witness lines,
 
-witness line 1[start_point[x,y,z], end_point[x,y,z]
+witness line 1[start_point[x,y,z], end_point[x,y,z]]
 
 ...
 
-witness line m[start_point[x,y,z], end_point[x,y,z],
+witness line m[start_point[x,y,z], end_point[x,y,z]],
 
 1 (NOTE: 1 = witness arc data),
 
 number (n) of witness arcs,
 
-witness arc 1[start_point[x,y,z], end_point[x,y,z], center_point[x,y,z], normal_point[x,y,z]
+witness arc 1[start_point[x,y,z], end_point[x,y,z], center_point[x,y,z], normal_point[x,y,z]]
 
 ...
 

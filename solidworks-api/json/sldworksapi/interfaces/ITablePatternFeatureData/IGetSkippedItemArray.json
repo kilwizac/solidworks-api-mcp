@@ -21,7 +21,7 @@
    "description": "Number of skipped items"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of skipped items\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of skipped items\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "See Accessing Selections that Define Features for additional details.\n\nCall ITablePatternFeatureData::GetSkippedItemCount before calling this method to get the size of the array.\n\nBecause this is a 0-based array, if you skipped the third feature and fifth feature in the pattern, then:\n- 0 = 3\n- 1 = 5",
  "examples": [],
  "related": [

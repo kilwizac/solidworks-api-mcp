@@ -29,7 +29,7 @@ To handle selection box focus, use IPropertyManagerPage2Handler9::OnSelectionbox
 
 ## Examples
 
-- [IPropertyManagerPage2Handler9](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.swpublished~SolidWorks.Interop.swpublished.IPropertyManagerPage2Handler9.html)
+See the examples.
 
 ## See Also
 

@@ -16,7 +16,7 @@ Gets the sheet scale for the drawing.
 ## Signature
 
 ```csharp
-void GetSheetScale(System.String Sheet, out System.Double Numerator, out System.Double Denominator)
+void GetSheetScale(System.String Sheet, ref System.Double Numerator, ref System.Double Denominator)
 ```
 
 ## Parameters

@@ -30,4 +30,4 @@ SOLIDWORKS 2008 SP0 and later
 
 ## Examples
 
-- [ISketchPicture](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchPicture.html)
+See the examples.

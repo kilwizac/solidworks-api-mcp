@@ -31,7 +31,3 @@ True if the Reverse Face Normal option is enabled, false if not
 ## Availability
 
 SOLIDWORKS 2007 SP0 and later
-
-## Examples
-
-- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)

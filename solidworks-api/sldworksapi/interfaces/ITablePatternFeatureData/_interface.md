@@ -35,6 +35,7 @@ See the Table Driven Patterns topic in the SOLIDWORKS Design user-interface help
 - [Get Points of Repeating Elements in Table-driven Pattern (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Points_of_Repeating_Elements_in_Table-driven_Pattern_Example_VBNET.htm)
 - [Get Points of Repeating Elements in Table-driven Pattern (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Points_of_Repeating_Elements_in_Table-driven_Pattern_Example_VB.htm)
 - [Create Table Pattern (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Table_Pattern_Example_CSharp.htm)
+- [Example on the help page of ITablePatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITablePatternFeatureData.html)
 
 ## Accessors
 

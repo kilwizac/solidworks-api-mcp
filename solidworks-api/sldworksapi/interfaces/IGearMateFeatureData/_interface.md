@@ -37,3 +37,4 @@ SOLIDWORKS 2019 SP0 and later
 ## Examples
 
 - [Create Gear Mate (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Gear_Mate_Example_CSharp.htm)
+- [Example on the help page of IGearMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGearMateFeatureData.html)

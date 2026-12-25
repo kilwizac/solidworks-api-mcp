@@ -22,7 +22,7 @@
    "description": "Number of items selected"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of shorts of the indices of the currently selected items\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of shorts of the indices of the currently selected items\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Each item is a 0-based index into the list of items. For example, if there are five (5) items in the selection box and the first and last items are selected, then this method will return an array containing 0, 4.\n\nBefore calling:\n- this method, call IPropertyManagerPageSelectionbox::Style and set the style to swPropMgrPageSelectionBoxStyle_MultipleItemSelect to enable multiple selections.\n- IPropertyManagerPageSelectionbox::GetSelectedItemsCount to ge the value of Count.",
  "examples": [],
  "related": []

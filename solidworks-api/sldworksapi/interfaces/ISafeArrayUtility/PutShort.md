@@ -16,7 +16,7 @@ Adds the specified short value to a Variant SafeArray of short values.
 ## Signature
 
 ```csharp
-void PutShort(out System.Object VariantArray, System.Int32 Index, System.Int16 Value)
+void PutShort(ref System.Object VariantArray, System.Int32 Index, System.Int16 Value)
 ```
 
 ## Parameters

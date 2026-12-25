@@ -33,7 +33,7 @@ SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- [IToolingSplitFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IToolingSplitFeatureData.html)
+See the examples.
 
 ## See Also
 

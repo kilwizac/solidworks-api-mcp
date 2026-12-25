@@ -1,0 +1,13 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "System Options > Import > VRML or 3MF",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "System Options > Import > VRML or 3MF",
+ "body": "To display the dialog:\n\nSelect Tools > Options > System Options > Import > File Format > VRML or 3MF.\n\n- or -\n\n1. Select File > Open.\n2. In Files of type, select VRML or 3D Manufacturing Format.\n3. Click Options.\n\n| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |\n|---|---|---|---|\n| Import as - Graphics body | ISldWorks::GetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlModelType) ISldWorks::SetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlModelType, swImportStlVrmlModelType_e.swImportStlVrmlModelType_Graphics) | swImportStlVrmlModelType_e.swImportStlVrmlModelType_Graphics |  |\n| Import as - Solid body | ISldWorks::GetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlModelType) ISldWorks::SetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlModelType, swImportStlVrmlModelType_e.swImportStlVrmlModelType_Solid) | swImportStlVrmlModelType_e.swImportStlVrmlModelType_Solid |  |\n| Import as - Surface body | ISldWorks::GetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlModelType) ISldWorks::SetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlModelType, swImportStlVrmlModelType_e.swImportStlVrmlModelType_Surface) | swImportStlVrmlModelType_e.swImportStlVrmlModelType_Surface |  |\n| Unit | ISldWorks::GetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlUnits) ISldWorks::SetUserPreferenceIntegerValue(swUserPerferenceIntegerValue_e.swImportStlVrmlUnits, swLengthUnit_e.<Value>) | Valid options from swLengthUnit_e: 0 = swMM (millimeters); 1 = swCM (centimeters); 2 = swMETER; 3 = swINCHES; 4 = swFEET |  |\n| Import texture information | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swImportStlVrmlTextureInformation); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swImportStlVrmlTextureInformation, <OnFlag>) | Boolean value |  |",
+ "members": [],
+ "related": []
+}

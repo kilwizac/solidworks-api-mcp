@@ -16,7 +16,7 @@ Gets the position of the entities created in the drawing.
 ## Signature
 
 ```csharp
-void GetPosition(System.String Sheet, out System.Int32 Positioning, out System.Double X, out System.Double Y)
+void GetPosition(System.String Sheet, ref System.Int32 Positioning, ref System.Double X, ref System.Double Y)
 ```
 
 ## Parameters

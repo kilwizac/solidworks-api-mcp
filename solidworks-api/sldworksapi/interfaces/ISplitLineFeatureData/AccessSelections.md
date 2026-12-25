@@ -45,4 +45,4 @@ SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- [ISplitLineFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISplitLineFeatureData.html)
+See the examples.

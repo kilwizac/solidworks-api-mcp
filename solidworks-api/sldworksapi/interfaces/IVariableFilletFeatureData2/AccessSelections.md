@@ -45,7 +45,7 @@ SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- [IVariableFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IVariableFilletFeatureData2.html)
+See the examples.
 
 ## See Also
 

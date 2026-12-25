@@ -16,7 +16,7 @@ Gets the next edge in the edges enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out Edge Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out Edge Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

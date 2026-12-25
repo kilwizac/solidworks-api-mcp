@@ -48,6 +48,10 @@ For C++ only, specify all System.bool parameters using VARIANT_TRUE (-1) and VAR
 
 SOLIDWORKS 2018 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.RestoreSettings](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~RestoreSettings.html)
+
 ## See Also
 
 - `ISldWorks.LoadAdminSettingsFile`

@@ -16,7 +16,7 @@ Gets the next model view in the model views enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out ModelView Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out ModelView Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

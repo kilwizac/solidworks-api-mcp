@@ -28,6 +28,10 @@ True to enable file-related menus and toolbars (e.g., open a document, create a 
 
 SOLIDWORKS 2009 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.EnableFileMenu](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~EnableFileMenu.html)
+
 ## See Also
 
 - `IModelDoc2.Toolbars`

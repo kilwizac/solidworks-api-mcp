@@ -32,9 +32,8 @@ System.Double IGetSectionProperties2(System.Int32 Count, ref System.Object Secti
 
 - in-process, unmanaged C++: Pointer to an array of size 24 of the section properties for the selected items (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

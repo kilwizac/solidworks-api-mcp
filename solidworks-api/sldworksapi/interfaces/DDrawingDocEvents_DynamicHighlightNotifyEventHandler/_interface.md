@@ -30,3 +30,7 @@ If developing a C++ application, use swDrawingDynamicHighlightNotify to register
 ## Availability
 
 SOLIDWORKS 2005 SP0 and later
+
+## Examples
+
+- [Example on the help page of DDrawingDocEvents_DynamicHighlightNotifyEventHandler](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.DDrawingDocEvents_DynamicHighlightNotifyEventHandler.html)

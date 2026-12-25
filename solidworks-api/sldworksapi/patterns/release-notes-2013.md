@@ -82,7 +82,6 @@ This topic provides you with quick access to the enhancements in SolidWorks API 
 #### ISelectionMgr APIs
 
 - ISelectionMgr::GetSelectedObjectsComponent3 (superseded by ISelectionMgr::GetSelectedObjectsComponent4)
-  Back to top
 
 ## Service Pack 2
 

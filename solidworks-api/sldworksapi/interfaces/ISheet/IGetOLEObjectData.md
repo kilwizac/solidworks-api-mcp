@@ -16,10 +16,10 @@ Obsolete. Superseded by ISwOLEObject.
 ## Signature
 
 ```csharp
-System.Boolean IGetOLEObjectData(System.Int32 Index, out System.byte Buffer)
+System.Boolean IGetOLEObjectData(System.Int32 Index, ref System.Byte Buffer)
 ```
 
 ## Parameters
 
 - `Index` (System.Int32)
-- `Buffer` (System.byte)
+- `Buffer` (System.Byte)

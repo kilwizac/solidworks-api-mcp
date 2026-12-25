@@ -24,4 +24,4 @@ SOLIDWORKS 2018 SP0 and later
 ## Accessors
 
 - `IModelDocExtension.InsertGeneralToleranceTableAnnotation`
-- `IGeneralToleranceTableFeature.GetFeature`
+- `IGeneralToleranceTableFeature.GetTableAnnotations`

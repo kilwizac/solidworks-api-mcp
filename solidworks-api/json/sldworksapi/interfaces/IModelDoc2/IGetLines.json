@@ -17,7 +17,7 @@
  "description": "Gets all of the lines in the current sketch.",
  "signature": "System.Double IGetLines()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The return value is the following array of doubles:\n\n[ LineType, StartPtX, StartPtY, StartPtZ, EndPtX, EndPtY, EndPtZ,... ]\n\nwhere this array of 7 values repeats itself for each line in the current sketch. The number of doubles returned is (lineCount * 7). To determine the number of lines in the current sketch, use IModelDoc2::GetLineCount.\n\nSee swLineTypes_e for valid line types.",
  "examples": [],
  "related": [

@@ -34,4 +34,4 @@ SOLIDWORKS 2014 SP0 and later
 
 ## Examples
 
-- [IFillPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html)
+See the example.

@@ -67,7 +67,7 @@ pFace->QueryInterface(__uuidof(SWEntity), (LPVOID*)&entity);
 - `IModelDocExtension.GetCorrespondingEntity`
 - `IMotionPlotAxisFeatureData.Entities`
 - `IPartDoc.GetEntityByName`
-- `IPartDoc.IGetEntityName`
+- `IPartDoc.IGetEntityByName`
 - `IPartDoc.GetNamedEntities`
 - `IPartDoc.IGetNamedEntities`
 - `ISurfaceOffsetFeatureData.Entities`

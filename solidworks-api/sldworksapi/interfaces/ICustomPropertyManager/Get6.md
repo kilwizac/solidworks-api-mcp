@@ -57,7 +57,7 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [ICustomPropertyManager](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICustomPropertyManager.html)
+See the Get Custom Properties for Configuration examples in.
 
 ## See Also
 

@@ -26,9 +26,8 @@ void IGetComponents(System.Int32 Count, out Component2 Comps)
 
   - in-process, unmanaged C++: Pointer to an array of IComponent2 objects of size count
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

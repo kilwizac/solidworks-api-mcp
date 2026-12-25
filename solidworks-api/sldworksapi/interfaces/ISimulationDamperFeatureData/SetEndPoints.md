@@ -32,10 +32,6 @@ True if the operation succeeds, false if it fails
 
 SOLIDWORKS 2009 SP0 and later
 
-## Examples
-
-- [ISimulationDamperFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimulationDamperFeatureData.html)
-
 ## See Also
 
 - `ISimulationDamperFeatureData.GetEndPoints`

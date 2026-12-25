@@ -16,7 +16,7 @@ Creates a new CommandGroup in the CommandManager.
 ## Signature
 
 ```csharp
-CommandGroup CreateCommandGroup2(System.Int32 UserID, System.String Title, System.String ToolTip, System.String Hint, System.Int32 Position, System.Boolean IgnorePreviousVersion, out System.Int32 Errors)
+CommandGroup CreateCommandGroup2(System.Int32 UserID, System.String Title, System.String ToolTip, System.String Hint, System.Int32 Position, System.Boolean IgnorePreviousVersion, ref System.Int32 Errors)
 ```
 
 ## Parameters

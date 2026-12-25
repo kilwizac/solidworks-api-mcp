@@ -60,6 +60,7 @@ SOLIDWORKS 2025 SP2 and later
 - [Reorder Features (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Reorder_Features_Example_VB.htm)
 - [Reorder Features (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Reorder_Features_Example_VBNET.htm)
 - [Reorder Features (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Reorder_Features_Example_CSharp.htm)
+- [Example on the help page of IModelDocExtension.ReorderFeature2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~ReorderFeature2.html)
 
 ## See Also
 

@@ -27,7 +27,7 @@ void ISetSeedComponentArray(System.Int32 FeatCount, ref System.Object ArrayDataI
   - in-process, unmanaged C++: Pointer to an array of seed component features (see Remarks)
   - VBA, VB.NET, C#, and C++/CLI: Not supported
 
-  See In-process Methods for details about this type of method.
+  - See In-process Methods for details about this type of method.
 
 ## Remarks
 

@@ -28,10 +28,6 @@ True to use the default bend radius, false to use specified bend radius
 
 SOLIDWORKS 2001 SP2 and later
 
-## Examples
-
-- [IMiterFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IMiterFlangeFeatureData.html)
-
 ## See Also
 
 - `IMiterFlangeFeatureData.BendRadius`

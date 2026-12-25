@@ -61,7 +61,12 @@
  ],
  "returns": "True if the shortcut menu item is added, false if not",
  "remarks": "This method is supported in C++ applications only, and it only works in C++ applications implemented as DLLs, not as EXEs.\n\nRead about Add-in Shortcut Menus.\n\nThe CallbackFcnAndModule argument specifies which function to call when this shortcut menu item is selected by the user. The syntax is as follows:\n\n\"dllname@function@updatefunction\"\n\nwhere:\n\n| dllname | Name of your library as specified in the project .def file. The actual DLL filename and the definition in the .def file must be the same. |\n|---|---|\n| function | Name of the function that gets called when the user clicks the shortcut menu item. This function must also be declared as an EXPORT in your .def file. See Add-in Callback and Enable Methods to learn how to implement your function. |\n| updatefunction | Optional argument that controls the state of the shortcut menu item. If specified, then SOLIDWORKS calls this function before the shortcut menu item is displayed. Define your updatefunction to return an integer and declare it as an EXPORT or included in your .def file. The display of the third-party shortcut menu item is controlled by the return value of the function as follows: return 0 - Unchecked and disabled. return 1 - Unchecked and enabled. This is the default menu state if no updatefunction is specified. return 2 - Checked and disabled. return 3 - Checked and enabled. See Add-in Callback and Enable Methods to learn how to implement your updatefunction. |",
- "examples": [],
+ "examples": [
+  {
+   "title": "Example on the help page of ISldWorks.AddItemToThirdPartyPopupMenu",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~AddItemToThirdPartyPopupMenu.html"
+  }
+ ],
  "related": [
   "ISldWorks.AddItemToThirdPartyPopupMenu2"
  ]

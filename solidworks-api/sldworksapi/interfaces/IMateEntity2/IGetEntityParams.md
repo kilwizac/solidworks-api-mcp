@@ -27,9 +27,8 @@ System.Double IGetEntityParams(System.Int32 NParamsSize)
 
 - in-process, unmanaged C++: Pointer to an array of doubles representing the parameters for this mate entity (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

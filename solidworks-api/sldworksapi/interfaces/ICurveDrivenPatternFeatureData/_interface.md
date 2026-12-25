@@ -43,3 +43,4 @@ For more information about curve-driven pattern features, see the Parts and Feat
 ## Accessors
 
 - `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

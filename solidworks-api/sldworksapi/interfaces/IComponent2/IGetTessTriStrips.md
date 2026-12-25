@@ -27,9 +27,8 @@ System.Single IGetTessTriStrips(System.Boolean NoConversion)
 
 - in-process, unmanaged C++: Pointer to an array of floats (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 
@@ -59,7 +58,7 @@ For each face:
 
 ...
 
-- sa[3 + sa[3] = number of vertices in last strip of this face
+- sa[3 + sa[3]] = number of vertices in last strip of this face
 
 For each strip, i:
 - sa[3 + sa[3] + 1] = X value of first vertex in this strip of the face

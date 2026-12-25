@@ -16,7 +16,7 @@ Adds the specified UNKNOWN object to a Variant SafeArray of UNKNOWN objects.
 ## Signature
 
 ```csharp
-void PutUNKNOWN(out System.Object VariantArray, System.Int32 Index, System.Object Value)
+void PutUNKNOWN(ref System.Object VariantArray, System.Int32 Index, System.Object Value)
 ```
 
 ## Parameters

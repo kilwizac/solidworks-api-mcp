@@ -16,7 +16,7 @@ Gets the next section view in the section views enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out DrSection Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out DrSection Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

@@ -30,4 +30,4 @@ SOLIDWORKS 2009 SP0 and later
 
 ## Examples
 
-- [ISimulationGravityFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISimulationGravityFeatureData.html)
+See the examples.

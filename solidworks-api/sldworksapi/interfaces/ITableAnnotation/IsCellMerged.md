@@ -16,7 +16,7 @@ Gets whether the specified cell is merged with other cells.
 ## Signature
 
 ```csharp
-System.Boolean IsCellMerged(System.Int32 Row, System.Int32 Column, out System.Int32 WithRow, out System.Int32 WithColumn)
+System.Boolean IsCellMerged(System.Int32 Row, System.Int32 Column, ref System.Int32 WithRow, ref System.Int32 WithColumn)
 ```
 
 ## Parameters

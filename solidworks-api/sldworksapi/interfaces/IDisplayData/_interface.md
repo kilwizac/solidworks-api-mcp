@@ -28,6 +28,7 @@ Allows access to display information for certain items, including reference plan
 - `ICThread.IGetDisplayData`
 - `IDisplayDimension.GetDisplayData`
 - `IDisplayDimension.IGetDisplayData`
+- `IMultiJogLeader.GetDisplayData`
 - `IMultiJogLeader.IGetDisplayData`
 - `IView.GetDisplayData3`
 - `IView.IGetDisplayData3`

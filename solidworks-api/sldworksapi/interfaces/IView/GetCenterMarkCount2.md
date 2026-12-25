@@ -16,7 +16,7 @@ Gets the number of center marks that are features in the view.
 ## Signature
 
 ```csharp
-System.Int32 GetCenterMarkCount2(out System.Int32 Size)
+System.Int32 GetCenterMarkCount2(ref System.Int32 Size)
 ```
 
 ## Parameters

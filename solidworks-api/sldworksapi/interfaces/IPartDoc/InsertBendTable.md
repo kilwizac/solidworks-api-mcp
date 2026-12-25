@@ -34,6 +34,10 @@ IBendTableAnnotation
 
 SOLIDWORKS 2019 SP0 and later
 
+## Examples
+
+- [Example on the help page of IPartDoc.InsertBendTable](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartDoc~InsertBendTable.html)
+
 ## See Also
 
 - `IBendTable`

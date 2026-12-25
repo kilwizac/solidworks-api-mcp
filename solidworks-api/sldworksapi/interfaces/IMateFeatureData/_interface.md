@@ -40,6 +40,10 @@ To create a mate, see the IAssemblyDoc::CreateMate remarks.
 
 SOLIDWORKS 2018 SP0 and later
 
+## Examples
+
+See the interfaces listed in Remarks for mate-specific examples.
+
 ## Accessors
 
 - `IAssemblyDoc.CreateMateData`

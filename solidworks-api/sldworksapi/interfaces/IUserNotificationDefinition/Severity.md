@@ -27,3 +27,7 @@ Severity level as defined by swUserNotificationSeverity_e
 ## Availability
 
 SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+See the examples.

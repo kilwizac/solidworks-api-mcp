@@ -16,7 +16,7 @@ Gets the jog in a linear dimension extension line.
 ## Signature
 
 ```csharp
-System.Boolean GetJogParameters(System.Int16 WitnessIndex, out System.Boolean Jogged, out System.Double Offset1, out System.Double Offset2, out System.Double Offset1to2)
+System.Boolean GetJogParameters(System.Int16 WitnessIndex, ref System.Boolean Jogged, ref System.Double Offset1, ref System.Double Offset2, ref System.Double Offset1to2)
 ```
 
 ## Parameters

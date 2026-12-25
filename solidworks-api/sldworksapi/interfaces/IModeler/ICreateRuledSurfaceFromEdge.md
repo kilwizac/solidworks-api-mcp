@@ -30,15 +30,11 @@ System.Int32 ICreateRuledSurfaceFromEdge(ModelDoc2 ModDoc, System.Int32 NumOfEdg
   NOTE: Currently only a single edge is supported.
 - `Type` (System.Int32):
 
-  0 = Tangent to Surface
-
-  1 = Normal to Surface
-
-  2 = Tapered to Vector
-
-  3 = Perpendicular to Vector
-
-  4 = Sweep
+  - 0 = Tangent to Surface
+  - 1 = Normal to Surface
+  - 2 = Tapered to Vector
+  - 3 = Perpendicular to Vector
+  - 4 = Sweep
 - `Length` (System.Double): Distance at which to create the surface; valid for Tangent to Surface, Tapered to Vector, Perpendicular to Vector, and Sweep types only
 - `FlipPullDir` (System.Boolean): True to flip the pull direction, false to not; valid for Normal to Surface and Tapered to Vector types only
 - `FlipDir` (System.Boolean): True to flip the direction, false to not; valid for Perpendicular to Vector type only

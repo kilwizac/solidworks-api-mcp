@@ -28,7 +28,8 @@ See Using PropertyManagerPage2 and the Related Objects for more information.
 
 ## Examples
 
-- [IPropertyManagerPage2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPage2.html)
+See the examples.
+
 - [Cut Body in Half Using Macro Feature (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Cut_Body_in_Half_using_Macro_Feature_Example_VB.htm)
 
 ## Accessors

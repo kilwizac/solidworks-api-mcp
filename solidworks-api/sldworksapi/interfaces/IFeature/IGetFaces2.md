@@ -16,7 +16,7 @@ Gets the faces in this feature.
 ## Signature
 
 ```csharp
-Face2 IGetFaces2(out System.Int32 FaceCount)
+Face2 IGetFaces2(ref System.Int32 FaceCount)
 ```
 
 ## Parameters

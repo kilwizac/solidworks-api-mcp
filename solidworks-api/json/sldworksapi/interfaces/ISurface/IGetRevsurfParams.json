@@ -15,7 +15,7 @@
  "description": "Gets the parameters for the surface.",
  "signature": "System.Double IGetRevsurfParams()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "A surface of revolution is constructed by revolving a profile curve (line or arc or b-spline) about an axis. The profile curve for the surface of revolution can be retrieved with ISurface::GetProfileCurve or ISurface::IGetProfileCurve.\n\nEight doubles of parameters returned.\n\n- Point [3] - X, Y, Z coordinates of the start point of the axis of rotation.\n- AxisDir[3] - Vector showing the direction of the axis of rotation.\n- Params[2] - Parameter range of the part of the profile curve that was used to create the surface.",
  "examples": [],
  "related": [

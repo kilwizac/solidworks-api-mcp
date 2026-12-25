@@ -21,7 +21,7 @@
    "description": "True prohibits conversion to user units from system units, false does not"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to array of floats (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to array of floats (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Tessellation information is available only when the component is loaded as lightweight.\n\nThese triangles are intended for graphics display purposes and do not represent a\ntessellation that could be used, for example, by a machining application. If you\nneed the type of accuracy associated with a machining product, we recommend that\nyou traverse the body faces and extract the topology and geometry data to create\nyour own faceting.\n\nThe format of the returned data is:\n- float x, y, z - first point in meters\n- float x, y, z - second point in meters\n- float x, y, z - third point in meters\n\nfor the set of triangles for the component.\n\nThe total size of the data is [ 9 x sizeof(float) x (number of triangles) ].",
  "examples": [],
  "related": [

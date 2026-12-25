@@ -23,3 +23,7 @@ See SOLIDWORKS Partner Program.
 ## Availability
 
 SOLIDWORKS 2021 SP0 and later
+
+## Accessors
+
+- `ISwPEManager.IdentifyToSW`

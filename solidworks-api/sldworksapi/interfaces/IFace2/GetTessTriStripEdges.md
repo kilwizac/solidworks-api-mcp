@@ -35,7 +35,7 @@ strip1[triStripFlag, stripEdgeCount1 elements],
 
 strip2[triStripFlag, stripEdgeCount2 elements],...,
 
-stripN[triStripFlag, stripEdgeCountN elements]
+stripN[triStripFlag, stripEdgeCountN elements]]
 
 where:
 

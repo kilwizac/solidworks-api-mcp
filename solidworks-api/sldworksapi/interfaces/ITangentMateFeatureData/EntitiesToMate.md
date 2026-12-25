@@ -45,4 +45,4 @@ SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- [ITangentMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITangentMateFeatureData.html)
+See the example.

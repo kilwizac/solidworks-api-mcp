@@ -40,8 +40,14 @@ SOLIDWORKS 2025 SP2 and later
 
 - [Create Forming Tool Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Forming_Tool_Feature_Example_VBNET.htm)
 - [Create Forming Tool Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Forming_Tool_Feature_Example_CSharp.htm)
+- [Example on the help page of ILibraryFormToolFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILibraryFormToolFeatureData.html)
 
 ## See Also
 
 - `IFeatureManager.CreateFormTool2`
 - `IView.InsertPunchTable`
+
+## Accessors
+
+- `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

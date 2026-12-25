@@ -35,10 +35,6 @@ Call IRenderMaterial::GetUDirection2 to get the U direction of the appearance.
 
 SOLIDWORKS 2013 SP5 and later
 
-## Examples
-
-- [IRenderMaterial](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRenderMaterial.html)
-
 ## See Also
 
 - `IRenderMaterial.SetUDirection2`

@@ -27,7 +27,3 @@ Type of draft feature as defined in swDraftType_e
 ## Availability
 
 SOLIDWORKS 2001Plus SP0 and later
-
-## Examples
-
-- [IDraftFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDraftFeatureData2.html)

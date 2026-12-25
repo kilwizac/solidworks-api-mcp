@@ -58,6 +58,7 @@ For more information, see the Linear Component Pattern PropertyManager topic in 
 - [Get and Set Seed Components (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Seed_Components_Example_VBNET.htm)
 - [Get and Set Seed Components (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Seed_Components_Example_VB.htm)
 - [Create Local Linear Pattern (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Local_Linear_Pattern_Example_CSharp.htm)
+- [Example on the help page of ILocalLinearPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILocalLinearPatternFeatureData.html)
 
 ## See Also
 
@@ -66,3 +67,4 @@ For more information, see the Linear Component Pattern PropertyManager topic in 
 ## Accessors
 
 - `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

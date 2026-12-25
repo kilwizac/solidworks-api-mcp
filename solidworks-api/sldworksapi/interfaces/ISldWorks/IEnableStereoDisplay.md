@@ -29,7 +29,7 @@ True if stereo attribute setting was successful, false if not
 
 ## Remarks
 
-You must select the Enable Quadbuffered Stereo API check box for NVIDIA Quadro4 OpenGL video cards before opening any windows.
+You must select the Enable Quadbuffered Stereo API check box for NVIDIA Quadro®4 OpenGL video cards before opening any windows.
 
 Calling this method with bit #0, the low bit, of the flags field set (flags |= 0x01) sets up all subsequently opened document windows to be capable of displaying stereo; already opened document windows are not affected. If this method is not called, or if it is called with the low bit of flags cleared, the document windows are not be capable of displaying stereo.
 

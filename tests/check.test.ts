@@ -11,6 +11,8 @@ interface Report {
   total: number;
   issues: Array<Record<string, unknown>>;
   unresolved?: Array<{ object: string; members: string[] }>;
+  total_unresolved?: number;
+  unrecognized?: string[];
 }
 
 describe("reading code", () => {
@@ -20,6 +22,8 @@ describe("reading code", () => {
     expect(detectLanguage("ModelDoc2 doc = (ModelDoc2)app.ActiveDoc;")).toBe("csharp");
     expect(detectLanguage("CComPtr<IModelDoc2> doc;\ndoc->ClearSelection2(VARIANT_TRUE);")).toBe("cpp");
     expect(detectLanguage("import win32com.client\nmodel = app.ActiveDoc")).toBe("python");
+    expect(detectLanguage("Dim a As Object\nPrint #1, a;\n' HRESULT")).toBe("vba");
+    expect(detectLanguage("# returns an HRESULT;\nimport os")).toBe("python");
   });
 
   it("blanks out comments and strings without moving anything", () => {
@@ -151,6 +155,115 @@ int n = faces.Length;`);
     expect(report.issues).toEqual([
       expect.objectContaining({ line: 1, kind: "unknown_type", suggestions: expect.arrayContaining(["IFeature"]) }),
     ]);
+  });
+
+  const clean = (code: string, language: string) => expect(found(check(code, language))).toEqual([]);
+
+  it("tells lists and arrays from what is in them", () => {
+    clean("List<IFeature> feats = x; feats.Add(y); int c = feats.Count; IFeature[] f = z; int n = f.Length;", "csharp");
+    clean("Dictionary<string, IComponent2> d = x; d.Add(1, 2); d.ContainsKey(1);", "csharp");
+    clean("Dim arr() As Feature\nDim n As Integer = arr.Length", "vbnet");
+    expect(found(check("IFeature[] f = z;\nf[0].GetTypNam();"))).toEqual([[2, "unknown_member", "IFeature.GetTypNam"]]);
+  });
+
+  it("keeps variables of the same name in different procedures apart", () => {
+    clean("Dim m As ModelDoc2\nSub A()\nDim m As PartDoc\nm.FirstFeature\nEnd Sub\nSub B()\nm.ClearSelection2 True\nEnd Sub", "vba");
+    clean("class A { void F(PartDoc d) { d.FirstFeature(); }\nvoid G(ModelDoc2 d) { d.ClearSelection2(true); } }", "csharp");
+    const parameters = "Function B(x As Feature) As String\nB = x.GetTypNam\nEnd Function\nSub C(x As Component2)\nd = x.Name2\nEnd Sub";
+    expect(found(check(parameters, "vba"))).toEqual([[2, "unknown_member", "IFeature.GetTypNam"]]);
+  });
+
+  it("follows nested With blocks and the ?. operator", () => {
+    clean('Dim m As ModelDoc2\nWith m\nWith .Extension\n.SelectByID2 "a", "b", 0, 0, 0, False, 0, Nothing, 0\nEnd With\n.ClearSelection2 True\nEnd With', "vba");
+    const report = check("IModelDoc2 doc = x;\nvar mgr = doc?.SketchManager;\nmgr.CreateLine(0, 0, 0, 1, 1, 0);\ndoc?.GetTitel();", "csharp");
+    expect(found(report)).toEqual([[4, "unknown_member", "IModelDoc2.GetTitel"]]);
+  });
+
+  it("leaves names the code defines itself alone", () => {
+    clean("Const swMM_PER_M = 1000\nEnum swMode_e\nswMode_A = 1\nEnd Enum\nSub main()\nx = swMM_PER_M\ny = swMode_e.swMode_A\nEnd Sub", "vba");
+    clean("swFeat_list = []\nfor swF_x, swG_y in z:\n    print(swFeat_list, swG_y)", "python");
+    expect(check("x = swFooBarBaz", "vba")).toMatchObject({ total: 0, unrecognized: ["swFooBarBaz"] });
+  });
+
+  it("counts arguments that begin with a bracket, end with a comma or belong to an Else", () => {
+    clean("Dim g As SketchManager\ng.CreateCircleByRadius (a + b) / 2, 0, 0, r", "vba");
+    clean('Dim m As ModelDoc2\nIf a Then m.ShowNamedView2 "x", 1 Else m.ShowNamedView2 "y", 5\nm.ShowNamedView2 .Name, 1', "vba");
+    clean('model = sw.ActiveDoc\nsw = client.Dispatch("SldWorks.Application")\nsw.OpenDoc6("a", 1, 1, "",)', "python");
+    clean("ISketchManager g = x; g.CreateLine(Map<int, double>(a), 0, 0, 1, 1, 0);", "csharp");
+    expect(found(check('Dim m As ModelDoc2\nm.GetTitle "x"', "vba"))).toEqual([[2, "argument_count", "IModelDoc2.GetTitle"]]);
+    expect(check('sw = client.Dispatch("SldWorks.Application")\nsw.OpenDoc6("a", 1)', "python").issues).toMatchObject([
+      { kind: "argument_count", message: expect.stringContaining("takes 4 to 6 arguments, not 2") },
+    ]);
+  });
+
+  it("reads code copied from a web page, with its non-breaking spaces", () => {
+    clean("Dim\u00a0m\u00a0As ModelDoc2\n\u00a0\u00a0m.ClearSelection2\u00a0True", "vba");
+  });
+
+  it("knows how C# passes arguments and reads properties", () => {
+    const open = (errors: string) => `ISldWorks app = x;\napp.OpenDoc6("a", 1, 1, "", ${errors});`;
+    clean(open("ref e, ref w"), "csharp");
+    expect(check(open("out e, w"), "csharp").issues).toMatchObject([
+      { line: 2, kind: "argument_modifier", message: "ISldWorks.OpenDoc6 takes argument 5 with 'ref', 6 with 'ref'." },
+    ]);
+    const report = check('IModelDocExtension e = x;\ne.CustomPropertyManager("");\nvar m = e.CustomPropertyManager[""];\nint t = swDocPART;', "csharp");
+    expect(found(report)).toEqual([
+      [2, "not_a_method", "IModelDocExtension.CustomPropertyManager"],
+      [4, "unknown_constant", "swDocPART"],
+    ]);
+  });
+
+  it("knows which object raises an event", () => {
+    const report = check(
+      "PartDoc p = x;\np.FileSaveNotify += F;\np.ActiveDocChangeNotify += G;\nvar h = new DPartDocEvents_FileSavNotifyEventHandler(F);",
+      "csharp",
+    );
+    expect(found(report)).toEqual([
+      [3, "unknown_member", "IPartDoc.ActiveDocChangeNotify"],
+      [4, "unknown_type", "DPartDocEvents_FileSavNotifyEventHandler"],
+    ]);
+    expect(report.issues[0]?.declared_on).toEqual(["ISldWorks"]);
+    expect(report.issues[1]?.suggestions).toContain("DPartDocEvents_FileSaveNotifyEventHandler");
+  });
+
+  it("knows what a late-bound object can't be", () => {
+    const start = 'sw = client.Dispatch("SldWorks.Application")\nmodel = sw.ActiveDoc\n';
+    clean(`${start}model.FeatureByName("x")`, "python");
+    expect(found(check(`${start}model.GetArea()\nsw.GetArea()`, "python"))).toEqual([
+      [3, "unknown_member", "IModelDoc2.GetArea"],
+      [4, "unknown_member", "ISldWorks.GetArea"],
+    ]);
+  });
+
+  it("doesn't recommend what the release doesn't have", () => {
+    const code = 'Dim e As ModelDocExtension\ne.SaveAs "a", 0, 1, Nothing, x, w';
+    expect(tools.check_code({ code, version: "2015" }).issues).toEqual([]);
+    expect(tools.check_code({ code, version: "2024" }).issues).toMatchObject([
+      { kind: "obsolete", use: ["IModelDocExtension.SaveAs3"] },
+    ]);
+  });
+
+  it("leaves smart pointers and .NET classes alone", () => {
+    clean("CComPtr<IModelDoc2> d;\nd.Attach(x);\nd.CopyTo(&y);", "cpp");
+    clean('var app = Activator.CreateInstance(Type.GetTypeFromProgID("SldWorks.Application")) as SldWorks;', "csharp");
+  });
+
+  it("counts the objects it couldn't check", () => {
+    const code = Array.from({ length: 30 }, (_, index) => `thing${index}.GetTitle();`).join("\n");
+    const report = check(code, "csharp");
+    expect(report.unresolved).toHaveLength(20);
+    expect(report.total_unresolved).toBe(30);
+  });
+
+  it.each([
+    ["unknown constants", Array.from({ length: 11_000 }, (_, index) => `x = swFoo_Bar${index}`).join("\n"), "vba"],
+    ["empty lines", `${"\n".repeat(199_990)}x`, undefined],
+    ["open brackets", "m.f(".repeat(50_000), "csharp"],
+    ["long chains", "a.".repeat(100_000), "csharp"],
+  ])("isn't held up by %s", (_name, code, language) => {
+    const start = performance.now();
+    check(code, language);
+    expect(performance.now() - start).toBeLessThan(8000);
   });
 
   it("rejects blank and oversized code", () => {

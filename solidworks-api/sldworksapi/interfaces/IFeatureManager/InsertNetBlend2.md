@@ -21,7 +21,12 @@ Feature InsertNetBlend2(System.Int16 Type, System.Int16 NCurvesDir1, System.Int1
 
 ## Parameters
 
-- `Type` (System.Int16): 0 = Base 1 = Boss 2 = Surface 3 = Cut
+- `Type` (System.Int16):
+
+  - 0 = Base
+  - 1 = Boss
+  - 2 = Surface
+  - 3 = Cut
 - `NCurvesDir1` (System.Int16): Number of curves in Direction 1
 - `NCurvesDir2` (System.Int16): Number of curves in Direction 2
 - `HasCenterline` (System.Boolean): True if a centerline exists, false if not

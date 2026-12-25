@@ -25,9 +25,8 @@ MathTransform ICreateTransform(ref System.Double ArrayDataIn)
 
   - in-process, unmanaged C++: Pointer to sixteen (16) components of the transform (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

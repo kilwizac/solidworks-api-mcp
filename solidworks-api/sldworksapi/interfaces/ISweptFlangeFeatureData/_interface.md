@@ -23,6 +23,7 @@ SOLIDWORKS 2021 SP0 and later
 
 - [Create Swept Flange (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Swept_Flange_Example_VBNET.htm)
 - [Create Swept Flange (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Swept_Flange_Example_CSharp.htm)
+- [Example on the help page of ISweptFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweptFlangeFeatureData.html)
 
 ## See Also
 

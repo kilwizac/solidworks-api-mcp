@@ -33,6 +33,10 @@ void InsertNewNote2(System.String UpperText, System.String LowerText, System.Boo
 - `UpperNoteContent` (System.Int16): Unused; set to 0
 - `LowerNoteContent` (System.Int16): Unused; set to 0
 
+## Examples
+
+Contact SOLIDWORKS API Support to obtain Insert Note Leader at Sketch Point (VBA, VB.NET, and C#).
+
 ## See Also
 
 - `IDrawingDoc.CreateCompoundNote`

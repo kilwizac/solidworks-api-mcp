@@ -16,7 +16,7 @@ Converts a text string to a document unit value.
 ## Signature
 
 ```csharp
-System.Boolean ConvertToSystemValue(System.String UnitText, out System.Double ComputedValue)
+System.Boolean ConvertToSystemValue(System.String UnitText, ref System.Double ComputedValue)
 ```
 
 ## Parameters
@@ -40,7 +40,7 @@ SOLIDWORKS 2001 SP0 and later
 
 ## Examples
 
-- [IUserUnit](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IUserUnit.html)
+See the examples.
 
 ## See Also
 

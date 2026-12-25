@@ -41,6 +41,10 @@ Before calling this method you must:
 
 SOLIDWORKS 2025 SP1 and later
 
+## Examples
+
+- [Example on the help page of IAssemblyDoc.AutoMateRepair](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAssemblyDoc~AutoMateRepair.html)
+
 ## See Also
 
 - `IAssemblyDoc.CreateMate`

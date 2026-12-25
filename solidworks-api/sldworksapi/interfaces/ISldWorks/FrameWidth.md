@@ -32,6 +32,10 @@ This property is valid only if ISldWorks::FrameState is swWindowState_e.swWindow
 
 SOLIDWORKS 2009 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.FrameWidth](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~FrameWidth.html)
+
 ## See Also
 
 - `ISldWorks.FrameHeight`

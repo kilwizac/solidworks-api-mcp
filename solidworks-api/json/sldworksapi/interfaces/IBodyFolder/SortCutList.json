@@ -29,11 +29,6 @@
  ],
  "returns": "True if sorting is successful, false if not",
  "remarks": "Use IBodyFolder::GetCutListSortOptions to populate CutListSortOptions.\n\nThis method applies the CutListSortOptions settings, sorts the cut list, and refreshes the cut list in the FeatureManager design tree.\n\nIn the Cut List Sorting Options PropertyManager you select faces/features to exclude from sorting. If some of those selected faces/features to exclude are invalid, i.e., they are not of selection type BODYFEATURE or FACE or they cannot be excluded (see the end of this Remark), a dialog box pops up during the sort operation with:\n\n----------------------------------------------------------------------\n\nFailed to exclude some of the selected faces in cut list sorting. Try selecting the corresponding features instead.\n\nWould you like to continue:\n\nYes (Bodies will be sorted ignoring some of the excluded faces.)\n\nNo (Bodies will not be sorted.)\n\n----------------------------------------------------------\n\nIgnoreInvalidFacesOrFeatures handles the situation when some of the body faces/features selected for exclusion (ICutListSortOptions::SetFacesOrFeaturesToExclude) can not be excluded.\n\nSet IgnoreInvalidFacesOrFeatures to:\n- True, to sort bodies ignoring any invalid excluded faces/features.\n- False, to not sort the bodies if there are invalid excluded faces/features.\n\nIf you set IgnoreInvalidFacesOrFeatures to false and there are invalid faces/features in the exclusion list, then this method will not sort the cut list.\n\nOther examples of faces and features that are invalid for exclusion:\n- Chamfers that remove an entire face.\n- Suppressed features.\n- Features that create new bodies from sketches, such as boss-extrude, revolve, and sweep.\n- Certain sheet metal features.\n\nFor more information, see the Sorting Cut Lists topics in the SOLIDWORKS Design user-interface help.",
- "examples": [
-  {
-   "title": "IBodyFolder",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBodyFolder.html"
-  }
- ],
+ "examples": [],
  "related": []
 }

@@ -16,7 +16,7 @@ Obsolete. Not superseded.
 ## Signature
 
 ```csharp
-System.Int32 GetDialogWindow(out System.Int32 Status)
+System.Int32 GetDialogWindow(ref System.Int32 Status)
 ```
 
 ## Parameters

@@ -27,7 +27,7 @@ void ISetBodies(System.Int32 Count, ref Body2 BodyArray)
   - in-process, unmanaged C++: Pointer to an array of bodies
   - VBA, VB.NET, C#, and C++/CLI: Not supported
 
-  See In-process Methods for details about this type of method.
+  - See In-process Methods for details about this type of method.
 
 ## Availability
 

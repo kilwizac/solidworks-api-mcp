@@ -16,7 +16,7 @@ Obsolete. Superseded by ISwOLEObjectAspect, ISwOLEObject::Boundaries, ISWOLEObje
 ## Signature
 
 ```csharp
-System.Object GetOLEObjectSettings(System.Int32 Index, out System.Int32 ByteCount, out System.Int32 Aspect)
+System.Object GetOLEObjectSettings(System.Int32 Index, ref System.Int32 ByteCount, ref System.Int32 Aspect)
 ```
 
 ## Parameters

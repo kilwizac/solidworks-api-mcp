@@ -52,7 +52,7 @@ ISketchSegment provides functions that are generic to every type of sketch segme
 - `IModelDoc2.CreateSpline`
 - `IModelDoc2.ICreateSpline`
 - `IModelDoc2.CreateSplinesByEqnParams`
-- `IModelDoc2.ICreateSplinesByEqnParams`
+- `IModelDoc2.ICreateSplineByEqnParams`
 - `IOneBendFeatureData.FlatPatternSketchSegments`
 - `IOneBendFeatureData.IFlatPatternSketchSegments`
 - `IPrimaryMemberPathSegmentFeatureData.GetPathSegments`

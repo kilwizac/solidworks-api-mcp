@@ -38,4 +38,4 @@ SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- [IMassProperty2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMassProperty2.html)
+See the examples.

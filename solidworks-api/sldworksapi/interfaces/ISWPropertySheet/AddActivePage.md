@@ -43,3 +43,7 @@ See also Keystrokes and Accelerator Keys in ActiveX Modeless Dialogs and Propert
 ## Availability
 
 SOLIDWORKS 2004 SP4 and later
+
+## Examples
+
+- [Example on the help page of ISWPropertySheet.AddActivePage](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISWPropertySheet~AddActivePage.html)

@@ -17,172 +17,172 @@ User-preference enumerators for system options and document properties.
 | `swAbsChordalErrorVal` |  | See System Options and Document Properties. |
 | `swAbsEdgeLengthVal` |  | See System Options and Document Properties. |
 | `swAbsNormalDeviationVal` |  | See System Options and Document Properties. |
-| `swAnnotationTextScaleDenominator` |  | See System Options and Document Properties. |
-| `swAnnotationTextScaleNumerator` |  | See System Options and Document Properties. |
-| `swASMSLDPRT_ExcludeComponentsByBBoxVolumeThreshold` |  | See System Options and Document Properties. |
-| `swASMSLDPRT_ExcludeComponentsByVisibilityThreshold` |  | See System Options and Document Properties. |
-| `swBOMControlSplitHeight` |  | See System Options and Document Properties. |
+| `swAnnotationTextScaleDenominator` |  | See "Document Properties > Detailing". |
+| `swAnnotationTextScaleNumerator` |  | See "Document Properties > Detailing". |
+| `swASMSLDPRT_ExcludeComponentsByBBoxVolumeThreshold` |  | See "System Options > Export > SLDPRT from assembly". |
+| `swASMSLDPRT_ExcludeComponentsByVisibilityThreshold` |  | See "System Options > Export > SLDPRT from assembly". |
+| `swBOMControlSplitHeight` |  | See "System Options > Miscellaneous". |
 | `swCurvatureValue1` |  | See System Options and Document Properties. |
 | `swCurvatureValue2` |  | See System Options and Document Properties. |
 | `swCurvatureValue3` |  | See System Options and Document Properties. |
 | `swCurvatureValue4` |  | See System Options and Document Properties. |
 | `swCurvatureValue5` |  | See System Options and Document Properties. |
-| `swCustomizedImportTolerance` |  | See System Options and Document Properties. |
-| `swDetailingAnnotationBentLeaderLength` |  | See System Options and Document Properties. |
-| `swDetailingArrowHeight` |  | See System Options and Document Properties. |
-| `swDetailingArrowLength` |  | See System Options and Document Properties. |
-| `swDetailingArrowWidth` |  | See System Options and Document Properties. |
-| `swDetailingBalloonBentLeaderLength` |  | See System Options and Document Properties. |
-| `swDetailingBalloonFrameLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingBalloonLeaderLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingBalloonQtyGapDistance` |  | See System Options and Document Properties. |
-| `swDetailingBOMBalloonCustomSize` |  | See System Options and Document Properties. |
-| `swDetailingBOMBalloonPadding` |  | See System Options and Document Properties. |
-| `swDetailingBOMStackedBalloonCustomSize` |  | See System Options and Document Properties. |
-| `swDetailingBOMStackedBalloonPadding` |  | See System Options and Document Properties. |
-| `swDetailingBorderAddPadding` |  | See System Options and Document Properties. |
-| `swDetailingBorderInnerCenterZoneDividerLength` |  | See System Options and Document Properties. |
-| `swDetailingBorderLeaderCustomLineThickness` |  | See System Options and Document Properties. |
-| `swDetailingBorderOuterCenterZoneDividerLength` |  | See System Options and Document Properties. |
-| `swDetailingBorderUserDefined` |  | See System Options and Document Properties. |
-| `swDetailingBorderZoneDividerCustomLineThickness` |  | See System Options and Document Properties. |
-| `swDetailingBorderZoneDividerLength` |  | See System Options and Document Properties. |
-| `swDetailingBreakLineExtension` |  | See System Options and Document Properties. |
-| `swDetailingBreakLineGap` |  | See System Options and Document Properties. |
-| `swDetailingCenterlineExtension` |  | See System Options and Document Properties. |
-| `swDetailingCenterMarkGap` |  | See System Options and Document Properties. |
-| `swDetailingCenterMarkSize` |  | See System Options and Document Properties. |
-| `swDetailingCenterOfMassSize` |  | See System Options and Document Properties. |
-| `swDetailingDatumFrameLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingDatumLeaderLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingDimBentLeaderLength` |  | See System Options and Document Properties. |
-| `swDetailingDimBreakGap` |  | See System Options and Document Properties. |
-| `swDetailingDimFontHeight` |  | See System Options and Document Properties. |
-| `swDetailingDimRadialSnapAngle` |  | See System Options and Document Properties. |
-| `swDetailingDimToDimOffset` |  | See System Options and Document Properties. |
-| `swDetailingGtolBentLeaderLength` |  | See System Options and Document Properties. |
-| `swDetailingGtolFrameLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingGtolLeaderLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingHatchDensityLimit` |  | See System Options and Document Properties. |
-| `swDetailingLocationLabelFrameLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingLocationLabelPadding` |  | See System Options and Document Properties. |
-| `swDetailingLocationLabelStyleCustomSize` |  | See System Options and Document Properties. |
+| `swCustomizedImportTolerance` |  | See "System Options > Import > General". |
+| `swDetailingAnnotationBentLeaderLength` |  | See "Document Properties > Annotations". |
+| `swDetailingArrowHeight` |  | See "Document Properties > Dimensions". |
+| `swDetailingArrowLength` |  | See "Document Properties > Dimensions". |
+| `swDetailingArrowWidth` |  | See "Document Properties > Dimensions". |
+| `swDetailingBalloonBentLeaderLength` |  | See "Document Properties > Annotations > Balloons". |
+| `swDetailingBalloonFrameLineThicknessCustom` |  | See "Document Properties > Annotations > Balloons". |
+| `swDetailingBalloonLeaderLineThicknessCustom` |  | See "Document Properties > Annotations > Balloons". |
+| `swDetailingBalloonQtyGapDistance` |  | See "Document Properties > Annotations > Balloons". |
+| `swDetailingBOMBalloonCustomSize` |  | See "Document Properties > Annotations > Balloons". |
+| `swDetailingBOMBalloonPadding` |  | See "Document Properties > Annotations > Balloons". |
+| `swDetailingBOMStackedBalloonCustomSize` |  | See "Document Properties > Annotations > Balloons". |
+| `swDetailingBOMStackedBalloonPadding` |  | See "Document Properties > Annotations > Balloons". |
+| `swDetailingBorderAddPadding` |  | See "Document Properties > Annotations > Notes". |
+| `swDetailingBorderInnerCenterZoneDividerLength` |  | See "Document Properties > Borders (drawings only)". |
+| `swDetailingBorderLeaderCustomLineThickness` |  | See "Document Properties > Borders (drawings only)". |
+| `swDetailingBorderOuterCenterZoneDividerLength` |  | See "Document Properties > Borders (drawings only)". |
+| `swDetailingBorderUserDefined` |  | See "Document Properties > Annotations > Notes". |
+| `swDetailingBorderZoneDividerCustomLineThickness` |  | See "Document Properties > Borders (drawings only)". |
+| `swDetailingBorderZoneDividerLength` |  | See "Document Properties > Borders (drawings only)". |
+| `swDetailingBreakLineExtension` |  | See "Document Properties > Detailing". |
+| `swDetailingBreakLineGap` |  | See "Document Properties > Detailing". |
+| `swDetailingCenterlineExtension` |  | See "Document Properties > Centerlines/CenterMarks". |
+| `swDetailingCenterMarkGap` |  | See "Document Properties > Centerlines/CenterMarks". |
+| `swDetailingCenterMarkSize` |  | See "Document Properties > Centerlines/CenterMarks". |
+| `swDetailingCenterOfMassSize` |  | See "Document Properties > Detailing". |
+| `swDetailingDatumFrameLineThicknessCustom` |  | See "Document Properties > Annotations > Datums". |
+| `swDetailingDatumLeaderLineThicknessCustom` |  | See "Document Properties > Annotations > Datums". |
+| `swDetailingDimBentLeaderLength` |  | See "Document Properties > Dimensions". |
+| `swDetailingDimBreakGap` |  | See "Document Properties > Dimensions". |
+| `swDetailingDimFontHeight` |  | See "System Options > Miscellaneous". |
+| `swDetailingDimRadialSnapAngle` |  | See "Document Properties > Dimensions". |
+| `swDetailingDimToDimOffset` |  | See "Document Properties > Dimensions". |
+| `swDetailingGtolBentLeaderLength` |  | See "Document Properties > Annotations > Geometric Tolerances". |
+| `swDetailingGtolFrameLineThicknessCustom` |  | See "Document Properties > Annotations > Geometric Tolerances". |
+| `swDetailingGtolLeaderLineThicknessCustom` |  | See "Document Properties > Annotations > Geometric Tolerances". |
+| `swDetailingHatchDensityLimit` |  | See "Document Properties > Detailing". |
+| `swDetailingLocationLabelFrameLineThicknessCustom` |  | See "Document Properties > Annotations > Location Label". |
+| `swDetailingLocationLabelPadding` |  | See "Document Properties > Annotations > Location Label". |
+| `swDetailingLocationLabelStyleCustomSize` |  | See "Document Properties > Annotations > Location Label". |
 | `swDetailingMaxAngularToleranceValue` |  | See System Options and Document Properties. |
 | `swDetailingMaxLinearToleranceValue` |  | See System Options and Document Properties. |
-| `swDetailingMaxToleranceValue` |  | See System Options and Document Properties. |
+| `swDetailingMaxToleranceValue` |  | See "Document Properties > Dimensions > Dimension Tolerance". |
 | `swDetailingMaxWitnessLineLength` |  | See System Options and Document Properties. |
 | `swDetailingMinAngularToleranceValue` |  | See System Options and Document Properties. |
 | `swDetailingMinLinearToleranceValue` |  | See System Options and Document Properties. |
-| `swDetailingMinToleranceValue` |  | See System Options and Document Properties. |
-| `swDetailingNoteBentLeaderLength` |  | See System Options and Document Properties. |
+| `swDetailingMinToleranceValue` |  | See "Document Properties > Dimensions > Dimension Tolerance". |
+| `swDetailingNoteBentLeaderLength` |  | See "Document Properties > Annotations > Notes". |
 | `swDetailingNoteFontHeight` |  | See System Options and Document Properties. |
-| `swDetailingNoteLeaderLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingObjectToDimOffset` |  | See System Options and Document Properties. |
-| `swDetailingOrdinateSize` |  | See System Options and Document Properties. |
-| `swDetailingParaSpacing` |  | See System Options and Document Properties. |
-| `swDetailingRevisionCloudLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingRevisionCloudMaxArcRadius` |  | See System Options and Document Properties. |
-| `swDetailingSectionArrowHeight` |  | See System Options and Document Properties. |
-| `swDetailingSectionArrowLength` |  | See System Options and Document Properties. |
-| `swDetailingSectionArrowWidth` |  | See System Options and Document Properties. |
-| `swDetailingSFSymbolBentLeaderLength` |  | See System Options and Document Properties. |
-| `swDetailingSFSymbolLeaderLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingTablesHorizontalPadding` |  | See System Options and Document Properties. |
-| `swDetailingTablesVerticalPadding` |  | See System Options and Document Properties. |
-| `swDetailingToleranceFitTolTextHeight` |  | See System Options and Document Properties. |
-| `swDetailingToleranceFitTolTextScale` |  | See System Options and Document Properties. |
-| `swDetailingToleranceTextHeight` |  | See System Options and Document Properties. |
-| `swDetailingToleranceTextScale` |  | See System Options and Document Properties. |
-| `swDetailingWeldSymbolLeaderLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swDetailingWitnessLineExtension` |  | See System Options and Document Properties. |
-| `swDetailingWitnessLineGap` |  | See System Options and Document Properties. |
-| `swDimensionsExtensionLineStyleThicknessCustom` |  | See System Options and Document Properties. |
+| `swDetailingNoteLeaderLineThicknessCustom` |  | See "Document Properties > Annotations > Notes". |
+| `swDetailingObjectToDimOffset` |  | See "Document Properties > Dimensions". |
+| `swDetailingOrdinateSize` |  | See "Document Properties > Dimensions > Ordinate". |
+| `swDetailingParaSpacing` |  | See "Document Properties > Annotations > Notes". |
+| `swDetailingRevisionCloudLineThicknessCustom` |  | See "Document Properties > Annotations > Revision Clouds". |
+| `swDetailingRevisionCloudMaxArcRadius` |  | See "Document Properties > Annotations > Revision Clouds". |
+| `swDetailingSectionArrowHeight` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionArrowLength` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionArrowWidth` |  | See "Document Properties > Views > Section". |
+| `swDetailingSFSymbolBentLeaderLength` |  | See "Document Properties > Annotations > Surface Finishes". |
+| `swDetailingSFSymbolLeaderLineThicknessCustom` |  | See "Document Properties > Annotations > Surface Finishes". |
+| `swDetailingTablesHorizontalPadding` |  | See "Document Properties > Tables". |
+| `swDetailingTablesVerticalPadding` |  | See "Document Properties > Tables". |
+| `swDetailingToleranceFitTolTextHeight` |  | See "Document Properties > Dimensions > Dimension Tolerance". |
+| `swDetailingToleranceFitTolTextScale` |  | See "Document Properties > Dimensions > Dimension Tolerance". |
+| `swDetailingToleranceTextHeight` |  | See "Document Properties > Dimensions > Dimension Tolerance". |
+| `swDetailingToleranceTextScale` |  | See "Document Properties > Dimensions > Dimension Tolerance". |
+| `swDetailingWeldSymbolLeaderLineThicknessCustom` |  | See "Document Properties > Annotations > Weld Symbols". |
+| `swDetailingWitnessLineExtension` |  | See "Document Properties > Dimensions". |
+| `swDetailingWitnessLineGap` |  | See "Document Properties > Dimensions". |
+| `swDimensionsExtensionLineStyleThicknessCustom` |  | See "Document Properties > Dimensions > Angle", "Document Properties > Dimensions > Angular Running", "Document Properties > Dimensions > Arc Length" and 3 more. |
 | `swDocumentColorAdvancedAmbient` |  | See System Options and Document Properties. |
 | `swDocumentColorAdvancedDiffuse` |  | See System Options and Document Properties. |
 | `swDocumentColorAdvancedEmission` |  | See System Options and Document Properties. |
 | `swDocumentColorAdvancedShininess` |  | See System Options and Document Properties. |
 | `swDocumentColorAdvancedSpecularity` |  | See System Options and Document Properties. |
 | `swDocumentColorAdvancedTransparency` |  | See System Options and Document Properties. |
-| `swDrawingAreaHatchAngle` |  | See System Options and Document Properties. |
-| `swDrawingAreaHatchScale` |  | See System Options and Document Properties. |
-| `swDrawingDefaultSheetScaleDenominator` |  | See System Options and Document Properties. |
-| `swDrawingDefaultSheetScaleNumerator` |  | See System Options and Document Properties. |
-| `swDrawingDetailViewScale` |  | See System Options and Document Properties. |
-| `swDrawingKeyboardMovementIncrement` |  | See System Options and Document Properties. |
-| `swDxfMergingDistance` |  | See System Options and Document Properties. |
-| `swDxfOutputScaleFactor` |  | See System Options and Document Properties. |
-| `swGridMajorSpacing` |  | See System Options and Document Properties. |
-| `swHoleTableTagAngle` |  | See System Options and Document Properties. |
-| `swHoleTableTagOffset` |  | See System Options and Document Properties. |
-| `swImageQualityShadedDeviation` |  | See System Options and Document Properties. |
-| `swLineFontAdjoiningComponentCustom` |  | See System Options and Document Properties. |
-| `swLineFontBendLineDownThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontBendLineUpThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontBreakLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontConstructionCurvesThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontCosmeticThreadThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontCrosshatchThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontDetailBorderThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontDetailCircleThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontDimensionsThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontEmphasizedSectionThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontEnvelopeComponentThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontExplodedLinesThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontHiddenEdgesThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontHideTangentEdgeThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontSectionLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontSketchCurvesThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontSpeedPakDrawingsModelEdgesThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontTangentEdgesThicknessCustom` |  | See System Options and Document Properties. |
+| `swDrawingAreaHatchAngle` |  | See "System Options > Drawings > AreaHatch/Fill". |
+| `swDrawingAreaHatchScale` |  | See "System Options > Drawings > AreaHatch/Fill". |
+| `swDrawingDefaultSheetScaleDenominator` |  | See "System Options > Miscellaneous". |
+| `swDrawingDefaultSheetScaleNumerator` |  | See "System Options > Miscellaneous". |
+| `swDrawingDetailViewScale` |  | See "System Options > Drawings". |
+| `swDrawingKeyboardMovementIncrement` |  | See "System Options > Drawings". |
+| `swDxfMergingDistance` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDxfOutputScaleFactor` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swGridMajorSpacing` |  | See "Document Properties > Grid/Snap". |
+| `swHoleTableTagAngle` |  | See "Document Properties > Tables > Hole". |
+| `swHoleTableTagOffset` |  | See "Document Properties > Tables > Hole". |
+| `swImageQualityShadedDeviation` |  | See "Document Properties > Image Quality". |
+| `swLineFontAdjoiningComponentCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontBendLineDownThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontBendLineUpThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontBreakLineThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontConstructionCurvesThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontCosmeticThreadThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontCrosshatchThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontDetailBorderThicknessCustom` |  | See "Document Properties > Views > Detail". |
+| `swLineFontDetailCircleThicknessCustom` |  | See "Document Properties > Views > Detail". |
+| `swLineFontDimensionsThicknessCustom` |  | See "Document Properties > Dimensions > Angle", "Document Properties > Dimensions > Angular Running", "Document Properties > Dimensions > Arc Length" and 6 more. |
+| `swLineFontEmphasizedSectionThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontEnvelopeComponentThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontExplodedLinesThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontHiddenEdgesThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontHideTangentEdgeThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontSectionLineThicknessCustom` |  | See "Document Properties > Views > Section". |
+| `swLineFontSketchCurvesThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontSpeedPakDrawingsModelEdgesThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swLineFontTangentEdgesThicknessCustom` |  | See "Document Properties > Line Font". |
 | `swLineFontViewArrowThicknessCustom` |  | See System Options and Document Properties. |
-| `swLineFontVisibleEdgesThicknessCustom` |  | See System Options and Document Properties. |
-| `swMateAnimationSpeed` |  | See System Options and Document Properties. |
-| `swMaterialPropertyCrosshatchAngle` |  | See System Options and Document Properties. |
-| `swMaterialPropertyCrosshatchScale` |  | See System Options and Document Properties. |
-| `swMaterialPropertyDensity` |  | See System Options and Document Properties. |
-| `swMatesMaximumDeviationForMisalignedMates` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterBottomMargin` |  | See System Options and Document Properties. |
+| `swLineFontVisibleEdgesThicknessCustom` |  | See "Document Properties > Line Font". |
+| `swMateAnimationSpeed` |  | See "System Options > Performance". |
+| `swMaterialPropertyCrosshatchAngle` |  | See "Document Properties > Material Properties". |
+| `swMaterialPropertyCrosshatchScale` |  | See "Document Properties > Material Properties". |
+| `swMaterialPropertyDensity` |  | See "Document Properties > Material Properties". |
+| `swMatesMaximumDeviationForMisalignedMates` |  | See "Document Properties > Mates". |
+| `swPageSetupPrinterBottomMargin` |  | See "File > Print > Margins". |
 | `swPageSetupPrinterDrawingScale` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterLeftMargin` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterNormalLineWeight` |  | See System Options and Document Properties. |
+| `swPageSetupPrinterLeftMargin` |  | See "File > Print > Margins". |
+| `swPageSetupPrinterNormalLineWeight` |  | See "Document Properties > Line Thickness", "File > Print > Line Thickness". |
 | `swPageSetupPrinterPartAsmScale` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterRightMargin` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterThick2LineWeight` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterThick3LineWeight` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterThick4LineWeight` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterThick5LineWeight` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterThick6LineWeight` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterThickLineWeight` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterThinLineWeight` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterTopMargin` |  | See System Options and Document Properties. |
-| `swPartDimXpertAngularUnitTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertChainInnerTolLowerValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertChainInnerTolUpperValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertChainPatternLocTolLowerValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertChainPatternLocTolUpperValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertChamferAngleTolLowerValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertChamferAngleTolUpperValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertChamferDistanceTolLowerValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertChamferDistanceTolUpperValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertChamferMaxWidth` |  | See System Options and Document Properties. |
-| `swPartDimXpertChamferWidthRatio` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricPositionCompositeTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricPositionTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricPrimaryTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricRunoutTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricSecondFeatureSizeTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricSecondPlaneFeatureTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricSurfaceProfileCompositeTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricSurfaceProfileTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricThirdFeatureSizeTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricThirdPlaneFeatureTolValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertLengthUnitTol1Value` |  | See System Options and Document Properties. |
-| `swPartDimXpertLengthUnitTol2Value` |  | See System Options and Document Properties. |
-| `swPartDimXpertLengthUnitTol3Value` |  | See System Options and Document Properties. |
-| `swPartDimXpertLocationAngleTolLowerValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertLocationAngleTolUpperValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertLocationDistanceTolLowerValue` |  | See System Options and Document Properties. |
-| `swPartDimXpertLocationDistanceTolUpperValue` |  | See System Options and Document Properties. |
+| `swPageSetupPrinterRightMargin` |  | See "File > Print > Margins". |
+| `swPageSetupPrinterThick2LineWeight` |  | See "Document Properties > Line Thickness", "File > Print > Line Thickness". |
+| `swPageSetupPrinterThick3LineWeight` |  | See "Document Properties > Line Thickness", "File > Print > Line Thickness". |
+| `swPageSetupPrinterThick4LineWeight` |  | See "Document Properties > Line Thickness", "File > Print > Line Thickness". |
+| `swPageSetupPrinterThick5LineWeight` |  | See "Document Properties > Line Thickness", "File > Print > Line Thickness". |
+| `swPageSetupPrinterThick6LineWeight` |  | See "Document Properties > Line Thickness", "File > Print > Line Thickness". |
+| `swPageSetupPrinterThickLineWeight` |  | See "Document Properties > Line Thickness", "File > Print > Line Thickness". |
+| `swPageSetupPrinterThinLineWeight` |  | See "Document Properties > Line Thickness", "File > Print > Line Thickness". |
+| `swPageSetupPrinterTopMargin` |  | See "File > Print > Margins". |
+| `swPartDimXpertAngularUnitTolValue` |  | See "Document Properties > DimXpert". |
+| `swPartDimXpertChainInnerTolLowerValue` |  | See "Document Properties > DimXpert > Chain Dimension". |
+| `swPartDimXpertChainInnerTolUpperValue` |  | See "Document Properties > DimXpert > Chain Dimension". |
+| `swPartDimXpertChainPatternLocTolLowerValue` |  | See "Document Properties > DimXpert > Chain Dimension". |
+| `swPartDimXpertChainPatternLocTolUpperValue` |  | See "Document Properties > DimXpert > Chain Dimension". |
+| `swPartDimXpertChamferAngleTolLowerValue` |  | See "Document Properties > DimXpert > Chamfer Controls". |
+| `swPartDimXpertChamferAngleTolUpperValue` |  | See "Document Properties > DimXpert > Chamfer Controls". |
+| `swPartDimXpertChamferDistanceTolLowerValue` |  | See "Document Properties > DimXpert > Chamfer Controls". |
+| `swPartDimXpertChamferDistanceTolUpperValue` |  | See "Document Properties > DimXpert > Chamfer Controls". |
+| `swPartDimXpertChamferMaxWidth` |  | See "Document Properties > DimXpert > Chamfer Controls". |
+| `swPartDimXpertChamferWidthRatio` |  | See "Document Properties > DimXpert > Chamfer Controls". |
+| `swPartDimXpertGeometricPositionCompositeTolValue` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricPositionTolValue` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricPrimaryTolValue` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricRunoutTolValue` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricSecondFeatureSizeTolValue` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricSecondPlaneFeatureTolValue` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricSurfaceProfileCompositeTolValue` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricSurfaceProfileTolValue` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricThirdFeatureSizeTolValue` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricThirdPlaneFeatureTolValue` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertLengthUnitTol1Value` |  | See "Document Properties > DimXpert". |
+| `swPartDimXpertLengthUnitTol2Value` |  | See "Document Properties > DimXpert". |
+| `swPartDimXpertLengthUnitTol3Value` |  | See "Document Properties > DimXpert". |
+| `swPartDimXpertLocationAngleTolLowerValue` |  | See "Document Properties > DimXpert > Location Dimension". |
+| `swPartDimXpertLocationAngleTolUpperValue` |  | See "Document Properties > DimXpert > Location Dimension". |
+| `swPartDimXpertLocationDistanceTolLowerValue` |  | See "Document Properties > DimXpert > Location Dimension". |
+| `swPartDimXpertLocationDistanceTolUpperValue` |  | See "Document Properties > DimXpert > Location Dimension". |
 | `swPartDimXpertSizeCounterboreDiameterTolLowerValue` |  | See System Options and Document Properties. |
 | `swPartDimXpertSizeCounterboreDiameterTolUpperValue` |  | See System Options and Document Properties. |
 | `swPartDimXpertSizeCountersinkAngleTolLowerValue` |  | See System Options and Document Properties. |
@@ -199,41 +199,41 @@ User-preference enumerators for system options and document properties.
 | `swPartDimXpertSizeLengthSlotTolUpperValue` |  | See System Options and Document Properties. |
 | `swPartDimXpertSizeWidthSlotTolLowerValue` |  | See System Options and Document Properties. |
 | `swPartDimXpertSizeWidthSlotTolUpperValue` |  | See System Options and Document Properties. |
-| `swPLYAngleTolerance` |  | See System Options and Document Properties. |
-| `swPLYDeviation` |  | See System Options and Document Properties. |
-| `swPrint3DBoxX` |  | See System Options and Document Properties. |
-| `swPrint3DBoxY` |  | See System Options and Document Properties. |
-| `swPrint3DBoxZ` |  | See System Options and Document Properties. |
-| `swPunchTableTagAngle` |  | See System Options and Document Properties. |
-| `swPunchTableTagOffset` |  | See System Options and Document Properties. |
-| `swQuickViewTransparencyLevel` |  | See System Options and Document Properties. |
-| `swSheetMetalBendNotesBorderSizeCustom` |  | See System Options and Document Properties. |
-| `swSheetMetalBendNotesLeaderLength` |  | See System Options and Document Properties. |
-| `swSheetMetalBendNotesLeaderLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swSheetMetalMBDBorderSizeCustom` |  | See System Options and Document Properties. |
-| `swSheetMetalMBDLeaderLength` |  | See System Options and Document Properties. |
-| `swSheetMetalMBDLeaderLineThicknessCustom` |  | See System Options and Document Properties. |
-| `swSketchSnapsAngleValue` |  | See System Options and Document Properties. |
-| `swSmartMateSensitivity` |  | See System Options and Document Properties. |
+| `swPLYAngleTolerance` |  | See "System Options > Export > PLY". |
+| `swPLYDeviation` |  | See "System Options > Export > PLY". |
+| `swPrint3DBoxX` |  | See "File > Print3D". |
+| `swPrint3DBoxY` |  | See "File > Print3D". |
+| `swPrint3DBoxZ` |  | See "File > Print3D". |
+| `swPunchTableTagAngle` |  | See "Document Properties > Tables > Punch". |
+| `swPunchTableTagOffset` |  | See "Document Properties > Tables > Punch". |
+| `swQuickViewTransparencyLevel` |  | See "View > Modify > Filter Modified Components". |
+| `swSheetMetalBendNotesBorderSizeCustom` |  | See "Document Properties > Sheet Metal". |
+| `swSheetMetalBendNotesLeaderLength` |  | See "Document Properties > Sheet Metal". |
+| `swSheetMetalBendNotesLeaderLineThicknessCustom` |  | See "Document Properties > Sheet Metal". |
+| `swSheetMetalMBDBorderSizeCustom` |  | See "Document Properties > Sheet Metal MBD". |
+| `swSheetMetalMBDLeaderLength` |  | See "Document Properties > Sheet Metal MBD". |
+| `swSheetMetalMBDLeaderLineThicknessCustom` |  | See "Document Properties > Sheet Metal MBD". |
+| `swSketchSnapsAngleValue` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSmartMateSensitivity` |  | See "System Options > Performance". |
 | `swSnapToAngleValue` |  | See System Options and Document Properties. |
-| `swSpinBoxAngleIncrement` |  | See System Options and Document Properties. |
-| `swSpinBoxEnglishLengthIncrement` |  | See System Options and Document Properties. |
-| `swSpinBoxMetricLengthIncrement` |  | See System Options and Document Properties. |
-| `swSpinBoxTimeIncrement` |  | See System Options and Document Properties. |
-| `swSTLAngleTolerance` |  | See System Options and Document Properties. |
-| `swSTLDeviation` |  | See System Options and Document Properties. |
+| `swSpinBoxAngleIncrement` |  | See "System Options > Spin Box Increments". |
+| `swSpinBoxEnglishLengthIncrement` |  | See "System Options > Spin Box Increments". |
+| `swSpinBoxMetricLengthIncrement` |  | See "System Options > Spin Box Increments". |
+| `swSpinBoxTimeIncrement` |  | See "System Options > Spin Box Increments". |
+| `swSTLAngleTolerance` |  | See "System Options > Export > 3MF", "System Options > Export > AMF", "System Options > Export > STL". |
+| `swSTLDeviation` |  | See "System Options > Export > 3MF", "System Options > Export > AMF", "System Options > Export > STL". |
 | `swSystemTouchRotateVersusPanThreshhold` |  | See System Options and Document Properties. |
-| `swSystemTouchRotateWidth` |  | See System Options and Document Properties. |
-| `swTiffPrintDrawingPaperHeight` |  | See System Options and Document Properties. |
-| `swTiffPrintDrawingPaperWidth` |  | See System Options and Document Properties. |
+| `swSystemTouchRotateWidth` |  | See "System Options > Touch". |
+| `swTiffPrintDrawingPaperHeight` |  | See "System Options > Export > TIF/PSD/JPG/PNG". |
+| `swTiffPrintDrawingPaperWidth` |  | See "System Options > Export > TIF/PSD/JPG/PNG". |
 | `swTiffPrintPaperHeight` |  | See System Options and Document Properties. |
 | `swTiffPrintPaperWidth` |  | See System Options and Document Properties. |
-| `swTwistCountValuePerMeter` |  | See System Options and Document Properties. |
-| `swViewAnimationSpeed` |  | See System Options and Document Properties. |
-| `swViewRotationArrowKeys` |  | See System Options and Document Properties. |
-| `swViewSelectorSpeed` |  | See System Options and Document Properties. |
-| `swViewTransitionHideShowComponent` |  | See System Options and Document Properties. |
-| `swViewTransitionIsolate` |  | See System Options and Document Properties. |
+| `swTwistCountValuePerMeter` |  | See "Twisted Pair Parameters". |
+| `swViewAnimationSpeed` |  | See "System Options > View". |
+| `swViewRotationArrowKeys` |  | See "System Options > View". |
+| `swViewSelectorSpeed` |  | See "System Options > View". |
+| `swViewTransitionHideShowComponent` |  | See "System Options > View". |
+| `swViewTransitionIsolate` |  | See "System Options > View". |
 
 ## See Also
 

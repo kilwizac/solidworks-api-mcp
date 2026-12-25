@@ -16,7 +16,7 @@ Sews sheets to make a sheet (surface) or solid bodies.
 ## Signature
 
 ```csharp
-System.Int32 ICreateBodiesFromSheets2(System.Int32 NSheets, ref Body2 Sheets, System.Int32 Options, System.Double KnittingTolerance, out System.Int32 NResults, out Body2 Results)
+System.Int32 ICreateBodiesFromSheets2(System.Int32 NSheets, ref Body2 Sheets, System.Int32 Options, System.Double KnittingTolerance, ref System.Int32 NResults, ref Body2 Results)
 ```
 
 ## Parameters

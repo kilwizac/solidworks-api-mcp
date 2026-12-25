@@ -29,5 +29,6 @@ SOLIDWORKS 1999 and later
 
 ## Examples
 
-- [ISketchArc](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchArc.html)
+See the examples.
+
 - [Get All Elements of Sketch (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_All_Elements_of_Sketch_Example_VB.htm)

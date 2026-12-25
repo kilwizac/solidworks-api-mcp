@@ -16,7 +16,7 @@ Gets information about the specified leader on this GTol.
 ## Signature
 
 ```csharp
-System.Double IGetLeaderAtIndex2(System.Int32 Index, out System.Int32 PointCount)
+System.Double IGetLeaderAtIndex2(System.Int32 Index, ref System.Int32 PointCount)
 ```
 
 ## Parameters
@@ -28,9 +28,8 @@ System.Double IGetLeaderAtIndex2(System.Int32 Index, out System.Int32 PointCount
 
 - in-process, unmanaged C++: Pointer to array of doubles (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

@@ -31,3 +31,7 @@ Default value of this property is swUserMessageBarResponseType_e.swUserMessageBa
 ## Availability
 
 SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+See the examples.

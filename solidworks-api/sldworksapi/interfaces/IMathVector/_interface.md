@@ -52,7 +52,7 @@ Provides a simplified interface for manipulating math vectors.
 - `IMathVector.Subtract`
 - `IMathVector.ISubtract`
 - `IModelView.Translation3`
-- `IPlaneManipulator`
+- `IPlaneManipulator.Normal`
 - `IRuledSurfaceFeatureData.DirectionVector`
 - `ISectionViewData.GetFirstPlaneParameters`
 - `ISectionViewData.GetSecondPlaneParameters`

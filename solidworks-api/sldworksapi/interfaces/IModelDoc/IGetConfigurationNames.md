@@ -16,7 +16,7 @@ Obsolete. Superseded by IModelDoc2::IGetConfigurationNames.
 ## Signature
 
 ```csharp
-System.String IGetConfigurationNames(out System.Int32 Count)
+System.String IGetConfigurationNames(ref System.Int32 Count)
 ```
 
 ## Parameters

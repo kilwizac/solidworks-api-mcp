@@ -96,6 +96,19 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
       expect(tools.get_enum_values({ enum: "swDocumentTypes_e" })).not.toHaveProperty("note");
     });
 
+    it("names the settings page of a preference", () => {
+      const { values } = tools.get_enum_values({ enum: "swUserPreferenceToggle_e", filter: "swStepExportFaceEdgeProps" });
+      expect(values).toMatchObject([{ description: 'See "System Options > Export > STEP".' }]);
+      expect(tools.get_page({ id: "System Options > Export > STEP" }).content).toContain("203 = STEP AP203 format");
+      expect(search({ query: "STEP export options", limit: 1 }).results[0]?.doc.id).toBe("System Options > Export > STEP");
+    });
+
+    it("says that the last page is the last", () => {
+      const last = tools.get_enum_values({ enum: "swUserPreferenceToggle_e", offset: 800 });
+      expect(last).toMatchObject({ truncated: false });
+      expect(last).not.toHaveProperty("next_offset");
+    });
+
     it("filters members and agrees across formats", () => {
       const filter = { enum: "swUserPreferenceToggle_e", filter: "3mf" };
       const json = tools.get_enum_values(filter);
@@ -103,6 +116,34 @@ describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
       expect(json.total).toBeLessThan(20);
       expect(tools.get_enum_values({ ...filter, format: "markdown" }).values).toEqual(json.values);
     });
+  });
+
+  describe("events", () => {
+    const handler = "DPartDocEvents_FileSaveNotifyEventHandler";
+
+    it("are found by the object that raises them", () => {
+      const { results } = search({ query: "file save", type: "event", interface: "IPartDoc", limit: 5 });
+      expect(results.length).toBeGreaterThan(2);
+      expect(results.every(({ doc }) => String(doc.id).startsWith("DPartDocEvents_"))).toBe(true);
+      expect(search({ query: "PartDoc FileSaveNotify", limit: 1 }).results[0]?.doc.id).toBe(handler);
+      expect(tools.lookup_method({ interface: "PartDoc", member: "FileSaveNotify" })).toMatchObject({
+        error: "Not found",
+        suggestions: [handler],
+      });
+    });
+
+    it("of outdated handlers lead to the current ones", () => {
+      expect(tools.get_page({ id: "IPropertyManagerPage2Handler5.OnButtonPress" })).toMatchObject({
+        obsolete: true,
+        superseded_by: ["IPropertyManagerPage2Handler9.OnButtonPress"],
+      });
+    });
+  });
+
+  it("tells how each argument is passed", () => {
+    const signature = (id: string) => String(tools.get_page({ id }).content);
+    expect(signature("ISldWorks.OpenDoc6")).toContain("ref System.Int32 Errors, ref System.Int32 Warnings");
+    expect(signature("ICustomPropertyManager.Get6")).toContain("out System.String ValOut");
   });
 
   describe("solidworks_find_usages", () => {

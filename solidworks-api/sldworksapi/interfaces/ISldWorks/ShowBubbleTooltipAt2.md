@@ -49,6 +49,10 @@ The Cookie, LinkStringID, LinkString, and Callback parameters are intended for u
 
 SOLIDWORKS 2010 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.ShowBubbleTooltipAt2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~ShowBubbleTooltipAt2.html)
+
 ## See Also
 
 - `ISldWorks.ShowBubbleTooltip`

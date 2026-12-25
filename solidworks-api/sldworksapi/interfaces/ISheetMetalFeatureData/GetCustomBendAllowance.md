@@ -33,8 +33,9 @@ SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- [ISheetMetalFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISheetMetalFeatureData.html)
-- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)
+See the examples.
+
+See the examples.
 
 ## See Also
 

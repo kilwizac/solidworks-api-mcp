@@ -27,6 +27,10 @@ First selected face
 
 Do not use this method for general selection handling. If you want to handle items selected by the user or items selected with IModelDocExtension::SelectByID2, use ISelectionMgr::GetSelectedObject6.
 
+## Examples
+
+SOLIDWORKS 2001Plus FCS, Revision Number 10.0
+
 ## See Also
 
 - `IBody2.GetFirstSelectedFace`

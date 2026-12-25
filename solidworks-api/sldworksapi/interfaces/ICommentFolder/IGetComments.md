@@ -27,9 +27,8 @@ Comment IGetComments(System.Int32 Count)
 
 - in-process, unmanaged C++: Pointer to an array of IComment objects
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Availability
 
@@ -37,7 +36,7 @@ SOLIDWORKS 2006 SP0 and later
 
 ## Examples
 
-- [ICommentFolder::GetCommentCount](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICommentFolder~GetCommentCount.html)
+Before calling this method, call before to determine the size of the array.
 
 ## See Also
 

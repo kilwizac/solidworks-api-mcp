@@ -16,7 +16,7 @@ Gets the vertices in this loop.
 ## Signature
 
 ```csharp
-void IGetVertices(System.Int32 NumVertices, out Vertex Vertices)
+void IGetVertices(System.Int32 NumVertices, ref Vertex Vertices)
 ```
 
 ## Parameters
@@ -26,9 +26,8 @@ void IGetVertices(System.Int32 NumVertices, out Vertex Vertices)
 
   - in-process, unmanaged C++: Pointer to an array of vertices for this loop
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Availability
 

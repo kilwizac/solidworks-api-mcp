@@ -16,7 +16,7 @@ Gets the full path name of this gauge table.
 ## Signature
 
 ```csharp
-System.Boolean GetGaugeTablePath(out System.String GaugeTablePath)
+System.Boolean GetGaugeTablePath(ref System.String GaugeTablePath)
 ```
 
 ## Parameters
@@ -33,7 +33,7 @@ SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- [ISheetMetalGaugeTableParameters](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html)
+See the examples.
 
 ## See Also
 

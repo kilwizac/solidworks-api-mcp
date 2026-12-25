@@ -37,7 +37,7 @@ SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- [IInstanceToVaryOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IInstanceToVaryOptions.html)
+See the examples.
 
 ## See Also
 

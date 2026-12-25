@@ -28,10 +28,6 @@ Default radius of the symmetric fillet; default Distance 1 radius of the asymmet
 
 SOLIDWORKS 2001Plus SP0 and later
 
-## Examples
-
-- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)
-
 ## See Also
 
 - `ISimpleFilletFeatureData2.GetRadius`

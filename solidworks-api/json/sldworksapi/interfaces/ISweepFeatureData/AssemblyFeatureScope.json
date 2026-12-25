@@ -19,11 +19,6 @@
  "parameters": [],
  "returns": "True if the swept-cutfeature affects only selected components in the assembly, false if affects all components in the assembly (see Remarks)",
  "remarks": "Use this property, ISweepFeatureData::AutoSelectComponents, and ISweepFeatureData::PropagateFeatureToParts to insert sweep cuts into an assembly.\n\nThis API works with ISweepFeatureData::AutoSelectComponents to configure the scope of an assembly sweep feature. This API performs the same configuration that is done in the Feature Scope section of the PropertyManager page of the sweep feature:\n\n| AssemblyFeatureScope setting | AutoSelectComponents setting | PropertyManager page Feature Scope setting |\n|---|---|---|\n| False | Ignored | All components selected; Auto-select not visible |\n| True | If true, affected components are automatically selected; If false, manually select the affected components before calling this API | Selected components selected; If Auto-select is not checked, then manually select components |\n\nSee Accessing Selections that Define Features for additional details.",
- "examples": [
-  {
-   "title": "ISweepFeatureData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweepFeatureData.html"
-  }
- ],
+ "examples": [],
  "related": []
 }

@@ -16,7 +16,7 @@ Obsolete. Superseded by IEnumLoops2::Next.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out Loop Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out Loop Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

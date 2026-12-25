@@ -16,7 +16,7 @@ Gets the next face in the faces enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out Face2 Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out Face2 Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

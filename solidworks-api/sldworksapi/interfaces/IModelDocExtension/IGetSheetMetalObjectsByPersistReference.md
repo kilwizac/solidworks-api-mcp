@@ -16,22 +16,21 @@ Gets the object, or objects, in a folded sheet metal part that correspond to the
 ## Signature
 
 ```csharp
-System.Object IGetSheetMetalObjectsByPersistReference(System.Int32 Count, ref System.byte PersistId, out System.Int32 ErrorCode)
+System.Object IGetSheetMetalObjectsByPersistReference(System.Int32 Count, ref System.Byte PersistId, out System.Int32 ErrorCode)
 ```
 
 ## Parameters
 
 - `Count` (System.Int32): Number of persistent reference IDs
-- `PersistId` (System.byte): Persistent reference IDs returned by IModelDocExtension::GetFlattenSheetMetalPersistReference or IModelDocExtension::IGetFlattenSheetMetalPersistReference
+- `PersistId` (System.Byte): Persistent reference IDs returned by IModelDocExtension::GetFlattenSheetMetalPersistReference or IModelDocExtension::IGetFlattenSheetMetalPersistReference
 - `ErrorCode` (System.Int32): Error as defined by swPersistReferencedObjectStates_e
 
 ## Return Value
 
 - in-process, unmanaged C++: Pointer to an array of objects in a folded sheet metal part that correspond to the byte array of persistent reference IDs of an entity in a flattened sheet metal part
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

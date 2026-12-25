@@ -33,4 +33,4 @@ SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- [ISecondaryMemberBetweenPointsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html)
+See the examples.

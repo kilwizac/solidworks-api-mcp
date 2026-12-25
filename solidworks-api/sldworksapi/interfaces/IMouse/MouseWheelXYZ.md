@@ -40,3 +40,7 @@ The coordinate system is the model's coordinate system.
 ## Availability
 
 SOLIDWORKS 2009 SP0 and later
+
+## Examples
+
+- [Example on the help page of IMouse.MouseWheelXYZ](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMouse~MouseWheelXYZ.html)

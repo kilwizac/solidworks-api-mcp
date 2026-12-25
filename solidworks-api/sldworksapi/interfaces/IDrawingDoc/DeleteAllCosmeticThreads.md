@@ -31,6 +31,10 @@ This method also does not delete any cosmetic threads with callouts in a drawing
 
 SOLIDWORKS 2009 SP2 and later
 
+## Examples
+
+- [Example on the help page of IDrawingDoc.DeleteAllCosmeticThreads](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDrawingDoc~DeleteAllCosmeticThreads.html)
+
 ## See Also
 
 - `ICThread`

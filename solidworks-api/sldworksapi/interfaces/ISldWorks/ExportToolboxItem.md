@@ -40,6 +40,10 @@ standard_hole class_hole type.xslx
 
 SOLIDWORKS 2018 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.ExportToolboxItem](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~ExportToolboxItem.html)
+
 ## See Also
 
 - `ISldWorks.ImportToolboxItem`

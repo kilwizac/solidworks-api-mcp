@@ -32,6 +32,20 @@ describe("toMarkdown", () => {
     expect(markdown("<ol start='3'><li>c</li><li>d</li></ol>")).toBe("3. c\n4. d");
   });
 
+  it("numbers the steps of a list only", () => {
+    expect(markdown("<ol><li>a</li><p>note</p><li>b</li><ul><li>x</li></ul><li value='7'>c</li></ol>")).toBe(
+      "1. a\n  note\n2. b\n  - x\n7. c",
+    );
+    expect(markdown("<p>Kinds:</p><li>one</li><li>two</li><p>End.</p>")).toBe("Kinds:\n\n- one\n- two\n\nEnd.");
+  });
+
+  it("repeats a cell in the rows it spans", () => {
+    const rows = "<tr><td rowspan='2'>A</td><td>1</td></tr><tr><td>2</td></tr><tr><td>B</td><td>3</td></tr>";
+    expect(markdown(`<table><tr><th>Name</th><th>Value</th></tr>${rows}</table>`)).toBe(
+      "| Name | Value |\n|---|---|\n| A | 1 |\n| A | 2 |\n| B | 3 |",
+    );
+  });
+
   it("converts tables, and unwraps the ones that are only layout", () => {
     expect(markdown("<table><tr><th>If</th><th>Then</th></tr><tr><td>a|b</td><td>x<br>y</td></tr><tr><td colspan='2'>all</td></tr></table>")).toBe(
       "| If | Then |\n|---|---|\n| a\\|b | x; y |\n| all |  |",
@@ -51,8 +65,44 @@ describe("toMarkdown", () => {
 
   it("understands the authoring tool's own markup", () => {
     expect(markdown('Rotates by 90<symbol name="Degree"> about y.')).toBe("Rotates by 90° about y.");
-    expect(markdown("sa[3&cd; = count")).toBe("sa[3] = count");
+    expect(markdown("sa[3 + sa[3&cd; = count")).toBe("sa[3 + sa[3]] = count");
     expect(markdown("Feature<sup>2</sup>")).toBe("Feature^2");
+  });
+});
+
+describe("readReferenceTopic", () => {
+  const read = (rest: string, vb = "") =>
+    readReferenceTopic(
+      page(
+        "ReadOnly Property (IFoo)",
+        "Gets it.",
+        syntax("System.uint ReadOnly {get; set;}", `<div id="Syntax_VB"><pre>${vb}</pre></div>`) + rest,
+      ),
+    );
+
+  it("doesn't take a property's name for its access", () => {
+    expect(read("", "Property ReadOnly As System.Integer").isReadOnly).toBe(false);
+    expect(read("", "ReadOnly Property ReadOnly As System.Integer").isReadOnly).toBe(true);
+  });
+
+  it("keeps notes among the examples, and links to code instead of copying it", () => {
+    expect(read(section("exampleSection", "Example", "Call this method only in a drawing."))).toMatchObject({
+      exampleNotes: "Call this method only in a drawing.",
+      hasInlineExample: false,
+    });
+    expect(read(section("exampleSection", "Example", "<pre>Dim a As Object</pre>"))).toMatchObject({
+      exampleNotes: "",
+      hasInlineExample: true,
+    });
+  });
+
+  it("reads requirements and accessors that aren't links", () => {
+    const topic = read(
+      section("requirementsSection", "Requirements", "Needs a license.") +
+        section("accessorsSection", "Accessors", "IBar::GetFoo"),
+    );
+    expect(topic.remarks).toBe("Needs a license.");
+    expect(topic.accessors).toEqual([["IBar.GetFoo"]]);
   });
 });
 
@@ -170,8 +220,15 @@ const PAGES: Record<string, { title: string; html: string }> = {
       "enummembersSection",
       "Members",
       '<table class="FilteredItemListTable"><tr><th>Member</th><th>Description</th></tr>' +
-        "<tr><td><b>swKindBig</b></td><td>0x10; Big one</td></tr><tr><td>swKindSmall</td><td>Small one</td></tr></table>",
+        "<tr><td><b>swKindBig</b></td><td>0x10; Big one</td></tr><tr><td>swKindSmall</td><td>Small one</td></tr>" +
+        "<tr><td>swKindSet</td><td>See System Options and Document Properties.</td></tr></table>",
     ),
+  ),
+  "swconst/SO_Foo.htm": page(
+    "System Options > Foo",
+    "To display the dialog, click Tools > Options.",
+    "<table><tr><th>Setting</th><th>Get/Set Methods</th></tr>" +
+      "<tr><td>Show foos</td><td>IApp::GetToggle(swKind_e.swKindSet)</td></tr></table>",
   ),
   "sldworksapi/ReleaseNotes-sldworksapi.html": page(
     "Release Notes",
@@ -250,7 +307,16 @@ describe("the converted corpus", () => {
     expect(tools.get_enum_values({ enum: "swKind_e" }).values).toEqual([
       { member: "swKindBig", value: "16", description: "Big one" },
       { member: "swKindSmall", value: null, description: "Small one" },
+      { member: "swKindSet", value: null, description: 'See "System Options > Foo".' },
     ]);
+  });
+
+  it("has a guide for each page of settings", () => {
+    const setting = tools.get_page({ id: "System Options > Foo" });
+    expect(setting.url).toBe("https://help.solidworks.com/2026/english/api/swconst/SO_Foo.htm");
+    expect(setting.content).toContain("| Show foos | IApp::GetToggle(swKind_e.swKindSet) |");
+    expect(tools.list_names({ docset: "swconst", kind: "guide" }).names).toEqual(["System Options > Foo"]);
+    expect(tools.search_api({ query: "show foos option", limit: 1 }).results).toMatchObject([{ doc: { id: "System Options > Foo" } }]);
   });
 
   it("knows its release", () => {

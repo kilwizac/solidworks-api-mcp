@@ -27,17 +27,15 @@ void IGetEntitiesNeedUserId(Body2 Body, System.Int32 FaceCount, out Face2 Faces,
 
   - in-process, unmanaged C++: Pointer to an array of faces
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `EdgeCount` (System.Int32): Number of edges
 - `Edges` (Edge):
 
   - in-process, unmanaged C++: Pointer to an array of edges
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

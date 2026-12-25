@@ -16,7 +16,7 @@ Obsolete. Superseded by IModelDocExtension::IGetMassProperties.
 ## Signature
 
 ```csharp
-System.Double IGetMassProperties2(out System.Int32 Status)
+System.Double IGetMassProperties2(ref System.Int32 Status)
 ```
 
 ## Parameters

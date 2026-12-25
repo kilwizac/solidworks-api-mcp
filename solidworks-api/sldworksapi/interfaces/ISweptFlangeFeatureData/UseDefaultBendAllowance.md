@@ -36,4 +36,4 @@ SOLIDWORKS 2021 SP0 and later
 
 ## Examples
 
-- [ISweptFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISweptFlangeFeatureData.html)
+See the examples.

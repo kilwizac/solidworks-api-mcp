@@ -15,6 +15,10 @@ Allows access to all File > Save As options when saving a SOLIDWORKS Part, Assem
 
 SOLIDWORKS 2020 SP2 and later
 
+## Examples
+
+- [Example on the help page of IAdvancedSaveAsOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedSaveAsOptions.html)
+
 ## Accessors
 
 - `IModelDocExtension.GetAdvancedSaveAsOptions`

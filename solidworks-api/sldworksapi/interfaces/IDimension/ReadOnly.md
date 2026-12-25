@@ -7,7 +7,7 @@ docset: sldworksapi
 deprecated: false
 since_version: unknown
 categories: [dimensions, documents]
-readonly: true
+readonly: false
 ---
 
 # IDimension.ReadOnly

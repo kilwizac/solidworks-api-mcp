@@ -16,7 +16,7 @@ Gets the entities to which this block instance is attached.
 ## Signature
 
 ```csharp
-System.Boolean GetAttachedEntities(out System.Object Entities, out System.Object EntityTypes)
+System.Boolean GetAttachedEntities(ref System.Object Entities, ref System.Object EntityTypes)
 ```
 
 ## Parameters

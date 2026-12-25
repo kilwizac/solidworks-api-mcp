@@ -37,6 +37,7 @@ SOLIDWORKS 2021 SP0 and later
 
 - [Get Visible Drawing Components (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Visible_Drawing_Components_Example_VBNET.htm)
 - [Get Visible Drawing Components (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Visible_Drawing_Components_Example_CSharp.htm)
+- [Example on the help page of IView.GetVisibleDrawingComponents](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IView~GetVisibleDrawingComponents.html)
 
 ## See Also
 

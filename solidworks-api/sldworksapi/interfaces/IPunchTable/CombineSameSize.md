@@ -41,8 +41,8 @@ If this property is set to true, the punch table looks like this:
 | TAG | PUNCH ID | X LOCATION | Y LOCATION | ANGLE | QUANTITY |
 |---|---|---|---|---|---|
 | A1 | 135 | 107 | 300 | 90 | 1 |
-| A2 | 200 | 150 | 90 | 1 |  |
-| A3 | 300 | 200 | 90 | 1 |  |
+| A2 | 135 | 200 | 150 | 90 | 1 |
+| A3 | 135 | 300 | 200 | 90 | 1 |
 
 ## Availability
 

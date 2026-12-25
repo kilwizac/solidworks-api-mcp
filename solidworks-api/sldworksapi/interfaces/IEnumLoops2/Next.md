@@ -16,7 +16,7 @@ Gets the next loop in the loops enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out Loop2 Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out Loop2 Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

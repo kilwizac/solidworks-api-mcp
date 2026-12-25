@@ -25,12 +25,12 @@
   {
    "name": "Names",
    "type": "System.String",
-   "description": "- in-process, unmanaged C++: Pointer to an array of strings of full path names of components to add\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method."
+   "description": "- in-process, unmanaged C++: Pointer to an array of strings of full path names of components to add\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method."
   },
   {
    "name": "Transforms",
    "type": "System.Double",
-   "description": "- in-process, unmanaged C++: Pointer to an array of doubles of component transforms\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method."
+   "description": "- in-process, unmanaged C++: Pointer to an array of doubles of component transforms\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method."
   },
   {
    "name": "CoordinateSystemNameCount",
@@ -40,10 +40,10 @@
   {
    "name": "CoordinateSystemNames",
    "type": "System.String",
-   "description": "- in-process, unmanaged C++: Pointer to an array of strings of coordinate system names\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method."
+   "description": "- in-process, unmanaged C++: Pointer to an array of strings of coordinate system names\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method."
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of IComponent2\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of IComponent2\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Transforms contains an array of [Count x 16] doubles. This parameter stores one transformation matrix of 16 doubles for each component in Names. If a component's transformation matrix is null, then the component is placed in the assembly such that the component's user-defined coordinate system coincides exactly with the default coordinate system of the assembly (no transformation). See IMathTransform for details about transformation matrices.\n\nCoordinateSystemNames contains a user-defined coordinate system name for each component in Names. If a component's user-defined coordinate system is an empty string, then the component is placed in the assembly with respect to the default coordinate system of the component.\n\nThe application must allocate the array of components, and it is also responsible for releasing the returned array of components.",
  "examples": [],
  "related": [

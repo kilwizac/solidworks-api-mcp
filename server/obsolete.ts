@@ -2,7 +2,7 @@ import type { SearchDocument } from "./types";
 import { getString } from "./util";
 
 /** The docs mark superseded members with a summary like "Obsolete. Superseded by ...". */
-const OBSOLETE_RE = /^\s*(?:obsolete\b|not supported in SOLIDWORKS \d+ and later\b)|\bobsolete and has not been superseded\b/i;
+const OBSOLETE_RE = /^\s*(?:obsoleted?\b|not supported in SOLIDWORKS \d+ and later\b)|\bobsolete and has not been superseded\b/i;
 /** What follows "Superseded by" (which the docs also misspell) or "Obsolete. See", up to the end of the sentence. */
 const SUPERSEDED_RE = /(?:\bsup\w*eded(?: by)?\b|\bobsolete\. see\b)\s*([\s\S]*?)(?:\.\s|\.?\s*$)/i;
 const REFERENCE_RE = /\b(?:([A-Z]\w*)\s*(?:::|\.)\s*(\w+)|([ID][A-Z]\w+))/g;

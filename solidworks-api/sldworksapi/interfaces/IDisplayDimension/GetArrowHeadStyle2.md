@@ -16,7 +16,7 @@ Gets the arrowhead style used by this display dimension.
 ## Signature
 
 ```csharp
-System.Boolean GetArrowHeadStyle2(out System.Int32 Style1, out System.Int32 Style2)
+System.Boolean GetArrowHeadStyle2(ref System.Int32 Style1, ref System.Int32 Style2)
 ```
 
 ## Parameters

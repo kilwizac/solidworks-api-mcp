@@ -16,7 +16,7 @@ Inserts a Bill of Materials (BOM) table for this drawing view using Microsoft Ex
 ## Signature
 
 ```csharp
-BomTable IInsertBomTable(System.String Template, System.Double Xloc, System.Double Yloc, out System.Int32 Errors)
+BomTable IInsertBomTable(System.String Template, System.Double Xloc, System.Double Yloc, ref System.Int32 Errors)
 ```
 
 ## Parameters

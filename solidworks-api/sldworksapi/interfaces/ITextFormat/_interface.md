@@ -34,4 +34,5 @@ Allows access to and control of the formatting of text used in annotations.
 - `IProjectionArrow.IGetTextFormat`
 - `ISketchText.GetTextFormat`
 - `ISketchText.IGetTextFormat`
+- `ITableAnnotation.GetCellTextFormat`
 - `ITableAnnotation.GetTextFormat`

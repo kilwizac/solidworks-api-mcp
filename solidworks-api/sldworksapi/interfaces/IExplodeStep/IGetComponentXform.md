@@ -23,9 +23,8 @@ System.Double IGetComponentXform()
 
 - in-process, unmanaged C++: Pointer to an array of 16 doubles describing the transform of the component
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Availability
 

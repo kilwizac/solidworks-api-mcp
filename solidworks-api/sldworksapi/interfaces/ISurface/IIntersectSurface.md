@@ -16,7 +16,7 @@ Gets a surface-surface intersection.
 ## Signature
 
 ```csharp
-System.Boolean IIntersectSurface(Surface OtherSurf, System.Int32 CurveCount, out Curve CurveArray, out System.Double BoundsArray)
+System.Boolean IIntersectSurface(Surface OtherSurf, System.Int32 CurveCount, ref Curve CurveArray, ref System.Double BoundsArray)
 ```
 
 ## Parameters

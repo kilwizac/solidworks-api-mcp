@@ -21,7 +21,7 @@ SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- [ISMNormalCutFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISMNormalCutFeatureData2.html)
+See the example.
 
 ## Accessors
 

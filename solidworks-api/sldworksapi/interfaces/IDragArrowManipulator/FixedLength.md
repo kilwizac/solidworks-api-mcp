@@ -32,10 +32,6 @@ Set this property to true before calling IDragArrowManipulator::Origin to change
 
 SOLIDWORKS 2011 SP0 and later
 
-## Examples
-
-- [IDragArrowManipulator](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDragArrowManipulator.html)
-
 ## See Also
 
 - `IDragArrowManipulator.Length`

@@ -16,7 +16,7 @@ Creates a PropertyManager page.
 ## Signature
 
 ```csharp
-PropertyManagerPage2 ICreatePropertyManagerPage(System.String Title, System.Int32 Options, System.Object Handler, out System.Int32 Errors)
+PropertyManagerPage2 ICreatePropertyManagerPage(System.String Title, System.Int32 Options, System.Object Handler, ref System.Int32 Errors)
 ```
 
 ## Parameters

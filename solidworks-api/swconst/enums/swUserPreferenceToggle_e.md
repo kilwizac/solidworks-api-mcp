@@ -14,7 +14,7 @@ User-preference enumerators for system options and document properties.
 
 | Member | Value | Description |
 |---|---|---|
-| `sw3DPDFCompressLossyTessellation` |  | See System Options and Document Properties. |
+| `sw3DPDFCompressLossyTessellation` |  | See "System Options > Export > 3DPDF". |
 | `sw3MFAppearances` |  | See System Options and Document Properties. |
 | `sw3MFDecals` |  | See System Options and Document Properties. |
 | `sw3MFMaterials` |  | See System Options and Document Properties. |
@@ -22,725 +22,725 @@ User-preference enumerators for system options and document properties.
 | `swAbsChordalError` |  | See System Options and Document Properties. |
 | `swAbsEdgeLength` |  | See System Options and Document Properties. |
 | `swAbsNormalDeviation` |  | See System Options and Document Properties. |
-| `swAddDimensionsToArcEntity` |  | See System Options and Document Properties. |
-| `swAddDimensionsToCircleEntity` |  | See System Options and Document Properties. |
-| `swAddDimensionsToLineEntity` |  | See System Options and Document Properties. |
-| `swAddDimensionsToRectangleEntity` |  | See System Options and Document Properties. |
-| `swAddDimensionsToSketchEntity` |  | See System Options and Document Properties. |
-| `swAddDimensionsToSlotEntity` |  | See System Options and Document Properties. |
-| `swAddDrivenDimensions` |  | See System Options and Document Properties. |
-| `swAllowCreationOfReferencesExternalToModel` |  | See System Options and Document Properties. |
-| `swAlwaysUseDefaultTemplates` |  | See System Options and Document Properties. |
+| `swAddDimensionsToArcEntity` |  | See "System Options > Sketch". |
+| `swAddDimensionsToCircleEntity` |  | See "System Options > Sketch". |
+| `swAddDimensionsToLineEntity` |  | See "System Options > Sketch". |
+| `swAddDimensionsToRectangleEntity` |  | See "System Options > Sketch". |
+| `swAddDimensionsToSketchEntity` |  | See "System Options > Sketch". |
+| `swAddDimensionsToSlotEntity` |  | See "System Options > Sketch". |
+| `swAddDrivenDimensions` |  | See "System Options > Sketch". |
+| `swAllowCreationOfReferencesExternalToModel` |  | See "System Options > ExternalReferences". |
+| `swAlwaysUseDefaultTemplates` |  | See "System Options > Default Templates". |
 | `swAMFColors` |  | See System Options and Document Properties. |
 | `swAMFCompression` |  | See System Options and Document Properties. |
 | `swAMFMaterials` |  | See System Options and Document Properties. |
-| `swAnnotationDisplayHideDanglingDim` |  | See System Options and Document Properties. |
+| `swAnnotationDisplayHideDanglingDim` |  | See "Document Properties > Detailing". |
 | `swASMSLDPRT_ExcludeComponentsByBBoxVolume` |  | See System Options and Document Properties. |
-| `swASMSLDPRT_ExcludeComponentsByVisibility` |  | See System Options and Document Properties. |
-| `swASMSLDPRT_ExcludeIfToolboxComponents` |  | See System Options and Document Properties. |
-| `swASMSLDPRT_IncludeMassProperties` |  | See System Options and Document Properties. |
-| `swAssemblyAllowComponentMoveByDragging` |  | See System Options and Document Properties. |
-| `swAssemblyAllowCreationOfMisalignedMates` |  | See System Options and Document Properties. |
-| `swAssemblyAllowGraphicsComponent` |  | See System Options and Document Properties. |
-| `swAssemblyEnableCreationOfMatesUsingAI` |  | See System Options and Document Properties. |
-| `swAssemblyUpdateModelGraphicsWhenSavingFiles` |  | See System Options and Document Properties. |
-| `swAutoLoadPartsLightweight` |  | See System Options and Document Properties. |
-| `swAutomaticallyPopupSelectionToolForPreciseLocation` |  | See System Options and Document Properties. |
+| `swASMSLDPRT_ExcludeComponentsByVisibility` |  | See "System Options > Export > SLDPRT from assembly". |
+| `swASMSLDPRT_ExcludeIfToolboxComponents` |  | See "System Options > Export > SLDPRT from assembly". |
+| `swASMSLDPRT_IncludeMassProperties` |  | See "System Options > Export > SLDPRT from assembly". |
+| `swAssemblyAllowComponentMoveByDragging` |  | See "System Options > Assemblies". |
+| `swAssemblyAllowCreationOfMisalignedMates` |  | See "System Options > Assemblies". |
+| `swAssemblyAllowGraphicsComponent` |  | See "System Options > Assemblies". |
+| `swAssemblyEnableCreationOfMatesUsingAI` |  | See "System Options > Assemblies". |
+| `swAssemblyUpdateModelGraphicsWhenSavingFiles` |  | See "System Options > Assemblies". |
+| `swAutoLoadPartsLightweight` |  | See "System Options > Performance". |
+| `swAutomaticallyPopupSelectionToolForPreciseLocation` |  | See "System Options > Touch". |
 | `swAutomaticDrawingViewUpdate` |  | See System Options and Document Properties. |
-| `swAutomaticDrawingViewUpdateDefault` |  | See System Options and Document Properties. |
-| `swAutomaticDrawingViewUpdateForceOff` |  | See System Options and Document Properties. |
-| `swAutomaticScaling3ViewDrawings` |  | See System Options and Document Properties. |
-| `swAutomaticSyncSettings` |  | See System Options and Document Properties. |
-| `swAutoNormalToSketchMode` |  | See System Options and Document Properties. |
-| `swAutoResolveLightweightCompUponExpInFMTree` |  | See System Options and Document Properties. |
-| `swAutoSaveEnable` |  | See System Options and Document Properties. |
-| `swAutoScaleTextureSFDecalsToModelSize` |  | See System Options and Document Properties. |
-| `swAutoShowPropertyManager` |  | See System Options and Document Properties. |
-| `swAutoSizePropertyManager` |  | See System Options and Document Properties. |
-| `swAutoSyncSettingsToInclude_Customizations` |  | See System Options and Document Properties. |
-| `swAutoSyncSettingsToInclude_FileLocations` |  | See System Options and Document Properties. |
-| `swAutoSyncSettingsToInclude_SystemOptions` |  | See System Options and Document Properties. |
+| `swAutomaticDrawingViewUpdateDefault` |  | See "System Options > Drawings > Performance". |
+| `swAutomaticDrawingViewUpdateForceOff` |  | See "System Options > Miscellaneous". |
+| `swAutomaticScaling3ViewDrawings` |  | See "System Options > Drawings". |
+| `swAutomaticSyncSettings` |  | See "System Options > Synchronize Settings". |
+| `swAutoNormalToSketchMode` |  | See "System Options > Sketch". |
+| `swAutoResolveLightweightCompUponExpInFMTree` |  | See "System Options > FeatureManager". |
+| `swAutoSaveEnable` |  | See "System Options > Backup/Recover". |
+| `swAutoScaleTextureSFDecalsToModelSize` |  | See "Document Properties > Model Display". |
+| `swAutoShowPropertyManager` |  | See "System Options > General". |
+| `swAutoSizePropertyManager` |  | See "System Options > General". |
+| `swAutoSyncSettingsToInclude_Customizations` |  | See "System Options > Synchronize Settings". |
+| `swAutoSyncSettingsToInclude_FileLocations` |  | See "System Options > Synchronize Settings". |
+| `swAutoSyncSettingsToInclude_SystemOptions` |  | See "System Options > Synchronize Settings". |
 | `swBackupAfterMeshOrRunSimulationStudy` |  | See System Options and Document Properties. |
-| `swBackupEnable` |  | See System Options and Document Properties. |
-| `swBackupRemoveEnable` |  | See System Options and Document Properties. |
-| `swBOMConfigurationAlignBottom` |  | See System Options and Document Properties. |
+| `swBackupEnable` |  | See "System Options > Backup/Recover". |
+| `swBackupRemoveEnable` |  | See "System Options > Backup/Recover". |
+| `swBOMConfigurationAlignBottom` |  | See "System Options > Miscellaneous". |
 | `swBOMConfigurationLocked` |  | See System Options and Document Properties. |
-| `swBOMConfigurationUseDocumentFont` |  | See System Options and Document Properties. |
-| `swBOMConfigurationUseSummaryInfo` |  | See System Options and Document Properties. |
-| `swBOMContentsDisplayAtTop` |  | See System Options and Document Properties. |
-| `swBOMControlIdFromAssembly` |  | See System Options and Document Properties. |
-| `swBOMControlMissingRows` |  | See System Options and Document Properties. |
+| `swBOMConfigurationUseDocumentFont` |  | See "System Options > Miscellaneous". |
+| `swBOMConfigurationUseSummaryInfo` |  | See "System Options > Miscellaneous". |
+| `swBOMContentsDisplayAtTop` |  | See "System Options > Miscellaneous". |
+| `swBOMControlIdFromAssembly` |  | See "System Options > Miscellaneous". |
+| `swBOMControlMissingRows` |  | See "System Options > Miscellaneous". |
 | `swBOMControlSplitTable` |  | See System Options and Document Properties. |
 | `swBomTableDontAddQTYNextToConfigName` |  | See System Options and Document Properties. |
-| `swBomTableKeepMissingItems` |  | See System Options and Document Properties. |
-| `swBomTableShowConfigurationInBOMHeader_ForIndentedBOM` |  | See System Options and Document Properties. |
-| `swBomTableShowConfigurationInBOMHeader_ForPartOnlyBOM` |  | See System Options and Document Properties. |
-| `swBomTableShowConfigurationInBOMHeader_ForTopLevelOnlyBOM` |  | See System Options and Document Properties. |
-| `swBomTableShowCustomTextinBOMHeader_ForIndentedBOM` |  | See System Options and Document Properties. |
-| `swBomTableShowCustomTextinBOMHeader_ForPartOnlyBOM` |  | See System Options and Document Properties. |
-| `swBomTableShowCustomTextinBOMHeader_ForTopLevelOnlyBOM` |  | See System Options and Document Properties. |
-| `swBomTableStrikeThroughMissingItems` |  | See System Options and Document Properties. |
-| `swBreakAlignWithParent` |  | See System Options and Document Properties. |
-| `swCenterLineMarkCircular` |  | See System Options and Document Properties. |
-| `swCenterLineMarkEndsOnlyCircular` |  | See System Options and Document Properties. |
-| `swCenterLineMarkEndsOnlyLinear` |  | See System Options and Document Properties. |
-| `swCenterLineMarkLinear` |  | See System Options and Document Properties. |
-| `swCheckCrashSolutions` |  | See System Options and Document Properties. |
+| `swBomTableKeepMissingItems` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swBomTableShowConfigurationInBOMHeader_ForIndentedBOM` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swBomTableShowConfigurationInBOMHeader_ForPartOnlyBOM` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swBomTableShowConfigurationInBOMHeader_ForTopLevelOnlyBOM` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swBomTableShowCustomTextinBOMHeader_ForIndentedBOM` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swBomTableShowCustomTextinBOMHeader_ForPartOnlyBOM` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swBomTableShowCustomTextinBOMHeader_ForTopLevelOnlyBOM` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swBomTableStrikeThroughMissingItems` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swBreakAlignWithParent` |  | See "System Options > Drawings". |
+| `swCenterLineMarkCircular` |  | See "Document Properties > Centerlines/CenterMarks". |
+| `swCenterLineMarkEndsOnlyCircular` |  | See "Document Properties > Centerlines/CenterMarks". |
+| `swCenterLineMarkEndsOnlyLinear` |  | See "Document Properties > Centerlines/CenterMarks". |
+| `swCenterLineMarkLinear` |  | See "Document Properties > Centerlines/CenterMarks". |
+| `swCheckCrashSolutions` |  | See "System Options > General". |
 | `swClearanceCreateFasteners` |  | See System Options and Document Properties. |
-| `swClearanceDisplayOption` |  | See System Options and Document Properties. |
-| `swClearanceIgnoreEqual` |  | See System Options and Document Properties. |
+| `swClearanceDisplayOption` |  | See "System Options > Miscellaneous". |
+| `swClearanceIgnoreEqual` |  | See "System Options > Miscellaneous". |
 | `swClearanceMakeTransparent` |  | See System Options and Document Properties. |
-| `swClearanceShowIgnored` |  | See System Options and Document Properties. |
-| `swClearanceSubAssyAsComp` |  | See System Options and Document Properties. |
-| `swCollabAddShortcutMenuItems` |  | See System Options and Document Properties. |
-| `swCollabAddTimeStampToComments` |  | See System Options and Document Properties. |
-| `swCollabCheckReadOnlyModifiedByOthers` |  | See System Options and Document Properties. |
-| `swCollabEnableMultiUser` |  | See System Options and Document Properties. |
-| `swCollabShowCommentsInPropertyManager` |  | See System Options and Document Properties. |
-| `swCollabTopDocsNoPromptOrSave` |  | See System Options and Document Properties. |
-| `swCollinearChainDimensionArrowHeadTermination` |  | See System Options and Document Properties. |
-| `swCollinearChainDimensionOffsetText` |  | See System Options and Document Properties. |
+| `swClearanceShowIgnored` |  | See "System Options > Miscellaneous". |
+| `swClearanceSubAssyAsComp` |  | See "System Options > Miscellaneous". |
+| `swCollabAddShortcutMenuItems` |  | See "System Options > Collaboration". |
+| `swCollabAddTimeStampToComments` |  | See "System Options > FeatureManager". |
+| `swCollabCheckReadOnlyModifiedByOthers` |  | See "System Options > Collaboration". |
+| `swCollabEnableMultiUser` |  | See "System Options > Collaboration". |
+| `swCollabShowCommentsInPropertyManager` |  | See "System Options > FeatureManager". |
+| `swCollabTopDocsNoPromptOrSave` |  | See "System Options > Miscellaneous". |
+| `swCollinearChainDimensionArrowHeadTermination` |  | See "Document Properties > Dimensions > Linear". |
+| `swCollinearChainDimensionOffsetText` |  | See "Document Properties > Dimensions > Linear". |
 | `swColorsGradientPartBackground` |  | See System Options and Document Properties. |
 | `swColorsMatchViewAndFeatureManagerBackground` |  | See System Options and Document Properties. |
-| `swColorsUseShadedEdgeColor` |  | See System Options and Document Properties. |
-| `swColorsUseSpecifiedEditColors` |  | See System Options and Document Properties. |
-| `swColorsWireframeHLRShadedSame` |  | See System Options and Document Properties. |
+| `swColorsUseShadedEdgeColor` |  | See "System Options > Colors". |
+| `swColorsUseSpecifiedEditColors` |  | See "System Options > Colors". |
+| `swColorsWireframeHLRShadedSame` |  | See "Document Properties > Model Display". |
 | `swColorUseSelectedItemColorsSeedsPatterns` |  | See System Options and Document Properties. |
-| `swCombineCutlistItemsInBOM` |  | See System Options and Document Properties. |
+| `swCombineCutlistItemsInBOM` |  | See "Document Properties > Tables > Bill Of Materials". |
 | `swCreateConfigurationTableOnOpen` |  | See System Options and Document Properties. |
 | `swDetachSegmentOnDragMode` |  | See System Options and Document Properties. |
 | `swDetailingAllUpperCase` |  | See System Options and Document Properties. |
-| `swDetailingAltLinearDimPrecisionLinkWithModel` |  | See System Options and Document Properties. |
-| `swDetailingAngDimensionsRemoveInsignificantZeros` |  | See System Options and Document Properties. |
-| `swDetailingAngularRunningDisplayAsChain` |  | See System Options and Document Properties. |
-| `swDetailingAngularRunningExtensionLineExtend` |  | See System Options and Document Properties. |
-| `swDetailingAngularRunningRunBidirectionally` |  | See System Options and Document Properties. |
-| `swDetailingAnnotationApplyNewCTDepthArchForToNewParts` |  | See System Options and Document Properties. |
-| `swDetailingAnnotationShowTypeInThreadCallouts` |  | See System Options and Document Properties. |
-| `swDetailingAnnotationUseBentLeaders` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertBalloons` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertCenterLines` |  | See System Options and Document Properties. |
+| `swDetailingAltLinearDimPrecisionLinkWithModel` |  | See "Document Properties > Dimensions". |
+| `swDetailingAngDimensionsRemoveInsignificantZeros` |  | See "Document Properties > Dimensions > Angle". |
+| `swDetailingAngularRunningDisplayAsChain` |  | See "Document Properties > Dimensions > Angular Running". |
+| `swDetailingAngularRunningExtensionLineExtend` |  | See "Document Properties > Dimensions > Angular Running". |
+| `swDetailingAngularRunningRunBidirectionally` |  | See "Document Properties > Dimensions > Angular Running". |
+| `swDetailingAnnotationApplyNewCTDepthArchForToNewParts` |  | See "Document Properties > Annotations". |
+| `swDetailingAnnotationShowTypeInThreadCallouts` |  | See "Document Properties > Annotations". |
+| `swDetailingAnnotationUseBentLeaders` |  | See "Document Properties > Annotations". |
+| `swDetailingAutoInsertBalloons` |  | See "Document Properties > Detailing". |
+| `swDetailingAutoInsertCenterLines` |  | See "Document Properties > Detailing". |
 | `swDetailingAutoInsertCenterMarks` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertCenterMarksForFillets` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertCenterMarksForFilletsAsm` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertCenterMarksForHoles` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertCenterMarksForHolesAsm` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertCenterMarksForSlots` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertCenterMarksForSlotsAsm` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertCosmeticThreadForHolesAsm` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertDimsMarkedForDrawing` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertDowelSymbols` |  | See System Options and Document Properties. |
-| `swDetailingAutoInsertDowelSymbolsAsm` |  | See System Options and Document Properties. |
+| `swDetailingAutoInsertCenterMarksForFillets` |  | See "Document Properties > Detailing". |
+| `swDetailingAutoInsertCenterMarksForFilletsAsm` |  | See "Document Properties > Detailing". |
+| `swDetailingAutoInsertCenterMarksForHoles` |  | See "Document Properties > Detailing". |
+| `swDetailingAutoInsertCenterMarksForHolesAsm` |  | See "Document Properties > Detailing". |
+| `swDetailingAutoInsertCenterMarksForSlots` |  | See "Document Properties > Detailing". |
+| `swDetailingAutoInsertCenterMarksForSlotsAsm` |  | See "Document Properties > Detailing". |
+| `swDetailingAutoInsertCosmeticThreadForHolesAsm` |  | See "Document Properties > Detailing". |
+| `swDetailingAutoInsertDimsMarkedForDrawing` |  | See "Document Properties > Detailing", "Document Properties > Miscellaneous". |
+| `swDetailingAutoInsertDowelSymbols` |  | See "Document Properties > Detailing". |
+| `swDetailingAutoInsertDowelSymbolsAsm` |  | See "Document Properties > Detailing". |
 | `swDetailingAutoInsertDowelSymForHolesAsm` |  | See System Options and Document Properties. |
 | `swDetailingAutoInsertDowelSymForHolesPart` |  | See System Options and Document Properties. |
-| `swDetailingAutoUpdateBOM` |  | See System Options and Document Properties. |
-| `swDetailingAuxView_IncludeLocationLabelsForNewViews` |  | See System Options and Document Properties. |
-| `swDetailingAuxView_RemoveSpaceInScale` |  | See System Options and Document Properties. |
-| `swDetailingAuxView_RotateClockwiseCounterclockwise` |  | See System Options and Document Properties. |
-| `swDetailingAuxView_RotateViewToHorizontalSheet` |  | See System Options and Document Properties. |
-| `swDetailingAuxView_SimplifiedDetailed` |  | See System Options and Document Properties. |
-| `swDetailingAuxViewLabels_AboveView` |  | See System Options and Document Properties. |
-| `swDetailingAuxViewLabels_PerStandard` |  | See System Options and Document Properties. |
-| `swDetailingAuxViewLabels_Stacked` |  | See System Options and Document Properties. |
+| `swDetailingAutoUpdateBOM` |  | See "Document Properties > Tables > Bill Of Materials", "System Options > Drawings". |
+| `swDetailingAuxView_IncludeLocationLabelsForNewViews` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxView_RemoveSpaceInScale` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxView_RotateClockwiseCounterclockwise` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxView_RotateViewToHorizontalSheet` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxView_SimplifiedDetailed` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxViewLabels_AboveView` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxViewLabels_PerStandard` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingAuxViewLabels_Stacked` |  | See "Document Properties > Views > Auxiliary". |
 | `swDetailingBalloonsDisplayWithBentLeader` |  | See System Options and Document Properties. |
 | `swDetailingBalloonUseDocBentLeaderLength` |  | See System Options and Document Properties. |
-| `swDetailingBorderDoubleLine` |  | See System Options and Document Properties. |
-| `swDetailingBorderShowColumns` |  | See System Options and Document Properties. |
-| `swDetailingBorderShowRows` |  | See System Options and Document Properties. |
-| `swDetailingBorderShowZoneDividers` |  | See System Options and Document Properties. |
-| `swDetailingCenterMarkScaleByViewScale` |  | See System Options and Document Properties. |
-| `swDetailingCenterMarkShowLines` |  | See System Options and Document Properties. |
-| `swDetailingCenterMarkUseCenterLine` |  | See System Options and Document Properties. |
-| `swDetailingCenterOfMassScaleByView` |  | See System Options and Document Properties. |
-| `swDetailingChainDimensionAddLastReferenceDimension` |  | See System Options and Document Properties. |
-| `swDetailingChainDimensionAddOverallDimensions` |  | See System Options and Document Properties. |
-| `swDetailingConnectionLinesHolePatternsCenterMarks` |  | See System Options and Document Properties. |
-| `swDetailingCThreadDisplayHighQuality` |  | See System Options and Document Properties. |
-| `swDetailingDatumsAnchorFilled` |  | See System Options and Document Properties. |
-| `swDetailingDatumsAnchorShoulder` |  | See System Options and Document Properties. |
-| `swDetailingDetailView_IncludeLocationLabelsForNewViews` |  | See System Options and Document Properties. |
-| `swDetailingDetailView_RemoveSpaceInScale` |  | See System Options and Document Properties. |
-| `swDetailingDetailViewLabels_AboveView` |  | See System Options and Document Properties. |
-| `swDetailingDetailViewLabels_PerStandard` |  | See System Options and Document Properties. |
-| `swDetailingDetailViewLabels_ScaleForJaggedOutline` |  | See System Options and Document Properties. |
-| `swDetailingDetailViewLabels_Stacked` |  | See System Options and Document Properties. |
-| `swDetailingDiameterForeshortenedAutomatic` |  | See System Options and Document Properties. |
-| `swDetailingDimANSIBentLeader` |  | See System Options and Document Properties. |
-| `swDetailingDimBreakAroundArrow` |  | See System Options and Document Properties. |
-| `swDetailingDimensionsAngularToleranceUseParentheses` |  | See System Options and Document Properties. |
+| `swDetailingBorderDoubleLine` |  | See "Document Properties > Borders (drawings only)". |
+| `swDetailingBorderShowColumns` |  | See "Document Properties > Borders (drawings only)". |
+| `swDetailingBorderShowRows` |  | See "Document Properties > Borders (drawings only)". |
+| `swDetailingBorderShowZoneDividers` |  | See "Document Properties > Borders (drawings only)". |
+| `swDetailingCenterMarkScaleByViewScale` |  | See "Document Properties > Centerlines/CenterMarks". |
+| `swDetailingCenterMarkShowLines` |  | See "Document Properties > Centerlines/CenterMarks", "Document Properties > Miscellaneous". |
+| `swDetailingCenterMarkUseCenterLine` |  | See "Document Properties > Centerlines/CenterMarks", "Document Properties > Miscellaneous". |
+| `swDetailingCenterOfMassScaleByView` |  | See "Document Properties > Detailing". |
+| `swDetailingChainDimensionAddLastReferenceDimension` |  | See "Document Properties > Dimensions > Linear". |
+| `swDetailingChainDimensionAddOverallDimensions` |  | See "Document Properties > Dimensions > Linear". |
+| `swDetailingConnectionLinesHolePatternsCenterMarks` |  | See "Document Properties > Detailing". |
+| `swDetailingCThreadDisplayHighQuality` |  | See "Document Properties > Detailing". |
+| `swDetailingDatumsAnchorFilled` |  | See "Document Properties > Annotations > Datums". |
+| `swDetailingDatumsAnchorShoulder` |  | See "Document Properties > Annotations > Datums". |
+| `swDetailingDetailView_IncludeLocationLabelsForNewViews` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDetailView_RemoveSpaceInScale` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDetailViewLabels_AboveView` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDetailViewLabels_PerStandard` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDetailViewLabels_ScaleForJaggedOutline` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDetailViewLabels_Stacked` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDiameterForeshortenedAutomatic` |  | See "Document Properties > Dimensions > Diameter". |
+| `swDetailingDimANSIBentLeader` |  | See "Document Properties > Dimensions > Angle", "Document Properties > Dimensions > Linear". |
+| `swDetailingDimBreakAroundArrow` |  | See "Document Properties > Dimensions". |
+| `swDetailingDimensionsAngularToleranceUseParentheses` |  | See "Document Properties > Miscellaneous". |
 | `swDetailingDimensionsToleranceFitTolUseDimensionFont` |  | See System Options and Document Properties. |
-| `swDetailingDimensionsToleranceInwardRounding` |  | See System Options and Document Properties. |
-| `swDetailingDimensionsToleranceUseDimensionFont` |  | See System Options and Document Properties. |
-| `swDetailingDimensionsToleranceUseParentheses` |  | See System Options and Document Properties. |
-| `swDetailingDimLeaderOverrideStandard` |  | See System Options and Document Properties. |
-| `swDetailingDimOffsetText` |  | See System Options and Document Properties. |
-| `swDetailingDimsApplyUpdatedRules` |  | See System Options and Document Properties. |
-| `swDetailingDimsAutoJogAngularRunning` |  | See System Options and Document Properties. |
-| `swDetailingDimsAutoJogOrdinates` |  | See System Options and Document Properties. |
-| `swDetailingDimsCenterText` |  | See System Options and Document Properties. |
-| `swDetailingDimsFollowDimXpertLayout` |  | See System Options and Document Properties. |
-| `swDetailingDimsPrefixInsideBasicTolBox` |  | See System Options and Document Properties. |
-| `swDetailingDimsShowBroken` |  | See System Options and Document Properties. |
-| `swDetailingDimsShowLeadingZeros` |  | See System Options and Document Properties. |
-| `swDetailingDimsShowParenthesisByDefault` |  | See System Options and Document Properties. |
-| `swDetailingDimsSnapTextToGrid` |  | See System Options and Document Properties. |
+| `swDetailingDimensionsToleranceInwardRounding` |  | See "Document Properties > Dimensions > Dimension Tolerance". |
+| `swDetailingDimensionsToleranceUseDimensionFont` |  | See "Document Properties > Dimensions > Dimension Tolerance". |
+| `swDetailingDimensionsToleranceUseParentheses` |  | See "Document Properties > Dimensions > Dimension Tolerance". |
+| `swDetailingDimLeaderOverrideStandard` |  | See "Document Properties > Miscellaneous". |
+| `swDetailingDimOffsetText` |  | See "Document Properties > Miscellaneous". |
+| `swDetailingDimsApplyUpdatedRules` |  | See "Document Properties > Dimensions". |
+| `swDetailingDimsAutoJogAngularRunning` |  | See "Document Properties > Dimensions > Angular Running". |
+| `swDetailingDimsAutoJogOrdinates` |  | See "Document Properties > Dimensions > Ordinate". |
+| `swDetailingDimsCenterText` |  | See "Document Properties > Dimensions". |
+| `swDetailingDimsFollowDimXpertLayout` |  | See "Document Properties > Miscellaneous". |
+| `swDetailingDimsPrefixInsideBasicTolBox` |  | See "Document Properties > Dimensions". |
+| `swDetailingDimsShowBroken` |  | See "Document Properties > Dimensions". |
+| `swDetailingDimsShowLeadingZeros` |  | See "Document Properties > Dimensions". |
+| `swDetailingDimsShowParenthesisByDefault` |  | See "Document Properties > Dimensions". |
+| `swDetailingDimsSnapTextToGrid` |  | See "Document Properties > Miscellaneous". |
 | `swDetailingDisplayAlternateSection` |  | See System Options and Document Properties. |
-| `swDetailingDisplayDatumsPer1982` |  | See System Options and Document Properties. |
-| `swDetailingDisplayDualBasicDimensionInOneBox` |  | See System Options and Document Properties. |
-| `swDetailingDisplaySFSymbolsPer2002` |  | See System Options and Document Properties. |
-| `swDetailingDisplayWithBrokenLeaders` |  | See System Options and Document Properties. |
-| `swDetailingDualDimensions` |  | See System Options and Document Properties. |
-| `swDetailingFixedSizeWeldSymbol` |  | See System Options and Document Properties. |
-| `swDetailingGtolUseDocBentLeaderLength` |  | See System Options and Document Properties. |
-| `swDetailingHighlightElements` |  | See System Options and Document Properties. |
-| `swDetailingImportEntireAssemblyAnnotations` |  | See System Options and Document Properties. |
-| `swDetailingLinearDimPrecisionLinkWithModel` |  | See System Options and Document Properties. |
-| `swDetailingLinearForeshortenedAutomatic` |  | See System Options and Document Properties. |
-| `swDetailingLinkParentViewConfiguration` |  | See System Options and Document Properties. |
-| `swDetailingLocationLabelAddSameSheetNumber` |  | See System Options and Document Properties. |
+| `swDetailingDisplayDatumsPer1982` |  | See "Document Properties > Annotations > Datums". |
+| `swDetailingDisplayDualBasicDimensionInOneBox` |  | See "Document Properties > Dimensions". |
+| `swDetailingDisplaySFSymbolsPer2002` |  | See "Document Properties > Annotations > Surface Finishes". |
+| `swDetailingDisplayWithBrokenLeaders` |  | See "Document Properties > Miscellaneous". |
+| `swDetailingDualDimensions` |  | See "Document Properties > Dimensions > Arc Length", "Document Properties > Dimensions > Chamfer", "Document Properties > Dimensions > Diameter" and 5 more. |
+| `swDetailingFixedSizeWeldSymbol` |  | See "Document Properties > Annotations > Weld Symbols". |
+| `swDetailingGtolUseDocBentLeaderLength` |  | See "Document Properties > Annotations > Geometric Tolerances". |
+| `swDetailingHighlightElements` |  | See "Document Properties > Detailing". |
+| `swDetailingImportEntireAssemblyAnnotations` |  | See "Document Properties > Detailing". |
+| `swDetailingLinearDimPrecisionLinkWithModel` |  | See "Document Properties > Dimensions". |
+| `swDetailingLinearForeshortenedAutomatic` |  | See "Document Properties > Dimensions > Linear". |
+| `swDetailingLinkParentViewConfiguration` |  | See "Document Properties > Detailing". |
+| `swDetailingLocationLabelAddSameSheetNumber` |  | See "Document Properties > Annotations > Location Label". |
 | `swDetailingMiscView_AboveView` |  | See System Options and Document Properties. |
-| `swDetailingMiscView_AddViewLabelOnViewCreation` |  | See System Options and Document Properties. |
-| `swDetailingMiscView_DisplayLabelAboveView` |  | See System Options and Document Properties. |
-| `swDetailingMiscView_PerStandard` |  | See System Options and Document Properties. |
-| `swDetailingMiscView_RemoveSpaceInScale` |  | See System Options and Document Properties. |
-| `swDetailingModeIncludeStandardViewsInViewPalette` |  | See System Options and Document Properties. |
-| `swDetailingModeSaveModelData` |  | See System Options and Document Properties. |
-| `swDetailingNoDimSpecificOptionSpecified` |  | See System Options and Document Properties. |
-| `swDetailingNotesDisplayWithBentLeader` |  | See System Options and Document Properties. |
-| `swDetailingNotesLeaderJustificationSnapping` |  | See System Options and Document Properties. |
-| `swDetailingNoteUseDocBentLeaderLength` |  | See System Options and Document Properties. |
-| `swDetailingOrdinateDisplayAsChain` |  | See System Options and Document Properties. |
-| `swDetailingOrthoView_AddViewLabelOnViewCreation` |  | See System Options and Document Properties. |
-| `swDetailingOrthoView_DisplayLabelAboveView` |  | See System Options and Document Properties. |
-| `swDetailingOrthoView_RemoveSpaceInScale` |  | See System Options and Document Properties. |
+| `swDetailingMiscView_AddViewLabelOnViewCreation` |  | See "Document Properties > Views > Other". |
+| `swDetailingMiscView_DisplayLabelAboveView` |  | See "Document Properties > Views > Other". |
+| `swDetailingMiscView_PerStandard` |  | See "Document Properties > Views > Other". |
+| `swDetailingMiscView_RemoveSpaceInScale` |  | See "Document Properties > Views > Other". |
+| `swDetailingModeIncludeStandardViewsInViewPalette` |  | See "Document Properties > Performance". |
+| `swDetailingModeSaveModelData` |  | See "Document Properties > Performance". |
+| `swDetailingNoDimSpecificOptionSpecified` |  | See "Document Properties > Units". |
+| `swDetailingNotesDisplayWithBentLeader` |  | See "Document Properties > Miscellaneous". |
+| `swDetailingNotesLeaderJustificationSnapping` |  | See "Document Properties > Annotations > Notes". |
+| `swDetailingNoteUseDocBentLeaderLength` |  | See "Document Properties > Annotations > Notes". |
+| `swDetailingOrdinateDisplayAsChain` |  | See "Document Properties > Dimensions > Ordinate". |
+| `swDetailingOrthoView_AddViewLabelOnViewCreation` |  | See "Document Properties > Views > Orthographic". |
+| `swDetailingOrthoView_DisplayLabelAboveView` |  | See "Document Properties > Views > Orthographic". |
+| `swDetailingOrthoView_RemoveSpaceInScale` |  | See "Document Properties > Views > Orthographic". |
 | `swDetailingOrthoViewLabels_AboveView` |  | See System Options and Document Properties. |
-| `swDetailingOrthoViewLabels_PerStandard` |  | See System Options and Document Properties. |
+| `swDetailingOrthoViewLabels_PerStandard` |  | See "Document Properties > Views > Orthographic". |
 | `swDetailingOrthoViewLabelsEnableShow` |  | Not used. |
 | `swDetailingRadialDimsArrowsFollowText` |  | Not used. |
 | `swDetailingRadialDimsDisplay2ndOutsideArrow` |  | Not used. |
-| `swDetailingRadialDimsDisplayNearSideMessages` |  | See System Options and Document Properties. |
-| `swDetailingRadialDimsDisplayWithSolidLeader` |  | See System Options and Document Properties. |
-| `swDetailingScaleForJaggedStyle` |  | See System Options and Document Properties. |
-| `swDetailingScaleWithDimHeight` |  | See System Options and Document Properties. |
-| `swDetailingScaleWithSectionTextHeight` |  | See System Options and Document Properties. |
-| `swDetailingSectionHideShoulders` |  | See System Options and Document Properties. |
-| `swDetailingSectionView_IncludeLocationLabelsForNewViews` |  | See System Options and Document Properties. |
-| `swDetailingSectionView_RemoveSpaceInScale` |  | See System Options and Document Properties. |
-| `swDetailingSectionViewLabels_AboveView` |  | See System Options and Document Properties. |
-| `swDetailingSectionViewLabels_PerStandard` |  | See System Options and Document Properties. |
-| `swDetailingSectionViewLabels_Stacked` |  | See System Options and Document Properties. |
-| `swDetailingSFSymbolUseDocBentLeaderLength` |  | See System Options and Document Properties. |
-| `swDetailingShowDimensionUnits` |  | See System Options and Document Properties. |
-| `swDetailingShowDualDimensionUnits` |  | See System Options and Document Properties. |
-| `swDetailingShowHaloAroundAnnotation` |  | See System Options and Document Properties. |
-| `swDetailingShowPeriodWithBorders` |  | See System Options and Document Properties. |
-| `swDetailingShowUnitsForDualDisplay` |  | See System Options and Document Properties. |
-| `swDetailingSplitDualDimensions` |  | See System Options and Document Properties. |
+| `swDetailingRadialDimsDisplayNearSideMessages` |  | See "Document Properties > Dimensions > Hole Callout". |
+| `swDetailingRadialDimsDisplayWithSolidLeader` |  | See "Document Properties > Dimensions > Diameter", "Document Properties > Dimensions > Hole Callout", "Document Properties > Dimensions > Radius". |
+| `swDetailingScaleForJaggedStyle` |  | See "Document Properties > Detailing". |
+| `swDetailingScaleWithDimHeight` |  | See "Document Properties > Dimensions". |
+| `swDetailingScaleWithSectionTextHeight` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionHideShoulders` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionView_IncludeLocationLabelsForNewViews` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionView_RemoveSpaceInScale` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionViewLabels_AboveView` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionViewLabels_PerStandard` |  | See "Document Properties > Views > Section". |
+| `swDetailingSectionViewLabels_Stacked` |  | See "Document Properties > Views > Section". |
+| `swDetailingSFSymbolUseDocBentLeaderLength` |  | See "Document Properties > Annotations > Surface Finishes". |
+| `swDetailingShowDimensionUnits` |  | See "Document Properties > Dimensions". |
+| `swDetailingShowDualDimensionUnits` |  | See "Document Properties > Dimensions > Arc Length", "Document Properties > Dimensions > Chamfer", "Document Properties > Dimensions > Diameter" and 4 more. |
+| `swDetailingShowHaloAroundAnnotation` |  | See "Document Properties > Detailing", "Document Properties > Miscellaneous". |
+| `swDetailingShowPeriodWithBorders` |  | See "Document Properties > Annotations > Notes". |
+| `swDetailingShowUnitsForDualDisplay` |  | See "Document Properties > Dimensions". |
+| `swDetailingSplitDualDimensions` |  | See "Document Properties > Dimensions > Arc Length", "Document Properties > Dimensions > Chamfer", "Document Properties > Dimensions > Linear". |
 | `swDetailingSplitTextDualDimensions` |  | See System Options and Document Properties. |
-| `swDetailingSplitWhenTextIsSolidLeaderAligned` |  | See System Options and Document Properties. |
-| `swDetailingTablesUseTemplateSettings` |  | See System Options and Document Properties. |
-| `swDimensionsExtensionLineStyleSameAsLeader` |  | See System Options and Document Properties. |
-| `swDimOverriddenHighlight` |  | See System Options and Document Properties. |
-| `swDisableDerivedConfigurations` |  | See System Options and Document Properties. |
-| `swDisableWeldmentConfigStrings` |  | See System Options and Document Properties. |
-| `swDispDimXpertDimOnTopOfModel` |  | See System Options and Document Properties. |
-| `swDisplayAllAnnotations` |  | See System Options and Document Properties. |
-| `swDisplayAllSplineHandles` |  | See System Options and Document Properties. |
-| `swDisplayAmbientOcclusionShadows` |  | See System Options and Document Properties. |
-| `swDisplayAnnotations` |  | See System Options and Document Properties. |
-| `swDisplayAnnotationsUseAssemblySettings` |  | See System Options and Document Properties. |
-| `swDisplayArcCenterPoints` |  | See System Options and Document Properties. |
-| `swDisplayAxes` |  | See System Options and Document Properties. |
-| `swDisplayBendLines` |  | See System Options and Document Properties. |
-| `swDisplayCameraFOVBox` |  | See System Options and Document Properties. |
-| `swDisplayCameras` |  | See System Options and Document Properties. |
-| `swDisplayCartoon` |  | See System Options and Document Properties. |
-| `swDisplayCompAnnotations` |  | See System Options and Document Properties. |
-| `swDisplayComponentDimXpertAnnotations` |  | See System Options and Document Properties. |
-| `swDisplayComponentEnvelopes` |  | See System Options and Document Properties. |
-| `swDisplayCoordSystems` |  | See System Options and Document Properties. |
-| `swDisplayCosmeticThreads` |  | See System Options and Document Properties. |
-| `swDisplayCounterpartLocationLabel` |  | See System Options and Document Properties. |
-| `swDisplayCurves` |  | See System Options and Document Properties. |
-| `swDisplayDataMarkNewConfig` |  | See System Options and Document Properties. |
-| `swDisplayDatumCoordSystems` |  | See System Options and Document Properties. |
-| `swDisplayDatums` |  | See System Options and Document Properties. |
-| `swDisplayDatumTargets` |  | See System Options and Document Properties. |
-| `swDisplayDecals` |  | See System Options and Document Properties. |
+| `swDetailingSplitWhenTextIsSolidLeaderAligned` |  | See "Document Properties > Dimensions > Radius". |
+| `swDetailingTablesUseTemplateSettings` |  | See "Document Properties > Tables". |
+| `swDimensionsExtensionLineStyleSameAsLeader` |  | See "Document Properties > Dimensions > Angle", "Document Properties > Dimensions > Angular Running", "Document Properties > Dimensions > Arc Length" and 3 more. |
+| `swDimOverriddenHighlight` |  | See "Document Properties > Dimensions". |
+| `swDisableDerivedConfigurations` |  | See "Document Properties > Weldments". |
+| `swDisableWeldmentConfigStrings` |  | See "Document Properties > Weldments". |
+| `swDispDimXpertDimOnTopOfModel` |  | See "System Options > Display". |
+| `swDisplayAllAnnotations` |  | See "View > Hide / Show". |
+| `swDisplayAllSplineHandles` |  | See "System Options > Sketch". |
+| `swDisplayAmbientOcclusionShadows` |  | See "View > Display". |
+| `swDisplayAnnotations` |  | See "Document Properties > Detailing". |
+| `swDisplayAnnotationsUseAssemblySettings` |  | See "Document Properties > Detailing". |
+| `swDisplayArcCenterPoints` |  | See "System Options > Sketch". |
+| `swDisplayAxes` |  | See "View > Hide / Show". |
+| `swDisplayBendLines` |  | See "View > Hide / Show". |
+| `swDisplayCameraFOVBox` |  | See "Document Properties > Miscellaneous". |
+| `swDisplayCameras` |  | See "View > Hide / Show". |
+| `swDisplayCartoon` |  | See "View > Display". |
+| `swDisplayCompAnnotations` |  | See "View > Hide / Show". |
+| `swDisplayComponentDimXpertAnnotations` |  | See "Document Properties > Miscellaneous". |
+| `swDisplayComponentEnvelopes` |  | See "View > Hide / Show". |
+| `swDisplayCoordSystems` |  | See "View > Hide / Show". |
+| `swDisplayCosmeticThreads` |  | See "Document Properties > Detailing". |
+| `swDisplayCounterpartLocationLabel` |  | See "Document Properties > Annotations > Location Label". |
+| `swDisplayCurves` |  | See "View > Hide / Show". |
+| `swDisplayDataMarkNewConfig` |  | See "Document Properties > Configurations". |
+| `swDisplayDatumCoordSystems` |  | See "View > Hide / Show". |
+| `swDisplayDatums` |  | See "Document Properties > Detailing". |
+| `swDisplayDatumTargets` |  | See "Document Properties > Detailing". |
+| `swDisplayDecals` |  | See "View > Hide / Show". |
 | `swDisplayDimensionsFlatToScreen` |  | Not used. |
-| `swDisplayDimXpertDimensions` |  | See System Options and Document Properties. |
-| `swDisplayDspbrAppearances` |  | See System Options and Document Properties. |
-| `swDisplayEnableSelectionThroughTransparency` |  | See System Options and Document Properties. |
-| `swDisplayEntityPoints` |  | See System Options and Document Properties. |
+| `swDisplayDimXpertDimensions` |  | See "Document Properties > Detailing". |
+| `swDisplayDspbrAppearances` |  | See "System Options > Display". |
+| `swDisplayEnableSelectionThroughTransparency` |  | See "System Options > Selection". |
+| `swDisplayEntityPoints` |  | See "System Options > Sketch". |
 | `swDisplayEquationIds` |  | See System Options and Document Properties. |
-| `swDisplayFeatureDimensions` |  | See System Options and Document Properties. |
-| `swDisplayGeometricTolerances` |  | See System Options and Document Properties. |
+| `swDisplayFeatureDimensions` |  | See "Document Properties > Detailing". |
+| `swDisplayGeometricTolerances` |  | See "Document Properties > Detailing". |
 | `swDisplayGraphicsComponents` |  | See System Options and Document Properties. |
-| `swDisplayLights` |  | See System Options and Document Properties. |
-| `swDisplayLiveSections` |  | See System Options and Document Properties. |
-| `swDisplayMarkups` |  | See System Options and Document Properties. |
-| `swDisplayMeshBREPFacetFins` |  | See System Options and Document Properties. |
-| `swDisplayMissingRefsWhenEditFeature` |  | See System Options and Document Properties. |
-| `swDisplayMotionSymbol` |  | See System Options and Document Properties. |
-| `swDisplayNotes` |  | See System Options and Document Properties. |
+| `swDisplayLights` |  | See "View > Hide / Show". |
+| `swDisplayLiveSections` |  | See "View > Hide / Show". |
+| `swDisplayMarkups` |  | See "View > Hide / Show". |
+| `swDisplayMeshBREPFacetFins` |  | See "System Options > Display". |
+| `swDisplayMissingRefsWhenEditFeature` |  | See "System Options > Miscellaneous". |
+| `swDisplayMotionSymbol` |  | See "View > Hide / Show". |
+| `swDisplayNotes` |  | See "Document Properties > Detailing". |
 | `swDisplayNotesFlatToScreen` |  | Not used. |
-| `swDisplayOnlyInViewOfCreation` |  | See System Options and Document Properties. |
-| `swDisplayOrigins` |  | See System Options and Document Properties. |
-| `swDisplayPartingLines` |  | See System Options and Document Properties. |
-| `swDisplayPatternInformationTooltips` |  | See System Options and Document Properties. |
-| `swDisplayPlanes` |  | See System Options and Document Properties. |
+| `swDisplayOnlyInViewOfCreation` |  | See "Document Properties > Detailing". |
+| `swDisplayOrigins` |  | See "View > Hide / Show". |
+| `swDisplayPartingLines` |  | See "View > Hide / Show". |
+| `swDisplayPatternInformationTooltips` |  | See "System Options > Display". |
+| `swDisplayPlanes` |  | See "View > Hide / Show". |
 | `swDisplayPlaneSections` |  | Not used. |
-| `swDisplayRealViewGraphics` |  | See System Options and Document Properties. |
-| `swDisplayReferenceDimensions` |  | See System Options and Document Properties. |
+| `swDisplayRealViewGraphics` |  | See "View > Display". |
+| `swDisplayReferenceDimensions` |  | See "Document Properties > Detailing". |
 | `swDisplayReferencePoints` |  | Obsolete. |
-| `swDisplayReferencePoints2` |  | See System Options and Document Properties. |
-| `swDisplayReferenceTriad` |  | See System Options and Document Properties. |
+| `swDisplayReferencePoints2` |  | See "View > Hide / Show". |
+| `swDisplayReferenceTriad` |  | See "System Options > Display". |
 | `swDisplayRelationsShowPropertyManager` |  | See System Options and Document Properties. |
-| `swDisplayRoutePoints` |  | See System Options and Document Properties. |
-| `swDisplayScrollbarsInGraphicsViewDrawings` |  | See System Options and Document Properties. |
-| `swDisplayScrollbarsInGraphicsViewPartsAndAssemblies` |  | See System Options and Document Properties. |
-| `swDisplayShadedCosmeticThreads` |  | See System Options and Document Properties. |
-| `swDisplayShadowsInShadedMode` |  | See System Options and Document Properties. |
-| `swDisplaySimulationSymbol` |  | See System Options and Document Properties. |
-| `swDisplaySketches` |  | See System Options and Document Properties. |
-| `swDisplaySketchPlanes` |  | See System Options and Document Properties. |
-| `swDisplaySpeedpakGraphicsCircle` |  | See System Options and Document Properties. |
-| `swDisplaySurfaceFinishSymbols` |  | See System Options and Document Properties. |
-| `swDisplayTempAxesOnMouseHover` |  | See System Options and Document Properties. |
-| `swDisplayTemporaryAxes` |  | See System Options and Document Properties. |
-| `swDisplayTextAtSameSizeAlways` |  | See System Options and Document Properties. |
-| `swDisplayTopLevelEnvelopes` |  | See System Options and Document Properties. |
-| `swDisplayVirtualSharps` |  | See System Options and Document Properties. |
-| `swDisplayWeldBead` |  | See System Options and Document Properties. |
-| `swDisplayWeldSymbols` |  | See System Options and Document Properties. |
-| `swDoNotShowConfigOrDisplayStateName` |  | See System Options and Document Properties. |
+| `swDisplayRoutePoints` |  | See "View > Hide / Show". |
+| `swDisplayScrollbarsInGraphicsViewDrawings` |  | See "System Options > Display". |
+| `swDisplayScrollbarsInGraphicsViewPartsAndAssemblies` |  | See "System Options > Display". |
+| `swDisplayShadedCosmeticThreads` |  | See "Document Properties > Detailing". |
+| `swDisplayShadowsInShadedMode` |  | See "View > Display". |
+| `swDisplaySimulationSymbol` |  | See "View > Hide / Show". |
+| `swDisplaySketches` |  | See "View > Hide / Show". |
+| `swDisplaySketchPlanes` |  | See "View > Hide / Show". |
+| `swDisplaySpeedpakGraphicsCircle` |  | See "System Options > Display". |
+| `swDisplaySurfaceFinishSymbols` |  | See "Document Properties > Detailing". |
+| `swDisplayTempAxesOnMouseHover` |  | See "System Options > Display". |
+| `swDisplayTemporaryAxes` |  | See "View > Hide / Show". |
+| `swDisplayTextAtSameSizeAlways` |  | See "Document Properties > Detailing". |
+| `swDisplayTopLevelEnvelopes` |  | See "View > Hide / Show". |
+| `swDisplayVirtualSharps` |  | See "System Options > Miscellaneous". |
+| `swDisplayWeldBead` |  | See "View > Hide / Show". |
+| `swDisplayWeldSymbols` |  | See "Document Properties > Detailing". |
+| `swDoNotShowConfigOrDisplayStateName` |  | See "System Options > FeatureManager". |
 | `swDontCopyQTYColumnNameFromTemplate` |  | See System Options and Document Properties. |
-| `swDoublePrimeMark` |  | See System Options and Document Properties. |
-| `swDraftingStandardAllUppercaseForDimensionsAndHoleCallouts` |  | See System Options and Document Properties. |
-| `swDraftingStandardAllUppercaseForTable` |  | See System Options and Document Properties. |
-| `swDraftingStandardUppercase` |  | See System Options and Document Properties. |
-| `swDraftQualityAmbientOcclusion` |  | See System Options and Document Properties. |
+| `swDoublePrimeMark` |  | See "Document Properties > Dimensions". |
+| `swDraftingStandardAllUppercaseForDimensionsAndHoleCallouts` |  | See "Document Properties > Drafting Standard". |
+| `swDraftingStandardAllUppercaseForTable` |  | See "Document Properties > Drafting Standard". |
+| `swDraftingStandardUppercase` |  | See "Document Properties > Drafting Standard". |
+| `swDraftQualityAmbientOcclusion` |  | See "System Options > Display". |
 | `swDrawingAutomaticBomUpdate` |  | See System Options and Document Properties. |
-| `swDrawingAutomaticModelDimPlacement` |  | See System Options and Document Properties. |
-| `swDrawingAutoSpaceDimsOnDelete` |  | See System Options and Document Properties. |
-| `swDrawingCreateDetailAsCircle` |  | See System Options and Document Properties. |
+| `swDrawingAutomaticModelDimPlacement` |  | See "System Options > Miscellaneous". |
+| `swDrawingAutoSpaceDimsOnDelete` |  | See "System Options > Drawings". |
+| `swDrawingCreateDetailAsCircle` |  | See "System Options > Drawings". |
 | `swDrawingDetailInferCenter` |  | See System Options and Document Properties. |
 | `swDrawingDetailInferCorner` |  | See System Options and Document Properties. |
-| `swDrawingDisableNoteDimensionInference` |  | See System Options and Document Properties. |
-| `swDrawingDisableNoteMergeWhenDragging` |  | See System Options and Document Properties. |
-| `swDrawingDisallowCreationOfMirrorViews` |  | See System Options and Document Properties. |
-| `swDrawingDisplayArcCenterPoints` |  | See System Options and Document Properties. |
-| `swDrawingDisplayEntityPoints` |  | See System Options and Document Properties. |
-| `swDrawingDisplaySketchHatchBehindGeometry` |  | See System Options and Document Properties. |
-| `swDrawingDisplaySketchPicturesOnSheetBehindGeometry` |  | See System Options and Document Properties. |
-| `swDrawingDisplayViewBorders` |  | See System Options and Document Properties. |
-| `swDrawingEliminateDuplicateDimsOnInsert` |  | See System Options and Document Properties. |
-| `swDrawingEliminateDuplicateModelNotesOnInsert` |  | See System Options and Document Properties. |
-| `swDrawingEnableSymbolAddingNewRevision` |  | See System Options and Document Properties. |
-| `swDrawingHideEnds` |  | See System Options and Document Properties. |
-| `swDrawingMarkAllDimensionsForDrawing` |  | See System Options and Document Properties. |
-| `swDrawingOpenInDetailingMode` |  | See System Options and Document Properties. |
-| `swDrawingPrintBreaklinesInBrokenView` |  | See System Options and Document Properties. |
-| `swDrawingReuseViewLettersFromDeletedAuxilary` |  | See System Options and Document Properties. |
-| `swDrawingSaveShadedData` |  | See System Options and Document Properties. |
+| `swDrawingDisableNoteDimensionInference` |  | See "System Options > Drawings". |
+| `swDrawingDisableNoteMergeWhenDragging` |  | See "System Options > Drawings". |
+| `swDrawingDisallowCreationOfMirrorViews` |  | See "System Options > Drawings". |
+| `swDrawingDisplayArcCenterPoints` |  | See "System Options > Drawings". |
+| `swDrawingDisplayEntityPoints` |  | See "System Options > Drawings". |
+| `swDrawingDisplaySketchHatchBehindGeometry` |  | See "System Options > Drawings". |
+| `swDrawingDisplaySketchPicturesOnSheetBehindGeometry` |  | See "System Options > Drawings". |
+| `swDrawingDisplayViewBorders` |  | See "System Options > Miscellaneous". |
+| `swDrawingEliminateDuplicateDimsOnInsert` |  | See "System Options > Drawings". |
+| `swDrawingEliminateDuplicateModelNotesOnInsert` |  | See "System Options > Drawings". |
+| `swDrawingEnableSymbolAddingNewRevision` |  | See "System Options > Drawings". |
+| `swDrawingHideEnds` |  | See "System Options > Drawings > Display Style". |
+| `swDrawingMarkAllDimensionsForDrawing` |  | See "System Options > Drawings". |
+| `swDrawingOpenInDetailingMode` |  | See "System Options > Drawings > Performance". |
+| `swDrawingPrintBreaklinesInBrokenView` |  | See "System Options > Drawings". |
+| `swDrawingReuseViewLettersFromDeletedAuxilary` |  | See "System Options > Drawings". |
+| `swDrawingSaveShadedData` |  | See "System Options > Drawings > Performance". |
 | `swDrawingsDefaultDisplayTypeFastHLRHLV` |  | Not used. |
 | `swDrawingsDefaultDisplayTypeHLREdgeQualityWhenShaded` |  | See System Options and Document Properties. |
-| `swDrawingsDefaultDisplayTypeHLREdgesWhenShaded` |  | See System Options and Document Properties. |
-| `swDrawingSelectHiddenEntities` |  | See System Options and Document Properties. |
+| `swDrawingsDefaultDisplayTypeHLREdgesWhenShaded` |  | See "System Options > Drawings > Display Style". |
+| `swDrawingSelectHiddenEntities` |  | See "System Options > Drawings". |
 | `swDrawingSheetBackgroundAsPicture` |  | Not used. |
-| `swDrawingSheetsContinueColumnIteration` |  | See System Options and Document Properties. |
-| `swDrawingSheetsListNumFirstInZoneCallout` |  | See System Options and Document Properties. |
-| `swDrawingSheetsMatchCustomPropVals` |  | See System Options and Document Properties. |
-| `swDrawingSheetsUseDifferentSheetFormat` |  | See System Options and Document Properties. |
-| `swDrawingShowSheetFormatDialog` |  | See System Options and Document Properties. |
-| `swDrawingTurnOffAutomaticSolveModeAndUndo` |  | See System Options and Document Properties. |
-| `swDrawingViewAutoHideComponents` |  | See System Options and Document Properties. |
-| `swDrawingViewShowContentsWhileDragging` |  | See System Options and Document Properties. |
-| `swDrawingViewSmoothDynamicMotion` |  | See System Options and Document Properties. |
+| `swDrawingSheetsContinueColumnIteration` |  | See "Document Properties > Drawing Sheets". |
+| `swDrawingSheetsListNumFirstInZoneCallout` |  | See "Document Properties > Drawing Sheets". |
+| `swDrawingSheetsMatchCustomPropVals` |  | See "Document Properties > Drawing Sheets". |
+| `swDrawingSheetsUseDifferentSheetFormat` |  | See "Document Properties > Drawing Sheets". |
+| `swDrawingShowSheetFormatDialog` |  | See "System Options > Drawings". |
+| `swDrawingTurnOffAutomaticSolveModeAndUndo` |  | See "System Options > Drawings > Performance". |
+| `swDrawingViewAutoHideComponents` |  | See "System Options > Drawings". |
+| `swDrawingViewShowContentsWhileDragging` |  | See "System Options > Drawings > Performance". |
+| `swDrawingViewSmoothDynamicMotion` |  | See "System Options > Miscellaneous". |
 | `swDxfAllSheetsToPaperSpace` |  | See System Options and Document Properties. |
-| `swDXFDontShowMap` |  | See System Options and Document Properties. |
-| `swDxfEndPointMerge` |  | See System Options and Document Properties. |
-| `swDxfExportAllSheetsToPaperSpace` |  | See System Options and Document Properties. |
-| `swDXFExportHiddenLayersOn` |  | See System Options and Document Properties. |
-| `swDXFExportHiddenLayersWarnIsOn` |  | See System Options and Document Properties. |
-| `swDxfExportSplinesAsSplines` |  | See System Options and Document Properties. |
-| `swDxfExportViewAsBlock` |  | See System Options and Document Properties. |
-| `swDXFHighQualityExport` |  | See System Options and Document Properties. |
-| `swDxfMapping` |  | See System Options and Document Properties. |
-| `swDxfUseSolidworksLayers` |  | See System Options and Document Properties. |
-| `swDynamicDrawingViewActivation` |  | See System Options and Document Properties. |
-| `swDynamicReferenceVisualization_Child` |  | See System Options and Document Properties. |
-| `swDynamicReferenceVisualization_Parent` |  | See System Options and Document Properties. |
-| `swEdgeQualityShadedEdgeViews` |  | See System Options and Document Properties. |
-| `swEdgeQualityWireframeHiddenViews` |  | See System Options and Document Properties. |
+| `swDXFDontShowMap` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDxfEndPointMerge` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDxfExportAllSheetsToPaperSpace` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDXFExportHiddenLayersOn` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDXFExportHiddenLayersWarnIsOn` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDxfExportSplinesAsSplines` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDxfExportViewAsBlock` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDXFHighQualityExport` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDxfMapping` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDxfUseSolidworksLayers` |  | See "File > Save As > Save as type > Dxf or Dwg > Options". |
+| `swDynamicDrawingViewActivation` |  | See "System Options > Miscellaneous". |
+| `swDynamicReferenceVisualization_Child` |  | See "View > User Interface". |
+| `swDynamicReferenceVisualization_Parent` |  | See "View > User Interface". |
+| `swEdgeQualityShadedEdgeViews` |  | See "System Options > Drawings > Display Style". |
+| `swEdgeQualityWireframeHiddenViews` |  | See "System Options > Drawings > Display Style". |
 | `swEdgesAntiAlias` |  | See System Options and Document Properties. |
 | `swEdgesDefaultBulkSelection` |  | Obsolete |
-| `swEdgesDefaultBulkSelection2` |  | See System Options and Document Properties. |
-| `swEdgesDisplayShadedPlanes` |  | See System Options and Document Properties. |
-| `swEdgesDynamicHighlight` |  | See System Options and Document Properties. |
-| `swEdgesHiddenEdgeSelectionInHLR` |  | See System Options and Document Properties. |
-| `swEdgesHiddenEdgeSelectionInWireframe` |  | See System Options and Document Properties. |
-| `swEdgesHighlightFeatureEdges` |  | See System Options and Document Properties. |
+| `swEdgesDefaultBulkSelection2` |  | See "System Options > Selection". |
+| `swEdgesDisplayShadedPlanes` |  | See "System Options > Display". |
+| `swEdgesDynamicHighlight` |  | See "System Options > Display". |
+| `swEdgesHiddenEdgeSelectionInHLR` |  | See "System Options > Selection". |
+| `swEdgesHiddenEdgeSelectionInWireframe` |  | See "System Options > Selection". |
+| `swEdgesHighlightFeatureEdges` |  | See "System Options > Display". |
 | `swEdgesHighQualityDisplay` |  | See System Options and Document Properties. |
-| `swEdgesOpenEdgesDifferentColor` |  | See System Options and Document Properties. |
+| `swEdgesOpenEdgesDifferentColor` |  | See "System Options > Display". |
 | `swEdgesRepaintAfterSelectionInHLR` |  | See System Options and Document Properties. |
-| `swEdgesShadedEdgesDifferentColor` |  | See System Options and Document Properties. |
-| `swEdgesShadedModeDisplayOptimizeForThinParts` |  | See System Options and Document Properties. |
-| `swEdit3DPDFTemplate` |  | See System Options and Document Properties. |
-| `swEditDesignTableInSeparateWindow` |  | See System Options and Document Properties. |
-| `swEditMacroAfterRecord` |  | See System Options and Document Properties. |
-| `swEditNameWithSlowDoubleClick` |  | See System Options and Document Properties. |
+| `swEdgesShadedEdgesDifferentColor` |  | See "System Options > Miscellaneous". |
+| `swEdgesShadedModeDisplayOptimizeForThinParts` |  | See "System Options > Display". |
+| `swEdit3DPDFTemplate` |  | See "System Options > MBD". |
+| `swEditDesignTableInSeparateWindow` |  | See "System Options > Miscellaneous". |
+| `swEditMacroAfterRecord` |  | See "System Options > General". |
+| `swEditNameWithSlowDoubleClick` |  | See "System Options > FeatureManager". |
 | `swEDrawingsCompression` |  | See System Options and Document Properties. |
-| `swEDrawingsExportSTLOkay` |  | See System Options and Document Properties. |
-| `swEDrawingsIncludeLayersNotToPrint` |  | See System Options and Document Properties. |
-| `swEDrawingsOkayToMeasure` |  | See System Options and Document Properties. |
-| `swEDrawingsSaveAnimationOkay` |  | See System Options and Document Properties. |
-| `swEDrawingsSaveAnimationRecalculate` |  | See System Options and Document Properties. |
-| `swEDrawingsSaveAnimationToAllConfigs` |  | See System Options and Document Properties. |
-| `swEDrawingsSaveBOM` |  | See System Options and Document Properties. |
-| `swEDrawingsSaveShadedDataInDrawings` |  | See System Options and Document Properties. |
-| `swEnable3DEXPERIENCEFileCompatibilityUpdate` |  | See System Options and Document Properties. |
+| `swEDrawingsExportSTLOkay` |  | See "System Options > Export > EDRW/EPRT/EASM". |
+| `swEDrawingsIncludeLayersNotToPrint` |  | See "System Options > Export > EDRW/EPRT/EASM". |
+| `swEDrawingsOkayToMeasure` |  | See "System Options > Export > EDRW/EPRT/EASM". |
+| `swEDrawingsSaveAnimationOkay` |  | See "System Options > Export > EDRW/EPRT/EASM". |
+| `swEDrawingsSaveAnimationRecalculate` |  | See "System Options > Export > EDRW/EPRT/EASM". |
+| `swEDrawingsSaveAnimationToAllConfigs` |  | See "System Options > Export > EDRW/EPRT/EASM". |
+| `swEDrawingsSaveBOM` |  | See "System Options > Export > EDRW/EPRT/EASM". |
+| `swEDrawingsSaveShadedDataInDrawings` |  | See "System Options > Export > EDRW/EPRT/EASM". |
+| `swEnable3DEXPERIENCEFileCompatibilityUpdate` |  | See "System Options > 3DEXPERIENCE Integration". |
 | `swEnable3DEXPERIENCEIntegration` |  | See System Options and Document Properties. |
-| `swEnableAllowCosmeticThreadsUpgrade` |  | See System Options and Document Properties. |
-| `swEnableConfirmationCorner` |  | See System Options and Document Properties. |
+| `swEnableAllowCosmeticThreadsUpgrade` |  | See "System Options > General". |
+| `swEnableConfirmationCorner` |  | See "System Options > General". |
 | `swEnableInterfDetMultiThread` |  | Registry setting to control whether to perform interference detection on a secondary thread; to set, call ISldWorks::SetUserPreferenceToggle swUserPreferenceToggle_e.swEnableInterfDetProgressDlg True/False |
 | `swEnableInterfDetProgressDlg` |  | Registry setting to control whether to display the progress dialog during interference detection; to set, call ISldWorks::SetUserPreferenceToggle swUserPreferenceToggle_e.swEnableInterfDetProgressDlg True/False |
-| `swEnableMouseGestures` |  | See System Options and Document Properties. |
+| `swEnableMouseGestures` |  | See "Tools > Customize > Mouse Gestures". |
 | `swEnablePerformanceEmail` |  | See System Options and Document Properties. |
 | `swEnablePerformanceFeedback` |  | See System Options and Document Properties. |
-| `swEnablePerformancePipeline` |  | See System Options and Document Properties. |
+| `swEnablePerformancePipeline` |  | See "System Options > Performance". |
 | `swEnablePropertyManager` |  | See System Options and Document Properties. |
-| `swEnableSaveToVersion` |  | See System Options and Document Properties. |
-| `swEnableSoundsForSolidWorksEvents` |  | See System Options and Document Properties. |
+| `swEnableSaveToVersion` |  | See "System Options > Backup/Recover". |
+| `swEnableSoundsForSolidWorksEvents` |  | See "System Options > General". |
 | `swEnableVSTAVersion3` |  | See System Options and Document Properties. |
-| `swEnhanceSmallFaceSelectionPrecision` |  | See System Options and Document Properties. |
-| `swExportVrmlAllComponentsInSingleFile` |  | See System Options and Document Properties. |
+| `swEnhanceSmallFaceSelectionPrecision` |  | See "System Options > Selection". |
+| `swExportVrmlAllComponentsInSingleFile` |  | See "System Options > Export > VRML". |
 | `swExternalReferencesDisable` |  | Obsolete. |
-| `swExtRefAutoGenNames` |  | See System Options and Document Properties. |
-| `swExtRefExcludeActiveFoldersAndRecentSaveLocations` |  | See System Options and Document Properties. |
-| `swExtRefForceSaveToCurrentVersion` |  | See System Options and Document Properties. |
-| `swExtRefIncludeSubFolders` |  | See System Options and Document Properties. |
-| `swExtRefLoadRefDocsInMemory` |  | See System Options and Document Properties. |
-| `swExtRefMultipleContexts` |  | See System Options and Document Properties. |
-| `swExtRefNoPromptOrSave` |  | See System Options and Document Properties. |
-| `swExtRefOpenReadOnly` |  | See System Options and Document Properties. |
-| `swExtRefShowXInFeatureTree` |  | See System Options and Document Properties. |
-| `swExtRefUpdateCompNames` |  | See System Options and Document Properties. |
+| `swExtRefAutoGenNames` |  | See "System Options > ExternalReferences". |
+| `swExtRefExcludeActiveFoldersAndRecentSaveLocations` |  | See "System Options > ExternalReferences". |
+| `swExtRefForceSaveToCurrentVersion` |  | See "System Options > ExternalReferences". |
+| `swExtRefIncludeSubFolders` |  | See "System Options > ExternalReferences". |
+| `swExtRefLoadRefDocsInMemory` |  | See "System Options > ExternalReferences". |
+| `swExtRefMultipleContexts` |  | See "System Options > ExternalReferences". |
+| `swExtRefNoPromptOrSave` |  | See "System Options > ExternalReferences". |
+| `swExtRefOpenReadOnly` |  | See "System Options > ExternalReferences". |
+| `swExtRefShowXInFeatureTree` |  | See "System Options > ExternalReferences". |
+| `swExtRefUpdateCompNames` |  | See "System Options > ExternalReferences". |
 | `swFamilyTableDimName` |  | See System Options and Document Properties. |
-| `swFeatureManagerDynamicHighlight` |  | See System Options and Document Properties. |
-| `swFeatureManagerEnablePreviewHiddenComponents` |  | See System Options and Document Properties. |
-| `swFeatureManagerEnableRenamingComponent` |  | See System Options and Document Properties. |
-| `swFeatureManagerEnableTreeFilter` |  | See System Options and Document Properties. |
-| `swFeatureManagerEnsureVisible` |  | See System Options and Document Properties. |
-| `swFeatureManagerKeyboardNavigation` |  | See System Options and Document Properties. |
-| `swFeatureManagerNameFeatureWhenCreated` |  | See System Options and Document Properties. |
-| `swFeatureManagerShowTranslatedNameInFMTree` |  | See System Options and Document Properties. |
-| `swFeatureManagerTransparentFlyout` |  | See System Options and Document Properties. |
-| `swFileExplorerShowHiddenReferencedDocuments` |  | See System Options and Document Properties. |
-| `swFileExplorerShowMyComputer` |  | See System Options and Document Properties. |
-| `swFileExplorerShowMyDocuments` |  | See System Options and Document Properties. |
-| `swFileExplorerShowMyNetworkPlaces` |  | See System Options and Document Properties. |
-| `swFileExplorerShowRecentDocuments` |  | See System Options and Document Properties. |
-| `swFileExplorerShowSamples` |  | See System Options and Document Properties. |
-| `swFlatPatternOpt_CornerTreatment` |  | See System Options and Document Properties. |
-| `swFlatPatternOpt_DisableSplitters` |  | See System Options and Document Properties. |
-| `swFlatPatternOpt_ShowFixedFace` |  | See System Options and Document Properties. |
-| `swFlatPatternOpt_ShowGrainDirection` |  | See System Options and Document Properties. |
-| `swFlatPatternOpt_SimplifyBends` |  | See System Options and Document Properties. |
+| `swFeatureManagerDynamicHighlight` |  | See "System Options > FeatureManager". |
+| `swFeatureManagerEnablePreviewHiddenComponents` |  | See "System Options > FeatureManager". |
+| `swFeatureManagerEnableRenamingComponent` |  | See "System Options > FeatureManager". |
+| `swFeatureManagerEnableTreeFilter` |  | See "System Options > FeatureManager". |
+| `swFeatureManagerEnsureVisible` |  | See "System Options > FeatureManager". |
+| `swFeatureManagerKeyboardNavigation` |  | See "System Options > FeatureManager". |
+| `swFeatureManagerNameFeatureWhenCreated` |  | See "System Options > FeatureManager". |
+| `swFeatureManagerShowTranslatedNameInFMTree` |  | See "System Options > FeatureManager". |
+| `swFeatureManagerTransparentFlyout` |  | See "System Options > FeatureManager". |
+| `swFileExplorerShowHiddenReferencedDocuments` |  | See "System Options > File Explorer". |
+| `swFileExplorerShowMyComputer` |  | See "System Options > File Explorer". |
+| `swFileExplorerShowMyDocuments` |  | See "System Options > File Explorer". |
+| `swFileExplorerShowMyNetworkPlaces` |  | See "System Options > File Explorer". |
+| `swFileExplorerShowRecentDocuments` |  | See "System Options > File Explorer". |
+| `swFileExplorerShowSamples` |  | See "System Options > File Explorer". |
+| `swFlatPatternOpt_CornerTreatment` |  | See "Document Properties > Sheet Metal". |
+| `swFlatPatternOpt_DisableSplitters` |  | See "Document Properties > Sheet Metal". |
+| `swFlatPatternOpt_ShowFixedFace` |  | See "Document Properties > Sheet Metal". |
+| `swFlatPatternOpt_ShowGrainDirection` |  | See "Document Properties > Sheet Metal". |
+| `swFlatPatternOpt_SimplifyBends` |  | See "Document Properties > Sheet Metal". |
 | `swFlatPatternOpt_WhenFlattenedShowCenters` |  | See System Options and Document Properties. |
-| `swFlatPatternOpt_WhenFlattenedShowGussetCenters` |  | See System Options and Document Properties. |
-| `swFlatPatternOpt_WhenFlattenedShowGussetProfiles` |  | See System Options and Document Properties. |
+| `swFlatPatternOpt_WhenFlattenedShowGussetCenters` |  | See "Document Properties > Sheet Metal". |
+| `swFlatPatternOpt_WhenFlattenedShowGussetProfiles` |  | See "Document Properties > Sheet Metal". |
 | `swFlatPatternOpt_WhenFlattenedShowProfiles` |  | See System Options and Document Properties. |
 | `swFlatPatternOpt_WhenFlattenedShowPunches` |  | See System Options and Document Properties. |
 | `swForceEnableImportDiagnosis` |  | See System Options and Document Properties. |
-| `swFourViewportProjectionType` |  | See System Options and Document Properties. |
-| `swFullyConstrainedSketchMode` |  | See System Options and Document Properties. |
-| `swGenerateCutlistIDsInDocUnits` |  | See System Options and Document Properties. |
-| `swGridAutomaticScaling` |  | See System Options and Document Properties. |
-| `swGridDisplay` |  | See System Options and Document Properties. |
-| `swGridDisplayDashed` |  | See System Options and Document Properties. |
-| `swHardwareAccSilhouetteEdges` |  | See System Options and Document Properties. |
-| `swHideShowSketchDimensions` |  | See System Options and Document Properties. |
+| `swFourViewportProjectionType` |  | See "Window > Viewport". |
+| `swFullyConstrainedSketchMode` |  | See "System Options > Sketch". |
+| `swGenerateCutlistIDsInDocUnits` |  | See "Document Properties > Weldments". |
+| `swGridAutomaticScaling` |  | See "Document Properties > Grid/Snap". |
+| `swGridDisplay` |  | See "Document Properties > Grid/Snap", "View > Hide / Show". |
+| `swGridDisplayDashed` |  | See "Document Properties > Grid/Snap". |
+| `swHardwareAccSilhouetteEdges` |  | See "System Options > Performance". |
+| `swHideShowSketchDimensions` |  | See "View > Hide / Show". |
 | `swHideUnitsOfLengthValues` |  | See System Options and Document Properties. |
-| `swHoleTableAddNewAtEnd` |  | See System Options and Document Properties. |
-| `swHoleTableAutomaticUpdate` |  | See System Options and Document Properties. |
-| `swHoleTableCombineSameSize` |  | See System Options and Document Properties. |
-| `swHoleTableCombineTags` |  | See System Options and Document Properties. |
-| `swHoleTableHoleCentersVisible` |  | See System Options and Document Properties. |
-| `swHoleTableReuseDeleted` |  | See System Options and Document Properties. |
-| `swHoleTableShowAnsiInchSize` |  | See System Options and Document Properties. |
-| `swIFCCustomPropsPreference` |  | See System Options and Document Properties. |
-| `swIFCExportUsePropertySetMappingFile` |  | See System Options and Document Properties. |
-| `swIFCMaterialsMassPropertiesPreference` |  | See System Options and Document Properties. |
-| `swIFCOmniClassPreference` |  | See System Options and Document Properties. |
-| `swIFCUniClass2Preference` |  | See System Options and Document Properties. |
-| `swIGESComponentsIntoOneFile` |  | See System Options and Document Properties. |
+| `swHoleTableAddNewAtEnd` |  | See "Document Properties > Tables > Hole". |
+| `swHoleTableAutomaticUpdate` |  | See "Document Properties > Tables > Hole". |
+| `swHoleTableCombineSameSize` |  | See "Document Properties > Tables > Hole". |
+| `swHoleTableCombineTags` |  | See "Document Properties > Tables > Hole". |
+| `swHoleTableHoleCentersVisible` |  | See "Document Properties > Tables > Hole". |
+| `swHoleTableReuseDeleted` |  | See "Document Properties > Tables > Hole". |
+| `swHoleTableShowAnsiInchSize` |  | See "Document Properties > Tables > Hole". |
+| `swIFCCustomPropsPreference` |  | See "System Options > Export > IFC". |
+| `swIFCExportUsePropertySetMappingFile` |  | See "System Options > Export > IFC". |
+| `swIFCMaterialsMassPropertiesPreference` |  | See "System Options > Export > IFC". |
+| `swIFCOmniClassPreference` |  | See "System Options > Export > IFC". |
+| `swIFCUniClass2Preference` |  | See "System Options > Export > IFC". |
+| `swIGESComponentsIntoOneFile` |  | See "System Options > Export > IGES 5.3". |
 | `swIGESDuplicateEntities` |  | See System Options and Document Properties. |
-| `swIGESExportAsWireframe` |  | See System Options and Document Properties. |
-| `swIGESExportFreeCurves` |  | See System Options and Document Properties. |
-| `swIGESExportSketchEntities` |  | See System Options and Document Properties. |
-| `swIGESExportSolidAndSurface` |  | See System Options and Document Properties. |
-| `swIGESExportSplitPeriodic` |  | See System Options and Document Properties. |
-| `swIGESFlattenAssemHierarchy` |  | See System Options and Document Properties. |
-| `swIGESHighTrimCurveAccuracy` |  | See System Options and Document Properties. |
-| `swIGESImportShowLevel` |  | See System Options and Document Properties. |
+| `swIGESExportAsWireframe` |  | See "System Options > Export > IGES 5.3". |
+| `swIGESExportFreeCurves` |  | See "System Options > Export > IGES 5.3". |
+| `swIGESExportSketchEntities` |  | See "System Options > Export > IGES 5.3". |
+| `swIGESExportSolidAndSurface` |  | See "System Options > Export > IGES 5.3". |
+| `swIGESExportSplitPeriodic` |  | See "System Options > Export > IGES 5.3". |
+| `swIGESFlattenAssemHierarchy` |  | See "System Options > Export > IGES 5.3". |
+| `swIGESHighTrimCurveAccuracy` |  | See "System Options > Export > IGES 5.3". |
+| `swIGESImportShowLevel` |  | See "System Options > Import > General". |
 | `swIGESNurbsSetting` |  | See System Options and Document Properties. |
 | `swIGESStandardSetting` |  | See System Options and Document Properties. |
-| `swIgnoreConstructionEntity` |  | See System Options and Document Properties. |
-| `swIgnoreFeatureColors` |  | See System Options and Document Properties. |
-| `swImageQualityApplyToAllReferencedPartDoc` |  | See System Options and Document Properties. |
-| `swImageQualitySaveTesselationWithPartDoc` |  | See System Options and Document Properties. |
-| `swImageQualityUseHighQualityEdgeSize` |  | See System Options and Document Properties. |
-| `swImageQualityUseOldTangentEdgeDisplay` |  | See System Options and Document Properties. |
-| `swImageQualityWireframeHighCurveQuality` |  | See System Options and Document Properties. |
-| `swImageQualityZoomToFitForPreviewImages` |  | See System Options and Document Properties. |
+| `swIgnoreConstructionEntity` |  | See "Tools > Sketch Tools > Trim". |
+| `swIgnoreFeatureColors` |  | See "Document Properties > Model Display". |
+| `swImageQualityApplyToAllReferencedPartDoc` |  | See "Document Properties > Image Quality". |
+| `swImageQualitySaveTesselationWithPartDoc` |  | See "Document Properties > Image Quality". |
+| `swImageQualityUseHighQualityEdgeSize` |  | See "Document Properties > Image Quality". |
+| `swImageQualityUseOldTangentEdgeDisplay` |  | See "Document Properties > Image Quality". |
+| `swImageQualityWireframeHighCurveQuality` |  | See "Document Properties > Image Quality". |
+| `swImageQualityZoomToFitForPreviewImages` |  | See "Document Properties > Image Quality". |
 | `swImport2dCurvesAs2dSketch` |  | See System Options and Document Properties. |
-| `swImportAssemblyHybrid` |  | See System Options and Document Properties. |
-| `swImportAutoRunImportDiagnostics` |  | See System Options and Document Properties. |
-| `swImportAutoRunImportDiagnosticsPersist` |  | See System Options and Document Properties. |
-| `swImportCustomProperties` |  | See System Options and Document Properties. |
-| `swImportDissolveTopLevelAssemblyOnOpen` |  | See System Options and Document Properties. |
+| `swImportAssemblyHybrid` |  | See "System Options > Import > STEP/IGES/ACIS". |
+| `swImportAutoRunImportDiagnostics` |  | See "System Options > Import > General". |
+| `swImportAutoRunImportDiagnosticsPersist` |  | See "System Options > Import > General". |
+| `swImportCustomProperties` |  | See "System Options > Import > Inventor/Catia V5/Creo/NX/Solid Edge". |
+| `swImportDissolveTopLevelAssemblyOnOpen` |  | See "System Options > Import > Inventor/Catia V5/Creo/NX/Solid Edge". |
 | `swImportDoclessModelInAssem` |  | Not used. |
 | `swImportDxfDimsToPartSketch` |  | See System Options and Document Properties. |
-| `swImportFreeCurves` |  | See System Options and Document Properties. |
-| `swImportIDFAddDrilledHoles` |  | See System Options and Document Properties. |
-| `swImportIDFReverseUndersideComponents` |  | See System Options and Document Properties. |
-| `swImportIgnoreHiddenEntities` |  | See System Options and Document Properties. |
-| `swImportMaterialProperties` |  | See System Options and Document Properties. |
-| `swImportMultBodyAsPartData` |  | See System Options and Document Properties. |
-| `swImportNeutral_AttributesAndProperties` |  | See System Options and Document Properties. |
-| `swImportNeutral_FreeCurvesAndPoints` |  | See System Options and Document Properties. |
-| `swImportNeutral_SolidandSurface` |  | See System Options and Document Properties. |
-| `swImportNeutralAnalyticalConversion` |  | See System Options and Document Properties. |
-| `swImportNeutralReferencePlane` |  | See System Options and Document Properties. |
-| `swImportNeutralRunDiagnostics` |  | See System Options and Document Properties. |
-| `swImportPSEnableTemplates` |  | See System Options and Document Properties. |
-| `swImportReferenceAxis` |  | See System Options and Document Properties. |
-| `swImportReferencePlane` |  | See System Options and Document Properties. |
-| `swImportSLDXMLImportAssemblyMatesData` |  | See System Options and Document Properties. |
-| `swImportSLDXMLImportMechanismSketchObjectsAsBlocks` |  | See System Options and Document Properties. |
-| `swImportSLDXMLImportSketchData` |  | See System Options and Document Properties. |
-| `swImportSolidBody` |  | See System Options and Document Properties. |
-| `swImportSolidSurface` |  | See System Options and Document Properties. |
-| `swImportStepConfigData` |  | See System Options and Document Properties. |
-| `swImportStlVrmlTextureInformation` |  | See System Options and Document Properties. |
-| `swImportSurfaceBody` |  | See System Options and Document Properties. |
-| `swImportToolBodiesFromUGNX` |  | See System Options and Document Properties. |
+| `swImportFreeCurves` |  | See "System Options > Import > General". |
+| `swImportIDFAddDrilledHoles` |  | See "System Options > Import > IDF". |
+| `swImportIDFReverseUndersideComponents` |  | See "System Options > Import > IDF". |
+| `swImportIgnoreHiddenEntities` |  | See "System Options > Import > Inventor/Catia V5/Creo/NX/Solid Edge". |
+| `swImportMaterialProperties` |  | See "System Options > Import > Inventor/Catia V5/Creo/NX/Solid Edge". |
+| `swImportMultBodyAsPartData` |  | See "System Options > Import > General". |
+| `swImportNeutral_AttributesAndProperties` |  | See "System Options > Import > STEP/IGES/ACIS". |
+| `swImportNeutral_FreeCurvesAndPoints` |  | See "System Options > Import > STEP/IGES/ACIS". |
+| `swImportNeutral_SolidandSurface` |  | See "System Options > Import > STEP/IGES/ACIS". |
+| `swImportNeutralAnalyticalConversion` |  | See "System Options > Import > STEP/IGES/ACIS". |
+| `swImportNeutralReferencePlane` |  | See "System Options > Import > STEP/IGES/ACIS". |
+| `swImportNeutralRunDiagnostics` |  | See "System Options > Import > STEP/IGES/ACIS". |
+| `swImportPSEnableTemplates` |  | See "System Options > Import > Parasolid". |
+| `swImportReferenceAxis` |  | See "System Options > Import > Inventor/Catia V5/Creo/NX/Solid Edge". |
+| `swImportReferencePlane` |  | See "System Options > Import > Inventor/Catia V5/Creo/NX/Solid Edge". |
+| `swImportSLDXMLImportAssemblyMatesData` |  | See "File > Open > Files of type > SLDXML > Options". |
+| `swImportSLDXMLImportMechanismSketchObjectsAsBlocks` |  | See "File > Open > Files of type > SLDXML > Options". |
+| `swImportSLDXMLImportSketchData` |  | See "File > Open > Files of type > SLDXML > Options". |
+| `swImportSolidBody` |  | See "System Options > Import > Inventor/Catia V5/Creo/NX/Solid Edge". |
+| `swImportSolidSurface` |  | See "System Options > Import > General". |
+| `swImportStepConfigData` |  | See "System Options > Import > General". |
+| `swImportStlVrmlTextureInformation` |  | See "System Options > Import > VRML or 3MF". |
+| `swImportSurfaceBody` |  | See "System Options > Import > Inventor/Catia V5/Creo/NX/Solid Edge". |
+| `swImportToolBodiesFromUGNX` |  | See "System Options > Import > Inventor/Catia V5/Creo/NX/Solid Edge". |
 | `swImportUGToolBodies` |  | See System Options and Document Properties. |
-| `swImportUnconsumedSketchesAndCurves` |  | See System Options and Document Properties. |
-| `swIncludeDataForDelmia` |  | See System Options and Document Properties. |
-| `swIncludeDocumentsOpenedFromOtherDocuments` |  | See System Options and Document Properties. |
-| `swIncludePMI` |  | See System Options and Document Properties. |
+| `swImportUnconsumedSketchesAndCurves` |  | See "System Options > Import > Inventor/Catia V5/Creo/NX/Solid Edge". |
+| `swIncludeDataForDelmia` |  | See "System Options >Hole Wizard/Toolbox". |
+| `swIncludeDocumentsOpenedFromOtherDocuments` |  | See "System Options > General". |
+| `swIncludePMI` |  | See "File > Open". |
 | `swIncludeSketchData` |  | DO NOT USE; for internal use only |
 | `swIncludeSubfoldersForDrawingsSearchInPackAndGo` |  | See System Options and Document Properties. |
-| `swIncontextFeatureHolderVisibility` |  | See System Options and Document Properties. |
-| `swInputDimValOnCreate` |  | See System Options and Document Properties. |
+| `swIncontextFeatureHolderVisibility` |  | See "System Options > Miscellaneous". |
+| `swInputDimValOnCreate` |  | See "System Options > General". |
 | `swInsertComponentForNewAssembly` |  | See System Options and Document Properties. |
-| `swInsertViewForNewDrawing` |  | See System Options and Document Properties. |
-| `swLargeAsmModeAlwaysGenerateCurvature` |  | See System Options and Document Properties. |
-| `swLargeAsmModeAntiAliasEdgesFastMode` |  | See System Options and Document Properties. |
-| `swLargeAsmModeAutoCheckUpdateAllComponents` |  | See System Options and Document Properties. |
-| `swLargeAsmModeAutoHideCompsDrawViewCreation` |  | See System Options and Document Properties. |
+| `swInsertViewForNewDrawing` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeAlwaysGenerateCurvature` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeAntiAliasEdgesFastMode` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeAutoCheckUpdateAllComponents` |  | See "System Options > Assemblies". |
+| `swLargeAsmModeAutoHideCompsDrawViewCreation` |  | See "System Options > Miscellaneous". |
 | `swLargeAsmModeAutoLoadLightweight` |  | See System Options and Document Properties. |
-| `swLargeAsmModeAutoRecover` |  | See System Options and Document Properties. |
-| `swLargeAsmModeDismissAutoUpdate` |  | See System Options and Document Properties. |
-| `swLargeAsmModeDrawingAutoLoadModels` |  | See System Options and Document Properties. |
-| `swLargeAsmModeDrawingHLREdgesWhenShaded` |  | See System Options and Document Properties. |
-| `swLargeAsmModeDynHighlightFeatureMgr` |  | See System Options and Document Properties. |
-| `swLargeAsmModeDynHighlightGraphicsView` |  | See System Options and Document Properties. |
-| `swLargeAsmModeEnabled` |  | See System Options and Document Properties. |
-| `swLargeAsmModeHideAllItems` |  | See System Options and Document Properties. |
+| `swLargeAsmModeAutoRecover` |  | See "System Options > Assemblies". |
+| `swLargeAsmModeDismissAutoUpdate` |  | See "System Options > Assemblies". |
+| `swLargeAsmModeDrawingAutoLoadModels` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeDrawingHLREdgesWhenShaded` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeDynHighlightFeatureMgr` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeDynHighlightGraphicsView` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeEnabled` |  | See "System Options > Assemblies". |
+| `swLargeAsmModeHideAllItems` |  | See "System Options > Assemblies". |
 | `swLargeAsmModeImageQualityPerfomance` |  | See System Options and Document Properties. |
-| `swLargeAsmModePreviewHiddenComponent` |  | See System Options and Document Properties. |
-| `swLargeAsmModeRemoveDetail` |  | See System Options and Document Properties. |
-| `swLargeAsmModeShadowsShadedMode` |  | See System Options and Document Properties. |
-| `swLargeAsmModeShowContentsDragDrawView` |  | See System Options and Document Properties. |
-| `swLargeAsmModeSmoothDynamicMotionDrawView` |  | See System Options and Document Properties. |
-| `swLargeAsmModeSuspendAutoRebuild` |  | See System Options and Document Properties. |
-| `swLargeAsmModeTransparencyDynamicViewMode` |  | See System Options and Document Properties. |
-| `swLargeAsmModeTransparencyNormalViewMode` |  | See System Options and Document Properties. |
-| `swLargeAsmModeUpdateMassPropsOnSave` |  | See System Options and Document Properties. |
-| `swLargeAsmModeUseHLREdgesInShaded` |  | See System Options and Document Properties. |
+| `swLargeAsmModePreviewHiddenComponent` |  | See "System Options > Assemblies". |
+| `swLargeAsmModeRemoveDetail` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeShadowsShadedMode` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeShowContentsDragDrawView` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeSmoothDynamicMotionDrawView` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeSuspendAutoRebuild` |  | See "System Options > Assemblies". |
+| `swLargeAsmModeTransparencyDynamicViewMode` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeTransparencyNormalViewMode` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeUpdateMassPropsOnSave` |  | See "System Options > Miscellaneous". |
+| `swLargeAsmModeUseHLREdgesInShaded` |  | See "System Options > Assemblies". |
 | `swLargeAsmModeUseLargeDesignReview` |  | See System Options and Document Properties. |
-| `swLargeAsmModeVerificationOnRebuild` |  | See System Options and Document Properties. |
-| `swLoadEnvelopeLightweight` |  | See System Options and Document Properties. |
-| `swLoadEnvelopeReadOnly` |  | See System Options and Document Properties. |
-| `swLockRecentDocumentsList` |  | See System Options and Document Properties. |
-| `swLockRotationConcentricMates` |  | See System Options and Document Properties. |
-| `swMagMatePreAlign` |  | See System Options and Document Properties. |
-| `swMakeFirstSelectionTransparentInMateDialog` |  | See System Options and Document Properties. |
-| `swMakeTrimEntityConstruction` |  | See System Options and Document Properties. |
-| `swMatchConfigurationNames` |  | See System Options and Document Properties. |
-| `swMaterialPropertySolidFill` |  | See System Options and Document Properties. |
+| `swLargeAsmModeVerificationOnRebuild` |  | See "System Options > Assemblies". |
+| `swLoadEnvelopeLightweight` |  | See "System Options > Assemblies". |
+| `swLoadEnvelopeReadOnly` |  | See "System Options > Assemblies". |
+| `swLockRecentDocumentsList` |  | See "System Options > Miscellaneous". |
+| `swLockRotationConcentricMates` |  | See "System Options >Hole Wizard/Toolbox". |
+| `swMagMatePreAlign` |  | See "System Options > Performance". |
+| `swMakeFirstSelectionTransparentInMateDialog` |  | See "Insert > Mate (assemblies only)". |
+| `swMakeTrimEntityConstruction` |  | See "Tools > Sketch Tools > Trim". |
+| `swMatchConfigurationNames` |  | See "Tools > Component Selection > Select Identical Components". |
+| `swMaterialPropertySolidFill` |  | See "Document Properties > Miscellaneous". |
 | `swMaximizeDocumentOnOpen` |  | See System Options and Document Properties. |
-| `swMultiCAD_3DInterconnectLinksFlag` |  | See System Options and Document Properties. |
-| `swMultiCAD_3DInterconnectMaintainLinks` |  | See System Options and Document Properties. |
-| `swMultiCAD_3DInterconnectManualBreakLink` |  | See System Options and Document Properties. |
+| `swMultiCAD_3DInterconnectLinksFlag` |  | See "System Options > Import > General". |
+| `swMultiCAD_3DInterconnectMaintainLinks` |  | See "System Options > Import > General". |
+| `swMultiCAD_3DInterconnectManualBreakLink` |  | See "System Options > Import > General". |
 | `swMultiCAD_ApplyOnlyToParts` |  | See System Options and Document Properties. |
 | `swMultiCAD_CreateNewComponentsAsExternalFiles` |  | See System Options and Document Properties. |
-| `swMultiCAD_Enable3DInterconnect` |  | See System Options and Document Properties. |
-| `swNoteParagraphAutoNumbering` |  | See System Options and Document Properties. |
+| `swMultiCAD_Enable3DInterconnect` |  | See "System Options > Import > General". |
+| `swNoteParagraphAutoNumbering` |  | See "System Options > Drawings". |
 | `swNoteZoomToFit` |  | See System Options and Document Properties. |
-| `swNotifySNLNotObtainedForEDrawingsSave` |  | See System Options and Document Properties. |
-| `swOneConfigOnlyTopLevelBom` |  | See System Options and Document Properties. |
-| `swOpenLastUsedDocumentAtStart` |  | See System Options and Document Properties. |
-| `swOptimizeMatePlacement` |  | See System Options and Document Properties. |
-| `swOverrideQuantityColumnName` |  | See System Options and Document Properties. |
-| `swOverrideTreeDisplaySysSettings` |  | See System Options and Document Properties. |
-| `swPageSetupHighQuality` |  | See System Options and Document Properties. |
+| `swNotifySNLNotObtainedForEDrawingsSave` |  | See "System Options > Miscellaneous". |
+| `swOneConfigOnlyTopLevelBom` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swOpenLastUsedDocumentAtStart` |  | See "System Options > General". |
+| `swOptimizeMatePlacement` |  | See "System Options > Assemblies". |
+| `swOverrideQuantityColumnName` |  | See "System Options > Drawings". |
+| `swOverrideTreeDisplaySysSettings` |  | See "System Options > FeatureManager". |
+| `swPageSetupHighQuality` |  | See "File > Page Setup". |
 | `swPageSetupPrinterDrawingScaleToFit` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterPartAsmPrintWindow` |  | See System Options and Document Properties. |
-| `swPageSetupPrinterUsePrinterMargin` |  | See System Options and Document Properties. |
-| `swPageSetupScaleDraftEdges` |  | See System Options and Document Properties. |
+| `swPageSetupPrinterPartAsmPrintWindow` |  | See "File > Page Setup". |
+| `swPageSetupPrinterUsePrinterMargin` |  | See "File > Print > Margins". |
+| `swPageSetupScaleDraftEdges` |  | See "File > Page Setup". |
 | `swPartDimXpertBlockTolerance` |  | See System Options and Document Properties. |
-| `swPartDimXpertChainHoleDimensionChain` |  | See System Options and Document Properties. |
-| `swPartDimXpertChainPocketDimensionChain` |  | See System Options and Document Properties. |
-| `swPartDimXpertDisplayEliminateDuplicates` |  | See System Options and Document Properties. |
-| `swPartDimXpertDisplayShowInstanceCount` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricApplyMMC` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricCreateBasicDimension` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricPositionAtMMC` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricPositionComposite` |  | See System Options and Document Properties. |
-| `swPartDimXpertGeometricSurfaceProfileComposite` |  | See System Options and Document Properties. |
-| `swPartDimXpertLocationInclinedPlane` |  | See System Options and Document Properties. |
-| `swPartExportFlatPattern` |  | See System Options and Document Properties. |
-| `swPDFExportEmbedFonts` |  | See System Options and Document Properties. |
-| `swPDFExportHighQuality` |  | See System Options and Document Properties. |
-| `swPDFExportIncludeDrawingsPaperColor` |  | See System Options and Document Properties. |
-| `swPDFExportIncludeLayersNotToPrint` |  | See System Options and Document Properties. |
-| `swPDFExportInColor` |  | See System Options and Document Properties. |
-| `swPDFExportPrintHeaderFooter` |  | See System Options and Document Properties. |
-| `swPDFExportShadedEdgesHighQuality` |  | See System Options and Document Properties. |
-| `swPDFExportUseCurrentPrintLineWeights` |  | See System Options and Document Properties. |
-| `swPdfIncludeBookmarks` |  | See System Options and Document Properties. |
+| `swPartDimXpertChainHoleDimensionChain` |  | See "Document Properties > DimXpert > Chain Dimension". |
+| `swPartDimXpertChainPocketDimensionChain` |  | See "Document Properties > DimXpert > Chain Dimension". |
+| `swPartDimXpertDisplayEliminateDuplicates` |  | See "Document Properties > DimXpert > Display Options". |
+| `swPartDimXpertDisplayShowInstanceCount` |  | See "Document Properties > DimXpert > Display Options". |
+| `swPartDimXpertGeometricApplyMMC` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricCreateBasicDimension` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricPositionAtMMC` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricPositionComposite` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertGeometricSurfaceProfileComposite` |  | See "Document Properties > DimXpert > Geometric Tolerance". |
+| `swPartDimXpertLocationInclinedPlane` |  | See "Document Properties > DimXpert > Location Dimension". |
+| `swPartExportFlatPattern` |  | See "File > Save As > Save as type > Parasolid or Parasolid Binary > Save > Export". |
+| `swPDFExportEmbedFonts` |  | See "System Options > Export > PDF". |
+| `swPDFExportHighQuality` |  | See "System Options > Export > PDF". |
+| `swPDFExportIncludeDrawingsPaperColor` |  | See "System Options > Export > PDF". |
+| `swPDFExportIncludeLayersNotToPrint` |  | See "System Options > Export > PDF". |
+| `swPDFExportInColor` |  | See "System Options > Export > PDF". |
+| `swPDFExportPrintHeaderFooter` |  | See "System Options > Export > PDF". |
+| `swPDFExportShadedEdgesHighQuality` |  | See "System Options > Export > PDF". |
+| `swPDFExportUseCurrentPrintLineWeights` |  | See "System Options > Export > PDF". |
+| `swPdfIncludeBookmarks` |  | See "Document Properties > Miscellaneous". |
 | `swPDFViewOnSave` |  | See System Options and Document Properties. |
-| `swPerformanceAlwaysGenerateCurvature` |  | See System Options and Document Properties. |
-| `swPerformanceAlwaysResolveSubassemblies` |  | See System Options and Document Properties. |
-| `swPerformanceDynamicUpdateOnMove` |  | See System Options and Document Properties. |
+| `swPerformanceAlwaysGenerateCurvature` |  | See "System Options > Performance". |
+| `swPerformanceAlwaysResolveSubassemblies` |  | See "System Options > Performance". |
+| `swPerformanceDynamicUpdateOnMove` |  | See "System Options > Miscellaneous". |
 | `swPerformancePreviewDuringOpen` |  | See System Options and Document Properties. |
 | `swPerformanceRemoveDetailDuringZoomPanRotate` |  | See System Options and Document Properties. |
 | `swPerformanceSave` |  | See System Options and Document Properties. |
-| `swPerformanceSheetMetalIgnoreSelfIntersect` |  | See System Options and Document Properties. |
-| `swPerformanceVerifyOnRebuild` |  | See System Options and Document Properties. |
-| `swPerformanceWin95ZoomClipping` |  | See System Options and Document Properties. |
-| `swPlaneDisplayShowEdges` |  | See System Options and Document Properties. |
-| `swPlaneDisplayShowIntersections` |  | See System Options and Document Properties. |
-| `swPLYBinaryFormat` |  | See System Options and Document Properties. |
-| `swPLYIncludeColors` |  | See System Options and Document Properties. |
-| `swPLYPreview` |  | See System Options and Document Properties. |
+| `swPerformanceSheetMetalIgnoreSelfIntersect` |  | See "System Options > Performance". |
+| `swPerformanceVerifyOnRebuild` |  | See "System Options > Performance". |
+| `swPerformanceWin95ZoomClipping` |  | See "System Options > Miscellaneous". |
+| `swPlaneDisplayShowEdges` |  | See "Document Properties > Miscellaneous". |
+| `swPlaneDisplayShowIntersections` |  | See "Document Properties > Plane Display". |
+| `swPLYBinaryFormat` |  | See "System Options > Export > PLY". |
+| `swPLYIncludeColors` |  | See "System Options > Export > PLY". |
+| `swPLYPreview` |  | See "System Options > Export > PLY". |
 | `swPMIOverwriteColor` |  | See System Options and Document Properties. |
-| `swPointAxisCoordSystemHideNames` |  | See System Options and Document Properties. |
-| `swPreciseRenderingOfOverlappingGeometry` |  | See System Options and Document Properties. |
+| `swPointAxisCoordSystemHideNames` |  | See "Document Properties > Detailing". |
+| `swPreciseRenderingOfOverlappingGeometry` |  | See "Document Properties > Image Quality". |
 | `swPreserveRedundantGeometry` |  | See System Options and Document Properties. |
-| `swPrintBackground` |  | See System Options and Document Properties. |
-| `swPrintGrid` |  | See System Options and Document Properties. |
-| `swPrintZoneLines` |  | See System Options and Document Properties. |
+| `swPrintBackground` |  | See "File > Print". |
+| `swPrintGrid` |  | See "File > Print". |
+| `swPrintZoneLines` |  | See "File > Print". |
 | `swPromptForAutoMateFlip` |  | See System Options and Document Properties. |
-| `swPunchTableCombineSameSize` |  | See System Options and Document Properties. |
-| `swPunchTableCombineTags` |  | See System Options and Document Properties. |
-| `swPurgeAllBodiesForNonActiveConfigurations` |  | See System Options and Document Properties. |
-| `swQuickTipsAssembly` |  | See System Options and Document Properties. |
-| `swQuickTipsDrawing` |  | See System Options and Document Properties. |
-| `swQuickTipsPart` |  | See System Options and Document Properties. |
-| `swQuickViewTransparencyDynamic` |  | See System Options and Document Properties. |
-| `swQuickViewTransparencyEnabled` |  | See System Options and Document Properties. |
-| `swRapidDraftPrintOutOfSynchWaterMark` |  | See System Options and Document Properties. |
-| `swRebuildSaveNewConfig` |  | See System Options and Document Properties. |
-| `swReferenceInContextOfTopLevelAssembly` |  | See System Options and Document Properties. |
-| `swReferenceOnlyEnvelopeComponentType` |  | See System Options and Document Properties. |
-| `swReferenceTriadUseAlternateLabels` |  | See System Options and Document Properties. |
-| `swRevisionTableUpdateAllLabels` |  | See System Options and Document Properties. |
-| `swSATExportFaceEdgeProps` |  | See System Options and Document Properties. |
-| `swSATExportMultLumpsToSingleBody` |  | See System Options and Document Properties. |
-| `swSATExportSplitPeriodic` |  | See System Options and Document Properties. |
-| `swSaveAsmAsPartPreserveIDs` |  | See System Options and Document Properties. |
-| `swSaveBackupFilesInSameLocationAsOriginal` |  | See System Options and Document Properties. |
+| `swPunchTableCombineSameSize` |  | See "Document Properties > Tables > Punch". |
+| `swPunchTableCombineTags` |  | See "Document Properties > Tables > Punch". |
+| `swPurgeAllBodiesForNonActiveConfigurations` |  | See "System Options > Performance". |
+| `swQuickTipsAssembly` |  | See "System Options > Miscellaneous". |
+| `swQuickTipsDrawing` |  | See "System Options > Miscellaneous". |
+| `swQuickTipsPart` |  | See "System Options > Miscellaneous". |
+| `swQuickViewTransparencyDynamic` |  | See "View > Modify > Filter Modified Components". |
+| `swQuickViewTransparencyEnabled` |  | See "View > Modify > Filter Modified Components". |
+| `swRapidDraftPrintOutOfSynchWaterMark` |  | See "System Options > Drawings". |
+| `swRebuildSaveNewConfig` |  | See "Document Properties > Configurations". |
+| `swReferenceInContextOfTopLevelAssembly` |  | See "System Options > ExternalReferences". |
+| `swReferenceOnlyEnvelopeComponentType` |  | See "System Options > ExternalReferences". |
+| `swReferenceTriadUseAlternateLabels` |  | See "System Options > Miscellaneous". |
+| `swRevisionTableUpdateAllLabels` |  | See "Document Properties > Tables > Revision". |
+| `swSATExportFaceEdgeProps` |  | See "System Options > Export > ACIS". |
+| `swSATExportMultLumpsToSingleBody` |  | See "System Options > Export > ACIS". |
+| `swSATExportSplitPeriodic` |  | See "System Options > Export > ACIS". |
+| `swSaveAsmAsPartPreserveIDs` |  | See "File > Save As". |
+| `swSaveBackupFilesInSameLocationAsOriginal` |  | See "System Options > Backup/Recover". |
 | `swSaveEModelData` |  | See System Options and Document Properties. |
-| `swSaveFileProperties` |  | See System Options and Document Properties. |
-| `swSaveFilePropertiesForEachComp` |  | See System Options and Document Properties. |
-| `swSaveNewComponentsToExternalFile` |  | See System Options and Document Properties. |
-| `swSaveReminderAutoDismissEnable` |  | See System Options and Document Properties. |
-| `swSaveReminderEnable` |  | See System Options and Document Properties. |
-| `swSaveWithoutCostingData` |  | See System Options and Document Properties. |
-| `swScaleSketchOnFirstDimension` |  | See System Options and Document Properties. |
+| `swSaveFileProperties` |  | See "System Options > Export > EDRW/EPRT/EASM". |
+| `swSaveFilePropertiesForEachComp` |  | See "System Options > Export > EDRW/EPRT/EASM". |
+| `swSaveNewComponentsToExternalFile` |  | See "System Options > Assemblies". |
+| `swSaveReminderAutoDismissEnable` |  | See "System Options > Messages/Errors/Warnings". |
+| `swSaveReminderEnable` |  | See "System Options > Messages/Errors/Warnings". |
+| `swSaveWithoutCostingData` |  | See "File > Save As". |
+| `swScaleSketchOnFirstDimension` |  | See "System Options > Sketch". |
 | `swSearchDissectionScheduleDaily` |  | See System Options and Document Properties. |
 | `swSearchIncludeContentCentral` |  | See System Options and Document Properties. |
-| `swSearchShowSolidWorksSearchBox` |  | See System Options and Document Properties. |
-| `swSearchWhileTyping` |  | See System Options and Document Properties. |
-| `swSecondaryComponentDescription` |  | See System Options and Document Properties. |
+| `swSearchShowSolidWorksSearchBox` |  | See "System Options > Search". |
+| `swSearchWhileTyping` |  | See "System Options > Search". |
+| `swSecondaryComponentDescription` |  | See "System Options > FeatureManager". |
 | `swSecondaryConfigurationDescription` |  | See System Options and Document Properties. |
-| `swSecondaryConfigurationName` |  | See System Options and Document Properties. |
-| `swSecondaryEnterpriseItemNumber` |  | See System Options and Document Properties. |
-| `swSecondaryPhysicalProductDescription` |  | See System Options and Document Properties. |
-| `swSeeThroughTransparentComponents` |  | See System Options and Document Properties. |
-| `swShadedSketchContours` |  | See System Options and Document Properties. |
-| `swSheetMetalBendNotesLeaderJustificationSnapping` |  | See System Options and Document Properties. |
-| `swSheetMetalBendNotesUseDocLeaderLength` |  | See System Options and Document Properties. |
-| `swSheetMetalBodiesDescriptionUseDefault` |  | See System Options and Document Properties. |
+| `swSecondaryConfigurationName` |  | See "System Options > FeatureManager". |
+| `swSecondaryEnterpriseItemNumber` |  | See "System Options > FeatureManager". |
+| `swSecondaryPhysicalProductDescription` |  | See "System Options > FeatureManager". |
+| `swSeeThroughTransparentComponents` |  | See "Document Properties > Detailing". |
+| `swShadedSketchContours` |  | See "System Options > Miscellaneous". |
+| `swSheetMetalBendNotesLeaderJustificationSnapping` |  | See "Document Properties > Sheet Metal". |
+| `swSheetMetalBendNotesUseDocLeaderLength` |  | See "Document Properties > Sheet Metal". |
+| `swSheetMetalBodiesDescriptionUseDefault` |  | See "Document Properties > Weldments". |
 | `swSheetMetalDimensionFlangeSketch` |  | See System Options and Document Properties. |
-| `swSheetMetalMBDDisplaySheetMetalBendNotes` |  | See System Options and Document Properties. |
-| `swSheetMetalMBDFormat` |  | See System Options and Document Properties. |
-| `swSheetMetalMBDLeaderJustificationSnapping` |  | See System Options and Document Properties. |
-| `swSheetMetalMBDShowFixedFace` |  | See System Options and Document Properties. |
-| `swSheetMetalMBDShowGrainDirection` |  | See System Options and Document Properties. |
-| `swSheetMetalMBDUseDocumentLeaderLength` |  | See System Options and Document Properties. |
-| `swSheetMetalOverrideTemplateAllowance` |  | See System Options and Document Properties. |
-| `swSheetMetalOverrideTemplateParam` |  | See System Options and Document Properties. |
-| `swSheetMetalOverrideTemplateRelief` |  | See System Options and Document Properties. |
-| `swSheetMetalUseMaterial` |  | See System Options and Document Properties. |
-| `swShowAnnotationInAnnotationViews` |  | See System Options and Document Properties. |
-| `swShowBreadcrumbsAtMousePointer` |  | See System Options and Document Properties. |
-| `swShowBreadcrumbsOnSelection` |  | See System Options and Document Properties. |
+| `swSheetMetalMBDDisplaySheetMetalBendNotes` |  | See "Document Properties > Sheet Metal MBD". |
+| `swSheetMetalMBDFormat` |  | See "Document Properties > Sheet Metal MBD". |
+| `swSheetMetalMBDLeaderJustificationSnapping` |  | See "Document Properties > Sheet Metal MBD". |
+| `swSheetMetalMBDShowFixedFace` |  | See "Document Properties > Sheet Metal MBD". |
+| `swSheetMetalMBDShowGrainDirection` |  | See "Document Properties > Sheet Metal MBD". |
+| `swSheetMetalMBDUseDocumentLeaderLength` |  | See "Document Properties > Sheet Metal MBD". |
+| `swSheetMetalOverrideTemplateAllowance` |  | See "Document Properties > Sheet Metal". |
+| `swSheetMetalOverrideTemplateParam` |  | See "Document Properties > Sheet Metal". |
+| `swSheetMetalOverrideTemplateRelief` |  | See "Document Properties > Sheet Metal". |
+| `swSheetMetalUseMaterial` |  | See "Document Properties > Sheet Metal". |
+| `swShowAnnotationInAnnotationViews` |  | See "Document Properties > Miscellaneous". |
+| `swShowBreadcrumbsAtMousePointer` |  | See "System Options > Display". |
+| `swShowBreadcrumbsOnSelection` |  | See "System Options > Display". |
 | `swShowCADAndOtherConfig3dexpIntegration` |  | See System Options and Document Properties. |
 | `swShowCADFamilyConfigOnly3dexpIntegration` |  | See System Options and Document Properties. |
-| `swShowDimensionNames` |  | See System Options and Document Properties. |
-| `swShowDismissedMessagesIconInStatusBar` |  | See System Options and Document Properties. |
-| `swShowDrawingViewPalette` |  | See System Options and Document Properties. |
-| `swShowErrorsEveryRebuild` |  | See System Options and Document Properties. |
-| `swShowMateReferenceErrors` |  | See System Options and Document Properties. |
-| `swShowNewsFeedsInTaskPane` |  | See System Options and Document Properties. |
-| `swShowRefGeomName` |  | See System Options and Document Properties. |
-| `swShowSheetMetalBendNotes` |  | See System Options and Document Properties. |
-| `swShowToolboxFavoritesFolder` |  | See System Options and Document Properties. |
+| `swShowDimensionNames` |  | See "View > Hide / Show". |
+| `swShowDismissedMessagesIconInStatusBar` |  | See "System Options > Messages/Errors/Warnings". |
+| `swShowDrawingViewPalette` |  | See "System Options > Drawings". |
+| `swShowErrorsEveryRebuild` |  | See "System Options > Messages/Errors/Warnings". |
+| `swShowMateReferenceErrors` |  | See "System Options > Messages/Errors/Warnings". |
+| `swShowNewsFeedsInTaskPane` |  | See "System Options > General". |
+| `swShowRefGeomName` |  | See "System Options > Drawings". |
+| `swShowSheetMetalBendNotes` |  | See "Document Properties > Sheet Metal". |
+| `swShowToolboxFavoritesFolder` |  | See "System Options >Hole Wizard/Toolbox". |
 | `swShowZoneLines` |  | See System Options and Document Properties. |
-| `swSingleCommandPerPick` |  | See System Options and Document Properties. |
-| `swSketchAcceptNumericInput` |  | See System Options and Document Properties. |
-| `swSketchAddConstLineDiagonalType` |  | See System Options and Document Properties. |
-| `swSketchAddConstToRectEntity` |  | See System Options and Document Properties. |
+| `swSingleCommandPerPick` |  | See "System Options > General". |
+| `swSketchAcceptNumericInput` |  | See "System Options > Sketch". |
+| `swSketchAddConstLineDiagonalType` |  | See "Tools > Sketch Entities > Corner Rectangle or Center Rectangle or 3 Point Corner Rectangle or 3 Point Center Rectangle or Parallelogram". |
+| `swSketchAddConstToRectEntity` |  | See "Tools > Sketch Entities > Corner Rectangle or Center Rectangle or 3 Point Corner Rectangle or 3 Point Center Rectangle or Parallelogram". |
 | `swSketchAlternateSplineCreation` |  | See System Options and Document Properties. |
-| `swSketchAutomaticRelations` |  | See System Options and Document Properties. |
-| `swSketchCreateDimensionOnlyWhenEntered` |  | See System Options and Document Properties. |
-| `swSketchCreateSketchOnNewPart` |  | See System Options and Document Properties. |
-| `swSketchDisplayPlaneWhenShaded` |  | See System Options and Document Properties. |
-| `swSketchInference` |  | See System Options and Document Properties. |
-| `swSketchInferFromModel` |  | See System Options and Document Properties. |
-| `swSketchLineLengthVirtualSharp3d` |  | See System Options and Document Properties. |
+| `swSketchAutomaticRelations` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchCreateDimensionOnlyWhenEntered` |  | See "System Options > Sketch". |
+| `swSketchCreateSketchOnNewPart` |  | See "System Options > Sketch". |
+| `swSketchDisplayPlaneWhenShaded` |  | See "System Options > Sketch". |
+| `swSketchInference` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchInferFromModel` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchLineLengthVirtualSharp3d` |  | See "System Options > Sketch". |
 | `swSketchNoSolveMove` |  | See System Options and Document Properties. |
-| `swSketchOverdefiningDimsPromptToSetState` |  | See System Options and Document Properties. |
-| `swSketchOverdefiningDimsSetDrivenByDefault` |  | See System Options and Document Properties. |
-| `swSketchOverrideDimensionsOnDrag` |  | See System Options and Document Properties. |
-| `swSketchPreviewDimensionOnSelect` |  | See System Options and Document Properties. |
-| `swSketchPromptToCloseSketch` |  | See System Options and Document Properties. |
-| `swSketchShadowDrag` |  | See System Options and Document Properties. |
-| `swSketchShowSplineControlPolygon` |  | See System Options and Document Properties. |
-| `swSketchShowSplineOuterComb` |  | See System Options and Document Properties. |
-| `swSketchSnapsAngle` |  | See System Options and Document Properties. |
-| `swSketchSnapsCenterPoints` |  | See System Options and Document Properties. |
-| `swSketchSnapsGrid` |  | See System Options and Document Properties. |
-| `swSketchSnapsHVLines` |  | See System Options and Document Properties. |
-| `swSketchSnapsHVPoints` |  | See System Options and Document Properties. |
-| `swSketchSnapsIntersections` |  | See System Options and Document Properties. |
-| `swSketchSnapsLength` |  | See System Options and Document Properties. |
-| `swSketchSnapsMidPoints` |  | See System Options and Document Properties. |
-| `swSketchSnapsNearest` |  | See System Options and Document Properties. |
-| `swSketchSnapsParallel` |  | See System Options and Document Properties. |
-| `swSketchSnapsPerpendicular` |  | See System Options and Document Properties. |
-| `swSketchSnapsPoints` |  | See System Options and Document Properties. |
-| `swSketchSnapsQuadrantPoints` |  | See System Options and Document Properties. |
-| `swSketchSnapsTangent` |  | See System Options and Document Properties. |
-| `swSketchSnapToGridIfDisplayed` |  | See System Options and Document Properties. |
-| `swSketchSuppressedDimProfileErrorOption` |  | See System Options and Document Properties. |
-| `swSketchTurnOffAutomaticSolveModeAndUndo` |  | See System Options and Document Properties. |
+| `swSketchOverdefiningDimsPromptToSetState` |  | See "System Options > Sketch". |
+| `swSketchOverdefiningDimsSetDrivenByDefault` |  | See "System Options > Sketch". |
+| `swSketchOverrideDimensionsOnDrag` |  | See "System Options > Sketch". |
+| `swSketchPreviewDimensionOnSelect` |  | See "System Options > Sketch". |
+| `swSketchPromptToCloseSketch` |  | See "System Options > Sketch". |
+| `swSketchShadowDrag` |  | See "System Options > Sketch". |
+| `swSketchShowSplineControlPolygon` |  | See "System Options > Sketch". |
+| `swSketchShowSplineOuterComb` |  | See "System Options > Sketch". |
+| `swSketchSnapsAngle` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsCenterPoints` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsGrid` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsHVLines` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsHVPoints` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsIntersections` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsLength` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsMidPoints` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsNearest` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsParallel` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsPerpendicular` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsPoints` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsQuadrantPoints` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapsTangent` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSnapToGridIfDisplayed` |  | See "System Options > Sketch > Relations/Snaps". |
+| `swSketchSuppressedDimProfileErrorOption` |  | See "System Options > Sketch". |
+| `swSketchTurnOffAutomaticSolveModeAndUndo` |  | See "System Options > Sketch". |
 | `swSMGEnableHealing` |  | See System Options and Document Properties. |
 | `swSMGExportAsBodies` |  | See System Options and Document Properties. |
 | `swSMGExportFreeFaces` |  | See System Options and Document Properties. |
@@ -755,91 +755,91 @@ User-preference enumerators for system options and document properties.
 | `swSMGExportSWPMI` |  | See System Options and Document Properties. |
 | `swSMGMergeFileIntoOneActorPerPart` |  | See System Options and Document Properties. |
 | `swSMGOverloadAssemTreeNames` |  | See System Options and Document Properties. |
-| `swSnapOnlyIfGridDisplayed` |  | See System Options and Document Properties. |
-| `swSnapToAngle` |  | See System Options and Document Properties. |
-| `swSnapToPoints` |  | See System Options and Document Properties. |
+| `swSnapOnlyIfGridDisplayed` |  | See "Document Properties > Miscellaneous". |
+| `swSnapToAngle` |  | See "Document Properties > Miscellaneous". |
+| `swSnapToPoints` |  | See "Document Properties > Miscellaneous". |
 | `swSolidBBoxDescriptionUseDefault` |  | c |
 | `swSpeedpakUpdateSlider` |  | See System Options and Document Properties. |
-| `swStepExport3DCurveFeatures` |  | See System Options and Document Properties. |
-| `swStepExportAppearances` |  | See System Options and Document Properties. |
-| `swStepExportAtomicSave` |  | See System Options and Document Properties. |
-| `swStepExportConfigurationData` |  | See System Options and Document Properties. |
-| `swStepExportFaceEdgeProps` |  | See System Options and Document Properties. |
-| `swStepExportSplitPeriodic` |  | See System Options and Document Properties. |
-| `swSTLBinaryFormat` |  | See System Options and Document Properties. |
-| `swSTLCheckForInterference` |  | See System Options and Document Properties. |
-| `swSTLComponentsIntoOneFile` |  | See System Options and Document Properties. |
-| `swSTLDontTranslateToPositive` |  | See System Options and Document Properties. |
-| `swSTLPreview` |  | See System Options and Document Properties. |
-| `swSTLShowInfoOnSave` |  | See System Options and Document Properties. |
-| `swStopDebuggingVstaOnExit` |  | See System Options and Document Properties. |
-| `swStoreImagesWithModel` |  | See System Options and Document Properties. |
-| `swStoreOLEImagesWithModel` |  | See System Options and Document Properties. |
-| `swSystemNotificationHideGraphicsNotification` |  | See System Options and Document Properties. |
-| `swTableHoleDualDimensionDisplay` |  | See System Options and Document Properties. |
-| `swTableHoleShowUnitsForDualDisplay` |  | See System Options and Document Properties. |
+| `swStepExport3DCurveFeatures` |  | See "System Options > Export > STEP". |
+| `swStepExportAppearances` |  | See "System Options > Export > STEP". |
+| `swStepExportAtomicSave` |  | See "System Options > Export > STEP". |
+| `swStepExportConfigurationData` |  | See "System Options > Export > STEP". |
+| `swStepExportFaceEdgeProps` |  | See "System Options > Export > STEP". |
+| `swStepExportSplitPeriodic` |  | See "System Options > Export > STEP". |
+| `swSTLBinaryFormat` |  | See "System Options > Export > STL". |
+| `swSTLCheckForInterference` |  | See "System Options > Export > STL". |
+| `swSTLComponentsIntoOneFile` |  | See "System Options > Export > STL". |
+| `swSTLDontTranslateToPositive` |  | See "System Options > Export > STL". |
+| `swSTLPreview` |  | See "System Options > Export > STL". |
+| `swSTLShowInfoOnSave` |  | See "System Options > Export > STL". |
+| `swStopDebuggingVstaOnExit` |  | See "System Options > General". |
+| `swStoreImagesWithModel` |  | See "Document Properties > Model Display". |
+| `swStoreOLEImagesWithModel` |  | See "Document Properties > Model Display", "Document Properties > Drawing Sheets". |
+| `swSystemNotificationHideGraphicsNotification` |  | See "System Options > Messages/Errors/Warnings". |
+| `swTableHoleDualDimensionDisplay` |  | See "Document Properties > Tables > Hole". |
+| `swTableHoleShowUnitsForDualDisplay` |  | See "Document Properties > Tables > Hole". |
 | `swTablePunchDualDimensionsDisplay` |  | See System Options and Document Properties. |
-| `swTablePunchShowUnitsForDualDisplay` |  | See System Options and Document Properties. |
-| `swTertiaryDisplayStateName` |  | See System Options and Document Properties. |
-| `swTertiaryFileTitle` |  | See System Options and Document Properties. |
-| `swTertiaryRevision` |  | See System Options and Document Properties. |
+| `swTablePunchShowUnitsForDualDisplay` |  | See "Document Properties > Tables > Punch". |
+| `swTertiaryDisplayStateName` |  | See "System Options > FeatureManager". |
+| `swTertiaryFileTitle` |  | See "System Options > FeatureManager". |
+| `swTertiaryRevision` |  | See "System Options > FeatureManager". |
 | `swTextSizeUseOperatingSystemScale` |  | See System Options and Document Properties. |
-| `swThumbnailGraphics` |  | See System Options and Document Properties. |
-| `swTIFExportIncludeDrawingsPaperColor` |  | See System Options and Document Properties. |
-| `swTiffPrintAllSheets` |  | See System Options and Document Properties. |
-| `swTiffPrintPadText` |  | See System Options and Document Properties. |
-| `swTiffPrintScaleToFit` |  | See System Options and Document Properties. |
-| `swTiffPrintUseSheetSize` |  | See System Options and Document Properties. |
-| `swTIFIncludeLayersNotToPrint` |  | See System Options and Document Properties. |
-| `swTransferHoleWizardSizeComboBoxSettings` |  | See System Options and Document Properties. |
+| `swThumbnailGraphics` |  | See "System Options > General". |
+| `swTIFExportIncludeDrawingsPaperColor` |  | See "System Options > Export > TIF/PSD/JPG/PNG". |
+| `swTiffPrintAllSheets` |  | See "System Options > Export > TIF/PSD/JPG/PNG". |
+| `swTiffPrintPadText` |  | See "System Options > Export > TIF/PSD/JPG/PNG". |
+| `swTiffPrintScaleToFit` |  | See "System Options > Export > TIF/PSD/JPG/PNG". |
+| `swTiffPrintUseSheetSize` |  | See "System Options > Export > TIF/PSD/JPG/PNG". |
+| `swTIFIncludeLayersNotToPrint` |  | See "System Options > Export > TIF/PSD/JPG/PNG". |
+| `swTransferHoleWizardSizeComboBoxSettings` |  | See "System Options >Hole Wizard/Toolbox". |
 | `swTranslateNameAttribFromKernelBody` |  | Not used. |
-| `swTransparencyHighQualityDynamic` |  | See System Options and Document Properties. |
-| `swUnitsDualLinearFeetAndInchesFormat` |  | See System Options and Document Properties. |
-| `swUnitsDualLinearRoundToNearestFraction` |  | See System Options and Document Properties. |
-| `swUnitsLinearFeetAndInchesFormat` |  | See System Options and Document Properties. |
-| `swUnitsLinearRoundToNearestFraction` |  | See System Options and Document Properties. |
+| `swTransparencyHighQualityDynamic` |  | See "System Options > Performance". |
+| `swUnitsDualLinearFeetAndInchesFormat` |  | See "Document Properties > Units". |
+| `swUnitsDualLinearRoundToNearestFraction` |  | See "Document Properties > Units". |
+| `swUnitsLinearFeetAndInchesFormat` |  | See "Document Properties > Units". |
+| `swUnitsLinearRoundToNearestFraction` |  | See "Document Properties > Units". |
 | `swUpdateExternFilesDispList` |  | See System Options and Document Properties. |
-| `swUpdateMassPropsDuringSave` |  | See System Options and Document Properties. |
-| `swUseAlphaTransparency` |  | See System Options and Document Properties. |
-| `swUseChangedDimensions` |  | See System Options and Document Properties. |
-| `swUseEnglishLanguage` |  | See System Options and Document Properties. |
-| `swUseEnglishLanguageFeatureNames` |  | See System Options and Document Properties. |
-| `swUseFolderAsDefaultSearchLocation` |  | See System Options and Document Properties. |
-| `swUseFolderSearchRules` |  | See System Options and Document Properties. |
-| `swUseModelColorInDrawings` |  | See System Options and Document Properties. |
-| `swUsePositiveInertiaTensorNotation` |  | See System Options and Document Properties. |
-| `swUserEnableAutoFix` |  | See System Options and Document Properties. |
-| `swUserEnableFreezeBar` |  | See System Options and Document Properties. |
+| `swUpdateMassPropsDuringSave` |  | See "System Options > Performance". |
+| `swUseAlphaTransparency` |  | See "System Options > Performance". |
+| `swUseChangedDimensions` |  | See "System Options > Colors". |
+| `swUseEnglishLanguage` |  | See "System Options > General". |
+| `swUseEnglishLanguageFeatureNames` |  | See "System Options > General". |
+| `swUseFolderAsDefaultSearchLocation` |  | See "System Options >Hole Wizard/Toolbox". |
+| `swUseFolderSearchRules` |  | See "System Options > ExternalReferences". |
+| `swUseModelColorInDrawings` |  | See "Document Properties > Detailing". |
+| `swUsePositiveInertiaTensorNotation` |  | See "Tools > Evaluate > Mass Properties". |
+| `swUserEnableAutoFix` |  | See "System Options > General". |
+| `swUserEnableFreezeBar` |  | See "System Options > General". |
 | `swUserEnablePlasticsMode` |  | See System Options and Document Properties. |
 | `swUserEnablePlasticsMode2` |  | See System Options and Document Properties. |
-| `swUseShadedFaceHighlight` |  | See System Options and Document Properties. |
-| `swUseShadedPreview` |  | See System Options and Document Properties. |
-| `swUseSimpleOpenGL` |  | See System Options and Document Properties. |
-| `swUseSpeedpakModelColorInDrawings` |  | See System Options and Document Properties. |
-| `swUseSystemSeparatorForDims` |  | See System Options and Document Properties. |
-| `swViewDispGlobalBBox` |  | See System Options and Document Properties. |
-| `swViewDisplayHideAllTypes` |  | See System Options and Document Properties. |
-| `swViewpointPreserveNormals` |  | See System Options and Document Properties. |
-| `swViewReverseWheelZoomDirection` |  | See System Options and Document Properties. |
-| `swViewShowAnnotationLinkErrors` |  | See System Options and Document Properties. |
-| `swViewShowAnnotationLinkVariables` |  | See System Options and Document Properties. |
+| `swUseShadedFaceHighlight` |  | See "System Options > Display", "System Options > General". |
+| `swUseShadedPreview` |  | See "System Options > Performance". |
+| `swUseSimpleOpenGL` |  | See "System Options > Performance". |
+| `swUseSpeedpakModelColorInDrawings` |  | See "Document Properties > Detailing". |
+| `swUseSystemSeparatorForDims` |  | See "System Options > General". |
+| `swViewDispGlobalBBox` |  | See "Document Properties > Miscellaneous". |
+| `swViewDisplayHideAllTypes` |  | See "View > Hide / Show". |
+| `swViewpointPreserveNormals` |  | See "System Options > Miscellaneous". |
+| `swViewReverseWheelZoomDirection` |  | See "System Options > View". |
+| `swViewShowAnnotationLinkErrors` |  | See "System Options > Miscellaneous". |
+| `swViewShowAnnotationLinkVariables` |  | See "System Options > Miscellaneous". |
 | `swViewShowAnnotationTextExpression` |  | See System Options and Document Properties. |
-| `swViewSketchRelations` |  | See System Options and Document Properties. |
-| `swViewZoomFitAndCenter` |  | See System Options and Document Properties. |
-| `swVrmlStlImportAsPSMesh` |  | See System Options and Document Properties. |
-| `swVrmlStlImportSegmented` |  | See System Options and Document Properties. |
+| `swViewSketchRelations` |  | See "View > Hide / Show". |
+| `swViewZoomFitAndCenter` |  | See "System Options > View". |
+| `swVrmlStlImportAsPSMesh` |  | See "System Options > Import > 3MF", "System Options > Import > STL/OBJ/OFF/PLY/PLY2". |
+| `swVrmlStlImportSegmented` |  | See "System Options > Import > 3MF". |
 | `swWarnOnDupCompRefsForDlg` | 849 | right-click on the assembly in the FeatureManager design tree, select Edit Component References... In the Component References dialog, Warn if there are duplicate Component References check box corresponds to this user preference. |
-| `swWarnSaveUpdateErrors` |  | See System Options and Document Properties. |
-| `swWarnSavingReferencedDoc` |  | See System Options and Document Properties. |
-| `swWarnStartingSketchInContextAssembly` |  | See System Options and Document Properties. |
-| `swWeldmentCollectIdenticalBodies` |  | See System Options and Document Properties. |
-| `swWeldmentEnableAutomaticCutList` |  | See System Options and Document Properties. |
-| `swWeldmentEnableAutomaticUpdate` |  | See System Options and Document Properties. |
-| `swWeldmentGenerateCutlistIDs` |  | See System Options and Document Properties. |
-| `swWeldmentRenameCutlistDescriptionPropertyValue` |  | See System Options and Document Properties. |
-| `swWeldmentUseEnglishDescriptionNameInCutlist` |  | See System Options and Document Properties. |
-| `swWhileOpeningAssembliesAutoDismissMessages` |  | See System Options and Document Properties. |
-| `swXTAssemSaveFormat` |  | See System Options and Document Properties. |
+| `swWarnSaveUpdateErrors` |  | See "System Options > Messages/Errors/Warnings". |
+| `swWarnSavingReferencedDoc` |  | See "System Options > Miscellaneous". |
+| `swWarnStartingSketchInContextAssembly` |  | See "System Options > Messages/Errors/Warnings". |
+| `swWeldmentCollectIdenticalBodies` |  | See "Document Properties > Weldments". |
+| `swWeldmentEnableAutomaticCutList` |  | See "Document Properties > Weldments". |
+| `swWeldmentEnableAutomaticUpdate` |  | See "Document Properties > Weldments". |
+| `swWeldmentGenerateCutlistIDs` |  | See "Document Properties > Weldments". |
+| `swWeldmentRenameCutlistDescriptionPropertyValue` |  | See "Document Properties > Weldments". |
+| `swWeldmentUseEnglishDescriptionNameInCutlist` |  | See "Document Properties > Weldments". |
+| `swWhileOpeningAssembliesAutoDismissMessages` |  | See "System Options > Messages/Errors/Warnings". |
+| `swXTAssemSaveFormat` |  | See "System Options > Export > Parasolid". |
 
 ## See Also
 

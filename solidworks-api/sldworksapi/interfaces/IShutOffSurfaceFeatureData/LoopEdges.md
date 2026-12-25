@@ -38,10 +38,6 @@ See Accessing Selections that Define Features for additional details.
 
 SOLIDWORKS 2005 SP0 and later
 
-## Examples
-
-- [IShutOffSurfaceFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IShutOffSurfaceFeatureData.html)
-
 ## See Also
 
 - `IShutOffSurfaceFeatureData.SetAllPatchTypes`

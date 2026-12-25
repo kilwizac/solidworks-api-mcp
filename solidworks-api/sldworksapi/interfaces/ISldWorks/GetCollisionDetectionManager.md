@@ -26,3 +26,7 @@ ICollisionDetectionManager
 ## Availability
 
 SOLIDWORKS 2019 SP0 and later
+
+## Examples
+
+See the ICollisionDetectionManager examples.

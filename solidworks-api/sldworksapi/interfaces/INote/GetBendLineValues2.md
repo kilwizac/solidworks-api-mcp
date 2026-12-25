@@ -16,7 +16,7 @@ Gets the values of a bend line note.
 ## Signature
 
 ```csharp
-System.Boolean GetBendLineValues2(out System.Boolean Up, out System.Double Angle, out System.Double Radius, out System.Object Points)
+System.Boolean GetBendLineValues2(ref System.Boolean Up, ref System.Double Angle, ref System.Double Radius, ref System.Object Points)
 ```
 
 ## Parameters

@@ -16,7 +16,7 @@ Gets a surface-curve intersection.
 ## Signature
 
 ```csharp
-System.Boolean IntersectCurve2(System.Object OtherCurve, System.Object CurveBound, out System.Object PointArray, out System.Object TArray, out System.Object UvArray)
+System.Boolean IntersectCurve2(System.Object OtherCurve, System.Object CurveBound, ref System.Object PointArray, ref System.Object TArray, ref System.Object UvArray)
 ```
 
 ## Parameters

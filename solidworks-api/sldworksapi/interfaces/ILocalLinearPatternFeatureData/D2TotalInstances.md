@@ -34,7 +34,7 @@ SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- [ILocalLinearPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILocalLinearPatternFeatureData.html)
+See the example.
 
 ## See Also
 

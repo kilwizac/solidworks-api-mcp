@@ -22,7 +22,14 @@ System.Int32 SetTrackingID(System.Int32 TrackingCookie, System.Int32 TrackingID)
 ## Parameters
 
 - `TrackingCookie` (System.Int32): Cookie obtained from ISldWorks::RegisterTrackingDefinition
-- `TrackingID` (System.Int32)
+- `TrackingID` (System.Int32):
+
+  Application-defined value for the tracking ID
+
+  | Value | Action |
+  |---|---|
+  | >0 | Edge is tracked |
+  | 0 | Tracking of edge is stopped |
 
 ## Return Value
 

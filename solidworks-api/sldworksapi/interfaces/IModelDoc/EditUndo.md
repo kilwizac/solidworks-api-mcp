@@ -16,9 +16,9 @@ Obsolete. Superseded by IModelDoc2::EditUndo.
 ## Signature
 
 ```csharp
-void EditUndo(System.uint NSteps)
+void EditUndo(System.UInt32 NSteps)
 ```
 
 ## Parameters
 
-- `NSteps` (System.uint)
+- `NSteps` (System.UInt32)

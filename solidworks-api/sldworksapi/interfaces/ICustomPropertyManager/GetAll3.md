@@ -16,7 +16,7 @@ Gets all of the custom properties for this configuration.
 ## Signature
 
 ```csharp
-System.Int32 GetAll3(out System.Object PropNames, out System.Object PropTypes, out System.Object PropValues, out System.Object Resolved, out System.Object PropLink)
+System.Int32 GetAll3(ref System.Object PropNames, ref System.Object PropTypes, ref System.Object PropValues, ref System.Object Resolved, ref System.Object PropLink)
 ```
 
 ## Parameters
@@ -43,7 +43,7 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [ICustomPropertyManager](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICustomPropertyManager.html)
+See the Get Custom Properties for Configuration examples in.
 
 ## See Also
 

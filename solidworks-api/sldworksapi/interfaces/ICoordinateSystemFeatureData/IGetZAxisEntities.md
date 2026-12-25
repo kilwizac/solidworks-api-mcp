@@ -27,9 +27,8 @@ System.Object IGetZAxisEntities(System.Int32 Count)
 
 - in-process, unmanaged C++: Pointer to an an array of entities for the z axis
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

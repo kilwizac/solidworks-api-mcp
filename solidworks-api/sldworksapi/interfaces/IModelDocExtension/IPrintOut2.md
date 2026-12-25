@@ -26,9 +26,8 @@ void IPrintOut2(System.Int32 ArraySize, ref System.Int32 PageArray, System.Int32
 
   - in-process, unmanaged C++: Pointer to an array of range of pages to print (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `Copies` (System.Int32): Number of copies to print
 - `Collate` (System.Boolean): True to collate copies, false to not
 - `Printer` (System.String): Name of the printer queue (see Remarks)

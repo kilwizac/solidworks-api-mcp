@@ -37,6 +37,10 @@ When you call this method, the user must click OK in the dialog that shows the s
 
 SOLIDWORKS 2001Plus SP0 and later
 
+## Examples
+
+- [Example on the help page of IDrawingDoc.AddHoleCallout2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDrawingDoc~AddHoleCallout2.html)
+
 ## See Also
 
 - `IDrawingDoc.IAddHoleCallout2`

@@ -73,6 +73,10 @@ End Sub
 
 SOLIDWORKS 2025 SP1 and later
 
+## Examples
+
+- [Example on the help page of ICoordinateSystemElement](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICoordinateSystemElement.html)
+
 ## Accessors
 
 - `ISelectionMgr.GetSelectedCoordSysElement`

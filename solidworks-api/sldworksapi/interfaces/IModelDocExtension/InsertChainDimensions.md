@@ -43,3 +43,4 @@ SOLIDWORKS 2021 SP0 and later
 
 - [Insert Chain Dimensions (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Chain_Dimensions_Example_VBNET.htm)
 - [Insert Chain Dimensions (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Insert_Chain_Dimensions_Example_CSharp.htm)
+- [Example on the help page of IModelDocExtension.InsertChainDimensions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~InsertChainDimensions.html)

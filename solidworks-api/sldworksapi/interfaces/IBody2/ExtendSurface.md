@@ -27,9 +27,8 @@ Body2 ExtendSurface(System.Object EdgesToExtend, System.Boolean ExtendLinear, Sy
 
   - 0 = Extend selected edges per value specified for Dist
 
-  1 = Extend selected edges to PUpToVtx
-
-  2 = Extend selected edges to PUpToFace
+  - 1 = Extend selected edges to PUpToVtx
+  - 2 = Extend selected edges to PUpToFace
 - `Dist` (System.Double): Distance by which to extend the selected edges (see Remarks)
 - `PUpToVtx` (Vertex): Vertex up to which to extend the selected edges (see Remarks)
 - `PUpToFace` (Face): Face up to which to extend the selected edges (see Remarks)

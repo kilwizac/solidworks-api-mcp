@@ -14,7 +14,7 @@
  },
  "title": "IModelDocExtension.IGetSheetMetalObjectsByPersistReference",
  "description": "Gets the object, or objects, in a folded sheet metal part that correspond to the byte array of persistent reference IDs of an entity in a flattened sheet metal part.",
- "signature": "System.Object IGetSheetMetalObjectsByPersistReference(System.Int32 Count, ref System.byte PersistId, out System.Int32 ErrorCode)",
+ "signature": "System.Object IGetSheetMetalObjectsByPersistReference(System.Int32 Count, ref System.Byte PersistId, out System.Int32 ErrorCode)",
  "parameters": [
   {
    "name": "Count",
@@ -23,7 +23,7 @@
   },
   {
    "name": "PersistId",
-   "type": "System.byte",
+   "type": "System.Byte",
    "description": "Persistent reference IDs returned by IModelDocExtension::GetFlattenSheetMetalPersistReference or IModelDocExtension::IGetFlattenSheetMetalPersistReference"
   },
   {
@@ -32,7 +32,7 @@
    "description": "Error as defined by swPersistReferencedObjectStates_e"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of objects in a folded sheet metal part that correspond to the byte array of persistent reference IDs of an entity in a flattened sheet metal part\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of objects in a folded sheet metal part that correspond to the byte array of persistent reference IDs of an entity in a flattened sheet metal part\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "See Persistent Reference IDs for more information.",
  "examples": [],
  "related": [

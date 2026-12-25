@@ -32,10 +32,6 @@ Result code as defined in swSheetMetalModifierError_e
 
 SOLIDWORKS 2014 SP0 and later
 
-## Examples
-
-- [ISheetMetalFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISheetMetalFeatureData.html)
-
 ## See Also
 
 - `ISheetMetalFeatureData.SetUseGaugeTable`

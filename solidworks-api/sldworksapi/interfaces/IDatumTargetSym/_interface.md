@@ -28,6 +28,7 @@ Datum target annotations are created interactively using Insert, Annotations, Da
 - `IDatumTargetSym.GetNext`
 - `IDatumTargetSym.IGetNext`
 - `IModelDocExtension.InsertDatumTargetSymbol2`
+- `IView.GetFirstDatumTargetSym`
 - `IView.IGetFirstDatumTargetSym`
 - `IView.GetDatumTargetSyms`
 - `IView.IGetDatumTargetSyms`

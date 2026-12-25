@@ -27,9 +27,8 @@ System.Boolean IGetGroupDataFromRegistry(System.Int32 UserGroupId, System.Int32 
 
   - in-process, unmanaged C++: Pointer to an array of integer IDs
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

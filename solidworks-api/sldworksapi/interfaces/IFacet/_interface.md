@@ -23,6 +23,7 @@ SOLIDWORKS 2022 SP0 and later
 
 - [Inspect Facets of Graphics and Mesh Bodies (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Inspect_Facets_Example_VBNET.htm)
 - [Inspect Facets of Graphics and Mesh Bodies (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Inspect_Facets_Example_CSharp.htm)
+- [Example on the help page of IFacet](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFacet.html)
 
 ## Accessors
 

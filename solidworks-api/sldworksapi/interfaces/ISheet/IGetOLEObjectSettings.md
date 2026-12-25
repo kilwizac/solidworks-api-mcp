@@ -16,7 +16,7 @@ Obsolete. Superseded by ISwOLEObjectAspect, ISwOLEObject::Boundaries, ISWOLEObje
 ## Signature
 
 ```csharp
-System.Boolean IGetOLEObjectSettings(System.Int32 Index, out System.Int32 ByteCount, out System.Int32 Aspect, out System.Double Position)
+System.Boolean IGetOLEObjectSettings(System.Int32 Index, ref System.Int32 ByteCount, ref System.Int32 Aspect, ref System.Double Position)
 ```
 
 ## Parameters

@@ -35,3 +35,7 @@ For more information, see the SOLIDWORKS Design user-interface help > Weldments 
 ## Availability
 
 SOLIDWORKS 2023 SP0 and later
+
+## Examples
+
+- [Example on the help page of IMirrorSolidFeatureData.StructureSystemToPatternArray](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMirrorSolidFeatureData~StructureSystemToPatternArray.html)

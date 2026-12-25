@@ -16,7 +16,7 @@ Finds the minimum radius of curvature of the selected curve and its position and
 ## Signature
 
 ```csharp
-System.Boolean FindMinimumRadius(System.Object Bound, out System.Int32 NumOfRadius, out System.Object Radius, out System.Object Location, out System.Object Parameter)
+System.Boolean FindMinimumRadius(System.Object Bound, ref System.Int32 NumOfRadius, ref System.Object Radius, ref System.Object Location, ref System.Object Parameter)
 ```
 
 ## Parameters

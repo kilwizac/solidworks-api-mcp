@@ -31,10 +31,6 @@ True if the appearance is added to Entity, false if not
 
 SOLIDWORKS 2008 SP0 and later
 
-## Examples
-
-- [IRenderMaterial](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRenderMaterial.html)
-
 ## See Also
 
 - `IRenderMaterial.GetEntities`

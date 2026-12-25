@@ -16,7 +16,7 @@ Gets zebra line data.
 ## Signature
 
 ```csharp
-void GetZebraStripeData(out System.Double Size, out System.Double Ratio, out System.Int32 Color1, out System.Int32 Color2)
+void GetZebraStripeData(ref System.Double Size, ref System.Double Ratio, ref System.Int32 Color1, ref System.Int32 Color2)
 ```
 
 ## Parameters

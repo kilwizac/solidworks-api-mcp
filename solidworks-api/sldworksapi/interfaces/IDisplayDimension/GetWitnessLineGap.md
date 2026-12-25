@@ -16,7 +16,7 @@ Gets the gap of the specified dimension extension line.
 ## Signature
 
 ```csharp
-System.Boolean GetWitnessLineGap(System.Int16 WitnessIndex, out System.Boolean UseDoc, out System.Double Gap)
+System.Boolean GetWitnessLineGap(System.Int16 WitnessIndex, ref System.Boolean UseDoc, ref System.Double Gap)
 ```
 
 ## Parameters

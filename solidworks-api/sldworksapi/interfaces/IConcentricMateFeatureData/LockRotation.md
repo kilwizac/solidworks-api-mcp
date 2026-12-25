@@ -30,4 +30,4 @@ SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- [IConcentricMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConcentricMateFeatureData.html)
+See the example.

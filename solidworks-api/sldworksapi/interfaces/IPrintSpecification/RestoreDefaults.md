@@ -25,4 +25,4 @@ SOLIDWORKS 2015 SP0 and later
 
 ## Examples
 
-- [IPrintSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IPrintSpecification.html)
+See the examples.

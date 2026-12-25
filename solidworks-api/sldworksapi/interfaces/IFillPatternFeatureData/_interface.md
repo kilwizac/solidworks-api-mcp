@@ -47,6 +47,7 @@ SOLIDWORKS 2014 SP0 and later
 ## Examples
 
 - [Create Fill Pattern (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Fill_Pattern_Example_CSharp.htm)
+- [Example on the help page of IFillPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFillPatternFeatureData.html)
 
 ## Accessors
 

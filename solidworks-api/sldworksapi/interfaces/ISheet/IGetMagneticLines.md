@@ -27,9 +27,8 @@ MagneticLine IGetMagneticLines(System.Int32 Count)
 
 - In-process, unmanaged C++: Array of IMagneticLines
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Availability
 
@@ -37,7 +36,7 @@ SOLIDWORKS 2012 SP0 and later
 
 ## Examples
 
-- [ISheet::GetMagneticLinesCount](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISheet~GetMagneticLinesCount.html)
+Before calling this method, call to get the value for Count.
 
 ## See Also
 

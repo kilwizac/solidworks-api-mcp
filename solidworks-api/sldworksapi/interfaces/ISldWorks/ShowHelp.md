@@ -35,6 +35,7 @@ SOLIDWORKS 2006 SP0 and later
 ## Examples
 
 - [Call Compiled HTML Help File (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Call_Compiled_HTML_Help_File_Example_CSharp.htm)
+- [Example on the help page of ISldWorks.ShowHelp](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~ShowHelp.html)
 
 ## See Also
 

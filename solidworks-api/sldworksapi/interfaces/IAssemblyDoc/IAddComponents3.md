@@ -26,32 +26,28 @@ Component2 IAddComponents3(System.Int32 Count, ref System.String Names, ref Syst
 
   - in-process, unmanaged C++: Pointer to an array of strings of full path names of components to add
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `Transforms` (System.Double):
 
   - in-process, unmanaged C++: Pointer to an array of doubles of component transforms
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `CoordinateSystemNameCount` (System.Int32): Number of coordinate system names in CoordinateSystemNames; include in the count all empty strings
 - `CoordinateSystemNames` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of strings of coordinate system names
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 
 - in-process, unmanaged C++: Pointer to an array of IComponent2
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

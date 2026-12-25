@@ -40,3 +40,4 @@ SOLIDWORKS 2019 SP0 and later
 ## Examples
 
 - [Create Hinge Mate (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Hinge_Mate_Example_CSharp.htm)
+- [Example on the help page of IHingeMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IHingeMateFeatureData.html)

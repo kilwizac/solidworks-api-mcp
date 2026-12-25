@@ -27,9 +27,8 @@ System.String IGetUserTypeLibReferences(System.Int32 NCount)
 
 - in-process, unmanaged C++: Pointer to an array of strings for the user-specified type library references.
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

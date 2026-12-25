@@ -24,6 +24,10 @@ System.Int32 SensorType {get; set;}
 
 Type of sensor as defined in swSensorType_e
 
+## Remarks
+
+As of SOLIDWORKS 2009 SP02, only measurement (dimension) sensors of type swSensorType_e.swSensorDimension are supported.
+
 ## Availability
 
 SOLIDWORKS 2009 SP2 and later

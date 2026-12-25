@@ -36,17 +36,17 @@ void IListExternalFileReferences(System.Int32 NumRefs, out System.String ModelPa
 
   - in-process, unmanaged C++: Pointer to an array of in-context items (sketches, features, and so on) of size NumRefs
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
 - `DataType` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of the type data used to create the items (converted edge or face, converted or offset sketch entity, body, and so on) of size NumRefs
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
 - `Status` (System.Int32):
 
   - in-process, unmanaged C++: Array of statuses of the external references as defined in swExternalReferenceStatus_e
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
 - `RefEntity` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of actual items being used and the names of the documents that contain the items of size NumRefs

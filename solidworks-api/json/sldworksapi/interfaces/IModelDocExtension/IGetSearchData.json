@@ -14,7 +14,7 @@
  },
  "title": "IModelDocExtension.IGetSearchData",
  "description": "Gets the SOLIDWORKS Search, third-party, application keywords from the model document.",
- "signature": "void IGetSearchData(System.String AppName, System.Int32 Count, out System.String AppNames, out System.String NodeNames, out System.String NodeValues)",
+ "signature": "void IGetSearchData(System.String AppName, System.Int32 Count, ref System.String AppNames, ref System.String NodeNames, ref System.String NodeValues)",
  "parameters": [
   {
    "name": "AppName",
@@ -29,17 +29,17 @@
   {
    "name": "AppNames",
    "type": "System.String",
-   "description": "- in-process, unmanaged C++: Pointer to an array of the third-party application names\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method."
+   "description": "- in-process, unmanaged C++: Pointer to an array of the third-party application names\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method."
   },
   {
    "name": "NodeNames",
    "type": "System.String",
-   "description": "- in-process, unmanaged C++: Pointer to an array of the third-party application name's keywords\n\nVBA, VB.NET, C#, and C++/CLI: Not supported"
+   "description": "- in-process, unmanaged C++: Pointer to an array of the third-party application name's keywords\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported"
   },
   {
    "name": "NodeValues",
    "type": "System.String",
-   "description": "- in-process, unmanaged C++: Pointer to an array of the third-party application name's keyword values\n\nVBA, VB.NET, C#, and C++/CLI: Not supported"
+   "description": "- in-process, unmanaged C++: Pointer to an array of the third-party application name's keyword values\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported"
   }
  ],
  "returns": "Number of third-party application name's keywords",

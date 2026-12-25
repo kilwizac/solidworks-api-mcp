@@ -16,7 +16,7 @@ Gets the bounding box for this feature.
 ## Signature
 
 ```csharp
-System.Boolean GetBox(out System.Object BBox)
+System.Boolean GetBox(ref System.Object BBox)
 ```
 
 ## Parameters

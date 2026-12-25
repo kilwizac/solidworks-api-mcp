@@ -30,5 +30,6 @@ SOLIDWORKS 2001 SP2 and later
 
 ## Examples
 
-- [ISketchedBendFeatureData::OverrideValue](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData~OverrideValue.html)
+See the examples.
+
 - [Change Bend Radius of Sketched Bend (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Change_Bend_Radius_of_Sketched_Bend_Example_VB.htm)

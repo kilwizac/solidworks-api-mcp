@@ -27,9 +27,8 @@ System.Double IGetArcs2(System.Int32 ArraySize)
 
 - in-process, unmanaged C++: Pointer to an array of doubles containing the arcs in the sketch (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

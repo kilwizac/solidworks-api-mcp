@@ -25,9 +25,8 @@ void IGetErrorList2(out Face2 FaceErrArray, out System.Int32 FacetErrArray, out 
 
   - in-process, unmanaged C++: Pointer to an array of faces that have errors
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `FacetErrArray` (System.Int32):
 
   - in-process, unmanaged C++: Pointer to an array of longs or integers describing the facets with errors

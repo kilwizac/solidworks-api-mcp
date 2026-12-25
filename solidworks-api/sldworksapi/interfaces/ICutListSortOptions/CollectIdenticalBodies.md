@@ -36,4 +36,4 @@ SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- [ICutListSortOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICutListSortOptions.html)
+See the examples.

@@ -28,10 +28,6 @@ Fully qualified path and file name of the texture
 
 SOLIDWORKS 2008 SP0 and later
 
-## Examples
-
-- [IFaceDecalProperties](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFaceDecalProperties.html)
-
 ## See Also
 
 - `IFaceDecalProperties.TextureFilenameID`

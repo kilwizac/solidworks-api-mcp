@@ -31,3 +31,7 @@ After setting this property to false, call IModelView::GraphicsRedraw or IModelV
 ## Availability
 
 SOLIDWORKS 2008 SP0 and later
+
+## Examples
+
+- [Example on the help page of IModelView.VisibilityViewTools](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelView~VisibilityViewTools.html)

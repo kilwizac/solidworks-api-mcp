@@ -1,0 +1,13 @@
+{
+ "frontmatter": {
+  "type": "pattern",
+  "title": "System Options > Default Templates",
+  "categories": [
+   "documents"
+  ]
+ },
+ "title": "System Options > Default Templates",
+ "body": "| Setting | Get/Set Methods | Return Value; or; <Value>; or; <OnFlag> | Comment |\n|---|---|---|---|\n| Parts | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swDefaultTemplatePart); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swDefaultTemplatePart, <Value>) | String value |  |\n| Assemblies | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swDefaultTemplateAssembly); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swDefaultTemplateAssembly, <Value>) | String value |  |\n| Drawings | ISldWorks::GetUserPreferenceStringValue(swUserPreferenceStringValue_e.swDefaultTemplateDrawing); ISldWorks::SetUserPreferenceStringValue(swUserPreferenceStringValue_e.swDefaultTemplateDrawing, <Value>) | String value |  |\n| Always use these default document templates | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swAlwaysUseDefaultTemplates); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAlwaysUseDefaultTemplates, <OnFlag>) | True | Specifies whether to use default template or prompt for name of template |\n| Prompt user to select document template | ISldWorks::GetUserPreferenceToggle(swUserPreferenceToggle_e.swAlwaysUseDefaultTemplates); ISldWorks::SetUserPreferenceToggle(swUserPreferenceToggle_e.swAlwaysUseDefaultTemplates, <OnFlag>) | False | Specifies whether to prompt for name of template |",
+ "members": [],
+ "related": []
+}

@@ -16,7 +16,7 @@
  "description": "Gets the curve parameters.",
  "signature": "System.Double IGetCurveParams()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The return value format is an array of 10 doubles:\n- retval[0] X startpoint\n- retval[1] Y startpoint\n- retval[2] Z startpoint\n- retval[3] X endpoint\n- retval[4] Y endpoint\n- retval[5] Z endpoint\n- retval[6] startParam\n- retval[7] endParam\n- retval[8] sense (Not used)\n- retval[9] curve type (Not used)",
  "examples": [
   {

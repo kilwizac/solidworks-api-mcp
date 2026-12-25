@@ -22,9 +22,9 @@ void ICreateEllipticalArcByCenter(ref System.Double Center, ref System.Double Ma
 ## Parameters
 
 - `Center` (System.Double): Array of 3 doubles (x1, y1, z1) in meters that describe the ellipse center
-- `Major` (System.Double)
-- `Minor` (System.Double)
-- `Start` (System.Double)
+- `Major` (System.Double): Array of 3 doubles (x1, y1, z1) in meters that describe a point on the ellipse and on the major axis
+- `Minor` (System.Double): Array of 3 doubles (x1, y1, z1) in meters that describe a point on the ellipse and on the minor axis
+- `Start` (System.Double): Array of 3 doubles (x1, y1, z1) in meters that describe the start point of the ellipse
 - `End` (System.Double): Array of 3 doubles (x1, y1, z1) in meters that describe the end point of the ellipse
 
 ## Return Value

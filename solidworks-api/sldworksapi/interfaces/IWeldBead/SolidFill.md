@@ -34,4 +34,4 @@ SOLIDWORKS 2007 SP3 and later
 
 ## Examples
 
-- [IWeldBead](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldBead.html)
+See the examples.

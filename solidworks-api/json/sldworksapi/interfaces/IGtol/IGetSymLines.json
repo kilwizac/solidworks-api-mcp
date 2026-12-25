@@ -21,7 +21,7 @@
    "description": "Indexed position of the symbol"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Each line in the symbol is defined by two points.\n\nFormat of return information is the following array of doubles:\n\nFor the ith line:\n\nretval[6 * i + 0] = X-coordinate of first point\n\nretval[6 * i + 1] = Y-coordinate of first point\n\nretval[6 * i + 2] = Z-coordinate of first point\n\nretval[6 * i + 3] = X-coordinate of second point\n\nretval[6 * i + 4] = Y-coordinate of second point\n\nretval[6 * i + 5] = Z-coordinate of second point",
  "examples": [],
  "related": [

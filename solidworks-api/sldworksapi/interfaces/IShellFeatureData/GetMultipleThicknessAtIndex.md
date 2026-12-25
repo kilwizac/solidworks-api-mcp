@@ -33,7 +33,7 @@ SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- [IShellFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IShellFeatureData.html)
+See the examples.
 
 ## See Also
 

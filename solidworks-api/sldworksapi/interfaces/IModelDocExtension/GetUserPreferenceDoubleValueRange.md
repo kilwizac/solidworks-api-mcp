@@ -16,7 +16,7 @@ Gets the current document default user preference value, and the minimum and max
 ## Signature
 
 ```csharp
-System.Int32 GetUserPreferenceDoubleValueRange(System.Int32 UserPref, out System.Double Value, out System.Double MinValue, out System.Double MaxValue)
+System.Int32 GetUserPreferenceDoubleValueRange(System.Int32 UserPref, ref System.Double Value, ref System.Double MinValue, ref System.Double MaxValue)
 ```
 
 ## Parameters

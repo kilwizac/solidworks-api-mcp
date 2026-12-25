@@ -22,7 +22,7 @@
    "description": "Name of the geometric tolerance symbol formatted as:\n\n<LibraryName-SymbolName>\n\nwhere LibraryName and SymbolName are in the SOLIDWORKS text file C:\\ProgramData\\SolidWorks\\SolidWorks 20nn\\lang\\english\\gtol.sym.\n\nNOTE: You must include the right- and left-angle brackets and separate LibraryName and SymbolName with a hyphen; for example, <MOD-DEG>."
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of shorts (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of shorts (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Format of return information is the following array of short integers:\n\nretval[0] = line count\n\nretval[1] = arc count\n\nretval[2] = circle count\n\nretval[3] = text count\n\nretval[4] = triangle count",
  "examples": [],
  "related": [

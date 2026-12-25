@@ -16,7 +16,7 @@ Obsolete. Superseded by IModelDoc2::EditConfiguration3.
 ## Signature
 
 ```csharp
-void EditConfiguration(System.String Name, System.String NewName, System.String Comment, System.String AlternateName, System.Boolean SuppressByDefault, System.Boolean HideByDefault, System.Boolean MinFeatureManager, System.Boolean InheritProperties, System.uint Flags)
+void EditConfiguration(System.String Name, System.String NewName, System.String Comment, System.String AlternateName, System.Boolean SuppressByDefault, System.Boolean HideByDefault, System.Boolean MinFeatureManager, System.Boolean InheritProperties, System.UInt32 Flags)
 ```
 
 ## Parameters
@@ -29,4 +29,4 @@ void EditConfiguration(System.String Name, System.String NewName, System.String 
 - `HideByDefault` (System.Boolean)
 - `MinFeatureManager` (System.Boolean)
 - `InheritProperties` (System.Boolean)
-- `Flags` (System.uint)
+- `Flags` (System.UInt32)

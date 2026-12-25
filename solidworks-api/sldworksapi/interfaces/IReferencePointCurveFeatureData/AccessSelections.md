@@ -45,4 +45,4 @@ SOLIDWORKS 2003 SP0 and later
 
 ## Examples
 
-- [IReferencePointCurveFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IReferencePointCurveFeatureData.html)
+See the examples.

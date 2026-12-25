@@ -30,10 +30,6 @@
  "remarks": "This method:\n- Only supports solid and surface bodies and part components,\n\n- May vary the order in which bodies are returned,\n\n- Supports lightweight components (the now obsolete IComponent2::GetBodies does not),\n\n- and -\n\n- Returns an array in BodiesInfo containing information about bodies that indicates whether they are normal or user bodies. User bodies are original component bodies that have been modified in an assembly (e.g., a normal component body is cut in the assembly, resulting in two user component bodies). User bodies are not created for surface bodies.",
  "examples": [
   {
-   "title": "IView::GetVisibleDrawingComponents",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IView~GetVisibleDrawingComponents.html"
-  },
-  {
    "title": "Get Bodies in Components (C#)",
    "href": "Get_Bodies_in_Components_Example_CSharp.htm"
   },

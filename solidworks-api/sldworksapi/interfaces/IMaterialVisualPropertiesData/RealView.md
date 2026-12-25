@@ -32,10 +32,6 @@ IMaterialVisualPropertiesData::AdvancedGraphics must be True to set this propert
 
 SOLIDWORKS 2007 SP0 and later
 
-## Examples
-
-- [IMaterialVisualPropertiesData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IMaterialVisualPropertiesData.html)
-
 ## See Also
 
 - `IModelDocExtension.ViewDisplayRealView`

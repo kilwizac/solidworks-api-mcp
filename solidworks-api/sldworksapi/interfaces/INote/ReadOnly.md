@@ -7,7 +7,7 @@ docset: sldworksapi
 deprecated: false
 since_version: 2001Plus SP0
 categories: [dimensions]
-readonly: true
+readonly: false
 ---
 
 # INote.ReadOnly

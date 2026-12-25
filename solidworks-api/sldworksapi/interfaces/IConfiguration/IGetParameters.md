@@ -26,16 +26,14 @@ void IGetParameters(System.Int32 NParamCount, out System.String Params, out Syst
 
   - in-process, unmanaged C++: Pointer to an array of the names of the parameters of size NParamCount
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `Values` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of the values of the parameters of size NParamCount
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

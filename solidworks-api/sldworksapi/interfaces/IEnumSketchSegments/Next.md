@@ -16,7 +16,7 @@ Gets the next sketch segment in the sketch segments enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out SketchSegment Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out SketchSegment Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

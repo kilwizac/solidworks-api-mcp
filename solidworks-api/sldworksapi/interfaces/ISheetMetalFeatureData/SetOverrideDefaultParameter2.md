@@ -38,7 +38,8 @@ SOLIDWORKS 2017 SP0 and later
 
 ## Examples
 
-- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)
+See the examples.
+
 - [Set Override Option for Auto Relief Default Parameters (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Override_Option_for_Auto_Relief_Default_Parameters_Example_CSharp.htm)
 - [Set Override Option for Auto Relief Default Parameters (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Override_Option_for_Auto_Relief_Default_Parameters_Example_VBNET.htm)
 - [Set Override Option for Auto Relief Default Parameters (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Override_Option_for_Auto_Relief_Default_Parameters_Example_VB.htm)

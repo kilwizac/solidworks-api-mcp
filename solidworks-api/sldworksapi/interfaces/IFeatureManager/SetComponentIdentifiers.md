@@ -39,6 +39,10 @@ This method:
 
 SOLIDWORKS 2022 SP1 and later
 
+## Examples
+
+- [Example on the help page of IFeatureManager.SetComponentIdentifiers](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~SetComponentIdentifiers.html)
+
 ## See Also
 
 - `IFeatureManager.ComponentPrimaryIdentifier`

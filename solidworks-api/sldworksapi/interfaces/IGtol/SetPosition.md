@@ -27,6 +27,8 @@ void SetPosition(System.Double X, System.Double Y, System.Double Z)
 
 ## Examples
 
+The position is the upper-left corner of the GTol.
+
 - [Get Gtol Witness Line (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_GTol_Witness_Line_Example_VB.htm)
 - [Get Gtol Witness Line (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_GTol_Witness_Line_Example_VBNET.htm)
 - [Get Gtol Witness Line (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_GTol_Witness_Line_Example_CSharp.htm)

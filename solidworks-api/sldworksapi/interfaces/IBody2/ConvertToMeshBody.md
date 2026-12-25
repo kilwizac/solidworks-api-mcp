@@ -53,3 +53,7 @@ This method is analogous to the SOLIDWORKS menu Insert > Mesh > Convert To Mesh 
 ## Availability
 
 SOLIDWORKS 2023 SP0 and later
+
+## Examples
+
+- [Example on the help page of IBody2.ConvertToMeshBody](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBody2~ConvertToMeshBody.html)

@@ -19,11 +19,6 @@
  "parameters": [],
  "returns": "Entities to mate (see Remarks)",
  "remarks": "You can create concentric mates with the following mate entity combinations:\n\n| Mate entity/Mate entity | IEdge; (arc, circular edge) | IRefAxis, (cone) | IRefAxis, (cylinder) | IEdge, IRefAxis, ICenterLine, ISketchLine; (line) | IRefPoint, IVertex, ISketchPoint | IRefAxis, ISketchPoint, IRefPoint, IVertex; (sphere) |\n|---|---|---|---|---|---|---|\n| IEdge (arc, circular edge) | ● | ● | ● | ● |  |  |\n| IRefAxis (cone) | ● | ● | ● | ● | ● |  |\n| IRefAxis (cylinder) | ● | ● | ● | ● | ● | ● |\n| IEdge, IRefAxis, ICenterLine, ISketchLine (line) | ● | ● | ● |  |  | ● |\n| IRefPoint, IVertex, ISketchPoint |  | ● | ● |  |  | ● |\n| IRefAxis, IRefPoint, ISketchPoint, IVertex (sphere) |  |  | ● | ● | ● | ● |\n\nInstead of specifying this property, you can use IModelDocExtension::SelectByID2 to pre-select the entities to mate using Mark = 1. You can pre-select mate entities during mate creation, but not during mate editing.",
- "examples": [
-  {
-   "title": "IConcentricMateFeatureData",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IConcentricMateFeatureData.html"
-  }
- ],
+ "examples": [],
  "related": []
 }

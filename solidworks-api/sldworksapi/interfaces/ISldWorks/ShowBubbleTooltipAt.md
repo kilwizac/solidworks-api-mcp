@@ -39,6 +39,10 @@ void ShowBubbleTooltipAt(System.Int32 PointX, System.Int32 PointY, System.Int32 
 
 SOLIDWORKS 2005 SP0 and later
 
+## Examples
+
+- [Example on the help page of ISldWorks.ShowBubbleTooltipAt](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISldWorks~ShowBubbleTooltipAt.html)
+
 ## See Also
 
 - `ISldWorks.ShowBubbleTooltip`

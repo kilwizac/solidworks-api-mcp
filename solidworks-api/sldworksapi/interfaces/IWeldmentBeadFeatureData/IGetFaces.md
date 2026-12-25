@@ -27,15 +27,14 @@ void IGetFaces(System.Int32 Side, System.Int32 Count1, out Face2 FaceSet1, Syste
 
   - in-process, unmanaged C++: Pointer to an array of the first set of faces
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `Count2` (System.Int32): Number of faces in second set of faces
 - `FaceSet2` (Face2):
 
   - in-process, unmanaged C++: Pointer to an array of the second set of faces
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
 
 ## Remarks
 

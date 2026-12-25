@@ -31,7 +31,3 @@ See Accessing Selections that Define Features for additional details on using th
 ## Availability
 
 SOLIDWORKS 2001Plus SP0 and later
-
-## Examples
-
-- [IScaleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IScaleFeatureData.html)

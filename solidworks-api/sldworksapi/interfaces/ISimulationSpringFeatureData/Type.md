@@ -23,7 +23,3 @@ System.Int32 Type {get;}
 ## Return Value
 
 Spring type as defined by swSpringType_e
-
-## Examples
-
-- [ISimulationSpringFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimulationSpringFeatureData.html)

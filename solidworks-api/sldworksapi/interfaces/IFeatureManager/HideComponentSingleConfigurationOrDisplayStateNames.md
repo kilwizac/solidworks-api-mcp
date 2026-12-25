@@ -36,4 +36,4 @@ SOLIDWORKS 2022 SP1 and later
 
 ## Examples
 
-- [IFeatureManager::SetComponentIdentifiers](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~SetComponentIdentifiers.html)
+See the example.

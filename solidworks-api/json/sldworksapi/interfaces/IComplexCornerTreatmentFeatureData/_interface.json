@@ -12,12 +12,7 @@
  "title": "IComplexCornerTreatmentFeatureData",
  "description": "Allows access to a complex corner treatment feature of a structure system.",
  "remarks": "This interface is:\n- derived from ICornerTreatmentFeatureData.\n- valid only if ICornerTreatmentFeatureData::IgnoreCornerTreatment is false.\n\nA complex corner is the position in a structure system where three or more members intersect.\n\nIn the SOLIDWORKS Design user interface, the Complex Corner PropertyManager contains five lists that you can manage using the APIs in this interface and elsewhere:\n- Corner groups\n- Trim tool member\n- Body trim members\n- Planar trim members\n- User defined trim faces\n\nYou can assign one member as a trim tool and use it to add or remove material from adjacent members. Other members are trimmed based on their designated trim orders and positions with respect to touching members.\n\nFor more information, see:\n- SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Corner Management > Trimming Complex Corners\n- SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Corner Management > Examples of Complex Corner Management\n- SOLIDWORKS Design user-interface help > Weldments and Structure System > Structure System > Complex Corner PropertyManager",
- "examples": [
-  {
-   "title": "ICornerManagementFolder",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerManagementFolder.html"
-  }
- ],
+ "examples": [],
  "related": [],
  "accessors": []
 }

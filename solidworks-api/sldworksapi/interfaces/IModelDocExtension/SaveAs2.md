@@ -16,7 +16,7 @@ Obsolete. Superseded by IModelDocExtension::SaveAs3.
 ## Signature
 
 ```csharp
-System.Boolean SaveAs2(System.String Name, System.Int32 Version, System.Int32 Options, System.Object ExportData, System.String ReferencePrefixOrSuffixText, System.Boolean AddTextAsPrefix, out System.Int32 Errors, out System.Int32 Warnings)
+System.Boolean SaveAs2(System.String Name, System.Int32 Version, System.Int32 Options, System.Object ExportData, System.String ReferencePrefixOrSuffixText, System.Boolean AddTextAsPrefix, ref System.Int32 Errors, ref System.Int32 Warnings)
 ```
 
 ## Parameters
@@ -93,6 +93,10 @@ Use IModelDoc2::Save3 to save a file using its current name.
 ## Availability
 
 SOLIDWORKS 2019 SP1 and later
+
+## Examples
+
+- [Example on the help page of IModelDocExtension.SaveAs2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~SaveAs2.html)
 
 ## See Also
 

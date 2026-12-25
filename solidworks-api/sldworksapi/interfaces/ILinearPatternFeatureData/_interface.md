@@ -61,6 +61,7 @@ For more information, see the Linear Patterns and the Linear Pattern PropertyMan
 - [Get Linear Pattern Feature Data (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Linear_Pattern_Feature_Data_Example_VBNET.htm)
 - [Get Linear Pattern Feature Data (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Linear_Pattern_Feature_Data_Example_VB.htm)
 - [Create Bidirectional Linear Pattern (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Bidir_Linear_Pattern_Example_CSharp.htm)
+- [Example on the help page of ILinearPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILinearPatternFeatureData.html)
 
 ## See Also
 
@@ -69,3 +70,4 @@ For more information, see the Linear Patterns and the Linear Pattern PropertyMan
 ## Accessors
 
 - `IFeature.GetDefinition`
+- `IFeatureManager.CreateDefinition`

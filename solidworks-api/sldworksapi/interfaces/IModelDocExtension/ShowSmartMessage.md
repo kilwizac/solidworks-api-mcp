@@ -29,3 +29,7 @@ void ShowSmartMessage(System.String Name, System.Int32 TimeInMillSec, System.Boo
 ## Availability
 
 SOLIDWORKS 2009 SP0 and later
+
+## Examples
+
+- [Example on the help page of IModelDocExtension.ShowSmartMessage](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~ShowSmartMessage.html)

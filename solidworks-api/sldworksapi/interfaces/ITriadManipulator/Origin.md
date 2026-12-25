@@ -34,7 +34,7 @@ SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- [ITriadManipulator](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ITriadManipulator.html)
+See the examples.
 
 ## See Also
 

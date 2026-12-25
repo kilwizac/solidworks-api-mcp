@@ -16,7 +16,7 @@ Adds the specified Boolean value to a Variant SafeArray of Boolean values.
 ## Signature
 
 ```csharp
-void PutBoolean(out System.Object VariantArray, System.Int32 Index, System.Boolean Value)
+void PutBoolean(ref System.Object VariantArray, System.Int32 Index, System.Boolean Value)
 ```
 
 ## Parameters

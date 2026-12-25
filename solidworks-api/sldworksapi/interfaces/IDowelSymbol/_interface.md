@@ -19,7 +19,7 @@ Allows access to a dowel symbol.
 
 ## Accessors
 
-- `IDowelSymbol.GetArcPoints`
+- `IDowelSymbol.GetNext`
 - `IDowelSymbol.IGetNext`
 - `IDrawingDoc.InsertDowelSymbol`
 - `IView.GetFirstDowelSymbol`

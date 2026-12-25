@@ -16,10 +16,10 @@ Obsolete. Superseded by IModelDocExtension::IGetObjectByPersistReference3.
 ## Signature
 
 ```csharp
-System.Object IGetObjectByPersistReference(System.Int32 Count, ref System.byte PersistId)
+System.Object IGetObjectByPersistReference(System.Int32 Count, ref System.Byte PersistId)
 ```
 
 ## Parameters
 
 - `Count` (System.Int32)
-- `PersistId` (System.byte)
+- `PersistId` (System.Byte)

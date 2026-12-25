@@ -27,6 +27,10 @@ True if the misaligned mate condition is successfully created, false if not
 
 SOLIDWORKS 2018 SP0 and later
 
+## Examples
+
+- [Example on the help page of IMate2.ForceMisalignment](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMate2~ForceMisalignment.html)
+
 ## See Also
 
 - `IMate2.RemoveMisalignment`

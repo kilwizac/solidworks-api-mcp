@@ -44,4 +44,4 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [IDistanceMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IDistanceMateFeatureData.html)
+See the examples.

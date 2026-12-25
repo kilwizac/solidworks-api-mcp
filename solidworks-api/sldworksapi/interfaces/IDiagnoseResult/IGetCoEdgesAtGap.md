@@ -28,9 +28,8 @@ CoEdge IGetCoEdgesAtGap(System.Int32 Index, System.Int32 CoEdgeCount)
 
 - in-process, unmanaged C++: Pointer to an array of ICoEdge objects
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

@@ -34,4 +34,4 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [IStraightTapElementData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IStraightTapElementData.html)
+See the examples.

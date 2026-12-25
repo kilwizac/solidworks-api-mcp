@@ -41,4 +41,4 @@ SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- [IPropertyManagerPageBitmapButton](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPageBitmapButton.html)
+See the examples.

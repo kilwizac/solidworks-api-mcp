@@ -16,7 +16,7 @@ Obsolete. Superseded by ISurface::IIntersectCurve2.
 ## Signature
 
 ```csharp
-System.Boolean IIntersectCurve(Curve OtherCurve, ref System.Double CurveBound, System.Int32 PointCount, out System.Double PointArray, out System.Double TArray, out System.Double UvArray)
+System.Boolean IIntersectCurve(Curve OtherCurve, ref System.Double CurveBound, System.Int32 PointCount, ref System.Double PointArray, ref System.Double TArray, ref System.Double UvArray)
 ```
 
 ## Parameters

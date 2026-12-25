@@ -4,7 +4,7 @@ interface: IPropertyManagerPage2Handler7
 member: OnTextboxChanged
 returns: void
 docset: swpublished
-deprecated: false
+deprecated: true
 since_version: 2010 SP0
 categories: [documents]
 ---

@@ -44,7 +44,7 @@ void IListExternalFileReferences2(System.Int32 NumRefs, out System.String ModelP
 
   - in-process, unmanaged C++: Pointer of an array of the statuses of external references as defined in swExternalReferenceStatus_e
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
 - `RefEntity` (System.String):
 
   - in-process, unmanaged C++: Pointer to an array of actual items being used and the names of the documents that contain the items of size NumRefs

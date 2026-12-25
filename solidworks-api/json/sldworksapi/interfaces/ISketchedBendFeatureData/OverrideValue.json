@@ -19,7 +19,12 @@
  "parameters": [],
  "returns": "True if the bend angle is overridden by a custom bend angle, false if the bend angle is from a gauge table",
  "remarks": "This property:\n- is valid only when a sheet metal gauge table has been selected for a parent sheet metal feature (e.g., lofted bend, swept flange, or base flange).\n- cannot be set. Rather, it is calculated from the bend angle value. If the bend angle is in the gauge table, then this property is set to false. If the bend angle is not in the gauge table, then it is considered a custom value, and this property is set to true.",
- "examples": [],
+ "examples": [
+  {
+   "title": "Example on the help page of ISketchedBendFeatureData.OverrideValue",
+   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchedBendFeatureData~OverrideValue.html"
+  }
+ ],
  "related": [
   "ISketchedBendFeatureData.BendAngle"
  ]

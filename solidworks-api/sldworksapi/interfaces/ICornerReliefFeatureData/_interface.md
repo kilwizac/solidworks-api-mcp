@@ -23,6 +23,7 @@ SOLIDWORKS 2022 SP0 and later
 
 - [Create Sheet Metal Corner Relief Feature (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_SM_Corner_Relief_Feature_Example_VBNET.htm)
 - [Create Sheet Metal Corner Relief Feature (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_SM_Corner_Relief_Feature_Example_CSharp.htm)
+- [Example on the help page of ICornerReliefFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICornerReliefFeatureData.html)
 
 ## Accessors
 

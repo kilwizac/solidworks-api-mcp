@@ -21,7 +21,7 @@ RefPlane ICreatePlaneThruPtParallelToPlane(System.Boolean AutoSize)
 
 ## Parameters
 
-- `AutoSize` (System.Boolean)
+- `AutoSize` (System.Boolean): True to automatically size the plane, false to not
 
 ## Return Value
 

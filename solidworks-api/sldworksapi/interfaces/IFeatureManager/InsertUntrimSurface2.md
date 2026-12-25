@@ -43,6 +43,10 @@ For learn more about Untrim Surfaces, see the SOLIDWORKS Help > Parts and Featur
 
 SOLIDWORKS 2024 SP0 and later
 
+## Examples
+
+- [Example on the help page of IFeatureManager.InsertUntrimSurface2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~InsertUntrimSurface2.html)
+
 ## See Also
 
 - `ISurfaceExtendFeatureData`

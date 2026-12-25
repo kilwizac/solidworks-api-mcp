@@ -31,3 +31,7 @@ The default value of this property is swUserMessageBarSeverity_e.swUserMessageBa
 ## Availability
 
 SOLIDWORKS 2022 SP0 and later
+
+## Examples
+
+See the examples.

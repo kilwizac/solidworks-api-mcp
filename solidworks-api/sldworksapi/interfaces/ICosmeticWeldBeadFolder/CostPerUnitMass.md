@@ -27,7 +27,3 @@ Welding cost per unit mass
 ## Availability
 
 SOLIDWORKS 2013 SP0 and later
-
-## Examples
-
-- [ICosmeticWeldBeadFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ICosmeticWeldBeadFolder.html)

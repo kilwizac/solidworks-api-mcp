@@ -16,13 +16,13 @@ Gets the data for this OLE object.
 ## Signature
 
 ```csharp
-void IGetBuffer(System.Int32 OleBufferSize, out System.byte BOleData)
+void IGetBuffer(System.Int32 OleBufferSize, out System.Byte BOleData)
 ```
 
 ## Parameters
 
 - `OleBufferSize` (System.Int32): Size of the OLE buffer
-- `BOleData` (System.byte): Byte array for the buffer data
+- `BOleData` (System.Byte): Byte array for the buffer data
 
 ## Remarks
 

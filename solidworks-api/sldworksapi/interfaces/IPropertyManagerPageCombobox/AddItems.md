@@ -29,7 +29,7 @@ SOLIDWORKS 2001Plus SP0 and later
 
 ## Examples
 
-- [IPropertyManagerPageCombobox](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPropertyManagerPageCombobox.html)
+See the examples.
 
 ## See Also
 

@@ -32,10 +32,6 @@ See Accessing Selections that Define Features for additional details.
 
 SOLIDWORKS 2011 SP0 and later
 
-## Examples
-
-- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)
-
 ## See Also
 
 - `ISimpleHoleFeatureData2.AutoSelect`

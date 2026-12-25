@@ -25,9 +25,8 @@ System.Object IGetPolylines7(System.Int16 CrossHatchOption, System.Int32 ArraySi
 
   - 0 = include crosshatch lines
 
-  1 = exclude crosshatch lines
-
-  2 = include only crosshatch lines
+  - 1 = exclude crosshatch lines
+  - 2 = include only crosshatch lines
 - `ArraySize` (System.Int32): Number of lines in the view
 - `Polylines` (System.Double): Array of doubles of the lines in the view of size ArraySize
 - `EdgeArraySize` (System.Int32): Size of array of modeling edges

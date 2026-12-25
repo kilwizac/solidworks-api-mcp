@@ -41,3 +41,7 @@ This property corresponds to the setting in the Template Options dialog that app
 ## Availability
 
 SOLIDWORKS 2018 SP0 and later
+
+## Examples
+
+- [Example on the help page of IModelDocExtension.CustomPropertyBuilderTemplate](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~CustomPropertyBuilderTemplate.html)

@@ -21,7 +21,7 @@
    "description": "Indexed position of the symbol"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Each circle in the symbol is defined by its radius and center point.\n\nFormat of return information is the following array of doubles.\n\nFor the ith circle:\n\nretval[4 * i] = radius\n\nretval[4 * i + 1] = X-coordinate of center point\n\nretval[4 * i + 2] = Y-coordinate of center point\n\nretval[4 * i + 3] = Z-coordinate of center point",
  "examples": [],
  "related": [

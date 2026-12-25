@@ -25,6 +25,7 @@ SOLIDWORKS 2022 SP0 and later
 
 - [Create Face Plane Intersection Structure System Member (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Face_Plane_Intersection_SSMember_Example_VBNET.htm)
 - [Create Face Plane Intersection Structure System Member (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Face_Plane_Intersection_SSMember_Example_CSharp.htm)
+- [Example on the help page of IPrimaryMemberFacePlaneIntersectionFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberFacePlaneIntersectionFeatureData.html)
 
 ## Accessors
 

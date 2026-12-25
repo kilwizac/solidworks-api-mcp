@@ -30,7 +30,7 @@ SOLIDWORKS 2001 SP1 and later
 
 ## Examples
 
-- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IBaseFlangeFeatureData.html)
+See the examples.
 
 ## See Also
 

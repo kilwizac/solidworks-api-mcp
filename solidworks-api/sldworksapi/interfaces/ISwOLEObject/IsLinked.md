@@ -30,7 +30,8 @@ SOLIDWORKS 2006 SP0 and later
 
 ## Examples
 
-- [ISwOLEObject](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISwOLEObject.html)
+See the examples.
+
 - [Determine If OLE Objects are Linked or Embedded (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Determine_if_OLE_Objects_are_Linked_or_Embedded_Example_VB.htm)
 
 ## See Also

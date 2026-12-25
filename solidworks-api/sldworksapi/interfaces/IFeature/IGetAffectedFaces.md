@@ -27,9 +27,8 @@ Face2 IGetAffectedFaces(ref System.Int32 NCount)
 
 - in-process, unmanaged C++: Pointer to array of faces
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

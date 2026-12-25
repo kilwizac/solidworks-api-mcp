@@ -27,9 +27,8 @@ Edge IGetSegments(System.Int32 NumSegments)
 
 - in-process, unmanaged C++: Pointer to an array of segments in the reference curve
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

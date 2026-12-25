@@ -39,4 +39,4 @@ SOLIDWORKS 2020 SP2 and later
 
 ## Examples
 
-- [IAdvancedSaveAsOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAdvancedSaveAsOptions.html)
+See the example.

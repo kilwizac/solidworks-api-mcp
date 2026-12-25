@@ -15,7 +15,7 @@
  "description": "Gets the extension line that connects the leader of this geometric tolerance with the entity that is being dimensioned.",
  "signature": "System.Double IGetWitnessLine()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to array of six doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to array of six doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "As you drag a geometric tolerance leader off an entity, SOLIDWORKS dynamically builds a witness or extension line that connects the leader to the entity.\n\nThe return value is the following array of six doubles:\n\n[ startPt[3], endPt[3] ]\n\nwhere:\n- startPt[3] = x,y,z start point coordinates of the witness line\n- endPt[3] = x,y,z end point coordinates of the witness line",
  "examples": [],
  "related": [

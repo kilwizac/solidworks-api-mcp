@@ -25,7 +25,7 @@ Number of leaders on the symbol
 
 ## Examples
 
-- [IWeldSymbol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldSymbol.html)
+See the examples.
 
 ## See Also
 

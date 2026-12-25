@@ -32,10 +32,6 @@ This method returns -1 if this simple fillet feature is not multiple radius.
 
 SOLIDWORKS 2001Plus SP0 and later
 
-## Examples
-
-- [ISimpleFilletFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)
-
 ## See Also
 
 - `ISimpleFilletFeatureData2.GetFilletItemAtIndex`

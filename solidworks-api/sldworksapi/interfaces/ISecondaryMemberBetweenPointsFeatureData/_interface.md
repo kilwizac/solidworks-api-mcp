@@ -25,6 +25,7 @@ SOLIDWORKS 2022 SP0 and later
 
 - [Create Secondary Structure System Members (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Secondary_SSMembers_Example_VBNET.htm)
 - [Create Secondary Structure System Members (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Secondary_SSMembers_Example_CSharp.htm)
+- [Example on the help page of ISecondaryMemberBetweenPointsFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISecondaryMemberBetweenPointsFeatureData.html)
 
 ## Accessors
 

@@ -25,9 +25,9 @@ Note IGetNotes(System.Int32 NumberOfNotes)
 
 ## Return Value
 
-in-process, unmanaged C++: Pointer to an array of notes VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- in-process, unmanaged C++: Pointer to an array of notes
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

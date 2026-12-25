@@ -46,7 +46,7 @@ SOLIDWORKS 2006 SP0 and later
 
 ## Examples
 
-- [IWeldmentTrimExtendFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IWeldmentTrimExtendFeatureData.html)
+See the examples.
 
 ## See Also
 

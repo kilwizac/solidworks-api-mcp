@@ -32,7 +32,3 @@ See Accessing Selections that Define Features for additional details.
 ## Availability
 
 SOLIDWORKS 2001Plus SP1 and later
-
-## Examples
-
-- [ISurfaceExtendFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISurfaceExtendFeatureData.html)

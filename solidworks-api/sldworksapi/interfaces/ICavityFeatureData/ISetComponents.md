@@ -26,9 +26,8 @@ void ISetComponents(System.Int32 Count, ref Component2 Comps)
 
   - in-process, unmanaged C++: Pointer to an array of IComponent2 objects of size Count
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

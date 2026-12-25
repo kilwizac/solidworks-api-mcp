@@ -26,9 +26,8 @@ void ISetSelectionFilters(System.Int16 FilterCount, ref System.Int32 Filters)
 
   - in-procses, unmanaged C++: Array of filter values as defined in swSelectType_e (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

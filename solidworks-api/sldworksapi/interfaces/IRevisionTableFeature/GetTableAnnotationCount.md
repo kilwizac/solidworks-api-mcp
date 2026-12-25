@@ -33,7 +33,7 @@ SOLIDWORKS 2004 SP0 and later
 
 ## Examples
 
-- [IRevisionTableFeature](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IRevisionTableFeature.html)
+See the examples.
 
 ## See Also
 

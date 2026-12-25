@@ -16,7 +16,7 @@ Gets the specified range of table cells for this selection.
 ## Signature
 
 ```csharp
-void GetCellRange(out System.Int32 FirstRow, out System.Int32 LastRow, out System.Int32 FirstColumn, out System.Int32 LastColumn)
+void GetCellRange(ref System.Int32 FirstRow, ref System.Int32 LastRow, ref System.Int32 FirstColumn, ref System.Int32 LastColumn)
 ```
 
 ## Parameters

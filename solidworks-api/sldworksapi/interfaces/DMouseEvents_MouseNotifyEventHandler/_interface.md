@@ -30,3 +30,7 @@ If developing a C++ application, use swMouseNotify to register for this notifica
 ## Availability
 
 SOLIDWORKS 2007 SP0 and later
+
+## Examples
+
+- [Example on the help page of DMouseEvents_MouseNotifyEventHandler](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.DMouseEvents_MouseNotifyEventHandler.html)

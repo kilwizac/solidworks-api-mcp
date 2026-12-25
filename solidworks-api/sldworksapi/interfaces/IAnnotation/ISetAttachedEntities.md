@@ -26,9 +26,8 @@ System.Boolean ISetAttachedEntities(System.Int32 Count, ref System.Object LpArr)
 
   - in-process, unmanaged C++: Pointer to an array of entities to attach this annotation to (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

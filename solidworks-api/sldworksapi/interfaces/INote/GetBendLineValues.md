@@ -16,7 +16,7 @@ Obsolete. Superseded by INote::GetBendLineValues2.
 ## Signature
 
 ```csharp
-System.Boolean GetBendLineValues(out System.Boolean Up, out System.Double Angle, out System.Double Radius, out MathPoint StartPt, out MathPoint EndPt)
+System.Boolean GetBendLineValues(ref System.Boolean Up, ref System.Double Angle, ref System.Double Radius, ref MathPoint StartPt, ref MathPoint EndPt)
 ```
 
 ## Parameters

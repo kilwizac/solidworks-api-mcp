@@ -14,41 +14,41 @@ User-preference enumerators for customizing document-level annotation, dimension
 
 | Member | Value | Description |
 |---|---|---|
-| `swDetailingAngleDimension` |  | See System Options and Document Properties. |
-| `swDetailingAngularRunningDimension` |  | See System Options and Document Properties. |
-| `swDetailingAnnotation` |  | See System Options and Document Properties. |
-| `swDetailingArcLengthDimension` |  | See System Options and Document Properties. |
-| `swDetailingAuxiliaryView` |  | See System Options and Document Properties. |
-| `swDetailingBalloon` |  | See System Options and Document Properties. |
-| `swDetailingBendTable` |  | See System Options and Document Properties. |
-| `swDetailingBillOfMaterial` |  | See System Options and Document Properties. |
-| `swDetailingChamferDimension` |  | See System Options and Document Properties. |
-| `swDetailingDatum` |  | See System Options and Document Properties. |
-| `swDetailingDetailView` |  | See System Options and Document Properties. |
-| `swDetailingDiameterDimension` |  | See System Options and Document Properties. |
-| `swDetailingDimension` |  | See System Options and Document Properties. |
+| `swDetailingAngleDimension` |  | See "Document Properties > Dimensions > Angle". |
+| `swDetailingAngularRunningDimension` |  | See "Document Properties > Dimensions > Angular Running". |
+| `swDetailingAnnotation` |  | See "Document Properties > Annotations". |
+| `swDetailingArcLengthDimension` |  | See "Document Properties > Dimensions > Arc Length". |
+| `swDetailingAuxiliaryView` |  | See "Document Properties > Views > Auxiliary". |
+| `swDetailingBalloon` |  | See "Document Properties > Annotations > Balloons". |
+| `swDetailingBendTable` |  | See "Document Properties > Tables > Bend". |
+| `swDetailingBillOfMaterial` |  | See "Document Properties > Tables > Bill Of Materials". |
+| `swDetailingChamferDimension` |  | See "Document Properties > Dimensions > Chamfer". |
+| `swDetailingDatum` |  | See "Document Properties > Annotations > Datums". |
+| `swDetailingDetailView` |  | See "Document Properties > Views > Detail". |
+| `swDetailingDiameterDimension` |  | See "Document Properties > Dimensions > Diameter". |
+| `swDetailingDimension` |  | See "Document Properties > Dimensions". |
 | `swDetailingDrawingView` |  | See System Options and Document Properties. |
 | `swDetailingFamilyTable` |  | See System Options and Document Properties. |
-| `swDetailingGeneralTable` |  | See System Options and Document Properties. |
-| `swDetailingGeometricTolerance` |  | See System Options and Document Properties. |
-| `swDetailingHoleDimension` |  | See System Options and Document Properties. |
-| `swDetailingHoleTable` |  | See System Options and Document Properties. |
-| `swDetailingLinearDimension` |  | See System Options and Document Properties. |
-| `swDetailingLocationLabel` |  | See System Options and Document Properties. |
-| `swDetailingMiscView` |  | See System Options and Document Properties. |
-| `swDetailingNoOptionSpecified` |  | See System Options and Document Properties. |
-| `swDetailingNote` |  | See System Options and Document Properties. |
-| `swDetailingOrdinateDimension` |  | See System Options and Document Properties. |
-| `swDetailingOrthoView` |  | See System Options and Document Properties. |
-| `swDetailingPunchTable` |  | See System Options and Document Properties. |
-| `swDetailingRadiusDimension` |  | See System Options and Document Properties. |
-| `swDetailingRevisionCloud` |  | See System Options and Document Properties. |
-| `swDetailingRevisionTable` |  | See System Options and Document Properties. |
-| `swDetailingSectionView` |  | See System Options and Document Properties. |
-| `swDetailingSurfaceFinishSymbol` |  | See System Options and Document Properties. |
+| `swDetailingGeneralTable` |  | See "Document Properties > Tables > General". |
+| `swDetailingGeometricTolerance` |  | See "Document Properties > Annotations > Geometric Tolerances". |
+| `swDetailingHoleDimension` |  | See "Document Properties > Dimensions > Hole Callout". |
+| `swDetailingHoleTable` |  | See "Document Properties > Tables > Hole", "Document Properties > Tables > Punch". |
+| `swDetailingLinearDimension` |  | See "Document Properties > Dimensions > Linear". |
+| `swDetailingLocationLabel` |  | See "Document Properties > Annotations > Location Label". |
+| `swDetailingMiscView` |  | See "Document Properties > Views > Other". |
+| `swDetailingNoOptionSpecified` |  | See "Document Properties > Annotations > Datums", "Document Properties > Annotations > Geometric Tolerances", "Document Properties > Annotations > Notes" and 55 more. |
+| `swDetailingNote` |  | See "Document Properties > Annotations > Notes". |
+| `swDetailingOrdinateDimension` |  | See "Document Properties > Dimensions > Ordinate". |
+| `swDetailingOrthoView` |  | See "Document Properties > Views > Orthographic". |
+| `swDetailingPunchTable` |  | See "Document Properties > Tables > Punch". |
+| `swDetailingRadiusDimension` |  | See "Document Properties > Dimensions > Radius". |
+| `swDetailingRevisionCloud` |  | See "Document Properties > Annotations > Revision Clouds". |
+| `swDetailingRevisionTable` |  | See "Document Properties > Tables > Revision". |
+| `swDetailingSectionView` |  | See "Document Properties > Views > Orthographic", "Document Properties > Views > Other", "Document Properties > Views > Section". |
+| `swDetailingSurfaceFinishSymbol` |  | See "Document Properties > Annotations > Surface Finishes". |
 | `swDetailingTableAnnotation` |  | See System Options and Document Properties. |
-| `swDetailingWeldSymbol` |  | See System Options and Document Properties. |
-| `swDetailingWeldTable` |  | See System Options and Document Properties. |
+| `swDetailingWeldSymbol` |  | See "Document Properties > Annotations > Weld Symbols". |
+| `swDetailingWeldTable` |  | See "Document Properties > Tables > Weld". |
 
 ## Remarks
 

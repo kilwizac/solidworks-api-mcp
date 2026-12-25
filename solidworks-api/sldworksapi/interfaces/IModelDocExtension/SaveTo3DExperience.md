@@ -16,7 +16,7 @@ Saves this document in SOLIDWORKS Design connected to the 3DEXPERIENCE platform 
 ## Signature
 
 ```csharp
-System.Boolean SaveTo3DExperience(System.Object Options, out System.Int32 Errors, out System.Int32 Warnings)
+System.Boolean SaveTo3DExperience(System.Object Options, ref System.Int32 Errors, ref System.Int32 Warnings)
 ```
 
 ## Parameters

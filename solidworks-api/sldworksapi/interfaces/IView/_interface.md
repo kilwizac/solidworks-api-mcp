@@ -88,3 +88,4 @@ The IView object lets you determine the particular model and configuration being
 - `IView.GetNextView`
 - `IView.IGetNextView`
 - `IView.InsertAlternateView`
+- `IView.IGetBaseView`

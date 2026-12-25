@@ -21,7 +21,7 @@
    "description": "Size of the return array"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles describing the parameters of the curve\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles describing the parameters of the curve\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "Use ICurve::IGetBCurveParamsSize3 to determine the size of the array returned and whether the curve data returned by Curve::IGetBCurveParams3 is cubic rational or not.\n\nTo control the accuracy of the curve data, see IModeler::SetToleranceValue.\n\nThe return value retval is an array of doubles. The array size is (2 + numKnots + numControlPointDoubles) where numKnots is (numControlPoints + order). The array is as follows:\n\n[ packedDouble1, packedDouble2, knot1, knot2,..., ControlPoint1[Dimension], ControlPoint2[Dimension],... ]\n\nwhere:\n- packedDouble1 is an integer pair containing the Dimension and Order\n- packedDouble2 is an integer pair containing the NumControlPoints and Periodicity\n- knot1\n- knot2\n\n...\n\n- ControlPoint1[dimension]\n- ControlPoint2[dimension]\n\n...\n\nThe size of the control point array is based on the curve dimension:\n- If Dimension = 3, then ControlPoint is an array of 3 doubles (x, y, z)\n- If Dimension = 4, then ControlPoint is an array of 4 doubles (x, y, z, w) where w = weight",
  "examples": [],
  "related": [

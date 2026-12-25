@@ -16,7 +16,7 @@ Gets information about any splits in this table.
 ## Signature
 
 ```csharp
-System.Int32 GetSplitInformation(out System.Int32 Index, out System.Int32 Count, out System.Int32 RangeStart, out System.Int32 RangeEnd)
+System.Int32 GetSplitInformation(ref System.Int32 Index, ref System.Int32 Count, ref System.Int32 RangeStart, ref System.Int32 RangeEnd)
 ```
 
 ## Parameters

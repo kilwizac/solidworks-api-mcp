@@ -33,4 +33,4 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [IMBD3DPdfData::SetImportedNote](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBD3DPdfData~SetImportedNote.html)
+See the example.

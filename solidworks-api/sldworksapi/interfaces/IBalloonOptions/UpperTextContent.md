@@ -38,7 +38,3 @@ See:
 ## Availability
 
 SOLIDWORKS 2012 SP0 and later
-
-## Examples
-
-- [IBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBalloonOptions.html)

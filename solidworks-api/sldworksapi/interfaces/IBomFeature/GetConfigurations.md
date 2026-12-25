@@ -16,7 +16,7 @@ Gets the configurations available to this BOM table or used in this BOM table.
 ## Signature
 
 ```csharp
-System.Object GetConfigurations(System.Boolean OnlyVisible, out System.Object Visible)
+System.Object GetConfigurations(System.Boolean OnlyVisible, ref System.Object Visible)
 ```
 
 ## Parameters

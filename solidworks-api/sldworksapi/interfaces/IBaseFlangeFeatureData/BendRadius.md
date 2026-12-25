@@ -47,7 +47,3 @@ This property gets a:
 ## Availability
 
 SOLIDWORKS 2001 SP2 and later
-
-## Examples
-
-- [IBaseFlangeFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IBaseFlangeFeatureData.html)

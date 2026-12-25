@@ -27,9 +27,8 @@ Interference IGetInterferences(System.Int32 InterfernceCount)
 
 - in-process, unmanaged C++: Pointer to an array of interferences
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

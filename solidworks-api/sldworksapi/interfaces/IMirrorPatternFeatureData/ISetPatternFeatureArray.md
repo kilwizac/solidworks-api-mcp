@@ -26,9 +26,8 @@ void ISetPatternFeatureArray(System.Int32 FeatCount, ref System.Object ArrayData
 
   - in-process, unmanaged C++: Pointer to an array of features that to use as seed feature to create the mirror pattern
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

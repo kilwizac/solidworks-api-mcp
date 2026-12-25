@@ -28,9 +28,8 @@ Face2 IGetFacesByType(System.Int32 Type, System.Int32 Count)
 
 - in-process, unmanaged C++: Pointer to an array of faces
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

@@ -34,7 +34,7 @@ SOLIDWORKS 2020 SP0 and later
 
 ## Examples
 
-- [ISlicingData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISlicingData.html)
+See the example.
 
 ## See Also
 

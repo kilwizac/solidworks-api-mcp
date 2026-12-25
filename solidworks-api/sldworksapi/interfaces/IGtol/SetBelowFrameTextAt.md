@@ -35,7 +35,7 @@ SOLIDWORKS 2018 SP0 and later
 
 ## Examples
 
-- [IGTol](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtol.html)
+See Set Text in Datum Tags and GTols examples in.
 
 ## See Also
 

@@ -16,7 +16,7 @@ Obsolete. Superseded by IModelDocExtension::CreateOLEObject and IModelDocExtensi
 ## Signature
 
 ```csharp
-System.Boolean ICreateOLEObject(System.Int32 Aspect, ref System.Double Position, System.Int32 ByteCount, ref System.byte Buffer)
+System.Boolean ICreateOLEObject(System.Int32 Aspect, ref System.Double Position, System.Int32 ByteCount, ref System.Byte Buffer)
 ```
 
 ## Parameters
@@ -24,4 +24,4 @@ System.Boolean ICreateOLEObject(System.Int32 Aspect, ref System.Double Position,
 - `Aspect` (System.Int32)
 - `Position` (System.Double)
 - `ByteCount` (System.Int32)
-- `Buffer` (System.byte)
+- `Buffer` (System.Byte)

@@ -34,3 +34,7 @@ See the SOLIDWORKS Help for details about MBD.
 ## Availability
 
 SOLIDWORKS 2025 SP3 and later
+
+## Examples
+
+See the IMBDSTEP242DATA example.

@@ -16,7 +16,7 @@ Gets all of the custom properties for this configuration.
 ## Signature
 
 ```csharp
-void IGetAll(System.Int32 Count, out System.String PropNames, out System.Int32 PropTypes, out System.String PropValues)
+void IGetAll(System.Int32 Count, ref System.String PropNames, ref System.Int32 PropTypes, ref System.String PropValues)
 ```
 
 ## Parameters

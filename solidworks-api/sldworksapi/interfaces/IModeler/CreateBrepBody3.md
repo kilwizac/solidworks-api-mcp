@@ -40,9 +40,8 @@ System.Object CreateBrepBody3(System.Int32 Type, System.Int32 NTopologies, Syste
 
   - 0 = Default
 
-  1 = Repair and simplify body
-
-  2 = Simplify body
+  - 1 = Repair and simplify body
+  - 2 = Simplify body
 
 ## Return Value
 

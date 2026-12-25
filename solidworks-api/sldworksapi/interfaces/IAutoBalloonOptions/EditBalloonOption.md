@@ -27,7 +27,3 @@ Edit balloon option as specified in swEditBalloonOption_e; valid only if IAutoBa
 ## Availability
 
 SOLIDWORKS 2013 SP0 and later
-
-## Examples
-
-- [IAutoBalloonOptions](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IAutoBalloonOptions.html)

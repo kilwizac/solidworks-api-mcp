@@ -28,10 +28,6 @@ True for uniform scaling, false for non-uniform scaling
 
 SOLIDWORKS 2001Plus SP0 and later
 
-## Examples
-
-- [IScaleFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IScaleFeatureData.html)
-
 ## See Also
 
 - `IScaleFeatureData.GetScale`

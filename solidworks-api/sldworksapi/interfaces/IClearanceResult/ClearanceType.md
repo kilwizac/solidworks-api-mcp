@@ -30,4 +30,4 @@ SOLIDWORKS 2024 SP1 and later
 
 ## Examples
 
-- [IClearanceVerificationMgr](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IClearanceVerificationMgr.html)
+See the examples.

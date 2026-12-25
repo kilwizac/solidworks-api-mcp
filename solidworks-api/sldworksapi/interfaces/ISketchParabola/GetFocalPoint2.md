@@ -29,7 +29,7 @@ SOLIDWORKS 2000 SP0 and later
 
 ## Examples
 
-- [ISketchParabola](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISketchParabola.html)
+See the examples.
 
 ## See Also
 

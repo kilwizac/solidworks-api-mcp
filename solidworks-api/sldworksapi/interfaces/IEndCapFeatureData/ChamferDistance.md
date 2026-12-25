@@ -34,4 +34,4 @@ SOLIDWORKS 2005 SP0 and later
 
 ## Examples
 
-- [IEndCapFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IEndCapFeatureData.html)
+See the examples.

@@ -29,6 +29,10 @@ After calling this method, a temporary freeze bar displays after the feature in 
 
 This method is analogous to freezing a feature. For more information, see SOLIDWORKS Design user-interface help > Parts and Features > Features > Feature Freeze > Freezing Features.
 
+## Examples
+
+- [Example on the help page of IFeatureManager.InsertFeatureLock](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~InsertFeatureLock.html)
+
 ## See Also
 
 - `IFeature.IsFrozen`

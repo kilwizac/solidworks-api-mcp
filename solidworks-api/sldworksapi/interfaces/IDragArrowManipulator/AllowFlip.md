@@ -31,7 +31,3 @@ This property is valid only if IDragArrowManipulator::ShowOppositeDirection is f
 ## Availability
 
 SOLIDWORKS 2013 SP0 and later
-
-## Examples
-
-- [IDragArrowManipulator](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IDragArrowManipulator.html)

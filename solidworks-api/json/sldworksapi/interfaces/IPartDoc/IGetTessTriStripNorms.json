@@ -17,7 +17,7 @@
  "description": "Gets the normal vector for each of the triangles, which make up the shaded picture tessellation for this part.",
  "signature": "System.Single IGetTessTriStripNorms()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array containing the tristrip normals (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array containing the tristrip normals (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The format of the returned data is:\n\nDWORD FaceCount\n\nDWORD StripCount\n\nDWORD (VertexCount) x 3\n\nDWORD NumStrips\n\nDWORD [VertexPerStrip] = array from 0 to (Numstrips-1).\n\nFloat [Normals ] = array of X,Y,Z normal components for each strip from 0 to (VertexPerStrip-1).\n\nwhere\n\nFaceCount = Number of faces on the body.\n\nStripCount = Total number of strips on the body.\n\nVertexCount x 3 = Total number of vertices. Multiplied by 3 to cover X, Y, and Z.\n\nNumStrips = Number of strips on a particular face.\n\nVertexPerStrip = Array containing the number of vertex points on particular face strip.\n\nNormalComp = Array of X,Y,Z normal components for each vertex on the particular face strip.",
  "examples": [],
  "related": [

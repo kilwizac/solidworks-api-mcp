@@ -27,17 +27,15 @@ System.Double IGetValue3(System.Int32 WhichConfigurations, System.Int32 Config_c
 
   - in-process, unmanaged C++: Pointer to an array of the names of the configurations of size Config_count (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 
 - in-process, unmanaged C++: Pointer to an array of values of the dimensions for the specified configurations of size Config_count (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

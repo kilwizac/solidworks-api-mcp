@@ -16,7 +16,7 @@ Creates an untrimmed curve on a surface using the specified u or v surface funct
 ## Signature
 
 ```csharp
-Curve MakeIsoCurve2(System.Boolean UorV, out System.Double UvValue)
+Curve MakeIsoCurve2(System.Boolean UorV, ref System.Double UvValue)
 ```
 
 ## Parameters

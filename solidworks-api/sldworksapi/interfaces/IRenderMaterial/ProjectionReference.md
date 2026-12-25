@@ -24,13 +24,10 @@ System.Int32 ProjectionReference {get; set;}
 
 - 0 = XY
 
-1 = ZX
-
-2 = YZ
-
-3 = Current View
-
-4 = Selected Reference
+- 1 = ZX
+- 2 = YZ
+- 3 = Current View
+- 4 = Selected Reference
 
 ## Availability
 

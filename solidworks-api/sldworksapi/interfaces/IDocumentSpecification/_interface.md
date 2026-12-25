@@ -24,7 +24,8 @@ The following properties are not valid when opening a 3DEXPERIENCE file using SO
 
 ## Examples
 
-- [IPLMObjectSpecification](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPLMObjectSpecification.html)
+See the examples.
+
 - [Hide All Edges in Drawing View (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Hide_All_Edges_in_Drawing_View_Example_VB.htm)
 - [Open Drawing Document Read-only (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Open_Drawing_Document_Read-only_Example_VB.htm)
 - [Get Whether Components Are Loaded (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_Whether_Components_Are_Loaded_Example_CSharp.htm)

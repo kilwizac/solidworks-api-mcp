@@ -2,7 +2,7 @@
 type: method
 interface: IModelDocExtension
 member: IGetPersistReference
-returns: System.byte
+returns: System.Byte
 docset: sldworksapi
 deprecated: true
 since_version: unknown
@@ -16,7 +16,7 @@ Obsolete. Superseded by IModelDocExtension::IGetPersistReference3.
 ## Signature
 
 ```csharp
-System.byte IGetPersistReference(System.Object DipsObj, System.Int32 Count)
+System.Byte IGetPersistReference(System.Object DipsObj, System.Int32 Count)
 ```
 
 ## Parameters

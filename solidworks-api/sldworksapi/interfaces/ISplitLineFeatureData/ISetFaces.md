@@ -26,9 +26,8 @@ void ISetFaces(System.Int32 Count, ref Face2 EntIn)
 
   - in-process, unmanaged C++: Pointer to an array of split faces
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Remarks
 

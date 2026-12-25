@@ -16,7 +16,7 @@ Gets the entity on which this sketch was created.
 ## Signature
 
 ```csharp
-System.Object GetReferenceEntity(out System.Int32 LEntityType)
+System.Object GetReferenceEntity(ref System.Int32 LEntityType)
 ```
 
 ## Parameters

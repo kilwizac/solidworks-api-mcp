@@ -27,9 +27,8 @@ System.Double IGetBCurveParams3(System.Int32 ArraySize)
 
 - in-process, unmanaged C++: Pointer to an array of doubles describing the parameters of the curve
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

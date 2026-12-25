@@ -30,6 +30,7 @@ You must call IFeatureManager::CreateFeature after initializing this feature dat
 - [Get and Set Seed Components (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Seed_Components_Example_VBNET.htm)
 - [Get and Set Seed Components (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Seed_Components_Example_VB.htm)
 - [Create Local Circular Pattern (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Create_Local_Circular_Pattern_Example_CSharp.htm)
+- [Example on the help page of ILocalCircularPatternFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILocalCircularPatternFeatureData.html)
 
 ## See Also
 

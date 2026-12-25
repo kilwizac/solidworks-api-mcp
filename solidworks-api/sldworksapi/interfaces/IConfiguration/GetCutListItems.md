@@ -29,4 +29,4 @@ SOLIDWORKS 2024 SP0 and later
 
 ## Examples
 
-- [ICutListItem](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICutListItem.html)
+See the examples.

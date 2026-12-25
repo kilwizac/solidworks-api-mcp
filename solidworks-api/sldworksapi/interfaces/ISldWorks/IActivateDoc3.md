@@ -16,7 +16,7 @@ Activates a document that has already been loaded. This file becomes the active 
 ## Signature
 
 ```csharp
-ModelDoc2 IActivateDoc3(System.String Name, System.Boolean Silent, out System.Int32 Errors)
+ModelDoc2 IActivateDoc3(System.String Name, System.Boolean Silent, ref System.Int32 Errors)
 ```
 
 ## Parameters

@@ -34,4 +34,4 @@ SOLIDWORKS 2019 SP0 and later
 
 ## Examples
 
-- [ILockMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILockMateFeatureData.html)
+See the example.

@@ -16,7 +16,7 @@ Creates the specified display dimension at the specified location for selected e
 ## Signature
 
 ```csharp
-System.Object AddSpecificDimension(System.Double X, System.Double Y, System.Double Z, System.Int32 DimensionType, out System.Int32 Error)
+System.Object AddSpecificDimension(System.Double X, System.Double Y, System.Double Z, System.Int32 DimensionType, ref System.Int32 Error)
 ```
 
 ## Parameters

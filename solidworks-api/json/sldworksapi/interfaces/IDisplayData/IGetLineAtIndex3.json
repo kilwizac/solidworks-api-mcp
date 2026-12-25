@@ -21,7 +21,7 @@
    "description": "Index of the desired line where the index begins at 0"
   }
  ],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "The return value is the following array of doubles:\n\n[ color, lineType, lineStyle, lineWeight, startPt[3], endPt[3] ]\n\nwhere:\n\n| color | COLORREF returned as an integer; return value can be 0 or -1 for default color |\n|---|---|\n| lineType | Line type as defined in swLineTypes_e |\n| lineStyle | Line style as defined in swLineStyles_e |\n| lineWeight | Line thickness as defined in swLineWeights_e |\n| startPt[3] | x, y, z line start point |\n| endPt[3] | x, y, z line end point |",
  "examples": [],
  "related": [

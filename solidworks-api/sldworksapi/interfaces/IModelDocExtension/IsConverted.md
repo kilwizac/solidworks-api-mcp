@@ -26,3 +26,7 @@ True if the active document was converted to the current release uponing opening
 ## Availability
 
 SOLIDWORKS 2009 SP0 and later
+
+## Examples
+
+- [Example on the help page of IModelDocExtension.IsConverted](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDocExtension~IsConverted.html)

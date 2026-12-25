@@ -47,3 +47,7 @@ where status_code is a packed double. After unpacking status_code into two longs
 | B-curve | Any number |
 
 For a curve of type swCurveTypes_e::TRIMMED_TYPE, the number of derivatives is determined by the base curve as obtained from ICurve::GetBaseCurve.
+
+## Examples
+
+- [Example on the help page of IEdge.Evaluate2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEdge~Evaluate2.html)

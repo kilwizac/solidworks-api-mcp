@@ -49,12 +49,7 @@
  ],
  "returns": "IPartExplodeStep",
  "remarks": "This method:\n- Is valid only for an active, current explode view of a multibody part.\n- Always clears the selection list.\n- Does not work if the Explode PropertyManager is open.\n- Does not work if any body is being edited in the context of the part.\n\nBefore calling this method, you must:\n1. Create an explode view in the active, current configuration of the multibody part. To create an explode view, call IPartDoc::CreateExplodedView.\n2. Populate ExplodeView with IConfiguration::GetCurrentPartExplodeViewName.\n3. Call IPartDoc::ShowExploded to activate the explode view to which to add an explode step.\n4. Call IModelDocExtension::SelectByID2 to select:\n- Bodies to move with Mark = 1.\n- (Optionally) An explode direction entity (cylindrical face, conical face, linear edge, or axis) with Mark = 2. Either, both, or neither of the direction entity and ExplDirIndex can be set. If neither, then the Z-direction manipulator index is used.\n\nAfter calling this method, call IModelDoc2::EditRebuild3.\n\nFor C++, specify VARIANT_TRUE or VARIANT_FALSE for ReverseDir.\n\nTo edit an explode step, see the IPartExplodeStep remarks.\n\nTo create an explode step for the explode view of an assembly, see IConfiguration::AddExplodeStep2 and IConfiguration::AddRadialExplodeStep.",
- "examples": [
-  {
-   "title": "IPartExplodeStep",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPartExplodeStep.html"
-  }
- ],
+ "examples": [],
  "related": [
   "IConfiguration.DeleteExplodeStep",
   "IConfiguration.GetNumberOfPartExplodeSteps",

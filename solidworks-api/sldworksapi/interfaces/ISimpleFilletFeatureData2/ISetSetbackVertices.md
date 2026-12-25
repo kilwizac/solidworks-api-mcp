@@ -26,9 +26,8 @@ System.Boolean ISetSetbackVertices(System.Int32 Count, ref Vertex VertArr)
 
   - in-process, unmanaged C++: Pointer to an array of setback vertices
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 
 ## Return Value
 

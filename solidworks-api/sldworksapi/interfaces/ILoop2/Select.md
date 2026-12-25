@@ -41,6 +41,10 @@ If Edge is:
 
 SOLIDWORKS 2009 SP0 and later
 
+## Examples
+
+- [Example on the help page of ILoop2.Select](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ILoop2~Select.html)
+
 ## See Also
 
 - `DPartDocEvents_FlipLoopNotifyEventHandler`

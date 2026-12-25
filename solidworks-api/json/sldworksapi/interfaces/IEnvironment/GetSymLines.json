@@ -23,12 +23,7 @@
  ],
  "returns": "Array (see Remarks)",
  "remarks": "Each line in the geometric tolerance symbol is defined by two points. The size of the array returned by this method is based on the number of lines within this geometric tolerance symbol. You can determine this number using the return value line count from IEnvironment::GetSymEdgeCounts.\n\nThe format of return value is the following array of doubles (in this example, for the ith line):\n\nretval[6 * i + 0] = x coordinate of first point\n\nretval[6 * i + 1] = y coordinate of first point\n\nretval[6 * i + 2] = z coordinate of first point\n\nretval[6 * i + 3] = x coordinate of second point\n\nretval[6 * i + 4] = y coordinate of second point\n\nretval[6 * i + 5] = z coordinate of second point",
- "examples": [
-  {
-   "title": "IEnvironment",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IEnvironment.html"
-  }
- ],
+ "examples": [],
  "related": [
   "IEnvironment.IGetSymLines"
  ]

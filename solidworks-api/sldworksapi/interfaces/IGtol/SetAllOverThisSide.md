@@ -37,6 +37,10 @@ Use:
 
 SOLIDWORKS 2018 SP0 and later
 
+## Examples
+
+- [Example on the help page of IGtol.SetAllOverThisSide](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IGtol~SetAllOverThisSide.html)
+
 ## See Also
 
 - `IGtol.GetAllOverThisSide`

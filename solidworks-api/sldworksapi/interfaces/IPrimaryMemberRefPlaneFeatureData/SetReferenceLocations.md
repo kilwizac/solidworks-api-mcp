@@ -41,4 +41,4 @@ SOLIDWORKS 2022 SP0 and later
 
 ## Examples
 
-- [IPrimaryMemberRefPlaneFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IPrimaryMemberRefPlaneFeatureData.html)
+See the examples.

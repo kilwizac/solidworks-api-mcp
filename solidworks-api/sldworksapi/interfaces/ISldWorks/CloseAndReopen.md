@@ -41,6 +41,10 @@ See IModelDoc2::ReloadOrReplace to perform a similar function with part and asse
 
 SOLIDWORKS 2012 SP0 and later
 
+## Examples
+
+Contact SOLIDWORKS API Support to obtain Close and Reopen a Drawing Document (VBA, VB.NET, C#).
+
 ## See Also
 
 - `ISldWorks.CloseAllDocuments`

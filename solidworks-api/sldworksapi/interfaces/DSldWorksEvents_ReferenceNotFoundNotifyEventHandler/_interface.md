@@ -32,3 +32,7 @@ If developing a C++ application, use swAppReferenceNotFoundNotify to register fo
 ## Availability
 
 SOLIDWORKS 2001Plus SP0 and later
+
+## Examples
+
+- [Example on the help page of DSldWorksEvents_ReferenceNotFoundNotifyEventHandler](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.DSldWorksEvents_ReferenceNotFoundNotifyEventHandler.html)

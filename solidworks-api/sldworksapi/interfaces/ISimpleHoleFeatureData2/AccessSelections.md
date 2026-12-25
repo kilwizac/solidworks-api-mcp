@@ -43,10 +43,6 @@ This method puts the model into a rollback state to allow access to the selectio
 
 SOLIDWORKS 2001Plus SP0 and later
 
-## Examples
-
-- [ISimpleHoleFeatureData2](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISimpleHoleFeatureData2.html)
-
 ## See Also
 
 - `ISimpleHoleFeatureData2.IAccessSelections`

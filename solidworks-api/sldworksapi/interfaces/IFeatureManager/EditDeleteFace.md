@@ -23,9 +23,8 @@ System.Boolean EditDeleteFace(System.Int32 Refill)
 
 - `Refill` (System.Int32):
 
-  1 refills the face after it is deleted
-
-  0 does not
+  - 1 refills the face after it is deleted
+  - 0 does not
 
 ## Return Value
 

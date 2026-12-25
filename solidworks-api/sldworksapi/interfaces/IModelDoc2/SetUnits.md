@@ -38,6 +38,7 @@ SOLIDWORKS 2001Plus SP0 and later
 ## Examples
 
 - [Get and Set Units (C++)](https://help.solidworks.com/2026/english/api/sldworksapi/Get_and_Set_Units_Example_CPlusPlus_COM.htm)
+- [Example on the help page of IModelDoc2.SetUnits](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IModelDoc2~SetUnits.html)
 
 ## See Also
 

@@ -16,7 +16,7 @@ Obsolete. Superseded by IModelDocExtension::SaveAs.
 ## Signature
 
 ```csharp
-System.Boolean SaveAs4(System.String Name, System.Int32 Version, System.Int32 Options, out System.Int32 Errors, out System.Int32 Warnings)
+System.Boolean SaveAs4(System.String Name, System.Int32 Version, System.Int32 Options, ref System.Int32 Errors, ref System.Int32 Warnings)
 ```
 
 ## Parameters

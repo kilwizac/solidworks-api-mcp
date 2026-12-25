@@ -15,7 +15,7 @@
  "description": "Gets information for each spline by tessellation instead of by interpolation as is done by ISketch::GetSplinesInterpolate and ISketch::IGetSplinesInterpolate.",
  "signature": "System.Double IGetSplines()",
  "parameters": [],
- "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method.",
+ "returns": "- in-process, unmanaged C++: Pointer to an array of doubles (see Remarks)\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method.",
  "remarks": "See ISketch::GetSketchSegments or ISketch::IEnumSketchSegments for access to individual ISketchSegment and ISketchSpline objects.\n\nThe returned array of doubles has the format:\n\n[ [ Color, LineType, NumSplinePoints, [x,y,z] ] ]\n\nThis complete set of data repeats itself for each spline found in the sketch. For each spline, the array returned contains the color, the line type, the number of spline points in the spline, and the X,Y,Z value for each of those points. Therefore, the [x,y,z] parameter is an array of NumSplinePoints, which may vary in size from spline to spline.\n\nThe [x,y,z] points for each spline are not the same as the points used to generate the spline. This method tessellates the spline based on the display quality and places points along the spline appropriately. LineType may take one of the values in swLineTypes_e.",
  "examples": [],
  "related": [

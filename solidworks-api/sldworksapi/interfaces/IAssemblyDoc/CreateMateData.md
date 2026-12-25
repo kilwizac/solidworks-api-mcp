@@ -56,10 +56,6 @@ To create a mate, see the IAssemblydoc::CreateMate Remarks section.
 
 SOLIDWORKS 2018 SP0 and later
 
-## Examples
-
-- [IMateFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMateFeatureData.html)
-
 ## See Also
 
 - `IAssemblyDoc.AutoMateRepair`

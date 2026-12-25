@@ -75,6 +75,14 @@ To add a menu separator:
 
 SOLIDWORKS 2005 SP0 and later
 
+## Examples
+
+Adding a menu separator:
+
+' Adds a menu separator to a menu (strings not shown as BSTR for clarity)
+
+bRet = iSldWorks.AddMenuItem3(swDocNONE, iCookie, "@subMenuString@menuString", -1, "ExistingCallBackThatDoesNothing", "", "", "", "")
+
 ## See Also
 
 - `ISldWorks.AddMenu`

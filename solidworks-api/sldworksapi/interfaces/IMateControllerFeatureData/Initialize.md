@@ -37,4 +37,4 @@ SOLIDWORKS 2023 SP0 and later
 
 ## Examples
 
-- [IMateControllerFeatureData](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMateControllerFeatureData.html)
+See the examples.

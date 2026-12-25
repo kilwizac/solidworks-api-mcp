@@ -23,9 +23,8 @@ System.Object IGetPatternFeatureArray()
 
 - in-process, unmanaged C++: Pointer to the array of features used to create this linear pattern
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

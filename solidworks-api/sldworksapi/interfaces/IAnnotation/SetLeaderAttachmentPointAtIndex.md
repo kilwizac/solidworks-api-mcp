@@ -38,6 +38,10 @@ The annotation must be of a type that supports leaders. Only notes, GTols, surfa
 
 SOLIDWORKS 2018 SP2 and later
 
+## Examples
+
+- [Example on the help page of IAnnotation.SetLeaderAttachmentPointAtIndex](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAnnotation~SetLeaderAttachmentPointAtIndex.html)
+
 ## See Also
 
 - `IAnnotation.SetLeader3`

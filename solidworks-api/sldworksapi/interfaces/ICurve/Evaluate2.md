@@ -59,3 +59,4 @@ SOLIDWORKS 2007 SP5 and later
 - [Create Trimmed Curve (VBA)](https://help.solidworks.com/2026/english/api/sldworksapi/Return_Untrimmed_Curve_Example_VB.htm)
 - [Create Trimmed Curve (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Return_Untrimmed_Curve_Example_VBNET.htm)
 - [Create Trimmed Curve (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Return_Untrimmed_Curve_Example_CSharp.htm)
+- [Example on the help page of ICurve.Evaluate2](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICurve~Evaluate2.html)

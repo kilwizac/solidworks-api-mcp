@@ -27,10 +27,6 @@ Array of IFeatures
 
 SOLIDWORKS 2014 SP0 and later
 
-## Examples
-
-- [ISheetMetalFolder](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.ISheetMetalFolder.html)
-
 ## See Also
 
 - `ISheetMetalFolder.GetSheetMetalCount`

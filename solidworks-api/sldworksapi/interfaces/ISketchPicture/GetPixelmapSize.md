@@ -16,7 +16,7 @@ Gets the size of the array for the picture pixels.
 ## Signature
 
 ```csharp
-System.Int32 GetPixelmapSize(out System.Int32 Width, out System.Int32 Height)
+System.Int32 GetPixelmapSize(ref System.Int32 Width, ref System.Int32 Height)
 ```
 
 ## Parameters

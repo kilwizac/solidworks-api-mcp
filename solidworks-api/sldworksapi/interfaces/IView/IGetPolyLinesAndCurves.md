@@ -25,18 +25,16 @@ System.Double IGetPolyLinesAndCurves(System.Int16 CrossHatchOption, System.Int32
 
   - 0 = include crosshatch lines
 
-  1 = exclude crosshatch lines
-
-  2 = include only crosshatch lines
+  - 1 = exclude crosshatch lines
+  - 2 = include only crosshatch lines
 - `ArraySize` (System.Int32): Size of the array of lines and parameters in the view
 
 ## Return Value
 
 - in-process, unmanaged C++: Pointer to an array of lines and parameters in the view (see Remarks)
 
-VBA, VB.NET, C#, and C++/CLI: Not supported
-
-See In-process Methods for details about this type of method.
+- VBA, VB.NET, C#, and C++/CLI: Not supported
+  See In-process Methods for details about this type of method.
 
 ## Remarks
 

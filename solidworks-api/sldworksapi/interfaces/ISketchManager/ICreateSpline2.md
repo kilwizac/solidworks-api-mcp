@@ -26,9 +26,8 @@ SketchSegment ICreateSpline2(System.Int32 PointCount, ref System.Double PointDat
 
   - in-process, unmanaged C++: Pointer to an array of X,Y,Z point coordinates to use in creating the spline (see Remarks)
 
-  VBA, VB.NET, C#, and C++/CLI: Not supported
-
-  See In-process Methods for details about this type of method.
+  - VBA, VB.NET, C#, and C++/CLI: Not supported
+    See In-process Methods for details about this type of method.
 - `SimulateNaturalEnds` (System.Boolean): True to simulate natural ends, false to not
 
 ## Return Value

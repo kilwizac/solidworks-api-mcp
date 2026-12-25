@@ -69,3 +69,4 @@ SOLIDWORKS 2021 SP0 and later
 
 - [Set Display Mode of View (VB.NET)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Display_Mode_of_View_Example_VBNET.htm)
 - [Set Display Mode of View (C#)](https://help.solidworks.com/2026/english/api/sldworksapi/Set_Display_Mode_of_View_Example_CSharp.htm)
+- [Example on the help page of IView.SetDisplayMode4](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IView~SetDisplayMode4.html)

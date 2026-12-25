@@ -34,4 +34,4 @@ SOLIDWORKS 2025 SP3 and later
 
 ## Examples
 
-- [IMBDSTEP242Data](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IMBDSTEP242Data.html)
+See the examples.

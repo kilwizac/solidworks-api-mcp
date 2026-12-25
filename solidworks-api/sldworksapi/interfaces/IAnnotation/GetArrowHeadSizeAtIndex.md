@@ -16,7 +16,7 @@ Gets the arrow head size of the specified leader on this annotation.
 ## Signature
 
 ```csharp
-System.Boolean GetArrowHeadSizeAtIndex(System.Int32 Index, out System.Boolean UseDoc, out System.Double Length, out System.Double Width, out System.Double Height)
+System.Boolean GetArrowHeadSizeAtIndex(System.Int32 Index, ref System.Boolean UseDoc, ref System.Double Length, ref System.Double Width, ref System.Double Height)
 ```
 
 ## Parameters

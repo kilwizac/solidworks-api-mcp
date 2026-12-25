@@ -13,7 +13,7 @@
  },
  "title": "ILoop2.IGetVertices",
  "description": "Gets the vertices in this loop.",
- "signature": "void IGetVertices(System.Int32 NumVertices, out Vertex Vertices)",
+ "signature": "void IGetVertices(System.Int32 NumVertices, ref Vertex Vertices)",
  "parameters": [
   {
    "name": "NumVertices",
@@ -23,7 +23,7 @@
   {
    "name": "Vertices",
    "type": "Vertex",
-   "description": "- in-process, unmanaged C++: Pointer to an array of vertices for this loop\n\nVBA, VB.NET, C#, and C++/CLI: Not supported\n\nSee In-process Methods for details about this type of method."
+   "description": "- in-process, unmanaged C++: Pointer to an array of vertices for this loop\n\n- VBA, VB.NET, C#, and C++/CLI: Not supported\n  See In-process Methods for details about this type of method."
   }
  ],
  "returns": "",

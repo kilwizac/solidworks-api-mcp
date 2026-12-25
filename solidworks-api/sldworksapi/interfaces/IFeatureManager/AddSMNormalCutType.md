@@ -41,6 +41,10 @@ To create a Normal Cut feature in a sheet metal part, call:
 
 SOLIDWORKS 2018 SP0 and later
 
+## Examples
+
+- [Example on the help page of IFeatureManager.AddSMNormalCutType](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFeatureManager~AddSMNormalCutType.html)
+
 ## See Also
 
 - `ISMNormalCutFeatureData`

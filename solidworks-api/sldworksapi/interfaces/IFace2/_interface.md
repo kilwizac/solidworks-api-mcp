@@ -32,6 +32,7 @@ Allows access to the underlying edge, loop, and surface to the owning body or fe
 - `IBody2.IGetFaces`
 - `IBody2.GetFirstFace`
 - `IBody2.IGetFirstFace`
+- `IBody2.GetFirstSelectedFace`
 - `IBody2.IGetFirstSelectedFace`
 - `IBody2.GetNextSelectedFace`
 - `IBody2.IGetNextSelectedFace`
@@ -91,6 +92,7 @@ Allows access to the underlying edge, loop, and surface to the owning body or fe
 - `IFlatPatternFeatureData.ExcludedFaces`
 - `IFlatPatternFeatureData.IGetExcludedFaces`
 - `IFlatPatternFeatureData.FixedFace2`
+- `IFoldsFeatureData.FixedFace`
 - `IGearMateFeatureData.EntitiesToMate`
 - `IGroundPlaneFeatureData.PlanarEntity`
 - `IGussetFeatureData.GetSupportingFaces`
@@ -179,8 +181,8 @@ Allows access to the underlying edge, loop, and surface to the owning body or fe
 - `ISimpleFilletFeatureData2.GetFaces`
 - `ISimpleFilletFeatureData2.IGetFaces`
 - `ISimpleHoleFeatureData2.Face`
-- `ISimulationMotorFeatureData`
-- `ISimulationSpringFeatureData`
+- `ISimulationMotorFeatureData.LoadReferences`
+- `ISimulationSpringFeatureData.LoadReferences`
 - `ISketchHatch.GetFace`
 - `ISketchHatch.IGetFace2`
 - `ISketchPatternFeatureData.PatternFaceArray`
@@ -215,6 +217,7 @@ Allows access to the underlying edge, loop, and surface to the owning body or fe
 - `ITessellation.GetFacetFace`
 - `ITessellation.IGetFacetFace2`
 - `IUniversalJointMateFeatureData.EntitiesToMate`
+- `IVertex.GetAdjacentFaces`
 - `IVertex.IGetAdjacentFaces`
 - `IWeldmentBeadFeatureData.GetFaces`
 - `IWeldmentBeadFeatureData.IGetFaces`

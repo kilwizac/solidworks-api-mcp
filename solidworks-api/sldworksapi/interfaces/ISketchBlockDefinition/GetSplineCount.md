@@ -16,7 +16,7 @@ Gets the number of splines in this block definition.
 ## Signature
 
 ```csharp
-System.Int32 GetSplineCount(out System.Int32 PointCount)
+System.Int32 GetSplineCount(ref System.Int32 PointCount)
 ```
 
 ## Parameters

@@ -13,7 +13,7 @@
  },
  "title": "ISheetMetalGaugeTableParameters.GetGaugeTablePath",
  "description": "Gets the full path name of this gauge table.",
- "signature": "System.Boolean GetGaugeTablePath(out System.String GaugeTablePath)",
+ "signature": "System.Boolean GetGaugeTablePath(ref System.String GaugeTablePath)",
  "parameters": [
   {
    "name": "GaugeTablePath",
@@ -23,12 +23,7 @@
  ],
  "returns": "True if gauge table path successfully retrieved, false if not",
  "remarks": "",
- "examples": [
-  {
-   "title": "ISheetMetalGaugeTableParameters",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ISheetMetalGaugeTableParameters.html"
-  }
- ],
+ "examples": [],
  "related": [
   "ISheetMetalGaugeTableParameters.SetGaugeTablePath"
  ]

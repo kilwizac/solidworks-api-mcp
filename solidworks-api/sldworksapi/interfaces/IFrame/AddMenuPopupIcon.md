@@ -52,6 +52,10 @@ CustomNames is a semi-colon separated list of the names of the custom feature ty
 
 SOLIDWORKS 2010 SP0 and later
 
+## Examples
+
+- [Example on the help page of IFrame.AddMenuPopupIcon](https://help.solidworks.com/2026/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IFrame~AddMenuPopupIcon.html)
+
 ## See Also
 
 - `IFrame.RemoveMenuPopupIcon`

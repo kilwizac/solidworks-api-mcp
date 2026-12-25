@@ -16,7 +16,7 @@ Gets the next display dimension in the display dimensions enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out DisplayDimension Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out DisplayDimension Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

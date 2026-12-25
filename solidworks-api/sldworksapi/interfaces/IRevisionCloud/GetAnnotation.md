@@ -27,10 +27,6 @@ IAnnotation
 
 SOLIDWORKS 2013 SP0 and later
 
-## Examples
-
-- [IRevisionCloud](https://help.solidworks.com/2026/english/api/sldworksapi/SOLIDWORKS.Interop.sldworks~SOLIDWORKS.Interop.sldworks.IRevisionCloud.html)
-
 ## See Also
 
 - `IRevisionCloud.IGetAnnotation`

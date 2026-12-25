@@ -13,7 +13,7 @@
  },
  "title": "ICustomPropertyManager.GetAll3",
  "description": "Gets all of the custom properties for this configuration.",
- "signature": "System.Int32 GetAll3(out System.Object PropNames, out System.Object PropTypes, out System.Object PropValues, out System.Object Resolved, out System.Object PropLink)",
+ "signature": "System.Int32 GetAll3(ref System.Object PropNames, ref System.Object PropTypes, ref System.Object PropValues, ref System.Object Resolved, ref System.Object PropLink)",
  "parameters": [
   {
    "name": "PropNames",
@@ -43,12 +43,7 @@
  ],
  "returns": "Number of custom properties returned",
  "remarks": "",
- "examples": [
-  {
-   "title": "ICustomPropertyManager",
-   "href": "SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.ICustomPropertyManager.html"
-  }
- ],
+ "examples": [],
  "related": [
   "ICustomPropertyManager.Get6",
   "ICustomPropertyManager.Set2",

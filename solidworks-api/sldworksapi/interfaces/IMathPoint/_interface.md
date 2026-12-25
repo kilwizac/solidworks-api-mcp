@@ -61,4 +61,4 @@ Provides a simplified interface for manipulating math-point objects' data and wa
 - `ISurface.GetProjectedPointOn`
 - `ISwScene.GetFloorNormal`
 - `ITriadManipulator.Origin`
-- `ITriadManipulator`
+- `ITriadManipulator.PreviousDragPoint`

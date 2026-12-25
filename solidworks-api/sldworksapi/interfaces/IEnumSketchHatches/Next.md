@@ -16,7 +16,7 @@ Gets the next sketch hatch in the sketch hatch enumeration.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out SketchHatch Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out SketchHatch Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters

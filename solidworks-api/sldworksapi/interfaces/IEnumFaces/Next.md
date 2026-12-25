@@ -16,7 +16,7 @@ Obsolete. Superseded by IEnumFaces2::Next.
 ## Signature
 
 ```csharp
-void Next(System.Int32 Celt, out Face Rgelt, out System.Int32 PceltFetched)
+void Next(System.Int32 Celt, out Face Rgelt, ref System.Int32 PceltFetched)
 ```
 
 ## Parameters
