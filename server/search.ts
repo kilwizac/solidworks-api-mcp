@@ -86,6 +86,10 @@ const PART_RE = /[A-Z]+(?![a-z])|[A-Z]?[a-z]+|[0-9]+/g;
 /** The docs mark superseded members with a summary like "Obsolete. Superseded by ...". */
 const OBSOLETE_RE = /^\s*obsolete\b/i;
 
+export function isObsolete(summary: string): boolean {
+  return OBSOLETE_RE.test(summary);
+}
+
 /** Conservative suffix stripping: plurals, -ing, -ed, a trailing -e and -ion after ct/ss. */
 export function stem(word: string): string {
   if (word.length <= 3 || /\d/.test(word)) {
@@ -318,7 +322,7 @@ export class SearchEngine {
       this.types[index] = getString(doc.type);
       this.interfacesLower[index] = interfaceName.toLowerCase();
       this.categorySets[index] = new Set(categories);
-      this.obsolete[index] = OBSOLETE_RE.test(summary) ? 1 : 0;
+      this.obsolete[index] = isObsolete(summary) ? 1 : 0;
 
       const titleTerms = analyze(title);
       const summaryTerms = analyze(summary);
