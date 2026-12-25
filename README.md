@@ -5,11 +5,11 @@ TypeScript [MCP](https://modelcontextprotocol.io) server that gives an AI assist
 ## Features
 
 - **Relevance-ranked search** over the whole corpus. Understands API names (`SelectByID2`, `IModelDocExtension.SelectByID2`), descriptions (`how do I create an extrusion feature`) and word variants. See [Search](#search).
-- **Exact lookup** of interface members, enum values, related members and examples, with case-insensitive names.
-- **Helpful failures**: a miss returns "did you mean" suggestions and, for members, the interfaces that actually declare them.
+- **Exact lookup** of interface members, enum values, related members and examples, with case-insensitive names. Every search hit can be opened by its `id`.
+- **Helpful failures**: a miss returns "did you mean" suggestions and, for members, the interfaces that actually declare them. Unknown arguments are rejected, not ignored.
 - **Discovery** tools to list docsets and interface/enum names.
 - **Compact responses**: search hits omit noisy keyword lists unless asked (`verbose`), and every `limit` is capped so one call can't flood the client's context.
-- Stdio transport (`stdin`/`stdout`), MCP protocol versions `2025-06-18`, `2025-03-26` and `2024-11-05` negotiated automatically (JSON-RPC batches accepted for the older versions).
+- Stdio transport (`stdin`/`stdout`). Serves both the stateless MCP revision `2026-07-28` (`server/discover`, per-request `_meta`) and clients that open with `initialize`: `2025-11-25`, `2025-06-18`, `2025-03-26` and `2024-11-05` (JSON-RPC batches accepted for the older versions).
 
 ## Runtime and Tooling
 
@@ -33,7 +33,7 @@ $env:SW_API_DATA_ROOT = "C:\path\to\solidworks-api"
 bun run start
 ```
 
-The server exits with an error if the data root does not exist.
+The server exits with an error if the data root does not exist or lacks `_index.json` or `_search_index.json`.
 
 ## Client Configuration
 
@@ -65,15 +65,21 @@ All tools are read-only. Names are case-insensitive. Bad arguments are reported 
 | Tool | Purpose |
 | --- | --- |
 | `solidworks_search_api` | Ranked search by keywords, description or API name. Filters: `docset`, `type` (`method`, `property`, `interface`, `enum`, `pattern`), `interface`, `categories`; `limit` (default 10, max 50); `verbose`. |
+| `solidworks_get_page` | Any page by the `id` of a search hit: members, interfaces, event handlers, enums and programming guides. Long pages come in parts (`next_offset`). |
 | `solidworks_lookup_method` | Full documentation page for `interface` + `member` (markdown or JSON). |
 | `solidworks_get_interface_members` | Names of all members of an interface. |
-| `solidworks_get_enum_values` | Members, values and descriptions of an enum such as `swSelectType_e`. |
+| `solidworks_get_enum_values` | Members, values and descriptions of an enum such as `swSelectType_e`, with an optional `filter` (`limit` default 200, max 1000). |
 | `solidworks_find_related` | "See also" members for an interface member (`limit` default 20, max 100). |
-| `solidworks_get_examples` | Example code for a member, or a search of the programming-guide examples (`limit` default 10, max 50). |
+| `solidworks_get_examples` | Published examples that use a member, or examples and programming guides matching a `query` (`limit` default 10, max 50). |
 | `solidworks_list_docsets` | Available docsets (`sldworksapi`, `swconst`, `progguide`) with interface and enum counts. |
 | `solidworks_list_names` | Interface or enum names in a docset, with an optional substring filter (`limit` default 100, max 1000). |
 
-Failed lookups return `{ "error": "Not found", "message": ..., "suggestions": [...] }`, plus `declared_on` when the member exists on other interfaces. Unknown docsets return `{ "error": "Unknown docset", "available": [...] }`; a search that comes back empty because of one carries a `note` saying so. Document paths in results are relative to the data root.
+Failed lookups return `{ "error": "Not found", "message": ..., "suggestions": [...] }`, plus `declared_on` when the member exists on other interfaces. Unknown docsets return `{ "error": "Unknown docset", "available": [...] }`; a search that comes back empty because of an unknown docset, interface or category carries a `note` saying so. Document paths in results are relative to the data root.
+
+Two gaps in the source documentation are reported rather than hidden:
+
+- **Example code** is mostly not in the corpus. Examples are listed with the `url` of their page on help.solidworks.com, and `code_blocks` only when the code is available here.
+- **About 2,000 enum values** (mainly the `swUserPreference*` enums) have no documented number. Their `value` is `null`, with a `note` to use the member by name.
 
 ## Search
 
@@ -82,6 +88,8 @@ Ranking is a field-weighted BM25 over identifier-aware terms (`server/search.ts`
 - Identifiers are split on case and digit boundaries (`SelectByID2` becomes `select`, `id`, `2`) and also kept whole, so exact API names outrank their fragments.
 - Filler words are ignored, words are lightly stemmed, and longer words and a few domain synonyms (`extrusion`/`extrude`, `document`/`doc`, `save`/`export`, ...) match at reduced weight.
 - An identifier also matches its numbered versions (`FeatureExtrusion` finds `FeatureExtrusion3`), and stopwords next to a word are tried as part of an identifier, so `save as` finds `SaveAs3`.
+- The titles of about 2,800 published examples ("Save File as PDF") are indexed on the members they use, and members used by more examples rank slightly higher.
+- Naming an enum member (`swDocPART`) finds the enum that defines it, with the value in `matched_members`.
 - Members whose documentation marks them obsolete (about a fifth of the corpus) rank below current ones.
 - A one-word query that is a member name ranks exact matches first (current before obsolete); one that names a concept (`sketch`) ranks its interface (`ISketch`) first.
 
@@ -92,6 +100,7 @@ The index is built in memory from `_search_index.json` right after the client's 
 ```bash
 bun run test        # vitest
 bun run typecheck   # tsc --noEmit
+bun run build:indexes   # rebuild _enum_members.json and _examples.json after changing the corpus
 ```
 
 Ranking is regression-tested against the real corpus in `tests/search.test.ts`; `tests/protocol.test.ts` also drives the server over stdio.
@@ -111,6 +120,7 @@ solidworks-api-mcp/
 |  |- outbox.ts                  ordered, backpressure-safe stdout writer
 |  |- util.ts                    shared helpers
 |  `- types.ts
+|- scripts/                      builds the derived indexes
 |- solidworks-api/               documentation corpus (markdown + JSON)
 |- tests/
 |- bin/solidworks-mcp

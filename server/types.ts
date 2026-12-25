@@ -34,6 +34,18 @@ export interface RootIndex {
 export interface SearchResult {
   score: number;
   doc: SearchDocument;
+  /** Enum members named in the query, for a hit found through them. */
+  matched_members?: Array<{ member: string; value: string | null }>;
+}
+
+/** Enum name -> member name -> numeric value ("" when the documentation omits it). */
+export type EnumMemberIndex = Record<string, Record<string, string>>;
+
+/** A published example: its page on help.solidworks.com and the `Interface.Member`s it uses. */
+export interface ExampleEntry {
+  title: string;
+  page: string;
+  members: string[];
 }
 
 export interface ToolAnnotations {
@@ -48,6 +60,7 @@ export interface ToolInputSchema {
   type: "object";
   properties: Record<string, unknown>;
   required?: string[];
+  additionalProperties: false;
 }
 
 export interface ToolDefinition {

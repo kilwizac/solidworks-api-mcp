@@ -22,6 +22,11 @@ export class Catalog {
     return hasOwn(asRecord(this.index.docsets), docset);
   }
 
+  /** The docset's own spelling of `name`, or `name` unchanged if there is no such docset. */
+  canonicalDocset(name: string): string {
+    return this.docsets().find((docset) => docset.toLowerCase() === name.toLowerCase()) ?? name;
+  }
+
   private interfaceMap(docset: string): Record<string, InterfaceIndexEntry> {
     const docsets = asRecord(this.index.docsets);
     const entry = hasOwn(docsets, docset) ? asRecord(docsets[docset]) : {};

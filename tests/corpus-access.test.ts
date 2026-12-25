@@ -1,0 +1,189 @@
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+
+import { describe, expect, it } from "vitest";
+
+import { buildEnumMembers, buildExamples } from "../scripts/build_derived_indexes";
+import { validateArguments } from "../server/schema";
+import { DataStore, SolidWorksTools, resolve_data_root } from "../server/solidworks_mcp_server";
+import { DOC_CATEGORIES } from "../server/tools";
+
+const root = resolve_data_root(undefined);
+
+describe.skipIf(!fs.existsSync(root))("access to the corpus", () => {
+  const store = new DataStore(root);
+  const tools = new SolidWorksTools(store);
+  const documents = store.search().documents ?? [];
+  const search = (args: Record<string, unknown>) =>
+    tools.search_api(args) as {
+      results: Array<{ doc: Record<string, unknown>; matched_members?: unknown }>;
+      note?: string;
+    };
+
+  it("can open every page search can return", () => {
+    const unreachable = documents.filter((doc) => {
+      const page = store.resolve_page(String(doc.id));
+      return !page || !fs.existsSync(page.path);
+    });
+    expect(unreachable.map((doc) => doc.id)).toEqual([]);
+  });
+
+  it("lists every documented interface in both catalogs", () => {
+    const documented = documents.filter((doc) => doc.type === "interface").map((doc) => doc.title);
+    for (const index of [store.index(), store.json_index()]) {
+      const listed = index.docsets?.sldworksapi?.interfaces ?? {};
+      expect(documented.filter((name) => !Object.hasOwn(listed, String(name)))).toEqual([]);
+    }
+  });
+
+  it("has derived indexes that match the pages", () => {
+    const read = (name: string): unknown => JSON.parse(fs.readFileSync(path.join(root, name), "utf8"));
+    expect(read("_enum_members.json")).toEqual(buildEnumMembers(root));
+    expect(read("_examples.json")).toEqual(buildExamples(root));
+  }, 60_000);
+
+  describe("solidworks_get_page", () => {
+    it("opens guides, event handlers and members by id", () => {
+      const guide = tools.get_page({ id: "api getting started" });
+      expect(guide.id).toBe("API Getting Started");
+      expect(guide.path).toBe("progguide/patterns/api-getting-started.md");
+      expect(
+        tools.get_page({ id: "DAssemblyDocEvents_FileSaveNotifyEventHandler" }).content,
+      ).toContain("about to be saved");
+      expect(tools.get_page({ id: "IModelDocExtension.SelectByID2" }).content).toContain(
+        "System.Boolean SelectByID2(System.String Name, System.String Type,",
+      );
+    });
+
+    it("returns long pages in parts", () => {
+      const first = tools.get_page({ id: "Examples Index" });
+      expect(String(first.content)).toHaveLength(40_000);
+      const second = tools.get_page({ id: "Examples Index", offset: first.next_offset });
+      expect(second.content).not.toBe(first.content);
+      expect(tools.get_page({ id: "ISketchManager" })).not.toHaveProperty("next_offset");
+    });
+
+    it("suggests ids for a miss", () => {
+      const miss = tools.get_page({ id: "Macro Best Practises" });
+      expect(miss.error).toBe("Not found");
+      expect(miss.suggestions).toContain("Macro Best Practices");
+    });
+  });
+
+  describe("enums", () => {
+    it("finds an enum by one of its members", () => {
+      const [hit] = search({ query: "swdocpart", limit: 1 }).results;
+      expect(hit?.doc.id).toBe("swDocumentTypes_e");
+      expect(hit?.matched_members).toEqual([{ member: "swDocPART", value: "1" }]);
+      expect(search({ query: "what is swSelFACES", limit: 1 }).results[0]?.doc.id).toBe("swSelectType_e");
+      expect(search({ query: "swDocPART", type: "method" }).results).not.toContainEqual(
+        expect.objectContaining({ matched_members: expect.anything() }),
+      );
+    });
+
+    it("says when the numbers are undocumented instead of returning blanks", () => {
+      const result = tools.get_enum_values({ enum: "swUserPreferenceToggle_e", limit: 5 });
+      expect(result.values).toHaveLength(5);
+      expect(result).toMatchObject({ total: 818, truncated: true });
+      expect((result.values as Array<{ value: unknown }>)[0]?.value).toBeNull();
+      expect(result.note).toContain("don't guess");
+      expect(tools.get_enum_values({ enum: "swDocumentTypes_e" })).not.toHaveProperty("note");
+    });
+
+    it("filters members and agrees across formats", () => {
+      const filter = { enum: "swUserPreferenceToggle_e", filter: "3mf" };
+      const json = tools.get_enum_values(filter);
+      expect(json.total).toBeGreaterThan(0);
+      expect(json.total).toBeLessThan(20);
+      expect(tools.get_enum_values({ ...filter, format: "markdown" }).values).toEqual(json.values);
+    });
+  });
+
+  describe("examples", () => {
+    it("links to the published page and drops links that are not examples", () => {
+      const { examples } = tools.get_examples({ interface: "IModelDocExtension", member: "SelectByID2" });
+      expect(examples).toContainEqual({
+        title: "Create Cylinder (C++)",
+        url: "https://help.solidworks.com/2025/english/api/sldworksapi/Create_Cylinder_Example_CPlusPlus_COM.htm",
+      });
+      expect(JSON.stringify(examples)).not.toContain("ms-xhelp");
+    });
+
+    it("finds examples by what they do", () => {
+      const { examples } = tools.get_examples({ query: "save file as pdf", limit: 5 }) as {
+        examples: Array<{ title: string; url: string; members: string[] }>;
+      };
+      expect(examples[0]?.title).toMatch(/^Save File as PDF/i);
+      expect(examples[0]?.url).toMatch(/^https:.*\.htm$/);
+      expect(examples.flatMap((example) => example.members)).toContain("IModelDocExtension.SaveAs");
+    });
+  });
+
+  describe("requests that match nothing", () => {
+    it("explains a filter that names nothing", () => {
+      expect(search({ query: "select", interface: "IModelDocExtnsion" }).note).toContain("IModelDocExtension");
+      expect(search({ query: "select", categories: ["sketching"] }).note).toContain("sketches");
+      expect(search({ query: "zzzzqqqq" })).not.toHaveProperty("note");
+    });
+
+    it("rejects a blank query", () => {
+      expect(tools.search_api({ query: "  " }).error).toBe("Invalid arguments");
+    });
+
+    it("ignores the case of docsets and categories", () => {
+      expect(search({ query: "select", docset: "SWCONST", limit: 1 }).results).toHaveLength(1);
+      expect(search({ query: "select", categories: ["Selections"], limit: 1 }).results).toHaveLength(1);
+    });
+  });
+
+  it("reports paths relative to the data root", () => {
+    const { results } = search({ query: "SelectByID2", limit: 5 });
+    for (const { doc } of results) {
+      expect(fs.existsSync(path.join(root, String(doc.path)))).toBe(true);
+    }
+  });
+
+  it("advertises exactly the categories the corpus uses", () => {
+    expect([...DOC_CATEGORIES]).toEqual(store.categories());
+  });
+
+  it.each([
+    ["save file as pdf", "IModelDocExtension.SaveAs3"],
+    ["suppress feature", "IFeature.SetSuppression2"],
+    ["set custom property", "ICustomPropertyManager.Set2"],
+    ["insert component into assembly", "IAssemblyDoc.AddComponent5"],
+    ["get selected face", "ISelectionMgr.GetSelectedObject6"],
+    ["interference detection", "IInterferenceDetectionMgr"],
+  ])("ranks the usual member for the task %s in the top 10", (query, expected) => {
+    expect(search({ query }).results.map(({ doc }) => doc.id)).toContain(expected);
+  });
+});
+
+it("joins signatures in pages checked out with CRLF line endings", () => {
+  const dataRoot = fs.mkdtempSync(path.join(os.tmpdir(), "sw-mcp-crlf-"));
+  try {
+    const page = "## Signature\n\n```csharp\nSystem.Boolean Bar( \n   System.String\nName\n)\n```\n";
+    fs.mkdirSync(path.join(dataRoot, "sldworksapi"));
+    fs.writeFileSync(path.join(dataRoot, "sldworksapi", "Bar.md"), page.replaceAll("\n", "\r\n"));
+    fs.writeFileSync(
+      path.join(dataRoot, "_search_index.json"),
+      JSON.stringify({ documents: [{ id: "IFoo.Bar", path: "Bar.md", docset: "sldworksapi" }] }),
+    );
+    const { content } = new SolidWorksTools(new DataStore(dataRoot)).get_page({ id: "IFoo.Bar" });
+    expect(content).toContain("System.Boolean Bar(System.String Name)");
+  } finally {
+    fs.rmSync(dataRoot, { recursive: true, force: true });
+  }
+});
+
+describe("validateArguments", () => {
+  const schema = SolidWorksTools.definitions[0]!.inputSchema;
+
+  it("rejects unknown arguments and points to the likely one", () => {
+    expect(validateArguments(schema, { query: "x", interface_name: "IFeature" })).toEqual([
+      "unknown argument 'interface_name' (did you mean 'interface'?)",
+    ]);
+    expect(validateArguments(schema, { query: "x", page: 2 })[0]).toContain("accepted: query");
+  });
+});
